@@ -1,0 +1,58 @@
+/**
+ * Icônes Data Dragon → fichiers de `public/img/` : WebP, à la taille utile pour l'app.
+ *
+ * Ni réseau ni disque ici : des octets en entrée, des octets en sortie (voir `images.test.ts`).
+ * `sync-ddragon.ts` s'en sert juste après chaque téléchargement, et avec `--convert`
+ * pour les PNG déjà présents dans le dépôt.
+ */
+import sharp from 'sharp'
+import { IMAGE_EXT } from '../src/data/app-types.ts'
+import type { ImageKind } from '../src/data/app-types.ts'
+
+export interface ImageSpec {
+  /** Côté maximal en pixels (jamais d'agrandissement). */
+  size: number
+  /** Qualité WebP, de 1 à 100. */
+  quality: number
+}
+
+/**
+ * Tailles choisies d'après l'affichage réel (styles `.champ` et `.gicon`) :
+ * - portraits : 4rem au plus (fiche d'un champion), soit 64 px CSS, 72 en grand texte ;
+ *   128 px couvre un écran 2x et c'est déjà la taille des images Riot ;
+ * - objets, runes, sorts : 1,375rem (22 px CSS, 25 en grand texte) ; 64 px couvre les écrans 3x
+ *   des téléphones, la taille Riot des objets et des sorts, et réduit les runes (jusqu'à 512 px).
+ * Qualité 80 : différence invisible avec le PNG d'origine à ces tailles, même sur un écran 3x.
+ */
+export const IMAGE_SPECS: Record<ImageKind, ImageSpec> = {
+  champions: { size: 128, quality: 80 },
+  items: { size: 64, quality: 80 },
+  runes: { size: 64, quality: 80 },
+  summoners: { size: 64, quality: 80 },
+}
+
+/** Nom du fichier d'une icône dans `public/img/<type>/`. */
+export const imageFileName = (id: string | number): string => `${id}${IMAGE_EXT}`
+
+/**
+ * Convertit une image (PNG, JPEG, WebP…) en WebP réduit pour ce type d'icône.
+ * Le rapport largeur/hauteur et la transparence sont conservés.
+ * Rejette une image illisible ou tronquée : rien ne doit être écrit dans ce cas.
+ */
+export async function toWebp(input: Uint8Array, kind: ImageKind): Promise<Uint8Array> {
+  const { size, quality } = IMAGE_SPECS[kind]
+  return sharp(input)
+    .resize(size, size, { fit: 'inside', withoutEnlargement: true })
+    .webp({ quality, effort: 6 })
+    .toBuffer()
+}
+
+/**
+ * Fichiers d'un dossier d'icônes à supprimer : tout ce qui n'est pas l'icône d'un id attendu
+ * (ancien format comme `.png`, id disparu du jeu, fichier temporaire abandonné).
+ */
+export function staleImages(files: string[], expectedIds: Iterable<string | number>): string[] {
+  const keep = new Set<string>()
+  for (const id of expectedIds) keep.add(imageFileName(id))
+  return files.filter((f) => !keep.has(f)).sort()
+}

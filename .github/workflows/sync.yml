@@ -1,5 +1,7 @@
 # Récupère les données officielles de Riot (Data Dragon) : sorts, objets, runes, sorts
 # d'invocateur et icônes, puis les enregistre dans le dépôt (data/game et public/img).
+# Les icônes sont converties en WebP par sharp (installé par `npm ci`) ; `git add public/img`
+# enregistre aussi les fichiers que la synchro a supprimés (ancien format, objets retirés du jeu).
 #
 # Déclenchement manuel uniquement : onglet Actions > « Synchroniser les données Riot » > Run workflow.
 # Le site, lui, est publié depuis la branche gh-pages (voir scripts/publish-pages.sh).

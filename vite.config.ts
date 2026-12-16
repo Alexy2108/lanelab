@@ -63,9 +63,10 @@ export default defineConfig(({ command, isPreview }) => ({
         ],
       },
       workbox: {
-        // Tout le contenu est dans les chunks JS : on précache l'app, les polices et les images.
+        // Tout le contenu est dans les chunks JS : on précache l'app, les polices, les icônes de l'app
+        // et les icônes Riot (WebP seulement : un PNG oublié dans public/img ne part pas dans le cache).
         // `data/*.json` (pour un futur overlay) n'est pas utilisé par l'app, donc pas précaché.
-        globPatterns: ['**/*.{js,css,html,png,svg,webp,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,woff2}', 'icons/*.png', 'img/*/*.webp'],
         globIgnores: ['data/**'],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         cleanupOutdatedCaches: true,

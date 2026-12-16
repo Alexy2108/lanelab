@@ -18,6 +18,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, s
 import { dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type { ZodType } from 'zod'
+import { IMAGE_EXT } from '../src/data/app-types.ts'
 import type {
   AppIndex, ChampionBundle, GuideRef, ImageManifest, LearnBundle, LessonRef, SheetRef, SlimKit,
 } from '../src/data/app-types.ts'
@@ -297,13 +298,16 @@ export function readContent(dataDir: string): ReadResult {
   return { content, skipped }
 }
 
-/** Liste les images présentes dans `public/img` (téléchargées par `npm run sync`). */
+/**
+ * Liste les images présentes dans `public/img` (téléchargées et converties par `npm run sync`).
+ * Seul le format de l'app compte : un fichier d'un autre format n'est jamais annoncé.
+ */
 export function scanImages(imgDir: string): ImageManifest {
   const names = (sub: string): string[] => {
     try {
       return readdirSync(join(imgDir, sub))
-        .filter((f) => f.endsWith('.png') && statSync(join(imgDir, sub, f)).size > 0)
-        .map((f) => f.slice(0, -4))
+        .filter((f) => f.endsWith(IMAGE_EXT) && statSync(join(imgDir, sub, f)).size > 0)
+        .map((f) => f.slice(0, -IMAGE_EXT.length))
         .sort()
     } catch {
       return []

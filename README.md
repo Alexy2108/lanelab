@@ -28,7 +28,7 @@ npm run preview      # sert dist/ sur http://localhost:4173/lanelab/
 | `npm run lint` | Oxlint |
 | `npm run validate` | Vérifie tout le contenu de `data/` contre le schéma |
 | `npm run data` | Régénère les données lues par l'app (fait automatiquement avant `dev`, `build` et `test`) |
-| `npm run sync` | Met à jour `data/game/*` et les icônes depuis Data Dragon |
+| `npm run sync` | Met à jour `data/game/*` et les icônes depuis Data Dragon (converties en WebP) |
 | `npm run icons` | Régénère l'icône de l'app dans `public/icons/` |
 
 Variables utiles :
@@ -84,7 +84,7 @@ Publiés sous `https://alexy2108.github.io/lanelab/data/`. Les types exacts sont
 
 | Fichier | Contenu |
 |---|---|
-| `index.json` | `patch`, `ddragon`, `mine` (mes 6 champions et leur rôle), `champions` (id Data Dragon, nom français, classes), `pools` (champions joués par rôle), `sheets` (une entrée par fiche : `me`, `enemy`, `role`, `difficulty`, `verdict`, `patch`), `guides`, `lessons`, `summoners`, `items`, `runes`, `sources`, `images` (icônes présentes dans le build) |
+| `index.json` | `patch`, `ddragon`, `mine` (mes 6 champions et leur rôle), `champions` (id Data Dragon, nom français, classes), `pools` (champions joués par rôle), `sheets` (une entrée par fiche : `me`, `enemy`, `role`, `difficulty`, `verdict`, `patch`), `guides`, `lessons`, `summoners`, `items`, `runes`, `sources`, `images` (icônes présentes dans le build, servies sous `img/<type>/<id>.webp`) |
 | `champions/<Id>.json` | Tout sur un de mes champions : `guide` complet, `sheets` (fiches complètes), `stats` (winrates relevés), `kits` (sorts, cooldowns et descriptions de mon champion et de chaque adversaire qui a une fiche) |
 | `learn.json` | `lessons` complètes, `draft` (aide à la draft), `postgame` (checklist d'après-game) |
 | `game.json` | Données de jeu complètes : `champions`, `kits` de tous les champions, `items`, `runes`, `summoners`, `pools` |
@@ -119,6 +119,14 @@ Les données et icônes officielles de Riot (`data/game/`, `public/img/`) sont d
 mettre à jour après un patch : `npm run sync` en local, ou le workflow manuel « Synchroniser les données
 Riot » (onglet Actions), qui enregistre le résultat sur `main`. Sans icônes, l'app affiche des initiales
 à la place des portraits.
+
+Les icônes sont précachées par le service worker, donc téléchargées dès la première visite : la synchro
+convertit chaque PNG de Riot en WebP, à la taille utile pour l'app (128 px pour les portraits, 64 px pour
+les objets, runes et sorts d'invocateur, voir [`scripts/images.ts`](scripts/images.ts)), soit environ
+1 Mo en tout. Elle supprime aussi de `public/img/` les fichiers qui ne correspondent plus à
+rien (ancien format, objet retiré du jeu). Après un changement de taille ou de qualité, relancer
+`npm run sync -- --icons-only --force` ; `npm run sync -- --convert` convertit sans réseau des PNG
+déposés à la main dans `public/img/`.
 
 ## Mentions
 

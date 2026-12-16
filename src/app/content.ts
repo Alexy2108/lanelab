@@ -3,8 +3,8 @@
  * L'index est chargé avec l'app ; les lots (un par champion, plus Apprendre) le sont à la demande.
  */
 import { useEffect, useReducer } from 'react'
-import { EMPTY_INDEX } from '../data/app-types.ts'
-import type { AppIndex, ChampionBundle, LearnBundle, SheetRef } from '../data/app-types.ts'
+import { EMPTY_INDEX, IMAGE_EXT } from '../data/app-types.ts'
+import type { AppIndex, ChampionBundle, ImageKind, LearnBundle, SheetRef } from '../data/app-types.ts'
 import { MY_CHAMPIONS } from '../data/constants.ts'
 import type { ChampionEntry, EnemyRole, Item, MyRole, Source, Summoner, SummonerKey } from '../data/schema.ts'
 import { FALLBACK_NAMES } from '../lib/summoners.ts'
@@ -58,7 +58,7 @@ export const hasGuide = (id: string): boolean => INDEX.guides.some((g) => g.id =
 
 // ───────────────────────────── images ──────────────────────────────────────
 
-const images = {
+const images: Record<ImageKind, Set<string>> = {
   champions: new Set<string>(INDEX.images.champions),
   items: new Set<string>(INDEX.images.items.map(String)),
   runes: new Set<string>(INDEX.images.runes.map(String)),
@@ -66,12 +66,12 @@ const images = {
 }
 
 /** Vrai si ce build contient des images de ce type (sinon l'app n'affiche que du texte). */
-export const hasImages = (kind: keyof typeof images): boolean => images[kind].size > 0
+export const hasImages = (kind: ImageKind): boolean => images[kind].size > 0
 
 /** URL d'une image si elle existe dans ce build, sinon null (on n'essaie jamais une image absente). */
-export function imageUrl(kind: keyof typeof images, id: string | number | undefined): string | null {
+export function imageUrl(kind: ImageKind, id: string | number | undefined): string | null {
   if (id === undefined || !images[kind].has(String(id))) return null
-  return `${import.meta.env.BASE_URL}img/${kind}/${id}.png`
+  return `${import.meta.env.BASE_URL}img/${kind}/${id}${IMAGE_EXT}`
 }
 
 // ───────────────────────────── lots chargés à la demande ───────────────────

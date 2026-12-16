@@ -7,23 +7,30 @@
  *   node scripts/sync-ddragon.ts --version=16.24.1   forcer une version
  *   node scripts/sync-ddragon.ts --force         retélécharger les images déjà présentes
  *   node scripts/sync-ddragon.ts --strict        code de sortie 1 au moindre échec
+ *   node scripts/sync-ddragon.ts --convert       sans réseau : convertit les PNG de public/img en WebP
  *
  * Résilient par construction : chaque requête est retentée, une donnée existante n'est
  * jamais remplacée par une réponse absente ou invalide, et sans réseau le script
  * sort en 0 avec un avertissement (le déploiement continue avec les données du dépôt).
  *
+ * Images : chaque PNG téléchargé est aussitôt converti en WebP réduit (`images.ts`) ; seul le
+ * WebP est écrit. Après une passe, tout fichier de `public/img/<type>/` qui n'est pas l'icône
+ * d'un id actuel (ancien `.png`, objet retiré du jeu) est supprimé.
+ *
  * `pools.json` ne vient pas de Data Dragon : il n'est jamais touché ici.
  */
-import { existsSync, mkdirSync, readFileSync, renameSync, statSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type { ZodType } from 'zod'
+import type { ImageKind } from '../src/data/app-types.ts'
 import { ChampionList, ItemList, Kit, RuneList, SummonerList } from '../src/data/schema.ts'
 import {
   DEFAULT_SHARDS, latestVersion, runeIcons, SUMMONER_IDS, toChampionList, toItemList, toKit,
   toRuneList, toSummonerList, urls,
 } from './ddragon.ts'
 import type { DdChampionDetail, DdChampionFile, DdChampionSummary, DdItemFile, DdRuneTree, DdSummonerFile } from './ddragon.ts'
+import { imageFileName, staleImages, toWebp } from './images.ts'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const GAME = join(ROOT, 'data', 'game')
@@ -111,22 +118,70 @@ function readJson<T>(file: string): T | undefined {
 
 const hasImage = (file: string) => !force && existsSync(file) && statSync(file).size > 0
 
-async function downloadAll(jobs: { url: string; file: string }[], label: string): Promise<void> {
-  const todo = jobs.filter((j) => !hasImage(j.file))
+const listDir = (dir: string): string[] => {
+  try {
+    return readdirSync(dir)
+  } catch {
+    return []
+  }
+}
+
+/**
+ * Télécharge les icônes manquantes d'un type, les convertit en WebP, puis supprime de
+ * `public/img/<kind>/` tout ce qui n'est pas l'icône d'un id de `jobs`.
+ * Une image qui ne se télécharge pas ou ne se convertit pas n'écrit rien : l'app affiche alors
+ * l'avatar ou le texte de secours.
+ */
+async function downloadAll(kind: ImageKind, jobs: { url: string; id: string | number }[], label: string): Promise<void> {
+  const dir = join(IMG, kind)
+  const fileOf = (id: string | number) => join(dir, imageFileName(id))
+  const todo = jobs.filter((j) => !hasImage(fileOf(j.id)))
   let ok = 0
   let failed = 0
-  await pool(todo, 12, async ({ url, file }) => {
+  await pool(todo, 12, async ({ url, id }) => {
     try {
       const bytes = new Uint8Array(await (await request(url)).arrayBuffer())
       if (bytes.length === 0) throw new Error('réponse vide')
-      writeFileAtomic(file, bytes)
+      writeFileAtomic(fileOf(id), await toWebp(bytes, kind))
       ok++
     } catch {
       failed++
     }
   })
-  if (failed) warn(`${label} : ${failed} image(s) non téléchargée(s) sur ${todo.length}`)
-  info(`${label} : ${ok} téléchargée(s), ${jobs.length - todo.length} déjà là`)
+  if (failed) warn(`${label} : ${failed} image(s) non téléchargée(s) ou illisible(s) sur ${todo.length}`)
+  // Sans liste d'ids (fichier de données illisible), on ne supprime rien.
+  const files = listDir(dir).filter((f) => statSync(join(dir, f)).isFile())
+  const stale = jobs.length > 0 ? staleImages(files, jobs.map((j) => j.id)) : []
+  for (const name of stale) rmSync(join(dir, name), { force: true })
+  info(`${label} : ${ok} téléchargée(s), ${jobs.length - todo.length} déjà là${stale.length ? `, ${stale.length} fichier(s) périmé(s) supprimé(s)` : ''}`)
+}
+
+const IMAGE_KINDS: ImageKind[] = ['champions', 'items', 'runes', 'summoners']
+
+/**
+ * `--convert` : convertit en WebP les PNG déjà présents dans `public/img/` (par le même chemin
+ * qu'un téléchargement), puis supprime chaque PNG converti. Aucun accès réseau.
+ */
+async function convertLocal(): Promise<void> {
+  for (const kind of IMAGE_KINDS) {
+    const dir = join(IMG, kind)
+    const pngs = listDir(dir).filter((f) => f.endsWith('.png'))
+    let ok = 0
+    let failed = 0
+    await pool(pngs, 8, async (name) => {
+      const source = join(dir, name)
+      try {
+        writeFileAtomic(join(dir, imageFileName(name.slice(0, -'.png'.length))), await toWebp(readFileSync(source), kind))
+        rmSync(source)
+        ok++
+      } catch (e) {
+        failed++
+        console.warn(`[sync]   ${kind}/${name} : ${(e as Error).message}`)
+      }
+    })
+    if (failed) warn(`${kind} : ${failed} PNG non converti(s), laissé(s) en place`)
+    info(`${kind} : ${ok} PNG converti(s) en WebP`)
+  }
 }
 
 // ───────────────────────────── étapes ──────────────────────────────────────
@@ -192,22 +247,26 @@ async function syncData(version: string): Promise<void> {
 async function syncIcons(version: string): Promise<void> {
   const champions = readJson<{ champions: { id: string }[] }>(join(GAME, 'champions.json'))?.champions ?? []
   await downloadAll(
-    champions.map((c) => ({ url: urls.championImage(version, c.id), file: join(IMG, 'champions', `${c.id}.png`) })),
+    'champions',
+    champions.map((c) => ({ url: urls.championImage(version, c.id), id: c.id })),
     'icônes de champions',
   )
   await downloadAll(
-    Object.entries(SUMMONER_IDS).map(([id, key]) => ({ url: urls.summonerImage(version, id), file: join(IMG, 'summoners', `${key}.png`) })),
+    'summoners',
+    Object.entries(SUMMONER_IDS).map(([id, key]) => ({ url: urls.summonerImage(version, id), id: key })),
     "icônes de sorts d'invocateur",
   )
   const items = readJson<{ items: { id: number }[] }>(join(GAME, 'items.json'))?.items ?? []
   await downloadAll(
-    items.map((i) => ({ url: urls.itemImage(version, i.id), file: join(IMG, 'items', `${i.id}.png`) })),
+    'items',
+    items.map((i) => ({ url: urls.itemImage(version, i.id), id: i.id })),
     "icônes d'objets",
   )
   try {
     const trees = await fetchJson<DdRuneTree[]>(urls.runes(version))
     await downloadAll(
-      runeIcons(trees).map((r) => ({ url: urls.runeImage(r.icon), file: join(IMG, 'runes', `${r.id}.png`) })),
+      'runes',
+      runeIcons(trees).map((r) => ({ url: urls.runeImage(r.icon), id: r.id })),
       'icônes de runes',
     )
   } catch (e) {
@@ -216,6 +275,10 @@ async function syncIcons(version: string): Promise<void> {
 }
 
 async function main(): Promise<void> {
+  if (flag('convert')) {
+    await convertLocal()
+    process.exit(strict && failures > 0 ? 1 : 0)
+  }
   let version: string
   try {
     version = pinned ?? latestVersion(await fetchJson<unknown>(urls.versions()))

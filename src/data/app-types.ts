@@ -60,13 +60,21 @@ export interface LessonRef {
   draft?: boolean
 }
 
-/** Images réellement présentes dans `public/img` au moment du build. */
+/**
+ * Images réellement présentes dans `public/img` au moment du build, par id.
+ * Chacune est servie sous `img/<type>/<id>.webp` (voir `IMAGE_EXT`).
+ */
 export interface ImageManifest {
   champions: string[]
   items: number[]
   runes: number[]
   summoners: string[]
 }
+
+export type ImageKind = keyof ImageManifest
+
+/** Extension des icônes de `public/img` : la synchro Data Dragon convertit tout en WebP. */
+export const IMAGE_EXT = '.webp'
 
 /** Petit index chargé au démarrage. */
 export interface AppIndex {

@@ -159,8 +159,10 @@ describe('readContent et run', () => {
     const root = tmp()
     write(join(root, 'data', 'matchups', 'Katarina', 'Ahri.json'), makeMatchup({ draft: true }))
     write(join(root, 'src', 'generated', 'champions', 'Ancien.json'), {})
-    write(join(root, 'public', 'img', 'champions', 'Ahri.png'), 'png')
-    write(join(root, 'public', 'img', 'items', '3157.png'), 'png')
+    write(join(root, 'public', 'img', 'champions', 'Ahri.webp'), 'webp')
+    write(join(root, 'public', 'img', 'items', '3157.webp'), 'webp')
+    // Ancien format : jamais annoncé à l'app, qui ne demande que des .webp.
+    write(join(root, 'public', 'img', 'champions', 'Zed.png'), 'png')
 
     const first = run({ root, prod: false, quiet: true })
     expect(first.written).toBeGreaterThan(0)
