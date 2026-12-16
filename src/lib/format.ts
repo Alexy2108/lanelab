@@ -1,0 +1,65 @@
+/** Mise en forme française des nombres, durées et dates. */
+import type { WinLoss } from './state.ts'
+
+const int = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 0 })
+const dec1 = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
+const NBSP = ' '
+
+/** 12400 → "12 400". */
+export const formatInt = (n: number): string => int.format(n).replace(/[  ]/g, NBSP)
+
+/** 48.3 → "48,3 %". */
+export const formatPercent = (n: number, digits: 0 | 1 = 1): string =>
+  `${digits === 1 ? dec1.format(n) : int.format(Math.round(n))}${NBSP}%`
+
+/** 0.75 → "75 %", null → "–". */
+export const formatRate = (rate: number | null): string => (rate === null ? '–' : formatPercent(rate * 100, 0))
+
+/** { wins: 3, losses: 1 } → "3V 1D". */
+export const formatRecord = (r: WinLoss): string => `${r.wins}V${NBSP}${r.losses}D`
+
+/**
+ * Cooldown Data Dragon → texte : "12" → "12 s", "9/8/7/6/5" → "9 / 8 / 7 / 6 / 5 s".
+ * Renvoie null quand il n'y a pas de cooldown exploitable ("", "0").
+ */
+export function formatCooldown(burn: string | undefined | null): string | null {
+  if (!burn) return null
+  const parts = burn.split('/').map((p) => p.trim()).filter((p) => p.length > 0)
+  if (parts.length === 0 || parts.some((p) => !/^\d+(\.\d+)?$/.test(p))) return null
+  if (parts.every((p) => Number(p) === 0)) return null
+  return `${parts.map((p) => p.replace('.', ',')).join(' / ')}${NBSP}s`
+}
+
+/** Secondes → "14:35" (minutes non bornées : "62:05"). */
+export function formatClock(seconds: number): string {
+  const s = Math.max(0, Math.floor(seconds))
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
+}
+
+/** Compte à rebours : "4:32" au-delà d'une minute, "45" en dessous. */
+export function formatCountdown(seconds: number): string {
+  const s = Math.max(0, Math.ceil(seconds))
+  return s >= 60 ? formatClock(s) : String(s)
+}
+
+const dayMonth = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'short' })
+const dayMonthYear = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' })
+const hourMinute = new Intl.DateTimeFormat('fr-FR', { hour: '2-digit', minute: '2-digit' })
+
+const startOfDay = (ts: number): number => {
+  const d = new Date(ts)
+  d.setHours(0, 0, 0, 0)
+  return d.getTime()
+}
+
+/** "aujourd'hui 21:40", "hier", "12 déc.", "3 janv. 2026". */
+export function formatDay(ts: number, now: number = Date.now()): string {
+  const days = Math.round((startOfDay(now) - startOfDay(ts)) / 86_400_000)
+  if (days === 0) return `aujourd'hui ${hourMinute.format(ts)}`
+  if (days === 1) return 'hier'
+  if (days > 1 && days < 7) return `il y a ${days} jours`
+  return new Date(ts).getFullYear() === new Date(now).getFullYear() ? dayMonth.format(ts) : dayMonthYear.format(ts)
+}
+
+/** Élision française : "d'Ahri", "de Zed". */
+export const de = (name: string): string => (/^[aeiouyàâéèêîôû]/i.test(name) && !/^y/i.test(name) ? `d'${name}` : `de ${name}`)
