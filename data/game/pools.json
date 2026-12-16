@@ -1,0 +1,567 @@
+{
+ "patch": "26.24",
+ "source": "op.gg champions page (Ranked Solo/Duo, All Servers, patch 16.24 = 26.24, 8,850,454 samples), fetched 2026-12-16",
+ "rank": "Emerald+",
+ "mid": [
+  {
+   "id": "Ahri",
+   "pick": 10.58
+  },
+  {
+   "id": "Yasuo",
+   "pick": 7.7
+  },
+  {
+   "id": "Zed",
+   "pick": 7.59
+  },
+  {
+   "id": "Viktor",
+   "pick": 7.42
+  },
+  {
+   "id": "Yone",
+   "pick": 7.1
+  },
+  {
+   "id": "Akali",
+   "pick": 6.88
+  },
+  {
+   "id": "Syndra",
+   "pick": 6.61
+  },
+  {
+   "id": "Sylas",
+   "pick": 6.48
+  },
+  {
+   "id": "TwistedFate",
+   "pick": 6.31
+  },
+  {
+   "id": "Katarina",
+   "pick": 6.17
+  },
+  {
+   "id": "Ezreal",
+   "pick": 5.45
+  },
+  {
+   "id": "Ekko",
+   "pick": 5.18
+  },
+  {
+   "id": "Lissandra",
+   "pick": 5.16
+  },
+  {
+   "id": "Fizz",
+   "pick": 4.87
+  },
+  {
+   "id": "Galio",
+   "pick": 4.78
+  },
+  {
+   "id": "Malzahar",
+   "pick": 4.58
+  },
+  {
+   "id": "Locke",
+   "pick": 4.54
+  },
+  {
+   "id": "Leblanc",
+   "pick": 4.44
+  },
+  {
+   "id": "Orianna",
+   "pick": 4.36
+  },
+  {
+   "id": "Vladimir",
+   "pick": 4.17
+  },
+  {
+   "id": "Akshan",
+   "pick": 4.04
+  },
+  {
+   "id": "Hwei",
+   "pick": 3.8
+  },
+  {
+   "id": "Xerath",
+   "pick": 3.8
+  },
+  {
+   "id": "Lux",
+   "pick": 3.72
+  },
+  {
+   "id": "Diana",
+   "pick": 3.44
+  },
+  {
+   "id": "Kassadin",
+   "pick": 3.32
+  },
+  {
+   "id": "Zoe",
+   "pick": 3.14
+  },
+  {
+   "id": "Veigar",
+   "pick": 3.05
+  },
+  {
+   "id": "Ryze",
+   "pick": 2.83
+  },
+  {
+   "id": "Annie",
+   "pick": 2.81
+  },
+  {
+   "id": "Irelia",
+   "pick": 2.69
+  },
+  {
+   "id": "Aurora",
+   "pick": 2.64
+  },
+  {
+   "id": "Vex",
+   "pick": 2.63
+  },
+  {
+   "id": "Taliyah",
+   "pick": 2.34
+  },
+  {
+   "id": "Azir",
+   "pick": 2.31
+  },
+  {
+   "id": "Anivia",
+   "pick": 2.08
+  },
+  {
+   "id": "Mel",
+   "pick": 1.87
+  },
+  {
+   "id": "Qiyana",
+   "pick": 1.86
+  },
+  {
+   "id": "Talon",
+   "pick": 1.74
+  },
+  {
+   "id": "AurelionSol",
+   "pick": 1.71
+  },
+  {
+   "id": "Velkoz",
+   "pick": 1.22
+  },
+  {
+   "id": "Cassiopeia",
+   "pick": 1.19
+  },
+  {
+   "id": "Pantheon",
+   "pick": 0.87
+  },
+  {
+   "id": "Naafiri",
+   "pick": 0.86
+  },
+  {
+   "id": "Sion",
+   "pick": 0.74
+  },
+  {
+   "id": "Malphite",
+   "pick": 0.69
+  },
+  {
+   "id": "Ziggs",
+   "pick": 0.68
+  },
+  {
+   "id": "Swain",
+   "pick": 0.66
+  },
+  {
+   "id": "Riven",
+   "pick": 0.65
+  },
+  {
+   "id": "Kayle",
+   "pick": 0.56
+  },
+  {
+   "id": "Brand",
+   "pick": 0.55
+  },
+  {
+   "id": "Gwen",
+   "pick": 0.52
+  },
+  {
+   "id": "Gragas",
+   "pick": 0.5
+  }
+ ],
+ "adc": [
+  {
+   "id": "Jhin",
+   "pick": 19.82
+  },
+  {
+   "id": "Kaisa",
+   "pick": 17.56
+  },
+  {
+   "id": "Ezreal",
+   "pick": 16.35
+  },
+  {
+   "id": "Caitlyn",
+   "pick": 11.25
+  },
+  {
+   "id": "Yunara",
+   "pick": 10.13
+  },
+  {
+   "id": "Jinx",
+   "pick": 9.78
+  },
+  {
+   "id": "Lucian",
+   "pick": 8.2
+  },
+  {
+   "id": "Corki",
+   "pick": 7.52
+  },
+  {
+   "id": "Xayah",
+   "pick": 7.3
+  },
+  {
+   "id": "Smolder",
+   "pick": 6.89
+  },
+  {
+   "id": "MissFortune",
+   "pick": 6.66
+  },
+  {
+   "id": "Aphelios",
+   "pick": 5.87
+  },
+  {
+   "id": "Twitch",
+   "pick": 5.64
+  },
+  {
+   "id": "Ashe",
+   "pick": 5.6
+  },
+  {
+   "id": "Zeri",
+   "pick": 5.54
+  },
+  {
+   "id": "Vayne",
+   "pick": 5.43
+  },
+  {
+   "id": "Tristana",
+   "pick": 5.04
+  },
+  {
+   "id": "Sivir",
+   "pick": 4.58
+  },
+  {
+   "id": "Draven",
+   "pick": 3.92
+  },
+  {
+   "id": "Kalista",
+   "pick": 3.73
+  },
+  {
+   "id": "Samira",
+   "pick": 3.61
+  },
+  {
+   "id": "Varus",
+   "pick": 3.35
+  },
+  {
+   "id": "KogMaw",
+   "pick": 2.35
+  },
+  {
+   "id": "Ziggs",
+   "pick": 2.25
+  },
+  {
+   "id": "Yasuo",
+   "pick": 2.14
+  },
+  {
+   "id": "Viktor",
+   "pick": 1.25
+  },
+  {
+   "id": "Mel",
+   "pick": 1.16
+  },
+  {
+   "id": "Nilah",
+   "pick": 1.16
+  },
+  {
+   "id": "Hwei",
+   "pick": 1.07
+  },
+  {
+   "id": "Swain",
+   "pick": 1.05
+  },
+  {
+   "id": "Velkoz",
+   "pick": 1.04
+  },
+  {
+   "id": "Veigar",
+   "pick": 0.91
+  },
+  {
+   "id": "Katarina",
+   "pick": 0.91
+  },
+  {
+   "id": "Lux",
+   "pick": 0.77
+  },
+  {
+   "id": "AurelionSol",
+   "pick": 0.71
+  },
+  {
+   "id": "Syndra",
+   "pick": 0.69
+  },
+  {
+   "id": "Xerath",
+   "pick": 0.65
+  },
+  {
+   "id": "Kennen",
+   "pick": 0.65
+  },
+  {
+   "id": "Karthus",
+   "pick": 0.64
+  },
+  {
+   "id": "Taliyah",
+   "pick": 0.55
+  }
+ ],
+ "support": [
+  {
+   "id": "Thresh",
+   "pick": 13.03
+  },
+  {
+   "id": "Nami",
+   "pick": 12.42
+  },
+  {
+   "id": "Lulu",
+   "pick": 12.08
+  },
+  {
+   "id": "Nautilus",
+   "pick": 10.65
+  },
+  {
+   "id": "Blitzcrank",
+   "pick": 8.09
+  },
+  {
+   "id": "Karma",
+   "pick": 7.87
+  },
+  {
+   "id": "Leona",
+   "pick": 7.54
+  },
+  {
+   "id": "Alistar",
+   "pick": 6.97
+  },
+  {
+   "id": "Seraphine",
+   "pick": 6.31
+  },
+  {
+   "id": "Yuumi",
+   "pick": 5.86
+  },
+  {
+   "id": "Senna",
+   "pick": 5.83
+  },
+  {
+   "id": "Milio",
+   "pick": 5.79
+  },
+  {
+   "id": "Lux",
+   "pick": 5.79
+  },
+  {
+   "id": "Pyke",
+   "pick": 5.7
+  },
+  {
+   "id": "Braum",
+   "pick": 4.99
+  },
+  {
+   "id": "Soraka",
+   "pick": 4.7
+  },
+  {
+   "id": "Janna",
+   "pick": 4.57
+  },
+  {
+   "id": "Bard",
+   "pick": 4.5
+  },
+  {
+   "id": "Rakan",
+   "pick": 4.29
+  },
+  {
+   "id": "Rell",
+   "pick": 3.96
+  },
+  {
+   "id": "Morgana",
+   "pick": 3.86
+  },
+  {
+   "id": "Sona",
+   "pick": 3.5
+  },
+  {
+   "id": "Velkoz",
+   "pick": 3.36
+  },
+  {
+   "id": "Pantheon",
+   "pick": 3.27
+  },
+  {
+   "id": "Zilean",
+   "pick": 3.14
+  },
+  {
+   "id": "Swain",
+   "pick": 2.88
+  },
+  {
+   "id": "Xerath",
+   "pick": 2.68
+  },
+  {
+   "id": "Zyra",
+   "pick": 2.58
+  },
+  {
+   "id": "Neeko",
+   "pick": 2.15
+  },
+  {
+   "id": "TahmKench",
+   "pick": 2.08
+  },
+  {
+   "id": "Brand",
+   "pick": 1.94
+  },
+  {
+   "id": "Renata",
+   "pick": 1.82
+  },
+  {
+   "id": "Poppy",
+   "pick": 1.77
+  },
+  {
+   "id": "Maokai",
+   "pick": 1.77
+  },
+  {
+   "id": "Galio",
+   "pick": 1.63
+  },
+  {
+   "id": "Camille",
+   "pick": 1.36
+  },
+  {
+   "id": "Sylas",
+   "pick": 1.25
+  },
+  {
+   "id": "Taric",
+   "pick": 1.21
+  },
+  {
+   "id": "Shaco",
+   "pick": 1.15
+  },
+  {
+   "id": "Zoe",
+   "pick": 0.92
+  },
+  {
+   "id": "Elise",
+   "pick": 0.81
+  },
+  {
+   "id": "Ashe",
+   "pick": 0.76
+  },
+  {
+   "id": "Leblanc",
+   "pick": 0.68
+  },
+  {
+   "id": "Amumu",
+   "pick": 0.61
+  },
+  {
+   "id": "Hwei",
+   "pick": 0.6
+  },
+  {
+   "id": "Shen",
+   "pick": 0.58
+  }
+ ]
+}

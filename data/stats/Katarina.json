@@ -1,0 +1,440 @@
+{
+ "me": "Katarina",
+ "patch": "26.24",
+ "source": "lolalytics-emerald-plus",
+ "rank": "Émeraude+",
+ "rows": [
+  {
+   "enemy": "Singed",
+   "role": "mid",
+   "winrate": 40.57,
+   "games": 106
+  },
+  {
+   "enemy": "Gwen",
+   "role": "mid",
+   "winrate": 42.47,
+   "games": 186
+  },
+  {
+   "enemy": "Tryndamere",
+   "role": "mid",
+   "winrate": 43.15,
+   "games": 146
+  },
+  {
+   "enemy": "Kennen",
+   "role": "mid",
+   "winrate": 44.22,
+   "games": 199
+  },
+  {
+   "enemy": "Kayle",
+   "role": "mid",
+   "winrate": 46.33,
+   "games": 259
+  },
+  {
+   "enemy": "Heimerdinger",
+   "role": "mid",
+   "winrate": 46.96,
+   "games": 115
+  },
+  {
+   "enemy": "Vladimir",
+   "role": "mid",
+   "winrate": 47.05,
+   "games": 1981
+  },
+  {
+   "enemy": "Galio",
+   "role": "mid",
+   "winrate": 47.52,
+   "games": 2544
+  },
+  {
+   "enemy": "Annie",
+   "role": "mid",
+   "winrate": 47.76,
+   "games": 1428
+  },
+  {
+   "enemy": "Riven",
+   "role": "mid",
+   "winrate": 47.84,
+   "games": 370
+  },
+  {
+   "enemy": "Kassadin",
+   "role": "mid",
+   "winrate": 47.89,
+   "games": 1756
+  },
+  {
+   "enemy": "Vex",
+   "role": "mid",
+   "winrate": 48.58,
+   "games": 1336
+  },
+  {
+   "enemy": "Yasuo",
+   "role": "mid",
+   "winrate": 48.89,
+   "games": 3211
+  },
+  {
+   "enemy": "Garen",
+   "role": "mid",
+   "winrate": 49.11,
+   "games": 336
+  },
+  {
+   "enemy": "Diana",
+   "role": "mid",
+   "winrate": 49.28,
+   "games": 1942
+  },
+  {
+   "enemy": "Fizz",
+   "role": "mid",
+   "winrate": 49.31,
+   "games": 2243
+  },
+  {
+   "enemy": "Nasus",
+   "role": "mid",
+   "winrate": 49.43,
+   "games": 176
+  },
+  {
+   "enemy": "Jayce",
+   "role": "mid",
+   "winrate": 49.81,
+   "games": 267
+  },
+  {
+   "enemy": "Tristana",
+   "role": "mid",
+   "winrate": 50.0,
+   "games": 188
+  },
+  {
+   "enemy": "Chogath",
+   "role": "mid",
+   "winrate": 50.0,
+   "games": 248
+  },
+  {
+   "enemy": "Ekko",
+   "role": "mid",
+   "winrate": 50.28,
+   "games": 2160
+  },
+  {
+   "enemy": "Cassiopeia",
+   "role": "mid",
+   "winrate": 50.32,
+   "games": 471
+  },
+  {
+   "enemy": "Neeko",
+   "role": "mid",
+   "winrate": 50.35,
+   "games": 143
+  },
+  {
+   "enemy": "Malphite",
+   "role": "mid",
+   "winrate": 50.4,
+   "games": 250
+  },
+  {
+   "enemy": "TwistedFate",
+   "role": "mid",
+   "winrate": 51.11,
+   "games": 2209
+  },
+  {
+   "enemy": "Anivia",
+   "role": "mid",
+   "winrate": 51.29,
+   "games": 696
+  },
+  {
+   "enemy": "Gragas",
+   "role": "mid",
+   "winrate": 51.5,
+   "games": 266
+  },
+  {
+   "enemy": "Viktor",
+   "role": "mid",
+   "winrate": 51.57,
+   "games": 2265
+  },
+  {
+   "enemy": "Akali",
+   "role": "mid",
+   "winrate": 51.6,
+   "games": 2847
+  },
+  {
+   "enemy": "Nunu",
+   "role": "mid",
+   "winrate": 51.69,
+   "games": 118
+  },
+  {
+   "enemy": "Sion",
+   "role": "mid",
+   "winrate": 51.84,
+   "games": 245
+  },
+  {
+   "enemy": "Lux",
+   "role": "mid",
+   "winrate": 51.88,
+   "games": 1465
+  },
+  {
+   "enemy": "Lissandra",
+   "role": "mid",
+   "winrate": 51.89,
+   "games": 2507
+  },
+  {
+   "enemy": "Mel",
+   "role": "mid",
+   "winrate": 51.91,
+   "games": 601
+  },
+  {
+   "enemy": "Akshan",
+   "role": "mid",
+   "winrate": 51.98,
+   "games": 1516
+  },
+  {
+   "enemy": "Ryze",
+   "role": "mid",
+   "winrate": 51.99,
+   "games": 879
+  },
+  {
+   "enemy": "Qiyana",
+   "role": "mid",
+   "winrate": 52.18,
+   "games": 849
+  },
+  {
+   "enemy": "Azir",
+   "role": "mid",
+   "winrate": 52.65,
+   "games": 849
+  },
+  {
+   "enemy": "Zoe",
+   "role": "mid",
+   "winrate": 52.95,
+   "games": 1271
+  },
+  {
+   "enemy": "Ahri",
+   "role": "mid",
+   "winrate": 53.16,
+   "games": 4080
+  },
+  {
+   "enemy": "Leblanc",
+   "role": "mid",
+   "winrate": 53.16,
+   "games": 1740
+  },
+  {
+   "enemy": "AurelionSol",
+   "role": "mid",
+   "winrate": 53.17,
+   "games": 615
+  },
+  {
+   "enemy": "Pantheon",
+   "role": "mid",
+   "winrate": 53.21,
+   "games": 530
+  },
+  {
+   "enemy": "Xerath",
+   "role": "mid",
+   "winrate": 53.4,
+   "games": 1219
+  },
+  {
+   "enemy": "Quinn",
+   "role": "mid",
+   "winrate": 53.47,
+   "games": 101
+  },
+  {
+   "enemy": "KogMaw",
+   "role": "mid",
+   "winrate": 53.61,
+   "games": 166
+  },
+  {
+   "enemy": "Yone",
+   "role": "mid",
+   "winrate": 53.74,
+   "games": 2834
+  },
+  {
+   "enemy": "Viego",
+   "role": "mid",
+   "winrate": 54.0,
+   "games": 100
+  },
+  {
+   "enemy": "Corki",
+   "role": "mid",
+   "winrate": 54.09,
+   "games": 159
+  },
+  {
+   "enemy": "Locke",
+   "role": "mid",
+   "winrate": 54.1,
+   "games": 1745
+  },
+  {
+   "enemy": "Malzahar",
+   "role": "mid",
+   "winrate": 54.32,
+   "games": 1852
+  },
+  {
+   "enemy": "Sylas",
+   "role": "mid",
+   "winrate": 54.57,
+   "games": 2384
+  },
+  {
+   "enemy": "Aurora",
+   "role": "mid",
+   "winrate": 54.61,
+   "games": 912
+  },
+  {
+   "enemy": "Volibear",
+   "role": "mid",
+   "winrate": 54.62,
+   "games": 119
+  },
+  {
+   "enemy": "Ziggs",
+   "role": "mid",
+   "winrate": 54.63,
+   "games": 216
+  },
+  {
+   "enemy": "Zed",
+   "role": "mid",
+   "winrate": 55.3,
+   "games": 3497
+  },
+  {
+   "enemy": "Swain",
+   "role": "mid",
+   "winrate": 55.61,
+   "games": 214
+  },
+  {
+   "enemy": "Irelia",
+   "role": "mid",
+   "winrate": 55.71,
+   "games": 1095
+  },
+  {
+   "enemy": "Ambessa",
+   "role": "mid",
+   "winrate": 55.86,
+   "games": 111
+  },
+  {
+   "enemy": "Hwei",
+   "role": "mid",
+   "winrate": 55.97,
+   "games": 1256
+  },
+  {
+   "enemy": "Velkoz",
+   "role": "mid",
+   "winrate": 56.17,
+   "games": 413
+  },
+  {
+   "enemy": "Veigar",
+   "role": "mid",
+   "winrate": 56.37,
+   "games": 1304
+  },
+  {
+   "enemy": "Talon",
+   "role": "mid",
+   "winrate": 56.75,
+   "games": 756
+  },
+  {
+   "enemy": "Orianna",
+   "role": "mid",
+   "winrate": 57.08,
+   "games": 1300
+  },
+  {
+   "enemy": "Taliyah",
+   "role": "mid",
+   "winrate": 57.44,
+   "games": 712
+  },
+  {
+   "enemy": "Brand",
+   "role": "mid",
+   "winrate": 57.67,
+   "games": 189
+  },
+  {
+   "enemy": "Renekton",
+   "role": "mid",
+   "winrate": 57.75,
+   "games": 142
+  },
+  {
+   "enemy": "Ezreal",
+   "role": "mid",
+   "winrate": 57.85,
+   "games": 2133
+  },
+  {
+   "enemy": "Gangplank",
+   "role": "mid",
+   "winrate": 58.79,
+   "games": 165
+  },
+  {
+   "enemy": "Naafiri",
+   "role": "mid",
+   "winrate": 59.39,
+   "games": 293
+  },
+  {
+   "enemy": "Syndra",
+   "role": "mid",
+   "winrate": 60.02,
+   "games": 2409
+  },
+  {
+   "enemy": "Smolder",
+   "role": "mid",
+   "winrate": 61.06,
+   "games": 113
+  }
+ ]
+}

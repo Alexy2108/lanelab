@@ -1,15 +1,16 @@
 # Construit Lanelab et le publie sur GitHub Pages.
-# - à chaque push sur main ;
-# - à la demande (onglet Actions) ;
-# - chaque semaine, pour récupérer les données et icônes du dernier patch.
+#
+# Déclenchement MANUEL uniquement (onglet Actions > Run workflow) pour l'instant :
+# tant que le repo est privé, chaque exécution consomme les minutes GitHub Actions du compte.
+# Une fois le repo public (Actions gratuit), on pourra remettre :
+#   push:
+#     branches: [main]
+#   schedule:
+#     - cron: '17 5 * * 3' # mercredi matin (UTC), après la sortie des patchs
 name: Déployer sur GitHub Pages
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: '17 5 * * 3' # mercredi matin (UTC), après la sortie des patchs
 
 permissions:
   contents: read

@@ -1,0 +1,722 @@
+{
+ "me": "Jinx",
+ "patch": "26.24",
+ "source": "lolalytics-emerald-plus",
+ "rank": "Émeraude+",
+ "rows": [
+  {
+   "enemy": "Taliyah",
+   "role": "adc",
+   "winrate": 42.79,
+   "games": 215
+  },
+  {
+   "enemy": "Seraphine",
+   "role": "adc",
+   "winrate": 45.1,
+   "games": 286
+  },
+  {
+   "enemy": "Vladimir",
+   "role": "adc",
+   "winrate": 45.28,
+   "games": 265
+  },
+  {
+   "enemy": "Lux",
+   "role": "adc",
+   "winrate": 46.08,
+   "games": 434
+  },
+  {
+   "enemy": "Viktor",
+   "role": "adc",
+   "winrate": 46.63,
+   "games": 682
+  },
+  {
+   "enemy": "AurelionSol",
+   "role": "adc",
+   "winrate": 46.88,
+   "games": 416
+  },
+  {
+   "enemy": "Hwei",
+   "role": "adc",
+   "winrate": 47.05,
+   "games": 542
+  },
+  {
+   "enemy": "Teemo",
+   "role": "adc",
+   "winrate": 47.22,
+   "games": 108
+  },
+  {
+   "enemy": "Yone",
+   "role": "adc",
+   "winrate": 47.29,
+   "games": 129
+  },
+  {
+   "enemy": "TwistedFate",
+   "role": "adc",
+   "winrate": 47.41,
+   "games": 116
+  },
+  {
+   "enemy": "Yasuo",
+   "role": "adc",
+   "winrate": 47.59,
+   "games": 1183
+  },
+  {
+   "enemy": "Twitch",
+   "role": "adc",
+   "winrate": 47.74,
+   "games": 4363
+  },
+  {
+   "enemy": "Swain",
+   "role": "adc",
+   "winrate": 47.75,
+   "games": 601
+  },
+  {
+   "enemy": "Xerath",
+   "role": "adc",
+   "winrate": 48.6,
+   "games": 286
+  },
+  {
+   "enemy": "Karthus",
+   "role": "adc",
+   "winrate": 48.87,
+   "games": 399
+  },
+  {
+   "enemy": "Brand",
+   "role": "adc",
+   "winrate": 49.06,
+   "games": 267
+  },
+  {
+   "enemy": "Ziggs",
+   "role": "adc",
+   "winrate": 49.77,
+   "games": 1077
+  },
+  {
+   "enemy": "KogMaw",
+   "role": "adc",
+   "winrate": 50.08,
+   "games": 1775
+  },
+  {
+   "enemy": "Veigar",
+   "role": "adc",
+   "winrate": 50.17,
+   "games": 576
+  },
+  {
+   "enemy": "Cassiopeia",
+   "role": "adc",
+   "winrate": 50.78,
+   "games": 128
+  },
+  {
+   "enemy": "Akshan",
+   "role": "adc",
+   "winrate": 50.89,
+   "games": 112
+  },
+  {
+   "enemy": "Zeri",
+   "role": "adc",
+   "winrate": 51.18,
+   "games": 3642
+  },
+  {
+   "enemy": "Mel",
+   "role": "adc",
+   "winrate": 51.38,
+   "games": 654
+  },
+  {
+   "enemy": "Katarina",
+   "role": "adc",
+   "winrate": 51.49,
+   "games": 538
+  },
+  {
+   "enemy": "Jhin",
+   "role": "adc",
+   "winrate": 51.9,
+   "games": 12118
+  },
+  {
+   "enemy": "Varus",
+   "role": "adc",
+   "winrate": 51.97,
+   "games": 2076
+  },
+  {
+   "enemy": "Velkoz",
+   "role": "adc",
+   "winrate": 52.16,
+   "games": 533
+  },
+  {
+   "enemy": "Tristana",
+   "role": "adc",
+   "winrate": 52.17,
+   "games": 3510
+  },
+  {
+   "enemy": "Aphelios",
+   "role": "adc",
+   "winrate": 52.22,
+   "games": 4784
+  },
+  {
+   "enemy": "Corki",
+   "role": "adc",
+   "winrate": 52.23,
+   "games": 3996
+  },
+  {
+   "enemy": "Kennen",
+   "role": "adc",
+   "winrate": 52.49,
+   "games": 381
+  },
+  {
+   "enemy": "Xayah",
+   "role": "adc",
+   "winrate": 52.55,
+   "games": 4474
+  },
+  {
+   "enemy": "Draven",
+   "role": "adc",
+   "winrate": 52.6,
+   "games": 2500
+  },
+  {
+   "enemy": "Yunara",
+   "role": "adc",
+   "winrate": 52.7,
+   "games": 7694
+  },
+  {
+   "enemy": "Senna",
+   "role": "adc",
+   "winrate": 52.94,
+   "games": 221
+  },
+  {
+   "enemy": "Lucian",
+   "role": "adc",
+   "winrate": 52.97,
+   "games": 5135
+  },
+  {
+   "enemy": "Ashe",
+   "role": "adc",
+   "winrate": 53,
+   "games": 3683
+  },
+  {
+   "enemy": "Sivir",
+   "role": "adc",
+   "winrate": 53.03,
+   "games": 2851
+  },
+  {
+   "enemy": "Vayne",
+   "role": "adc",
+   "winrate": 53.03,
+   "games": 3649
+  },
+  {
+   "enemy": "MissFortune",
+   "role": "adc",
+   "winrate": 53.04,
+   "games": 4642
+  },
+  {
+   "enemy": "Smolder",
+   "role": "adc",
+   "winrate": 53.17,
+   "games": 5148
+  },
+  {
+   "enemy": "Malzahar",
+   "role": "adc",
+   "winrate": 53.33,
+   "games": 105
+  },
+  {
+   "enemy": "Syndra",
+   "role": "adc",
+   "winrate": 53.67,
+   "games": 341
+  },
+  {
+   "enemy": "Nilah",
+   "role": "adc",
+   "winrate": 54.07,
+   "games": 688
+  },
+  {
+   "enemy": "Kalista",
+   "role": "adc",
+   "winrate": 54.17,
+   "games": 2062
+  },
+  {
+   "enemy": "Samira",
+   "role": "adc",
+   "winrate": 54.19,
+   "games": 2194
+  },
+  {
+   "enemy": "Caitlyn",
+   "role": "adc",
+   "winrate": 54.46,
+   "games": 8887
+  },
+  {
+   "enemy": "Kaisa",
+   "role": "adc",
+   "winrate": 54.51,
+   "games": 11386
+  },
+  {
+   "enemy": "Ezreal",
+   "role": "adc",
+   "winrate": 54.52,
+   "games": 8992
+  },
+  {
+   "enemy": "Fiddlesticks",
+   "role": "support",
+   "winrate": 44.44,
+   "games": 252
+  },
+  {
+   "enemy": "Nidalee",
+   "role": "support",
+   "winrate": 47.18,
+   "games": 142
+  },
+  {
+   "enemy": "Velkoz",
+   "role": "support",
+   "winrate": 48.63,
+   "games": 2124
+  },
+  {
+   "enemy": "Anivia",
+   "role": "support",
+   "winrate": 48.73,
+   "games": 353
+  },
+  {
+   "enemy": "Zoe",
+   "role": "support",
+   "winrate": 49.42,
+   "games": 516
+  },
+  {
+   "enemy": "Zilean",
+   "role": "support",
+   "winrate": 49.92,
+   "games": 1955
+  },
+  {
+   "enemy": "Taliyah",
+   "role": "support",
+   "winrate": 50,
+   "games": 128
+  },
+  {
+   "enemy": "Rell",
+   "role": "support",
+   "winrate": 50.09,
+   "games": 2328
+  },
+  {
+   "enemy": "Nami",
+   "role": "support",
+   "winrate": 50.29,
+   "games": 8001
+  },
+  {
+   "enemy": "Renata",
+   "role": "support",
+   "winrate": 50.55,
+   "games": 1175
+  },
+  {
+   "enemy": "Janna",
+   "role": "support",
+   "winrate": 50.78,
+   "games": 2755
+  },
+  {
+   "enemy": "Seraphine",
+   "role": "support",
+   "winrate": 50.85,
+   "games": 4049
+  },
+  {
+   "enemy": "Hwei",
+   "role": "support",
+   "winrate": 50.85,
+   "games": 411
+  },
+  {
+   "enemy": "Senna",
+   "role": "support",
+   "winrate": 50.95,
+   "games": 3833
+  },
+  {
+   "enemy": "Alistar",
+   "role": "support",
+   "winrate": 51.08,
+   "games": 3696
+  },
+  {
+   "enemy": "Blitzcrank",
+   "role": "support",
+   "winrate": 51.17,
+   "games": 4966
+  },
+  {
+   "enemy": "Bard",
+   "role": "support",
+   "winrate": 51.64,
+   "games": 2556
+  },
+  {
+   "enemy": "Sona",
+   "role": "support",
+   "winrate": 51.81,
+   "games": 2264
+  },
+  {
+   "enemy": "Soraka",
+   "role": "support",
+   "winrate": 51.95,
+   "games": 3070
+  },
+  {
+   "enemy": "Thresh",
+   "role": "support",
+   "winrate": 52.09,
+   "games": 8283
+  },
+  {
+   "enemy": "Lulu",
+   "role": "support",
+   "winrate": 52.21,
+   "games": 7612
+  },
+  {
+   "enemy": "Shen",
+   "role": "support",
+   "winrate": 52.27,
+   "games": 352
+  },
+  {
+   "enemy": "Braum",
+   "role": "support",
+   "winrate": 52.33,
+   "games": 2945
+  },
+  {
+   "enemy": "Pyke",
+   "role": "support",
+   "winrate": 52.39,
+   "games": 3016
+  },
+  {
+   "enemy": "Xerath",
+   "role": "support",
+   "winrate": 52.4,
+   "games": 1523
+  },
+  {
+   "enemy": "Milio",
+   "role": "support",
+   "winrate": 52.49,
+   "games": 3959
+  },
+  {
+   "enemy": "Yuumi",
+   "role": "support",
+   "winrate": 52.67,
+   "games": 3786
+  },
+  {
+   "enemy": "Poppy",
+   "role": "support",
+   "winrate": 52.67,
+   "games": 900
+  },
+  {
+   "enemy": "Neeko",
+   "role": "support",
+   "winrate": 52.76,
+   "games": 1234
+  },
+  {
+   "enemy": "Leona",
+   "role": "support",
+   "winrate": 52.8,
+   "games": 4508
+  },
+  {
+   "enemy": "Karma",
+   "role": "support",
+   "winrate": 52.88,
+   "games": 4626
+  },
+  {
+   "enemy": "TwistedFate",
+   "role": "support",
+   "winrate": 52.91,
+   "games": 206
+  },
+  {
+   "enemy": "Brand",
+   "role": "support",
+   "winrate": 52.95,
+   "games": 1460
+  },
+  {
+   "enemy": "Sion",
+   "role": "support",
+   "winrate": 53.02,
+   "games": 149
+  },
+  {
+   "enemy": "Zyra",
+   "role": "support",
+   "winrate": 53.1,
+   "games": 1742
+  },
+  {
+   "enemy": "Lux",
+   "role": "support",
+   "winrate": 53.17,
+   "games": 3835
+  },
+  {
+   "enemy": "Rakan",
+   "role": "support",
+   "winrate": 53.31,
+   "games": 2386
+  },
+  {
+   "enemy": "TahmKench",
+   "role": "support",
+   "winrate": 53.55,
+   "games": 1266
+  },
+  {
+   "enemy": "Maokai",
+   "role": "support",
+   "winrate": 53.61,
+   "games": 1026
+  },
+  {
+   "enemy": "Morgana",
+   "role": "support",
+   "winrate": 53.88,
+   "games": 2695
+  },
+  {
+   "enemy": "Swain",
+   "role": "support",
+   "winrate": 54.02,
+   "games": 1927
+  },
+  {
+   "enemy": "Taric",
+   "role": "support",
+   "winrate": 54.13,
+   "games": 787
+  },
+  {
+   "enemy": "Annie",
+   "role": "support",
+   "winrate": 54.22,
+   "games": 225
+  },
+  {
+   "enemy": "Syndra",
+   "role": "support",
+   "winrate": 54.39,
+   "games": 114
+  },
+  {
+   "enemy": "Lissandra",
+   "role": "support",
+   "winrate": 54.46,
+   "games": 101
+  },
+  {
+   "enemy": "Sylas",
+   "role": "support",
+   "winrate": 54.48,
+   "games": 714
+  },
+  {
+   "enemy": "Teemo",
+   "role": "support",
+   "winrate": 54.49,
+   "games": 334
+  },
+  {
+   "enemy": "Galio",
+   "role": "support",
+   "winrate": 54.54,
+   "games": 893
+  },
+  {
+   "enemy": "Nautilus",
+   "role": "support",
+   "winrate": 54.64,
+   "games": 6050
+  },
+  {
+   "enemy": "Skarner",
+   "role": "support",
+   "winrate": 54.87,
+   "games": 113
+  },
+  {
+   "enemy": "Elise",
+   "role": "support",
+   "winrate": 55.08,
+   "games": 423
+  },
+  {
+   "enemy": "Veigar",
+   "role": "support",
+   "winrate": 55.11,
+   "games": 225
+  },
+  {
+   "enemy": "Amumu",
+   "role": "support",
+   "winrate": 55.61,
+   "games": 374
+  },
+  {
+   "enemy": "Twitch",
+   "role": "support",
+   "winrate": 55.67,
+   "games": 194
+  },
+  {
+   "enemy": "Shaco",
+   "role": "support",
+   "winrate": 55.81,
+   "games": 654
+  },
+  {
+   "enemy": "Zac",
+   "role": "support",
+   "winrate": 56.08,
+   "games": 148
+  },
+  {
+   "enemy": "Pantheon",
+   "role": "support",
+   "winrate": 56.45,
+   "games": 1945
+  },
+  {
+   "enemy": "Leblanc",
+   "role": "support",
+   "winrate": 56.66,
+   "games": 413
+  },
+  {
+   "enemy": "Camille",
+   "role": "support",
+   "winrate": 56.79,
+   "games": 648
+  },
+  {
+   "enemy": "Malphite",
+   "role": "support",
+   "winrate": 57.92,
+   "games": 183
+  },
+  {
+   "enemy": "Mel",
+   "role": "support",
+   "winrate": 57.92,
+   "games": 240
+  },
+  {
+   "enemy": "Chogath",
+   "role": "support",
+   "winrate": 58.26,
+   "games": 115
+  },
+  {
+   "enemy": "JarvanIV",
+   "role": "support",
+   "winrate": 58.29,
+   "games": 199
+  },
+  {
+   "enemy": "MissFortune",
+   "role": "support",
+   "winrate": 58.45,
+   "games": 142
+  },
+  {
+   "enemy": "Ivern",
+   "role": "support",
+   "winrate": 58.46,
+   "games": 130
+  },
+  {
+   "enemy": "Gragas",
+   "role": "support",
+   "winrate": 60,
+   "games": 125
+  },
+  {
+   "enemy": "Sett",
+   "role": "support",
+   "winrate": 61.17,
+   "games": 103
+  },
+  {
+   "enemy": "LeeSin",
+   "role": "support",
+   "winrate": 61.4,
+   "games": 171
+  },
+  {
+   "enemy": "Ashe",
+   "role": "support",
+   "winrate": 61.93,
+   "games": 528
+  },
+  {
+   "enemy": "Ezreal",
+   "role": "support",
+   "winrate": 62.5,
+   "games": 288
+  }
+ ]
+}

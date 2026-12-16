@@ -1,0 +1,59 @@
+{
+  "version": "16.24.1",
+  "summoners": [
+    {
+      "key": "flash",
+      "id": "SummonerFlash",
+      "name": "Saut éclair",
+      "cooldown": 300
+    },
+    {
+      "key": "ignite",
+      "id": "SummonerDot",
+      "name": "Embrasement",
+      "cooldown": 180
+    },
+    {
+      "key": "teleport",
+      "id": "SummonerTeleport",
+      "name": "Téléportation",
+      "cooldown": 300
+    },
+    {
+      "key": "barrier",
+      "id": "SummonerBarrier",
+      "name": "Barrière",
+      "cooldown": 180
+    },
+    {
+      "key": "exhaust",
+      "id": "SummonerExhaust",
+      "name": "Fatigue",
+      "cooldown": 240
+    },
+    {
+      "key": "cleanse",
+      "id": "SummonerBoost",
+      "name": "Purge",
+      "cooldown": 240
+    },
+    {
+      "key": "heal",
+      "id": "SummonerHeal",
+      "name": "Soins",
+      "cooldown": 240
+    },
+    {
+      "key": "ghost",
+      "id": "SummonerHaste",
+      "name": "Fantôme",
+      "cooldown": 240
+    },
+    {
+      "key": "smite",
+      "id": "SummonerSmite",
+      "name": "Châtiment",
+      "cooldown": 15
+    }
+  ]
+}

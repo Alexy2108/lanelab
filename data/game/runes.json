@@ -1,0 +1,407 @@
+{
+  "version": "16.24.1",
+  "trees": [
+    {
+      "id": 8100,
+      "key": "Domination",
+      "name": "Domination",
+      "slots": [
+        [
+          {
+            "id": 8112,
+            "key": "Electrocute",
+            "name": "Électrocution"
+          },
+          {
+            "id": 8128,
+            "key": "DarkHarvest",
+            "name": "Moisson noire"
+          },
+          {
+            "id": 9923,
+            "key": "HailOfBlades",
+            "name": "Déluge de lames"
+          }
+        ],
+        [
+          {
+            "id": 8126,
+            "key": "CheapShot",
+            "name": "Coup bas"
+          },
+          {
+            "id": 8139,
+            "key": "TasteOfBlood",
+            "name": "Goût du sang"
+          },
+          {
+            "id": 8143,
+            "key": "SuddenImpact",
+            "name": "Ruée offensive"
+          }
+        ],
+        [
+          {
+            "id": 8137,
+            "key": "SixthSense",
+            "name": "Sixième sens"
+          },
+          {
+            "id": 8140,
+            "key": "GrislyMementos",
+            "name": "Souvenirs épouvantables"
+          },
+          {
+            "id": 8141,
+            "key": "DeepWard",
+            "name": "Balise de profondeur"
+          }
+        ],
+        [
+          {
+            "id": 8135,
+            "key": "TreasureHunter",
+            "name": "Chasseur de trésors"
+          },
+          {
+            "id": 8105,
+            "key": "RelentlessHunter",
+            "name": "Chasseur acharné"
+          },
+          {
+            "id": 8106,
+            "key": "UltimateHunter",
+            "name": "Chasseur ultime"
+          }
+        ]
+      ]
+    },
+    {
+      "id": 8300,
+      "key": "Inspiration",
+      "name": "Inspiration",
+      "slots": [
+        [
+          {
+            "id": 8351,
+            "key": "GlacialAugment",
+            "name": "Optimisation glaciale"
+          },
+          {
+            "id": 8360,
+            "key": "UnsealedSpellbook",
+            "name": "Grimoire déchaîné"
+          },
+          {
+            "id": 8369,
+            "key": "FirstStrike",
+            "name": "Premier coup"
+          }
+        ],
+        [
+          {
+            "id": 8306,
+            "key": "HextechFlashtraption",
+            "name": "Canaliportation Hextech"
+          },
+          {
+            "id": 8304,
+            "key": "MagicalFootwear",
+            "name": "Chaussures magiques"
+          },
+          {
+            "id": 8321,
+            "key": "CashBack",
+            "name": "Remise immédiate"
+          }
+        ],
+        [
+          {
+            "id": 8313,
+            "key": "PerfectTiming",
+            "name": "Triple tonique"
+          },
+          {
+            "id": 8352,
+            "key": "TimeWarpTonic",
+            "name": "Philtre de chronodistorsion"
+          },
+          {
+            "id": 8345,
+            "key": "BiscuitDelivery",
+            "name": "Livraison de biscuits"
+          }
+        ],
+        [
+          {
+            "id": 8347,
+            "key": "CosmicInsight",
+            "name": "Savoir cosmique"
+          },
+          {
+            "id": 8410,
+            "key": "ApproachVelocity",
+            "name": "Vitesse d'approche"
+          },
+          {
+            "id": 8316,
+            "key": "JackOfAllTrades",
+            "name": "Polyvalence"
+          }
+        ]
+      ]
+    },
+    {
+      "id": 8000,
+      "key": "Precision",
+      "name": "Précision",
+      "slots": [
+        [
+          {
+            "id": 8005,
+            "key": "PressTheAttack",
+            "name": "Attaque soutenue"
+          },
+          {
+            "id": 8008,
+            "key": "LethalTempo",
+            "name": "Tempo mortel"
+          },
+          {
+            "id": 8021,
+            "key": "FleetFootwork",
+            "name": "Jeu de jambes"
+          },
+          {
+            "id": 8010,
+            "key": "Conqueror",
+            "name": "Conquérant"
+          }
+        ],
+        [
+          {
+            "id": 9101,
+            "key": "AbsorbLife",
+            "name": "Absorption vitale"
+          },
+          {
+            "id": 9111,
+            "key": "Triumph",
+            "name": "Triomphe"
+          },
+          {
+            "id": 8009,
+            "key": "PresenceOfMind",
+            "name": "Présence d'esprit"
+          }
+        ],
+        [
+          {
+            "id": 9104,
+            "key": "LegendAlacrity",
+            "name": "Légende : alacrité"
+          },
+          {
+            "id": 9105,
+            "key": "LegendHaste",
+            "name": "Légende : accélération"
+          },
+          {
+            "id": 9103,
+            "key": "LegendBloodline",
+            "name": "Légende : sangsue"
+          }
+        ],
+        [
+          {
+            "id": 8014,
+            "key": "CoupDeGrace",
+            "name": "Coup de grâce"
+          },
+          {
+            "id": 8017,
+            "key": "CutDown",
+            "name": "Abattage"
+          },
+          {
+            "id": 8299,
+            "key": "LastStand",
+            "name": "Baroud d'honneur"
+          }
+        ]
+      ]
+    },
+    {
+      "id": 8400,
+      "key": "Resolve",
+      "name": "Volonté",
+      "slots": [
+        [
+          {
+            "id": 8437,
+            "key": "GraspOfTheUndying",
+            "name": "Poigne de l'immortel"
+          },
+          {
+            "id": 8439,
+            "key": "Aftershock",
+            "name": "Après-coup"
+          },
+          {
+            "id": 8465,
+            "key": "Guardian",
+            "name": "Gardien"
+          }
+        ],
+        [
+          {
+            "id": 8446,
+            "key": "Demolish",
+            "name": "Démolition"
+          },
+          {
+            "id": 8463,
+            "key": "FontOfLife",
+            "name": "Fontaine de vie"
+          },
+          {
+            "id": 8401,
+            "key": "ShieldBash",
+            "name": "Coup de bouclier"
+          }
+        ],
+        [
+          {
+            "id": 8429,
+            "key": "Conditioning",
+            "name": "Conditionnement"
+          },
+          {
+            "id": 8444,
+            "key": "SecondWind",
+            "name": "Second souffle"
+          },
+          {
+            "id": 8473,
+            "key": "BonePlating",
+            "name": "Plaque d'os"
+          }
+        ],
+        [
+          {
+            "id": 8451,
+            "key": "Overgrowth",
+            "name": "Surcroissance"
+          },
+          {
+            "id": 8453,
+            "key": "Revitalize",
+            "name": "Revitalisation"
+          },
+          {
+            "id": 8242,
+            "key": "Unflinching",
+            "name": "Inébranlable"
+          }
+        ]
+      ]
+    },
+    {
+      "id": 8200,
+      "key": "Sorcery",
+      "name": "Sorcellerie",
+      "slots": [
+        [
+          {
+            "id": 8214,
+            "key": "SummonAery",
+            "name": "Invocation d'Aery"
+          },
+          {
+            "id": 8229,
+            "key": "ArcaneComet",
+            "name": "Comète arcanique"
+          },
+          {
+            "id": 8230,
+            "key": "PhaseRush",
+            "name": "Assaut du maraudeur"
+          },
+          {
+            "id": 8992,
+            "key": "DeathfireTouch",
+            "name": "Toucher de feu mortel"
+          }
+        ],
+        [
+          {
+            "id": 8224,
+            "key": "NullifyingOrb",
+            "name": "Arcaniste axiomatique"
+          },
+          {
+            "id": 8226,
+            "key": "ManaflowBand",
+            "name": "Ruban de mana"
+          },
+          {
+            "id": 8275,
+            "key": "NimbusCloak",
+            "name": "Manteau nuageux"
+          }
+        ],
+        [
+          {
+            "id": 8210,
+            "key": "Transcendence",
+            "name": "Transcendance"
+          },
+          {
+            "id": 8234,
+            "key": "Celerity",
+            "name": "Célérité"
+          },
+          {
+            "id": 8233,
+            "key": "AbsoluteFocus",
+            "name": "Concentration absolue"
+          }
+        ],
+        [
+          {
+            "id": 8237,
+            "key": "Scorch",
+            "name": "Brûlure"
+          },
+          {
+            "id": 8232,
+            "key": "Waterwalking",
+            "name": "Marche sur l'eau"
+          },
+          {
+            "id": 8236,
+            "key": "GatheringStorm",
+            "name": "Tempête menaçante"
+          }
+        ]
+      ]
+    }
+  ],
+  "shards": [
+    [
+      "Force adaptative",
+      "Vitesse d'attaque",
+      "Accélération de compétence"
+    ],
+    [
+      "Force adaptative",
+      "Vitesse de déplacement",
+      "PV progressifs"
+    ],
+    [
+      "PV",
+      "Ténacité et résistance aux ralentissements",
+      "PV progressifs"
+    ]
+  ]
+}
