@@ -46,9 +46,9 @@
       "when": "Page par défaut : le plus de burst en lane et en roam.",
       "primaryTree": "Domination",
       "keystone": "Électrocution",
-      "primary": ["Impact soudain", "Sixième sens", "Chasseur de trésors"],
+      "primary": ["Ruée offensive", "Sixième sens", "Chasseur de trésors"],
       "secondaryTree": "Précision",
-      "secondary": ["Triomphe", "Légende : hâte"],
+      "secondary": ["Triomphe", "Légende : accélération"],
       "shards": ["Force adaptative", "Force adaptative", "PV progressifs"]
     },
     {
@@ -59,7 +59,7 @@
       "keystone": "Conquérant",
       "primary": ["Triomphe", "Légende : alacrité", "Baroud d'honneur"],
       "secondaryTree": "Domination",
-      "secondary": ["Impact soudain", "Chasseur de trésors"],
+      "secondary": ["Ruée offensive", "Chasseur de trésors"],
       "shards": ["Force adaptative", "Force adaptative", "PV progressifs"]
     }
   ],

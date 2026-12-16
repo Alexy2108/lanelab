@@ -143,6 +143,33 @@ const checkSources = (file: string, ids: string[]) => {
   for (const id of ids) if (!sourceIds.has(id)) err(file, 'sources', `source inconnue : "${id}" (à déclarer dans data/sources.json)`)
 }
 
+/**
+ * Vérifie les mentions de sorts du type « Charme (E) » : le nom qui précède la touche doit être
+ * le nom officiel du sort de l'un des champions concernés. Simple avertissement : la prose peut
+ * aussi dire « son ultime (R) ».
+ */
+function checkSpellMentions(file: string, value: unknown, kitIds: string[]) {
+  const available = kitIds.map((id) => kits.get(id)).filter((k) => k !== undefined)
+  if (available.length !== kitIds.length) return // kit manquant : on ne peut pas trancher
+  const nameFor = (kit: (typeof available)[number], key: string) =>
+    key === 'P' ? kit.passive.name : kit.spells.find((sp) => sp.key === key)?.name
+  const generic = /(ultime|ulti|passif|sort|dash|contr[oô]le|bouclier|grappin|pi[eè]ge)$/i
+  const walk = (v: unknown, where: string) => {
+    if (typeof v === 'string') {
+      for (const m of v.matchAll(/([^.;:!?()«»"]{2,60}?)\s\(([PQWER])\)/g)) {
+        const before = norm(m[1])
+        const key = m[2]
+        const expected = available.map((k) => nameFor(k, key)).filter((n): n is string => !!n)
+        if (expected.some((n) => before.endsWith(norm(n)))) continue
+        if (generic.test(before)) continue
+        warn(file, where, `mention « …${m[1].trim().slice(-28)} (${key}) » : nom officiel attendu pour ${key} : ${expected.map((n) => `« ${n} »`).join(' ou ')}`)
+      }
+    } else if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${where}.${i}`))
+    else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) walk(x, where ? `${where}.${k}` : k)
+  }
+  walk(value, '')
+}
+
 // ───────────────────────────── guides ──────────────────────────────────────
 
 type GuideT = ReturnType<typeof Guide.parse>
@@ -205,6 +232,7 @@ for (const file of listJson(join(DATA, 'guides'))) {
   })
   g.draft_advice.bans.forEach((b, i) => checkChampion(file, `draft_advice.bans.${i}.champion`, b.champion))
   checkSources(file, g.sources)
+  checkSpellMentions(file, g, [g.id])
 }
 
 // ───────────────────────────── matchups ────────────────────────────────────
@@ -250,6 +278,7 @@ for (const me of listDirs(join(DATA, 'matchups'))) {
     if (/\b(TODO|TBD|XXX|lorem)\b/i.test(allText)) err(file, '', 'texte provisoire détecté (TODO / TBD / lorem)')
     if (/—/.test(allText)) warn(file, '', 'tiret cadratin détecté : préfère une virgule, deux-points ou une phrase courte')
     checkSources(file, m.sources)
+    checkSpellMentions(file, m, [m.me, m.enemy])
 
     const key = `${me}/${m.role}`
     if (!coverage.has(key)) coverage.set(key, new Set())

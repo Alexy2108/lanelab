@@ -41,10 +41,10 @@
   "runePages": [
     {
       "id": "lethal-tempo",
-      "name": "Tempo létal",
+      "name": "Tempo mortel",
       "when": "Page par défaut.",
       "primaryTree": "Précision",
-      "keystone": "Tempo létal",
+      "keystone": "Tempo mortel",
       "primary": ["Triomphe", "Légende : alacrité", "Coup de grâce"],
       "secondaryTree": "Domination",
       "secondary": ["Goût du sang", "Chasseur de trésors"],

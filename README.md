@@ -108,12 +108,17 @@ hâte (Bottes de lucidité, rune Savoir cosmique) sont des constantes nommées d
 
 ## Déploiement
 
-`.github/workflows/deploy.yml` publie sur GitHub Pages à chaque push sur `main`, à la demande, et chaque
-semaine : installation, `npm run sync` (ne bloque jamais), `npm run validate`, `npm test`, `npm run build`.
-Dans les réglages du dépôt, la source de Pages doit être « GitHub Actions ».
+Le site est publié sur GitHub Pages depuis la branche `gh-pages` (réglages du dépôt : Pages, source
+« Deploy from a branch », branche `gh-pages`, dossier racine) :
 
-Les icônes Data Dragon (`public/img/`) ne sont pas dans le dépôt : la synchro les télécharge pendant le
-déploiement. Sans elles, l'app affiche des initiales à la place des portraits.
+```bash
+npm run build && bash scripts/publish-pages.sh
+```
+
+Les données et icônes officielles de Riot (`data/game/`, `public/img/`) sont dans le dépôt. Pour les
+mettre à jour après un patch : `npm run sync` en local, ou le workflow manuel « Synchroniser les données
+Riot » (onglet Actions), qui enregistre le résultat sur `main`. Sans icônes, l'app affiche des initiales
+à la place des portraits.
 
 ## Mentions
 

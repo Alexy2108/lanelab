@@ -1,0 +1,50 @@
+# Récupère les données officielles de Riot (Data Dragon) : sorts, objets, runes, sorts
+# d'invocateur et icônes, puis les enregistre dans le dépôt (data/game et public/img).
+#
+# Déclenchement manuel uniquement : onglet Actions > « Synchroniser les données Riot » > Run workflow.
+# Le site, lui, est publié depuis la branche gh-pages (voir scripts/publish-pages.sh).
+name: Synchroniser les données Riot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Synchroniser Data Dragon
+        run: npm run sync -- --strict
+
+      # Informatif : signale les fiches dont un nom de sort ou d'objet ne correspond plus au patch.
+      - name: Valider le contenu
+        run: npm run validate
+        continue-on-error: true
+
+      - name: Enregistrer les changements
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/game public/img
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+          else
+            git commit -m "Données et icônes Riot à jour (Data Dragon)"
+            git push
+          fi
