@@ -1,0 +1,168 @@
+/*
+ * Jetons de design et thèmes.
+ * Un thème ne définit que des couleurs : une seule couleur d'accent, des surfaces plates,
+ * des séparateurs fins. L'échelle de difficulté (--d1 à --d5) garde les mêmes teintes
+ * dans tous les thèmes ; seules les valeurs s'adaptent au fond pour rester lisibles (AA).
+ * `scripts/theme-contrast.test.ts` vérifie les contrastes.
+ */
+
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --font: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  --r-xs: 6px;
+  --r-s: 10px;
+  --r-m: 14px;
+  --r-l: 20px;
+  --r-full: 999px;
+
+  --tap: 2.75rem; /* 44 px */
+  --topbar-h: 3.5rem;
+  --tabbar-h: 3.75rem;
+  --sidebar-w: 15rem;
+  --column: 46rem;
+
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-l: env(safe-area-inset-left, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --fast: 120ms;
+  --slow: 220ms;
+}
+
+/* ── Sombre minimal (par défaut) : presque noir, un accent pervenche ── */
+:root,
+[data-theme='sombre'] {
+  color-scheme: dark;
+  --bg: #0b0c0f;
+  --surface: #14161b;
+  --surface-2: #1c1f26;
+  --line: #252932;
+  --line-2: #3a404d;
+  --text: #f2f3f5;
+  --text-2: #b9bdc7;
+  --text-3: #9196a3;
+  --accent: #93a5ff;
+  --on-accent: #0b0c0f;
+  --accent-soft: rgb(147 165 255 / 0.13);
+  --danger: #ff8078;
+  --danger-soft: rgb(255 128 120 / 0.1);
+  --go: #4fd6a2;
+  --go-soft: rgb(79 214 162 / 0.1);
+  --d1: #4fd6a2;
+  --d2: #a8d957;
+  --d3: #f0c94f;
+  --d4: #f79a52;
+  --d5: #ff7470;
+  --avatar-s: 32%;
+  --avatar-l: 24%;
+  --avatar-ink-l: 84%;
+  --shadow: 0 12px 40px rgb(0 0 0 / 0.5);
+  --scrim: rgb(0 0 0 / 0.6);
+}
+
+/* ── Hextech : bleu nuit profond et or ── */
+[data-theme='hextech'] {
+  color-scheme: dark;
+  --bg: #06101a;
+  --surface: #0b1a28;
+  --surface-2: #112538;
+  --line: #1a3046;
+  --line-2: #2d4a66;
+  --text: #f0e6d2;
+  --text-2: #c5bba3;
+  --text-3: #9d9887;
+  --accent: #c8aa6e;
+  --on-accent: #071019;
+  --accent-soft: rgb(200 170 110 / 0.14);
+  --danger: #ff8573;
+  --danger-soft: rgb(255 133 115 / 0.1);
+  --go: #4ad6c0;
+  --go-soft: rgb(74 214 192 / 0.1);
+  --d1: #4ad6c0;
+  --d2: #a8d957;
+  --d3: #f0c94f;
+  --d4: #f79a52;
+  --d5: #ff7470;
+  --avatar-s: 34%;
+  --avatar-l: 24%;
+  --avatar-ink-l: 84%;
+  --shadow: 0 12px 40px rgb(0 0 0 / 0.55);
+  --scrim: rgb(2 8 14 / 0.7);
+}
+
+/* ── Clair ── */
+[data-theme='clair'] {
+  color-scheme: light;
+  --bg: #f5f5f2;
+  --surface: #ffffff;
+  --surface-2: #ecece7;
+  --line: #e1e1da;
+  --line-2: #c4c4bb;
+  --text: #16181d;
+  --text-2: #474b55;
+  --text-3: #5f646f;
+  --accent: #3347c9;
+  --on-accent: #ffffff;
+  --accent-soft: rgb(51 71 201 / 0.09);
+  --danger: #b93327;
+  --danger-soft: rgb(185 51 39 / 0.07);
+  --go: #0d7350;
+  --go-soft: rgb(13 115 80 / 0.08);
+  --d1: #0d7350;
+  --d2: #4a730c;
+  --d3: #8a5c00;
+  --d4: #b24608;
+  --d5: #b93327;
+  --avatar-s: 42%;
+  --avatar-l: 88%;
+  --avatar-ink-l: 28%;
+  --shadow: 0 12px 40px rgb(20 22 30 / 0.16);
+  --scrim: rgb(20 22 30 / 0.4);
+}
+
+/* ── Aurore : nuit prune et rose ── */
+[data-theme='aurore'] {
+  color-scheme: dark;
+  --bg: #120e1b;
+  --surface: #1b1528;
+  --surface-2: #251d36;
+  --line: #2f2643;
+  --line-2: #483b63;
+  --text: #f5effc;
+  --text-2: #c6bbd9;
+  --text-3: #a094b6;
+  --accent: #ff93bb;
+  --on-accent: #1c0f18;
+  --accent-soft: rgb(255 147 187 / 0.13);
+  --danger: #ff8a7a;
+  --danger-soft: rgb(255 138 122 / 0.1);
+  --go: #62e0b3;
+  --go-soft: rgb(98 224 179 / 0.1);
+  --d1: #62e0b3;
+  --d2: #b2de62;
+  --d3: #f2cd58;
+  --d4: #f9a15c;
+  --d5: #ff7d78;
+  --avatar-s: 34%;
+  --avatar-l: 26%;
+  --avatar-ink-l: 86%;
+  --shadow: 0 12px 40px rgb(0 0 0 / 0.5);
+  --scrim: rgb(8 5 14 / 0.65);
+}
+
+/* Taille du texte : tout est en rem, donc une seule règle suffit. */
+:root[data-text='large'] {
+  font-size: 112.5%;
+}

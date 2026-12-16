@@ -1,0 +1,298 @@
+/* Structure de l'app : barre du haut, navigation, colonne de contenu. */
+
+.app {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.625rem 0.875rem;
+  border-radius: var(--r-s);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: calc(var(--safe-t) + 0.5rem);
+}
+
+/* ── Barre du haut ── */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: calc(var(--topbar-h) + var(--safe-t));
+  padding: var(--safe-t) calc(0.5rem + var(--safe-r)) 0 calc(0.5rem + var(--safe-l));
+  background: color-mix(in srgb, var(--bg) 86%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px);
+  backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar__title {
+  flex: 1;
+  min-width: 0;
+  padding: 0 0.5rem;
+  font-size: 1.0625rem;
+  font-weight: 650;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.topbar__title:first-child {
+  padding-left: 0.625rem;
+}
+.topbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.wordmark svg {
+  width: 1.625rem;
+  height: 1.625rem;
+}
+
+/* ── Contenu ── */
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--column);
+  margin: 0 auto;
+  padding: 1rem calc(1rem + var(--safe-r)) calc(var(--tabbar-h) + var(--safe-b) + 2rem) calc(1rem + var(--safe-l));
+  animation: page-in var(--slow) var(--ease);
+}
+.main--wide {
+  max-width: 68rem;
+}
+.main--bare {
+  padding-bottom: calc(var(--safe-b) + 2rem);
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+/* ── Barre d'onglets (mobile) ── */
+.nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  display: flex;
+  padding: 0 var(--safe-r) var(--safe-b) var(--safe-l);
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px);
+  backdrop-filter: saturate(1.4) blur(14px);
+  border-top: 1px solid var(--line);
+}
+.nav__brand,
+.nav__spacer {
+  display: none;
+}
+.nav__list {
+  display: flex;
+  flex: 1;
+}
+.nav__list li {
+  flex: 1;
+  min-width: 0;
+}
+.nav__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1875rem;
+  height: var(--tabbar-h);
+  font-size: min(0.6875rem, 3.3vw);
+  font-weight: 550;
+  color: var(--text-3);
+  transition: color var(--fast);
+}
+.nav__item svg {
+  width: 1.375rem;
+  height: 1.375rem;
+}
+.nav__item[aria-current='page'] {
+  color: var(--accent);
+}
+.nav__item span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Sur mobile, les réglages sont dans la barre du haut : cinq onglets seulement. */
+.nav__item.nav__item--settings {
+  display: none;
+}
+
+/* ── Bandeau de mise à jour et messages ── */
+.toasts {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--tabbar-h) + var(--safe-b) + 0.75rem);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 1rem;
+  pointer-events: none;
+}
+.app--bare .toasts {
+  bottom: calc(var(--safe-b) + 1rem);
+}
+.toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: min(30rem, 100%);
+  min-height: var(--tap);
+  padding: 0.375rem 0.5rem 0.375rem 1rem;
+  border-radius: var(--r-m);
+  background: var(--text);
+  color: var(--bg);
+  font-size: 0.875rem;
+  font-weight: 550;
+  box-shadow: var(--shadow);
+  animation: toast-in var(--slow) var(--ease);
+}
+.toast__action {
+  min-height: 2.25rem;
+  padding: 0 0.75rem;
+  border-radius: var(--r-s);
+  color: inherit;
+  font-weight: 700;
+  background: color-mix(in srgb, var(--bg) 14%, transparent);
+}
+.toast--plain {
+  padding-right: 1rem;
+}
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* ── À partir de 900 px : navigation latérale ── */
+@media (min-width: 900px) {
+  .app {
+    padding-left: var(--sidebar-w);
+  }
+  .nav {
+    top: 0;
+    right: auto;
+    width: var(--sidebar-w);
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1.25rem 0.75rem 1rem;
+    border-top: 0;
+    border-right: 1px solid var(--line);
+    background: var(--bg);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .nav__brand {
+    display: flex;
+    padding: 0.25rem 0.75rem 1.25rem;
+  }
+  .nav__list {
+    flex: none;
+    flex-direction: column;
+    gap: 0.125rem;
+  }
+  .nav__spacer {
+    display: block;
+    flex: 1;
+  }
+  .nav__item,
+  .nav__item.nav__item--settings {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 0.75rem;
+    height: var(--tap);
+    padding: 0 0.75rem;
+    border-radius: var(--r-s);
+    font-size: 0.9375rem;
+    color: var(--text-2);
+  }
+  .nav__item:hover {
+    background: var(--surface);
+    color: var(--text);
+  }
+  .nav__item[aria-current='page'] {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .nav__item svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .topbar {
+    position: static;
+    min-height: 0;
+    max-width: var(--column);
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 0.25rem;
+    border: 0;
+    background: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .topbar--wide {
+    max-width: 68rem;
+  }
+  .topbar__title {
+    font-size: 1.625rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    padding-left: 0;
+  }
+  .topbar__title:first-child {
+    padding-left: 0;
+  }
+  .topbar .only-mobile {
+    display: none;
+  }
+  .main {
+    padding: 1rem 1.5rem 4rem;
+  }
+  .toasts {
+    left: var(--sidebar-w);
+    bottom: 1.5rem;
+  }
+
+  /* Le mode en game n'a aucune navigation. */
+  .app--bare {
+    padding-left: 0;
+  }
+  .app--bare .toasts {
+    left: 0;
+  }
+}
