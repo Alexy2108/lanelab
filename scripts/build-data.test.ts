@@ -178,4 +178,13 @@ describe('readContent et run', () => {
     expect(prod.output.index.sheets).toEqual([])
     expect(prod.written).toBeGreaterThan(0)
   })
+
+  it('peut lire le contenu dans un autre dossier que <root>/data', () => {
+    const root = tmp()
+    const elsewhere = join(tmp(), 'contenu')
+    write(join(root, 'data', 'matchups', 'Katarina', 'Ahri.json'), makeMatchup())
+    write(join(elsewhere, 'matchups', 'Katarina', 'Yasuo.json'), makeMatchup({ enemy: 'Yasuo' }))
+    const { output } = run({ root, prod: false, quiet: true, dataDir: elsewhere })
+    expect(output.index.sheets.map((s) => s.enemy)).toEqual(['Yasuo'])
+  })
 })

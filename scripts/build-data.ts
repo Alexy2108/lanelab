@@ -348,6 +348,8 @@ function prune(dir: string, keep: Set<string>): void {
 export interface RunOptions {
   root: string
   prod: boolean
+  /** Dossier de contenu, par défaut `<root>/data` (ou la variable LANELAB_DATA, pour tester avec un autre contenu). */
+  dataDir?: string
   drafts?: boolean
   strict?: boolean
   quiet?: boolean
@@ -357,7 +359,8 @@ export interface RunOptions {
 export function run(options: RunOptions): { output: BuildOutput; skipped: ReadResult['skipped']; written: number } {
   const { root } = options
   const drafts = options.drafts ?? (!options.prod || process.env.LANELAB_DRAFTS === '1')
-  const { content, skipped } = readContent(join(root, 'data'))
+  const dataDir = options.dataDir ?? (process.env.LANELAB_DATA ? resolve(process.env.LANELAB_DATA) : join(root, 'data'))
+  const { content, skipped } = readContent(dataDir)
   const output = build(content, { drafts, images: scanImages(join(root, 'public', 'img')) })
 
   let written = 0

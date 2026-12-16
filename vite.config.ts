@@ -36,8 +36,9 @@ function lanelabData(): Plugin {
 }
 
 // GitHub Pages sert l'app sous /lanelab/. LANELAB_BASE permet un autre chemin.
-export default defineConfig(({ command }) => ({
-  base: process.env.LANELAB_BASE ?? (command === 'build' ? '/lanelab/' : '/'),
+export default defineConfig(({ command, isPreview }) => ({
+  // GitHub Pages sert le site sous /lanelab/ ; `vite preview` doit servir le build au même endroit.
+  base: process.env.LANELAB_BASE ?? (command === 'build' || isPreview ? '/lanelab/' : '/'),
   define: {
     __APP_VERSION__: JSON.stringify(pkg.version),
   },
@@ -68,6 +69,10 @@ export default defineConfig(({ command }) => ({
         globIgnores: ['data/**'],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         cleanupOutdatedCaches: true,
+        // Dès la première visite, la page passe sous le contrôle du service worker :
+        // tout ce qu'elle charge ensuite vient du cache, même si le réseau tombe.
+        // Une mise à jour attend toujours le clic sur « Recharger » (pas de skipWaiting).
+        clientsClaim: true,
       },
     }),
   ],
