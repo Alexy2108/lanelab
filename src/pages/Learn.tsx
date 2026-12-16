@@ -1,0 +1,191 @@
+/** Apprendre : fondamentaux, aide à la draft, checklist d'après-game. */
+import { useState } from 'react'
+import { INDEX, findSource, useLearn } from '../app/content.ts'
+import { Link } from '../components/Link.tsx'
+import { Icon } from '../components/Icon.tsx'
+import type { IconName } from '../components/Icon.tsx'
+import { Page } from '../components/Shell.tsx'
+import { Bullets, DraftBadge, EmptyState, LoadError, Loading, SectionTitle } from '../components/ui.tsx'
+import type { LessonRef } from '../data/app-types.ts'
+import type { Lesson, LessonBlock, QA } from '../data/schema.ts'
+import type { Route } from '../lib/routes.ts'
+import { NotFoundPage } from './NotFound.tsx'
+
+const CATEGORIES: { id: Lesson['category']; label: string }[] = [
+  { id: 'lane', label: 'Phase de lane' },
+  { id: 'combat', label: 'Combats' },
+  { id: 'macro', label: 'Macro' },
+  { id: 'mental', label: 'Mental' },
+]
+const FOR_ROLE: Record<Lesson['forRole'], string | null> = { all: null, mid: 'Mid', adc: 'ADC' }
+
+const TOOLS: { to: Route; icon: IconName; title: string; text: string }[] = [
+  { to: { name: 'draft' }, icon: 'draft', title: 'Aide à la draft', text: 'Quel champion prendre face aux picks adverses, et quoi bannir.' },
+  { to: { name: 'postgame' }, icon: 'flag', title: "Checklist d'après-game", text: 'Quelques questions pour comprendre une défaite et savoir quoi travailler.' },
+]
+
+export function LearnPage() {
+  return (
+    <Page title="Apprendre" home>
+      <SectionTitle>Outils</SectionTitle>
+      <div className="list">
+        {TOOLS.map((tool) => (
+          <Link key={tool.title} to={tool.to} className="list__row">
+            <span className="list__icon">
+              <Icon name={tool.icon} />
+            </span>
+            <span className="grow">
+              <span className="list__title">{tool.title}</span>
+              <br />
+              <span className="list__sub">{tool.text}</span>
+            </span>
+            <Icon name="chevronRight" size={1.125} />
+          </Link>
+        ))}
+      </div>
+
+      <SectionTitle aside={INDEX.lessons.length > 0 ? <small className="num">{INDEX.lessons.length}</small> : undefined}>Fondamentaux</SectionTitle>
+      {INDEX.lessons.length === 0 ? (
+        <EmptyState title="Bientôt" icon="learn">
+          Les leçons sur la gestion de vague, les trades, le tempo et le mental arrivent.
+        </EmptyState>
+      ) : (
+        CATEGORIES.map((category) => {
+          const lessons = INDEX.lessons.filter((l) => l.category === category.id)
+          if (lessons.length === 0) return null
+          return (
+            <section key={category.id} className="lessons" aria-label={category.label}>
+              <h3 className="lessons__cat">{category.label}</h3>
+              <div className="list">
+                {lessons.map((lesson) => (
+                  <LessonRow key={lesson.id} lesson={lesson} />
+                ))}
+              </div>
+            </section>
+          )
+        })
+      )}
+    </Page>
+  )
+}
+
+function LessonRow({ lesson }: { lesson: LessonRef }) {
+  return (
+    <Link to={{ name: 'lesson', id: lesson.id }} className="list__row">
+      <span className="grow">
+        <span className="list__title">
+          {lesson.title} {FOR_ROLE[lesson.forRole] && <span className="badge">{FOR_ROLE[lesson.forRole]}</span>} {lesson.draft && <DraftBadge />}
+        </span>
+        <br />
+        <span className="list__sub">{lesson.summary}</span>
+      </span>
+      <Icon name="chevronRight" size={1.125} />
+    </Link>
+  )
+}
+
+export function LessonPage({ id }: { id: string }) {
+  const { data: learn, error } = useLearn()
+  const ref = INDEX.lessons.find((l) => l.id === id)
+  if (!ref) return <NotFoundPage />
+  const lesson = learn?.lessons.find((l) => l.id === id)
+  return (
+    <Page title={ref.title} back={{ name: 'learn' }}>
+      {error ? (
+        <LoadError />
+      ) : !lesson ? (
+        <Loading />
+      ) : (
+        <article className="lesson">
+          <p className="lesson__meta">
+            {CATEGORIES.find((c) => c.id === lesson.category)?.label}
+            {FOR_ROLE[lesson.forRole] && ` · ${FOR_ROLE[lesson.forRole]}`}
+            <span className="num"> · Patch {lesson.patch}</span> {lesson.draft && <DraftBadge />}
+          </p>
+          <p className="lead">{lesson.summary}</p>
+          <div className="tldr">
+            <p className="tldr__label">À retenir</p>
+            <Bullets items={lesson.tldr} />
+          </div>
+          {lesson.sections.map((section, i) => (
+            <section key={i} className="lesson__section">
+              <h2>{section.title}</h2>
+              {section.body.map((block, k) => (
+                <Block key={k} block={block} />
+              ))}
+            </section>
+          ))}
+          {lesson.quiz.length > 0 && (
+            <section className="lesson__section">
+              <h2>Teste-toi</h2>
+              <ul className="qa">
+                {lesson.quiz.map((qa, i) => (
+                  <Question key={i} qa={qa} />
+                ))}
+              </ul>
+              <p>
+                <Link to={{ name: 'quizSession', deck: `lesson:${lesson.id}` }} className="text-link">
+                  Réviser cette leçon en quiz
+                </Link>
+              </p>
+            </section>
+          )}
+          {lesson.sources.length > 0 && (
+            <section className="lesson__section">
+              <h2>Sources</h2>
+              <ul className="sources">
+                {lesson.sources.map((sid) => {
+                  const source = findSource(sid)
+                  return (
+                    <li key={sid}>
+                      {source ? (
+                        <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-link">
+                          {source.title}
+                          <Icon name="external" size={0.875} />
+                        </a>
+                      ) : (
+                        <span className="muted">{sid}</span>
+                      )}
+                    </li>
+                  )
+                })}
+              </ul>
+            </section>
+          )}
+        </article>
+      )}
+    </Page>
+  )
+}
+
+function Block({ block }: { block: LessonBlock }) {
+  if ('p' in block) return <p className="prose">{block.p}</p>
+  if ('list' in block) return <Bullets items={block.list} />
+  if ('tip' in block)
+    return (
+      <div className="note note--tip">
+        <Icon name="check" size={1.125} />
+        <p>{block.tip}</p>
+      </div>
+    )
+  return (
+    <div className="note note--warn">
+      <Icon name="alert" size={1.125} />
+      <p>{block.warn}</p>
+    </div>
+  )
+}
+
+/** Question dont la réponse s'affiche au toucher. */
+function Question({ qa }: { qa: QA }) {
+  const [open, setOpen] = useState(false)
+  return (
+    <li className="qa__item">
+      <button type="button" className="qa__q" aria-expanded={open} onClick={() => setOpen(!open)}>
+        <span>{qa.q}</span>
+        <Icon name="chevronDown" size={1.125} className={open ? 'is-flipped' : undefined} />
+      </button>
+      {open && <p className="qa__a">{qa.a}</p>}
+    </li>
+  )
+}
