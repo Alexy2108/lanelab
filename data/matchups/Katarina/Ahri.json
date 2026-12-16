@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Ahri",
+  "role": "mid",
+  "patch": "26.24",
+  "draft": true,
+  "difficulty": 3,
+  "verdict": "Skill matchup : tout se joue sur le Charme. Si tu l'esquives, tu gagnes le trade. Si tu le prends, tu perds la moitié de ta vie.",
+  "keys": [
+    "Reste derrière tes sbires : le Charme (E) s'arrête sur la première cible touchée.",
+    "Garde ton Shunpo (E) pour esquiver le Charme, pas pour engager.",
+    "Elle pousse plus vite que toi : farme sous tour proprement et suis ses roams."
+  ],
+  "danger": "Charme (E), 12 s de cooldown. Touché, tu prends tout son combo avec des dégâts augmentés et tu ne peux rien faire.",
+  "window": "Dès que le Charme est parti à côté, tu as environ 10 secondes pour all-in. Avant le niveau 6, elle n'a aucun moyen de fuir.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Pas de résistance magique urgente : continue ton burst et prends les Sandales de Mercure seulement si leur équipe a d'autres contrôles."
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 et 2 : elle te harcèle à l'auto et à l'Orbe (Q). Prends les sbires au Q et laisse la vague venir vers toi.",
+      "Niveau 3 : pose une dague côté sbires pour avoir une sortie, et n'entre que si elle vient d'utiliser le Charme.",
+      "L'Orbe fait des dégâts à l'aller puis des dégâts bruts au retour : décale-toi sur le côté, ne recule pas en ligne droite."
+    ],
+    "mid": [
+      "À partir du niveau 6, ses trois dashs la rendent presque impossible à tuer seule. Ne brûle pas ton Lotus mortel (R) si elle a encore son ultime.",
+      "Elle pousse puis part roam. Préviens ton équipe, pousse la vague à ton tour ou pars avec elle : tes resets sont plus forts que les siens en escarmouche.",
+      "Si elle utilise son ultime pour t'agresser, recule : il revient en 2 minutes environ, et pendant ce temps c'est toi qui menaces."
+    ],
+    "late": [
+      "En teamfight, elle cherche à charmer une cible isolée. Entre après le Charme, sur quelqu'un d'autre qu'elle si elle a encore ses dashs.",
+      "Elle achète souvent un Sablier de Zhonya : attends qu'il soit utilisé avant de lancer ton Lotus mortel sur elle."
+    ]
+  },
+  "trading": [
+    "Trade court : Q sur un sbire pour faire tomber la dague près d'elle, Shunpo dessus, auto, puis ressors avec le déplacement de ton W.",
+    "Ne trade jamais face à elle sans sbire entre vous deux tant que le Charme est disponible.",
+    "Ses Lucioles (W) la rendent plus rapide : si elle les lance pour te coller, c'est souvent qu'elle cherche l'angle du Charme."
+  ],
+  "killWindow": [
+    "Charme raté avant le niveau 6 et elle à 60 % de vie : Shunpo sur une dague, Embrasement, et tu vas au bout.",
+    "Après le niveau 6, il te faut le Charme ET au moins deux dashs de son ultime en cooldown."
+  ],
+  "enemyPlan": "Ahri veut te harceler à distance, pousser la vague sous ta tour et te punir avec le Charme dès que tu avances pour farmer. Après le niveau 6, elle utilise son avance de poussée pour roam avec son ultime et prendre des kills sur les côtés.",
+  "track": [
+    { "key": "E", "why": "Tant qu'il est disponible, tu joues derrière tes sbires. Dès qu'il est utilisé, c'est ta fenêtre." },
+    { "key": "R", "why": "Sans ses dashs, elle ne peut plus t'échapper ni esquiver ton Lotus mortel." }
+  ],
+  "mistakes": [
+    "Sauter sur elle avec Shunpo alors que le Charme est disponible : elle le lance sur ton point d'arrivée.",
+    "Lancer le Lotus mortel alors qu'elle a encore un dash : elle sort de la zone et tu as perdu ton ultime.",
+    "Rester en lane pendant qu'elle roam, sans suivre ni pousser."
+  ],
+  "quiz": [
+    { "q": "Qu'est-ce qui arrête le Charme d'Ahri avant qu'il te touche ?", "a": "N'importe quel sbire ou allié sur sa trajectoire : il s'arrête sur la première cible touchée." },
+    { "q": "Ahri vient de rater son Charme au niveau 4. Tu fais quoi ?", "a": "Tu all-in tout de suite : elle n'a plus de contrôle pendant une dizaine de secondes et aucun dash avant le niveau 6." },
+    { "q": "Pourquoi garder le Lotus mortel tant qu'Ahri a son ultime ?", "a": "Avec ses dashs, elle sort de la zone en un instant et tu perds ton ultime pour rien." }
+  ],
+  "sources": []
+}

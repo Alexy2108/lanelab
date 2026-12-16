@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "Twitch",
+  "role": "adc",
+  "patch": "26.24",
+  "draft": true,
+  "tagline": "Hypercarry invisible : tu choisis quand le fight commence, et tu arroses toute leur équipe.",
+  "identity": [
+    "Embuscade (Q) te rend invisible : tu arrives par un angle que personne ne surveille.",
+    "Ton ultime transperce toute la ligne adverse : bien placé, tu touches les cinq.",
+    "Tu es fragile et sans dash : une fois visible et attrapé, tu meurs."
+  ],
+  "winConditions": [
+    "Survivre à la lane sans donner de kills, puis arriver à trois objets.",
+    "Ouvrir les fights depuis un flanc, en furtif, sur des cibles déjà occupées.",
+    "Roam mid en furtif après un retour à la base pour créer un avantage ailleurs."
+  ],
+  "strengths": [
+    "Furtivité et effet de surprise",
+    "Dégâts de zone énormes en teamfight avec l'ultime",
+    "Très fort en fin de partie"
+  ],
+  "weaknesses": [
+    "Portée courte hors ultime",
+    "Aucun dash",
+    "Lane faible contre les duos agressifs à longue portée"
+  ],
+  "powerSpikes": [
+    { "when": "Niveau 6", "what": "L'ultime te donne la portée et les dégâts pour gagner un 2v2 préparé en furtif." },
+    { "when": "Deux objets", "what": "Tu tues une cible fragile avant qu'elle réagisse à ta sortie de furtif." }
+  ],
+  "skillOrder": {
+    "first": ["E", "Q", "W"],
+    "max": ["E", "Q", "W"],
+    "note": "Brouillon : ordre à confirmer avec les stats du patch."
+  },
+  "combos": [
+    { "name": "Embuscade", "keys": "Q → placement → auto → W → autos → E", "when": "Engage depuis le furtif : le bonus de vitesse d'attaque dure quelques secondes après la sortie." },
+    { "name": "Teamfight", "keys": "Q (flanc) → R → autos alignées", "when": "Place-toi pour que tes tirs traversent plusieurs ennemis en ligne." }
+  ],
+  "runePages": [
+    {
+      "id": "lethal-tempo",
+      "name": "Tempo létal",
+      "when": "Page par défaut.",
+      "primaryTree": "Précision",
+      "keystone": "Tempo létal",
+      "primary": ["Triomphe", "Légende : alacrité", "Coup de grâce"],
+      "secondaryTree": "Domination",
+      "secondary": ["Goût du sang", "Chasseur de trésors"],
+      "shards": ["Vitesse d'attaque", "Force adaptative", "PV progressifs"]
+    }
+  ],
+  "starts": [
+    { "id": "doran-blade", "name": "Lame de Doran", "items": ["Lame de Doran", "Potion de soin"], "when": "Départ standard." }
+  ],
+  "builds": [
+    {
+      "id": "on-hit-crit",
+      "name": "À l'impact puis critique",
+      "when": "Build par défaut.",
+      "boots": "Jambières du berzerker",
+      "core": ["Lame du roi déchu", "Ouragan de Runaan", "Lame d'infini"],
+      "next": [],
+      "situational": []
+    }
+  ],
+  "summoners": {
+    "default": ["flash", "barrier"],
+    "note": "Brouillon : à confirmer avec les stats du patch."
+  },
+  "gameplan": {
+    "early": [
+      "Farme en sécurité et empile le poison seulement quand ton support peut suivre.",
+      "Après un retour à la base, pense à passer par le mid en furtif."
+    ],
+    "mid": [
+      "Reste avec ton équipe et cherche les angles de flanc avant chaque objectif.",
+      "Ne te montre pas avant le début du fight."
+    ],
+    "late": [
+      "Un seul bon fight suffit : attends que les contrôles soient utilisés.",
+      "Tire sur la cible la plus proche tant que tu es en sécurité."
+    ]
+  },
+  "teamfight": [
+    "Arrive en furtif par le côté, jamais de face.",
+    "Lance l'ultime quand plusieurs ennemis sont alignés."
+  ],
+  "mistakes": [
+    "Sortir du furtif trop tôt, à portée de tous leurs contrôles.",
+    "Lancer l'ultime sans angle pour traverser plusieurs cibles.",
+    "Oublier d'activer Contaminer (E) avant qu'une cible sorte de portée."
+  ],
+  "draft_advice": {
+    "pickWhen": [
+      "L'équipe adverse a peu de plongeurs.",
+      "Ton support peut te protéger ou engager pour toi."
+    ],
+    "avoidWhen": [
+      "Plusieurs assassins ou plongeurs en face.",
+      "Lane adverse à très longue portée avec un support qui engage."
+    ],
+    "bans": [
+      { "champion": "Draven", "why": "Te tue en lane avant que tu aies le moindre objet." },
+      { "champion": "Nautilus", "why": "Un grappin touché et tu n'as aucun moyen de sortir." }
+    ]
+  },
+  "quiz": [
+    { "q": "D'où Twitch doit-il arriver en teamfight ?", "a": "D'un flanc, en furtif, jamais de face." },
+    { "q": "Quand lancer l'ultime de Twitch ?", "a": "Quand plusieurs ennemis sont alignés devant toi." },
+    { "q": "Quelle est la plus grosse faiblesse de Twitch ?", "a": "Aucun dash : attrapé hors furtif, il meurt." }
+  ],
+  "sources": []
+}

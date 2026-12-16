@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Leona",
+  "role": "support",
+  "patch": "26.24",
+  "draft": true,
+  "difficulty": 4,
+  "verdict": "Dangereux : tu n'as pas de dash, donc une Lame du zénith touchée, c'est toute sa chaîne de contrôles et souvent ta mort.",
+  "keys": [
+    "Tiens-toi derrière tes sbires et hors de l'axe de sa Lame du zénith (E).",
+    "Respecte son niveau 2 et son niveau 3 : elle engage dès qu'elle a E et Q.",
+    "Si elle rate son E, avance et punis : elle n'a plus d'engage pendant plusieurs secondes."
+  ],
+  "danger": "Lame du zénith (E) puis Bouclier de l'aube (Q) : elle se colle à toi et t'étourdit. Au niveau 6, son ultime engage de beaucoup plus loin.",
+  "window": "Juste après un E raté, ou quand elle a tout utilisé sur ton support : elle n'a plus de contrôle et son W se termine vite.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "on-hit-crit",
+    "buildNote": "Purge peut remplacer Barrière si leur ADC ajoute encore du contrôle."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle est faible, prends la priorité de la vague pour arriver niveau 2 en premier.",
+      "Niveaux 2 à 5 : ne reste jamais dans l'axe de son E sans sbire devant toi. Elle traverse les sbires, mais s'arrête sur le premier champion."
+    ],
+    "mid": [
+      "Niveau 6 : son ultime étourdit au centre de la zone. Ne reste pas immobile pour farmer quand elle se rapproche.",
+      "Elle roam beaucoup avec ses bottes : préviens le mid, et profite de son absence pour pousser et prendre des plaques."
+    ],
+    "late": [
+      "En teamfight, attends son ultime et sa Lame du zénith avant de sortir du furtif. Si elle engage sur un autre, tu es libre de tirer."
+    ]
+  },
+  "trading": [
+    "Trade seulement quand son E est en cooldown.",
+    "Quand elle engage sur ton support, tire sur elle : sans objets, elle est moins solide qu'elle en a l'air une fois son W terminé."
+  ],
+  "killWindow": [
+    "Elle rate son E en avançant : ton support l'attrape et tu empiles ton poison sur elle ou sur son ADC resté sans protection."
+  ],
+  "enemyPlan": "Leona cherche un engage direct sur toi dès le niveau 2 ou 3 avec E puis Q, pendant que son ADC suit. Elle veut te tuer ou te forcer à utiliser ton Saut éclair, puis recommencer dès que son E revient.",
+  "track": [
+    { "key": "E", "why": "C'est son engage. Raté ou utilisé, tu peux avancer." },
+    { "key": "R", "why": "Engage à longue portée : s'il est disponible, garde tes distances même loin d'elle." }
+  ],
+  "mistakes": [
+    "Farmer dans l'axe de son E au niveau 2.",
+    "Sortir du furtif à portée de son E pour commencer le fight."
+  ],
+  "quiz": [
+    { "q": "À quels niveaux Leona engage-t-elle pour la première fois ?", "a": "Dès le niveau 2 ou 3, quand elle a sa Lame du zénith (E) et son Bouclier de l'aube (Q)." },
+    { "q": "Leona vient de rater sa Lame du zénith. Tu fais quoi ?", "a": "Tu avances et tu punis : elle n'a plus d'engage pendant plusieurs secondes." }
+  ],
+  "sources": []
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Caitlyn",
+  "role": "adc",
+  "patch": "26.24",
+  "draft": true,
+  "difficulty": 4,
+  "verdict": "Lane difficile : elle te dépasse de 100 de portée et te harcèle sur chaque sbire. Tu survis, puis tu la surclasses en teamfight.",
+  "keys": [
+    "Abandonne les sbires qui coûtent une auto dans la tête : ta vie vaut plus que 20 PO.",
+    "Ne marche jamais sur un piège : c'est un tir à la tête garanti derrière.",
+    "Ne laisse pas la vague collée à ta tour : elle te siège et prend les plaques."
+  ],
+  "danger": "Piège (W) puis tir à la tête : immobilisé, tu prends une auto renforcée et souvent le Pacificateur (Q) derrière.",
+  "window": "Quand elle utilise son Filet (E) pour avancer ou pousser, elle n'a plus de fuite : c'est le moment d'engager en furtif avec ton support.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "on-hit-crit"
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 à 3 : elle a la priorité. Farme ce que tu peux sans prendre d'autos gratuites.",
+      "Regarde où elle pose ses pièges : sous ta tour et dans les buissons en premier."
+    ],
+    "mid": [
+      "Après ton premier retour, une Embuscade (Q) depuis le brouillard avec ton support peut la tuer si son Filet est en cooldown.",
+      "Son ultime te vise si tu es bas en vie : reste derrière ton support ou un sbire canon ne suffit pas, il faut un allié champion."
+    ],
+    "late": [
+      "En teamfight, elle tire de très loin mais ne bouge pas beaucoup : un flanc en furtif l'oblige à utiliser le Filet pour fuir au lieu de taper."
+    ]
+  },
+  "trading": [
+    "Ne trade pas à l'auto contre elle : elle te touche avant que tu sois à portée.",
+    "Tes trades passent par le poison : W sur elle quand elle avance, deux autos, Contaminer (E), puis recule."
+  ],
+  "killWindow": [
+    "Filet utilisé et ton support a un contrôle disponible : sors du furtif sur elle.",
+    "Elle marche loin de son support pour poser un piège : punis avec un engage à deux."
+  ],
+  "enemyPlan": "Caitlyn veut te harceler à chaque sbire grâce à sa portée, pousser la vague sous ta tour, poser des pièges autour et prendre les plaques. Elle cherche à finir la lane avec une grosse avance d'or avant que tu deviennes dangereux.",
+  "track": [
+    { "key": "E", "why": "Son seul moyen de fuir. Quand il est utilisé, elle est tuable." },
+    { "key": "W", "why": "Elle garde plusieurs charges : repère où elles sont posées avant d'engager." }
+  ],
+  "mistakes": [
+    "Prendre des autos pour chaque sbire et arriver à mi-vie avant le niveau 3.",
+    "Engager en furtif à travers une zone piégée."
+  ],
+  "quiz": [
+    { "q": "Quel sort de Caitlyn faut-il attendre avant d'engager sur elle ?", "a": "Le Filet (E) : sans lui, elle n'a plus aucun moyen de fuir." },
+    { "q": "Pourquoi ne pas laisser la vague sous ta tour contre Caitlyn ?", "a": "Elle te siège avec sa portée et ses pièges, et prend les plaques de tour." }
+  ],
+  "sources": []
+}

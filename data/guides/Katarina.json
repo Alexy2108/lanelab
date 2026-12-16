@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "id": "Katarina",
+  "role": "mid",
+  "patch": "26.24",
+  "draft": true,
+  "tagline": "Assassin à resets : tu entres en deuxième, tu ramasses le premier kill et tu enchaînes.",
+  "identity": [
+    "Chaque kill ou assistance réduit fortement tes cooldowns (Voracité) : un fight bien commencé peut devenir un pentakill.",
+    "Tes dagues au sol sont tes vrais dégâts. Les poser, puis les ramasser au Shunpo, c'est tout ton gameplay.",
+    "Tu n'as aucun contrôle et ton ultime se coupe au moindre contrôle adverse : ton timing d'entrée compte plus que tes mains."
+  ],
+  "winConditions": [
+    "Suivre les escarmouches à 2v2 et 3v3 autour de la rivière avant 15 minutes.",
+    "Entrer en teamfight après que les gros contrôles adverses sont partis.",
+    "Punir les cibles isolées en sidelane une fois ton premier objet terminé."
+  ],
+  "strengths": [
+    "Resets : un kill relance tout ton kit",
+    "Mobilité énorme avec Shunpo sur dagues, sbires et alliés",
+    "Roams très forts dès le niveau 3"
+  ],
+  "weaknesses": [
+    "Aucun contrôle, aucun moyen d'aider une équipe en retard",
+    "Lotus mortel annulé par n'importe quel contrôle",
+    "Phase de lane faible contre les mages à distance"
+  ],
+  "powerSpikes": [
+    { "when": "Niveau 3", "what": "Tu as Q, W et E : ton premier vrai all-in avec Embrasement." },
+    { "when": "Niveau 6", "what": "Le Lotus mortel te donne le burst pour tuer une cible à mi-vie et applique des soins réduits." },
+    { "when": "Premier objet", "what": "Ton combo complet tue un carry sans résistance magique." }
+  ],
+  "skillOrder": {
+    "first": ["Q", "E", "W"],
+    "max": ["Q", "E", "W"],
+    "note": "Q en premier pour farmer à distance. Prends le W au niveau 2 seulement si tu dois fuir ou esquiver un sort au niveau 2."
+  },
+  "combos": [
+    { "name": "Trade court", "keys": "Q → E (dague) → auto → W", "when": "Pour échanger sans t'exposer : tu ramasses la dague du Q et tu ressors avec la vitesse du W." },
+    { "name": "All-in", "keys": "E → W → Q → E (dague) → R", "when": "Quand le contrôle adverse est en cooldown. Ramasse chaque dague avant de lancer l'ultime.", "note": "Tu peux annuler l'ultime avec un Shunpo pour ramasser une dague, puis finir à l'auto." }
+  ],
+  "runePages": [
+    {
+      "id": "electrocute",
+      "name": "Électrocution",
+      "when": "Page par défaut : le plus de burst en lane et en roam.",
+      "primaryTree": "Domination",
+      "keystone": "Électrocution",
+      "primary": ["Impact soudain", "Sixième sens", "Chasseur de trésors"],
+      "secondaryTree": "Précision",
+      "secondary": ["Triomphe", "Légende : hâte"],
+      "shards": ["Force adaptative", "Force adaptative", "PV progressifs"]
+    },
+    {
+      "id": "conqueror",
+      "name": "Conquérant",
+      "when": "Contre les équipes avec plusieurs tanks ou bruisers, avec le build à effets à l'impact.",
+      "primaryTree": "Précision",
+      "keystone": "Conquérant",
+      "primary": ["Triomphe", "Légende : alacrité", "Baroud d'honneur"],
+      "secondaryTree": "Domination",
+      "secondary": ["Impact soudain", "Chasseur de trésors"],
+      "shards": ["Force adaptative", "Force adaptative", "PV progressifs"]
+    }
+  ],
+  "starts": [
+    { "id": "doran-blade", "name": "Lame de Doran", "items": ["Lame de Doran", "Potion de soin"], "when": "Contre les mêlées : tu trades à l'auto et tu veux le sustain." },
+    { "id": "doran-shield", "name": "Bouclier de Doran", "items": ["Bouclier de Doran", "Potion de soin"], "when": "Contre les mages et tireurs qui te harcèlent à distance." }
+  ],
+  "builds": [
+    {
+      "id": "ap-burst",
+      "name": "AP burst",
+      "when": "Build par défaut : tu veux tuer un carry en un combo.",
+      "boots": "Chaussures de sorcier",
+      "core": ["Dent de Nashor", "Sablier de Zhonya", "Flamme-ombre"],
+      "next": ["Coiffe de Rabadon", "Bâton du Vide"],
+      "situational": [
+        { "item": "Sandales de Mercure", "when": "Beaucoup de contrôles en face." },
+        { "item": "Voile de la banshee", "when": "Un seul gros contrôle à bloquer avant ton entrée." }
+      ]
+    }
+  ],
+  "summoners": {
+    "default": ["flash", "ignite"],
+    "note": "Embrasement dans presque tous les matchups : il sécurise le premier kill qui lance tes resets."
+  },
+  "gameplan": {
+    "early": [
+      "Farme au Q jusqu'au niveau 3 et accepte de perdre quelques sbires contre les mages.",
+      "Regarde la carte après chaque vague poussée : une escarmouche en rivière vaut plus qu'un trade en lane."
+    ],
+    "mid": [
+      "Pousse ta vague puis déplace-toi avec ton jungler vers le prochain objectif.",
+      "Cherche les combats courts à 2 ou 3 où tu peux prendre un premier reset."
+    ],
+    "late": [
+      "Reste hors de vue sur un flanc et entre quand les contrôles sont utilisés.",
+      "Ne commence jamais le fight : tu le termines."
+    ]
+  },
+  "teamfight": [
+    "Compte les contrôles adverses avant d'entrer. S'il en reste un pour toi, attends.",
+    "Vise la cible la plus basse en vie, pas forcément le carry : le premier reset ouvre tout le reste."
+  ],
+  "mistakes": [
+    "Entrer en premier dans un teamfight.",
+    "Lancer le Lotus mortel sans avoir ramassé tes dagues.",
+    "Rester en lane au lieu de suivre une escarmouche à côté."
+  ],
+  "draft_advice": {
+    "pickWhen": [
+      "L'équipe adverse a peu de contrôles ciblés.",
+      "Il y a plusieurs cibles fragiles en face."
+    ],
+    "avoidWhen": [
+      "Trois contrôles ciblés ou plus en face.",
+      "Ton équipe n'a aucune frontline pour ouvrir le fight à ta place."
+    ],
+    "bans": [
+      { "champion": "Galio", "why": "Provocation, résistance magique et ultime qui suit tous tes roams." },
+      { "champion": "Vex", "why": "Sa peur passive punit chacun de tes Shunpo." }
+    ]
+  },
+  "quiz": [
+    { "q": "Quel est le rôle de Katarina en teamfight ?", "a": "Entrer en deuxième, après les contrôles adverses, et enchaîner les resets." },
+    { "q": "Qu'est-ce qui annule le Lotus mortel ?", "a": "N'importe quel contrôle qui t'interrompt : étourdissement, silence, projection, peur…" },
+    { "q": "D'où viennent la plupart de tes dégâts ?", "a": "Des dagues ramassées au sol, pas des sorts eux-mêmes." }
+  ],
+  "sources": []
+}
