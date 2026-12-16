@@ -1,40 +1,86 @@
 {
   "schema": 1,
   "id": "reset-mental",
-  "title": "Rester lucide après une mort",
+  "title": "Tilt : tes règles d'arrêt",
   "category": "mental",
   "forRole": "all",
   "patch": "26.24",
-  "draft": true,
-  "summary": "Une mort coûte 300 PO. Tilter derrière en coûte dix fois plus.",
+  "summary": "Le tilt ne se combat pas en pleine partie, il se prévient par des règles décidées à froid : quand tu t'arrêtes, et ce que tu fais après une mort.",
   "tldr": [
-    "Pendant le temps de mort, une seule question : qu'est-ce qui m'a tué ?",
-    "Après deux morts en lane, tu joues pour ne plus mourir, pas pour te refaire.",
-    "Deux défaites de suite : pause de dix minutes avant de relancer."
+    "Deux défaites de suite : quinze minutes de pause loin de l'écran. Trois : la session est finie.",
+    "Après chaque mort, trois temps : souffle, nomme l'erreur, décide ta prochaine minute.",
+    "Coupe le chat à la première remarque. Les pings suffisent pour jouer.",
+    "Juge ta session sur ton thème de travail, pas sur tes LP."
   ],
   "sections": [
     {
-      "title": "Le temps de mort sert à ça",
+      "title": "Reconnaître ton tilt",
       "body": [
-        { "p": "Tu as entre dix et quarante secondes sans rien pouvoir faire. Utilise-les pour ouvrir la fiche du matchup et relire le Danger, plutôt que pour écrire dans le chat. La plupart des morts en lane viennent du même sort oublié deux fois de suite." },
+        { "p": "Le tilt, ce n'est pas la colère. C'est le moment où tu ne joues plus ton plan. Il commence souvent sans bruit." },
         { "list": [
-          "Qu'est-ce qui m'a tué : un sort, le jungler, la vague ?",
-          "Est-ce que ça peut se reproduire dans la minute qui vient ?",
-          "Qu'est-ce que je change tout de suite : ma position, mon achat, mon sort d'invocateur gardé ?"
+          "Tu relances une partie dans la seconde qui suit une défaite.",
+          "Tu regardes le score de tes alliés plus souvent que la minimap.",
+          "Tu écris dans le chat, même « calmement ».",
+          "Tu forces un all-in au niveau 1 ou 2 « pour reprendre la main ».",
+          "Tu te dis que la partie est perdue avant 10 minutes."
+        ] },
+        { "tip": "Un seul de ces signes suffit. Tu n'as pas besoin d'être énervé pour être en tilt." }
+      ]
+    },
+    {
+      "title": "Tes règles d'arrêt",
+      "body": [
+        { "p": "Une règle d'arrêt se décide avant la session, pas pendant. En tilt, tu trouveras toujours une bonne raison de relancer." },
+        { "list": [
+          "Deux défaites de suite : quinze minutes debout, loin de l'écran. De l'eau, de l'air, autre chose.",
+          "Trois défaites de suite : fin des classées pour aujourd'hui. Une partie normale ou un replay si tu veux encore jouer.",
+          "Une partie où tu as insulté, abandonné ou arrêté de jouer : fin de session, quelle que soit la série.",
+          "Un nombre maximum de parties par session, fixé à l'avance. Avec 35 parties par semaine, cinq par jour suffisent."
+        ] },
+        { "warn": "« Une dernière pour finir sur une victoire » est la partie la plus chère de ta semaine. Tu la joues fatigué et pressé, et elle en appelle une autre." }
+      ]
+    },
+    {
+      "title": "Après une mort : trente secondes",
+      "body": [
+        { "p": "Le chrono de mort est ton temps de réparation. Utilise-le toujours de la même façon." },
+        { "list": [
+          "Souffle : une grande expiration, les mains hors du clavier.",
+          "Nomme l'erreur en une phrase, sans adjectif : « j'ai trade pendant son Charme », « vague poussée, pas de balise ».",
+          "Décide ta prochaine minute : où tu farmes, où tu balises, à quoi tu fais attention.",
+          "La mort n'était pas de ta faute : ta phrase est « rien à corriger, je continue mon plan »."
+        ] },
+        { "tip": "Ouvre la fiche du matchup pendant le chrono de mort. Relire le Danger et les trois consignes prend moins de temps que ta réapparition." }
+      ]
+    },
+    {
+      "title": "Pendant la partie",
+      "body": [
+        { "list": [
+          "Coupe le chat à la première remarque désagréable, alliée ou adverse. Tu ne convaincras personne et tu y laisseras ta concentration.",
+          "Un allié joue mal : ça arrive aussi souvent en face. Joue autour de ceux qui jouent bien.",
+          "Reviens à ce que tu contrôles : tes sbires, tes morts, ta vision, l'heure des objectifs.",
+          "En retard, ton objectif devient : cinq minutes sans mourir. C'est mesurable, et c'est ce qui rend une partie rattrapable."
         ] }
       ]
     },
     {
-      "title": "Jouer en retard",
+      "title": "Entre deux parties",
       "body": [
-        { "p": "Quand tu es en retard, ton objectif change. Tu ne cherches plus à gagner ta lane, tu cherches à perdre le moins possible en attendant ton équipe. Farme sous ta tour, abandonne les sbires dangereux et garde ton ultime pour une escarmouche à plusieurs." },
-        { "warn": "Chercher le kill solo pour te refaire est le moyen le plus rapide de transformer deux morts en cinq." }
+        { "list": [
+          "Après une défaite : la checklist d'après-game de Lanelab, deux minutes. Elle transforme « ils étaient nuls » en un point à travailler.",
+          "Après une victoire, une question aussi : qu'est-ce qui a marché et que tu peux refaire ?",
+          "Compte en blocs de vingt parties, pas partie par partie. Même en progression, tu perdras parfois trois ou quatre parties de suite."
+        ] }
       ]
     }
   ],
   "quiz": [
-    { "q": "À quoi sert le temps de mort ?", "a": "À comprendre ce qui t'a tué et à décider ce que tu changes, par exemple en relisant le Danger de la fiche." },
-    { "q": "Tu as deux morts de retard en lane. Quel est ton objectif ?", "a": "Ne plus mourir et perdre le moins possible, en attendant de jouer avec ton équipe." }
+    { "q": "Tu viens de perdre deux parties de suite et tu te sens encore lucide. Que fais-tu ?", "a": "Quinze minutes de pause loin de l'écran, comme prévu. La règle se décide à froid justement parce qu'en série de défaites, on se sent toujours lucide." },
+    { "q": "Tu meurs sur un gank à 4 minutes. Que fais-tu pendant le chrono de mort ?", "a": "Tu souffles, tu nommes l'erreur en une phrase (« vague poussée, pas de balise ») et tu décides ta prochaine minute. Puis tu relis le Danger de la fiche." },
+    { "q": "Ton jungler t'insulte dans le chat après un gank raté. Quelle est ta réponse ?", "a": "Aucune. Tu coupes le chat et tu gardes les pings. Répondre coûte de l'attention et ne change jamais son avis." },
+    { "q": "Il est tard, tu viens de perdre et tu veux « finir sur une victoire ». Bonne idée ?", "a": "Non. C'est la partie que tu joues le plus mal de la semaine, et elle en appelle une autre. Tu t'arrêtes et tu reprends demain." },
+    { "q": "Quel est le premier signe de tilt, avant même la colère ?", "a": "Tu ne joues plus ton plan : tu relances sans pause, tu regardes le score de tes alliés, tu forces un all-in « pour reprendre la main »." }
   ],
   "sources": []
 }

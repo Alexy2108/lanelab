@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "jouer-en-retard",
+  "title": "Jouer en retard sans donner la game",
+  "category": "macro",
+  "forRole": "all",
+  "patch": "26.24",
+  "summary": "En retard, tu ne gagnes plus la partie tout seul, mais tu peux encore la perdre tout seul : arrête de mourir, puis attends leur erreur.",
+  "tldr": [
+    "Tu es en retard dès que tu perds un trade à PV égaux. À partir de là, plus de trade.",
+    "Laisse la vague venir, farme devant ta tour, rentre avant un plongeon.",
+    "Après la lane, protège ton carry et prends les vagues de ton côté de la carte.",
+    "Leur joueur en avance porte une prime : un seul bon pick à plusieurs vous remet dans la partie."
+  ],
+  "sections": [
+    {
+      "title": "Reconnaître que tu es en retard",
+      "body": [
+        { "list": [
+          "Tu perds un trade alors que vous aviez les mêmes PV au départ.",
+          "Il a un niveau de plus, ou un objet terminé de plus.",
+          "Il a pris un kill et il est revenu en lane avec ses achats."
+        ] },
+        { "p": "À ce moment, change de plan tout de suite. Le pire réflexe est de vouloir « te refaire » : forcer un all-in en retard, c'est donner le deuxième kill, celui qui ferme la lane." }
+      ]
+    },
+    {
+      "title": "Survivre à la lane",
+      "body": [
+        { "list": [
+          "Ne tape plus la vague : prends seulement les derniers coups et laisse-la venir devant ta tour.",
+          "Un sbire qui te coûte un sort adverse dans la figure ne vaut pas le coup. Reste à portée d'expérience et laisse-le.",
+          "Garde une balise du côté d'où vient leur jungler : un joueur en retard est la cible préférée des plongeons.",
+          "Grosse vague qui arrive, toi sous la moitié de tes PV : rentre avant. Tu perds des sbires, pas ta vie.",
+          "Appelle ton jungler quand ton adversaire a dépassé le milieu de la lane et que tu as tes sorts. Sans PV ni sorts, son gank devient un 1v2 pour lui."
+        ] },
+        { "tip": "Change ton premier achat pour tenir en lane. Katarina ou Akali : Protège-bras du savant contre des dégâts physiques, Cape de néant contre un mage. Zed contre un mage : Hexterminateur." }
+      ]
+    },
+    {
+      "title": "Après la lane : un autre métier",
+      "body": [
+        { "p": "En retard, tu n'es plus celui qui entre sur leur carry. Tu deviens celui qui punit une erreur." },
+        { "list": [
+          "Assassin : reste près de ton ADC et tue celui qui plonge sur lui. Un plongeur qui a tout utilisé est à ta portée, même en retard.",
+          "Prends les vagues que personne ne prend, de ton côté de la carte seulement.",
+          "ADC : farme en mid avec ton support, tape ce qui est à portée et laisse le temps travailler. Jinx et Twitch reviennent avec les objets.",
+          "Ne conteste pas un objectif où vous arrivez en second. Prenez autre chose à l'opposé : une tour, des plaques, leurs camps.",
+          "Défends avec ta vague, pas avec ton corps : nettoyer les sbires sous ta tour suffit souvent à faire reculer un siège."
+        ] }
+      ]
+    },
+    {
+      "title": "Le retour",
+      "body": [
+        { "p": "Un joueur en avance vaut plus d'or quand il meurt, et il prend de plus en plus de risques parce que tout lui a réussi. Votre retour vient de là : un pick à plusieurs sur lui, avec vision, et la prime change la partie." },
+        { "list": [
+          "Repère le joueur adverse qui s'avance seul. C'est lui que vous attendez, à trois, dans votre jungle.",
+          "Après le pick, prenez un objectif tout de suite : la prime plus l'objectif, c'est la partie relancée.",
+          "Tant que ce moment n'est pas venu, un combat à cinq contre cinq est perdu d'avance. Dis-le avec des pings de recul, pas dans le chat."
+        ] },
+        { "warn": "« Je tente, de toute façon c'est perdu » est la phrase qui perd les parties rattrapables. Joue cinq minutes sans mourir, puis regarde à nouveau le score." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Tu viens de perdre un trade à PV égaux contre un adversaire qui a déjà un kill. Quel est ton plan de lane ?", "a": "Plus de trade. Tu ne prends que les derniers coups, tu laisses la vague venir devant ta tour, tu balises le chemin de leur jungler et tu rentres avant tout plongeon." },
+    { "q": "Tu es en retard, à 40 % de PV, sorts en cooldown, et ton jungler arrive pour un gank. Que fais-tu ?", "a": "Tu le préviens que tu ne peux pas suivre. Un gank où tu n'apportes rien devient un 1v2 pour lui, et souvent deux morts." },
+    { "q": "En retard avec ton assassin, quel est ton travail en teamfight ?", "a": "Rester près de ton carry et tuer celui qui plonge sur lui, une fois ses sorts utilisés. Tu n'as plus les dégâts pour entrer sur leur ligne arrière." },
+    { "q": "Leur toplaner a 9 kills et pousse seul une lane de côté, loin de son équipe. Que proposes-tu ?", "a": "Un pick à trois avec vision, pas un duel. Sa prime, plus un objectif pris juste après, relance votre partie." },
+    { "q": "Ton équipe en retard veut contester un dragon où ils sont déjà installés. Que pingues-tu ?", "a": "Le recul, puis un objectif à l'opposé : une tour, des plaques, leurs camps. Arriver en second, dans leur vision, avec moins d'objets, c'est perdre le dragon et le combat." }
+  ],
+  "sources": []
+}

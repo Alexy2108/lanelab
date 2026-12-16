@@ -3,129 +3,287 @@
   "id": "Katarina",
   "role": "mid",
   "patch": "26.24",
-  "draft": true,
-  "tagline": "Assassin à resets : tu entres en deuxième, tu ramasses le premier kill et tu enchaînes.",
+  "tagline": "Assassin à resets : laisse le fight démarrer, entre en deuxième sur une cible entamée, et chaque kill te rend tes sorts.",
   "identity": [
-    "Chaque kill ou assistance réduit fortement tes cooldowns (Voracité) : un fight bien commencé peut devenir un pentakill.",
-    "Tes dagues au sol sont tes vrais dégâts. Les poser, puis les ramasser au Shunpo, c'est tout ton gameplay.",
-    "Tu n'as aucun contrôle et ton ultime se coupe au moindre contrôle adverse : ton timing d'entrée compte plus que tes mains."
+    "Voracité (P) : si un champion que tu as blessé dans les 3 dernières secondes meurt, tous tes cooldowns perdent 15 secondes. Un kill, et tu rejoues ton kit sur la cible suivante.",
+    "Lame rebondissante (Q) et Préparation (W) posent des dagues : tes dégâts viennent des dagues ramassées, pas des sorts. Chacune frappe en zone, applique tes effets à l'impact et rend presque tout le cooldown de Shunpo (E).",
+    "Aucun contrôle, et le Lotus mortel (R) s'arrête au premier contrôle reçu. Le moment où tu entres compte plus que la vitesse de tes mains.",
+    "Pas de mana, et Shunpo vise alliés, sbires, dagues et plantes : tu roams tôt, tu entres par des angles imprévus et tu ressors d'à peu près partout."
   ],
   "winConditions": [
-    "Suivre les escarmouches à 2v2 et 3v3 autour de la rivière avant 15 minutes.",
-    "Entrer en teamfight après que les gros contrôles adverses sont partis.",
-    "Punir les cibles isolées en sidelane une fois ton premier objet terminé."
+    "Prendre un premier kill pendant la lane : all-in au niveau 3 ou 6 sur un mid sans contrôle disponible, ou roam bot avec le Lotus mortel. C'est lui qui lance ton Sceau noir.",
+    "Arriver en deuxième sur les escarmouches de rivière (dragon, larves du Néant, invade de ton jungler) et ramasser les kills sur des cibles déjà entamées.",
+    "En teamfight, attendre sur un flanc que les contrôles sortent, entrer sur leur backline, prendre un premier reset et enchaîner sur les suivants.",
+    "Garder ta prime : une Katarina en avance qui meurt seule rend la partie. Après un ou deux kills, sans cooldowns, tu ressors."
   ],
   "strengths": [
-    "Resets : un kill relance tout ton kit",
-    "Mobilité énorme avec Shunpo sur dagues, sbires et alliés",
-    "Roams très forts dès le niveau 3"
+    "Resets : chaque kill rend 15 secondes sur tous tes sorts, ultime compris",
+    "Shunpo sur allié, sbire, dague ou plante : mobilité énorme pour entrer, esquiver et fuir",
+    "Roams et dives très forts dès le niveau 6, surtout vers la botlane",
+    "Le Lotus mortel touche trois champions et applique Hémorragie : fort en mêlée générale et contre les soins",
+    "Deux builds jouables, AP burst ou AD à l'impact : tu t'adaptes à la draft"
   ],
   "weaknesses": [
-    "Aucun contrôle, aucun moyen d'aider une équipe en retard",
-    "Lotus mortel annulé par n'importe quel contrôle",
-    "Phase de lane faible contre les mages à distance"
+    "Aucun contrôle : tu ne peux ni engager ni protéger, ton équipe doit commencer le fight",
+    "Lotus mortel coupé par n'importe quel contrôle, et tu restes immobile pendant la canalisation",
+    "Mêlée sans sustain : la lane se subit contre les mages qui pokent et poussent",
+    "Sans premier kill, ton burst ne suffit plus à tuer en un combo et tu pèses peu",
+    "Shunpo utilisé sans dague au sol : tu es à pied, cible parfaite pour un gank"
   ],
   "powerSpikes": [
-    { "when": "Niveau 3", "what": "Tu as Q, W et E : ton premier vrai all-in avec Embrasement." },
-    { "when": "Niveau 6", "what": "Le Lotus mortel te donne le burst pour tuer une cible à mi-vie et applique des soins réduits." },
-    { "when": "Premier objet", "what": "Ton combo complet tue un carry sans résistance magique." }
+    {
+      "when": "Niveaux 2 et 3",
+      "what": "Q et E suffisent pour un trade court. Avec le W au niveau 3, tu as ton all-in complet : contre un mage fragile qui vient de rater son contrôle, c'est un vrai kill avec Embrasement."
+    },
+    {
+      "when": "Niveau 6",
+      "what": "Lotus mortel, 75 secondes de cooldown au rang 1. Tu tues ton vis-à-vis s'il n'a pas de contrôle. Sinon tu pousses et tu descends bot : ultime sur leur ADC après le contrôle du support."
+    },
+    {
+      "when": "Fléau de liche terminé",
+      "what": "Premier pic de burst. Force une escarmouche ou un roam juste après l'achat : chaque kill pris maintenant monte ton Sceau noir et accélère la suite."
+    },
+    {
+      "when": "Quête du mid (vers 12 min)",
+      "what": "Amélioration gratuite de tes bottes et 8 % d'AD et d'AP bonus. Les roams trop longs la retardent : pars moins d'une minute, puis reviens prendre tes vagues."
+    },
+    {
+      "when": "Deux objets",
+      "what": "Fléau de liche et Flamme-ombre : ton pic de milieu de partie. Regroupe-toi et force les fights autour des objectifs avant que leurs carries finissent un objet défensif."
+    },
+    {
+      "when": "Niveaux 11 et 16",
+      "what": "Le Lotus mortel passe à 60 puis 45 secondes de cooldown, et chaque dague rend 90 puis 96 % du cooldown de Shunpo : tu joues presque chaque fight avec ton ultime."
+    }
   ],
   "skillOrder": {
     "first": ["Q", "E", "W"],
     "max": ["Q", "E", "W"],
-    "note": "Q en premier pour farmer à distance. Prends le W au niveau 2 seulement si tu dois fuir ou esquiver un sort au niveau 2."
+    "note": "Q au niveau 1 pour last-hit à distance. Niveau 2 : Shunpo si tu peux menacer un kill, Préparation (W) si tu subis la lane (Galio, Kassadin, Lissandra). Max Q pour le clear et le poke, puis E pour son cooldown. Le W en dernier : ses rangs n'ajoutent aucun dégât."
   },
   "combos": [
-    { "name": "Trade court", "keys": "Q → E (dague) → auto → W", "when": "Pour échanger sans t'exposer : tu ramasses la dague du Q et tu ressors avec la vitesse du W." },
-    { "name": "All-in", "keys": "E → W → Q → E (dague) → R", "when": "Quand le contrôle adverse est en cooldown. Ramasse chaque dague avant de lancer l'ultime.", "note": "Tu peux annuler l'ultime avec un Shunpo pour ramasser une dague, puis finir à l'auto." }
+    {
+      "name": "Trade court (niveaux 2 à 5)",
+      "keys": "Q → E (dague du Q) → auto → W → recule",
+      "when": "Dès que la dague du Q est tombée près de lui et que son contrôle est parti. La dague plus l'auto déclenchent l'Électrocution, et la vitesse du W te sort avant la riposte.",
+      "note": "La dague tombe derrière la première cible touchée, à l'opposé de toi, environ 1 seconde après l'impact, et reste 4 secondes au sol. Q sur un sbire placé devant lui pour qu'elle tombe à ses pieds."
+    },
+    {
+      "name": "All-in sans ultime (niveau 3)",
+      "keys": "E → auto → W → dague du W → Q → E (dague du Q) → auto → Embrasement",
+      "when": "Il vient d'utiliser son contrôle ou son dash et sa vague est petite. La dague du W te rend Shunpo, celle du Q te ramène sur lui quand il recule.",
+      "note": "Ne lance pas le Q tout de suite : regarde de quel côté il fuit, puis Q pour que la dague tombe sur son chemin."
+    },
+    {
+      "name": "All-in complet (niveau 6)",
+      "keys": "E → auto → W → dague du W → Q → E (dague du Q) → R → Embrasement",
+      "when": "Ses contrôles sont en cooldown et il ne peut plus sortir de la zone. Ramasse les deux dagues avant de lancer le Lotus mortel : ce sont elles qui font le gros des dégâts.",
+      "note": "Tu n'es pas obligé de finir la canalisation : si une dague ramassée ou une auto suffit à tuer, coupe l'ultime et termine."
+    },
+    {
+      "name": "Récupérer Shunpo avec le W",
+      "keys": "W → reste sur place → dague du W → E",
+      "when": "Shunpo est en cooldown et il te le faut pour rentrer, suivre ou fuir. La dague du W retombe sur toi après 1,25 seconde et rend presque tout son cooldown.",
+      "note": "Une dague ramassée rend 78 % du cooldown de Shunpo au niveau 1 et 96 % au niveau 16. En teamfight, c'est W puis Shunpo qui t'amène sur la cible suivante."
+    },
+    {
+      "name": "Chaîne de resets en teamfight",
+      "keys": "E → auto → W → dague du W → Q (cible suivante) → E (dague du Q) → auto → R",
+      "when": "Tu entres sur une cible entamée. Dès qu'elle tombe, Q sur la suivante et Shunpo sur la dague. Garde le Lotus mortel pour le moment où plusieurs ennemis sont dans la zone, contrôles partis.",
+      "note": "Après chaque kill, Voracité te rend 15 secondes sur tous tes sorts : repars avec W puis Shunpo sur la cible suivante."
+    },
+    {
+      "name": "Couper le Lotus mortel",
+      "keys": "R → E (dague, cible ou allié)",
+      "when": "La cible sort de la zone, un contrôle arrive sur toi, ou elle est assez basse pour mourir d'une dague. Lancer un sort ou te déplacer arrête la canalisation.",
+      "note": "La canalisation dure 2,5 secondes au maximum. La finir face à un contrôle encore disponible, c'est mourir immobile."
+    },
+    {
+      "name": "Sortie de secours",
+      "keys": "W → E (allié, sbire, plante ou dague)",
+      "when": "Un gank ou un contrôle arrive. W pour la vitesse, puis Shunpo sur l'unité la plus loin du danger. Prépare-la avant d'entrer : une dague laissée côté tour te sert de porte de sortie."
+    },
+    {
+      "name": "Poke et farm sous pression",
+      "keys": "Q (sbire devant lui)",
+      "when": "Contre un mage qui te zone : les rebonds du Q le touchent et prennent des sbires sans t'exposer. Ne va chercher la dague que si son contrôle est parti."
+    }
   ],
   "runePages": [
     {
       "id": "electrocute",
       "name": "Électrocution",
-      "when": "Page par défaut : le plus de burst en lane et en roam.",
+      "when": "Par défaut, avec le build AP. Mages à poke, mages de contrôle et assassins de mêlée que tu peux all-in : trades courts et burst. Page la plus jouée et la plus gagnante du patch.",
       "primaryTree": "Domination",
       "keystone": "Électrocution",
-      "primary": ["Ruée offensive", "Sixième sens", "Chasseur de trésors"],
+      "primary": ["Ruée offensive", "Souvenirs épouvantables", "Chasseur acharné"],
       "secondaryTree": "Précision",
-      "secondary": ["Triomphe", "Légende : accélération"],
+      "secondary": ["Triomphe", "Coup de grâce"],
       "shards": ["Force adaptative", "Force adaptative", "PV progressifs"]
     },
     {
       "id": "conqueror",
       "name": "Conquérant",
-      "when": "Contre les équipes avec plusieurs tanks ou bruisers, avec le build à effets à l'impact.",
+      "when": "Bruisers et tanks de mêlée (Yasuo, Yone, Irelia, Riven, Galio, Sion) : combats longs où un burst ne tue pas. C'est la page du build AD à l'impact, valable aussi avec le build AP.",
+      "primaryTree": "Précision",
+      "keystone": "Conquérant",
+      "primary": ["Triomphe", "Légende : alacrité", "Coup de grâce"],
+      "secondaryTree": "Domination",
+      "secondary": ["Ruée offensive", "Chasseur acharné"],
+      "shards": ["Force adaptative", "Force adaptative", "PV progressifs"]
+    },
+    {
+      "id": "conqueror-resolve",
+      "name": "Conquérant défensif",
+      "when": "Lanes où tu subis : assassins et mages qui te burstent ou t'enchaînent au contrôle (Zed, Fizz, Akali, Annie, Lissandra). Contre une lane de poke (Viktor, Vex), Second souffle remplace Plaque d'os.",
       "primaryTree": "Précision",
       "keystone": "Conquérant",
       "primary": ["Triomphe", "Légende : alacrité", "Baroud d'honneur"],
-      "secondaryTree": "Domination",
-      "secondary": ["Ruée offensive", "Chasseur de trésors"],
+      "secondaryTree": "Volonté",
+      "secondary": ["Plaque d'os", "Inébranlable"],
       "shards": ["Force adaptative", "Force adaptative", "PV progressifs"]
     }
   ],
   "starts": [
-    { "id": "doran-blade", "name": "Lame de Doran", "items": ["Lame de Doran", "Potion de soin"], "when": "Contre les mêlées : tu trades à l'auto et tu veux le sustain." },
-    { "id": "doran-shield", "name": "Bouclier de Doran", "items": ["Bouclier de Doran", "Potion de soin"], "when": "Contre les mages et tireurs qui te harcèlent à distance." }
+    {
+      "id": "dark-seal",
+      "name": "Sceau noir",
+      "items": ["Sceau noir", "Potion rechargeable"],
+      "when": "Par défaut avec le build AP : mages de contrôle, assassins de mêlée, bruisers, toute lane où tu peux jouer ton niveau 3. Les charges montent à chaque kill ou assist : ne meurs pas avec."
+    },
+    {
+      "id": "doran-shield",
+      "name": "Bouclier de Doran",
+      "items": ["Bouclier de Doran", "Potion de soin"],
+      "when": "Mages à poke et tireurs (Xerath, Lux, Viktor, Syndra, Akshan), ou lane où tu vas subir un gros burst (Fizz, Diana, Vex). Achète le Sceau noir au premier retour."
+    },
+    {
+      "id": "doran-blade",
+      "name": "Lame de Doran",
+      "items": ["Lame de Doran", "Potion de soin"],
+      "when": "Uniquement avec Conquérant et le build AD à l'impact, contre tanks et bruisers de mêlée (Galio, Sion, Yasuo, Irelia) : tu trades aux autos. En build AP, garde le Sceau noir."
+    }
   ],
   "builds": [
     {
       "id": "ap-burst",
       "name": "AP burst",
-      "when": "Build par défaut : tu veux tuer un carry en un combo.",
+      "when": "Par défaut, contre mages et assassins : tu tues un carry en un combo et tu enchaînes les resets. Le plus joué et le plus simple. Coiffe de Rabadon avant le Sablier si personne ne peut te plonger dessus.",
       "boots": "Chaussures de sorcier",
-      "core": ["Dent de Nashor", "Sablier de Zhonya", "Flamme-ombre"],
-      "next": ["Coiffe de Rabadon", "Bâton du Vide"],
+      "core": ["Fléau de liche", "Flamme-ombre", "Sablier de Zhonya"],
+      "next": ["Coiffe de Rabadon", "Bâton du vide"],
       "situational": [
-        { "item": "Sandales de Mercure", "when": "Beaucoup de contrôles en face." },
-        { "item": "Voile de la banshee", "when": "Un seul gros contrôle à bloquer avant ton entrée." }
+        { "item": "Voleur d'âmes de Mejai", "when": "Dès que tu as 10 charges de Sceau noir et que personne en face ne peut te tuer facilement. Si tu meurs souvent, passe ton tour." },
+        { "item": "Sandales de Mercure", "when": "Beaucoup de contrôles impossibles à esquiver, ou lane AP qui te domine (Akali, Fizz, LeBlanc). Sinon garde les Chaussures de sorcier." },
+        { "item": "Coques en acier", "when": "Lane contre un mid AD qui prend l'avantage : Talon, Qiyana, Naafiri, Irelia." },
+        { "item": "Protège-bras du savant", "when": "Tôt contre Zed ou un autre assassin AD qui te tue en lane. Il devient ensuite ton Sablier de Zhonya." },
+        { "item": "Voile de la banshee", "when": "Un seul gros contrôle à distance t'empêche d'entrer : le bouclier l'absorbe avant ton Shunpo." },
+        { "item": "Dent de Nashor", "when": "Avec Conquérant contre plusieurs tanks : dégâts continus aux autos. Prends alors le Bâton du vide à la place de Flamme-ombre." },
+        { "item": "Pistolame Hextech", "when": "Premier objet alternatif : omnivampirisme et ralentissement actif pour coller ta cible. Moins de burst et moins bon winrate que le Fléau de liche." }
+      ]
+    },
+    {
+      "id": "ad-onhit",
+      "name": "AD à l'impact",
+      "when": "Avec Conquérant : lane contre un tank ou un mid qui encaisse la magie (Galio, Sion, Malphite, Kassadin), deux tanks ou plus en face, ou équipe alliée pleine d'AP. Dégâts continus sans one-shot, plus dur à jouer.",
+      "boots": "Jambières gloutonnes",
+      "core": ["Tueur de krakens", "Lame du roi déchu", "Terminus"],
+      "next": ["Danse de la mort", "Jak'Sho, le Protéiforme"],
+      "situational": [
+        { "item": "Sandales de Mercure", "when": "À la place des Jambières gloutonnes contre beaucoup de contrôles ou de dégâts magiques." },
+        { "item": "Coques en acier", "when": "À la place des Jambières gloutonnes contre une équipe qui tape surtout aux attaques de base." },
+        { "item": "Hexplaque expérimentale", "when": "Variante sans tank en face : Tueur de krakens, Terminus, Danse de la mort puis Hexplaque, sans Lame du roi déchu." },
+        { "item": "Présage de Randuin", "when": "Contre deux carries à coups critiques ou plus. En 3e objet si ce sont eux qui te tuent." },
+        { "item": "Gueule de Malmortius", "when": "Contre un burst magique qui te tue avant la fin de ton combo." },
+        { "item": "Ange gardien", "when": "Tu portes la prime de ton équipe et le prochain fight décide de la partie." }
       ]
     }
   ],
   "summoners": {
     "default": ["flash", "ignite"],
-    "note": "Embrasement dans presque tous les matchups : il sécurise le premier kill qui lance tes resets."
+    "note": "Embrasement dans presque toutes les parties (94 % des Katarina) : il finit le kill qui lance tes resets, même quand tu dois ressortir. Téléportation seulement dans une lane que tu vas subir (Viktor, Aurora, LeBlanc), pour ne pas perdre de vagues."
   },
   "gameplan": {
     "early": [
-      "Farme au Q jusqu'au niveau 3 et accepte de perdre quelques sbires contre les mages.",
-      "Regarde la carte après chaque vague poussée : une escarmouche en rivière vaut plus qu'un trade en lane."
+      "Niveau 1 : last-hit au Q sans échanger. Contre un mage, perds quelques sbires plutôt que des PV. 60 à 70 sbires à 10 minutes reste un score correct sur Katarina si tu as joué tes roams.",
+      "Niveaux 2 et 3 : trade court juste après qu'il a utilisé son contrôle ou son sort principal sur la vague. Sans cette ouverture, tu farmes et tu attends.",
+      "Avant d'entrer, prépare ta sortie : une dague côté tour ou le W encore disponible. Shunpo vers l'avant sans rien derrière toi, c'est le gank qui te tue.",
+      "Niveaux 4 et 5 : pousse la vague, puis roam court. Après le niveau 3, 2 minutes en lane te donnent 1 minute hors lane sans pénalité de quête (60 secondes au maximum).",
+      "Niveau 6 : s'il n'a pas de contrôle, all-in. Sinon pousse et descends bot, ultime prêt : attends que leur support utilise son contrôle, puis Shunpo sur l'ADC et Lotus mortel."
     ],
     "mid": [
-      "Pousse ta vague puis déplace-toi avec ton jungler vers le prochain objectif.",
-      "Cherche les combats courts à 2 ou 3 où tu peux prendre un premier reset."
+      "Pousse la vague du mid avant chaque objectif, puis rejoins la rivière par le brouillard. Ne lance jamais toi-même le dragon ou le Héraut : attends dans un buisson que ton jungler ou ton support engage.",
+      "Joue les escarmouches à 2v2 et 3v3 : reste à portée de Shunpo, hors de vue, et entre sur la première cible entamée. C'est là que tes resets valent le plus.",
+      "Tu n'es pas un split pusher. Prends la vague de côté, pousse-la au-delà de la rivière, puis reviens vers ton équipe avant le prochain objectif.",
+      "Ne plonge sous une tour adverse qu'avec le Sablier de Zhonya ou après l'engage de ton équipe. Seul et sans Sablier, tu donnes ta prime.",
+      "Après un kill en sidelane, regarde tes cooldowns. Pas de Shunpo ni de dague au sol : tu pars, même si le suivant a l'air tuable."
     ],
     "late": [
-      "Reste hors de vue sur un flanc et entre quand les contrôles sont utilisés.",
-      "Ne commence jamais le fight : tu le termines."
+      "Ne reste pas avec ton équipe au début du fight. Mets-toi dans un buisson ou derrière un mur sur le flanc, avec une balise de contrôle dedans, et saute sur leur backline quand elle passe.",
+      "Règle des 3 secondes : laisse le fight commencer, compte jusqu'à 3, vérifie que les contrôles sont partis, puis entre. Première cible : l'ADC, sinon le support ou le mid.",
+      "N'utilise pas le Sablier de Zhonya ou le Saut éclair juste après avoir entamé une cible : si elle meurt plus de 3 secondes après ton dernier coup, tu perds le reset.",
+      "Avec une prime sur la tête, plus de pick en solo. Tu joues chaque Baron et chaque dragon avec ton équipe, et tu laisses l'autre équipe faire l'erreur.",
+      "Tu pèses jusqu'au bout tant que le fight est groupé : trois champions dans ton Lotus mortel valent mieux qu'un duel. Ne pars pas chercher un 1v1 isolé comme tu le ferais sur Zed."
     ]
   },
   "teamfight": [
-    "Compte les contrôles adverses avant d'entrer. S'il en reste un pour toi, attends.",
-    "Vise la cible la plus basse en vie, pas forcément le carry : le premier reset ouvre tout le reste."
+    "Entrer en deuxième, c'est déjà ton réflexe : garde-le. Ajoute une vérification avant de sauter : quels contrôles peuvent encore couper ton Lotus mortel ? S'il en reste un pour toi, attends.",
+    "Entre par le côté ou par derrière, jamais à travers leur frontline : ton Shunpo doit arriver sur l'ADC ou le support, pas sur le tank.",
+    "Priorité : ADC, support, mid, jungler, top. Mais une cible presque morte à portée passe avant tout : c'est le premier reset qui ouvre les suivants.",
+    "Reste sur ta cible jusqu'à sa mort. L'Embrasement te permet de ressortir tout en restant sur le kill, mais partir trop tôt te coûte le reset.",
+    "Si ton équipe perd le fight avant ton entrée, n'entre pas. Vivant, tu défends la vague suivante. Mort, tu donnes une prime en plus."
   ],
   "mistakes": [
-    "Entrer en premier dans un teamfight.",
-    "Lancer le Lotus mortel sans avoir ramassé tes dagues.",
-    "Rester en lane au lieu de suivre une escarmouche à côté."
+    "Entrer en premier. Tu prends tous les contrôles, ton ultime est coupé et ton équipe joue le fight à quatre.",
+    "Lancer le Lotus mortel trop tôt, alors qu'un contrôle adverse est encore disponible ou que la cible peut sortir de la zone d'un dash.",
+    "Utiliser Shunpo pour avancer sans dague derrière toi ni W disponible : plus de sortie, et tu meurs au premier gank.",
+    "Rester après un kill sans cooldowns pour en chercher un de plus, et rendre ta prime avec tes charges de Sceau noir.",
+    "Farmer ta lane quand une escarmouche éclate à côté. Ou l'inverse : passer des minutes hors lane avant la fin de ta quête et retarder tes bottes améliorées.",
+    "Aller ramasser une dague au milieu de sa vague quand son contrôle est disponible : il t'attend dessus avec tout son combo."
   ],
   "draft_advice": {
     "pickWhen": [
-      "L'équipe adverse a peu de contrôles ciblés.",
-      "Il y a plusieurs cibles fragiles en face."
+      "L'équipe adverse a peu de contrôles instantanés et plusieurs cibles fragiles : mages immobiles, ADC sans dash.",
+      "Ton équipe a une frontline ou un engage qui commence les fights à ta place (Amumu, Leona, Malphite).",
+      "Le mid adverse joue à distance et aux skillshots, tu le punis dès qu'il rate : Syndra, Orianna, Hwei, Taliyah, Ezreal. Ils font partie de tes meilleurs winrates.",
+      "Leur botlane est fragile et sans contrôle fiable : tes roams au niveau 6 la tuent."
     ],
     "avoidWhen": [
-      "Trois contrôles ciblés ou plus en face.",
-      "Ton équipe n'a aucune frontline pour ouvrir le fight à ta place."
+      "Trois contrôles ciblés ou instantanés en face (Lissandra, Annie, Malzahar, Leona, Nautilus) : ton ultime ne sortira jamais en entier.",
+      "Ton équipe n'a ni frontline ni engage : personne ne commence le fight, et tu ne peux pas le faire.",
+      "Le mid adverse est déjà Galio, Vladimir, Annie ou Kassadin : tes pires winrates parmi les mids courants.",
+      "Ton équipe est déjà pleine d'AP : ils empilent la résistance magique. Si tu la joues quand même, pars sur le build AD à l'impact."
     ],
     "bans": [
-      { "champion": "Galio", "why": "Provocation, résistance magique et ultime qui suit tous tes roams." },
-      { "champion": "Vex", "why": "Sa peur passive punit chacun de tes Shunpo." }
+      { "champion": "Galio", "why": "Ton contre le plus dur selon les guides haut elo, 47,5 % de winrate. Il encaisse les dégâts magiques, sa provocation coupe ton ultime et son ultime annule tes roams." },
+      { "champion": "Vladimir", "why": "Ton pire winrate parmi les mids courants (47 %). Bain de sang le rend inciblable pendant ton Lotus mortel et il se soigne de tous tes trades." },
+      { "champion": "Yasuo", "why": "Le plus joué de tes matchups difficiles (48,9 %). Mur de vent bloque ta Lame rebondissante et les couteaux du Lotus mortel." },
+      { "champion": "Annie", "why": "47,8 % de winrate. Son étourdissement ciblé ne s'esquive pas : il coupe ton Lotus mortel et elle te tue dans la foulée." },
+      { "champion": "Kassadin", "why": "47,9 % de winrate. Il subit moins de dégâts magiques et son Orbe du Néant interrompt ton ultime. À jouer en AD à l'impact si tu tombes dessus." }
     ]
   },
   "quiz": [
-    { "q": "Quel est le rôle de Katarina en teamfight ?", "a": "Entrer en deuxième, après les contrôles adverses, et enchaîner les resets." },
-    { "q": "Qu'est-ce qui annule le Lotus mortel ?", "a": "N'importe quel contrôle qui t'interrompt : étourdissement, silence, projection, peur…" },
-    { "q": "D'où viennent la plupart de tes dégâts ?", "a": "Des dagues ramassées au sol, pas des sorts eux-mêmes." }
+    { "q": "Quelle condition faut-il pour que Voracité te rende tes sorts ?", "a": "Avoir blessé le champion dans les 3 secondes avant sa mort. Tu gagnes alors 15 secondes sur tous tes cooldowns. Un coup donné plus tôt ne compte pas." },
+    { "q": "Où tombe la dague de la Lame rebondissante, et combien de temps reste-t-elle ?", "a": "Derrière la première cible touchée, à l'opposé de toi, environ 1 seconde après l'impact. Elle reste 4 secondes au sol." },
+    { "q": "Niveau 2, tu as Q et E contre un mage. Quel est ton trade court ?", "a": "Q, Shunpo sur la dague dès qu'elle est tombée, une auto, puis tu recules. La dague et l'auto déclenchent l'Électrocution." },
+    { "q": "Ton Shunpo est en cooldown et tu dois rentrer dans le fight. Comment le récupérer ?", "a": "W, reste sur place 1,25 seconde et ramasse la dague : elle rend presque tout le cooldown de Shunpo." },
+    { "q": "Qu'est-ce qui arrête le Lotus mortel ?", "a": "Tout contrôle qui interrompt une canalisation, mais aussi toi : te déplacer ou lancer un sort le coupe. Compte leurs contrôles avant de le lancer." },
+    { "q": "Le teamfight commence. Que fais-tu pendant les premières secondes ?", "a": "Tu attends sur un flanc, hors de vue, environ 3 secondes, le temps que les contrôles sortent. Puis tu entres sur l'ADC ou sur une cible entamée." },
+    { "q": "Quel départ contre un mage qui te harcèle à distance ?", "a": "Bouclier de Doran et une potion, puis Sceau noir au premier retour. Le Sceau noir d'entrée, c'est pour les lanes où tu peux jouer ton niveau 3." },
+    { "q": "Quand passer sur le build AD à l'impact ?", "a": "Avec Conquérant, contre un tank ou un mid qui encaisse la magie (Galio, Kassadin), deux tanks ou plus en face, ou une équipe alliée pleine d'AP. Sinon, AP burst." },
+    { "q": "À quel moment acheter le Voleur d'âmes de Mejai ?", "a": "Quand tu as 10 charges de Sceau noir et que personne en face ne peut te tuer facilement. Si tu meurs souvent, garde ton or pour un autre objet." },
+    { "q": "Combien de temps peux-tu roam sans pénalité sur ta quête de mid ?", "a": "Après le niveau 3, 2 minutes en lane te donnent 1 minute hors lane, 60 secondes au maximum. Pousse, roam court, reviens." }
   ],
-  "sources": []
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "opgg-katarina-mid-26-24",
+    "lolalytics-emerald-plus",
+    "ugg-katarina-mid-26-24",
+    "skill-capped-katarina-26-23",
+    "principeq-mobafire-26-15",
+    "sko585-mobafire-katablade",
+    "mobalytics-katarina-build-26-1",
+    "lol-wiki-katarina",
+    "ronges1-katarina-sheet-s12"
+  ]
 }

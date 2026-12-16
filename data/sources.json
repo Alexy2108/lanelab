@@ -1,0 +1,413 @@
+[
+  {
+    "id": "brokenmeta-twitch-26-24",
+    "title": "Twitch ADC Build & Guide (brokenmeta.gg)",
+    "url": "https://brokenmeta.gg/en/league/guide/twitch/",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "note": "2026-12-07, patch 26.24"
+  },
+  {
+    "id": "champbop-adc-matchup-guide",
+    "title": "The Complete ADC Matchup Guide",
+    "url": "https://champbop.com/league-of-legends/the-complete-adc-matchup-guide-for-season-14/",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Gon (ChampBop)",
+    "note": "2024-06 (page updated 2026-12-08), patch unknown (season 14 text)"
+  },
+  {
+    "id": "daito-mobafire-akali",
+    "title": "[13.23] Challenger Mid/Top Akali guide - In depth",
+    "url": "https://www.mobafire.com/league-of-legends/build/13-23-challenger-mid-top-akali-guide-by-daito-in-depth-627712",
+    "kind": "guide",
+    "champions": [
+      "Akali"
+    ],
+    "author": "daitolol",
+    "note": "2024-08 (last update), patch 14.15, Challenger EUW (peak 1011 LP S13), long-time EUW rank 1 Akali"
+  },
+  {
+    "id": "doxamid-mobafire-akali",
+    "title": "[26.10] Akali mid guide - former pro & challenger",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-06-akali-mid-guide-former-pro-amp-challenger-in-depth-guide-651586",
+    "kind": "guide",
+    "champions": [
+      "Akali"
+    ],
+    "author": "DoxaMid",
+    "note": "2026-05-19, patch 26.10, claims Challenger / former pro (unverified)"
+  },
+  {
+    "id": "emiru-jinx-to-diamond-guide",
+    "title": "[S11] Jinx to Diamond Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/543683",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Emiru",
+    "note": "2021-02, patch S11, Diamond 2 peak, top-100 Jinx Aug 2019"
+  },
+  {
+    "id": "kazuki-mobafire-26-23",
+    "title": "Katarina guide 26.23 (Kazuki Shroudo)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-12-acee1s-katarina-guide-649538",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Kazuki Shroudo",
+    "note": "2026-11-29, patch 26.23, Challenger (badge on page)"
+  },
+  {
+    "id": "kingamazin-challenger-jinx-guide",
+    "title": "Challenger Jinx Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/challenger-jinx-guide-595454",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Kingamazin",
+    "note": "unknown (season 11 era), patch unknown (season 11), Challenger ADC main, GM+ for 3 years"
+  },
+  {
+    "id": "lol-wiki-katarina",
+    "title": "Katarina (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Katarina",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-emerald-plus",
+    "title": "Lolalytics : winrates par matchup",
+    "url": "https://lolalytics.com/",
+    "kind": "stats",
+    "champions": [
+      "Katarina",
+      "Akali",
+      "Zed",
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "note": "Patch 26.24, Émeraude+, relevé le 16 décembre 2026"
+  },
+  {
+    "id": "matchupcoach-zed-vs-ahri",
+    "title": "Zed vs Ahri Mid Matchup",
+    "url": "https://matchupcoach.gg/matchup/mid/zed-vs-ahri/",
+    "kind": "guide",
+    "champions": [
+      "Zed"
+    ],
+    "author": "MatchupCoach.gg (no named author, possibly generated)",
+    "note": "2026-09-23, patch 26.15"
+  },
+  {
+    "id": "mobafire-saiyan-samira",
+    "title": "Samira build guide (Mobafire 648957)",
+    "url": "https://www.mobafire.com/league-of-legends/build/samira-build-guide-648957",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "TwTv Saiyan",
+    "note": "2025-08"
+  },
+  {
+    "id": "mobafire-samira-s13-comments",
+    "title": "Samira S13 guide (Mobafire 627571)",
+    "url": "https://www.mobafire.com/league-of-legends/build/samira-s13-guide-627571",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "note": "unknown (S13, 2023), patch S13"
+  },
+  {
+    "id": "mobafire-twitch-lewistherat-13-24",
+    "title": "[13.24] Twitch's Guide + Matchup sheets",
+    "url": "https://www.mobafire.com/league-of-legends/build/12-12-twitchs-guide-matchup-sheets-613281",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "LewisTheRat",
+    "note": "2023-12, patch 13.24"
+  },
+  {
+    "id": "mobalytics-akali-counters",
+    "title": "Mobalytics Akali mid counters",
+    "url": "https://mobalytics.gg/lol/champions/akali/counters?s_role=MID",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Mobalytics",
+    "note": "patch 16.9 (=26.9), n/a"
+  },
+  {
+    "id": "mobalytics-counter-samira",
+    "title": "How to counter Samira (Mobalytics)",
+    "url": "https://mobalytics.gg/blog/lol-how-to-counter-samira/",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Mobalytics",
+    "note": "2025-10 (stated; content cites patch 10.19)"
+  },
+  {
+    "id": "mobalytics-katarina-build-26-1",
+    "title": "Mobalytics : Katarina mid builds",
+    "url": "https://mobalytics.gg/lol/champions/katarina/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-01, patch 26.1"
+  },
+  {
+    "id": "mobalytics-katarina-mid",
+    "title": "Mobalytics Katarina mid guide",
+    "url": "https://mobalytics.gg/lol/champions/katarina/guide/mid",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Mobalytics"
+  },
+  {
+    "id": "mobalytics-twitch-guide",
+    "title": "Mobalytics Twitch guide",
+    "url": "https://mobalytics.gg/lol/champions/twitch/guide",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Mobalytics",
+    "note": "patch S26"
+  },
+  {
+    "id": "mobatrainer-akali",
+    "title": "MOBA Trainer Akali vs X (mid) matchup pages",
+    "url": "https://www.mobatrainer.com/lol/champions/akali/matchup-akali-vs-sylas-tips",
+    "kind": "wiki",
+    "champions": [
+      "Akali"
+    ],
+    "author": "MOBA Trainer, data credited to unnamed Akali OTPs",
+    "note": "2026-11 to 2026-12-11, patch 26.22-26.24, unknown (anonymous OTP contributions)"
+  },
+  {
+    "id": "mooostache-mobafire-2019",
+    "title": "Katarina guide (MOOOOOSTACHE)",
+    "url": "https://www.mobafire.com/league-of-legends/build/katarina-guide-ooo-562441",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "MOOOOOSTACHE",
+    "note": "2019-11-25, patch unknown (2019)"
+  },
+  {
+    "id": "opgg-katarina-mid-26-24",
+    "title": "OP.GG : Katarina mid, runes et objets (Émeraude+)",
+    "url": "https://op.gg/lol/champions/katarina/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "principeq-mobafire-26-15",
+    "title": "Katarina guide 26.15 all matchups (PrincipeQ)",
+    "url": "https://www.mobafire.com/league-of-legends/build/katarina-guide-26-15-all-matchups-653241",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "PrincipeQ",
+    "note": "2026-08-11, patch 26.15"
+  },
+  {
+    "id": "riot-dev-s1-2027",
+    "title": "TL;DW: Season 1 2027 Dev Update",
+    "url": "https://leagueoflegends.com/en-us/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001",
+    "kind": "official",
+    "champions": [],
+    "author": "Riot Games",
+    "note": "2026-11"
+  },
+  {
+    "id": "riot-patch-26-1",
+    "title": "Patch 26.1 Notes (League of Legends)",
+    "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-26-1-notes/",
+    "kind": "official",
+    "champions": [],
+    "author": "Riot Games",
+    "note": "2026-01"
+  },
+  {
+    "id": "riot-patch-26-24",
+    "title": "Patch 26.24 Notes (League of Legends)",
+    "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/",
+    "kind": "official",
+    "champions": [],
+    "author": "Riot Games",
+    "note": "2026-12"
+  },
+  {
+    "id": "riot-patch-26-9",
+    "title": "Patch 26.9 Notes (League of Legends)",
+    "url": "https://leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-9-notes",
+    "kind": "official",
+    "champions": [],
+    "author": "Riot Games",
+    "note": "2026-04"
+  },
+  {
+    "id": "ronges1-katarina-sheet-s12",
+    "title": "Katarina Matchup Sheet S12",
+    "url": "https://docs.google.com/spreadsheets/d/1vVWUxBABk6vjdNdZHUIhUbOqbY1IZlb_9qVCTRYwO_o/edit",
+    "kind": "sheet",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "ronges1 (Twitch/Twitter/YouTube handle in the sheet)",
+    "note": "2022-02-12 (last update stated 12/02/2022), patch Season 12 (2022), very old, unknown (sheet gives none)"
+  },
+  {
+    "id": "skill-capped-katarina-26-23",
+    "title": "Katarina Mid Build Guide - Patch 26.23 (Skill-Capped)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/katarina",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Skill-Capped (written by Challenger players, unnamed)",
+    "note": "2026-12, patch 26.23"
+  },
+  {
+    "id": "skill-capped-twitch-26-23",
+    "title": "Twitch ADC Build Guide - Patch 26.23",
+    "url": "https://www.skill-capped.com/lol/guides/builds/twitch/adc",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Skill-Capped (written by Challenger players, unnamed)",
+    "note": "2026-12, patch 26.23, Challenger (claimed, unnamed)"
+  },
+  {
+    "id": "sko585-mobafire-katablade",
+    "title": "Katablade guide for matchups/builds",
+    "url": "https://www.mobafire.com/league-of-legends/build/katablade-guide-for-matchups-builds-652463",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "SKO585",
+    "note": "2026-06"
+  },
+  {
+    "id": "tacter-best-supports-samira",
+    "title": "Best supports to pair with Samira (Tacter)",
+    "url": "https://tacter.com/lol/guides/best-supports-to-pair-with-samira-in-league-of-legends-8fce93f1",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Cheng (signed)"
+  },
+  {
+    "id": "turbosmurfs-best-support-samira",
+    "title": "Best Support for Samira in 2026: Duo Win Rates by Rank",
+    "url": "https://turbosmurfs.gg/article/best-support-for-samira",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Turbosmurfs",
+    "note": "2026-10-15, patch 26.20, n/a (win-rate data)"
+  },
+  {
+    "id": "ugg-katarina-mid-26-24",
+    "title": "U.GG : Katarina mid build, variantes AD et On Hit",
+    "url": "https://u.gg/lol/champions/katarina/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "v222-mobafire-26-14",
+    "title": "[ALL MATCHUPS] [26.13] ZED Guide 2000LP+ EUW Challenger",
+    "url": "https://www.mobafire.com/league-of-legends/build/all-matchups-26-13-zed-guide-2000lp-euw-challenger-652354",
+    "kind": "guide",
+    "champions": [
+      "Zed"
+    ],
+    "author": "V222",
+    "note": "2026-07 (updated 2026-07-17), patch 26.14, Challenger EUW (claimed, 2000 LP peak)"
+  },
+  {
+    "id": "wiki-dragon-pit",
+    "title": "Dragon pit (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Dragon_pit",
+    "kind": "wiki",
+    "champions": [],
+    "author": "League of Legends Wiki",
+    "note": "2026-12"
+  },
+  {
+    "id": "wiki-experience",
+    "title": "Experience (champion) (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Experience_(champion)",
+    "kind": "wiki",
+    "champions": [],
+    "author": "League of Legends Wiki",
+    "note": "2026-12"
+  },
+  {
+    "id": "wiki-katarina-death-lotus",
+    "title": "Katarina, Death Lotus (League of Legends Wiki, ability data)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Katarina/Death_Lotus",
+    "kind": "wiki",
+    "champions": [],
+    "author": "League of Legends Wiki",
+    "note": "2026-12"
+  },
+  {
+    "id": "wiki-minion",
+    "title": "Minion (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Minion_(League_of_Legends)",
+    "kind": "wiki",
+    "champions": [],
+    "author": "League of Legends Wiki",
+    "note": "2026-12"
+  },
+  {
+    "id": "wiki-role-quests",
+    "title": "Role Quests (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Role_Quests",
+    "kind": "wiki",
+    "champions": [],
+    "author": "League of Legends Wiki",
+    "note": "2026-12"
+  }
+]

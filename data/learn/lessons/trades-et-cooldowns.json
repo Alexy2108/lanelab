@@ -1,36 +1,75 @@
 {
   "schema": 1,
   "id": "trades-et-cooldowns",
-  "title": "Trader sur ses cooldowns",
-  "category": "combat",
+  "title": "Gagner tes trades",
+  "category": "lane",
   "forRole": "all",
   "patch": "26.24",
-  "draft": true,
-  "summary": "Un bon trade commence quand son sort important vient de partir, pas quand tu en as envie.",
+  "summary": "Un trade se gagne avant de taper : son sort clé en cooldown, plus de sbires que lui, un niveau au moins égal.",
   "tldr": [
-    "Repère LE sort qui te fait perdre le trade et attends qu'il soit utilisé.",
-    "Trade quand il va chercher un sbire : il ne peut pas taper deux cibles à la fois.",
-    "Arrête le trade dès que tes sorts sont en cooldown."
+    "Trade seulement avec un avantage : son sort clé parti, un niveau d'avance ou plus de sbires que lui.",
+    "Tape quand il prend un dernier coup : son attaque est occupée, il ne peut pas répondre.",
+    "Une attaque ou un sort ciblé sur lui envoie ses sbires sur toi. Aux premiers niveaux, ça décide du trade.",
+    "Trade gagné : pousse la vague, puis rentre ou bouge. Le kill attend le retour de tes sorts."
   ],
   "sections": [
     {
-      "title": "La fenêtre",
+      "title": "Les trois feux verts",
       "body": [
-        { "p": "Chaque champion a un sort qui décide de ses trades : un contrôle, un bouclier, un dash. Tant qu'il est disponible, tu joues sur la défensive. Dès qu'il est en cooldown, tu as quelques secondes où il ne peut plus te punir. Les fiches de matchup te donnent ce sort dans la case Danger." },
-        { "tip": "Dis le cooldown à voix haute quand le sort part. Compter jusqu'à dix t'évite d'engager une seconde trop tard." }
+        { "p": "Avant d'avancer, vérifie trois choses. Il t'en faut au moins une pour toi, et aucune contre toi." },
+        { "list": [
+          "Cooldown : son sort à respecter vient de partir. C'est celui de la case Danger de ta fiche. Tant qu'il l'a, tu ne trades pas.",
+          "Sbires : ta vague est plus grosse que la sienne, ou tu te bats au milieu de tes sbires, pas des siens.",
+          "Niveau : tu viens de prendre un niveau avant lui, surtout le 2, le 3 ou le 6."
+        ] },
+        { "tip": "Compte son cooldown à voix haute. Le temps exact est dans « Sorts à surveiller » sur la fiche. Charme (E) d'Ahri : 12 secondes. Tu as 12 secondes pour trade, pas 13." }
       ]
     },
     {
-      "title": "Les sbires comptent",
+      "title": "L'aggro des sbires",
       "body": [
-        { "p": "Avant le niveau 6, une vague de six sbires fait plus de dégâts qu'un champion. Si tu attaques ton adversaire au milieu de ses sbires, ils te ciblent tous. Trade quand ta vague est plus grosse que la sienne, ou recule d'un pas pour sortir de leur portée." },
-        { "warn": "Ne poursuis pas un trade gagné jusque sous sa tour : la moitié des morts en lane viennent d'un trade qui aurait dû s'arrêter deux secondes plus tôt." }
+        { "p": "Quand tu touches un champion avec une attaque de base ou un sort ciblé, ses sbires proches te prennent pour cible. Aux premiers niveaux, une vague entière qui te tape fait plus mal que ses sorts. Un sort de zone ou un skillshot ne déclenche rien." },
+        { "list": [
+          "Trade quand ses sbires sont presque morts, ou du côté de la vague où il n'y en a pas.",
+          "Après ton attaque, recule dans un buisson ou derrière ta vague : les sbires te lâchent.",
+          "Zed : Shuriken-rasoir (Q) est un skillshot, il n'attire pas les sbires. Tes attaques de base, si.",
+          "En botlane, vous êtes deux à prendre l'aggro, ou deux à la donner. Ne commencez pas un combat au milieu de leur vague."
+        ] }
+      ]
+    },
+    {
+      "title": "Trade court ou trade long",
+      "body": [
+        { "p": "Un trade court, c'est ton combo puis tu recules avant sa réponse. Un trade long, c'est rester au contact pendant que les sorts reviennent. Joue celui que ton champion gagne." },
+        { "list": [
+          "Zed, Katarina, Akali avant le niveau 6 : trade court. Combo, recule, attends tes sorts.",
+          "Contre un champion à dégâts continus, ne reste jamais au contact une fois tes sorts partis.",
+          "ADC : une attaque de base chaque fois qu'il prend un dernier coup, puis tu reprends ta place. Le trade long se décide avec ton support, pas seul.",
+          "Tes sorts sont partis et il n'est pas mort : tu recules. C'est lui qui a la fenêtre maintenant."
+        ] },
+        { "tip": "Avec Électrocution, il te faut trois coups distincts sur lui. Prépare le premier de loin et n'avance que pour les deux derniers." },
+        { "warn": "Ne trade pas dans le brouillard. Vague qui avance, jungler adverse invisible : un trade gagné devient un gank perdu." }
+      ]
+    },
+    {
+      "title": "Transformer un trade gagné",
+      "body": [
+        { "p": "Un trade gagné ne donne pas un kill, il donne la priorité : il a moins de PV que toi, donc il doit reculer. Sers-t'en tout de suite." },
+        { "list": [
+          "Pousse la vague sous sa tour : il perd des sbires, ou des PV en venant les chercher.",
+          "Puis choisis : retour en base avec plus d'or que lui, roam, ou balise profonde.",
+          "Le kill vient au deuxième trade gagné, quand il est assez bas pour ton combo et que tes sorts sont revenus."
+        ] },
+        { "warn": "Ne poursuis pas un trade gagné jusque sous sa tour avec tes sorts en cooldown. C'est là que la lane se retourne." }
       ]
     }
   ],
   "quiz": [
-    { "q": "Quel est le meilleur moment pour trader contre un champion à contrôle ?", "a": "Juste après qu'il a utilisé ou raté son contrôle : il ne peut plus te punir pendant le cooldown." },
-    { "q": "Pourquoi éviter de trader au milieu de ses sbires avant le niveau 6 ?", "a": "Toute sa vague te cible : elle fait souvent plus de dégâts que le champion lui-même." }
+    { "q": "Ton adversaire vient de rater son sort clé, mais sa vague est deux fois plus grosse que la tienne. Tu trades ?", "a": "Seulement de loin, sans attaque de base. Au contact, ses sbires te font perdre le trade malgré le cooldown. Attends que sa vague diminue ou bats-toi dans tes sbires." },
+    { "q": "Quel est le meilleur moment pour mettre une attaque de base à l'ADC adverse ?", "a": "Quand il lance son attaque pour un dernier coup : son attaque est occupée, il ne peut pas te répondre tout de suite." },
+    { "q": "Trade gagné : il est à 40 % de PV, toi à 80 %, mais tes sorts sont en cooldown. Que fais-tu ?", "a": "Tu pousses la vague sous sa tour avec ta priorité, puis tu rentres ou tu bouges. Tu ne retournes au kill que quand ton combo est revenu." },
+    { "q": "Tu touches tes sorts aux niveaux 1 à 3 et tu perds quand même tes trades. Quelle est la cause la plus fréquente ?", "a": "L'aggro : une attaque ou un sort ciblé sur lui envoie toute sa vague sur toi. Tape quand ses sbires sont peu nombreux, ou recule aussitôt dans un buisson." },
+    { "q": "Tu viens d'envoyer tout ton combo et il lui reste un quart de ses PV. Tu restes au contact pour finir à l'attaque de base ?", "a": "Non, sauf s'il n'a plus aucun sort. Sans tes sorts, c'est lui qui a la fenêtre : recule, attends ton combo, et reviens le finir." }
   ],
   "sources": []
 }

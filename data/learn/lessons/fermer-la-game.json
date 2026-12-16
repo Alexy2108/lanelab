@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "fermer-la-game",
+  "title": "Finir la game avant qu'elle traîne",
+  "category": "macro",
+  "forRole": "all",
+  "patch": "26.24",
+  "summary": "Une avance qui ne tue pas de tours finit par s'égaliser : chaque kill doit acheter un objectif, chaque objectif doit ouvrir leur base.",
+  "tldr": [
+    "Après chaque combat gagné, une seule question : qu'est-ce qu'on prend maintenant ?",
+    "Le Baron Nashor apparaît à 20:00. Un pick après 20:00 vaut un Nashor, un Nashor vaut un inhibiteur.",
+    "Avant de forcer, pousse les vagues de côté. On ne finit pas une partie sans sbires.",
+    "En avance, plus de pile ou face : pas de combat sans vision, ni sans objectif derrière."
+  ],
+  "sections": [
+    {
+      "title": "Pourquoi tes games durent",
+      "body": [
+        { "p": "Avec Akali et Zed, tu gagnes la lane, puis la partie s'installe. Presque toujours pour la même raison : l'avance est dépensée en kills, pas en bâtiments. Un kill sans tour derrière ne change rien à la carte. Dix minutes plus tard, leurs carrys ont leurs objets et ton assassin pèse moins." },
+        { "list": [
+          "Chasser un fuyard pendant qu'une tour est libre.",
+          "Rentrer en base à cinq après un combat gagné, sans rien prendre.",
+          "Se regrouper en mid et attendre que quelque chose se passe."
+        ] },
+        { "tip": "Ce sont les trois fuites à repérer dans tes replays. Si tu en vois une, tu sais pourquoi la partie a duré." }
+      ]
+    },
+    {
+      "title": "Un kill doit acheter quelque chose",
+      "body": [
+        { "p": "Un adversaire mort, c'est un avantage numérique pendant son temps de réapparition. Ce temps s'allonge avec les niveaux : court en début de partie, très long en fin de partie. Regarde les chronos de mort avec Tab et choisis ce qui tient dedans." },
+        { "list": [
+          "Un mort en début de partie : des plaques, ou le dragon si c'est leur jungler ou leur botlane.",
+          "Un ou deux morts en milieu de partie : une tour, puis une balise profonde.",
+          "Un ou deux morts après 20:00 : le Baron Nashor, si votre vague de mid est poussée.",
+          "Trois morts ou plus en fin de partie, avec une vague devant vous : leur base. On tape les bâtiments, pas les survivants."
+        ] },
+        { "warn": "Ne restez pas à quatre devant leur base sans vague de sbires. C'est là que les parties gagnées se retournent." }
+      ]
+    },
+    {
+      "title": "Préparer la fin : les vagues d'abord",
+      "body": [
+        { "list": [
+          "Avant un Nashor ou un siège, pousse les deux vagues de côté. Elles arrivent sur leurs tours pendant que vous êtes groupés : ils doivent choisir quoi défendre.",
+          "Avec le buff du Nashor, restez près de vos sbires : ce sont eux qui prennent les tours. Répartissez-vous sur deux lanes plutôt que cinq sur une.",
+          "Un inhibiteur détruit envoie des super-sbires à chaque vague dans cette lane. Prenez-en un, puis jouez le prochain objectif pendant que la vague pousse seule.",
+          "Achetez avant de forcer. Un siège avec de l'or non dépensé est un siège à moitié."
+        ] }
+      ]
+    },
+    {
+      "title": "Ton rôle dans la fermeture",
+      "body": [
+        { "list": [
+          "Assassin : ton travail est le pick qui précède l'objectif. Dans la minute avant le Nashor ou le dragon, cherche une cible isolée dans leur jungle, avec vision. Un mort, puis l'objectif.",
+          "Assassin avec une prime sur la tête : ta mort est leur meilleur retour. Pas de plongeon seul, pas de combat sans sortie.",
+          "ADC : c'est toi qui tues les tours et le Nashor. Après un combat gagné, tu vas à la tour, même si un kill est à portée.",
+          "Jinx et Twitch deviennent plus forts avec le temps : une partie longue ne joue pas contre vous. Ne force pas un combat perdu d'avance pour « finir vite »."
+        ] },
+        { "tip": "Tu ne sais pas quoi faire après 20 minutes ? Trois questions, dans l'ordre : quel objectif dans la prochaine minute, quelle vague n'est pas poussée, où est leur carry." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Vous tuez deux adversaires à 21 minutes près de la mid. Un troisième s'enfuit à mi-vie. Que fais-tu ?", "a": "Tu laisses le fuyard. Vous poussez la vague de mid et vous partez au Baron Nashor, disponible depuis 20:00. Un kill de plus n'achèterait rien de mieux." },
+    { "q": "Vous avez le buff du Nashor. Comment vous répartissez-vous ?", "a": "Sur deux lanes, près de vos sbires renforcés, avec les vagues de côté poussées avant. À cinq dans une seule lane, ils défendent à cinq et le buff s'écoule." },
+    { "q": "Tu es Zed, 8 kills et une grosse prime. Leur ADC farme seul une vague de côté et tu ne vois que lui sur la carte. Tu y vas ?", "a": "Non. En avance, ta mort leur donne ta prime et relance leur partie. Tu attends de voir au moins trois ennemis ailleurs, ou tu y vas avec ton équipe." },
+    { "q": "Vous prenez un inhibiteur à 24 minutes et ils réapparaissent tous. Vous continuez vers le Nexus ?", "a": "Non. Vous reculez, vous laissez les super-sbires pousser cette lane à chaque vague, et vous jouez le prochain objectif. Ils devront défendre à deux endroits." },
+    { "q": "Combat gagné à 4 contre 1 en fin de partie. Tu es ADC et leur dernier joueur fuit vers sa base. Sur quoi tapes-tu ?", "a": "Sur les bâtiments, avec la vague : tours, inhibiteur, puis Nexus si les chronos de mort le permettent. Un joueur seul ne peut rien défendre." }
+  ],
+  "sources": ["riot-patch-26-1"]
+}

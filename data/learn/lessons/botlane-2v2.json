@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "botlane-2v2",
+  "title": "Le 2v2 en botlane",
+  "category": "lane",
+  "forRole": "adc",
+  "patch": "26.24",
+  "summary": "En botlane, tu joues contre deux portées d'engage, pas contre un champion : le niveau 2, la vague et ton support décident de tout.",
+  "tldr": [
+    "La course au niveau 2 se joue sur la première vague : décidez avant les sbires si vous la poussez ou si vous la laissez.",
+    "Connais la portée de leur engage et ne reste jamais dans son axe sans protection.",
+    "Ton support est ta portée d'action : il avance, tu peux avancer. Il est parti, tu farmes sous ta tour.",
+    "Leur engage raté, c'est ta fenêtre : avance pendant son cooldown."
+  ],
+  "sections": [
+    {
+      "title": "La course au niveau 2",
+      "body": [
+        { "p": "Les deux duos reçoivent la même expérience. Celui qui tue la première vague le plus vite prend le niveau 2 en premier, pendant la deuxième vague. À deux contre deux, un sort de plus de chaque côté, c'est souvent un Saut éclair forcé ou un kill." },
+        { "list": [
+          "Votre duo est plus fort aux niveaux 1 et 2 : tapez la vague à deux dès qu'elle arrive, et avancez juste avant le niveau.",
+          "Leur duo est plus fort : ne vous battez pas pour la vague. Laissez-la venir et reculez avant leur niveau 2.",
+          "Jinx : passe au lance-roquettes avec Flip flap ! (Q) pour toucher plusieurs sbires à la fois et gagner la course.",
+          "Samira : avec un support d'engage, pousse pour le niveau 2 et suis son contrôle.",
+          "Twitch : ta lane commence faible. Accepte de perdre la course contre un duo agressif et garde Embuscade (Q) pour ton premier vrai combat."
+        ] },
+        { "warn": "Ne tape pas leur ADC au niveau 1 au milieu d'une vague complète : tous ses sbires se retournent sur toi et le trade est perdu d'avance." }
+      ]
+    },
+    {
+      "title": "Les portées d'engage",
+      "body": [
+        { "p": "Avant les sbires, pose-toi une question : d'où vient leur engage, et de quelle distance ? C'est le sort de la case Danger sur la fiche de leur support." },
+        { "list": [
+          "Grappins (Peine capitale de Thresh, Grappin propulsé de Blitzcrank, Abordage de Nautilus, Harponnage de Pyke) : ils s'arrêtent sur le premier sbire. Reste derrière un sbire, et replace-toi quand il meurt.",
+          "Lame du zénith (E) de Leona traverse les sbires : contre elle, c'est la distance qui te protège, pas la vague.",
+          "Coup de tête (W) d'Alistar, Entrée triomphale (W) de Rakan : engage au contact ou en saut. Garde l'écart dès qu'il marche vers toi sans raison.",
+          "Ne te colle pas à ton support : un seul sort de zone ne doit pas vous toucher tous les deux."
+        ] },
+        { "tip": "Un engage raté se paie. Grappin propulsé de Blitzcrank : 20 secondes de cooldown au rang 1. Peine capitale de Thresh : 19. Pendant ce temps, c'est toi qui avances." }
+      ]
+    },
+    {
+      "title": "Jouer autour de ton support",
+      "body": [
+        { "list": [
+          "Support d'engage (Leona, Nautilus, Rell, Alistar) : reste à portée de suivre. Quand il part, tu tapes sa cible dans la seconde, pas trois secondes après.",
+          "Support enchanteur (Lulu, Nami, Janna, Milio) : tu trades à l'attaque de base, il te protège. Pas d'all-in sans son bouclier ou son soin disponible.",
+          "Support mage (Lux, Xerath, Zyra) : laisse-le entamer. Tu engages sur une cible déjà touchée, pas avant.",
+          "Il part poser une balise, roam ou rentre en base : tu es en 1v2. Recule sous ta tour, même si tu perds des sbires.",
+          "Il est devant toi, dans le buisson, avec ses sorts : c'est le moment où tu peux prendre de la place."
+        ] },
+        { "tip": "En duo, décidez trois choses à l'écran de chargement : on pousse ou non la première vague, qui on vise, et le mot pour partir. « Go » veut dire maintenant, pas bientôt." }
+      ]
+    },
+    {
+      "title": "La vague et le gank",
+      "body": [
+        { "list": [
+          "Aux premiers niveaux, le duo qui a la plus grosse vague gagne le combat. Ne commence pas un all-in au milieu de leurs sbires.",
+          "Les crabes apparaissent à 2:55 : c'est l'heure du premier gank. Vague poussée à ce moment, il vous faut une balise dans la rivière, ou une vague qui revient.",
+          "Contre un ADC sans dash, gardez la vague devant votre tour : il doit avancer dans une lane longue pour farmer.",
+          "Leur support disparaît : pingue la mid. Leur ADC reste seul et vous avez un engage : c'est un 2v1. Sinon, poussez et prenez une plaque.",
+          "Faites crasher la vague avant 5:00 : le premier dragon se joue avec la priorité en bas."
+        ] }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Leur duo de botlane est plus fort que le vôtre aux niveaux 1 et 2. Comment jouez-vous la première vague ?", "a": "Vous ne vous battez pas pour elle. Vous la laissez venir vers votre tour et vous reculez avant leur niveau 2, quitte à perdre un ou deux sbires." },
+    { "q": "Blitzcrank vient de rater son Grappin propulsé au niveau 2. Que fais-tu ?", "a": "Tu avances et tu trades : son grappin a 20 secondes de cooldown au rang 1. C'est ta fenêtre, pas le moment de souffler." },
+    { "q": "Pourquoi un sbire devant toi ne te protège-t-il pas de Leona ?", "a": "Sa Lame du zénith (E) traverse les sbires et l'amène sur le dernier champion touché. Contre elle, c'est la distance qui te protège." },
+    { "q": "Ton support part poser une balise dans la rivière et leur duo avance. Que fais-tu ?", "a": "Tu recules sous ta tour tout de suite. Tu es en 1v2 : quelques sbires perdus valent mieux qu'un engage que personne ne peut suivre." },
+    { "q": "Ton support d'engage part sur leur ADC. Quelle est l'erreur la plus coûteuse que tu puisses faire ?", "a": "Hésiter. S'il engage et que tu ne tapes pas sa cible dans la seconde, il meurt pour rien. Mieux vaut suivre un engage moyen à deux que le refuser seul." }
+  ],
+  "sources": ["wiki-experience", "riot-patch-26-1"]
+}

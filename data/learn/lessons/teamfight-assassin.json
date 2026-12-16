@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": "teamfight-assassin",
+  "title": "Teamfight en assassin : entrer, tuer, ressortir",
+  "category": "combat",
+  "forRole": "mid",
+  "patch": "26.24",
+  "summary": "Tu n'ouvres pas le combat, tu le termines : entre quand leurs contrôles sont partis, et décide de ta sortie avant d'entrer.",
+  "tldr": [
+    "Avant le combat, nomme les deux sorts qui t'arrêtent. Tu entres quand ils sont partis.",
+    "Attends sur un flanc, hors de vue. S'ils te voient, ils gardent leurs contrôles pour toi.",
+    "Ta sortie se décide avant l'entrée : garde un sort pour ressortir, ou entre plus tard.",
+    "Un kill puis ressortir vaut mieux que deux kills et ta mort. Tu reviens quand tes sorts reviennent."
+  ],
+  "sections": [
+    {
+      "title": "Entrer en deuxième",
+      "body": [
+        { "p": "Un assassin qui entre en premier prend tous leurs contrôles et meurt avant d'avoir tapé. Ton entrée attend trois signaux." },
+        { "list": [
+          "Le combat a commencé : quelqu'un d'autre que toi a pris leur engage, ou lancé le vôtre.",
+          "Leurs contrôles pour toi sont partis. Nomme-les avant le combat : « Tombeau polaire de Lissandra, Fantaisie de Lulu ». Tant que tu ne les as pas vus partir, tu attends.",
+          "Ta cible est atteignable sans traverser leur première ligne : elle a avancé pour taper, ou tu arrives par le côté."
+        ] },
+        { "warn": "Katarina : Lotus mortel (R) est une canalisation. Un étourdissement, un silence ou une projection l'arrête net. S'il en reste un à portée de toi, attends, ou vise une cible loin de lui." }
+      ]
+    },
+    {
+      "title": "Où attendre",
+      "body": [
+        { "list": [
+          "Sur un flanc : un buisson ou un couloir de jungle sur le côté du combat, à portée d'entrée, hors de leurs balises.",
+          "Après la lane, prends le Brouilleur oraculaire pour nettoyer ton buisson avant le combat.",
+          "S'ils savent où tu es, ils gardent leurs contrôles pour toi. S'ils ne te voient pas, leurs carrys n'osent pas avancer.",
+          "Aucun flanc possible : reste derrière ton équipe et entre sur celui qui plonge sur ton carry."
+        ] }
+      ]
+    },
+    {
+      "title": "« Je tue un carry puis je meurs »",
+      "body": [
+        { "p": "Deux causes, presque toujours. Tu as dépensé ta sortie pour entrer. Ou tu es resté après le kill pour en chercher un deuxième qui n'était pas possible." },
+        { "list": [
+          "Zed : Marque de la mort (R) laisse une ombre à ton point de départ. Marque posée, combo envoyé : reviens à cette ombre ou à celle d'Ombre vivante (W). N'attends pas de voir si la cible meurt.",
+          "Akali : garde Linceul nébuleux (W) pour après le kill, pas pour l'approche. Le second dash de Maîtrise absolue (R) peut aussi te servir de sortie si la cible meurt avant.",
+          "Katarina : une élimination relance Shunpo (E) grâce à Voracité. Si la cible suivante n'est pas tuable tout de suite, sers-t'en pour sortir sur une dague, un allié ou un sbire.",
+          "Sablier de Zhonya : active-le après ton burst, quand leurs sorts partent sur toi. Ton équipe a le temps d'arriver, tes sorts ont le temps de revenir."
+        ] },
+        { "tip": "Règle simple : si tu entres avec tous tes sorts de déplacement, tu n'as pas de sortie. Entre avec un de moins, ou entre plus tard." }
+      ]
+    },
+    {
+      "title": "Choisir ta cible",
+      "body": [
+        { "list": [
+          "La bonne cible est atteignable, tuable en un passage, et utile. Dans cet ordre.",
+          "Leur ADC protégé par deux contrôles n'est pas une bonne cible. Leur mage qui vient d'utiliser son Saut éclair et son sort de fuite, si.",
+          "Katarina : prends la cible la plus basse, pas la plus importante. Le premier kill relance tout ton kit.",
+          "Zed : regarde les inventaires avec Tab. Un Sablier de Zhonya disponible annule ta Marque de la mort. Prends l'autre carry, ou force le Sablier d'abord.",
+          "Ta cible est morte : tu as fait ton travail. Sors, laisse revenir tes sorts, reviens."
+        ] }
+      ]
+    },
+    {
+      "title": "Quand ton équipe n'ouvre jamais",
+      "body": [
+        { "p": "Sans tank ni engage dans ton équipe, attendre « que le combat commence » ne marche pas. Il te reste deux solutions." },
+        { "list": [
+          "Le pick avant le combat : avec vision, attrape une cible isolée avant que les deux équipes se fassent face. À cinq contre quatre, l'objectif est à vous.",
+          "Le contre-engage : laisse-les sauter sur ton équipe. Dès que leurs plongeurs sont partis vers l'avant, leur ligne arrière est seule. C'est ton entrée."
+        ] }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Tu joues Katarina. Le combat démarre, Lissandra n'a utilisé ni Cercle de givre ni Tombeau polaire, et leur ADC est à portée de Shunpo. Tu entres ?", "a": "Non. Tombeau polaire coupe ton Lotus mortel, et Cercle de givre te cloue au milieu d'eux. Tu attends qu'elle les dépense sur quelqu'un d'autre, ou tu vises une cible loin d'elle." },
+    { "q": "Avec Zed, tu viens de poser Marque de la mort et d'envoyer ton combo sur leur ADC. Que fais-tu dans la seconde ?", "a": "Tu reviens à ton ombre sans attendre de voir s'il meurt. La marque explose toute seule, et toi tu es déjà sorti." },
+    { "q": "Akali : tu veux entrer sur leur mage. Quel sort gardes-tu pour après le kill ?", "a": "Linceul nébuleux (W). Tu l'utilises après le kill pour disparaître pendant que leurs sorts te cherchent, pas pour t'approcher." },
+    { "q": "Ton équipe n'a ni tank ni engage. Comment trouves-tu ton entrée en teamfight avec un assassin ?", "a": "Par un pick avant le combat sur une cible isolée, avec vision. Ou en laissant leurs plongeurs sauter sur ton équipe : leur ligne arrière reste seule, et tu entres à ce moment." },
+    { "q": "Tu as tué leur ADC, il te reste peu de sorts et leur mage est à mi-vie à côté de toi. Tu continues ?", "a": "Seulement si tu le tues en un passage avec ce qu'il te reste. Sinon tu sors, tu laisses revenir tes sorts et tu reviens. Un kill et vivant vaut mieux que deux kills et mort." }
+  ],
+  "sources": []
+}

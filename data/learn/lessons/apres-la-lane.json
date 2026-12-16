@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "apres-la-lane",
+  "title": "Garder ton impact après la lane",
+  "category": "macro",
+  "forRole": "all",
+  "patch": "26.24",
+  "summary": "Après la lane, ton avance ne vaut que si tu continues à prendre de l'or seul et à forcer quelqu'un à venir te voir.",
+  "tldr": [
+    "Mid en avance : va dans la lane de côté du prochain objectif. Ne campe pas en mid à cinq.",
+    "Ton cycle : pousser une vague, disparaître, frapper ou rejoindre. Puis recommencer.",
+    "Compte les ennemis visibles avant de dépasser la rivière. Moins de trois : tu recules.",
+    "ADC : après la première tour de botlane, monte en mid avec ton support et vise les tours."
+  ],
+  "sections": [
+    {
+      "title": "Pourquoi ton impact disparaît",
+      "body": [
+        { "p": "En lane, tu avais une vague pour toi seul et un adversaire à punir. Après, si tu restes en mid avec quatre alliés, vous partagez l'or et l'expérience d'une seule vague. Ton avance fond en quelques minutes, sans que tu sois mort une seule fois. C'est exactement le « plus d'impact après la lane » sur Akali et Zed." },
+        { "p": "La solution n'est pas de chercher des kills partout. C'est de garder un revenu de solo lane et de forcer leur équipe à réagir à toi." }
+      ]
+    },
+    {
+      "title": "Le cycle : pousser, disparaître, frapper",
+      "body": [
+        { "list": [
+          "Pousser : prends la vague de côté et amène-la jusqu'à leur tour. Tu gagnes or et expérience, et quelqu'un doit venir la défendre.",
+          "Disparaître : dès que la vague touche la tour, entre dans le brouillard. Tant qu'ils ne te voient pas, leurs carrys n'avancent pas tranquilles.",
+          "Frapper : attends celui qui vient chercher la vague, ou rejoins ton équipe par un flanc si un combat démarre.",
+          "Recommencer : rentre acheter sur une vague poussée, puis reprends une vague de côté."
+        ] },
+        { "tip": "Depuis 2026, les plaques restent sur les tours toute la partie. Personne ne vient défendre ? Tape la tour : chaque plaque est de l'or pour toi." }
+      ]
+    },
+    {
+      "title": "Quelle lane, à quel moment",
+      "body": [
+        { "list": [
+          "Va du côté du prochain objectif : en bas avant un dragon, en haut avant les Larves du Néant ou le Héraut. Sans Téléportation, tu dois pouvoir rejoindre à pied.",
+          "Une minute avant l'objectif, ta vague est poussée et tu quittes la lane par la rivière ou par leur jungle, pour arriver sur le flanc.",
+          "Aucun objectif avant deux minutes : prends d'abord la vague de côté qui arrive vers ta tour. C'est de l'or sans risque.",
+          "Avant de dépasser la rivière, regarde l'heure du prochain objectif. Si ton équipe se bat pendant que tu pousses à l'opposé, tu es parti trop tard ou du mauvais côté."
+        ] },
+        { "warn": "Ne pousse pas au-delà de la rivière si tu vois moins de trois ennemis sur la carte. Ceux qui manquent viennent pour toi, et ton avance devient leur prime." }
+      ]
+    },
+    {
+      "title": "Dépenser ton avance avant qu'elle expire",
+      "body": [
+        { "p": "Un assassin en avance est le plus fort entre son premier et son troisième objet. Ensuite, les carrys achètent de quoi survivre et les tanks prennent des PV. Ton avance a une date de péremption : dépense-la en objectifs." },
+        { "list": [
+          "Un kill en lane de côté : pingue l'objectif le plus proche. À quatre contre cinq, ils ne peuvent pas le contester.",
+          "Ton jungler entre dans leur jungle : suis-le. Vous prenez leurs camps, vous posez une balise profonde, et vous tuez celui qui vient voir.",
+          "Reste hors de vue avant un combat. Un Zed ou une Akali absent de la carte bloque toute leur ligne arrière.",
+          "S'il existe un flanc, ne te bats pas de face à cinq. La leçon sur le teamfight en assassin détaille l'entrée."
+        ] }
+      ]
+    },
+    {
+      "title": "Et en ADC",
+      "body": [
+        { "list": [
+          "Première tour de botlane tombée, d'un côté ou de l'autre : monte en mid avec ton support. C'est la lane la plus courte, donc la plus sûre.",
+          "Ton avance sert à tuer des tours. Après chaque combat gagné, tape la tour la plus proche avant de penser au kill suivant.",
+          "Ne va pas seul prendre une vague de côté au-delà de la rivière sans vision. Laisse-la à ton mid ou à ton top.",
+          "Twitch : après un retour en base, rejoins le prochain combat par un flanc en Embuscade (Q) plutôt que de marcher en mid à découvert.",
+          "Ta quête terminée te donne de l'or bonus sur chaque sbire : ne saute aucune vague en milieu de partie."
+        ] }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Tu as 3 kills d'avance sur Zed à 14 minutes et ton équipe se regroupe en mid. Où vas-tu ?", "a": "Dans la lane de côté du prochain objectif. Tu pousses la vague, tu disparais dans le brouillard, puis tu attends celui qui vient ou tu rejoins par un flanc." },
+    { "q": "Tu pousses une lane de côté, ta vague arrive à la rivière et tu ne vois que deux ennemis sur la carte. Tu continues ?", "a": "Non. Les trois manquants peuvent être sur toi. Tu recules à hauteur de ta vision et tu attends d'en voir au moins trois ailleurs." },
+    { "q": "Pourquoi rester en mid à cinq fait-il fondre ton avance ?", "a": "Vous partagez l'or et l'expérience d'une seule vague à cinq. Tu n'as plus de revenu de solo lane et les adversaires te rattrapent sans te tuer." },
+    { "q": "Tu tues leur mid en lane de côté à 16 minutes. Quelle est ta première action ?", "a": "Pinguer l'objectif le plus proche (dragon, Héraut ou tour) et y aller : ils sont quatre, ils ne peuvent pas contester. Le kill n'a servi que s'il achète quelque chose." },
+    { "q": "ADC : votre tour de botlane vient de tomber. Où joues-tu la suite ?", "a": "En mid avec ton support : la lane est courte, tu farmes en sécurité et tu es proche des deux objectifs. Les lanes de côté sont pour ton mid et ton top." }
+  ],
+  "sources": ["riot-patch-26-1", "wiki-role-quests"]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "jungle-et-vision",
+  "title": "Savoir où est leur jungler",
+  "category": "lane",
+  "forRole": "all",
+  "patch": "26.24",
+  "summary": "La plupart de tes morts en lane viennent d'un jungler que tu pouvais situer : apprends à le placer sur la carte sans le voir.",
+  "tldr": [
+    "Un regard sur la minimap après chaque dernier coup. C'est l'habitude qui rapporte le plus.",
+    "Il vient de se montrer d'un côté de la carte : l'autre côté est libre le temps qu'il traverse.",
+    "Pas vu, vague poussée, pas de balise : joue comme s'il était dans le buisson.",
+    "Pose ta balise quand le danger commence, et tiens-toi du côté de ta balise."
+  ],
+  "sections": [
+    {
+      "title": "Le premier passage",
+      "body": [
+        { "p": "Les premiers camps de la jungle apparaissent à 0:55 et les crabes de la rivière à 2:55. Un jungler fait le plus souvent son premier parcours d'un côté à l'autre, puis sort vers un crabe ou vers une lane. Autour de 2:55, il est donc dans la rivière ou dans une lane : c'est la première fenêtre de gank." },
+        { "list": [
+          "Pose ta première balise dans la rivière un peu avant 2:55, du côté où tu es exposé.",
+          "Note où il apparaît pour la première fois et dis-le à voix haute : « vu en haut à 3:10 ».",
+          "Un jungler qui gank très tôt d'un côté a sauté des camps : il n'arrive pas de l'autre côté tout de suite."
+        ] }
+      ]
+    },
+    {
+      "title": "Le placer sans le voir",
+      "body": [
+        { "list": [
+          "Il vient d'apparaître en haut : le bas est libre le temps qu'il traverse la carte. Et inversement.",
+          "Un objectif arrive (dragon à 5:00, Larves du Néant à 8:00) : il est de ce côté dans la minute qui précède.",
+          "Leur laner avance d'un coup sans raison, alors qu'il jouait en retrait : le jungler est derrière lui.",
+          "Ton propre jungler le croise dans la jungle : son ping vaut une balise.",
+          "Aucune info depuis une minute et ta vague avance : il est chez toi jusqu'à preuve du contraire."
+        ] },
+        { "warn": "« Il doit être en haut » ne suffit pas pour plonger. Pour un plongeon ou un all-in long, il te faut l'avoir vu, pas l'avoir deviné." }
+      ]
+    },
+    {
+      "title": "Baliser depuis la mid",
+      "body": [
+        { "p": "En mid, le gank peut venir des deux côtés et tu ne peux en couvrir qu'un. Balise un côté de la rivière et tiens-toi de ce côté de la lane. Un gank par l'autre côté doit alors traverser toute la lane pour t'atteindre." },
+        { "list": [
+          "Vague poussée : balise plus loin, à l'entrée de leur jungle, pour voir le jungler partir vers une lane.",
+          "Balise de contrôle dans un buisson de la rivière, du côté de ton jungler ou du prochain objectif. Remplace-la dès qu'elle meurt.",
+          "Ton trinket a deux charges, et une balise dure environ une minute et demie en début de partie. Pose-la quand tu commences à pousser, pas quand la vague revient vers toi."
+        ] }
+      ]
+    },
+    {
+      "title": "Baliser depuis la botlane",
+      "body": [
+        { "list": [
+          "Vague poussée vers eux : une balise dans le buisson de la rivière et, si possible, une dans le tribush derrière vous.",
+          "Vague de votre côté : garde ta balise, tu es déjà en sécurité.",
+          "Contre un support à grappin ou à engage, une balise dans le buisson de lane évite l'engage venu de nulle part.",
+          "Leur mid a disparu et vous êtes poussés : reculez d'abord, pinguez ensuite."
+        ] },
+        { "tip": "En duo avec ton support, répartissez-vous la vision avant de pousser : lui la rivière, toi le buisson de lane ou le tribush." }
+      ]
+    },
+    {
+      "title": "L'habitude à installer",
+      "body": [
+        { "p": "Un regard sur la minimap après chaque dernier coup, avec une seule question : « combien j'en vois ? ». Tu en vois cinq : tu peux tout faire. Tu en vois trois : les deux autres peuvent être sur toi." },
+        { "tip": "Si c'est ton thème de la session, compte à la fin de chaque partie tes morts sur gank ou sur plongeon. L'objectif est zéro, pas un meilleur KDA." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Il est 3:05, leur jungler vient de ganker la toplane. Tu es en botlane avec une vague neutre. Qu'est-ce que ça change pour toi ?", "a": "Tu as une fenêtre pour jouer agressif : il lui faut du temps pour traverser la carte. Trade ou pousse maintenant, et repose une balise avant qu'il puisse arriver." },
+    { "q": "Tu es en mid avec une seule balise. Où la poses-tu et où te places-tu ?", "a": "Dans la rivière d'un côté, et tu joues de ce côté de la lane. Un gank par l'autre côté doit traverser toute la lane pour t'atteindre." },
+    { "q": "Leur botlane, qui jouait en retrait, avance soudain sur vous sans avantage visible. Que supposes-tu ?", "a": "Leur jungler ou leur mid arrive derrière eux. Tu recules tout de suite vers ta tour, et tu pingues ensuite." },
+    { "q": "À quel moment poser ta première balise de lane ?", "a": "Un peu avant 2:55, quand les crabes apparaissent et que les junglers sortent de leur premier parcours. Posée trop tôt, elle expire avant de servir." },
+    { "q": "Tu n'as vu leur jungler nulle part depuis une minute et ta vague est sous leur tour. Tu continues à taper la tour ?", "a": "Non, sauf avec une balise sur son chemin. Sans info, considère qu'il vient vers toi et recule à hauteur de ta vision." }
+  ],
+  "sources": ["riot-patch-26-1"]
+}

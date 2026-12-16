@@ -1,65 +1,214 @@
 {
   "schema": 1,
-  "draft": true,
-  "intro": "Six questions, deux minutes. Réponds honnêtement : le but n'est pas de trouver un coupable, c'est de savoir quoi travailler à la prochaine game.",
+  "intro": "Six questions, deux minutes, juste après une défaite. Réponds pour toi, pas pour ton équipe : le but n'est pas de trouver un coupable, c'est de repartir avec un seul point à travailler.",
   "questions": [
     {
-      "id": "premiere-mort",
-      "question": "Comment s'est passée ta première mort ?",
-      "help": "Pense à la toute première, celle qui a lancé la game.",
+      "id": "fin-de-lane",
+      "question": "À la fin de la lane, tu en étais où face à ton adversaire direct ?",
+      "help": "Compare les sbires, les kills et l'état des tours au moment où les lanes se séparent.",
       "answers": [
-        { "label": "Je ne suis pas mort en lane", "flag": false, "lessons": [] },
-        { "label": "Un trade que j'ai mal calculé", "flag": true, "diagnosis": "Tu as trade pendant que son sort clé était disponible, ou au milieu de sa vague. Relis le Danger et la fenêtre de la fiche avant la prochaine game.", "lessons": ["trades-et-cooldowns"] },
-        { "label": "Un gank que je n'ai pas vu venir", "flag": true, "diagnosis": "Ta vague était trop avancée sans vision. Balise avant de pousser, ou laisse la vague revenir quand tu ne sais pas où est leur jungler.", "lessons": ["gestion-de-vague"] },
-        { "label": "Un plongeon sous ma tour", "flag": true, "diagnosis": "Une grosse vague sous ta tour avec peu de vie, c'est un plongeon annoncé. Rentre en base avant qu'elle arrive, quitte à perdre quelques sbires.", "lessons": ["gestion-de-vague"] }
+        {
+          "label": "Derrière : j'ai perdu des trades ou un all-in",
+          "flag": true,
+          "diagnosis": "Tu as échangé sans avantage : son sort clé était disponible, sa vague était plus grosse ou il avait un niveau de plus. Avant chaque trade, vérifie que tu as au moins un de ces trois points pour toi.",
+          "lessons": ["trades-et-cooldowns", "niveaux-cles"]
+        },
+        {
+          "label": "Derrière en sbires, sans vraiment me battre",
+          "flag": true,
+          "diagnosis": "Tu as perdu des vagues sur tes retours en base ou sous ta tour. Rentre seulement sur une vague que tu viens de faire crasher, et laisse-la venir à toi quand tu ne peux pas pousser.",
+          "lessons": ["gestion-de-vague", "recalls-et-tempo"]
+        },
+        {
+          "label": "Devant, mais mon avance est restée sur ma lane",
+          "flag": true,
+          "diagnosis": "Une avance qui ne sort pas de ta lane ne pèse pas sur la partie. Dès que ta vague crashe, dépense ton tempo : des plaques, un roam sur une cible avancée ou un objectif avec ton jungler.",
+          "lessons": ["apres-la-lane", "roams-mid"]
+        },
+        {
+          "label": "À égalité ou devant, et ça a servi à mon équipe",
+          "flag": false,
+          "lessons": []
+        }
       ]
     },
     {
-      "id": "sort-cle",
-      "question": "Le sort à respecter de ton adversaire, tu l'as suivi ?",
-      "help": "C'est le sort indiqué dans la case Danger de la fiche.",
+      "id": "morts-en-lane",
+      "question": "Tes morts pendant la lane, elles venaient d'où ?",
+      "help": "Choisis la cause qui est revenue le plus souvent, ou celle de ta première mort.",
       "answers": [
-        { "label": "Oui, j'ai joué autour", "flag": false, "lessons": [] },
-        { "label": "Je savais lequel, mais je l'ai oublié en jouant", "flag": true, "diagnosis": "Tu connais le matchup, il te manque l'habitude. Pendant la prochaine lane, annonce à voix haute chaque fois que ce sort part.", "lessons": ["trades-et-cooldowns"] },
-        { "label": "Je ne savais pas lequel c'était", "flag": true, "diagnosis": "Ouvre la fiche en champ select : vingt secondes suffisent pour lire le Danger et les trois consignes.", "lessons": ["trades-et-cooldowns"] }
-      ]
-    },
-    {
-      "id": "vague",
-      "question": "Où était ta vague pendant la plus grande partie de la lane ?",
-      "answers": [
-        { "label": "Là où je la voulais", "flag": false, "lessons": [] },
-        { "label": "Poussée sous sa tour sans que je l'aie décidé", "flag": true, "diagnosis": "Tu tapes trop les sbires. Ne prends que les derniers coups tant que tu n'as pas une raison de pousser.", "lessons": ["gestion-de-vague"] },
-        { "label": "Sous ma tour, je subissais", "flag": true, "diagnosis": "Subir la poussée n'est pas grave si tu farmes proprement. Le vrai coût, ce sont les sbires manqués sous tour et les plaques.", "lessons": ["gestion-de-vague"] },
-        { "label": "Je n'y ai pas fait attention", "flag": true, "diagnosis": "C'est le premier fondamental à installer : regarde le sens de ta vague avant chaque trade et avant chaque retour.", "lessons": ["gestion-de-vague"] }
+        {
+          "label": "Un gank ou un roam que je n'ai pas vu venir",
+          "flag": true,
+          "diagnosis": "Ta vague avançait alors que tu ne savais pas où étaient leur jungler et leur mid. Pose ta balise avant de pousser, et recule dès que l'un des deux disparaît de la carte.",
+          "lessons": ["jungle-et-vision"]
+        },
+        {
+          "label": "Un plongeon sous ma tour",
+          "flag": true,
+          "diagnosis": "Une grosse vague qui arrive sous ta tour quand tu es bas en PV, c'est un plongeon annoncé. Rentre en base avant qu'elle arrive, même si tu perds quelques sbires.",
+          "lessons": ["recalls-et-tempo", "jouer-en-retard"]
+        },
+        {
+          "label": "Un all-in quand il a pris le niveau 2, 3 ou 6 avant moi",
+          "flag": true,
+          "diagnosis": "Il a eu un sort de plus que toi pendant quelques secondes, et tu étais à sa portée. Surveille les barres d'expérience pendant la vague du niveau, et recule avant qu'il le prenne, pas après.",
+          "lessons": ["niveaux-cles"]
+        },
+        {
+          "label": "En botlane : un engage de leur support",
+          "flag": true,
+          "diagnosis": "Tu étais dans l'axe de son sort d'engage, sans sbire ni distance pour te protéger. Repère sa portée avant la première vague, et n'avance que lorsque ce sort vient de partir.",
+          "lessons": ["botlane-2v2"]
+        },
+        {
+          "label": "Je ne suis pas mort en lane, ou une seule fois sans conséquence",
+          "flag": false,
+          "lessons": []
+        }
       ]
     },
     {
       "id": "carte",
-      "question": "Quand il s'est passé quelque chose ailleurs sur la carte, tu as fait quoi ?",
+      "question": "Après la lane, où étais-tu quand les combats importants ont commencé ?",
+      "help": "Pense aux deux ou trois combats qui ont compté, autour d'un dragon, du Héraut ou du Baron Nashor.",
       "answers": [
-        { "label": "J'ai bougé en premier", "flag": false, "lessons": [] },
-        { "label": "Je suis arrivé trop tard", "flag": true, "diagnosis": "Ta vague n'était pas poussée au bon moment. Prépare ton départ dès que tu vois un combat se dessiner.", "lessons": ["tempo-et-roams"] },
-        { "label": "Je suis resté en lane", "flag": true, "diagnosis": "Tes champions gagnent leurs games dans les escarmouches. Regarde la carte après chaque vague.", "lessons": ["tempo-et-roams"] },
-        { "label": "J'y suis allé et j'ai perdu ma vague pour rien", "flag": true, "diagnosis": "Un roam se décide avec la vague poussée et une cible à portée. Sinon, mieux vaut prendre des plaques.", "lessons": ["tempo-et-roams"] }
+        {
+          "label": "Seul sur une lane de côté, trop loin pour rejoindre",
+          "flag": true,
+          "diagnosis": "Tu poussais du mauvais côté de la carte, ou au mauvais moment. Joue la lane de côté du prochain objectif, et quitte-la une minute avant son apparition.",
+          "lessons": ["apres-la-lane", "objectifs-et-quetes"]
+        },
+        {
+          "label": "En route : je suis parti quand le combat a commencé",
+          "flag": true,
+          "diagnosis": "Partir quand le combat commence, c'est arriver quand il est fini. Regarde l'heure du prochain objectif, pousse ta vague une minute trente avant et sois sur place trente secondes avant.",
+          "lessons": ["objectifs-et-quetes"]
+        },
+        {
+          "label": "Mort ou en base : je me suis fait attraper juste avant",
+          "flag": true,
+          "diagnosis": "Tu as avancé sans vision alors que plusieurs ennemis manquaient sur la carte. Compte ceux que tu vois avant de dépasser la rivière, et fais ton retour en base avant l'objectif, pas pendant.",
+          "lessons": ["apres-la-lane", "recalls-et-tempo"]
+        },
+        {
+          "label": "Avec mon équipe en mid, à attendre qu'il se passe quelque chose",
+          "flag": true,
+          "diagnosis": "À cinq sur une seule vague, ton or s'arrête et ton avance fond. Prends une vague de côté, disparais dans le brouillard, puis rejoins par un flanc quand le combat démarre.",
+          "lessons": ["apres-la-lane"]
+        },
+        {
+          "label": "Au bon endroit, à l'heure, avec mes achats",
+          "flag": false,
+          "lessons": []
+        }
       ]
     },
     {
-      "id": "teamfights",
-      "question": "En teamfight, comment es-tu mort le plus souvent ?",
+      "id": "objectifs",
+      "question": "Entre les objectifs et le score, qu'est-ce qui a fait basculer la partie ?",
       "answers": [
-        { "label": "Je ne mourais pas, ou après avoir fait mon travail", "flag": false, "lessons": [] },
-        { "label": "Je suis entré trop tôt", "flag": true, "diagnosis": "Compte leurs contrôles avant d'entrer. S'il en reste un pour toi, attends encore une seconde.", "lessons": ["trades-et-cooldowns"] },
-        { "label": "Je me suis fait attraper avant le combat", "flag": true, "diagnosis": "Ne marche pas seul dans une zone sans vision après 15 minutes. Reste derrière ta frontline jusqu'à ce que le combat commence.", "lessons": [] }
+        {
+          "label": "On avait l'avance et la partie a traîné jusqu'à leur retour",
+          "flag": true,
+          "diagnosis": "Votre avance est partie en kills au lieu de partir en tours. Après chaque combat gagné, pingue tout de suite ce que vous prenez : une tour, un dragon ou le Baron Nashor.",
+          "lessons": ["fermer-la-game"]
+        },
+        {
+          "label": "On a perdu un combat autour d'un dragon ou du Baron Nashor",
+          "flag": true,
+          "diagnosis": "Vous êtes arrivés en second, sans vision ou sans vos achats. Un objectif se prépare une minute avant, et s'il est déjà perdu, prenez autre chose à l'opposé de la carte.",
+          "lessons": ["objectifs-et-quetes"]
+        },
+        {
+          "label": "On était derrière et j'ai forcé un combat pour revenir",
+          "flag": true,
+          "diagnosis": "En retard, un combat forcé donne la partie plus vite qu'il ne la rattrape. Farme ce qui est sûr, défends avec ta vague, et attends le joueur adverse en avance qui s'avance seul.",
+          "lessons": ["jouer-en-retard"]
+        },
+        {
+          "label": "J'avais une prime et je suis mort seul",
+          "flag": true,
+          "diagnosis": "Ta mort a rendu d'un coup l'or que tu avais pris. En avance, tu ne plonges plus seul et tu ne pousses plus une lane sans voir au moins trois ennemis ailleurs sur la carte.",
+          "lessons": ["fermer-la-game", "apres-la-lane"]
+        },
+        {
+          "label": "Rien de tout ça : la partie s'est jouée ailleurs",
+          "flag": false,
+          "lessons": []
+        }
+      ]
+    },
+    {
+      "id": "combats",
+      "question": "En combat d'équipe, qu'est-ce qui t'est arrivé le plus souvent ?",
+      "help": "Réponds pour le champion que tu jouais sur cette partie.",
+      "answers": [
+        {
+          "label": "Assassin : je suis entré trop tôt et j'ai pris leurs contrôles",
+          "flag": true,
+          "diagnosis": "Tu es entré avant que les sorts capables de t'arrêter soient partis. Nomme-les avant le combat, attends sur un flanc hors de vue, et entre quand tu les as vus tomber sur quelqu'un d'autre.",
+          "lessons": ["teamfight-assassin"]
+        },
+        {
+          "label": "Assassin : j'ai tué un carry, puis je suis mort",
+          "flag": true,
+          "diagnosis": "Tu as dépensé ta sortie pour entrer, ou tu es resté chercher un deuxième kill. Décide par où tu ressors avant d'entrer et pars dès que ta cible est morte : tu reviendras avec tes sorts.",
+          "lessons": ["teamfight-assassin", "cibles-et-cooldowns"]
+        },
+        {
+          "label": "ADC : un plongeur ou un assassin m'a tué avant que je tape",
+          "flag": true,
+          "diagnosis": "Tu étais à portée de leur menace avant qu'elle ait utilisé son saut. Repère avant le combat les deux champions qui peuvent t'atteindre, reste près de ton support et tape la cible la plus proche.",
+          "lessons": ["teamfight-adc"]
+        },
+        {
+          "label": "J'ai visé une cible que je ne pouvais pas tuer",
+          "flag": true,
+          "diagnosis": "Ta cible avait encore son sort de survie, un Sablier de Zhonya ou deux contrôles autour d'elle. Choisis-la avant le combat avec trois questions, dans l'ordre : atteignable, tuable, utile.",
+          "lessons": ["cibles-et-cooldowns"]
+        },
+        {
+          "label": "J'ai fait mon travail, ou il n'y a pas eu de vrai combat",
+          "flag": false,
+          "lessons": []
+        }
       ]
     },
     {
       "id": "mental",
-      "question": "Et dans ta tête ?",
+      "question": "Et dans ta tête, pendant cette partie ?",
+      "help": "Sois honnête : cette réponse décide si tu relances une partie maintenant.",
       "answers": [
-        { "label": "Concentré jusqu'au bout", "flag": false, "lessons": [] },
-        { "label": "J'ai forcé des plays pour me refaire", "flag": true, "diagnosis": "En retard, tu joues pour ne plus mourir. Les plays forcés donnent à l'adversaire l'or qui termine la game.", "lessons": ["reset-mental"] },
-        { "label": "J'ai lâché après les premières morts", "flag": true, "diagnosis": "Une game sur quatre se retourne après 20 minutes. Fais une pause avant la suivante.", "lessons": ["reset-mental"] }
+        {
+          "label": "J'ai joué pour me refaire après une mort",
+          "flag": true,
+          "diagnosis": "Après ta mort, tu as forcé au lieu de revenir à ton plan. Sers-toi du chrono de mort pour souffler, nommer l'erreur en une phrase et décider ta prochaine minute.",
+          "lessons": ["reset-mental"]
+        },
+        {
+          "label": "C'était la partie de trop : fatigué, ou déjà en série de défaites",
+          "flag": true,
+          "diagnosis": "Tu as relancé alors que ta règle d'arrêt disait stop. Deux défaites de suite, c'est quinze minutes de pause, et à trois la session de classées est finie pour aujourd'hui.",
+          "lessons": ["reset-mental", "session-et-climb"]
+        },
+        {
+          "label": "Le chat ou un allié m'a sorti de ma partie",
+          "flag": true,
+          "diagnosis": "Tu as donné ton attention au chat au lieu de la donner à la carte. Coupe-le à la première remarque et reviens à ce que tu contrôles : tes sbires, tes morts, ta vision.",
+          "lessons": ["reset-mental"]
+        },
+        {
+          "label": "J'ai lâché la partie avant la fin",
+          "flag": true,
+          "diagnosis": "Tu as arrêté de chercher comment gagner alors que la partie était encore rattrapable. En retard, donne-toi un seul objectif mesurable : cinq minutes sans mourir, puis tu regardes à nouveau le score.",
+          "lessons": ["jouer-en-retard", "reset-mental"]
+        },
+        {
+          "label": "Concentré et calme jusqu'au bout",
+          "flag": false,
+          "lessons": []
+        }
       ]
     }
   ]

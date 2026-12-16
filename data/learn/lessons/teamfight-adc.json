@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": "teamfight-adc",
+  "title": "Teamfight en ADC : rester en vie et taper",
+  "category": "combat",
+  "forRole": "adc",
+  "patch": "26.24",
+  "summary": "Tes dégâts ne comptent que si tu restes en vie : tape la cible la plus proche que tu peux toucher sans entrer dans la portée de ce qui te tue.",
+  "tldr": [
+    "Avant le combat, nomme les deux champions qui peuvent te tuer et regarde où ils sont.",
+    "Tape la cible la plus proche et sûre, même si c'est un tank. Tu ne traverses pas leur équipe pour leur carry.",
+    "Attaque, un pas, attaque : jamais immobile, et toujours en reculant vers ton support.",
+    "Avance quand leurs plongeurs sont morts ou ont tout utilisé. Pas avant."
+  ],
+  "sections": [
+    {
+      "title": "Avant le combat",
+      "body": [
+        { "list": [
+          "Ouvre Tab : qui a un saut, un grappin ou un ultime capable de t'atteindre ? Ce sont tes deux menaces. Le reste de leur équipe ne te concerne pas encore.",
+          "Tu ne vois pas l'une des deux : elle est sur un flanc. Colle-toi à ton support et éloigne-toi des buissons sans vision.",
+          "Arrive avec ton équipe, jamais devant elle. Dans un couloir de jungle, ta première ligne passe en premier.",
+          "Pendant la phase de poke, reste hors de portée. Tu n'as rien à gagner à prendre un sort avant que le combat commence."
+        ] }
+      ]
+    },
+    {
+      "title": "Devant, puis derrière",
+      "body": [
+        { "p": "La règle s'appelle « front to back » : tu tues ce qui est devant toi, dans l'ordre où ça se présente. Un tank à portée vaut mieux qu'un carry hors de portée, parce que pour atteindre ce carry tu dois entrer dans tous leurs contrôles." },
+        { "list": [
+          "Cible par défaut : l'ennemi le plus proche que tu peux attaquer sans avancer vers leur équipe.",
+          "Un plongeur te saute dessus : c'est lui, ta cible. Recule vers ton support en le tapant, ton équipe se retourne sur lui.",
+          "Leur carry fait la même chose que toi de l'autre côté. Tu ne le vises que s'il s'avance à ta portée."
+        ] },
+        { "tip": "Jinx : ta portée au lance-roquettes est ton assurance-vie. Tape de loin, et dès la première élimination, Enthousiasme ! te donne la vitesse pour enchaîner ou pour t'éloigner." }
+      ]
+    },
+    {
+      "title": "Kiter",
+      "body": [
+        { "p": "Kiter, c'est te déplacer entre chaque attaque. Attaque, un pas, attaque. Le pas sert à garder la distance avec celui qui te court après, ou à te rapprocher de celui qui fuit." },
+        { "list": [
+          "Utilise l'attaque-déplacement (touche A, puis clic) : tu attaques la cible la plus proche sans risquer de cliquer à côté.",
+          "Recule vers tes alliés, pas vers le brouillard. La bonne direction, c'est celle de ton support.",
+          "Garde ton Saut éclair pour leur engage, pas pour gagner une attaque de plus.",
+          "Barrière ou Soins se lancent quand le burst arrive, pas à 5 % de PV."
+        ] },
+        { "warn": "Immobile en train d'attaquer, tu es la cible la plus facile de la carte. Si tu te surprends à ne plus bouger en combat, c'est ton premier thème d'entraînement." }
+      ]
+    },
+    {
+      "title": "Quand avancer",
+      "body": [
+        { "list": [
+          "Leurs deux menaces sont mortes, ou elles ont utilisé leur saut et leur ultime : avance d'un cran et tape librement.",
+          "Leur première ligne recule : suis à ta portée maximale, sans dépasser ton propre tank.",
+          "Combat gagné : la tour ou l'objectif, pas la poursuite dans leur jungle.",
+          "Combat perdu : pars tôt. Un ADC vivant défend la base, un ADC mort offre le Nashor."
+        ] }
+      ]
+    },
+    {
+      "title": "Twitch et Samira : les exceptions",
+      "body": [
+        { "list": [
+          "Twitch : tu choisis ton angle. Embuscade (Q), contourne, et attends que leurs contrôles partent sur ton équipe. Tu ouvres le feu de côté, puis Panique (R) quand ils sont alignés.",
+          "Twitch : une fois visible, redeviens un ADC normal. Tu recules vers ton équipe en tapant, tu ne restes pas seul sur ton flanc.",
+          "Samira : tu te joues comme un assassin. Tu attends le contrôle d'un allié, tu entres avec Charge sauvage (E), et tu gardes Tourbillon de lame (W) pour leur projectile le plus dangereux.",
+          "Samira : sans contrôle allié et face à des contrôles non utilisés, reste à distance avec Panache (Q). Entrer quand même, c'est mourir pendant Gâchette infernale (R)."
+        ] }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Teamfight : leur tank est à ta portée, leur ADC est derrière lui avec son support. Qui tapes-tu ?", "a": "Le tank. C'est la cible la plus proche que tu peux toucher sans entrer dans leurs contrôles. Leur ADC, tu le viseras s'il s'avance ou quand leur première ligne sera tombée." },
+    { "q": "Avant un combat, tu vois quatre ennemis mais pas leur assassin. Comment te places-tu en ADC ?", "a": "Près de ton support, loin des buissons sans vision, un peu en retrait. S'il n'est pas devant, il est sur un flanc, et c'est toi qu'il attend." },
+    { "q": "Leur plongeur vient d'utiliser son saut et son ultime sur ton tank. Qu'est-ce que ça change pour toi, ADC ?", "a": "Ta menace principale n'a plus d'outil pour t'atteindre. Tu avances d'un cran et tu tapes librement jusqu'au retour de ses sorts." },
+    { "q": "Tu joues Twitch et le combat va démarrer. Où es-tu, et quand apparais-tu ?", "a": "Sur un flanc, en Embuscade. Tu apparais de côté quand leurs contrôles sont partis sur ton équipe, puis tu lances Panique quand ils sont alignés." },
+    { "q": "Un assassin te saute dessus en plein combat. Tu fuis en ligne droite ou tu te bats ?", "a": "Tu recules vers ton support en l'attaquant entre chaque pas. C'est ta cible : il a utilisé son entrée, et ton équipe se retourne sur lui." }
+  ],
+  "sources": []
+}

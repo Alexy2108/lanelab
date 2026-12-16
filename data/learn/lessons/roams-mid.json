@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "roams-mid",
+  "title": "Roam depuis la mid",
+  "category": "lane",
+  "forRole": "mid",
+  "patch": "26.24",
+  "summary": "Un roam se décide en dix secondes : vague poussée, cible attrapable, chemin sûr. S'il manque une condition, tu restes.",
+  "tldr": [
+    "Trois conditions : ta vague crashe, la cible est avancée ou basse, tu sais où est leur jungler.",
+    "Un roam est un aller-retour. Pas de kill en vue en arrivant : une balise et tu rentres en mid.",
+    "Ton adversaire roam : pingue, puis suis-le seulement si ta vague est déjà poussée. Sinon, pousse et prends des plaques."
+  ],
+  "sections": [
+    {
+      "title": "Les trois conditions",
+      "body": [
+        { "list": [
+          "Ta vague : elle crashe sous sa tour. Ton adversaire doit choisir entre la farmer et te suivre. Partir sur une vague au milieu, c'est perdre une vague entière et lui offrir tes plaques.",
+          "La cible : elle a dépassé le milieu de sa lane, elle est basse, ou elle n'a plus son Saut éclair. Une lane adverse collée à sa tour ne se roam pas.",
+          "Le chemin : tu sais où est leur jungler, ou le tien vient avec toi. Passe par une rivière balisée, pas par le brouillard."
+        ] },
+        { "tip": "Katarina, Akali et Zed roament le mieux juste après le niveau 6 : tu as ton ultime, la botlane n'a pas encore les siens." }
+      ]
+    },
+    {
+      "title": "L'exécution",
+      "body": [
+        { "list": [
+          "Regarde la botlane et la toplane avant de finir ta vague, pas après.",
+          "Pingue ta cible et ton arrivée : tes alliés doivent garder leurs contrôles pour ton entrée.",
+          "Disparais avant de courir. Pars par ta jungle, hors de vue, pour que leur mid ne puisse pas dire où tu vas.",
+          "Arrive par le côté ou par derrière la cible, jamais face à elle dans sa lane.",
+          "Katarina : même en roam, entre en deuxième. Laisse ton allié poser son contrôle, puis Shunpo (E) et Lotus mortel (R)."
+        ] },
+        { "warn": "Dix secondes dans un buisson sans que rien ne se passe : repars. Chaque vague manquée en mid, c'est de l'or et de l'expérience perdus, et ton adversaire tape ta tour." }
+      ]
+    },
+    {
+      "title": "Le coût en 2026 : ta quête de rôle",
+      "body": [
+        { "p": "Ta quête de mid avance quand tu es dans ta lane, que tu farmes, que tu prends des plaques et des éliminations. Hors de ta lane, elle avance moins vite. Depuis le patch 26.9, tu accumules du temps de roam sans pénalité : deux minutes en lane t'en donnent une hors lane, avec un plafond d'une minute." },
+        { "list": [
+          "Un roam court, aller-retour, ne coûte rien à ta quête. Un roam qui traîne, ou deux roams d'affilée, si.",
+          "La récompense vaut d'être prise tôt : amélioration gratuite de tes bottes et 8 % de dégâts d'attaque et de puissance en plus.",
+          "Quête terminée : tu es libre. C'est le moment de quitter la mid pour une lane de côté."
+        ] }
+      ]
+    },
+    {
+      "title": "Quand ça rate, quand c'est lui qui part",
+      "body": [
+        { "list": [
+          "Ta cible recule à temps : pose une balise profonde ou aide ton jungler sur le crabe, puis retourne en mid. Ne plonge pas pour « rentabiliser » le trajet.",
+          "Leur mid disparaît : pingue tout de suite, puis regarde ta vague.",
+          "Ta vague est déjà poussée : suis-le, tu arrives en même temps que lui.",
+          "Ta vague est au milieu ou de ton côté : ne le suis pas, tu arriverais en retard. Pousse, prends des plaques, et force-le à revenir."
+        ] },
+        { "tip": "En revenant de la base, regarde la carte avant de retourner en mid. Si ta vague est encore loin et qu'une lane se bat, passe par là : c'est un roam gratuit." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Ta vague est au milieu de la mid et ta botlane commence un 2v2. Tu y vas ?", "a": "Non, sauf si le combat est déjà gagné et tout près de la rivière. Tu arriverais tard et tu perdrais ta vague. Pousse d'abord : le prochain combat sera pour toi." },
+    { "q": "Leur mid disparaît vers le bas et ta vague est poussée sous sa tour. Que fais-tu ?", "a": "Tu pingues et tu le suis : tu arrives en même temps que lui. Avec une vague au milieu, tu resterais pour pousser et prendre des plaques." },
+    { "q": "Tu arrives en botlane pour un roam et les deux adversaires sont déjà sous leur tour. Que fais-tu ?", "a": "Tu poses une balise profonde ou tu aides sur le crabe, puis tu rentres en mid tout de suite. Tu ne plonges pas pour rentabiliser le trajet." },
+    { "q": "Depuis 2026, pourquoi un roam court coûte-t-il moins cher qu'un long à un mid ?", "a": "Ta quête de mid ralentit hors de ta lane, mais tu accumules jusqu'à une minute de roam sans pénalité. Un aller-retour rapide passe dedans, pas une balade." },
+    { "q": "Quelle est la meilleure fenêtre de roam pour Katarina, Akali ou Zed ?", "a": "Juste après ton niveau 6, vague poussée, quand la botlane adverse est avancée : tu as ton ultime, eux n'ont pas encore les leurs." }
+  ],
+  "sources": ["wiki-role-quests", "riot-patch-26-9"]
+}

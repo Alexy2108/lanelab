@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "cibles-et-cooldowns",
+  "title": "Choisir ta cible, suivre leurs sorts",
+  "category": "combat",
+  "forRole": "all",
+  "patch": "26.24",
+  "summary": "Un combat se gagne souvent avant de commencer : tu sais qui n'a plus son Saut éclair, quel ultime est parti, et qui tu peux tuer.",
+  "tldr": [
+    "Saut éclair : 5 minutes de cooldown. Note l'heure chaque fois que tu en vois un partir.",
+    "Chaque adversaire a un sort qui t'empêche de le tuer. Il est parti : tu as une fenêtre. Il est là : tu attends.",
+    "Bonne cible = atteignable, tuable, utile. Dans cet ordre.",
+    "Un gros ultime adverse vient de partir dans le vide : force un combat ou un objectif dans la minute."
+  ],
+  "sections": [
+    {
+      "title": "Les sorts d'invocateur",
+      "body": [
+        { "p": "Saut éclair revient en 300 secondes, soit 5 minutes. Embrasement et Barrière en 180. Soins, Fatigue et Purge en 240. La hâte de sorts d'invocateur réduit un peu ces temps : compte large." },
+        { "list": [
+          "Tu vois un Saut éclair partir : tape l'heure dans le chat, ou lance le chrono dans le mode en game de Lanelab. « Flash mid 7:30 » veut dire retour vers 12:30.",
+          "Pendant ces 5 minutes, ce joueur est la cible de ton équipe : pour toi en lane, pour ton jungler, pour un pick avant un objectif.",
+          "Ton propre Saut éclair est parti : joue cinq minutes comme si chaque engage était pour toi.",
+          "Fatigue chez leur support : c'est le sort qui annule un assassin. Tant qu'il l'a, n'entre pas le premier sur son ADC."
+        ] },
+        { "tip": "En duo avec ton support, annoncez les sorts à voix haute. Deux Sauts éclair forcés sans kill, c'est un all-in gagné au prochain engage." }
+      ]
+    },
+    {
+      "title": "Le sort qui protège chaque cible",
+      "body": [
+        { "p": "Presque tous les champions ont un sort qui t'empêche de les tuer : un dash, un contrôle, une stase, un bouclier. Sur les fiches, il est dans « Sorts à surveiller », avec son cooldown." },
+        { "list": [
+          "En lane : son sort part, tu comptes, tu trades avant qu'il revienne.",
+          "En combat : tu ne peux pas tout suivre. Choisis ta cible avant, et ne regarde que son sort de survie et le contrôle le plus proche d'elle.",
+          "Objets à repérer avec Tab : Sablier de Zhonya, Ange gardien, Cimeterre mercuriel. Une cible qui en a un disponible coûte deux passages, pas un.",
+          "Les ultimes de combat reviennent lentement. Force indomptable de Malphite : 130 secondes au rang 1. Tombeau polaire de Lissandra : 120. S'il vient de partir, tu as plus d'une minute."
+        ] }
+      ]
+    },
+    {
+      "title": "Choisir ta cible",
+      "body": [
+        { "p": "La meilleure cible n'est pas toujours leur carry. Pose trois questions, dans l'ordre." },
+        { "list": [
+          "Atteignable : est-ce que je peux la toucher sans traverser leur équipe ni prendre un contrôle ?",
+          "Tuable : est-ce qu'elle meurt avec ce que j'ai, maintenant, malgré son sort de survie et ses objets ?",
+          "Utile : entre deux cibles tuables, prends celle qui fait le plus de dégâts, ou celle qui protège les autres.",
+          "Aucune cible ne passe les deux premières questions : tu n'entres pas. Tu attends un sort de plus."
+        ] },
+        { "warn": "Courir après un tank ou une cible mobile jusque dans leur jungle, c'est sortir du combat. Si elle n'est pas morte en un passage, laisse-la." }
+      ]
+    },
+    {
+      "title": "Transformer l'information en action",
+      "body": [
+        { "list": [
+          "Leur engage principal est parti dans le vide : avancez, prenez la vision, lancez l'objectif. Ils ne peuvent plus commencer le combat.",
+          "Leur carry n'a ni Saut éclair ni sort de fuite : c'est le pick à chercher avant le prochain objectif.",
+          "Vos propres ultimes sont partis : dis-le et reculez. Un combat sans ultimes contre quatre ne se rattrape pas à la main.",
+          "Tu ne sais pas ce qui est disponible en face : joue comme si tout l'était."
+        ] }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Leur mid utilise son Saut éclair à 9:15 pour t'échapper. Que fais-tu de cette information ?", "a": "Tu la notes : il revient vers 14:15. D'ici là, il est tuable sur chaque all-in et chaque gank. Tu pingues ton jungler et tu joues agressif dès que son sort de fuite est parti." },
+    { "q": "Tu joues Zed. Leur mage a un Sablier de Zhonya disponible, leur ADC n'a aucun objet défensif. Sur qui poses-tu Marque de la mort ?", "a": "Sur l'ADC. Le Sablier annule ta marque : une cible qui l'a coûte deux passages. Tu prends celle que tu tues en un." },
+    { "q": "Malphite vient de rater Force indomptable sur ton équipe. Que proposes-tu ?", "a": "De forcer tout de suite un combat ou un objectif. Son ultime a 130 secondes de cooldown au rang 1 : leur équipe n'a plus son engage." },
+    { "q": "En teamfight, leur carry est derrière deux contrôles et leur support vient d'utiliser tous ses sorts devant toi. Quelle cible prends-tu ?", "a": "Le support. Il est atteignable et tuable maintenant. Le carry ne passe pas la première question : tu ne peux pas l'atteindre sans prendre les contrôles." },
+    { "q": "Tu viens d'utiliser ton Saut éclair en lane. Qu'est-ce qui change pour toi pendant 5 minutes ?", "a": "Tu joues plus en retrait, vague de ton côté, avec une balise : chaque gank peut te tuer. Et tu préviens ton équipe que tu ne peux pas suivre un plongeon." }
+  ],
+  "sources": []
+}

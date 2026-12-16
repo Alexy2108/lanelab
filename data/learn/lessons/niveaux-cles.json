@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "niveaux-cles",
+  "title": "Les niveaux 2, 3 et 6",
+  "category": "lane",
+  "forRole": "all",
+  "patch": "26.24",
+  "summary": "Celui qui prend le niveau 2, 3 ou 6 en premier gagne le combat pendant quelques secondes : sache quand c'est toi.",
+  "tldr": [
+    "Un niveau se prépare dix secondes avant : surveille ta barre d'expérience et compte ses sbires ratés.",
+    "Tu le prends en premier : avance avant le dernier sbire et tape dès que le niveau tombe.",
+    "Il le prend en premier : recule avant, pas après.",
+    "Le niveau 6 arrive plus tôt en solo lane qu'en botlane : c'est la meilleure fenêtre de roam d'un mid."
+  ],
+  "sections": [
+    {
+      "title": "Pourquoi un niveau décide d'un combat",
+      "body": [
+        { "p": "Un niveau, c'est un sort ou un rang de plus, et des statistiques. Au niveau 2 contre un niveau 1, tu as deux sorts contre un : le trade n'est pas équilibré. L'avantage dure jusqu'à ce qu'il te rattrape, souvent quelques sbires. C'est court, donc ça se prépare." },
+        { "list": [
+          "Regarde ta barre d'expérience : quand elle est presque pleine, le prochain sbire te donne le niveau.",
+          "Il a pris les mêmes sbires que toi : il est aussi proche que toi. Il en a raté ou il est rentré en base : il est en retard.",
+          "Reste à portée d'expérience même quand tu ne peux pas farmer. Un sbire qui meurt loin de toi ne te donne rien."
+        ] }
+      ]
+    },
+    {
+      "title": "Niveau 2",
+      "body": [
+        { "p": "Le niveau 2 tombe pendant la deuxième vague. En solo lane, tu gardes toute l'expérience. En botlane, elle est partagée : chacun n'en reçoit que 65 %, il vous faut donc plus de sbires. Dans les deux cas, c'est la vitesse à laquelle la première vague meurt qui décide." },
+        { "list": [
+          "Ton champion gagne au niveau 2 : pousse la première vague. Sinon, laisse-la venir.",
+          "Tu vas l'avoir en premier : place-toi devant ta vague avant le dernier sbire. Le niveau tombe, tu engages dans la seconde.",
+          "Tu vas l'avoir en second, parce qu'il a tué la première vague avant toi : recule derrière tes sbires mages dès que la deuxième arrive. Tu reviens une fois niveau 2."
+        ] },
+        { "warn": "L'erreur classique : voir l'adversaire avancer d'un coup au milieu de la deuxième vague et rester à farmer. S'il avance, c'est qu'il va prendre son niveau." }
+      ]
+    },
+    {
+      "title": "Niveau 3",
+      "body": [
+        { "p": "Au niveau 3, la plupart des champions ont leurs trois sorts : c'est le premier vrai all-in. Katarina a Lame rebondissante (Q), Préparation (W) et Shunpo (E). Zed a son combo Ombre vivante (W), Taillade des ombres (E), Shuriken-rasoir (Q). En botlane, un support d'engage a ses deux contrôles dès le niveau 2 ou 3." },
+        { "list": [
+          "En solo lane, le niveau 3 arrive pendant la troisième vague, celle du premier sbire canon. En botlane, plutôt pendant la quatrième.",
+          "C'est aussi l'heure où les junglers sortent de leur premier parcours : les crabes apparaissent à 2:55. Un all-in au niveau 3 sans balise est un pari.",
+          "Si tu as pris le niveau 2 en premier et gardé la vague, tu prends aussi le 3 en premier."
+        ] }
+      ]
+    },
+    {
+      "title": "Niveau 6",
+      "body": [
+        { "p": "L'ultime change tout. Un niveau 5 ne se bat pas contre un niveau 6, même avec plus de PV." },
+        { "list": [
+          "À l'approche du 6, vérifie les niveaux avec Tab avant chaque trade.",
+          "Tu prends le 6 en premier : combat immédiat s'il est à portée et assez bas pour ton combo.",
+          "Il prend le 6 en premier : joue derrière ta vague jusqu'au tien, sans rater l'expérience.",
+          "Mid : tu es 6 avant la botlane, qui partage son expérience. Un roam en bas à ce moment, c'est ton ultime contre deux joueurs qui n'ont pas le leur.",
+          "ADC : surveille aussi le 6 de leur mid et de leur jungler. Mid disparu au niveau 6 et vague poussée : recule."
+        ] },
+        { "tip": "Samira : ton niveau 6 est très fort dès que ton support pose un contrôle. Twitch et Jinx : votre 6 ne gagne pas un all-in à lui seul, respectez le leur." },
+        { "warn": "Ne rentre pas en base à deux sbires du niveau 6. Prends le niveau, pousse, puis rentre : tu reviens avec l'ultime et l'objet." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Botlane : la première vague vient de mourir et le duo adverse avance d'un coup sur vous. Que se passe-t-il ?", "a": "Ils vont prendre le niveau 2 avant vous. Recule derrière tes sbires tout de suite, quitte à perdre un ou deux sbires, et reviens une fois niveau 2." },
+    { "q": "Pourquoi une botlane prend-elle ses niveaux plus tard qu'une solo lane ?", "a": "L'expérience des sbires est partagée : à deux, chacun n'en reçoit que 65 %. C'est pour ça qu'un mid a son ultime avant la botlane." },
+    { "q": "Tu es niveau 5, ton adversaire vient de passer 6 et il lui manque un tiers de ses PV. Tu engages ?", "a": "Non. Son ultime vaut plus que ton avance de PV. Tu farmes derrière ta vague jusqu'à ton niveau 6, puis tu réévalues." },
+    { "q": "Tu vas prendre le niveau 2 avant ton adversaire. Où te places-tu juste avant ?", "a": "Devant ta vague, à portée de lui, avant que le dernier sbire meure. Le niveau tombe et tu engages dans la seconde, pendant qu'il n'a qu'un sort." },
+    { "q": "Il te manque deux sbires pour le niveau 6 et tu as l'or de ton objet. Tu rentres ?", "a": "Pas encore. Prends le niveau, pousse, puis rentre. Tu reviens avec l'ultime et l'objet, et tu ne laisses pas ton adversaire seul niveau 6 en lane." }
+  ],
+  "sources": ["wiki-experience", "riot-patch-26-1"]
+}

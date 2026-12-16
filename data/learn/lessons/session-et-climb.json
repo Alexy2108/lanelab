@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "session-et-climb",
+  "title": "Organiser tes sessions et ton climb",
+  "category": "mental",
+  "forRole": "all",
+  "patch": "26.24",
+  "summary": "On monte avec peu de champions, un thème de travail par session et une review par jour, pas avec plus de parties.",
+  "tldr": [
+    "Un champion principal et un plan B par rôle. Le troisième sort seulement quand la draft l'appelle.",
+    "Chaque session : échauffement, un seul thème de travail, une review, tes règles d'arrêt.",
+    "Ranked Rush en janvier : tout le monde repart de Fer IV, mais ton MMR ne bouge pas. Les parties seront à ton vrai niveau dès la première.",
+    "Fixe-toi des objectifs que tu contrôles : ton thème, tes morts évitables. Les LP suivent."
+  ],
+  "sections": [
+    {
+      "title": "Ton pool pendant un climb",
+      "body": [
+        { "p": "Tu as six champions. Pour monter, il t'en faut moins à la fois. Une partie sur ton meilleur champion t'apprend le jeu. Une partie sur le sixième t'apprend surtout ce champion." },
+        { "list": [
+          "Mid : Katarina en principal. Akali en plan B quand Katarina est bannie, prise, ou face à trop de contrôles. Zed quand la draft l'appelle : équipe adverse fragile, ou ton équipe sans dégâts physiques.",
+          "ADC : un principal que tu peux prendre sans réfléchir, Jinx étant la plus simple à sortir tôt dans la draft, et un plan B selon ton support.",
+          "L'aide à la draft de Lanelab classe tes champions selon les picks adverses. À score proche, prends celui que tu as le plus joué cette semaine.",
+          "Pas de nouveau champion en classée. Et un matchup inconnu se lit sur la fiche avant la partie, pas pendant."
+        ] }
+      ]
+    },
+    {
+      "title": "Une session type",
+      "body": [
+        { "list": [
+          "Échauffement, dix minutes : derniers coups et combo de ton champion dans l'outil d'entraînement, ou une partie normale.",
+          "Un thème, un seul, tiré d'une leçon : « un regard sur la minimap après chaque dernier coup », « je note chaque Saut éclair ».",
+          "Un bloc de trois à cinq classées. Fiche du matchup ouverte en sélection des champions : vingt secondes suffisent.",
+          "Après chaque défaite : la checklist d'après-game, deux minutes.",
+          "Une review par session : la partie perdue où tu avais l'avance, ou celle où tu ne comprends pas ta défaite.",
+          "Fin de session selon tes règles d'arrêt, pas selon tes LP."
+        ] },
+        { "tip": "35 parties par semaine, c'est cinq par jour. Huit un jour et deux le lendemain ne valent pas mieux : la fatigue coûte plus de LP que le manque de volume." }
+      ]
+    },
+    {
+      "title": "La review en dix minutes",
+      "body": [
+        { "list": [
+          "Va à ta première mort et mets en pause dix secondes avant. Que voyais-tu sur la minimap ? Où était ta vague ?",
+          "Va au combat qui a fait basculer la partie. Où étais-tu trente secondes avant ? Quels sorts adverses étaient disponibles quand tu es entré ?",
+          "Écris une seule phrase : l'erreur qui revient. C'est ton thème de la prochaine session.",
+          "Ne note pas les erreurs de tes alliés : tu ne peux pas les corriger.",
+          "Enregistre tes parties dans Suivi. Au bout de vingt, tu vois quels matchups te coûtent le plus."
+        ] }
+      ]
+    },
+    {
+      "title": "Ranked Rush : ce qui change en janvier",
+      "body": [
+        { "p": "La saison classée 2026 se termine le 6 janvier 2027 à 23:59, heure du serveur. Les files classées ferment ensuite jusqu'au début du Ranked Rush. Riot en a annoncé le principe : le rang affiché de tout le monde repart de Fer IV, le MMR ne change pas, et les gains de LP seront très élevés." },
+        { "list": [
+          "Ton MMR te suit : ce que tu construis en décembre n'est pas effacé par le reset.",
+          "Le MMR étant conservé, ta première partie « Fer IV » se jouera contre des joueurs de ton vrai niveau. Ne t'attends pas à des parties faciles.",
+          "Tout le monde monte vite au début. Ce qui te départage, c'est ton taux de victoire sur la durée, donc tes fondamentaux et tes règles d'arrêt.",
+          "Pendant les premières semaines, le rang affiché des autres ne veut rien dire. Ne tilte pas sur un « Fer » dans ton équipe."
+        ] },
+        { "warn": "La date de début, la durée et les chiffres de LP ne sont pas encore annoncés. Lis les notes du patch 27.1 avant de planifier ton rush, et méfie-toi des chiffres qui circulent." }
+      ]
+    },
+    {
+      "title": "Viser Maître depuis l'Or",
+      "body": [
+        { "p": "Le chemin est long : plusieurs paliers, et à chacun des joueurs qui punissent ce qui passait avant. Le reset accélère les LP, pas ton niveau. Fixe-toi des objectifs que tu contrôles." },
+        { "list": [
+          "Par session : ton thème respecté, oui ou non.",
+          "Par semaine : moins de morts évitables, d'après tes bilans d'après-game.",
+          "Par mois : un palier de rang. S'il ne vient pas, change de thème de travail, pas de nombre de parties.",
+          "En duo avec ton ami support, joue ADC : vous progressez ensemble sur le 2v2 et vos signaux sont déjà en place."
+        ] }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Katarina est bannie. Tu hésites entre Akali, que tu joues souvent, et un champion vu en vidéo. Que prends-tu en classée ?", "a": "Akali, ton plan B. Un nouveau champion s'apprend en partie normale. En classée, une partie sur un champion maîtrisé t'apprend le jeu plutôt que le champion." },
+    { "q": "Ranked Rush : tu es affiché « Fer IV » pour ta première partie de janvier. À quel niveau d'adversaires t'attends-tu ?", "a": "À ton niveau réel. Seul le rang affiché a été remis à zéro, pas le MMR. Les parties ne sont pas plus faciles, ce sont les LP qui montent plus vite." },
+    { "q": "Tu as une heure et demie pour jouer en classée. Comment l'organises-tu ?", "a": "Dix minutes d'échauffement, un thème de travail, trois classées avec la fiche ouverte en sélection, la checklist après chaque défaite, et dix minutes de review à la fin." },
+    { "q": "Dans ta review, tu vois ton jungler rater trois ganks. Qu'est-ce que tu notes ?", "a": "Rien sur lui. Tu notes ta propre erreur qui revient, par exemple ta vague poussée sans balise avant chaque gank adverse. C'est la seule chose que tu peux corriger." },
+    { "q": "Tu joues 35 parties par semaine sans monter. Que changes-tu en premier ?", "a": "Le contenu, pas le volume : un thème par session et une review par jour. Rejouer plus de parties identiques ne corrige pas l'erreur qui revient." }
+  ],
+  "sources": ["riot-dev-s1-2027", "riot-patch-26-24"]
+}

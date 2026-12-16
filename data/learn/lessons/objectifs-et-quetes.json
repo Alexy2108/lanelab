@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "objectifs-et-quetes",
+  "title": "Objectifs et quêtes de rôle en 26.24",
+  "category": "macro",
+  "forRole": "all",
+  "patch": "26.24",
+  "summary": "Quatre horaires à connaître et une quête à finir tôt : ce qui existe vraiment sur la Faille en 26.24, et ce que tu en fais.",
+  "tldr": [
+    "Dragon à 5:00, Larves du Néant à 8:00, Héraut à 15:00, Baron Nashor à 20:00.",
+    "Un objectif se prépare une minute avant : vague poussée, achats faits, balises posées.",
+    "Finis ta quête de rôle : bottes améliorées et 8 % de dégâts en mid, 300 PO et un emplacement d'objet de plus en ADC.",
+    "Atakhan n'existe plus depuis 2026. Un guide qui en parle est périmé."
+  ],
+  "sections": [
+    {
+      "title": "Le calendrier d'une partie",
+      "body": [
+        { "list": [
+          "5:00 : premier dragon élémentaire. Il revient 5 minutes après chaque mort. Le quatrième dragon d'une équipe donne l'âme, puis vient le Dragon ancestral.",
+          "8:00 : les trois Larves du Néant. Elles n'apparaissent qu'une fois et partent vers 14:45.",
+          "15:00 : le Héraut de la Faille, une seule fois par partie. Il part vers 19:45.",
+          "20:00 : le Baron Nashor.",
+          "Premier sang : 100 PO de bonus. Première tour détruite : 300 PO de bonus. Les plaques restent toute la partie, sur toutes les tours sauf celles du Nexus."
+        ] },
+        { "warn": "Atakhan, les roses de sang et le bonus « Feats of Strength » ont été retirés en 2026. Rien ne les a remplacés : ne joue pas pour des objectifs qui n'existent plus." }
+      ]
+    },
+    {
+      "title": "Ce que ça veut dire en mid",
+      "body": [
+        { "p": "Tu es la lane la plus proche de tout. Si ta vague est poussée trente secondes avant l'apparition, ton équipe arrive en premier et choisit le combat." },
+        { "list": [
+          "Vers 4:30, vague poussée, tu regardes le bas. Vers 7:30, pareil vers le haut.",
+          "Ne meurs pas dans la minute qui précède un objectif : c'est le donner.",
+          "Leur mid a la priorité et bouge avant toi : ne cours pas derrière lui dans la rivière. Pingue, et prends ce qu'il laisse, sa vague et ses plaques.",
+          "Un dragon ne se voit pas au score, mais l'âme gagne les parties longues. Trois dragons en face : le quatrième se conteste à cinq, vision posée avant."
+        ] }
+      ]
+    },
+    {
+      "title": "Ce que ça veut dire en ADC",
+      "body": [
+        { "list": [
+          "Le premier dragon se joue avec votre vague : faites-la crasher avant 5:00 pour pouvoir bouger en premier.",
+          "Vague sous votre tour à l'heure du dragon : dites que vous ne pouvez pas venir. Un dragon donné coûte moins que deux morts dans la rivière.",
+          "Les larves aident à détruire les tours et le Héraut en enfonce une : après l'un ou l'autre, ta place est devant une tour avec ta vague.",
+          "À partir de 20:00, ne te promène plus seul. Une mort d'ADC, c'est un Nashor gratuit pour eux."
+        ] }
+      ]
+    },
+    {
+      "title": "Ta quête de rôle",
+      "body": [
+        { "p": "Depuis 2026, chaque rôle a une quête, affichée près de tes objets. Elle avance avec le temps passé dans ta lane, tes sbires, les plaques et les tours de ta lane, tes éliminations et les monstres épiques. En restant simplement en lane, elle se termine vers 16 minutes. Bien farmer et prendre des plaques l'avance." },
+        { "list": [
+          "Mid : amélioration gratuite de tes bottes, et 8 % de dégâts d'attaque et de puissance supplémentaires. C'est un pic de puissance : sache si tu l'as avant un combat.",
+          "ADC : 300 PO, de l'or bonus sur chaque sbire et chaque élimination, et tes bottes passent dans l'emplacement de quête. Tu peux donc porter six objets en plus des bottes.",
+          "Hors de ta lane, la quête ralentit, sauf pendant ton temps de roam accumulé : deux minutes en lane en donnent une, avec un plafond d'une minute."
+        ] },
+        { "tip": "Avec Tab, repère les bottes améliorées de ton adversaire direct. S'il a fini sa quête avant toi, ne prends pas le duel « comme tout à l'heure »." }
+      ]
+    },
+    {
+      "title": "La règle de la minute",
+      "body": [
+        { "list": [
+          "Une minute trente avant : pousse ta vague et rentre acheter si tu as l'or.",
+          "Une minute avant : en route, avec une Balise de contrôle.",
+          "Trente secondes avant : sur place, dans votre vision. L'équipe arrivée en premier attend dans le brouillard, l'autre doit entrer à l'aveugle.",
+          "En retard ou en infériorité : ne contestez pas. Prenez autre chose de l'autre côté de la carte."
+        ] }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Il est 19:15 et ton équipe vient de gagner un combat à 4 contre 2 près de la mid. Qu'est-ce qui devient possible dans 45 secondes ?", "a": "Le Baron Nashor, qui apparaît à 20:00. Poussez la mid, achetez si vous avez le temps, et soyez sur place avec la vision avant 20:00." },
+    { "q": "Il est 7:20 et tu es en mid avec une vague neutre. Qu'est-ce que tu prépares ?", "a": "Les Larves du Néant à 8:00. Tu pousses ta vague maintenant pour être libre de bouger en premier vers 7:30." },
+    { "q": "Leur équipe a trois dragons et le quatrième apparaît dans une minute. Tu comptais pousser une lane à l'opposé. Que fais-tu ?", "a": "Tu vas au dragon. Le quatrième leur donne l'âme, qui gagne les parties longues : il se conteste à cinq, avec la vision posée avant." },
+    { "q": "Tu es ADC, la vague est sous ta tour à 4:50 et ton jungler pingue le dragon. Que réponds-tu ?", "a": "Que vous ne pouvez pas bouger tout de suite. Abandonner la vague pour arriver en retard à deux coûte la vague, et souvent deux morts." },
+    { "q": "Pourquoi finir ta quête de mid avant de quitter ta lane pour de bon ?", "a": "Elle améliore gratuitement tes bottes et te donne 8 % de dégâts d'attaque et de puissance en plus. Tu pars en lane de côté avec ce pic, au lieu de le retarder." }
+  ],
+  "sources": ["riot-patch-26-1", "riot-patch-26-9", "wiki-role-quests", "wiki-dragon-pit"]
+}
