@@ -565,6 +565,55 @@
   }
 }
 
+/* ── Silhouettes de chargement ── */
+/* Invisibles pendant 150 ms : un contenu déjà en cache s'affiche sans passer par elles. */
+.skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  animation: fade-in var(--slow) 150ms both;
+}
+.skeleton__row {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+.skeleton__lines {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.skeleton__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-l);
+}
+.skeleton__card--flush {
+  border-radius: var(--r-m);
+}
+.sk {
+  display: block;
+  flex: none;
+  width: 100%;
+  height: 0.875rem;
+  border-radius: 6px;
+  background: var(--surface-2);
+  animation: sk-pulse 0.9s ease-in-out infinite alternate;
+}
+.skeleton__lines .sk {
+  flex: none;
+}
+@keyframes sk-pulse {
+  from {
+    opacity: 0.45;
+  }
+}
+
 /* ── Choix segmenté ── */
 .segmented {
   position: relative;

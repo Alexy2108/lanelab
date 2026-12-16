@@ -1,16 +1,31 @@
 /** « Mon résultat » : enregistrer une partie en un toucher, voir son bilan et ses derniers résultats. */
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
+import type { CSSProperties } from 'react'
 import { championName } from '../../app/content.ts'
+import { buzz, HAPTIC, useCountUp } from '../../app/motion.ts'
 import { Link } from '../../components/Link.tsx'
 import { act, useAppState } from '../../app/stores.ts'
 import { toast } from '../../app/toast.ts'
 import { Icon } from '../../components/Icon.tsx'
 import { IconButton } from '../../components/ui.tsx'
-import { formatDay, formatRate, formatRecord } from '../../lib/format.ts'
+import { formatDay, formatRate } from '../../lib/format.ts'
 import { addGame, deleteGame, gamesForLane, liveGames, newId, restoreGame, tally, winrate } from '../../lib/state.ts'
 import type { Enemies } from '../../lib/state.ts'
 
 const SHOWN = 5
+/** Éclats autour du bouton « Victoire » : angle (en tours) et distance (en rem) de chacun. */
+const SPARKS: readonly [number, number][] = [
+  [0.02, 2.6], [0.14, 2.1], [0.27, 2.7], [0.39, 2.2], [0.52, 2.6], [0.64, 2.1], [0.77, 2.7], [0.89, 2.2],
+]
+
+/** Nombre qui « tique » : à chaque changement, la nouvelle valeur monte à la place de l'ancienne. */
+function Tick({ value, animate }: { value: number; animate: boolean }) {
+  return (
+    <span className={animate ? 'tick' : undefined} key={value}>
+      {value}
+    </span>
+  )
+}
 
 export function ResultPanel({ me, enemies }: { me: string; enemies: Enemies }) {
   const state = useAppState()
@@ -18,16 +33,26 @@ export function ResultPanel({ me, enemies }: { me: string; enemies: Enemies }) {
   const record = tally(games)
   const last = games[0]
   const names = (['mid', 'adc', 'support'] as const).flatMap((role) => (enemies[role] ? [championName(enemies[role])] : []))
+  const rate = useCountUp(Math.round((winrate(record) ?? 0) * 100))
+  // Confirmation du dernier toucher : un éclat pour une victoire, un simple appui marqué pour une défaite.
+  const [feedback, setFeedback] = useState<{ n: number; win: boolean } | null>(null)
+  // Les parties déjà là à l'ouverture ne s'animent pas ; celles qu'on ajoute ensuite glissent en place.
+  const [known] = useState(() => new Set(games.map((g) => g.id)))
+  // Le bilan ne « tique » qu'après un geste, pas à l'ouverture de la page.
+  const [touched, setTouched] = useState(false)
 
   const log = (win: boolean) => {
     const id = newId()
     act((s, now) => addGame(s, { me, enemies, win }, now, id))
-    navigator.vibrate?.(12)
+    buzz(win ? HAPTIC.win : HAPTIC.loss)
+    setTouched(true)
+    setFeedback({ n: (feedback?.n ?? 0) + 1, win })
     toast(win ? 'Victoire enregistrée' : 'Défaite enregistrée', {
       action: { label: 'Annuler', run: () => act((s, now) => deleteGame(s, id, now)) },
     })
   }
   const remove = (id: string) => {
+    setTouched(true)
     act((s, now) => deleteGame(s, id, now))
     toast('Partie supprimée', { action: { label: 'Annuler', run: () => act((s, now) => restoreGame(s, id, now)) } })
   }
@@ -38,18 +63,38 @@ export function ResultPanel({ me, enemies }: { me: string; enemies: Enemies }) {
         <h2 id="result-title">Mon résultat</h2>
         {games.length > 0 && (
           <small className="num">
-            <strong className="result__record">{formatRecord(record)}</strong> · {formatRate(winrate(record))}
+            <span className="sr-only">
+              {record.wins} victoire{record.wins > 1 ? 's' : ''}, {record.losses} défaite{record.losses > 1 ? 's' : ''}, {formatRate(winrate(record))}
+            </span>
+            <span aria-hidden="true">
+              <strong className="result__record">
+                <Tick value={record.wins} animate={touched} />V <Tick value={record.losses} animate={touched} />D
+              </strong>{' '}
+              · {formatRate(Math.round(rate) / 100)}
+            </span>
           </small>
         )}
       </div>
       <div className="result__buttons">
         <button type="button" className="result__btn result__btn--win" onClick={() => log(true)}>
-          <Icon name="check" />
+          <span className={feedback?.win ? 'result__icon is-pop' : 'result__icon'} key={feedback?.win ? feedback.n : 0}>
+            <Icon name="check" />
+          </span>
           Victoire
+          {feedback?.win && (
+            <span className="result__fx" key={feedback.n} aria-hidden="true">
+              {SPARKS.map(([turn, reach], i) => (
+                <i key={i} style={{ '--a': `${turn}turn`, '--d': `${reach}rem` } as CSSProperties} />
+              ))}
+            </span>
+          )}
         </button>
         <button type="button" className="result__btn result__btn--loss" onClick={() => log(false)}>
-          <Icon name="cross" />
+          <span className={feedback && !feedback.win ? 'result__icon is-pop' : 'result__icon'} key={feedback && !feedback.win ? feedback.n : 0}>
+            <Icon name="cross" />
+          </span>
           Défaite
+          {feedback && !feedback.win && <span className="result__fx" key={feedback.n} aria-hidden="true" />}
         </button>
       </div>
       {games.length === 0 ? (
@@ -58,7 +103,7 @@ export function ResultPanel({ me, enemies }: { me: string; enemies: Enemies }) {
         <>
           <ul className="result__list">
             {games.slice(0, SHOWN).map((g) => (
-              <li key={g.id}>
+              <li key={g.id} className={known.has(g.id) ? undefined : 'is-new'}>
                 <span className={`wl ${g.win ? 'wl--w' : 'wl--l'}`}>{g.win ? 'V' : 'D'}</span>
                 <span className="grow">
                   {g.win ? 'Victoire' : 'Défaite'}

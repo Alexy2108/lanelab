@@ -166,6 +166,81 @@ export function Loading({ label = 'Chargement…' }: { label?: string }) {
   )
 }
 
+const Bone = ({ w, h, r }: { w?: string; h?: string; r?: string }) => (
+  <span className="sk" style={{ width: w, height: h, borderRadius: r }} />
+)
+
+/**
+ * Silhouette du contenu pendant un chargement, à la place d'un saut : elle n'apparaît qu'après un
+ * court délai (un lot déjà en cache s'affiche sans elle) et reprend la forme de ce qui arrive.
+ */
+export function Skeleton({ kind = 'article', label = 'Chargement…' }: { kind?: 'sheet' | 'list' | 'article' | 'lines'; label?: string }) {
+  return (
+    <div className={`skeleton skeleton--${kind}`} role="status" aria-live="polite">
+      <span className="sr-only">{label}</span>
+      {kind === 'sheet' && (
+        <>
+          <span className="skeleton__row">
+            <Bone w="2.5rem" h="2.5rem" r="24%" />
+            <Bone w="6rem" h="1rem" />
+            <span className="grow" />
+            <Bone w="9rem" h="2.75rem" />
+          </span>
+          <span className="skeleton__card">
+            <span className="skeleton__row">
+              <Bone w="4rem" h="4rem" r="24%" />
+              <span className="skeleton__lines">
+                <Bone w="5rem" h="0.625rem" />
+                <Bone w="8rem" h="1.375rem" />
+                <Bone w="10rem" h="1.25rem" r="999px" />
+              </span>
+            </span>
+            <Bone h="0.9375rem" />
+            <Bone h="0.9375rem" />
+            <Bone w="62%" h="0.9375rem" />
+            <Bone h="4.5rem" />
+            <Bone h="4.5rem" />
+          </span>
+        </>
+      )}
+      {kind === 'list' && (
+        <span className="skeleton__card skeleton__card--flush">
+          {[0, 1, 2].map((i) => (
+            <span className="skeleton__row" key={i}>
+              <Bone w="2.5rem" h="2.5rem" r="24%" />
+              <span className="skeleton__lines">
+                <Bone w="38%" h="0.9375rem" />
+                <Bone w="72%" h="0.75rem" />
+              </span>
+            </span>
+          ))}
+        </span>
+      )}
+      {kind === 'article' && (
+        <>
+          <Bone w="34%" h="0.75rem" />
+          <Bone h="1.0625rem" />
+          <Bone w="82%" h="1.0625rem" />
+          <Bone h="7rem" r="var(--r-m)" />
+          <Bone w="46%" h="1.1875rem" />
+          <Bone h="0.9375rem" />
+          <Bone h="0.9375rem" />
+          <Bone w="70%" h="0.9375rem" />
+        </>
+      )}
+      {kind === 'lines' && (
+        <>
+          <Bone h="1.125rem" />
+          <Bone w="88%" h="1.125rem" />
+          <Bone w="64%" h="1.125rem" />
+        </>
+      )}
+    </div>
+  )
+}
+
+export const SheetSkeleton = () => <Skeleton kind="sheet" label="Chargement de la fiche…" />
+
 export function LoadError() {
   return (
     <EmptyState title="Contenu indisponible" icon="alert">

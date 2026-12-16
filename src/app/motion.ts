@@ -173,6 +173,28 @@ export function useReveal<T extends HTMLElement>(): RefObject<T | null> {
 }
 
 /**
+ * Vrai quand l'élément a défilé au-dessus de l'écran (sous la barre du haut) : sert à compacter
+ * l'en-tête. Faux sans IntersectionObserver.
+ */
+export function useScrolledPast<T extends HTMLElement>(): [(el: T | null) => void, boolean] {
+  // L'élément observé peut n'arriver qu'après un chargement : on le suit par un état, pas par un ref.
+  const [el, setEl] = useState<T | null>(null)
+  const [past, setPast] = useState(false)
+  useEffect(() => {
+    if (!el || typeof IntersectionObserver !== 'function') return
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry) setPast(!entry.isIntersecting && entry.boundingClientRect.top < 80)
+      },
+      { rootMargin: '-56px 0px 0px 0px' },
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [el])
+  return [setEl, past]
+}
+
+/**
  * Cascade d'entrée d'une liste, au premier affichage seulement : `data-stagger` est posé sur le
  * conteneur puis retiré, pour que les éléments ajoutés ensuite (filtre, recherche) n'attendent pas.
  * Chaque enfant donne son rang dans `--i`.
