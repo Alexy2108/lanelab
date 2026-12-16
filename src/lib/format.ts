@@ -63,3 +63,17 @@ export function formatDay(ts: number, now: number = Date.now()): string {
 
 /** Élision française : "d'Ahri", "de Zed". */
 export const de = (name: string): string => (/^[aeiouyàâéèêîôû]/i.test(name) && !/^y/i.test(name) ? `d'${name}` : `de ${name}`)
+
+/**
+ * Typographie française à l'affichage : jamais de retour à la ligne avant « ? ! : ; » »,
+ * après « « », ni au milieu de « est-il » ou « a-t-elle ». Le contenu reste écrit avec des espaces
+ * et des traits d'union ordinaires ; seul le texte affiché change.
+ */
+export function typo(text: string): string {
+  return text
+    .replace(/ ([?!:;»])/g, ' $1')
+    .replace(/« /g, '« ')
+    .replace(/(\p{L})-(t-)?(il|elle|on|ils|elles|ce|tu|vous|je|nous)(?!\p{L})/gu, (_m, before: string, t: string | undefined, pronoun: string) =>
+      `${before}‑${t ? 't‑' : ''}${pronoun}`,
+    )
+}

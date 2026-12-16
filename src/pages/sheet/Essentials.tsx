@@ -5,9 +5,10 @@ import { Icon } from '../../components/Icon.tsx'
 import { Dialog } from '../../components/ui.tsx'
 import type { Guide, Matchup } from '../../data/schema.ts'
 import { RunePageView } from './RunePage.tsx'
+import { typo } from '../../lib/format.ts'
 
 export function Verdict({ sheet }: { sheet: Matchup }) {
-  return <p className="verdict">{sheet.verdict}</p>
+  return <p className="verdict">{typo(sheet.verdict)}</p>
 }
 
 export function Keys({ keys }: { keys: readonly string[] }) {
@@ -18,7 +19,7 @@ export function Keys({ keys }: { keys: readonly string[] }) {
           <span className="keys__n num" aria-hidden="true">
             {i + 1}
           </span>
-          <span>{text}</span>
+          <span>{typo(text)}</span>
         </li>
       ))}
     </ol>
@@ -33,14 +34,14 @@ export function Callouts({ sheet }: { sheet: Matchup }) {
           <Icon name="alert" size={1} />
           Danger
         </p>
-        <p>{sheet.danger}</p>
+        <p>{typo(sheet.danger)}</p>
       </div>
       <div className="callout callout--go">
         <p className="callout__label">
           <Icon name="target" size={1} />
           Ta fenêtre
         </p>
-        <p>{sheet.window}</p>
+        <p>{typo(sheet.window)}</p>
       </div>
     </div>
   )

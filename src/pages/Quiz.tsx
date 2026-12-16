@@ -15,6 +15,7 @@ import { cardsFromBundle, cardsFromLessons, deckCards, deckStats, grade, pickSes
 import type { Card, DeckContext, DeckStats } from '../lib/quiz.ts'
 import { favoriteKeys, liveGames, parseMatchupKey, recordsByMatchup, setCard } from '../lib/state.ts'
 import type { StoredState } from '../lib/state.ts'
+import { typo } from '../lib/format.ts'
 
 const MY_IDS = MINE.map((c) => c.id)
 
@@ -276,10 +277,10 @@ function QuizSession({ deck, cards, onAgain }: { deck: string; cards: Card[]; on
           </div>
           <div className="flash__card">
             <p className="flash__context">{card.context}</p>
-            <h2 className="flash__q">{card.q}</h2>
+            <h2 className="flash__q">{typo(card.q)}</h2>
             {revealed ? (
               <p className="flash__a" aria-live="polite">
-                {card.a}
+                {typo(card.a)}
               </p>
             ) : (
               <button type="button" className="flash__reveal" onClick={() => setRevealed(true)}>

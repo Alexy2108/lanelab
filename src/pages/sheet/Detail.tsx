@@ -6,7 +6,7 @@ import { Icon } from '../../components/Icon.tsx'
 import { Bullets, Collapsible, KeyCap } from '../../components/ui.tsx'
 import type { SlimKit } from '../../data/app-types.ts'
 import type { Matchup } from '../../data/schema.ts'
-import { formatCooldown } from '../../lib/format.ts'
+import { formatCooldown, typo } from '../../lib/format.ts'
 import { matchupKey } from '../../lib/state.ts'
 
 type SectionId = 'plan' | 'trades' | 'kill' | 'enemy' | 'track' | 'mistakes' | 'sources'
@@ -34,7 +34,7 @@ export function TrackedSpell({ spellKey, why, kit, compact = false }: { spellKey
           {cooldown && <span className="spell__cd num">{cooldown}</span>}
         </p>
         {open && description && <p className="spell__desc">{description}</p>}
-        <p className="spell__why">{why}</p>
+        <p className="spell__why">{typo(why)}</p>
       </div>
     </li>
   )
@@ -92,7 +92,7 @@ export function Detail({ sheet, kit, locked }: DetailProps) {
         <Bullets items={sheet.killWindow} tone="good" />
       </Collapsible>
       <Collapsible title="Ce que veut l'adversaire" {...fold('enemy')}>
-        <p className="prose">{sheet.enemyPlan}</p>
+        <p className="prose">{typo(sheet.enemyPlan)}</p>
       </Collapsible>
       <Collapsible title="Sorts à surveiller" count={sheet.track.length} {...fold('track')}>
         <ul className="spells">

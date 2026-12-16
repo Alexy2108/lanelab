@@ -14,7 +14,7 @@ import { Icon } from '../components/Icon.tsx'
 import { Button, Dialog, IconButton, KeyCap, Loading } from '../components/ui.tsx'
 import type { LaneRoleId, SlimKit } from '../data/app-types.ts'
 import type { Matchup, SummonerKey } from '../data/schema.ts'
-import { formatClock, formatCooldown, formatCountdown } from '../lib/format.ts'
+import { formatClock, formatCooldown, formatCountdown, typo } from '../lib/format.ts'
 import { enemiesOf, findSheet, sheetRoute } from '../lib/lane.ts'
 import type { LaneEntry } from '../lib/lane.ts'
 import {
@@ -86,7 +86,7 @@ function GameSheet({ sheet, kit }: { sheet: Matchup; kit: SlimKit | undefined })
             <span className="gkeys__n num" aria-hidden="true">
               {i + 1}
             </span>
-            <span>{text}</span>
+            <span>{typo(text)}</span>
           </li>
         ))}
       </ol>
@@ -95,14 +95,14 @@ function GameSheet({ sheet, kit }: { sheet: Matchup; kit: SlimKit | undefined })
           <Icon name="alert" size={1} />
           Danger
         </p>
-        <p>{sheet.danger}</p>
+        <p>{typo(sheet.danger)}</p>
       </div>
       <div className="gcall gcall--go">
         <p className="gcall__label">
           <Icon name="target" size={1} />
           Ta fenêtre
         </p>
-        <p>{sheet.window}</p>
+        <p>{typo(sheet.window)}</p>
       </div>
       <ul className="gtrack" aria-label="Sorts à surveiller">
         <li className="gtrack__label" aria-hidden="true">

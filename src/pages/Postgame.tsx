@@ -8,7 +8,7 @@ import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
 import { Button, DraftBadge, EmptyState, IconButton, LoadError, Loading, SectionTitle } from '../components/ui.tsx'
 import type { Postgame } from '../data/schema.ts'
-import { formatDay } from '../lib/format.ts'
+import { formatDay, typo } from '../lib/format.ts'
 import { sheetRoute } from '../lib/lane.ts'
 import { deleteReview, liveGames, liveReviews, saveReview } from '../lib/state.ts'
 import type { GameRecord, Review } from '../lib/state.ts'
@@ -118,8 +118,8 @@ function QuestionStep({ postgame, step, chosen, onAnswer, onBack }: QuestionStep
           <i style={{ width: `${(step / total) * 100}%` }} />
         </span>
       </div>
-      <h2 className="wizard__q">{question.question}</h2>
-      {question.help && <p className="muted">{question.help}</p>}
+      <h2 className="wizard__q">{typo(question.question)}</h2>
+      {question.help && <p className="muted">{typo(question.help)}</p>}
       <div className="wizard__answers">
         {question.answers.map((answer, i) => (
           <button type="button" key={i} className={`answer${chosen === i ? ' is-chosen' : ''}`} onClick={() => onAnswer(i)}>

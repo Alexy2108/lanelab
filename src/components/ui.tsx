@@ -5,6 +5,7 @@ import type { DifficultyLevel } from '../data/app-types.ts'
 import { DIFFICULTY_LABELS } from '../data/constants.ts'
 import { Icon } from './Icon.tsx'
 import type { IconName } from './Icon.tsx'
+import { typo } from '../lib/format.ts'
 
 // ───────────────────────────── boutons ─────────────────────────────────────
 
@@ -241,7 +242,7 @@ export function Bullets({ items, tone }: { items: readonly string[]; tone?: 'bad
   return (
     <ul className={`bullets${tone ? ` bullets--${tone}` : ''}`}>
       {items.map((text, i) => (
-        <li key={i}>{text}</li>
+        <li key={i}>{typo(text)}</li>
       ))}
     </ul>
   )

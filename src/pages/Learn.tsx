@@ -10,6 +10,7 @@ import type { LessonRef } from '../data/app-types.ts'
 import type { Lesson, LessonBlock, QA } from '../data/schema.ts'
 import type { Route } from '../lib/routes.ts'
 import { NotFoundPage } from './NotFound.tsx'
+import { typo } from '../lib/format.ts'
 
 const CATEGORIES: { id: Lesson['category']; label: string }[] = [
   { id: 'lane', label: 'Phase de lane' },
@@ -102,7 +103,7 @@ export function LessonPage({ id }: { id: string }) {
             {FOR_ROLE[lesson.forRole] && ` · ${FOR_ROLE[lesson.forRole]}`}
             <span className="num"> · Patch {lesson.patch}</span> {lesson.draft && <DraftBadge />}
           </p>
-          <p className="lead">{lesson.summary}</p>
+          <p className="lead">{typo(lesson.summary)}</p>
           <div className="tldr">
             <p className="tldr__label">À retenir</p>
             <Bullets items={lesson.tldr} />
@@ -159,19 +160,19 @@ export function LessonPage({ id }: { id: string }) {
 }
 
 function Block({ block }: { block: LessonBlock }) {
-  if ('p' in block) return <p className="prose">{block.p}</p>
+  if ('p' in block) return <p className="prose">{typo(block.p)}</p>
   if ('list' in block) return <Bullets items={block.list} />
   if ('tip' in block)
     return (
       <div className="note note--tip">
         <Icon name="check" size={1.125} />
-        <p>{block.tip}</p>
+        <p>{typo(block.tip)}</p>
       </div>
     )
   return (
     <div className="note note--warn">
       <Icon name="alert" size={1.125} />
-      <p>{block.warn}</p>
+      <p>{typo(block.warn)}</p>
     </div>
   )
 }
