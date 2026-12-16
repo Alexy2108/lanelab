@@ -433,20 +433,6 @@ export type LessonBlock = z.infer<typeof LessonBlock>
 export type Postgame = z.infer<typeof Postgame>
 export type Draft = z.infer<typeof Draft>
 
-/** Mes champions, dans l'ordre d'affichage. */
-export const MY_CHAMPIONS: { id: ChampionId; role: MyRole }[] = [
-  { id: 'Katarina', role: 'mid' },
-  { id: 'Akali', role: 'mid' },
-  { id: 'Zed', role: 'mid' },
-  { id: 'Twitch', role: 'adc' },
-  { id: 'Samira', role: 'adc' },
-  { id: 'Jinx', role: 'adc' },
-]
-
-export const DIFFICULTY_LABELS: Record<Difficulty, string> = {
-  1: 'Facile',
-  2: 'Favorable',
-  3: 'Équilibré',
-  4: 'Difficile',
-  5: 'Très dur',
-}
+// Constantes sans zod : définies dans `constants.ts` pour que l'app puisse les importer
+// sans embarquer zod, et réexportées ici pour les scripts.
+export { DIFFICULTY_LABELS, MY_CHAMPIONS } from './constants.ts'

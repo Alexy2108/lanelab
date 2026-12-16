@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Généré par scripts/build-data.ts
+src/generated
+public/data
+# Téléchargé par scripts/sync-ddragon.ts
+public/img
+# Vérifications locales
+coverage

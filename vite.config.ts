@@ -1,7 +1,81 @@
 import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
+import { readFileSync } from 'node:fs'
+import { dirname, join, resolve, sep } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import type { Plugin } from 'vite'
+import { VitePWA } from 'vite-plugin-pwa'
+import { defineConfig } from 'vitest/config'
+import { run as buildData } from './scripts/build-data.ts'
 
-// https://vite.dev/config/
-export default defineConfig({
-  plugins: [react()],
-})
+const root = dirname(fileURLToPath(import.meta.url))
+const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8')) as { version: string }
+
+/** En dev, régénère `src/generated` dès qu'un fichier de `data/` change. */
+function lanelabData(): Plugin {
+  const dataDir = resolve(root, 'data') + sep
+  return {
+    name: 'lanelab-data',
+    apply: 'serve',
+    configureServer(server) {
+      let timer: ReturnType<typeof setTimeout> | undefined
+      const schedule = (file: string) => {
+        if (!resolve(file).startsWith(dataDir)) return
+        clearTimeout(timer)
+        timer = setTimeout(() => {
+          try {
+            buildData({ root, prod: false, quiet: true })
+          } catch (e) {
+            server.config.logger.warn(`[lanelab-data] ${(e as Error).message}`)
+          }
+        }, 200)
+      }
+      server.watcher.add(dataDir)
+      server.watcher.on('add', schedule).on('change', schedule).on('unlink', schedule)
+    },
+  }
+}
+
+// GitHub Pages sert l'app sous /lanelab/. LANELAB_BASE permet un autre chemin.
+export default defineConfig(({ command }) => ({
+  base: process.env.LANELAB_BASE ?? (command === 'build' ? '/lanelab/' : '/'),
+  define: {
+    __APP_VERSION__: JSON.stringify(pkg.version),
+  },
+  plugins: [
+    react(),
+    lanelabData(),
+    VitePWA({
+      registerType: 'prompt',
+      injectRegister: false,
+      manifest: {
+        name: 'Lanelab',
+        short_name: 'Lanelab',
+        description: 'Tes fiches de matchups League of Legends, lisibles en 20 secondes.',
+        lang: 'fr',
+        display: 'standalone',
+        background_color: '#0b0c0f',
+        theme_color: '#0b0c0f',
+        icons: [
+          { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
+      },
+      workbox: {
+        // Tout le contenu est dans les chunks JS : on précache l'app, les polices et les images.
+        // `data/*.json` (pour un futur overlay) n'est pas utilisé par l'app, donc pas précaché.
+        globPatterns: ['**/*.{js,css,html,png,svg,webp,woff2}'],
+        globIgnores: ['data/**'],
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
+        cleanupOutdatedCaches: true,
+      },
+    }),
+  ],
+  build: {
+    target: 'es2022',
+  },
+  test: {
+    include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts'],
+    environment: 'node',
+  },
+}))
