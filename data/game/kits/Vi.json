@@ -1,0 +1,58 @@
+{
+  "id": "Vi",
+  "name": "Vi",
+  "title": "Pacifieuse de Piltover",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Bouclier antichoc",
+    "description": "Vi charge un bouclier sur la durée. Le bouclier peut être activé en frappant un ennemi avec une compétence."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ViQ",
+      "name": "Brise-coffre",
+      "description": "Vi charge ses gants et balance un coup de poing destructeur qui l'entraîne vers l'avant. Les ennemis touchés sont repoussés et subissent un effet Coups fracassants.",
+      "cooldown": "12/10.5/9/7.5/6",
+      "cost": "50/60/70/80/90",
+      "range": "250",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "ViW",
+      "name": "Coups fracassants",
+      "description": "Les coups de poing de Vi brisent l'armure de son adversaire, infligeant des dégâts supplémentaires et augmentant sa vitesse d'attaque.",
+      "cooldown": "0",
+      "cost": "0",
+      "range": "750",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "ViE",
+      "name": "Force implacable",
+      "description": "La prochaine attaque de Vi traversera sa cible, infligeant des dégâts aux ennemis qui se trouvent derrière.",
+      "cooldown": "1",
+      "cost": "26/32/38/44/50",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "ViR",
+      "name": "Mise en demeure",
+      "description": "Vi fonce sur un ennemi, écartant ceux qui sont sur son passage. Quand elle atteint sa cible, elle la projette dans les airs, saute par-dessus et la renvoie au sol.",
+      "cooldown": "140/115/90",
+      "cost": "100",
+      "range": "800",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "Lissandra",
+  "name": "Lissandra",
+  "title": "Sorcière de glace",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Emprise de la Sublimée",
+    "description": "Lorsqu'un champion ennemi meurt à proximité de Lissandra, il se transforme en Serviteur de glace. Les Serviteurs de glace ralentissent les ennemis proches et, après un délai, le froid les fait exploser, infligeant des dégâts magiques aux cibles proches."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "LissandraQ",
+      "name": "Éclat de glace",
+      "description": "Projette une lance de glace qui se brise au contact du premier ennemi touché, lui infligeant des dégâts magiques et réduisant sa vitesse de déplacement. Des éclats traversent la cible, infligeant les mêmes dégâts aux autres ennemis touchés.",
+      "cooldown": "7/6/5/4/3",
+      "cost": "55/60/65/70/75",
+      "range": "725",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "LissandraW",
+      "name": "Cercle de givre",
+      "description": "Congèle les ennemis proches, leur infligeant des dégâts magiques et les immobilisant.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "40",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "LissandraE",
+      "name": "Chemin glacial",
+      "description": "Lissandra lance une griffe de glace qui inflige des dégâts magiques. Si vous réactivez la compétence, Lissandra est transportée à l'endroit où se situe sa griffe.",
+      "cooldown": "24/21/18/15/12",
+      "cost": "80/85/90/95/100",
+      "range": "1050",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "LissandraR",
+      "name": "Tombeau polaire",
+      "description": "Si le sort est lancé sur un champion ennemi, la cible est congelée, ce qui l'étourdit. Si le sort est lancé sur Lissandra, elle s'immobilise dans la glace, ce qui la soigne en plus de la rendre impossible à cibler et insensible aux dégâts. De la glace obscure émane de la cible, infligeant des dégâts magiques aux ennemis et réduisant leur vitesse de déplacement.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "550",
+      "maxRank": 3
+    }
+  ]
+}

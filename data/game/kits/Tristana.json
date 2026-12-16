@@ -1,0 +1,58 @@
+{
+  "id": "Tristana",
+  "name": "Tristana",
+  "title": "Canonnière yordle",
+  "tags": [
+    "Marksman",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Tir de précision",
+    "description": "Augmente la portée d'attaque de Tristana quand elle gagne un niveau."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "TristanaQ",
+      "name": "Tir rapide",
+      "description": "Tristana tire plus rapidement avec son arme ; sa vitesse d'attaque est augmentée temporairement.",
+      "cooldown": "20/19/18/17/16",
+      "cost": "15/20/25/30/35",
+      "range": "20",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "TristanaW",
+      "name": "Saut roquette",
+      "description": "Tristana pointe son arme vers le sol et tire pour se propulser jusqu'à une destination éloignée, infligeant des dégâts aux unités proches et les ralentissant pendant un court instant à l'atterrissage.",
+      "cooldown": "22/20/18/16/14",
+      "cost": "30/35/40/45/50",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "TristanaE",
+      "name": "Charge explosive",
+      "description": "Lorsque Tristana élimine une unité, ses projectiles explosent et infligent des dégâts aux ennemis proches. Peut être activé pour placer sur une cible ennemie une bombe qui explose après un court moment, infligeant des dégâts aux unités proches.",
+      "cooldown": "16/15.5/15/14.5/14",
+      "cost": "50/55/60/65/70",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "TristanaR",
+      "name": "Tir à impact",
+      "description": "Tristana charge un énorme boulet de canon dans son arme et tire sur une unité ennemie, ce qui inflige des dégâts magiques et repousse la cible. Si la cible porte une Charge explosive, le rayon de déflagration de la charge est doublé.",
+      "cooldown": "100",
+      "cost": "100",
+      "range": "550",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Karma",
+  "name": "Karma",
+  "title": "Sagesse incarnée",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Concentration ardente",
+    "description": "Les compétences de Karma qui infligent des dégâts réduisent le délai de récupération de Mantra."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KarmaQ",
+      "name": "Flamme intérieure",
+      "description": "Karma envoie une boule d'énergie spirituelle qui explose et inflige des dégâts au contact d'une unité ennemie. Bonus Mantra : en plus de l'explosion, Mantra augmente la puissance destructrice de Flamme intérieure, créant un cataclysme qui inflige des dégâts après un court délai.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "40/50/60/70/80",
+      "range": "950",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KarmaSpiritBind",
+      "name": "Volonté concentrée",
+      "description": "Karma se lie à un ennemi, lui infligeant des dégâts et le révélant. Si le lien n'est pas brisé, l'ennemi sera immobilisé et subira de nouveau des dégâts. Bonus Mantra : Karma renforce le lien, ce qui la soigne et prolonge la durée de l'immobilisation.",
+      "cooldown": "12",
+      "cost": "50/55/60/65/70",
+      "range": "675",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KarmaSolKimShield",
+      "name": "Exaltation",
+      "description": "Karma invoque un bouclier qui absorbe les dégâts et qui augmente la vitesse de déplacement de l'allié protégé. Bonus Mantra : de l'énergie se diffuse depuis la cible, renforçant le bouclier initial et octroyant Exaltation aux champions alliés proches.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "60/65/70/75/80",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KarmaMantra",
+      "name": "Mantra",
+      "description": "Karma renforce sa prochaine compétence pour qu'elle ait un effet supplémentaire. Mantra est disponible au niveau 1 sans nécessiter de point de compétence.",
+      "cooldown": "40/38/36/34",
+      "cost": "0",
+      "range": "1100",
+      "maxRank": 4
+    }
+  ]
+}

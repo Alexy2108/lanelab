@@ -1,0 +1,58 @@
+{
+  "id": "Milio",
+  "name": "Milio",
+  "title": "Douce flamme",
+  "tags": [
+    "Support",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Tout feu tout flamme",
+    "description": "Les compétences de Milio enchantent les alliés touchés, ce qui permet aux prochains dégâts de ces alliés d'infliger des dégâts supplémentaires et de brûler leur cible."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "MilioQ",
+      "name": "Ultra méga boule de feu",
+      "description": "Milio tire une boule de feu qui repousse un ennemi. À l'impact, la boule part en cloche et retombe sur l'ennemi, ce qui blesse et ralentit les ennemis dans la zone.",
+      "cooldown": "10",
+      "cost": "50/55/60/65/70",
+      "range": "1200",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "MilioW",
+      "name": "Feu de camp",
+      "description": "Milio crée une zone de renforcement qui soigne les alliés qui y entrent tout en augmentant leur portée d'attaque. La zone suit l'allié le plus proche du point de départ.",
+      "cooldown": "29/27/25/23/21",
+      "cost": "90/100/110/120/130",
+      "range": "350",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "MilioE",
+      "name": "Chaud devant !",
+      "description": "Milio lance un bouclier sur un allié, ce qui augmente temporairement la vitesse de déplacement de cet allié. Cette compétence a 2 charges.",
+      "cooldown": "0.5",
+      "cost": "50/60/70/80/90",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "MilioR",
+      "name": "Flammes vitales",
+      "description": "Milio libère une vague de flammes guérisseuses qui soignent les alliés à portée tout en supprimant les effets de contrôle de foule qui les affectent.",
+      "cooldown": "160/145/130",
+      "cost": "100",
+      "range": "700",
+      "maxRank": 3
+    }
+  ]
+}

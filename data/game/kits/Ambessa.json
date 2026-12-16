@@ -1,0 +1,58 @@
+{
+  "id": "Ambessa",
+  "name": "Ambessa",
+  "title": "Matriarche de guerre",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Énergie",
+  "attackRange": 125,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Ruée des chiens-dragons",
+    "description": "Déclencher un déplacement ou une attaque lorsqu'elle lance une compétence permet à Ambessa de se ruer sur une courte distance une fois la compétence lancée. Cela octroie à sa prochaine attaque de la portée bonus, des dégâts bonus, de la vitesse d'attaque bonus, et lui rend de l'énergie."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "AmbessaQ",
+      "name": "Frappe fourbe / Frappe fracassante",
+      "description": "Ambessa fait tourner ses doubles chiens-dragons en demi-cercle devant elle, infligeant des dégâts bonus aux ennemis touchés par les lames. Si elle touche un ennemi, elle transforme le prochain lancement de cette compétence pendant une courte période, ce qui lui permet de projeter ses doubles chiens-dragons en ligne droite devant elle, infligeant des dégâts bonus au premier ennemi touché.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "70",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "AmbessaW",
+      "name": "Égide dévastatrice",
+      "description": "Ambessa gagne un bouclier, se protège brièvement puis frappe le sol pour infliger des dégâts aux ennemis proches. Pendant qu'elle se protège, si elle bloque les dégâts d'unités autres qu'un sbire, cette compétence inflige des dégâts bonus.",
+      "cooldown": "18/17/16/15/14",
+      "cost": "70",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "AmbessaE",
+      "name": "Lacération",
+      "description": "Ambessa fait tourner ses doubles chiens-dragons autour d'elle, blessant et ralentissant les ennemis proches. Utiliser Ruée des chiens-dragons à partir de cette compétence déclenche une frappe supplémentaire à la fin de la ruée.",
+      "cooldown": "13/12/11/10/9",
+      "cost": "70",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "AmbessaR",
+      "name": "Exécution publique",
+      "description": "Ambessa se téléporte sur l'ennemi le plus éloigné sur une ligne droite de son choix, ce qui le neutralise à son arrivée. Elle le projette ensuite au sol pour lui infliger des dégâts et l'étourdir.",
+      "cooldown": "130/115/100",
+      "cost": "0",
+      "range": "1250",
+      "maxRank": 3
+    }
+  ]
+}

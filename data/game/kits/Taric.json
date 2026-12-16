@@ -1,0 +1,58 @@
+{
+  "id": "Taric",
+  "name": "Taric",
+  "title": "Bouclier de Valoran",
+  "tags": [
+    "Support",
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 150,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Plastronneur",
+    "description": "Lancer des compétences renforce les 2 prochaines attaques de base de Taric, leur permettant d'infliger des dégâts magiques supplémentaires, de réduire les délais de récupération de ses compétences et de s'enchaîner rapidement."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "TaricQ",
+      "name": "Bénédiction stellaire",
+      "description": "Rend des PV aux champions alliés proches en fonction du nombre de charges stockées. Les attaques renforcées par Plastronneur octroient une charge de Bénédiction stellaire.",
+      "cooldown": "3",
+      "cost": "60",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "TaricW",
+      "name": "Bastion",
+      "description": "Augmente passivement l'armure de Taric et de tout champion allié affecté par Bastion. À l'activation, offre un bouclier à un allié et ce dernier bénéficie de l'effet Bastion aussi longtemps qu'il reste près de Taric. Les compétences de Taric se lancent également depuis l'allié affecté par Bastion.",
+      "cooldown": "15",
+      "cost": "60",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "TaricE",
+      "name": "Éblouissement",
+      "description": "Taric prépare un rayon de lumière stellaire qui, après un bref délai, inflige des dégâts magiques et étourdit les ennemis.",
+      "cooldown": "16/15/14/13/12",
+      "cost": "40",
+      "range": "610",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "TaricR",
+      "name": "Lumière cosmique",
+      "description": "Après un délai, nimbe les champions alliés proches d'énergie cosmique, les rendant invulnérables pendant un court instant.",
+      "cooldown": "180/150/120",
+      "cost": "100",
+      "range": "400",
+      "maxRank": 3
+    }
+  ]
+}

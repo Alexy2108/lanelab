@@ -1,0 +1,57 @@
+{
+  "id": "Anivia",
+  "name": "Anivia",
+  "title": "Cryophénix",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 600,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Renaissance",
+    "description": "Quand elle subit des dégâts mortels, Anivia se transforme en œuf et revient à la vie avec tous ses PV."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "FlashFrost",
+      "name": "Lance de glace",
+      "description": "Anivia invoque une sphère de glace qui fonce vers ses adversaires, gelant et blessant tout le monde sur son passage. Quand la sphère explose, quiconque est à proximité est blessé et étourdi.",
+      "cooldown": "11/10/9/8/7",
+      "cost": "80/85/90/95/100",
+      "range": "1075",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "Crystallize",
+      "name": "Cristallisation",
+      "description": "En utilisant l'humidité de l'air, Anivia invoque un mur de glace impénétrable pour bloquer le passage. Le mur ne dure qu'un court moment avant de fondre.",
+      "cooldown": "17",
+      "cost": "70",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "Frostbite",
+      "name": "Gelure",
+      "description": "D'un mouvement d'ailes, Anivia lance une rafale de vent glacé vers sa cible, infligeant des dégâts. Si la cible a récemment été touchée par Lance de glace ou une Tempête glaciale à taille maximale, les dégâts sont doublés.",
+      "cooldown": "4",
+      "cost": "50",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "GlacialStorm",
+      "name": "Tempête glaciale",
+      "description": "Anivia invoque une pluie de glace et de grêle qui blesse ses ennemis et les ralentit.",
+      "cooldown": "4/3/2",
+      "cost": "60",
+      "range": "750",
+      "maxRank": 3
+    }
+  ]
+}

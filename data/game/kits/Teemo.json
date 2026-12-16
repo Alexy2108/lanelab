@@ -1,0 +1,58 @@
+{
+  "id": "Teemo",
+  "name": "Teemo",
+  "title": "Éclaireur de Bandle",
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 500,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Guérilla",
+    "description": "Si Teemo reste immobile et sans agir pendant un court instant, il devient invisible indéfiniment. Dans les herbes hautes, Teemo peut activer et maintenir son invisibilité tout en se déplaçant. Quand il quitte son invisibilité, Teemo profite de l'Effet de surprise, augmentant sa vitesse d'attaque pendant quelques secondes."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "TeemoQ",
+      "name": "Fléchette aveuglante",
+      "description": "Un puissant venin obscurcit la vue de l'ennemi, infligeant des dégâts à la cible et l'aveuglant pendant la durée de l'effet.",
+      "cooldown": "7",
+      "cost": "70/75/80/85/90",
+      "range": "680",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "TeemoW",
+      "name": "Vélocité",
+      "description": "La vitesse de déplacement de Teemo est passivement augmentée jusqu'à ce qu'il soit frappé par un champion ennemi ou une tourelle ennemie. Teemo peut sprinter pour gagner un bonus temporaire en vitesse de déplacement qui n'est pas annulé si Teemo est touché.",
+      "cooldown": "14",
+      "cost": "40",
+      "range": "20",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "TeemoE",
+      "name": "Tir toxique",
+      "description": "Toutes les attaques de Teemo empoisonnent la cible, infligeant des dégâts %i:OnHit% à l'impact puis chaque seconde pendant 4 sec.",
+      "cooldown": "0",
+      "cost": "0",
+      "range": "680",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "TeemoR",
+      "name": "Piège nocif",
+      "description": "Teemo se sert d'un des champignons stockés dans son sac à dos pour lancer un piège explosif. Si un ennemi marche sur le piège, un nuage empoisonné s'en échappe, ralentit les ennemis et leur inflige des dégâts sur la durée. Les champignons lancés sur d'autres champignons rebondissent et ont ainsi une plus grande portée.",
+      "cooldown": "0.25",
+      "cost": "75/55/35",
+      "range": "600/750/900",
+      "maxRank": 3
+    }
+  ]
+}

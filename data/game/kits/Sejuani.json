@@ -1,0 +1,57 @@
+{
+  "id": "Sejuani",
+  "name": "Sejuani",
+  "title": "Fureur du nord",
+  "tags": [
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 150,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Fureur du nord",
+    "description": "En dehors des combats, Sejuani gagne Armure de glace, qui augmente son armure et sa résistance magique et l'immunise contre les ralentissements. Armure de glace persiste un court instant après que Sejuani a subi des dégâts. Sejuani peut blesser un ennemi étourdi pour le fracasser, infligeant d'énormes dégâts magiques."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SejuaniQ",
+      "name": "Assaut arctique",
+      "description": "Sejuani charge droit devant elle, projetant les ennemis dans les airs. La charge s'arrête si elle touche un champion ennemi.",
+      "cooldown": "18/16.5/15/13.5/12",
+      "cost": "60/65/70/75/80",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SejuaniW",
+      "name": "Colère de l'hiver",
+      "description": "Sejuani donne deux coups de masse, infligeant des dégâts, ralentissant les ennemis et appliquant des effets Givre.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "60",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SejuaniE",
+      "name": "Permafrost",
+      "description": "Sejuani gèle et étourdit un champion ennemi qui porte le nombre max d'effets Givre.",
+      "cooldown": "1.5",
+      "cost": "20",
+      "range": "560",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SejuaniR",
+      "name": "Prison de glace",
+      "description": "Sejuani projette des bolas qui gèlent et étourdissent le premier champion touché, en plus de créer une tempête de glace qui ralentit les autres ennemis.",
+      "cooldown": "120/105/90",
+      "cost": "100",
+      "range": "1300",
+      "maxRank": 3
+    }
+  ]
+}

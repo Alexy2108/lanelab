@@ -1,0 +1,58 @@
+{
+  "id": "Tryndamere",
+  "name": "Tryndamere",
+  "title": "Roi barbare",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Fureur",
+  "attackRange": 175,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Vague de violence",
+    "description": "Tryndamere gagne de la Fureur à chaque attaque, coup critique et coup de grâce qu'il inflige. La Fureur augmente passivement ses chances de coup critique et elle peut être utilisée par sa compétence Soif de sang."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "TryndamereQ",
+      "name": "Soif de sang",
+      "description": "Tryndamere s'épanouit lors des combats, ce qui accroît ses dégâts d'attaque au fur et à mesure qu'il subit des blessures. Il peut lancer Soif de sang pour consommer sa Fureur et se soigner.",
+      "cooldown": "12",
+      "cost": "0",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "TryndamereW",
+      "name": "Moquerie",
+      "description": "Tryndamere lance un hurlement, réduisant les dégâts d'attaque des champions proches. De plus, les ennemis ayant le dos tourné voient leur vitesse de déplacement être réduite.",
+      "cooldown": "14",
+      "cost": "0",
+      "range": "850",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "TryndamereE",
+      "name": "Balafre",
+      "description": "Tryndamere lance un coup de taille vers une unité ciblée, infligeant des dégâts aux ennemis sur son chemin.",
+      "cooldown": "12/11/10/9/8",
+      "cost": "0",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "UndyingRage",
+      "name": "Rage inépuisable",
+      "description": "La soif de combattre de Tryndamere devient si puissante qu'il ne peut pas mourir, quelles que soient les blessures qu'il subit.",
+      "cooldown": "120/100/80",
+      "cost": "0",
+      "range": "400",
+      "maxRank": 3
+    }
+  ]
+}

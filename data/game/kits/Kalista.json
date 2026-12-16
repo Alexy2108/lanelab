@@ -1,0 +1,57 @@
+{
+  "id": "Kalista",
+  "name": "Kalista",
+  "title": "Lance de la vengeance",
+  "tags": [
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Maintien martial",
+    "description": "Donnez un ordre de déplacement pendant l'animation de l'attaque de base ou de la Perforation de Kalista pour bondir sur une petite distance dans cette direction après avoir lancé l'attaque."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KalistaMysticShot",
+      "name": "Perforation",
+      "description": "Kalista projette une lance rapide qui traverse les ennemis ainsi tués.",
+      "cooldown": "9",
+      "cost": "60/65/70/75/80",
+      "range": "1150",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KalistaW",
+      "name": "Sentinelle",
+      "description": "Inflige des dégâts supplémentaires quand Kalista et son pactisant frappent la même cible. Activez pour envoyer une âme patrouiller le long d'une route, révélant la zone devant elle.",
+      "cooldown": "30",
+      "cost": "0",
+      "range": "5000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KalistaExpungeWrapper",
+      "name": "Extirpation",
+      "description": "Les attaques plantent des lances dans leurs cibles. Activez pour extirper les lances, ralentissant les ennemis et leur infligeant des dégâts augmentés.",
+      "cooldown": "0",
+      "cost": "30",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KalistaRx",
+      "name": "Appel du destin",
+      "description": "Kalista téléporte le pactisant allié auprès d'elle. Le pactisant peut ensuite charger vers une position pour repousser tous les champions ennemis proches.",
+      "cooldown": "160/140/120",
+      "cost": "100",
+      "range": "1000",
+      "maxRank": 3
+    }
+  ]
+}

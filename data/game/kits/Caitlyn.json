@@ -1,0 +1,57 @@
+{
+  "id": "Caitlyn",
+  "name": "Caitlyn",
+  "title": "Shérif de Piltover",
+  "tags": [
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 650,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Tir dans la tête",
+    "description": "Toutes les quelques attaques de base ou quand elle vise une cible prise dans un de ses pièges ou dans son filet, Caitlyn tire dans la tête de sa cible, infligeant des dégâts supplémentaires qui augmentent avec ses chances de coup critique. Contre les cibles prises au piège ou dans un filet, la portée du Tir dans la tête est doublée."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "CaitlynQ",
+      "name": "Pacificateur de Piltover",
+      "description": "Caitlyn fait monter son fusil en puissance pendant 1 seconde pour effectuer un tir perforant qui inflige des dégâts physiques (les cibles consécutives subissent moins de dégâts).",
+      "cooldown": "10/9/8/7/6",
+      "cost": "55/60/65/70/75",
+      "range": "1250",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "CaitlynW",
+      "name": "Piège-yordle",
+      "description": "Caitlyn pose un piège. Quand il est déclenché, il révèle et immobilise le champion ennemi pendant 1.5 sec, et il octroie un Tir dans la tête renforcé à Caitlyn.",
+      "cooldown": "0.5",
+      "cost": "20",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "CaitlynE",
+      "name": "Filet de calibre 90",
+      "description": "Caitlyn lance un filet lourd qui ralentit sa cible. Le recul projette Caitlyn en arrière.",
+      "cooldown": "16/14/12/10/8",
+      "cost": "75",
+      "range": "750",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "CaitlynR",
+      "name": "Tir chirurgical",
+      "description": "Caitlyn prend son temps pour réaliser le tir parfait, infligeant d'importants dégâts à une cible unique et à très longue portée. Les champions ennemis peuvent intercepter la balle à la place de leur allié.",
+      "cooldown": "90",
+      "cost": "100",
+      "range": "3500",
+      "maxRank": 3
+    }
+  ]
+}

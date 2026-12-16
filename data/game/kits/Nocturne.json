@@ -1,0 +1,58 @@
+{
+  "id": "Nocturne",
+  "name": "Nocturne",
+  "title": "Éternel cauchemar",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Lames d'ombre",
+    "description": "Toutes les quelques secondes, la prochaine attaque de Nocturne frappe les ennemis proches, infligeant des dégâts physiques supplémentaires et lui rendant des PV. Les attaques de base de Nocturne réduisent ce délai."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "NocturneDuskbringer",
+      "name": "Crépuscule",
+      "description": "Nocturne projette une lame noire qui inflige des dégâts et laisse une Lueur crépusculaire derrière elle. Les champions ennemis touchés émettent également une Lueur crépusculaire. Quand il est dans la lueur, Nocturne peut traverser les unités et profite d'un bonus en vitesse de déplacement et en dégâts d'attaque.",
+      "cooldown": "8",
+      "cost": "60/65/70/75/80",
+      "range": "1125",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "NocturneShroudofDarkness",
+      "name": "Linceul des ténèbres",
+      "description": "Nocturne renforce ses lames, ce qui augmente passivement sa vitesse d'attaque. En lançant Linceul des ténèbres, Nocturne se fond dans l'obscurité, ce qui crée une barrière magique capable de bloquer une compétence ennemie et de doubler le bonus passif en vitesse d'attaque en cas de blocage.",
+      "cooldown": "20/18/16/14/12",
+      "cost": "50",
+      "range": "20",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "NocturneUnspeakableHorror",
+      "name": "Horreur indicible",
+      "description": "Nocturne implante un cauchemar dans l'esprit de sa cible, infligeant des dégâts chaque seconde et terrifiant la cible si elle reste à portée pendant toute la durée du sort.",
+      "cooldown": "15/14/13/12/11",
+      "cost": "60/65/70/75/80",
+      "range": "425",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "NocturneParanoia",
+      "name": "Paranoïa",
+      "description": "Nocturne réduit le champ de vision de tous les champions ennemis et supprime la vision qu'ils ont de leurs alliés. Il peut ensuite se projeter vers un champion ennemi proche.",
+      "cooldown": "160/130/100",
+      "cost": "100",
+      "range": "2500/3250/4000",
+      "maxRank": 3
+    }
+  ]
+}

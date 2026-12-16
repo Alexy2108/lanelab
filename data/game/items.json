@@ -1,0 +1,1355 @@
+{
+  "version": "16.24.1",
+  "items": [
+    {
+      "id": 1001,
+      "name": "Bottes",
+      "gold": 300,
+      "kind": "boots"
+    },
+    {
+      "id": 1004,
+      "name": "Charme féérique",
+      "gold": 200,
+      "kind": "component"
+    },
+    {
+      "id": 1006,
+      "name": "Collier rafraîchissant",
+      "gold": 300,
+      "kind": "component"
+    },
+    {
+      "id": 1011,
+      "name": "Ceinture du géant",
+      "gold": 900,
+      "kind": "component"
+    },
+    {
+      "id": 1018,
+      "name": "Cape d'agilité",
+      "gold": 600,
+      "kind": "component"
+    },
+    {
+      "id": 1026,
+      "name": "Baguette explosive",
+      "gold": 850,
+      "kind": "component"
+    },
+    {
+      "id": 1027,
+      "name": "Cristal de saphir",
+      "gold": 300,
+      "kind": "component"
+    },
+    {
+      "id": 1028,
+      "name": "Cristal de rubis",
+      "gold": 400,
+      "kind": "component"
+    },
+    {
+      "id": 1029,
+      "name": "Armure d'étoffe",
+      "gold": 300,
+      "kind": "component"
+    },
+    {
+      "id": 1031,
+      "name": "Cotte de mailles",
+      "gold": 800,
+      "kind": "component"
+    },
+    {
+      "id": 1033,
+      "name": "Cape de néant",
+      "gold": 400,
+      "kind": "component"
+    },
+    {
+      "id": 1036,
+      "name": "Épée longue",
+      "gold": 350,
+      "kind": "starter"
+    },
+    {
+      "id": 1037,
+      "name": "Pioche",
+      "gold": 875,
+      "kind": "component"
+    },
+    {
+      "id": 1038,
+      "name": "BF Glaive",
+      "gold": 1300,
+      "kind": "component"
+    },
+    {
+      "id": 1042,
+      "name": "Dague",
+      "gold": 250,
+      "kind": "component"
+    },
+    {
+      "id": 1043,
+      "name": "Arc courbe",
+      "gold": 700,
+      "kind": "component"
+    },
+    {
+      "id": 1052,
+      "name": "Tome d'amplification",
+      "gold": 400,
+      "kind": "component"
+    },
+    {
+      "id": 1053,
+      "name": "Sceptre vampirique",
+      "gold": 900,
+      "kind": "component"
+    },
+    {
+      "id": 1054,
+      "name": "Bouclier de Doran",
+      "gold": 450,
+      "kind": "starter"
+    },
+    {
+      "id": 1055,
+      "name": "Lame de Doran",
+      "gold": 450,
+      "kind": "starter"
+    },
+    {
+      "id": 1056,
+      "name": "Anneau de Doran",
+      "gold": 400,
+      "kind": "starter"
+    },
+    {
+      "id": 1057,
+      "name": "Manteau de Négatron",
+      "gold": 850,
+      "kind": "component"
+    },
+    {
+      "id": 1058,
+      "name": "Baguette trop grosse",
+      "gold": 1200,
+      "kind": "component"
+    },
+    {
+      "id": 1082,
+      "name": "Sceau noir",
+      "gold": 350,
+      "kind": "starter"
+    },
+    {
+      "id": 1083,
+      "name": "Abatteur",
+      "gold": 450,
+      "kind": "starter"
+    },
+    {
+      "id": 1086,
+      "name": "Arc de Doran",
+      "gold": 400,
+      "kind": "starter"
+    },
+    {
+      "id": 1101,
+      "name": "Bébé Chardent",
+      "gold": 450,
+      "kind": "starter"
+    },
+    {
+      "id": 1102,
+      "name": "Bébé Saute-nuages",
+      "gold": 450,
+      "kind": "starter"
+    },
+    {
+      "id": 1103,
+      "name": "Bébé Ixamandre",
+      "gold": 450,
+      "kind": "starter"
+    },
+    {
+      "id": 1120,
+      "name": "Casque de Doran",
+      "gold": 450,
+      "kind": "starter"
+    },
+    {
+      "id": 2003,
+      "name": "Potion de soin",
+      "gold": 50,
+      "kind": "consumable"
+    },
+    {
+      "id": 2019,
+      "name": "Sceau d'acier",
+      "gold": 1100,
+      "kind": "component"
+    },
+    {
+      "id": 2020,
+      "name": "Brutaliseur",
+      "gold": 1337,
+      "kind": "component"
+    },
+    {
+      "id": 2021,
+      "name": "Foreuse",
+      "gold": 1150,
+      "kind": "component"
+    },
+    {
+      "id": 2022,
+      "name": "Poussière luisante",
+      "gold": 250,
+      "kind": "component"
+    },
+    {
+      "id": 2031,
+      "name": "Potion rechargeable",
+      "gold": 150,
+      "kind": "consumable"
+    },
+    {
+      "id": 2051,
+      "name": "Corne du gardien",
+      "gold": 950,
+      "kind": "component"
+    },
+    {
+      "id": 2055,
+      "name": "Balise de contrôle",
+      "gold": 75,
+      "kind": "consumable"
+    },
+    {
+      "id": 2065,
+      "name": "Chant de guerre de Shurelya",
+      "gold": 2200,
+      "kind": "legendary"
+    },
+    {
+      "id": 2138,
+      "name": "Élixir de fer",
+      "gold": 500,
+      "kind": "consumable"
+    },
+    {
+      "id": 2139,
+      "name": "Élixir de sorcellerie",
+      "gold": 500,
+      "kind": "consumable"
+    },
+    {
+      "id": 2140,
+      "name": "Élixir de rage",
+      "gold": 500,
+      "kind": "consumable"
+    },
+    {
+      "id": 2141,
+      "name": "Jus chapi-chapo",
+      "gold": 300,
+      "kind": "consumable"
+    },
+    {
+      "id": 2420,
+      "name": "Protège-bras du savant",
+      "gold": 1600,
+      "kind": "component"
+    },
+    {
+      "id": 2421,
+      "name": "Protège-bras pulvérisé",
+      "gold": 1600,
+      "kind": "component"
+    },
+    {
+      "id": 2501,
+      "name": "Armure sanguine",
+      "gold": 3300,
+      "kind": "legendary"
+    },
+    {
+      "id": 2502,
+      "name": "Désespoir infini",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 2503,
+      "name": "Torche noire",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 2504,
+      "name": "Rookern kaénique",
+      "gold": 2900,
+      "kind": "legendary"
+    },
+    {
+      "id": 2508,
+      "name": "Cendres fatidiques",
+      "gold": 900,
+      "kind": "component"
+    },
+    {
+      "id": 2510,
+      "name": "Aube et crépuscule",
+      "gold": 3100,
+      "kind": "legendary"
+    },
+    {
+      "id": 2512,
+      "name": "Chasseur de monstres",
+      "gold": 2650,
+      "kind": "legendary"
+    },
+    {
+      "id": 2517,
+      "name": "Faim insatiable",
+      "gold": 3100,
+      "kind": "legendary"
+    },
+    {
+      "id": 2520,
+      "name": "Briseur de bastion",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 2522,
+      "name": "Actualisateur",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 2523,
+      "name": "Lunettes Hextech C44",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 2524,
+      "name": "Flûtes de Bandle",
+      "gold": 2300,
+      "kind": "legendary"
+    },
+    {
+      "id": 2525,
+      "name": "Harnais protoplasmique",
+      "gold": 2600,
+      "kind": "legendary"
+    },
+    {
+      "id": 2526,
+      "name": "Diadème des murmures",
+      "gold": 2250,
+      "kind": "component"
+    },
+    {
+      "id": 3003,
+      "name": "Bâton de l'archange",
+      "gold": 2900,
+      "kind": "legendary"
+    },
+    {
+      "id": 3004,
+      "name": "Manamune",
+      "gold": 2900,
+      "kind": "legendary"
+    },
+    {
+      "id": 3006,
+      "name": "Jambières du berzerker",
+      "gold": 1100,
+      "kind": "boots"
+    },
+    {
+      "id": 3008,
+      "name": "Jambières gloutonnes",
+      "gold": 1100,
+      "kind": "boots"
+    },
+    {
+      "id": 3009,
+      "name": "Bottes de célérité",
+      "gold": 1000,
+      "kind": "boots"
+    },
+    {
+      "id": 3020,
+      "name": "Chaussures de sorcier",
+      "gold": 1100,
+      "kind": "boots"
+    },
+    {
+      "id": 3024,
+      "name": "Bouclier glacial",
+      "gold": 900,
+      "kind": "component"
+    },
+    {
+      "id": 3026,
+      "name": "Ange gardien",
+      "gold": 3200,
+      "kind": "legendary"
+    },
+    {
+      "id": 3031,
+      "name": "Lame d'infini",
+      "gold": 3500,
+      "kind": "legendary"
+    },
+    {
+      "id": 3032,
+      "name": "Flèches des Yun Tal",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3033,
+      "name": "Rappel mortel",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3035,
+      "name": "Dernier souffle",
+      "gold": 1450,
+      "kind": "component"
+    },
+    {
+      "id": 3036,
+      "name": "Salutations de Dominik",
+      "gold": 3300,
+      "kind": "legendary"
+    },
+    {
+      "id": 3041,
+      "name": "Voleur d'âmes de Mejai",
+      "gold": 1500,
+      "kind": "legendary"
+    },
+    {
+      "id": 3044,
+      "name": "Phage",
+      "gold": 1100,
+      "kind": "component"
+    },
+    {
+      "id": 3046,
+      "name": "Danseur fantôme",
+      "gold": 2650,
+      "kind": "legendary"
+    },
+    {
+      "id": 3047,
+      "name": "Coques en acier",
+      "gold": 1200,
+      "kind": "boots"
+    },
+    {
+      "id": 3050,
+      "name": "Convergence de Zeke",
+      "gold": 2200,
+      "kind": "legendary"
+    },
+    {
+      "id": 3051,
+      "name": "Hache d'Âtrinsèque",
+      "gold": 1200,
+      "kind": "component"
+    },
+    {
+      "id": 3053,
+      "name": "Gage de Sterak",
+      "gold": 3200,
+      "kind": "legendary"
+    },
+    {
+      "id": 3057,
+      "name": "Brillance",
+      "gold": 900,
+      "kind": "component"
+    },
+    {
+      "id": 3065,
+      "name": "Visage spirituel",
+      "gold": 2700,
+      "kind": "legendary"
+    },
+    {
+      "id": 3066,
+      "name": "Plaque de lune ailée",
+      "gold": 800,
+      "kind": "component"
+    },
+    {
+      "id": 3067,
+      "name": "Gemme exaltante",
+      "gold": 800,
+      "kind": "component"
+    },
+    {
+      "id": 3068,
+      "name": "Égide solaire",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 3070,
+      "name": "Larme de la déesse",
+      "gold": 400,
+      "kind": "component"
+    },
+    {
+      "id": 3071,
+      "name": "Couperet noir",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3072,
+      "name": "Soif-de-sang",
+      "gold": 3400,
+      "kind": "legendary"
+    },
+    {
+      "id": 3073,
+      "name": "Hexplaque expérimentale",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3074,
+      "name": "Hydre vorace",
+      "gold": 3300,
+      "kind": "legendary"
+    },
+    {
+      "id": 3075,
+      "name": "Cotte épineuse",
+      "gold": 2450,
+      "kind": "legendary"
+    },
+    {
+      "id": 3076,
+      "name": "Armure roncière",
+      "gold": 800,
+      "kind": "component"
+    },
+    {
+      "id": 3077,
+      "name": "Tiamat",
+      "gold": 1200,
+      "kind": "component"
+    },
+    {
+      "id": 3078,
+      "name": "Force de la trinité",
+      "gold": 3333,
+      "kind": "legendary"
+    },
+    {
+      "id": 3082,
+      "name": "Mailles du gardien",
+      "gold": 1000,
+      "kind": "component"
+    },
+    {
+      "id": 3083,
+      "name": "Armure de Warmog",
+      "gold": 3100,
+      "kind": "legendary"
+    },
+    {
+      "id": 3084,
+      "name": "Cœuracier",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3085,
+      "name": "Ouragan de Runaan",
+      "gold": 2650,
+      "kind": "legendary"
+    },
+    {
+      "id": 3086,
+      "name": "Zèle",
+      "gold": 1200,
+      "kind": "component"
+    },
+    {
+      "id": 3087,
+      "name": "Poignard de Statikk",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3089,
+      "name": "Coiffe de Rabadon",
+      "gold": 3500,
+      "kind": "legendary"
+    },
+    {
+      "id": 3091,
+      "name": "Au bout du rouleau",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 3094,
+      "name": "Canon ultrarapide",
+      "gold": 2650,
+      "kind": "legendary"
+    },
+    {
+      "id": 3095,
+      "name": "Lame tempête",
+      "gold": 3200,
+      "kind": "legendary"
+    },
+    {
+      "id": 3100,
+      "name": "Fléau de liche",
+      "gold": 2900,
+      "kind": "legendary"
+    },
+    {
+      "id": 3102,
+      "name": "Voile de la banshee",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3107,
+      "name": "Rédemption",
+      "gold": 2300,
+      "kind": "legendary"
+    },
+    {
+      "id": 3108,
+      "name": "Codex méphitique",
+      "gold": 850,
+      "kind": "component"
+    },
+    {
+      "id": 3109,
+      "name": "Vœu du chevalier",
+      "gold": 2300,
+      "kind": "legendary"
+    },
+    {
+      "id": 3110,
+      "name": "Cœur gelé",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 3111,
+      "name": "Sandales de Mercure",
+      "gold": 1250,
+      "kind": "boots"
+    },
+    {
+      "id": 3112,
+      "name": "Orbe du gardien",
+      "gold": 950,
+      "kind": "component"
+    },
+    {
+      "id": 3113,
+      "name": "Feu follet éthéré",
+      "gold": 900,
+      "kind": "component"
+    },
+    {
+      "id": 3114,
+      "name": "Idole interdite",
+      "gold": 600,
+      "kind": "component"
+    },
+    {
+      "id": 3115,
+      "name": "Dent de Nashor",
+      "gold": 2900,
+      "kind": "legendary"
+    },
+    {
+      "id": 3116,
+      "name": "Sceptre de Rylai",
+      "gold": 2600,
+      "kind": "legendary"
+    },
+    {
+      "id": 3118,
+      "name": "Malfaisance",
+      "gold": 2700,
+      "kind": "legendary"
+    },
+    {
+      "id": 3119,
+      "name": "Approche de l'hiver",
+      "gold": 2400,
+      "kind": "legendary"
+    },
+    {
+      "id": 3123,
+      "name": "Marque du bourreau",
+      "gold": 800,
+      "kind": "component"
+    },
+    {
+      "id": 3124,
+      "name": "Lame enragée de Guinsoo",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3133,
+      "name": "Marteau de Caulfield",
+      "gold": 1050,
+      "kind": "component"
+    },
+    {
+      "id": 3134,
+      "name": "Dague dentelée",
+      "gold": 1000,
+      "kind": "component"
+    },
+    {
+      "id": 3135,
+      "name": "Bâton du vide",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3137,
+      "name": "Fleur de crypte",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3139,
+      "name": "Cimeterre mercuriel",
+      "gold": 3200,
+      "kind": "legendary"
+    },
+    {
+      "id": 3140,
+      "name": "Ceinture de mercure",
+      "gold": 1300,
+      "kind": "component"
+    },
+    {
+      "id": 3142,
+      "name": "Lame spectre de Youmuu",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 3143,
+      "name": "Présage de Randuin",
+      "gold": 2700,
+      "kind": "legendary"
+    },
+    {
+      "id": 3144,
+      "name": "Fronde de l'éclaireur",
+      "gold": 600,
+      "kind": "component"
+    },
+    {
+      "id": 3145,
+      "name": "Alternateur Hextech",
+      "gold": 1100,
+      "kind": "component"
+    },
+    {
+      "id": 3146,
+      "name": "Pistolame Hextech",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3147,
+      "name": "Déguisement hanté",
+      "gold": 1300,
+      "kind": "component"
+    },
+    {
+      "id": 3152,
+      "name": "Ceinture-roquette Hextech",
+      "gold": 2650,
+      "kind": "legendary"
+    },
+    {
+      "id": 3153,
+      "name": "Lame du roi déchu",
+      "gold": 3200,
+      "kind": "legendary"
+    },
+    {
+      "id": 3155,
+      "name": "Hexterminateur",
+      "gold": 1300,
+      "kind": "component"
+    },
+    {
+      "id": 3156,
+      "name": "Gueule de Malmortius",
+      "gold": 3100,
+      "kind": "legendary"
+    },
+    {
+      "id": 3157,
+      "name": "Sablier de Zhonya",
+      "gold": 3250,
+      "kind": "legendary"
+    },
+    {
+      "id": 3158,
+      "name": "Bottes de lucidité",
+      "gold": 900,
+      "kind": "boots"
+    },
+    {
+      "id": 3161,
+      "name": "Lance de Shojin",
+      "gold": 3100,
+      "kind": "legendary"
+    },
+    {
+      "id": 3165,
+      "name": "Morellonomicon",
+      "gold": 2850,
+      "kind": "legendary"
+    },
+    {
+      "id": 3168,
+      "name": "Voie immortelle",
+      "gold": 1100,
+      "kind": "boots"
+    },
+    {
+      "id": 3170,
+      "name": "Célérité martiale",
+      "gold": 1000,
+      "kind": "boots"
+    },
+    {
+      "id": 3171,
+      "name": "Lucidité pourpre",
+      "gold": 900,
+      "kind": "boots"
+    },
+    {
+      "id": 3172,
+      "name": "Jambières de métal",
+      "gold": 1100,
+      "kind": "legendary"
+    },
+    {
+      "id": 3173,
+      "name": "Broyeuses à chaînes",
+      "gold": 1250,
+      "kind": "boots"
+    },
+    {
+      "id": 3174,
+      "name": "Avancée blindée",
+      "gold": 1200,
+      "kind": "boots"
+    },
+    {
+      "id": 3175,
+      "name": "Chaussures de lanceur de sorts",
+      "gold": 1100,
+      "kind": "boots"
+    },
+    {
+      "id": 3177,
+      "name": "Lame du gardien",
+      "gold": 950,
+      "kind": "component"
+    },
+    {
+      "id": 3179,
+      "name": "Glaive d'ombre",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 3181,
+      "name": "Brise-coques",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3184,
+      "name": "Marteau du gardien",
+      "gold": 950,
+      "kind": "component"
+    },
+    {
+      "id": 3190,
+      "name": "Médaillon de l'Iron Solari",
+      "gold": 2200,
+      "kind": "legendary"
+    },
+    {
+      "id": 3211,
+      "name": "Manteau de spectre",
+      "gold": 1250,
+      "kind": "component"
+    },
+    {
+      "id": 3222,
+      "name": "Bénédiction de Mikael",
+      "gold": 2300,
+      "kind": "legendary"
+    },
+    {
+      "id": 3302,
+      "name": "Terminus",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3340,
+      "name": "Balise camouflée",
+      "gold": 0,
+      "kind": "consumable"
+    },
+    {
+      "id": 3363,
+      "name": "Altération divinatoire",
+      "gold": 0,
+      "kind": "consumable"
+    },
+    {
+      "id": 3364,
+      "name": "Brouilleur oraculaire",
+      "gold": 0,
+      "kind": "consumable"
+    },
+    {
+      "id": 3504,
+      "name": "Encensoir ardent",
+      "gold": 2200,
+      "kind": "legendary"
+    },
+    {
+      "id": 3508,
+      "name": "Faux spectrale",
+      "gold": 3050,
+      "kind": "legendary"
+    },
+    {
+      "id": 3742,
+      "name": "Plaque du mort",
+      "gold": 2900,
+      "kind": "legendary"
+    },
+    {
+      "id": 3748,
+      "name": "Hydre titanesque",
+      "gold": 3300,
+      "kind": "legendary"
+    },
+    {
+      "id": 3801,
+      "name": "Bracelet cristallin",
+      "gold": 800,
+      "kind": "component"
+    },
+    {
+      "id": 3802,
+      "name": "Chapitre perdu",
+      "gold": 1200,
+      "kind": "component"
+    },
+    {
+      "id": 3803,
+      "name": "Catalyseur de l'éternité",
+      "gold": 1300,
+      "kind": "component"
+    },
+    {
+      "id": 3814,
+      "name": "Manteau de la nuit",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 3865,
+      "name": "Atlas",
+      "gold": 400,
+      "kind": "starter"
+    },
+    {
+      "id": 3869,
+      "name": "Opposition céleste",
+      "gold": 400,
+      "kind": "legendary"
+    },
+    {
+      "id": 3870,
+      "name": "Rêve éveillé",
+      "gold": 400,
+      "kind": "legendary"
+    },
+    {
+      "id": 3871,
+      "name": "Pique dimensionnelle de Zaz'Zak",
+      "gold": 400,
+      "kind": "legendary"
+    },
+    {
+      "id": 3876,
+      "name": "Traîneau du solstice",
+      "gold": 400,
+      "kind": "legendary"
+    },
+    {
+      "id": 3877,
+      "name": "Mélodie du sang",
+      "gold": 400,
+      "kind": "legendary"
+    },
+    {
+      "id": 3916,
+      "name": "Orbe de l'oubli",
+      "gold": 800,
+      "kind": "component"
+    },
+    {
+      "id": 4005,
+      "name": "Mandat impérial",
+      "gold": 2400,
+      "kind": "legendary"
+    },
+    {
+      "id": 4401,
+      "name": "Force de la nature",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 4628,
+      "name": "Concentration lointaine",
+      "gold": 2700,
+      "kind": "legendary"
+    },
+    {
+      "id": 4629,
+      "name": "Volonté cosmique",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 4630,
+      "name": "Joyau putréfiant",
+      "gold": 1100,
+      "kind": "component"
+    },
+    {
+      "id": 4632,
+      "name": "Barrière verdoyante",
+      "gold": 1600,
+      "kind": "component"
+    },
+    {
+      "id": 4633,
+      "name": "Créateur de failles",
+      "gold": 3100,
+      "kind": "legendary"
+    },
+    {
+      "id": 4642,
+      "name": "Miroir en verre de Bandle",
+      "gold": 900,
+      "kind": "component"
+    },
+    {
+      "id": 4645,
+      "name": "Flamme-ombre",
+      "gold": 3200,
+      "kind": "legendary"
+    },
+    {
+      "id": 4646,
+      "name": "Onde orageuse",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 6333,
+      "name": "Danse de la mort",
+      "gold": 3300,
+      "kind": "legendary"
+    },
+    {
+      "id": 6609,
+      "name": "Épée dentelée chimico-punk",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 6610,
+      "name": "Ciel éventré",
+      "gold": 3100,
+      "kind": "legendary"
+    },
+    {
+      "id": 6616,
+      "name": "Bâton des flots",
+      "gold": 2250,
+      "kind": "legendary"
+    },
+    {
+      "id": 6617,
+      "name": "Régénérateur de pierre de lune",
+      "gold": 2200,
+      "kind": "legendary"
+    },
+    {
+      "id": 6620,
+      "name": "Échos d'Helia",
+      "gold": 2200,
+      "kind": "legendary"
+    },
+    {
+      "id": 6621,
+      "name": "Cœur de l'aube",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 6631,
+      "name": "Estropieur",
+      "gold": 3300,
+      "kind": "legendary"
+    },
+    {
+      "id": 6653,
+      "name": "Tourment de Liandry",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 6655,
+      "name": "Écho de Luden",
+      "gold": 2750,
+      "kind": "legendary"
+    },
+    {
+      "id": 6657,
+      "name": "Bâton séculaire",
+      "gold": 2600,
+      "kind": "legendary"
+    },
+    {
+      "id": 6660,
+      "name": "Cendres de Bami",
+      "gold": 900,
+      "kind": "component"
+    },
+    {
+      "id": 6662,
+      "name": "Gantelet givrant",
+      "gold": 2900,
+      "kind": "legendary"
+    },
+    {
+      "id": 6664,
+      "name": "Rayonnement du vide",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 6665,
+      "name": "Jak'Sho, le Protéiforme",
+      "gold": 3200,
+      "kind": "legendary"
+    },
+    {
+      "id": 6670,
+      "name": "Carquois zénithien",
+      "gold": 1300,
+      "kind": "component"
+    },
+    {
+      "id": 6672,
+      "name": "Tueur de krakens",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 6673,
+      "name": "Arc-bouclier immortel",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 6675,
+      "name": "Tremblelame navori",
+      "gold": 2650,
+      "kind": "legendary"
+    },
+    {
+      "id": 6676,
+      "name": "Percepteur",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 6690,
+      "name": "Rectrix",
+      "gold": 775,
+      "kind": "component"
+    },
+    {
+      "id": 6692,
+      "name": "Éclipse",
+      "gold": 2900,
+      "kind": "legendary"
+    },
+    {
+      "id": 6694,
+      "name": "Rancune de Serylda",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 6695,
+      "name": "Crochet de serpent",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 6696,
+      "name": "Arc axiomatique",
+      "gold": 2750,
+      "kind": "legendary"
+    },
+    {
+      "id": 6697,
+      "name": "Orgueil",
+      "gold": 2800,
+      "kind": "legendary"
+    },
+    {
+      "id": 6698,
+      "name": "Hydre profane",
+      "gold": 2850,
+      "kind": "legendary"
+    },
+    {
+      "id": 6699,
+      "name": "Cyclosabre voltaïque",
+      "gold": 3000,
+      "kind": "legendary"
+    },
+    {
+      "id": 8010,
+      "name": "Malédiction du sanguinaire",
+      "gold": 2900,
+      "kind": "legendary"
+    },
+    {
+      "id": 8020,
+      "name": "Masque abyssal",
+      "gold": 2650,
+      "kind": "legendary"
+    },
+    {
+      "id": 663039,
+      "name": "Jugement d'Atma",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 663056,
+      "name": "Couronne du Roi-démon",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 663058,
+      "name": "Bouclier de roche en fusion",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 663059,
+      "name": "Manteau de nuit étoilée",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 663060,
+      "name": "Épée du divin",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 663064,
+      "name": "Talisman de l'ascension de Veigar",
+      "gold": 900,
+      "kind": "component"
+    },
+    {
+      "id": 663172,
+      "name": "Zéphyr",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 663193,
+      "name": "Lithoplastron de gargouille",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 664011,
+      "name": "Épée de l'aube",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 664644,
+      "name": "Couronne de la Reine brisée",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 667101,
+      "name": "Lame du parieur",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 667109,
+      "name": "Cruauté",
+      "gold": 2500,
+      "kind": "legendary"
+    },
+    {
+      "id": 667112,
+      "name": "Nécrophage",
+      "gold": 2500,
+      "kind": "legendary"
+    }
+  ]
+}

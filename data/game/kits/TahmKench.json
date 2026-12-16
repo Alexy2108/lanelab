@@ -1,0 +1,58 @@
+{
+  "id": "TahmKench",
+  "name": "Tahm Kench",
+  "title": "Roi des rivières",
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Goût acquis",
+    "description": "Tahm Kench met tout son poids dans ses attaques, permettant à ses PV totaux d'augmenter ses dégâts. Blesser des champions ennemis leur applique des effets Goût acquis. À 3 effets cumulés, Tahm Kench peut utiliser Dévoration sur un champion ennemi."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "TahmKenchQ",
+      "name": "Coup de langue",
+      "description": "Tahm Kench donne un coup de fouet avec sa langue, blessant et ralentissant la première unité touchée et récupérant des PV s'il touche un champion ennemi. Cette compétence applique un effet Goût acquis sur les champions ennemis. Si le champion portait déjà 3 effets Goût acquis, il est étourdi et les effets sont consommés.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": "50/46/42/38/34",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "TahmKenchW",
+      "name": "Plongée abyssale",
+      "description": "Tahm Kench plonge, puis réapparaît à l'endroit ciblé, blessant et projetant dans les airs tous les ennemis dans la zone.",
+      "cooldown": "21/20/19/18/17",
+      "cost": "60/75/90/105/120",
+      "range": "1000/1050/1100/1150/1200",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "TahmKenchE",
+      "name": "Peau épaisse",
+      "description": "Passive : Tahm Kench stocke un pourcentage des dégâts qu'il subit. En dehors des combats, il récupère des PV équivalents à une partie des dégâts stockés. Active : Tahm Kench convertit tous les dégâts stockés en bouclier temporaire.",
+      "cooldown": "3",
+      "cost": "0",
+      "range": "2400",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "TahmKenchRWrapper",
+      "name": "Dévoration",
+      "description": "Tahm Kench dévore un champion pendant quelques secondes, lui infligeant des dégâts magiques s'il s'agit d'un ennemi ou lui octroyant un bouclier s'il s'agit d'un allié.",
+      "cooldown": "0",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

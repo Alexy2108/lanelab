@@ -1,0 +1,58 @@
+{
+  "id": "Warwick",
+  "name": "Warwick",
+  "title": "Fureur déchaînée de Zaun",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Soif inextinguible",
+    "description": "Les attaques de base de Warwick infligent des dégâts magiques supplémentaires. Si Warwick a moins de 50% de ses PV, il récupère des PV équivalents à ces dégâts. Si Warwick a moins de 25% de ses PV, le montant rendu est triplé."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "WarwickQ",
+      "name": "Dents de la bête",
+      "description": "Warwick se jette en avant et mord sa cible, infligeant des dégâts en fonction des PV max de cette cible et récupérant des PV équivalents à une partie des dégâts infligés.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "80/85/90/95/100",
+      "range": "365",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "WarwickW",
+      "name": "Traque sanguinaire",
+      "description": "Warwick repère les ennemis qui ont moins de 50% de leurs PV et obtient contre eux des bonus en vitesse de déplacement et en vitesse d'attaque. Contre les ennemis qui ont moins de 25% de leurs PV, ces bonus sont triplés.",
+      "cooldown": "80/70/60/50/40",
+      "cost": "55",
+      "range": "4000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "WarwickE",
+      "name": "Hurlement bestial",
+      "description": "Warwick gagne de la réduction des dégâts pendant 2.5 sec. À la fin, ou si la compétence est réactivée, il hurle, ce qui fait fuir les ennemis proches pendant 1 sec.",
+      "cooldown": "15/14/13/12/11",
+      "cost": "40",
+      "range": "375",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "WarwickR",
+      "name": "Contrainte infinie",
+      "description": "Warwick bondit dans une direction (la distance augmente avec sa vitesse de déplacement bonus), neutralisant le premier champion touché pendant 1.5 sec.",
+      "cooldown": "110/90/70",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

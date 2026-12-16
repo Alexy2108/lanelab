@@ -1,0 +1,58 @@
+{
+  "id": "Akshan",
+  "name": "Akshan",
+  "title": "Sentinelle rebelle",
+  "tags": [
+    "Marksman",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 500,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Fourberie",
+    "description": "Tous les trois coups venant de ses attaques ou de ses compétences, Akshan inflige des dégâts supplémentaires. Il gagne aussi un bouclier si la cible est un champion. Quand Akshan attaque, il effectue une attaque supplémentaire qui inflige moins de dégâts. S'il annule l'attaque supplémentaire, il gagne à la place de la vitesse de déplacement."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "AkshanQ",
+      "name": "Vengerang",
+      "description": "Akshan lance un boomerang qui inflige des dégâts à l'aller et au retour. Sa portée augmente chaque fois qu'il touche un ennemi.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "60/65/70/75/80",
+      "range": "850",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "AkshanW",
+      "name": "Cavalier seul",
+      "description": "Passivement, Akshan applique une marque Crapule sur les champions ennemis quand ils tuent des champions alliés. Si Akshan tue une Crapule, il ressuscite les alliés qu'elle a tués, gagne des PO supplémentaires et dissipe toutes les marques. À l'activation, Akshan se camoufle. Il gagne aussi de la vitesse de déplacement et de la régénération du mana quand il se dirige vers des Crapules. Akshan perd rapidement son camouflage quand il est hors des hautes herbes ou loin des éléments de terrain.",
+      "cooldown": "18/14/10/6/2",
+      "cost": "40/30/20/10/0",
+      "range": "5500",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "AkshanE",
+      "name": "Envolée héroïque",
+      "description": "Akshan tire un grappin sur un élément de terrain et se balance autour. Pendant ce balancement, il tire à répétition sur l'ennemi le plus proche. Percuter un champion ou un élément de terrain le fait tomber de la corde, mais il peut aussi sauter de la corde prématurément.",
+      "cooldown": "18/16.5/15/13.5/12",
+      "cost": "70",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "AkshanR",
+      "name": "Bien mérité !",
+      "description": "Akshan se verrouille sur un champion ennemi et commence à stocker des balles. Quand il relâche la compétence, il tire toutes les balles stockées et inflige des dégâts selon les PV manquants du premier champion, sbire ou bâtiment touché.",
+      "cooldown": "100/85/70",
+      "cost": "100",
+      "range": "2500",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Yone",
+  "name": "Yone",
+  "title": "Inoublié",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Impulsion",
+  "attackRange": 175,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Voie du chasseur",
+    "description": "Une attaque de Yone sur deux inflige des dégâts magiques. De plus, ses chances de coup critique sont augmentées."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "YoneQ",
+      "name": "Acier mortel",
+      "description": "Yone donne un coup d'estoc devant lui, blessant tous les ennemis sur une ligne. À l'impact, cela lui octroie un effet Tempête menaçante pendant quelques secondes. À 2 effets cumulés, Acier mortel permet à Yone de se ruer vers l'avant dans une rafale de vent qui projette les ennemis dans les airs.",
+      "cooldown": "4",
+      "cost": "0",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "YoneW",
+      "name": "Fendoir spirituel",
+      "description": "Yone frappe devant lui en blessant tous les ennemis dans une zone conique. Yone obtient un bouclier dont les PV augmentent avec le nombre de champions touchés. Les délais de récupération et d'incantation de Fendoir spirituel sont réduits par la vitesse d'attaque.",
+      "cooldown": "14",
+      "cost": "0",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "YoneE",
+      "name": "Libération spirituelle",
+      "description": "L'esprit de Yone quitte son corps et gagne en vitesse de déplacement. Quand cette compétence prend fin, Yone est renvoyé de force dans son corps et une partie des dégâts qu'il a infligés sous forme d'esprit est répétée.",
+      "cooldown": "22/19/16/13/10",
+      "cost": "0",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "YoneR",
+      "name": "Destin scellé",
+      "description": "Yone se téléporte derrière le dernier champion sur une ligne en donnant un coup si puissant qu'il attire vers lui tous les ennemis touchés.",
+      "cooldown": "120/100/80",
+      "cost": "0",
+      "range": "1000",
+      "maxRank": 3
+    }
+  ]
+}

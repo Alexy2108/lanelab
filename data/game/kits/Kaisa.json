@@ -1,0 +1,58 @@
+{
+  "id": "Kaisa",
+  "name": "Kai'Sa",
+  "title": "Fille du Néant",
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Seconde peau",
+    "description": "Les attaques de base de Kai'Sa appliquent des effets Plasma, infligeant de plus en plus de dégâts magiques supplémentaires. Les effets immobilisants des alliés appliquent aussi des effets Plasma. De plus, les objets achetés par Kai'Sa améliorent ses sorts de base en leur offrant des propriétés plus puissantes."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KaisaQ",
+      "name": "Pluie d'Icathia",
+      "description": "Kai'Sa tire une volée de projectiles qui traquent les cibles proches. Arme vivante : Pluie d'Icathia est améliorée pour tirer davantage de projectiles.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "55",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KaisaW",
+      "name": "Rayon du Néant",
+      "description": "Kai'Sa tire un projectile à longue portée, marquant les ennemis avec sa compétence passive. Arme vivante : Rayon du Néant est amélioré pour appliquer davantage de marques passives et pour réduire son délai de récupération contre les champions.",
+      "cooldown": "20/18.5/17/15.5/14",
+      "cost": "55/60/65/70/75",
+      "range": "3000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KaisaE",
+      "name": "Surpresseur",
+      "description": "Kai'Sa augmente brièvement sa vitesse de déplacement, puis augmente sa vitesse d'attaque. Arme vivante : Surpresseur est amélioré pour octroyer une brève invisibilité.",
+      "cooldown": "16/14.5/13/11.5/10",
+      "cost": "30",
+      "range": "1",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KaisaR",
+      "name": "Instinct meurtrier",
+      "description": "Kai'Sa effectue une ruée jusqu'à un champion ennemi.",
+      "cooldown": "130/100/70",
+      "cost": "100",
+      "range": "2000/2500/3000",
+      "maxRank": 3
+    }
+  ]
+}

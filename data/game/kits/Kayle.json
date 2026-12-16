@@ -1,0 +1,58 @@
+{
+  "id": "Kayle",
+  "name": "Kayle",
+  "title": "Vertueuse",
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Ascension divine",
+    "description": "Les attaques de Kayle sont renforcées par les cieux au fur et à mesure qu'elle gagne des niveaux et dépense des points de compétence. Ses ailes s'enflamment tandis qu'elle gagne progressivement de la vitesse d'attaque, de la vitesse de déplacement, de la portée d'attaque et des vagues de feu sur ses attaques."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KayleQ",
+      "name": "Incandescence",
+      "description": "Kayle fait apparaître un portail pour tirer une épée céleste qui traverse les ennemis touchés, les ralentissant, les blessant et réduisant leurs résistances.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "60/70/80/90/100",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KayleW",
+      "name": "Bénédiction céleste",
+      "description": "Kayle se soigne et soigne l'allié le plus proche, et tous les deux reçoivent un bonus en vitesse de déplacement.",
+      "cooldown": "15",
+      "cost": "70/75/80/85/90",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KayleE",
+      "name": "Lame de feu stellaire",
+      "description": "Passive : l'épée céleste de Kayle, Vertu, inflige des dégâts magiques supplémentaires aux ennemis qu'elle attaque. Active : la prochaine attaque de Kayle déchaîne le feu céleste sur sa cible, infligeant des dégâts supplémentaires en fonction des PV manquants de la cible.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "0",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KayleR",
+      "name": "Jugement divin",
+      "description": "Kayle rend un allié invulnérable et fait appel aux anciennes Manifestations de la Justice pour faire tomber une pluie d'épées purificatrices autour de sa cible.",
+      "cooldown": "140/110/80",
+      "cost": "100/50/0",
+      "range": "900",
+      "maxRank": 3
+    }
+  ]
+}

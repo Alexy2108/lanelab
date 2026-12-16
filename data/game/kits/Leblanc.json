@@ -1,0 +1,58 @@
+{
+  "id": "Leblanc",
+  "name": "LeBlanc",
+  "title": "Manipulatrice",
+  "tags": [
+    "Assassin",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Image miroir",
+    "description": "Quand LeBlanc tombe à moins de 40% de ses PV max, elle devient invisible pendant 1 sec et crée une Image miroir qui n'inflige aucun dégât et dure jusqu'à 8 sec."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "LeblancQ",
+      "name": "Sceau de malveillance",
+      "description": "LeBlanc lance un sceau qui inflige des dégâts et qui marque la cible pendant 3.5 sec. Blesser la cible marquée avec une compétence fait exploser le sceau, infligeant des dégâts supplémentaires. Si le sceau ou son explosion tue la cible, LeBlanc récupère le coût en mana et réduit le délai de récupération restant de cette compétence.",
+      "cooldown": "6",
+      "cost": "50",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "LeblancW",
+      "name": "Distorsion",
+      "description": "LeBlanc fonce jusqu'à l'endroit visé, infligeant des dégâts aux ennemis proches de son point d'arrivée. Dans les 4 sec qui suivent, LeBlanc peut réactiver Distorsion pour retourner à son point de départ.",
+      "cooldown": "15/13.75/12.5/11.25/10",
+      "cost": "60/70/80/90/100",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "LeblancE",
+      "name": "Chaînes éthérées",
+      "description": "LeBlanc lance une chaîne qui s'attache au premier ennemi touché. Si la cible reste enchaînée pendant 1.5 sec, LeBlanc l'immobilise et lui inflige des dégâts supplémentaires.",
+      "cooldown": "14/13.25/12.5/11.75/11",
+      "cost": "50",
+      "range": "925",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "LeblancR",
+      "name": "Imitation",
+      "description": "LeBlanc imite l'une de ses compétences de base.",
+      "cooldown": "45/35/25",
+      "cost": "0",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

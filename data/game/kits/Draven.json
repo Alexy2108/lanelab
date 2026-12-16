@@ -1,0 +1,57 @@
+{
+  "id": "Draven",
+  "name": "Draven",
+  "title": "Glorieux exécuteur",
+  "tags": [
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "League of Draven",
+    "description": "Draven obtient l'Adoration de ses fans quand il rattrape une Hache tournoyante, quand il tue un sbire ou un monstre et quand il détruit une tourelle. Quand il tue des champions ennemis, Draven gagne des PO supplémentaires en fonction de l'Adoration cumulée."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "DravenSpinning",
+      "name": "Hache tournoyante",
+      "description": "La prochaine attaque de Draven infligera des dégâts physiques supplémentaires. Cette hache ricochera sur la cible et sera propulsée dans les airs. Si Draven l'attrape, il prépare automatiquement une autre Hache tournoyante. Draven peut avoir deux Haches tournoyantes simultanément.",
+      "cooldown": "12/11/10/9/8",
+      "cost": "45",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "DravenFury",
+      "name": "Pulsion sanguinaire",
+      "description": "Draven gagne des bonus en vitesse de déplacement et en vitesse d'attaque. Le bonus en vitesse de déplacement diminue rapidement sur la durée. Attraper une Hache tournoyante met fin au délai de récupération de Pulsion sanguinaire.",
+      "cooldown": "12",
+      "cost": "40/35/30/25/20",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "DravenDoubleShot",
+      "name": "Division",
+      "description": "Draven lance ses haches, infligeant des dégâts physiques aux cibles touchées et les repoussant sur le côté. Les cibles touchées sont ralenties.",
+      "cooldown": "16/15/14/13/12",
+      "cost": "70",
+      "range": "1050",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "DravenRCast",
+      "name": "Volée mortelle",
+      "description": "Draven lance deux énormes haches pour infliger des dégâts physiques aux unités touchées. Volée mortelle fait demi-tour et revient vers Draven après avoir frappé un champion ennemi. Draven peut aussi réactiver cette compétence quand les haches sont en vol pour les faire revenir plus tôt. La compétence inflige moins de dégâts par unité touchée et est réinitialisée quand les haches font demi-tour. De plus, elle exécute les ennemis dont les PV sont inférieurs au nombre d'effets Adoration cumulés par Draven.",
+      "cooldown": "100/90/80",
+      "cost": "100",
+      "range": "20000",
+      "maxRank": 3
+    }
+  ]
+}

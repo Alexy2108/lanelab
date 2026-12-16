@@ -1,0 +1,57 @@
+{
+  "id": "Xayah",
+  "name": "Xayah",
+  "title": "Rebelle",
+  "tags": [
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Plumes perçantes",
+    "description": "Après avoir utilisé une compétence, les prochaines attaques de base de Xayah frapperont toutes les cibles sur leur passage et laisseront une plume."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "XayahQ",
+      "name": "Dagues jumelles",
+      "description": "Xayah jette deux dagues qui infligent des dégâts et qui laissent des plumes qu'elle peut rappeler.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "35",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "XayahW",
+      "name": "Plumage mortel",
+      "description": "Xayah crée une tempête de lames qui augmente sa vitesse d'attaque et ses dégâts, tout en augmentant sa vitesse de déplacement si elle attaque un champion.",
+      "cooldown": "18/17/16/15/14",
+      "cost": "60/55/50/45/40",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "XayahE",
+      "name": "Appel des lames",
+      "description": "Xayah rappelle toutes les plumes qu'elle a posées, infligeant des dégâts et immobilisant les ennemis.",
+      "cooldown": "12/11/10/9/8",
+      "cost": "20",
+      "range": "2000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "XayahR",
+      "name": "Rafale de plumes",
+      "description": "Xayah bondit dans les airs, devenant impossible à cibler et lançant des dagues qui laissent des plumes qu'elle peut rappeler.",
+      "cooldown": "140/120/100",
+      "cost": "100",
+      "range": "450",
+      "maxRank": 3
+    }
+  ]
+}

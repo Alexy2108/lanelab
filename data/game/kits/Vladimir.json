@@ -1,0 +1,58 @@
+{
+  "id": "Vladimir",
+  "name": "Vladimir",
+  "title": "Saigneur pourpre",
+  "tags": [
+    "Mage",
+    "Fighter"
+  ],
+  "resource": "Afflux sanguin",
+  "attackRange": 450,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Pacte de sang",
+    "description": "Vladimir gagne 1 pt de puissance tous les 30 PV bonus, et 1.6 PV bonus tous les 1 pt de puissance (ces effets ne se cumulent pas entre eux)."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "VladimirQ",
+      "name": "Transfusion",
+      "description": "Vladimir vole les PV de l'ennemi ciblé. Quand la jauge de ressource de Vladimir est pleine, Transfusion infligera beaucoup plus de dégâts et rendra beaucoup plus de PV pendant un court instant.",
+      "cooldown": "9/7.9/6.8/5.7/4.6",
+      "cost": "0",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "VladimirSanguinePool",
+      "name": "Bain de sang",
+      "description": "Vladimir plonge dans une flaque de sang, devenant impossible à cibler pendant 2 sec. Les ennemis dans la flaque sont ralentis et Vladimir peut aspirer leur vie.",
+      "cooldown": "28/25/22/19/16",
+      "cost": "0",
+      "range": "350",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "VladimirE",
+      "name": "Vagues de sang",
+      "description": "Vladimir dépense ses propres PV pour charger un orbe de sang qui, une fois lâché, infligera des dégâts de zone autour de lui. Les Vagues de sang peuvent être bloquées par les unités ennemies.",
+      "cooldown": "13/11/9/7/5",
+      "cost": "0",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "VladimirHemoplague",
+      "name": "Peste sanguine",
+      "description": "Vladimir contamine une zone avec une peste virulente. Les ennemis infectés subissent plus de dégâts pendant la durée de la compétence. Après quelques secondes, Peste sanguine inflige des dégâts magiques aux ennemis infectés et rend des PV à Vladimir pour chaque champion ennemi touché.",
+      "cooldown": "120",
+      "cost": "0",
+      "range": "625",
+      "maxRank": 3
+    }
+  ]
+}

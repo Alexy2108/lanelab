@@ -1,0 +1,57 @@
+{
+  "id": "Kled",
+  "name": "Kled",
+  "title": "Cavalier colérique",
+  "tags": [
+    "Fighter"
+  ],
+  "resource": "Courage",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Skaarl, le Lézard froussard",
+    "description": "Kled chevauche sa fidèle monture, Skaarl, qui subit les dégâts à sa place. Quand les PV de Skaarl tombent à zéro, Kled est désarçonné. Sans monture, les compétences de Kled changent et il inflige moins de dégâts aux champions. Kled peut restaurer le courage de Skaarl en combattant des ennemis. Quand le courage atteint son maximum, Kled se remet en selle avec une partie des PV de Skaarl."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KledQ",
+      "name": "Piège à ours en laisse",
+      "description": "Kled lance un piège à ours qui inflige des dégâts et s'accroche à un champion ennemi. Si la cible reste accrochée pendant un court instant, elle subit des dégâts physiques supplémentaires et est tirée vers Kled. Si Kled est désarçonné, la compétence devient Pistolet de poche, un tir à distance qui projette Kled en arrière et restaure du courage.",
+      "cooldown": "11/10/9/8/7",
+      "cost": "0",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KledW",
+      "name": "Penchant pour la violence",
+      "description": "Kled augmente grandement sa vitesse d'attaque le temps de quatre attaques. La quatrième attaque inflige plus de dégâts.",
+      "cooldown": "13/12/11/10/9",
+      "cost": "0",
+      "range": "0",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KledE",
+      "name": "Joute",
+      "description": "Kled fonce dans une direction, infligeant des dégâts physiques et bénéficiant d'un bref bonus en vitesse de déplacement. Kled peut réactiver cette compétence pour foncer en sens inverse à travers sa cible initiale, infligeant les mêmes dégâts.",
+      "cooldown": "13/12/11/10/9",
+      "cost": "0",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KledR",
+      "name": "Chaaaaaaaargez !!!",
+      "description": "Kled et Skaarl chargent vers la zone ciblée en s'entourant d'un bouclier et en laissant derrière eux une traînée qui augmente la vitesse des alliés. Skaarl fonce sur le premier champion ennemi qu'il rencontre.",
+      "cooldown": "140/125/110",
+      "cost": "0",
+      "range": "3500/4000/4500",
+      "maxRank": 3
+    }
+  ]
+}

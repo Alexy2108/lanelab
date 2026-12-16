@@ -1,0 +1,57 @@
+{
+  "id": "Zoe",
+  "name": "Zoé",
+  "title": "Manifestation du Crépuscule",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Plus d'étincelles !",
+    "description": "Après avoir lancé une compétence, la prochaine attaque de base de Zoé inflige des dégâts magiques supplémentaires."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ZoeQ",
+      "name": "Astro-pong !",
+      "description": "Zoé lance un projectile qu'elle peut rediriger en vol. Les dégâts augmentent avec la distance parcourue en ligne droite.",
+      "cooldown": "8.5/8/7.5/7/6.5",
+      "cost": "40/45/50/55/60",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "ZoeW",
+      "name": "Voleuse de sorts",
+      "description": "Zoé peut ramasser les vestiges des sorts d'invocateur et des propriétés actives d'objets utilisés par les ennemis, puis les utiliser elle-même. Quand Zoé utilise un sort d'invocateur, elle tire aussi trois projectiles sur l'ennemi le plus proche.",
+      "cooldown": "0.25",
+      "cost": "0",
+      "range": "3000/4500/6000/3000/3000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "ZoeE",
+      "name": "Bulle soporifique",
+      "description": "La cible devient somnolente, puis s'endort. Tant que la cible dort, sa résistance magique est réduite. Les dégâts qui réveillent la cible sont doublés, jusqu'à un montant max.",
+      "cooldown": "18/17/16/15/14",
+      "cost": "80",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "ZoeR",
+      "name": "Bond dimensionnel",
+      "description": "Téléporte Zoé à un endroit proche pendant 1 sec, avant de la faire revenir à son point de départ.",
+      "cooldown": "11/8/5",
+      "cost": "40",
+      "range": "575",
+      "maxRank": 3
+    }
+  ]
+}

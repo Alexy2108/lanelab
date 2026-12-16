@@ -1,0 +1,58 @@
+{
+  "id": "Urgot",
+  "name": "Urgot",
+  "title": "Broyeur",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 350,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Flammes purificatrices",
+    "description": "Les attaques de base et Géhenne d'Urgot font jaillir des jets de flammes de ses jambes, infligeant des dégâts physiques."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "UrgotQ",
+      "name": "Torpille corrosive",
+      "description": "Tire une torpille dans la zone ciblée. L'explosion inflige des dégâts physiques aux ennemis et les ralentit.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "70",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "UrgotW",
+      "name": "Géhenne",
+      "description": "Urgot ralentit tout en déchargeant son arme sur les ennemis proches. Il vise en priorité les champions ennemis qu'il a récemment frappés avec d'autres compétences et il déclenche Flammes purificatrices.",
+      "cooldown": "12/9/6/3/0",
+      "cost": "40/30/20/10/0",
+      "range": "490",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "UrgotE",
+      "name": "Mépris",
+      "description": "Urgot fonce dans une direction, s'entoure d'un bouclier et piétine les ennemis sur son passage (hors champions). S'il percute un champion ennemi, il s'arrête et le projette hors de son chemin.",
+      "cooldown": "16/15.5/15/14.5/14",
+      "cost": "60/70/80/90/100",
+      "range": "475",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "UrgotR",
+      "name": "Règne de la terreur",
+      "description": "Urgot tire un trépan qui empale le premier champion ennemi touché. Si ce champion tombe sous un certain seuil de PV, Urgot considère qu'il est trop faible et peut l'exécuter.",
+      "cooldown": "100/85/70",
+      "cost": "100",
+      "range": "2500",
+      "maxRank": 3
+    }
+  ]
+}

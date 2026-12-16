@@ -1,0 +1,57 @@
+{
+  "id": "Ziggs",
+  "name": "Ziggs",
+  "title": "Expert des Hexplosifs",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Mèche courte",
+    "description": "Périodiquement, la prochaine attaque de base de Ziggs inflige des dégâts magiques supplémentaires. Ce délai est réduit quand Ziggs utilise une compétence."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ZiggsQ",
+      "name": "Bombe rebondissante",
+      "description": "Ziggs lance une bombe rebondissante qui inflige des dégâts magiques.",
+      "cooldown": "6/5.5/5/4.5/4",
+      "cost": "50/55/60/65/70",
+      "range": "850",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "ZiggsW",
+      "name": "Charge explosive",
+      "description": "Ziggs jette une charge explosive qui explose après un délai, ou quand vous réactivez cette compétence. L'explosion inflige des dégâts magiques aux ennemis et les repousse. Ziggs aussi est repoussé mais il ne subit aucun dégât. Ziggs peut utiliser cette charge pour hexploser les tourelles ennemies vulnérables.",
+      "cooldown": "20/18/16/14/12",
+      "cost": "80",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "ZiggsE",
+      "name": "Mines Hexplosives",
+      "description": "Ziggs disperse des mines de proximité qui explosent au contact des ennemis, leur infligeant des dégâts magiques et les ralentissant. Quand un ennemi déclenche une mine, les mines supplémentaires lui infligent des dégâts réduits.",
+      "cooldown": "16",
+      "cost": "70/80/90/100/110",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "ZiggsR",
+      "name": "Méga bombe infernale",
+      "description": "Ziggs déploie sa création ultime, la Méga bombe infernale, et la lance de très loin. Les ennemis dans la zone d'impact principale subissent plus de dégâts que les ennemis plus éloignés.",
+      "cooldown": "120/95/70",
+      "cost": "100",
+      "range": "5000",
+      "maxRank": 3
+    }
+  ]
+}

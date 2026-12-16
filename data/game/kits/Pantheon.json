@@ -1,0 +1,58 @@
+{
+  "id": "Pantheon",
+  "name": "Pantheon",
+  "title": "Lance éternelle",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Ardeur mortelle",
+    "description": "Après un certain nombre de compétences ou d'attaques, la prochaine compétence de Pantheon est renforcée."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "PantheonQ",
+      "name": "Lance astrale",
+      "description": "Pantheon donne un coup de lance ou jette sa lance dans la direction choisie.",
+      "cooldown": "11/10.25/9.5/8.75/8",
+      "cost": "25",
+      "range": "575",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "PantheonW",
+      "name": "Assaut martial",
+      "description": "Pantheon se rue sur une cible, l'étourdissant et lui infligeant des dégâts.",
+      "cooldown": "13/12/11/10/9",
+      "cost": "55",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "PantheonE",
+      "name": "Égide impénétrable",
+      "description": "Pantheon lève son bouclier, devenant invulnérable aux attaques auxquelles il fait face, et donne des coups de lance en succession rapide.",
+      "cooldown": "22/21/20/19/18",
+      "cost": "80",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "PantheonR",
+      "name": "Météore",
+      "description": "Pantheon rassemble ses forces pour sauter dans les airs, puis il atterrit tel un météore à l'endroit choisi.",
+      "cooldown": "180/165/150",
+      "cost": "100",
+      "range": "5500",
+      "maxRank": 3
+    }
+  ]
+}

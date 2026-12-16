@@ -1,0 +1,57 @@
+{
+  "id": "Aphelios",
+  "name": "Aphelios",
+  "title": "Arme des Lunaris",
+  "tags": [
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Le Tueur et l'Oracle",
+    "description": "Aphelios manie 5 armes de Lunari forgées par sa sœur Alune. Il peut en porter deux à la fois : une principale et une secondaire. Chaque arme possède une attaque de base et une compétence uniques. Les attaques et les compétences consomment les munitions de son arme. Lorsqu'il n'a plus de munitions, Aphelios jette son arme et Alune invoque la suivante (parmi les 5)."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ApheliosQ_ClientTooltipWrapper",
+      "name": "Compétences d'arme",
+      "description": "Aphelios a 5 compétences actives différentes, chacune liée à son arme principale : Calibrum (fusil) : tire une balle à longue portée qui marque la cible et permet une seconde attaque à très longue portée. Severum (pistolet-faux) : court rapidement en attaquant les ennemis proches avec les deux armes. Gravitum (canon) : immobilise tous les ennemis ralentis par cette arme. Infernum (lance-flammes) : frappe les ennemis dans un cône et les attaque avec l'arme secondaire. Crescendum (chakram) : déploie une vigie qui attaque avec l'arme secondaire.",
+      "cooldown": "9",
+      "cost": "60",
+      "range": "1450",
+      "maxRank": 6
+    },
+    {
+      "key": "W",
+      "id": "ApheliosW",
+      "name": "Phase",
+      "description": "Aphelios échange son arme principale avec son arme secondaire, ce qui remplace ses attaques de base ainsi que sa compétence active.",
+      "cooldown": "0.8",
+      "cost": "0",
+      "range": "250",
+      "maxRank": 6
+    },
+    {
+      "key": "E",
+      "id": "ApheliosE_ClientTooltipWrapper",
+      "name": "Système de file d'armes",
+      "description": "Aphelios n'a pas de troisième compétence. Cet emplacement lui indique la prochaine arme qu'Alune lui donnera. L'ordre des armes est toujours le même en début de partie, mais peut évoluer au fil de la partie. Lorsqu'une arme est à court de munitions, elle se place tout en bas de la rotation.",
+      "cooldown": "0",
+      "cost": "0",
+      "range": "1000",
+      "maxRank": 6
+    },
+    {
+      "key": "R",
+      "id": "ApheliosR",
+      "name": "Veille au clair de lune",
+      "description": "Envoie un rayon de lune concentré qui explose au contact d'un champion ennemi. Applique l'effet unique de l'arme principale d'Aphelios.",
+      "cooldown": "120/110/100",
+      "cost": "100",
+      "range": "1300",
+      "maxRank": 3
+    }
+  ]
+}

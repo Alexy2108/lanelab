@@ -1,0 +1,58 @@
+{
+  "id": "Aurora",
+  "name": "Aurora",
+  "title": "Sorcière d'entre les mondes",
+  "tags": [
+    "Mage",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Abjuration spirituelle",
+    "description": "Aurora exorcise les esprits des ennemis qu'elle blesse avec ses compétences et ses attaques. Les esprits exorcisés la suivent et la soignent."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "AuroraQ",
+      "name": "Maléfice",
+      "description": "Aurora envoie un projectile qui maudit les ennemis touchés. Elle peut ensuite relancer la compétence pour attirer les maléfices actifs vers elle, ce qui blesse les ennemis touchés au passage.",
+      "cooldown": "9/8.5/8/7.5/7",
+      "cost": "60",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "AuroraW",
+      "name": "Derrière le voile",
+      "description": "Aurora bondit dans la direction de son choix, entre dans le royaume spirituel en retombant, devient invisible et gagne de la vitesse de déplacement pendant un bref instant.",
+      "cooldown": "22/21/20/19/18",
+      "cost": "80",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "AuroraE",
+      "name": "Sortilège",
+      "description": "Aurora fait converger les royaumes, envoyant une boule de magie spirituelle qui inflige des dégâts magiques aux ennemis touchés et les ralentit. Après quoi, Aurora bondit en arrière pour se mettre à l'abri.",
+      "cooldown": "15/14/13/12/11",
+      "cost": "80",
+      "range": "825",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "AuroraR",
+      "name": "Entre les mondes",
+      "description": "Aurora bondit dans la direction de son choix, ce qui libère une onde de choc qui blesse et ralentit tous les ennemis touchés. Elle crée ensuite une zone qui ralentit les ennemis à l'intérieur et permet à Aurora de se téléporter d'un bord à l'autre de la zone.",
+      "cooldown": "140/120/100",
+      "cost": "100",
+      "range": "250",
+      "maxRank": 3
+    }
+  ]
+}

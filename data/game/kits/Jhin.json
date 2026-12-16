@@ -1,0 +1,58 @@
+{
+  "id": "Jhin",
+  "name": "Jhin",
+  "title": "Virtuose",
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Murmure",
+    "description": "Le pistolet de Jhin, Murmure, est un instrument de précision capable d'infliger de lourds dégâts. Sa cadence de tir est fixe et il ne peut tirer que quatre balles avant de devoir être rechargé. Jhin insuffle à la dernière balle un soupçon de magie noire qui lui permet de toujours infliger un coup critique et des dégâts supplémentaires. Quand Murmure inflige un coup critique, Jhin reçoit un bonus en vitesse de déplacement."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "JhinQ",
+      "name": "Grenade dansante",
+      "description": "Jhin lance une bombe magique sur un ennemi. Elle peut toucher jusqu'à quatre cibles et ses dégâts augmentent après chaque coup fatal.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": "40/45/50/55/60",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "JhinW",
+      "name": "Floraison mortelle",
+      "description": "Jhin brandit sa canne et tire une unique balle à très longue portée. Elle transperce les sbires et les monstres, mais s'arrête au premier champion touché. Si la cible avait récemment été blessée par Jhin ou touchée par les alliés de Jhin ou un piège-lotus, elle est immobilisée.",
+      "cooldown": "12",
+      "cost": "50/55/60/65/70",
+      "range": "3000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "JhinE",
+      "name": "Public captif",
+      "description": "Jhin pose un piège-lotus invisible qui fleurit quand un ennemi marche dessus. Il ralentit les ennemis proches avant de leur infliger des dégâts dans une explosion de pétales lacérants. Beauté dans la mort : quand Jhin tue un champion ennemi, un piège-lotus fleurit près de son cadavre.",
+      "cooldown": "2",
+      "cost": "30",
+      "range": "750",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "JhinR",
+      "name": "Rappel de rideau",
+      "description": "Après une canalisation, Jhin transforme Murmure en méga-canon d'épaule. Il peut alors tirer 4 super balles à très longue portée qui transpercent les sbires et les monstres, mais s'arrêtent au premier champion touché. Murmure estropie les ennemis touchés, ce qui les ralentit et leur inflige des dégâts supplémentaires. Le 4e tir est parfaitement calibré et puissant, et il inflige toujours un coup critique.",
+      "cooldown": "120/105/90",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

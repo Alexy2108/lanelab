@@ -1,0 +1,57 @@
+{
+  "id": "Zaahen",
+  "name": "Zaahen",
+  "title": "Incorruptible",
+  "tags": [
+    "Fighter"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Guerrier immortel",
+    "description": "Les attaques et compétences de Zaahen qui touchent un champion ennemi lui octroient des effets de Détermination. Chaque effet lui octroie des dégâts d'attaque bonus. Au maximum d'effets cumulés, Zaahen gagne des dégâts d'attaque et peut revenir à la vie."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ZaahenQ",
+      "name": "Glaive des Darkin",
+      "description": "Lors de sa prochaine attaque, Zaahen taillade deux fois sa cible, infligeant des dégâts bonus et récupérant des PV. Zaahen peut relancer cette compétence pour que sa prochaine attaque inflige des dégâts bonus et projette sa cible dans les airs.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "25",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "ZaahenW",
+      "name": "Retour redoutable",
+      "description": "Zaahen donne un coup d'estoc dans une direction, infligeant des dégâts aux ennemis touchés et les attirant vers lui.",
+      "cooldown": "14/13.5/13/12.5/12",
+      "cost": "50",
+      "range": "850",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "ZaahenE",
+      "name": "Incursion dorée",
+      "description": "Zaahen se rue dans une direction et lance une taillade autour de lui.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "40",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "ZaahenR",
+      "name": "Libération inexorable",
+      "description": "Zaahen s'élève dans les airs, puis redescend en piqué, infligeant des dégâts aux ennemis et se soignant d'une partie des dégâts infligés.",
+      "cooldown": "110/95/80",
+      "cost": "100",
+      "range": "600",
+      "maxRank": 3
+    }
+  ]
+}

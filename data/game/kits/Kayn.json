@@ -1,0 +1,58 @@
+{
+  "id": "Kayn",
+  "name": "Kayn",
+  "title": "Faucheur de l'ombre",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Faux des Darkin",
+    "description": "Kayn manie une arme antique et combat Rhaast, le Darkin qu'elle renferme, pour en prendre le contrôle. Soit le Darkin triomphera, soit Kayn maîtrisera Rhaast et deviendra l'Assassin de l'ombre. Darkin : soin équivalent à un pourcentage des dégâts de compétence infligés aux champions. Assassin de l'ombre : inflige des dégâts supplémentaires pendant les premières secondes d'un combat contre des champions ennemis."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KaynQ",
+      "name": "Moisson cruelle",
+      "description": "Kayn se rue vers l'avant puis frappe. La ruée et l'attaque infligent toutes deux des dégâts.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": "40",
+      "range": "350",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KaynW",
+      "name": "Entaille sombre",
+      "description": "Kayn blesse et ralentit les cibles sur une ligne.",
+      "cooldown": "13/12/11/10/9",
+      "cost": "40/45/50/55/60",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KaynE",
+      "name": "Passe-muraille",
+      "description": "Kayn peut traverser le terrain.",
+      "cooldown": "21/19/17/15/13",
+      "cost": "90",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KaynR",
+      "name": "Intrusion obscure",
+      "description": "Kayn se cache dans le corps d'un ennemi, infligeant d'énormes dégâts quand il ressort.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "550",
+      "maxRank": 3
+    }
+  ]
+}

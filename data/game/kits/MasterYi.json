@@ -1,0 +1,58 @@
+{
+  "id": "MasterYi",
+  "name": "Maître Yi",
+  "title": "Fine lame Wuju",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 355,
+  "passive": {
+    "name": "Coup double",
+    "description": "Après plusieurs attaques consécutives, Maître Yi frappe deux fois."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "AlphaStrike",
+      "name": "Assaut éclair",
+      "description": "Maître Yi se téléporte sur le champ de bataille à la vitesse de l'éclair, infligeant des dégâts physiques à plusieurs unités sur son chemin tout en étant impossible à cibler. Assaut éclair peut infliger des coups critiques et inflige des dégâts physiques supplémentaires aux monstres. Les attaques de base réduisent le délai de récupération d'Assaut éclair.",
+      "cooldown": "20/19.5/19/18.5/18",
+      "cost": "50/55/60/65/70",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "Meditate",
+      "name": "Méditation",
+      "description": "Maître Yi médite, régénérant ses PV chaque seconde et subissant moins de dégâts un court moment. De plus, Maître Yi cumule des effets Coup double et met en pause la durée restante de Style Wuju et de Highlander pour chaque seconde de canalisation.",
+      "cooldown": "10",
+      "cost": "40",
+      "range": "20",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "WujuStyle",
+      "name": "Style Wuju",
+      "description": "Permet aux attaques de base d'infliger des dégâts bruts supplémentaires.",
+      "cooldown": "14",
+      "cost": "0",
+      "range": "20",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "Highlander",
+      "name": "Highlander",
+      "description": "Maître Yi se déplace avec une agilité sans pareille, ce qui augmente ses vitesses de déplacement et d'attaque et le rend temporairement insensible aux effets qui ralentissent. Pendant la durée de l'effet, tuer un champion ou effectuer une assistance prolonge la durée de Highlander. Passivement, tuer un champion ou effectuer une assistance réduit le délai de récupération des autres compétences.",
+      "cooldown": "85",
+      "cost": "100",
+      "range": "1",
+      "maxRank": 3
+    }
+  ]
+}

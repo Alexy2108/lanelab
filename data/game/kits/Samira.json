@@ -1,0 +1,58 @@
+{
+  "id": "Samira",
+  "name": "Samira",
+  "title": "Rose du désert",
+  "tags": [
+    "Marksman",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 500,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Élan téméraire",
+    "description": "Samira fait des combos en enchaînant des attaques ou compétences différentes de la précédente. En mêlée, les attaques de Samira infligent des dégâts magiques supplémentaires. Les attaques de Samira contre les ennemis affectés par des effets immobilisants la font se ruer à portée d'attaque. Si l'ennemi est projeté dans les airs, elle le maintient brièvement dans les airs."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SamiraQ",
+      "name": "Panache",
+      "description": "Samira tire une balle ou donne un coup d'épée, infligeant des dégâts. Si cette compétence est lancée pendant Charge sauvage, Samira frappe tous les ennemis sur son chemin à la fin de la ruée.",
+      "cooldown": "6/5/4/3/2",
+      "cost": "30",
+      "range": "950",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SamiraW",
+      "name": "Tourbillon de lame",
+      "description": "Samira donne un coup d'épée tourbillonnant, ce qui blesse les ennemis et détruit les projectiles ennemis.",
+      "cooldown": "30/28/26/24/22",
+      "cost": "60",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SamiraE",
+      "name": "Charge sauvage",
+      "description": "Samira se rue à travers un ennemi (bâtiments inclus), tailladant les ennemis qu'elle traverse et gagnant de la vitesse d'attaque. Tuer un champion ennemi réinitialise le délai de récupération de cette compétence.",
+      "cooldown": "20/18/16/14/12",
+      "cost": "40",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SamiraR",
+      "name": "Gâchette infernale",
+      "description": "Samira tire une pluie de balles sur tous les ennemis qui l'entourent.",
+      "cooldown": "5",
+      "cost": "0",
+      "range": "600",
+      "maxRank": 3
+    }
+  ]
+}

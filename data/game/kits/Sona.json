@@ -1,0 +1,58 @@
+{
+  "id": "Sona",
+  "name": "Sona",
+  "title": "Virtuose de la harpe",
+  "tags": [
+    "Support",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Accord de puissance",
+    "description": "Accelerando : les compétences de base de Sona octroient une accélération de compétence (hors ultime) lorsqu'elles sont correctement utilisées, jusqu'à un maximum. Au-delà de celui-ci, bien utiliser une compétence réduit le délai de récupération de l'ultime de Sona. Accord de puissance : après avoir lancé quelques compétences, la prochaine attaque de Sona inflige des dégâts magiques bonus et applique un effet supplémentaire selon la dernière compétence de base lancée."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SonaQ",
+      "name": "Hymne à la bravoure",
+      "description": "Sona joue l'Hymne à la bravoure, dont les ondes sonores infligent des dégâts magiques à deux ennemis proches (priorité aux champions et aux monstres). Sona reçoit un halo temporaire qui confère aux alliés touchés par la zone un bonus aux dégâts de leur prochaine attaque contre un ennemi.",
+      "cooldown": "8",
+      "cost": "50/55/60/65/70",
+      "range": "825",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SonaW",
+      "name": "Aria de persévérance",
+      "description": "Sona joue l'Aria de persévérance. Sa mélodie protectrice la soigne, ainsi qu'un allié blessé proche. Sona reçoit un halo temporaire qui confère aux alliés touchés par la zone un bouclier temporaire.",
+      "cooldown": "10",
+      "cost": "80/85/90/95/100",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SonaE",
+      "name": "Mélodie de vélocité",
+      "description": "Sona joue la Mélodie de vélocité, ce qui confère aux alliés proches un bonus en vitesse de déplacement. Sona reçoit un halo temporaire qui permet aux champions alliés touchés par la zone d'augmenter leur vitesse de déplacement.",
+      "cooldown": "14",
+      "cost": "65",
+      "range": "430",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SonaR",
+      "name": "Crescendo",
+      "description": "Sona joue son accord ultime, étourdissant les champions ennemis, les forçant à danser et leur infligeant des dégâts magiques.",
+      "cooldown": "140/120/100",
+      "cost": "100",
+      "range": "900",
+      "maxRank": 3
+    }
+  ]
+}

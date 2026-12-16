@@ -1,0 +1,58 @@
+{
+  "id": "Velkoz",
+  "name": "Vel'Koz",
+  "title": "Œil du Néant",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Décomposition organique",
+    "description": "Les compétences de Vel'Koz appliquent des effets Décomposition organique aux ennemis touchés. À 3 effets cumulés, l'ennemi subit une explosion de dégâts bruts."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "VelkozQ",
+      "name": "Fission du plasma",
+      "description": "Vel'Koz tire un projectile de plasma qui se divise en deux quand il touche un ennemi ou quand la compétence est réactivée. Le projectile ralentit et blesse à l'impact.",
+      "cooldown": "7",
+      "cost": "40/45/50/55/60",
+      "range": "1050",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "VelkozW",
+      "name": "Ouverture de faille",
+      "description": "Vel'Koz ouvre une faille vers le Néant, infligeant des dégâts initiaux. Après un court délai, la faille explose et inflige des dégâts secondaires.",
+      "cooldown": "1.5",
+      "cost": "50/55/60/65/70",
+      "range": "1050",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "VelkozE",
+      "name": "Dislocation tectonique",
+      "description": "Vel'Koz provoque une explosion dans une zone, projetant les ennemis dans les airs et repoussant légèrement les ennemis proches.",
+      "cooldown": "12/11.5/11/10.5/10",
+      "cost": "50/55/60/65/70",
+      "range": "810",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "VelkozR",
+      "name": "Désintégrateur de formes de vie",
+      "description": "Vel'Koz tire un rayon canalisé qui suit le curseur pendant 2.5 sec et inflige des dégâts magiques. Les champions ennemis qui sont des sujets d'étude (affectés par Décomposition organique) subissent à la place des dégâts bruts.",
+      "cooldown": "100/90/80",
+      "cost": "100",
+      "range": "1575",
+      "maxRank": 3
+    }
+  ]
+}

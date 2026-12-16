@@ -1,0 +1,58 @@
+{
+  "id": "Viego",
+  "name": "Viego",
+  "title": "Roi déchu",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Aucune",
+  "attackRange": 200,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Assujettissement",
+    "description": "Les ennemis qui meurent devant Viego deviennent des spectres. Quand il attaque un spectre, Viego prend temporairement le contrôle du corps de l'ennemi mort, récupérant un pourcentage des PV max de la cible et gagnant l'accès à ses compétences de base et à ses objets. Viego ne gagne pas l'accès à l'ultime de la cible, mais peut lancer son propre ultime gratuitement."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ViegoQ",
+      "name": "Lame du roi déchu",
+      "description": "La lame spectrale de Viego inflige passivement un pourcentage des PV actuels de la cible en dégâts supplémentaires à l'impact et frappe deux fois les ennemis qu'il a récemment touchés avec une compétence, leur volant au passage des PV. Viego peut activer cette compétence pour donner un coup d'estoc, empalant ainsi les ennemis devant lui.",
+      "cooldown": "5/4.5/4/3.5/3",
+      "cost": "0",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "ViegoW",
+      "name": "Gueule spectrale",
+      "description": "Viego charge son attaque avant de se ruer vers l'avant, projetant une boule de Brume noire concentrée qui étourdit le premier ennemi touché.",
+      "cooldown": "8",
+      "cost": "0",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "ViegoE",
+      "name": "Chemin tourmenté",
+      "description": "Viego ordonne à la Brume noire de hanter et entourer un élément de terrain. Viego peut se cacher dans la Brume sous forme de spectre, ce qui le camoufle et augmente ses vitesses de déplacement et d'attaque.",
+      "cooldown": "14/12/10/8/6",
+      "cost": "0",
+      "range": "750",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "ViegoR",
+      "name": "Cœur brisé",
+      "description": "Viego se téléporte à un endroit proche et exécute un champion ennemi à l'arrivée, lui transperçant le cœur et provoquant une onde de choc destructrice qui repousse les alliés de cet ennemi.",
+      "cooldown": "120/100/80",
+      "cost": "0",
+      "range": "500",
+      "maxRank": 3
+    }
+  ]
+}

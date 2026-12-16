@@ -1,0 +1,58 @@
+{
+  "id": "Pyke",
+  "name": "Pyke",
+  "title": "Éventreur des abysses",
+  "tags": [
+    "Support",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 150,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Don des noyés",
+    "description": "Quand Pyke n'est pas vu par les ennemis, il régénère les dégâts que les champions lui ont récemment infligés. Par ailleurs, Pyke ne peut pas augmenter ses PV max ; tous ses PV supplémentaires sont convertis en dégâts d'attaque."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "PykeQ",
+      "name": "Harponnage",
+      "description": "Pyke poignarde un ennemi devant lui ou attire un ennemi vers lui.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "70/75/80/85/90",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "PykeW",
+      "name": "Plongée spectrale",
+      "description": "Pyke se camoufle et obtient un important bonus en vitesse de déplacement qui diminue sur la durée.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "65",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "PykeE",
+      "name": "Ressac fantôme",
+      "description": "Pyke fonce dans une direction et laisse derrière lui un fantôme de noyé qui reviendra vers lui en étourdissant les champions ennemis sur son passage.",
+      "cooldown": "15/14/13/12/11",
+      "cost": "40",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "PykeR",
+      "name": "Exécution abyssale",
+      "description": "Pyke fonce sur les ennemis qui ont peu de PV et les exécute, ce qui lui permet de relancer ce sort et d'octroyer des PO supplémentaires à un allié qui l'assiste.",
+      "cooldown": "100/85/70",
+      "cost": "100",
+      "range": "750",
+      "maxRank": 3
+    }
+  ]
+}

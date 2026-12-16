@@ -1,0 +1,57 @@
+{
+  "id": "Aatrox",
+  "name": "Aatrox",
+  "title": "Épée des Darkin",
+  "tags": [
+    "Fighter"
+  ],
+  "resource": "Puits de sang",
+  "attackRange": 175,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Posture du massacreur",
+    "description": "Régulièrement, la prochaine attaque de base d'Aatrox inflige des dégâts magiques bonus et le soigne, selon un pourcentage des PV max de la cible."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "AatroxQ",
+      "name": "Épée des Darkin",
+      "description": "Aatrox abat son épée devant lui, infligeant des dégâts physiques. Il peut frapper jusqu'à 3 fois et chaque coup a une zone d'effet différente.",
+      "cooldown": "14/12/10/8/6",
+      "cost": "0",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "AatroxW",
+      "name": "Chaînes infernales",
+      "description": "Aatrox frappe le sol, blessant le premier ennemi touché. Les champions et les grands monstres doivent vite quitter la zone d'effet sous peine d'être ramenés de force au point d'impact et de subir à nouveau les dégâts.",
+      "cooldown": "18/16.5/15/13.5/12",
+      "cost": "0",
+      "range": "825",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "AatroxE",
+      "name": "Ruée obscure",
+      "description": "Passivement, Aatrox se soigne quand il blesse des champions ennemis. À l'activation, il se rue dans une direction.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "0",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "AatroxR",
+      "name": "Fossoyeur des mondes",
+      "description": "Aatrox libère sa forme démoniaque, effrayant les sbires ennemis proches et augmentant ses dégâts d'attaque, ses soins et sa vitesse de déplacement. La durée est prolongée s'il participe à l'élimination d'un champion ennemi.",
+      "cooldown": "120/100/80",
+      "cost": "0",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

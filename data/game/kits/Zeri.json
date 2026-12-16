@@ -1,0 +1,57 @@
+{
+  "id": "Zeri",
+  "name": "Zeri",
+  "title": "Étincelle de Zaun",
+  "tags": [
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Batterie vivante",
+    "description": "Les attaques de Zeri infligent des dégâts magiques et sont traitées comme des compétences. Se déplacer et lancer Rafale stocke de l'énergie dans le Paquetage ionique de Zeri. Lorsqu'elle est chargée à bloc, sa prochaine attaque inflige des dégâts supplémentaires."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ZeriQ",
+      "name": "Rafale",
+      "description": "Rafale tire 7 balles qui infligent les dégâts d'attaque de Zeri au premier ennemi touché. Cette compétence est traitée comme une attaque.",
+      "cooldown": "0",
+      "cost": "0",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "ZeriW",
+      "name": "Laser électrocuteur",
+      "description": "Zeri lance une impulsion électrique qui ralentit et blesse le premier ennemi touché. Si l'impulsion touche un mur, elle se transforme en laser à longue portée.",
+      "cooldown": "12/11/10/9/8",
+      "cost": "50/60/70/80/90",
+      "range": "1150",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "ZeriE",
+      "name": "Charge ionique",
+      "description": "Zeri effectue une courte ruée et renforce Rafale, qui devient perforante. Elle bondit par-dessus tous les obstacles qu'elle touche.",
+      "cooldown": "24/22.5/21/19.5/18",
+      "cost": "90/85/80/75/70",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "ZeriR",
+      "name": "Éruption électrique",
+      "description": "Zeri provoque une nova d'électricité et se surcharge : elle inflige plus de dégâts et gagne un bonus cumulable en vitesse d'attaque qui s'actualise et augmente à chaque fois qu'elle touche un champion ennemi. Lorsque Zeri est surchargée, Rafale devient un triple tir plus rapide qui crée une chaîne d'éclairs entre les ennemis.",
+      "cooldown": "80/75/70",
+      "cost": "100",
+      "range": "800",
+      "maxRank": 3
+    }
+  ]
+}

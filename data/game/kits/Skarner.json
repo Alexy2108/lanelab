@@ -1,0 +1,58 @@
+{
+  "id": "Skarner",
+  "name": "Skarner",
+  "title": "Souverain originel",
+  "tags": [
+    "Tank",
+    "Fighter"
+  ],
+  "resource": "Mana",
+  "attackRange": 150,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Échos des vibrations",
+    "description": "Les attaques de Skarner, Terre brisée, Soulèvement et Empalement appliquent Tectonique. Au maximum d'effets Tectonique cumulés, les ennemis subissent des dégâts magiques selon leurs PV max sur la durée."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SkarnerQ",
+      "name": "Terre brisée/Soulèvement",
+      "description": "Skarner arrache du sol un rocher qui renforce ses attaques et peut être lancé comme un puissant projectile.",
+      "cooldown": "8/6.75/5.5/4.25/3",
+      "cost": "30",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SkarnerW",
+      "name": "Bastion sismique",
+      "description": "Skarner gagne un bouclier et provoque un séisme dont l'onde de choc blesse et ralentit les ennemis.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "60/65/70/75/80",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SkarnerE",
+      "name": "Impact d'Ixtal",
+      "description": "Skarner charge vers l'avant en traversant les obstacles. S'il percute un champion ou un grand monstre, il l'écrase contre le prochain mur rencontré pour lui infliger des dégâts et l'étourdir.",
+      "cooldown": "22/21/20/19/18",
+      "cost": "50/55/60/65/70",
+      "range": "1700",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SkarnerR",
+      "name": "Empalement",
+      "description": "Skarner frappe avec ses queues devant lui pour neutraliser des champions ennemis. Il peut ensuite se déplacer librement en traînant les ennemis ainsi neutralisés.",
+      "cooldown": "120/105/90",
+      "cost": "100",
+      "range": "625",
+      "maxRank": 3
+    }
+  ]
+}

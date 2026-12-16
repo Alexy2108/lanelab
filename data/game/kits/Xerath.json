@@ -1,0 +1,58 @@
+{
+  "id": "Xerath",
+  "name": "Xerath",
+  "title": "Mage suprême",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Afflux de mana",
+    "description": "Les attaques de base de Xerath restaurent régulièrement du mana. À chaque fois que Xerath tue une unité, ce délai de récupération est réduit."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "XerathArcanopulseChargeUp",
+      "name": "Rayon arcanique",
+      "description": "Tire un rayon d'énergie à longue portée, infligeant des dégâts magiques à toutes les cibles touchées.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "80/90/100/110/120",
+      "range": "750",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "XerathArcaneBarrage2",
+      "name": "Œil de la destruction",
+      "description": "Fait tomber un barrage d'énergie arcanique, infligeant des dégâts magiques et ralentissant tous les ennemis dans la zone. Les cibles au centre de la zone d'effet subissent des dégâts supplémentaires et sont ralenties davantage.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "80/90/100/110/120",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "XerathMageSpear",
+      "name": "Orbe d'électrocution",
+      "description": "Étourdit un ennemi et lui inflige des dégâts magiques.",
+      "cooldown": "13/12.5/12/11.5/11",
+      "cost": "60/65/70/75/80",
+      "range": "1050",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "XerathLocusOfPower2",
+      "name": "Rite arcanique",
+      "description": "Xerath s'immobilise et obtient plusieurs tirs de barrage à longue portée.",
+      "cooldown": "130/115/100",
+      "cost": "100",
+      "range": "5000",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Braum",
+  "name": "Braum",
+  "title": "Cœur de Freljord",
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Coups étourdissants",
+    "description": "Les attaques de base de Braum appliquent Coups étourdissants. Une fois le premier effet appliqué, les attaques de base des alliés appliquent aussi l'effet Coups étourdissants. À 4 effets cumulés, la cible est étourdie et elle subit des dégâts magiques. Pendant quelques secondes, la cible ne peut plus recevoir cet effet mais les attaques de Braum lui infligent des dégâts magiques supplémentaires."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "BraumQ",
+      "name": "Morsure de l'hiver",
+      "description": "Braum projette des éclats de glace depuis son bouclier, ralentissant l'ennemi touché et lui infligeant des dégâts magiques. Applique un effet Coups étourdissants.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "45/50/55/60/65",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "BraumW",
+      "name": "Bouclier humain",
+      "description": "Braum bondit vers le champion ou le sbire allié ciblé. À l'arrivée, Braum et l'allié gagnent de l'armure et de la résistance magique pendant quelques secondes.",
+      "cooldown": "12/11/10/9/8",
+      "cost": "40",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "BraumE",
+      "name": "Incassable",
+      "description": "Braum lève son bouclier dans une direction pendant plusieurs secondes, interceptant tous les projectiles et les détruisant quand ils le touchent. Il bloque complètement les dégâts de la première attaque et réduit les dégâts de toutes les attaques suivantes provenant de cette direction.",
+      "cooldown": "16/14/12/10/8",
+      "cost": "30/35/40/45/50",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "BraumRWrapper",
+      "name": "Fissure glaciale",
+      "description": "Braum frappe le sol, projetant en l'air les ennemis proches et ceux sur une ligne devant lui. Une fissure se crée sur cette ligne et ralentit les ennemis.",
+      "cooldown": "130/115/100",
+      "cost": "100",
+      "range": "1250",
+      "maxRank": 3
+    }
+  ]
+}

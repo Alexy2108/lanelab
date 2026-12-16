@@ -1,0 +1,57 @@
+{
+  "id": "Viktor",
+  "name": "Viktor",
+  "title": "Héraut de l'arcane",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Glorieuse évolution",
+    "description": "Viktor gagne des fragments Hextech chaque fois qu'il tue un ennemi. Tous les 100 fragments Hextech, Viktor améliore définitivement une de ses compétences actives. Après avoir amélioré toutes ses compétences de base, il peut récupérer 100 fragments Hextech pour améliorer sa compétence ultime."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ViktorQ",
+      "name": "Siphonnage",
+      "description": "Viktor inflige des dégâts magiques à une unité ennemie, obtient un bouclier et renforce sa prochaine attaque de base. Amélioration : le bouclier de Siphonnage est augmenté de 60% et Viktor gagne de la vitesse de déplacement bonus après le lancement.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "45/50/55/60/65",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "ViktorW",
+      "name": "Champ gravitationnel",
+      "description": "Viktor crée un champ gravitationnel qui ralentit les ennemis dans son rayon d'action. Les ennemis qui restent trop longtemps dans le champ sont étourdis. Amélioration : les compétences de Viktor ralentissent les ennemis touchés.",
+      "cooldown": "17/16/15/14/13",
+      "cost": "65",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "ViktorE",
+      "name": "Rayon Hextech",
+      "description": "Viktor utilise son bras biomécanique pour tirer un rayon Hextech en ligne droite, infligeant des dégâts à tous les ennemis sur son passage. Amélioration : le rayon Hextech provoque une explosion dans son sillage, infligeant des dégâts magiques.",
+      "cooldown": "12/11/10/9/8",
+      "cost": "60/70/80/90/100",
+      "range": "525",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "ViktorR",
+      "name": "Tempête arcanique",
+      "description": "Viktor crée une tempête arcanique dans une zone, infligeant des dégâts magiques et interrompant les canalisations ennemies. La tempête inflige périodiquement des dégâts magiques à tous les ennemis proches et peut être redirigée par Viktor. Amélioration : la tempête arcanique se déplace 25% plus vite. Quand un champion meurt après qu'elle lui a infligé des dégâts, elle grandit et sa durée est augmentée.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "700",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Diana",
+  "name": "Diana",
+  "title": "Mépris de la lune",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 150,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Lame sélène",
+    "description": "Tous les trois coups, Diana frappe les ennemis proches et leur inflige des dégâts magiques bonus. Après avoir lancé une compétence, Diana augmente sa vitesse d'attaque pendant 5 sec."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "DianaQ",
+      "name": "Croissant lunaire",
+      "description": "Libère une vague incurvée d'énergie lunaire, infligeant des dégâts magiques. Inflige Clair de lune aux ennemis touchés, les révélant pendant 3 sec s'ils ne sont pas furtifs.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "50",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "DianaOrbs",
+      "name": "Corps célestes",
+      "description": "Diana crée trois sphères qui explosent au contact des ennemis et infligent des dégâts dans une zone. Elle obtient aussi un bouclier temporaire qui absorbe les dégâts. Si les trois sphères explosent, le bouclier est renforcé.",
+      "cooldown": "15/13.5/12/10.5/9",
+      "cost": "40/45/50/55/60",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "DianaTeleport",
+      "name": "Rush lunaire",
+      "description": "Devient l'incarnation de la lune vengeresse et se rue sur un ennemi, infligeant des dégâts magiques. Rush lunaire n'a pas de délai de récupération s'il permet de se ruer sur un ennemi affecté par Clair de lune. Tous les autres ennemis perdent l'effet Clair de lune, même s'ils n'ont pas été la cible de Rush lunaire.",
+      "cooldown": "22/20/18/16/14",
+      "cost": "40/45/50/55/60",
+      "range": "825",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "DianaR",
+      "name": "Attraction lunaire",
+      "description": "Diana révèle et attire tous les ennemis proches, puis les ralentit. Si Diana attire au moins un champion ennemi, la lumière de la lune s'abat sur elle après un court délai, infligeant des dégâts magiques dans une zone autour d'elle. Les dégâts sont augmentés à chaque cible secondaire attirée.",
+      "cooldown": "100/90/80",
+      "cost": "100",
+      "range": "475",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Hwei",
+  "name": "Hwei",
+  "title": "Visionnaire",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Signature du Visionnaire",
+    "description": "Hwei prépare les champions ennemis qu'il blesse à l'aide de ses compétences pour sa touche finale : sa signature. Toucher un ennemi avec une deuxième compétence blessante termine sa signature, qui apparaît sous l'ennemi. La signature explose après un court délai, infligeant des dégâts magiques à tous les ennemis à portée."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "HweiQ",
+      "name": "Sujet : Désastres",
+      "description": "Hwei imagine une série de désastres, ce qui lui permet de peindre des coups dévastateurs. Désastres remplace les compétences de Hwei par des compétences blessantes : Feu dévastateur, Éclair enflammé et Champ de lave.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "80/90/100/110/120",
+      "range": "0",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "HweiW",
+      "name": "Sujet : Sérénités",
+      "description": "Hwei imagine une série de sérénités, ce qui lui permet de peindre des paysages revigorants. Sérénités remplace les compétences de Hwei par des compétences utilitaires : Ruisseau, Étang et Nuit étoilée.",
+      "cooldown": "18/17.5/17/16.5/16",
+      "cost": "90/95/100/105/110",
+      "range": "0",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "HweiE",
+      "name": "Sujet : Tourments",
+      "description": "Hwei imagine une série de tourments, ce qui lui permet de peindre des visages manipulateurs. Tourments remplace les compétences de Hwei par des contrôles de foule : Visage effroyable, Œil des abysses et Mâchoires chatoyantes.",
+      "cooldown": "12/11.5/11/10.5/10",
+      "cost": "50/55/60/65/70",
+      "range": "0",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "HweiR",
+      "name": "Vision de désespoir",
+      "description": "Hwei peint une vision de pur désespoir. Le premier champion ennemi touché devient le centre d'une peinture grandissante, qui ralentit et blesse les ennemis proches. Cette vision explose lorsqu'elle atteint sa limite de taille, ou lorsque le champion affecté meurt.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "1300",
+      "maxRank": 3
+    }
+  ]
+}

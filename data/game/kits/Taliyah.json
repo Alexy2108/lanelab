@@ -1,0 +1,58 @@
+{
+  "id": "Taliyah",
+  "name": "Taliyah",
+  "title": "Tisseuse de pierres",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Surf tellurique",
+    "description": "Taliyah augmente sa vitesse de déplacement lorsqu'elle est près des murs."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "TaliyahQ",
+      "name": "Rafale filée",
+      "description": "Taliyah lance une rafale de pierres dans une direction ciblée tout en se déplaçant librement. Cela crée un sol ouvragé sous ses pieds. Si Taliyah lance Rafale filée en se trouvant sur un sol ouvragé, elle consomme ce sol et lance un rocher plus puissant qui ralentit les ennemis.",
+      "cooldown": "7/6/5/4/3",
+      "cost": "55/60/65/70/75",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "TaliyahWVC",
+      "name": "Poussée sismique",
+      "description": "Taliyah provoque l'éruption d'une zone du sol, ce qui projette les ennemis dans la direction de son choix.",
+      "cooldown": "14/12.5/11/9.5/8",
+      "cost": "40/30/20/10/0",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "TaliyahE",
+      "name": "Défilage tellurique",
+      "description": "Taliyah crée un champ de mines ralentissant. Si des ennemis effectuent une ruée ou sont projetés par-dessus, les mines explosent et les étourdissent.",
+      "cooldown": "14",
+      "cost": "90",
+      "range": "950",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "TaliyahR",
+      "name": "Mur de la tisseuse",
+      "description": "Taliyah crée un très long mur et surfe ensuite dessus.",
+      "cooldown": "180/150/120",
+      "cost": "100",
+      "range": "2500/4500/6500",
+      "maxRank": 3
+    }
+  ]
+}

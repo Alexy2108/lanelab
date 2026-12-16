@@ -1,0 +1,58 @@
+{
+  "id": "Nidalee",
+  "name": "Nidalee",
+  "title": "Chasseresse bestiale",
+  "tags": [
+    "Assassin",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Prédateur",
+    "description": "Dans les herbes hautes, la vitesse de déplacement de Nidalee augmente de 10% pendant 2 sec. Le bonus passe à 30% si Nidalee va vers des champions ennemis visibles à moins de 1400 unités de distance. Quand elle touche des champions ou des monstres avec Javelot ou Guérilla, Nidalee se met à les chasser et obtient une vision pure de ces cibles pendant 4 sec. Pendant ce temps, la vitesse de déplacement de Nidalee augmente de 10% (30% vers les cibles chassées) et, contre ces cibles, Mise à terre et Bond sont renforcés."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "JavelinToss",
+      "name": "Javelot / Mise à terre",
+      "description": "Dans sa forme humaine, Nidalee lance un javelot qui inflige de plus en plus de dégâts selon la distance parcourue. Sous la forme d'un Couguar, sa prochaine attaque tente d'égorger sa cible, et plus celle-ci a déjà perdu de PV, plus les dégâts sont importants.",
+      "cooldown": "6",
+      "cost": "50/55/60/65/70",
+      "range": "1500",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "Bushwhack",
+      "name": "Guérilla / Bond",
+      "description": "Dans sa forme humaine, Nidalee place un piège qui blesse et révèle la cible qui le déclenche. Sous la forme d'un Couguar, elle bondit dans une direction et inflige des dégâts de zone en atterrissant.",
+      "cooldown": "13/12/11/10/9",
+      "cost": "30/35/40/45/50",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "PrimalSurge",
+      "name": "Charge primale / Taillade",
+      "description": "Dans sa forme humaine, Nidalee canalise l'esprit du Couguar pour soigner ses alliés et leur conférer temporairement un bonus en vitesse d'attaque. Sous la forme d'un Couguar, elle donne un coup de griffes aux ennemis devant elle.",
+      "cooldown": "12",
+      "cost": "50/55/60/65/70",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "AspectOfTheCougar",
+      "name": "Aspect du Couguar",
+      "description": "Nidalee prend la forme d'un Couguar, ce qui lui confère de nouvelles compétences.",
+      "cooldown": "3",
+      "cost": "0",
+      "range": "20",
+      "maxRank": 4
+    }
+  ]
+}

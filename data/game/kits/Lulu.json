@@ -1,0 +1,58 @@
+{
+  "id": "Lulu",
+  "name": "Lulu",
+  "title": "Sorcière féérique",
+  "tags": [
+    "Support",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Pix, le Compagnon féérique",
+    "description": "Pix tire des projectiles magiques quand le champion qu'il suit attaque une autre unité ennemie. Ces tirs sont guidés, mais ils peuvent être interceptés par d'autres unités."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "LuluQ",
+      "name": "Duo éclatant",
+      "description": "Pix et Lulu tirent chacun un projectile magique qui blesse et ralentit grandement les ennemis touchés.",
+      "cooldown": "7",
+      "cost": "50/55/60/65/70",
+      "range": "925",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "LuluW",
+      "name": "Fantaisie",
+      "description": "Si le sort est lancé sur un allié, il augmente temporairement ses vitesses de déplacement et d'attaque. S'il est lancé sur un ennemi, il le transforme en une petite bête adorable qui ne peut ni attaquer, ni lancer de sorts.",
+      "cooldown": "18",
+      "cost": "65",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "LuluE",
+      "name": "Pix à la rescousse !",
+      "description": "Sort lancé sur un allié : ordonne à Pix de rejoindre un allié et de le protéger, après quoi Pix le suit et l'aide à attaquer. Sort lancé sur un ennemi : ordonne à Pix de foncer sur un ennemi et de le blesser, après quoi Pix le suit et vous confère la vision de cet ennemi.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "60/65/70/75/80",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "LuluR",
+      "name": "Croissance prodigieuse",
+      "description": "Lulu fait grandir un allié, projetant en l'air les ennemis proches et lui conférant de nombreux PV supplémentaires. Pendant les quelques secondes qui suivent, cet allié bénéficie d'un halo qui ralentit les ennemis proches.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "900",
+      "maxRank": 3
+    }
+  ]
+}

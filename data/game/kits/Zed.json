@@ -1,0 +1,57 @@
+{
+  "id": "Zed",
+  "name": "Zed",
+  "title": "Maître des ombres",
+  "tags": [
+    "Assassin"
+  ],
+  "resource": "Énergie",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Mépris des faibles",
+    "description": "Les attaques de base de Zed infligent des dégâts magiques supplémentaires aux cibles dont les PV sont faibles. Cet effet ne peut se déclencher sur un même champion ennemi qu'une fois toutes les quelques secondes."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ZedQ",
+      "name": "Shuriken-rasoir",
+      "description": "Zed et ses ombres lancent leurs shurikens. Chaque shuriken blesse tous les ennemis touchés.",
+      "cooldown": "6",
+      "cost": "75/70/65/60/55",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "ZedW",
+      "name": "Ombre vivante",
+      "description": "Passive : Zed regagne de l'énergie quand ses ombres et lui frappent un ennemi avec la même compétence. L'énergie ne peut être récupérée qu'une fois par utilisation d'une compétence. Active : l'ombre de Zed fonce vers l'avant et reste sur place pendant quelques secondes. Réactiver Ombre vivante permet à Zed de changer de position avec cette ombre.",
+      "cooldown": "20/19/18/17/16",
+      "cost": "40/35/30/25/20",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "ZedE",
+      "name": "Taillade des ombres",
+      "description": "Zed et ses ombres donnent un coup de taille et blessent les ennemis proches. Les ennemis touchés par la taillade d'une ombre sont ralentis.",
+      "cooldown": "5/4.5/4/3.5/3",
+      "cost": "40",
+      "range": "290",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "ZedR",
+      "name": "Marque de la mort",
+      "description": "Zed devient impossible à cibler et fonce sur un champion ennemi pour le marquer. Au bout de 3 sec, la marque explose, infligeant de nouveau un pourcentage de tous les dégâts infligés par Zed pendant la durée de la marque.",
+      "cooldown": "120/110/100",
+      "cost": "0",
+      "range": "625",
+      "maxRank": 3
+    }
+  ]
+}

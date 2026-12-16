@@ -1,0 +1,58 @@
+{
+  "id": "Swain",
+  "name": "Swain",
+  "title": "Grand général noxien",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Nuée de corbeaux",
+    "description": "Les corbeaux de Swain collectent des fragments d'âme qui lui rendent des PV et augmentent définitivement ses PV max."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SwainQ",
+      "name": "Poigne mortifère",
+      "description": "Swain tire plusieurs projectiles surnaturels qui traversent les ennemis. Les dégâts que subissent les ennemis augmentent avec le nombre de projectiles qui les touchent.",
+      "cooldown": "7/6/5/4/3",
+      "cost": "40/45/50/55/60",
+      "range": "750",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SwainW",
+      "name": "Œil de l'empire",
+      "description": "Swain ouvre un œil démoniaque qui blesse et ralentit les ennemis. Les champions touchés sont révélés et octroient un Fragment d'âme à Swain.",
+      "cooldown": "20/19/18/17/16",
+      "cost": "60/65/70/75/80",
+      "range": "5500/6000/6500/7000/7500",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SwainE",
+      "name": "Capture",
+      "description": "Swain tire une vague d'énergie démoniaque. Celle-ci revient ensuite vers lui et immobilise les ennemis touchés. Swain peut ensuite choisir d'attirer vers lui tous les champions immobilisés. Cette compétence a un délai de récupération plus court pendant Incarnation démoniaque.",
+      "cooldown": "12/11.5/11/10.5/10",
+      "cost": "50/55/60/65/70",
+      "range": "850",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SwainR",
+      "name": "Incarnation démoniaque",
+      "description": "Swain se transforme en démon et draine les PV des champions ennemis, sbires ennemis et monstres neutres proches. Swain peut lancer Éruption démoniaque pour provoquer une explosion de feu spirituel qui décime et ralentit les ennemis proches. Cette forme perdure tant que Swain draine les PV de champions ennemis.",
+      "cooldown": "120",
+      "cost": "100",
+      "range": "650",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Amumu",
+  "name": "Amumu",
+  "title": "Momie mélancolique",
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Toucher maudit",
+    "description": "Les attaques de base d'Amumu maudissent ses ennemis, leur faisant subir des dégâts bruts supplémentaires chaque fois qu'ils subissent des dégâts magiques."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "BandageToss",
+      "name": "Jet de bandelette",
+      "description": "Amumu jette une bandelette collante qui étourdit et blesse l'ennemi touché tandis qu'Amumu s'approche de lui.",
+      "cooldown": "3",
+      "cost": "50",
+      "range": "1100",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "AuraofDespair",
+      "name": "Désespoir",
+      "description": "Saisis par l'angoisse, les ennemis proches perdent chaque seconde un pourcentage de leurs PV max et leurs Malédictions sont actualisées.",
+      "cooldown": "1",
+      "cost": "8",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "Tantrum",
+      "name": "Colère",
+      "description": "Les dégâts physiques subis par Amumu sont réduits. Amumu peut libérer sa rage pour infliger des dégâts aux ennemis proches. Chaque fois qu'Amumu est touché, le délai de récupération de Colère est réduit.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "35",
+      "range": "350",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "CurseoftheSadMummy",
+      "name": "Malédiction d'Amumu",
+      "description": "Amumu emmêle les ennemis proches dans des bandelettes, appliquant sa Malédiction, leur infligeant des dégâts et les étourdissant.",
+      "cooldown": "150/125/100",
+      "cost": "100/150/200",
+      "range": "550",
+      "maxRank": 3
+    }
+  ]
+}

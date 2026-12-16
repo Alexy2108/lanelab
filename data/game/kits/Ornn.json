@@ -1,0 +1,57 @@
+{
+  "id": "Ornn",
+  "name": "Ornn",
+  "title": "Dieu de la forge volcanique",
+  "tags": [
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Forgeron ambulant",
+    "description": "Ornn augmente tous ses bonus d'armure et de résistance magique. Ornn peut dépenser des PO pour forger des objets non consommables n'importe où sur la carte. De plus, il peut créer des chefs-d'œuvre pour ses alliés ou lui-même."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "OrnnQ",
+      "name": "Fracture magmatique",
+      "description": "Ornn frappe le sol, créant une fissure qui blesse et ralentit les ennemis touchés. Après un court délai, une colonne de lave se forme au bout de la fissure.",
+      "cooldown": "9/8.5/8/7.5/7",
+      "cost": "45",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "OrnnW",
+      "name": "Fournaise",
+      "description": "Ornn avance en crachant des flammes. Les ennemis touchés par la dernière flamme deviennent fragiles.",
+      "cooldown": "12/11.5/11/10.5/10",
+      "cost": "45/50/55/60/65",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "OrnnE",
+      "name": "Ruée ardente",
+      "description": "Ornn fonce dans une direction en infligeant des dégâts aux ennemis qu'il traverse. Si Ornn percute un terrain pendant la ruée, l'impact crée une onde de choc autour de lui qui blesse et projette en l'air les ennemis.",
+      "cooldown": "14/13.5/13/12.5/12",
+      "cost": "35/40/45/50/55",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "OrnnR",
+      "name": "Appel du dieu de la forge",
+      "description": "Ornn invoque un énorme élémentaire à l'endroit ciblé. Cet élémentaire se déplace ensuite vers Ornn, de plus en plus vite. Les ennemis écrasés par l'élémentaire subissent des dégâts, sont ralentis et deviennent fragiles. Ornn peut relancer cette compétence pour se ruer vers l'élémentaire, le réorientant selon la direction de la collision. L'élémentaire redirigé projette en l'air les ennemis qu'il touche, en infligeant les mêmes dégâts qu'avant et en appliquant de nouveau l'effet Fragilité.",
+      "cooldown": "140/120/100",
+      "cost": "100",
+      "range": "2500",
+      "maxRank": 3
+    }
+  ]
+}

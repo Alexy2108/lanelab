@@ -1,0 +1,58 @@
+{
+  "id": "Udyr",
+  "name": "Udyr",
+  "title": "Gardien des esprits",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 350,
+  "passive": {
+    "name": "Canalisation des esprits",
+    "description": "Udyr possède quatre compétences de base qu'il peut utiliser pour changer de posture. Réactiver une compétence renouvelle ses effets et en ajoute d'autres. De plus, après avoir utilisé une compétence, les deux prochaines attaques d'Udyr gagnent de la vitesse d'attaque."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "UdyrQ",
+      "name": "Griffe sauvage",
+      "description": "Udyr gagne de la vitesse d'attaque et ses deux prochaines attaques infligent des dégâts physiques supplémentaires. Réactivation : Udyr gagne encore plus de vitesse d'attaque et ses deux prochaines attaques font tomber la foudre sur la cible.",
+      "cooldown": "6",
+      "cost": "20",
+      "range": "600",
+      "maxRank": 6
+    },
+    {
+      "key": "W",
+      "id": "UdyrW",
+      "name": "Cape de fer",
+      "description": "Udyr gagne un bouclier et ses deux prochaines attaques lui rendent des PV. Réactivation : Udyr gagne un bouclier encore plus puissant et récupère des PV selon ses PV max en quelques secondes.",
+      "cooldown": "6",
+      "cost": "40",
+      "range": "0",
+      "maxRank": 6
+    },
+    {
+      "key": "E",
+      "id": "UdyrE",
+      "name": "Piétinement flamboyant",
+      "description": "Udyr gagne de la vitesse de déplacement et sa première attaque contre chaque cible étourdit celle-ci. Réactivation : Udyr gagne encore plus de vitesse de déplacement et devient immunisé contre les effets immobilisants pendant quelques secondes.",
+      "cooldown": "6",
+      "cost": "40",
+      "range": "600",
+      "maxRank": 6
+    },
+    {
+      "key": "R",
+      "id": "UdyrR",
+      "name": "Tempête spirituelle",
+      "description": "Udyr s'entoure d'une tempête glaciale, blessant et ralentissant les ennemis proches. Réactivation : Udyr renforce et libère la tempête. Elle suit alors les ennemis et inflige des dégâts supplémentaires.",
+      "cooldown": "6",
+      "cost": "40",
+      "range": "370",
+      "maxRank": 6
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Ahri",
+  "name": "Ahri",
+  "title": "Renarde à neuf queues",
+  "tags": [
+    "Mage",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Vol essentiel",
+    "description": "Après avoir tué 9 sbires ou monstres, Ahri récupère des PV. Après avoir participé à l'élimination d'un champion ennemi, Ahri récupère encore plus de PV."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "AhriQ",
+      "name": "Orbe d'illusion",
+      "description": "Ahri lance son orbe et le ramène vers elle, infligeant des dégâts magiques à l'aller et des dégâts bruts au retour.",
+      "cooldown": "7",
+      "cost": "55/65/75/85/95",
+      "range": "970",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "AhriW",
+      "name": "Lucioles",
+      "description": "Ahri gagne un bref bonus en vitesse de déplacement et libère trois lucioles qui verrouillent et attaquent les ennemis proches.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "30",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "AhriE",
+      "name": "Charme",
+      "description": "Ahri envoie un baiser qui blesse et charme le premier ennemi qu'il touche, interrompant immédiatement ses compétences de déplacement et le faisant marcher docilement vers elle.",
+      "cooldown": "12",
+      "cost": "60",
+      "range": "975",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "AhriR",
+      "name": "Assaut spirituel",
+      "description": "Ahri se rue vers l'avant et tire des traits spirituels, infligeant des dégâts aux ennemis proches. Assaut spirituel peut être lancé jusqu'à 3 fois avant d'entrer en phase de récupération et Ahri gagne des réactivations en participant à l'élimination de champions ennemis.",
+      "cooldown": "140/120/100",
+      "cost": "100",
+      "range": "450",
+      "maxRank": 3
+    }
+  ]
+}

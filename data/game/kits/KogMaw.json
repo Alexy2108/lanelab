@@ -1,0 +1,58 @@
+{
+  "id": "KogMaw",
+  "name": "Kog'Maw",
+  "title": "Gueule des abysses",
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 500,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Surprise d'Icathia",
+    "description": "4 sec après sa mort, Kog'Maw explose, infligeant des dégâts bruts aux ennemis proches."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KogMawQ",
+      "name": "Bave caustique",
+      "description": "Kog'Maw lance un projectile corrosif qui inflige des dégâts magiques et ronge l'armure et la résistance magique de la cible pendant un court instant. Kog'Maw gagne aussi de la vitesse d'attaque.",
+      "cooldown": "7",
+      "cost": "40",
+      "range": "1175",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KogMawBioArcaneBarrage",
+      "name": "Barrage bio-arcanique",
+      "description": "Kog'Maw dispose d'une portée d'attaque augmentée et ses attaques infligent des dégâts magiques %i:OnHit% à l'impact équivalents à un pourcentage des PV max de la cible.",
+      "cooldown": "17",
+      "cost": "40",
+      "range": "530",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KogMawVoidOoze",
+      "name": "Limon du Néant",
+      "description": "Kog'Maw projette un limon particulier qui blesse tous les ennemis touchés. Le limon laisse derrière lui une traînée qui ralentit les ennemis le traversant.",
+      "cooldown": "12",
+      "cost": "40/55/70/85/100",
+      "range": "1200",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KogMawLivingArtillery",
+      "name": "Artillerie vivante",
+      "description": "Kog'Maw tire un projectile d'artillerie à longue portée, infligeant des dégâts magiques (grandement augmentés contre les ennemis à qui il reste peu de PV) et révélant les cibles non-camouflées. Utiliser plusieurs fois Artillerie vivante en peu de temps augmente progressivement le coût en mana des tirs supplémentaires.",
+      "cooldown": "2/1.5/1",
+      "cost": "40",
+      "range": "1300/1550/1800",
+      "maxRank": 3
+    }
+  ]
+}

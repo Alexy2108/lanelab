@@ -1,0 +1,58 @@
+{
+  "id": "Volibear",
+  "name": "Volibear",
+  "title": "Tempête impitoyable",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 150,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Tempête impitoyable",
+    "description": "Les attaques et les compétences de Volibear augmentent sa vitesse d'attaque. Au bout d'un moment, ses attaques infligent des dégâts magiques supplémentaires aux ennemis proches."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "VolibearQ",
+      "name": "Coup fulgurant",
+      "description": "Volibear gagne de la vitesse en direction des ennemis, étourdissant et blessant le premier qu'il attaque.",
+      "cooldown": "12/11.5/11/10.5/10",
+      "cost": "50",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "VolibearW",
+      "name": "Folie mutilatrice",
+      "description": "Volibear blesse grièvement un ennemi, appliquant ses effets à l'impact et le marquant. Relancer cette compétence sur la même cible inflige des dégâts supplémentaires et soigne Volibear.",
+      "cooldown": "5",
+      "cost": "20/25/30/35/40",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "VolibearE",
+      "name": "Foudroiement",
+      "description": "Volibear fait tomber la foudre à l'endroit ciblé, blessant et ralentissant les ennemis tout en obtenant un bouclier s'il est dans le rayon de l'explosion.",
+      "cooldown": "16",
+      "cost": "50",
+      "range": "1200",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "VolibearR",
+      "name": "Tempête incarnée",
+      "description": "Volibear bondit vers l'endroit ciblé, ralentissant et blessant les ennemis sous lui tout en gagnant des PV supplémentaires. Les tourelles ennemies proches de son point d'atterrissage sont temporairement désactivées.",
+      "cooldown": "160/135/110",
+      "cost": "100",
+      "range": "550",
+      "maxRank": 3
+    }
+  ]
+}

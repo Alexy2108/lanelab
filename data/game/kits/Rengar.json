@@ -1,0 +1,58 @@
+{
+  "id": "Rengar",
+  "name": "Rengar",
+  "title": "Fier traqueur",
+  "tags": [
+    "Assassin",
+    "Fighter"
+  ],
+  "resource": "Férocité",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Prédateur invisible",
+    "description": "Quand Rengar est dans les hautes herbes, son attaque de base le fait bondir sur un ennemi. Rengar génère de la Férocité chaque fois qu'il lance une compétence. Au maximum de Férocité, sa prochaine compétence est renforcée. Tuer des champions ennemis ajoute des trophées au Collier de dents de Rengar, ce qui augmente ses dégâts d'attaque."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "RengarQ",
+      "name": "Esprit sauvage",
+      "description": "La prochaine attaque de Rengar poignarde brutalement sa cible pour lui infliger des dégâts bonus. Férocité : inflige encore plus de dégâts et augmente la vitesse d'attaque de Rengar.",
+      "cooldown": "0.25",
+      "cost": "0",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "RengarW",
+      "name": "Rugissement",
+      "description": "Rengar émet un rugissement qui inflige des dégâts aux ennemis et lui permet de récupérer des PV équivalents à une partie des dégâts qu'il a subis récemment. Férocité : brise également les effets de contrôle de foule.",
+      "cooldown": "0.25",
+      "cost": "0",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "RengarE",
+      "name": "Bolas",
+      "description": "Rengar lance des bolas, ralentissant la première cible touchée pendant un court instant. Férocité : immobilise la cible.",
+      "cooldown": "0.25",
+      "cost": "0",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "RengarR",
+      "name": "Chasseur-né",
+      "description": "Rengar fait appel à tous ses sens de prédateur. Il se camoufle et révèle le champion ennemi le plus proche à une très longue distance. Pendant Chasseur-né, Rengar gagne de la vitesse de déplacement, peut bondir sur l'ennemi traqué sans avoir à être dans les hautes herbes et réduit l'armure de sa cible.",
+      "cooldown": "100/90/80",
+      "cost": "0",
+      "range": "2500/3000/3500",
+      "maxRank": 3
+    }
+  ]
+}

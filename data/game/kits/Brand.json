@@ -1,0 +1,58 @@
+{
+  "id": "Brand",
+  "name": "Brand",
+  "title": "Vengeur flamboyant",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Flammes",
+    "description": "Les compétences de Brand enflamment ses cibles, leur infligeant des dégâts en 4 sec (cumulable 3 fois). Si Brand tue un ennemi en flammes, il récupère du mana. Quand Flammes atteint son maximum d'effets cumulés sur un champion ou un grand monstre, Flammes devient instable et explose au bout de 2 sec, infligeant les effets de sort et d'énormes dégâts autour de la victime."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "BrandQ",
+      "name": "Brûlure",
+      "description": "Brand lance une boule de feu devant lui, infligeant des dégâts magiques. Si la cible est en flammes, Brûlure l'étourdit.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "70",
+      "range": "1050",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "BrandW",
+      "name": "Colonne de flammes",
+      "description": "Après un court délai, Brand crée une colonne de flammes dans la zone ciblée, infligeant des dégâts magiques aux unités ennemies qui s'y trouvent. Les unités qui sont en flammes subissent 25% de dégâts supplémentaires.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "60/70/80/90/100",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "BrandE",
+      "name": "Conflagration",
+      "description": "Brand provoque sur sa cible une puissante explosion qui se propage vers les ennemis proches, infligeant des dégâts magiques. Si la cible est en flammes, la portée de la dispersion de Conflagration est doublée.",
+      "cooldown": "13/12/11/10/9",
+      "cost": "90",
+      "range": "625",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "BrandR",
+      "name": "Pyrolyse",
+      "description": "Brand libère un torrent de flammes qui rebondit jusqu'à 5 fois sur lui et les ennemis proches, infligeant des dégâts magiques aux ennemis touchés. Les rebonds visent en priorité les champions affectés par Flammes mais qui n'ont pas atteint le nombre d'effets max. Si une cible est en flammes, Pyrolyse la ralentit brièvement.",
+      "cooldown": "100/90/80",
+      "cost": "100",
+      "range": "750",
+      "maxRank": 3
+    }
+  ]
+}

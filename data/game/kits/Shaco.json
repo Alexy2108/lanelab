@@ -1,0 +1,57 @@
+{
+  "id": "Shaco",
+  "name": "Shaco",
+  "title": "Bouffon des ténèbres",
+  "tags": [
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Traîtrise",
+    "description": "Les attaques de base et la compétence Poison double de Shaco infligent des dégâts supplémentaires lorsqu'elles frappent dans le dos d'un ennemi."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "Deceive",
+      "name": "Tromperie",
+      "description": "Shaco devient invisible et se téléporte vers la position ciblée. Sa première attaque en étant invisible est renforcée : elle inflige des dégâts supplémentaires et, si Shaco frappe dans le dos d'un ennemi, un coup critique.",
+      "cooldown": "13/12.5/12/11.5/11",
+      "cost": "40",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "JackInTheBox",
+      "name": "Boîte surprise",
+      "description": "Shaco pose une boîte cachée. Quand elle est déclenchée, elle effraie puis attaque les ennemis proches.",
+      "cooldown": "15",
+      "cost": "70/65/60/55/50",
+      "range": "500",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "TwoShivPoison",
+      "name": "Poison double",
+      "description": "Passivement, Shaco empoisonne les cibles qu'il touche, réduisant leur vitesse de déplacement. Shaco peut lancer son arme pour infliger des dégâts et empoisonner sa cible. Le poignard lancé inflige des dégâts supplémentaires si la cible a moins de 30% de ses PV.",
+      "cooldown": "8",
+      "cost": "75",
+      "range": "625",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "HallucinateFull",
+      "name": "Hallucination",
+      "description": "Shaco crée un double de lui-même à ses côtés qui peut attaquer les ennemis proches (inflige des dégâts réduits aux tourelles). En mourant, il explose, faisant apparaître trois mini-boîtes surprises et blessant les ennemis à portée.",
+      "cooldown": "100/90/80",
+      "cost": "100",
+      "range": "200",
+      "maxRank": 3
+    }
+  ]
+}

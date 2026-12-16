@@ -1,0 +1,57 @@
+{
+  "id": "Jax",
+  "name": "Jax",
+  "title": "Maître d'armes",
+  "tags": [
+    "Fighter"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 350,
+  "passive": {
+    "name": "Acharnement",
+    "description": "Les attaques de base successives de Jax augmentent continuellement sa vitesse d'attaque."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "JaxQ",
+      "name": "Frappe bondissante",
+      "description": "Jax bondit sur une unité. S'il s'agit d'un ennemi, il le frappe avec son arme.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "50",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "JaxW",
+      "name": "Élargissement",
+      "description": "Jax charge son arme en énergie pour infliger des dégâts supplémentaires avec sa prochaine attaque.",
+      "cooldown": "7/6/5/4/3",
+      "cost": "30",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "JaxE",
+      "name": "Contre-attaque",
+      "description": "Jax est capable d'esquiver toutes les attaques pendant un bref instant puis d'étourdir tous les ennemis proches en contre-attaquant.",
+      "cooldown": "17/15/13/11/9",
+      "cost": "50/60/70/80/90",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "JaxR",
+      "name": "Maître d'armes",
+      "description": "Toutes les trois attaques consécutives, Jax inflige des dégâts magiques supplémentaires. De plus, Jax peut activer cette compétence pour infliger des dégâts autour de lui et renforcer sa détermination, ce qui augmente son armure et sa résistance magique pendant un court instant.",
+      "cooldown": "110/100/90",
+      "cost": "100",
+      "range": "260",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "Malzahar",
+  "name": "Malzahar",
+  "title": "Prophète du Néant",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 500,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Plan du Néant",
+    "description": "Quand il ne subit pas de dégâts ou de contrôle de foule pendant un temps, Malzahar gagne une énorme réduction des dégâts et devient insensible aux contrôles de foule. Cet effet perdure pendant un court instant après avoir subi des dégâts."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "MalzaharQ",
+      "name": "Appel du Néant",
+      "description": "Malzahar ouvre deux portails vers le Néant. Après un court délai, ils tirent des projectiles qui infligent des dégâts magiques et réduisent les champions ennemis au silence.",
+      "cooldown": "6",
+      "cost": "60/65/70/75/80",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "MalzaharW",
+      "name": "Nuée du Néant",
+      "description": "Malzahar invoque des êtres du Néant qui attaquent les ennemis proches.",
+      "cooldown": "8",
+      "cost": "40/45/50/55/60",
+      "range": "150",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "MalzaharE",
+      "name": "Visions maléfiques",
+      "description": "Malzahar tourmente sa cible avec des visions de sa mort, infligeant des dégâts sur la durée. Utiliser les autres sorts de Malzahar sur la cible renouvelle les visions. Si la cible meurt en étant affectée par cet effet, les visions sont transmises à une unité ennemie proche et Malzahar regagne du mana. Les êtres du Néant de Malzahar sont attirés par les cibles ainsi affectées.",
+      "cooldown": "11/10/9/8/7",
+      "cost": "60/70/80/90/100",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "MalzaharR",
+      "name": "Poigne du Néant",
+      "description": "Malzahar canalise l'essence du Néant pour neutraliser un champion ennemi dans une zone d'énergie négative infligeant des dégâts.",
+      "cooldown": "140/110/80",
+      "cost": "100",
+      "range": "700",
+      "maxRank": 3
+    }
+  ]
+}

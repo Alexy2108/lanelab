@@ -1,0 +1,58 @@
+{
+  "id": "Briar",
+  "name": "Briar",
+  "title": "Faim insatiable",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Fureur",
+  "attackRange": 125,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Malédiction écarlate",
+    "description": "Les attaques et compétences de Briar infligent un saignement cumulable qui la soigne d'une partie des dégâts qu'il inflige. Du fait de sa faim permanente, Briar manque de régénération naturelle des PV, mais moins elle a de PV, plus ses soins sont renforcés."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "BriarQ",
+      "name": "À table !",
+      "description": "Briar bondit sur une unité, et frappe les ennemis avec un méchant coup de pied, les étourdissant et brisant leur armure.",
+      "cooldown": "13/12/11/10/9",
+      "cost": "0",
+      "range": "475",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "BriarW",
+      "name": "Folie sanguinaire / Juste un croc",
+      "description": "Briar bondit en avant et fait éclater son pilori. Elle succombe à la Folie sanguinaire et poursuit sans relâche l'ennemi le plus proche (en priorisant les champions). Sous l'effet de la frénésie, ses vitesses de déplacement et d'attaque augmentent et ses attaques infligent des dégâts de zone autour de sa cible. Briar peut réactiver la compétence pour prendre un CROC sur sa cible à sa prochaine attaque, ce qui inflige des dégâts supplémentaires en fonction des PV manquants et soigne Briar proportionnellement aux dégâts qu'elle inflige.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "0",
+      "range": "350",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "BriarE",
+      "name": "Cri sanglant",
+      "description": "Briar récupère ses esprits, se libère de la Folie sanguinaire et canalise son énergie dans un puissant cri qui inflige des dégâts et ralentit les ennemis. Lorsqu'elle charge son cri, les dégâts qu'elle subit sont réduits et elle se soigne d'une partie de ses PV max. Un cri entièrement chargé repousse les ennemis, inflige des dégâts supplémentaires et étourdit ceux qui touchent un mur.",
+      "cooldown": "16",
+      "cost": "0",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "BriarR",
+      "name": "Vol mortel",
+      "description": "Briar lance l'hémolithe de son pilori à travers la carte, marquant le premier champion ennemi touché comme sa proie. Briar vole jusqu'à lui, effrayant les autres ennemis proches à son arrivée, et entre dans un état d'hémomanie complète. Elle pourchasse sa proie jusqu'à la mort. Elle gagne les avantages de Folie sanguinaire ainsi que de l'armure, de la résistance magique, du vol de vie et de la vitesse de déplacement supplémentaires.",
+      "cooldown": "120/100/80",
+      "cost": "0",
+      "range": "12000",
+      "maxRank": 3
+    }
+  ]
+}

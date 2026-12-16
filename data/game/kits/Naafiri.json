@@ -1,0 +1,58 @@
+{
+  "id": "Naafiri",
+  "name": "Naafiri",
+  "title": "la meute de fer",
+  "tags": [
+    "Assassin",
+    "Fighter"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "La meute s'agrandit",
+    "description": "Naafiri fait apparaître des membres de meute qui attaquent les cibles de ses attaques et de ses compétences."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "NaafiriQ",
+      "name": "Dagues des Darkin",
+      "description": "Naafiri lance jusqu'à deux dagues qui appliquent chacune un saignement, ou qui infligent des dégâts supplémentaires si la cible saigne déjà. Les membres de meute bondissent pour attaquer le premier champion ou monstre touché par cette compétence.",
+      "cooldown": "9/8.5/8/7.5/7",
+      "cost": "50/60/70/80/90",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "NaafiriR",
+      "name": "Appel de la meute",
+      "description": "Naafiri devient impossible à cibler et renforce sa meute, invoquant des membres de meute supplémentaires et gagnant de la vitesse de déplacement et des dégâts d'attaque.",
+      "cooldown": "26/24/22/20/18",
+      "cost": "60",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "NaafiriE",
+      "name": "Éviscération",
+      "description": "Naafiri se rue dans une direction et inflige des dégâts aux ennemis dans une zone autour d'elle. Les membres de meute sont rappelés et entièrement soignés.",
+      "cooldown": "11/10/9/8/7",
+      "cost": "40",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "NaafiriW",
+      "name": "Hallali",
+      "description": "Naafiri et ses membres de meute se ruent sur un champion, lui infligeant des dégâts. Naafiri révèle les ennemis proches et peut relancer sa compétence une fois si elle réalise une élimination. La deuxième activation de la compétence n'octroie pas de bouclier.",
+      "cooldown": "110/95/80",
+      "cost": "100",
+      "range": "900",
+      "maxRank": 3
+    }
+  ]
+}

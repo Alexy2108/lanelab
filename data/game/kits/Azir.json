@@ -1,0 +1,58 @@
+{
+  "id": "Azir",
+  "name": "Azir",
+  "title": "Empereur des sables",
+  "tags": [
+    "Mage",
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Héritage de Shurima",
+    "description": "Azir peut invoquer le Disque solaire depuis les ruines des tourelles ennemies ou alliées."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "AzirQWrapper",
+      "name": "Sables conquérants",
+      "description": "Azir envoie tous les soldats de sable vers une zone. Les soldats infligent des dégâts magiques aux ennemis qu'ils traversent et appliquent un ralentissement pendant 1 seconde.",
+      "cooldown": "14/12/10/8/6",
+      "cost": "70/80/90/100/110",
+      "range": "740",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "AzirW",
+      "name": "Dresse-toi !",
+      "description": "Azir invoque un soldat de sable qui attaque les cibles proches à sa place, remplaçant son attaque de base contre les cibles situées à portée du soldat. Les attaques du soldat infligent des dégâts magiques aux ennemis sur une même ligne.",
+      "cooldown": "1.5",
+      "cost": "40/35/30/25/20",
+      "range": "525",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "AzirEWrapper",
+      "name": "Sables mouvants",
+      "description": "Azir s'entoure brièvement d'un bouclier et fonce vers un de ses soldats de sable, blessant les ennemis touchés. S'il touche un champion ennemi, il prépare instantanément un nouveau soldat de sable et la ruée s'arrête.",
+      "cooldown": "22/20.5/19/17.5/16",
+      "cost": "60",
+      "range": "1100",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "AzirR",
+      "name": "Partition impériale",
+      "description": "Azir invoque un mur de soldats qui chargent vers l'avant, repoussant et blessant les ennemis.",
+      "cooldown": "120/105/90",
+      "cost": "100",
+      "range": "250",
+      "maxRank": 3
+    }
+  ]
+}

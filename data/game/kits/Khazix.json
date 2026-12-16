@@ -1,0 +1,57 @@
+{
+  "id": "Khazix",
+  "name": "Kha'Zix",
+  "title": "Faucheur du Néant",
+  "tags": [
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Menace invisible",
+    "description": "Les ennemis proches qui sont isolés sont marqués. Les compétences de Kha'Zix profitent d'interactions avec les cibles isolées. Lorsque Kha'Zix n'est pas visible par l'équipe ennemie, il gagne Menace invisible, qui permet à sa prochaine attaque de base contre un champion ennemi d'infliger des dégâts magiques supplémentaires et de le ralentir pendant quelques secondes."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KhazixQ",
+      "name": "Goût de la peur",
+      "description": "Kha'Zix inflige des dégâts physiques à sa cible. Les dégâts sont augmentés contre les cibles isolées. S'il choisit l'évolution Griffes de faucheur, Goût de la peur a un délai de récupération réduit s'il est utilisé contre une cible isolée. Kha'Zix augmente aussi la portée de ses attaques de base et de Goût de la peur.",
+      "cooldown": "4",
+      "cost": "20",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KhazixW",
+      "name": "Pique du Néant",
+      "description": "Kha'Zix projette des piques qui infligent des dégâts physiques aux ennemis touchés. Kha'Zix est soigné s'il se trouve dans le rayon de l'explosion. S'il choisit l'évolution Batterie de piques, 3 piques sont projetées dans une zone conique, les ennemis touchés sont ralentis et les champions ennemis touchés sont révélés pendant 2 sec. Les cibles isolées sont ralenties davantage.",
+      "cooldown": "9",
+      "cost": "55/60/65/70/75",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KhazixE",
+      "name": "Bond",
+      "description": "Kha'Zix bondit sur une zone, infligeant des dégâts physiques aux ennemis autour de son point de chute. S'il choisit les Ailes évolutives, la portée de Bond augmente et le délai de récupération est annulé quand il tue un champion ou réussit une assistance.",
+      "cooldown": "20/18/16/14/12",
+      "cost": "50",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KhazixR",
+      "name": "Assaut du Néant",
+      "description": "Chaque rang permet à Kha'Zix de faire évoluer l'une de ses compétences, ce qui lui confère un effet supplémentaire unique. Quand Assaut du Néant est activé, Kha'Zix devient invisible, ce qui déclenche Menace invisible et augmente sa vitesse de déplacement. S'il choisit l'évolution Occultation adaptative, Assaut du Néant augmente la durée de son invisibilité et peut être utilisé une fois de plus.",
+      "cooldown": "100/85/70",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Mel",
+  "name": "Mel",
+  "title": "Reflet de l'âme",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Luminescence incandescente",
+    "description": "Chaque fois que Mel utilise une compétence, elle gagne trois projectiles bonus (neuf max) pour sa prochaine attaque. Lorsque Mel inflige des dégâts grâce à une compétence ou une attaque, elle applique Accablement (cumulable à l'infini). S'il y a suffisamment d'effets cumulés sur un ennemi quand Mel le touche, les effets sont consommés pour exécuter la cible."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "MelQ",
+      "name": "Barrage lumineux",
+      "description": "Mel déclenche une salve de projectiles qui infligent des dégâts magiques. Toucher un champion ennemi réduit le délai de récupération de cette compétence.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "60/65/70/75/80",
+      "range": "950",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "MelW",
+      "name": "Réfutation",
+      "description": "Mel déclenche une nova de réfraction qui détruit les projectiles ennemis avec lesquels elle entre en collision, puis riposte avec des projectiles magiques. La nova confère également un bouclier et augmente la vitesse de déplacement de Mel et de ses alliés.",
+      "cooldown": "30/28.5/27/25.5/24",
+      "cost": "100/75/50/25/0",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "MelE",
+      "name": "Piège solaire",
+      "description": "Mel lance un orbe brillant qui immobilise les ennemis touchés par le centre du projectile et qui ralentit ceux qui se trouvent en périphérie tout en leur infligeant des dégâts sur la durée.",
+      "cooldown": "11/10.5/10/9.5/9",
+      "cost": "40/50/60/70/80",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "MelR",
+      "name": "Éclipse dorée",
+      "description": "Mel frappe tous les ennemis marqués par Accablement sans tenir compte de la distance qui les sépare d'elle. Cela leur inflige des dégâts bonus pour chaque effet d'Accablement cumulé. Plus la compétence Éclipse dorée a un niveau élevé, plus les dégâts d'Accablement sont importants.",
+      "cooldown": "120/90/60",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Rell",
+  "name": "Rell",
+  "title": "Cavalière de fer",
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 315,
+  "passive": {
+    "name": "Mise en pièces",
+    "description": "Les attaques et les compétences de Rell infligent des dégâts magiques bonus et volent de l'armure et de la résistance magique à l'impact."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "RellQ",
+      "name": "Frappe dislocatrice",
+      "description": "Rell inflige des dégâts magiques aux unités sur une ligne, brisant leurs boucliers et les étourdissant.",
+      "cooldown": "11/10.5/10/9.5/9",
+      "cost": "50",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "RellW_Dismount",
+      "name": "Ferromancie : Descendre en piqué",
+      "description": "À cheval : Rell descend de cheval et s'abat au sol dans son armure, projetant dans les airs les ennemis et gagnant un solide bouclier. À pied, elle gagne de l'armure, de la résistance magique, de la vitesse d'attaque et de la portée d'attaque, mais elle est ralentie. À pied : Rell recrée son destrier, gagnant un bref bonus de vitesse et projetant dans les airs le prochain ennemi qu'elle attaque.",
+      "cooldown": "10",
+      "cost": "40",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "RellE",
+      "name": "Joute endiablée",
+      "description": "Passive : Rell gagne de la vitesse de déplacement en dehors des combats. Active : Rell et un allié gagnent de la vitesse de déplacement croissante. Ce bonus est doublé en direction des ennemis et quand Rell et son allié se dirigent l'un vers l'autre. La prochaine attaque de Rell provoquera une explosion, infligeant des dégâts magiques.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "40",
+      "range": "1200",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "RellR",
+      "name": "Tempête magnétique",
+      "description": "Rell explose en une fureur magnétique, attirant violemment les ennemis proches. Elle attire ensuite continuellement les ennemis proches pendant un bref instant, leur infligeant des dégâts magiques sur la durée.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "200",
+      "maxRank": 3
+    }
+  ]
+}

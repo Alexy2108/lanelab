@@ -1,0 +1,58 @@
+{
+  "id": "DrMundo",
+  "name": "Dr. Mundo",
+  "title": "Dément de Zaun",
+  "tags": [
+    "Tank",
+    "Fighter"
+  ],
+  "resource": "Aucune",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Il va où il veut",
+    "description": "Dr. Mundo résiste au premier effet immobilisant qui l'affecte. En revanche, il perd des PV et laisse tomber une bonbonne chimique. Dr. Mundo peut la ramasser en marchant dessus, ce qui lui rend des PV et réduit le délai de récupération de cette compétence. Dr. Mundo dispose aussi d'une régénération de PV considérablement accrue."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "DrMundoQ",
+      "name": "Scie souillée",
+      "description": "Dr. Mundo lance une scie à os souillée, ralentissant le premier ennemi touché et lui infligeant des dégâts selon ses PV actuels.",
+      "cooldown": "4",
+      "cost": "0",
+      "range": "975",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "DrMundoW",
+      "name": "Défibrillateur",
+      "description": "Dr. Mundo s'électrocute, infligeant des dégâts continus aux ennemis proches et stockant une partie des dégâts subis. À la fin de la durée ou à la réactivation, Dr. Mundo inflige une vague de dégâts aux ennemis proches. Si la vague touche un ennemi, Dr. Mundo récupère des PV équivalents à un pourcentage des dégâts stockés.",
+      "cooldown": "17/16.5/16/15.5/15",
+      "cost": "0",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "DrMundoE",
+      "name": "Contusion",
+      "description": "Passive - Dr. Mundo gagne des dégâts d'attaque bonus selon ses PV max. Active - Dr. Mundo donne un violent coup avec sa sacoche « médicale », infligeant des dégâts supplémentaires selon ses PV manquants. Si la cible meurt sur le coup, elle est repoussée et elle inflige des dégâts aux ennemis qu'elle traverse.",
+      "cooldown": "9/8.25/7.5/6.75/6",
+      "cost": "0",
+      "range": "0",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "DrMundoR",
+      "name": "Dosage maximal",
+      "description": "Dr. Mundo s'injecte des produits chimiques et récupère instantanément un pourcentage de ses PV manquants. Il gagne ensuite de la vitesse de déplacement et régénère une partie de ses PV max sur une longue durée.",
+      "cooldown": "120",
+      "cost": "0",
+      "range": "20",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Ezreal",
+  "name": "Ezreal",
+  "title": "Explorateur prodigue",
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Force grandissante",
+    "description": "Ezreal augmente sa vitesse d'attaque chaque fois qu'il touche un ennemi avec une compétence (cumulable jusqu'à 5 fois)."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "EzrealQ",
+      "name": "Tir mystique",
+      "description": "Ezreal tire un trait d'énergie blessant qui, s'il touche un ennemi, réduit légèrement tous les délais de récupération d'Ezreal.",
+      "cooldown": "5.5/5.25/5/4.75/4.5",
+      "cost": "28/31/34/37/40",
+      "range": "1150",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "EzrealW",
+      "name": "Flux essentiel",
+      "description": "Ezreal tire un orbe qui se colle au premier champion ou objectif touché. Si Ezreal frappe un ennemi affecté par un orbe, ce dernier explose et inflige des dégâts.",
+      "cooldown": "8",
+      "cost": "50",
+      "range": "1150",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "EzrealE",
+      "name": "Transfert arcanique",
+      "description": "Ezreal se téléporte dans une zone ciblée et tire un projectile autoguidé qui frappe l'ennemi le plus proche. Le tir vise en priorité les ennemis affectés par Flux essentiel.",
+      "cooldown": "26/23/20/17/14",
+      "cost": "70",
+      "range": "475",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "EzrealR",
+      "name": "Arc térébrant",
+      "description": "Ezreal se concentre avant de tirer une puissante vague d'énergie qui inflige d'importants dégâts à chaque unité traversée (les dégâts sont réduits pour les sbires et les monstres non épiques).",
+      "cooldown": "120/105/90",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "XinZhao",
+  "name": "Xin Zhao",
+  "title": "Sénéchal de Demacia",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Détermination",
+    "description": "Toutes les 3 attaques, Xin Zhao inflige des dégâts supplémentaires et récupère des PV."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "XinZhaoQ",
+      "name": "Frappe des trois serres",
+      "description": "Les 3 prochaines attaques de base de Xin Zhao infligeront plus de dégâts et la 3e attaque projettera la cible dans les airs.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": "30",
+      "range": "375",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "XinZhaoW",
+      "name": "Vent et foudre",
+      "description": "Xin Zhao donne un coup de taille devant lui avec sa lance, puis donne un coup d'estoc, ralentissant les ennemis affectés et les marquant comme défiés.",
+      "cooldown": "12/11/10/9/8",
+      "cost": "60",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "XinZhaoE",
+      "name": "Charge audacieuse",
+      "description": "Xin Zhao charge un ennemi, augmentant sa vitesse d'attaque, infligeant des dégâts à tous les ennemis dans la zone et les ralentissant brièvement. La portée de cette compétence est augmentée contre les ennemis défiés.",
+      "cooldown": "11",
+      "cost": "60",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "XinZhaoR",
+      "name": "Garde circulaire",
+      "description": "Xin Zhao défie passivement un ennemi qu'il a récemment blessé. Lorsque la compétence est activée, Xin Zhao inflige des dégâts aux ennemis proches en fonction de leurs PV actuels et repousse les cibles non défiées. Il est ensuite immunisé contre les dégâts infligés par les champions hors du cercle créé.",
+      "cooldown": "120/110/100",
+      "cost": "100",
+      "range": "500",
+      "maxRank": 3
+    }
+  ]
+}

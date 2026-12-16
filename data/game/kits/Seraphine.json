@@ -1,0 +1,58 @@
+{
+  "id": "Seraphine",
+  "name": "Séraphine",
+  "title": "Chanteuse rêveuse",
+  "tags": [
+    "Support",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Présence sur scène",
+    "description": "Toutes les trois compétences de base, Séraphine lance deux fois la compétence de base choisie. De plus, lancer des compétences près d'alliés permet à sa prochaine attaque de base d'avoir une plus grande portée et d'infliger des dégâts magiques supplémentaires."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SeraphineQ",
+      "name": "Note aiguë",
+      "description": "Séraphine inflige des dégâts dans une zone.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "60/70/80/90/100",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SeraphineW",
+      "name": "Son ambiophonique",
+      "description": "Séraphine octroie un effet de hâte et un bouclier aux alliés proches. Si elle dispose déjà d'un bouclier, elle soigne également les alliés proches.",
+      "cooldown": "22",
+      "cost": "70/75/80/85/90",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SeraphineE",
+      "name": "Battement",
+      "description": "Séraphine inflige des dégâts aux ennemis placés sur une ligne et restreint leurs déplacements.",
+      "cooldown": "11",
+      "cost": "60",
+      "range": "1300",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SeraphineR",
+      "name": "Bis",
+      "description": "Séraphine inflige des dégâts et charme les ennemis touchés. La portée est étendue à chaque champion allié ou ennemi touché.",
+      "cooldown": "160/140/120",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

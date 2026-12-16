@@ -1,0 +1,58 @@
+{
+  "id": "MonkeyKing",
+  "name": "Wukong",
+  "title": "Roi des singes",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Peau de pierre",
+    "description": "Wukong augmente son armure et la régénération de ses PV lorsqu'il est en combat avec des champions ou des monstres (effet cumulable)."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "MonkeyKingDoubleAttack",
+      "name": "Écrasement",
+      "description": "La prochaine attaque de Wukong a une plus longue portée, inflige des dégâts supplémentaires et réduit l'armure de la cible pendant quelques secondes.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "20",
+      "range": "250/275/300/325/350",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "MonkeyKingDecoy",
+      "name": "Guerrier espiègle",
+      "description": "Wukong devient invisible et se rue dans une direction, laissant derrière lui un clone qui attaquera les ennemis proches.",
+      "cooldown": "22/21/20/19/18",
+      "cost": "60/55/50/45/40",
+      "range": "275",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "MonkeyKingNimbus",
+      "name": "Nimbus",
+      "description": "Wukong se rue sur l'ennemi ciblé et envoie des images qui attaquent les ennemis proches de sa cible, infligeant des dégâts à chaque ennemi frappé.",
+      "cooldown": "10/9.25/8.5/7.75/7",
+      "cost": "30/35/40/45/50",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "MonkeyKingSpinToWin",
+      "name": "Cyclone",
+      "description": "Wukong agrandit son bâton et le fait tournoyer, ce qui augmente sa vitesse de déplacement. Les ennemis touchés subissent des dégâts et sont projetés en l'air.",
+      "cooldown": "130/120/110",
+      "cost": "100",
+      "range": "315",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Sett",
+  "name": "Sett",
+  "title": "Patron",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Agressivité",
+  "attackRange": 125,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Roi de l'arène",
+    "description": "Lors de ses attaques de base, Sett alterne son direct du gauche et son direct du droit. Le direct du droit est un peu plus puissant et rapide. De plus, Sett déteste perdre, ce qui augmente la régénération de ses PV selon ses PV manquants."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SettQ",
+      "name": "Rogne",
+      "description": "Les deux prochaines attaques de Sett infligent des dégâts supplémentaires en fonction des PV max de la cible. De plus, Sett augmente sa vitesse de déplacement quand il se dirige vers des champions ennemis.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "0",
+      "range": "0",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SettW",
+      "name": "Coup cathartique",
+      "description": "Passivement, Sett stocke une partie des dégâts qu'il subit sous forme d'agressivité. À l'activation, Sett dépense toute l'agressivité stockée pour gagner un bouclier et donner un coup de poing à effet de zone qui inflige des dégâts bruts au centre et des dégâts physiques sur les côtés.",
+      "cooldown": "18/16.5/15/13.5/12",
+      "cost": "0",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SettE",
+      "name": "Casse-tête",
+      "description": "Sett attire les ennemis venant de deux directions opposées pour leur infliger des dégâts et les étourdir. S'il n'y avait des ennemis que dans une direction, ces ennemis sont ralentis au lieu d'être étourdis.",
+      "cooldown": "16/14.5/13/11.5/10",
+      "cost": "0",
+      "range": "490",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SettR",
+      "name": "Le Clou du spectacle",
+      "description": "Sett saisit un champion ennemi et l'emporte dans les airs avant de l'écraser au sol, infligeant des dégâts et ralentissant tous les ennemis près de son point d'atterrissage.",
+      "cooldown": "120/100/80",
+      "cost": "0",
+      "range": "400",
+      "maxRank": 3
+    }
+  ]
+}

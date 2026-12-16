@@ -1,0 +1,58 @@
+{
+  "id": "Zyra",
+  "name": "Zyra",
+  "title": "Dame aux ronces",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 575,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Jardin de ronces",
+    "description": "Des graines apparaissent régulièrement autour de Zyra, de plus en plus souvent au fur et à mesure qu'elle gagne des niveaux. Zyra peut lancer Épines funestes ou Racines fixatrices près des graines pour faire pousser des plantes qui combattront pour elle."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ZyraQ",
+      "name": "Épines funestes",
+      "description": "Des ronces se répandent dans le sol et provoquent une explosion d'épines, infligeant des dégâts magiques aux ennemis dans la zone. Si le sort est lancé près d'une graine, Épines funestes fait pousser une Cracheuse de ronces qui tire sur les ennemis de loin.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": "55",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "ZyraW",
+      "name": "Croissance incontrôlée",
+      "description": "Zyra plante une graine qui dure jusqu'à 60 sec. Lancer Épines funestes ou Racines fixatrices près des graines les change en plantes qui combattront pour Zyra. Zyra peut stocker plusieurs graines. Tuer des ennemis réduit le délai de rechargement de Croissance incontrôlée.",
+      "cooldown": "0",
+      "cost": "0",
+      "range": "850",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "ZyraE",
+      "name": "Racines fixatrices",
+      "description": "Zyra lance des racines à travers le sol pour capturer sa cible, infligeant des dégâts et immobilisant les ennemis qu'elles touchent. Si le sort est lancé près d'une graine, Racines fixatrices fait pousser une Plante flagellante dont les attaques à courte portée réduisent la vitesse de déplacement des ennemis.",
+      "cooldown": "11",
+      "cost": "70/75/80/85/90",
+      "range": "1100",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "ZyraR",
+      "name": "Ronces étrangleuses",
+      "description": "Zyra invoque des ronces malfaisantes dans la zone ciblée, infligeant des dégâts aux ennemis en s'étendant avant de les projeter en l'air. Les plantes dans les ronces deviennent enragées.",
+      "cooldown": "110/100/90",
+      "cost": "100",
+      "range": "700",
+      "maxRank": 3
+    }
+  ]
+}

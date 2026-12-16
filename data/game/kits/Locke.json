@@ -1,0 +1,58 @@
+{
+  "id": "Locke",
+  "name": "Locke",
+  "title": "Exorciste cendré",
+  "tags": [
+    "Assassin",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Pieu argenté",
+    "description": "Les attaques de Locke infligent des dégâts magiques bonus à l'impact, augmentés en fonction des PV manquants de l'ennemi."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "LockeQ",
+      "name": "Clous rituels",
+      "description": "Locke lance des clous spirituels vers l'avant, infligeant des dégâts et marquant les ennemis touchés. Locke peut consommer ces marques pour infliger des dégâts bonus avec ses attaques.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "70",
+      "range": "950",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "LockeW",
+      "name": "Brûlure d'âme",
+      "description": "Locke embrase son âme. Il gagne en vitesse d'attaque et en vitesse de déplacement, mais s'inflige des dégâts. À la fin de la durée, Locke se soigne d'une portion des dégâts subis pendant l'effet.",
+      "cooldown": "18/17/16/15/14",
+      "cost": "60/65/70/75/80",
+      "range": "250",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "LockeE",
+      "name": "Traque cendrée",
+      "description": "Locke se téléporte à un emplacement avant d'effectuer une ruée pour attaquer sa prochaine cible, infligeant des dégâts aux ennemis traversés.",
+      "cooldown": "10",
+      "cost": "30/40/50/60/70",
+      "range": "425",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "LockeR",
+      "name": "Purgatoire",
+      "description": "Locke lance un artefact qui inflige des dégâts et peut exécuter les ennemis touchés. Locke gagne de la puissance supplémentaire en scellant des champions ennemis.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "1000",
+      "maxRank": 3
+    }
+  ]
+}

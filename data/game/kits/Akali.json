@@ -1,0 +1,57 @@
+{
+  "id": "Akali",
+  "name": "Akali",
+  "title": "Assassine rebelle",
+  "tags": [
+    "Assassin"
+  ],
+  "resource": "Énergie",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Marque d'assassin",
+    "description": "Blesser un champion avec une compétence crée un cercle d'énergie autour de lui. Quitter ce cercle renforce la prochaine attaque d'Akali en augmentant sa portée et ses dégâts."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "AkaliQ",
+      "name": "Vague de kunais",
+      "description": "Akali lance cinq kunais, infligeant des dégâts selon ses dégâts d'attaque supplémentaires et sa puissance et ralentissant les ennemis.",
+      "cooldown": "1.5",
+      "cost": "110/100/90/80/70",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "AkaliW",
+      "name": "Linceul nébuleux",
+      "description": "Akali crée un nuage de fumée et augmente brièvement sa vitesse de déplacement. Dans ce nuage, Akali est invisible et impossible à cibler. Si elle attaque ou utilise des compétences, elle est temporairement révélée.",
+      "cooldown": "20/19/18/17/16",
+      "cost": "0",
+      "range": "350",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "AkaliE",
+      "name": "Lancer acrobatique",
+      "description": "Fait un salto arrière et lance un shuriken vers l'avant, infligeant des dégâts magiques. Le premier ennemi ou nuage de fumée touché est marqué. Réactivez la compétence pour vous ruer sur la cible marquée et infliger des dégâts supplémentaires.",
+      "cooldown": "16/14.5/13/11.5/10",
+      "cost": "30",
+      "range": "825",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "AkaliR",
+      "name": "Maîtrise absolue",
+      "description": "Akali bondit dans une direction, blessant les ennemis qu'elle frappe. Réactivation : Akali se rue dans une direction, exécutant tous les ennemis qu'elle frappe.",
+      "cooldown": "120/90/60",
+      "cost": "0",
+      "range": "675",
+      "maxRank": 3
+    }
+  ]
+}

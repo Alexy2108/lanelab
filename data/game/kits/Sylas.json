@@ -1,0 +1,58 @@
+{
+  "id": "Sylas",
+  "name": "Sylas",
+  "title": "Révolutionnaire déchaîné",
+  "tags": [
+    "Mage",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Volée de pétricite",
+    "description": "Après avoir lancé une compétence, Sylas stocke une charge de Volée de pétricite. Les attaques de base de Sylas dépensent une charge pour donner un coup de chaînes énergisé autour de lui, infligeant des dégâts magiques supplémentaires aux ennemis touchés. Tant que Sylas possède une charge de Volée de pétricite, sa vitesse d'attaque est augmentée."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SylasQ",
+      "name": "Croix du forçat",
+      "description": "Sylas donne un coup en croisant ses chaînes, infligeant des dégâts magiques à l'endroit ciblé et ralentissant les ennemis. Après un délai, une explosion d'énergie magique se produit à l'intersection des chaînes, infligeant des dégâts.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "55",
+      "range": "775",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SylasW",
+      "name": "Régicide",
+      "description": "Sylas se jette sur un ennemi pour infliger des dégâts et, contre des champions, récupérer des PV.",
+      "cooldown": "12/10.5/9/7.5/6",
+      "cost": "50/60/70/80/90",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SylasE",
+      "name": "Évasion / Enlèvement",
+      "description": "Sylas se rue dans une direction. Sylas peut réactiver cette compétence pour lancer ses chaînes et se rapprocher de l'ennemi touché.",
+      "cooldown": "13/12/11/10/9",
+      "cost": "65",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SylasR",
+      "name": "Détournement",
+      "description": "Sylas vole la compétence ultime de l'ennemi et peut la lancer librement.",
+      "cooldown": "80/55/30",
+      "cost": "75",
+      "range": "950",
+      "maxRank": 3
+    }
+  ]
+}

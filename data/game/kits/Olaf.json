@@ -1,0 +1,58 @@
+{
+  "id": "Olaf",
+  "name": "Olaf",
+  "title": "Berzerker",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 350,
+  "passive": {
+    "name": "Rage du berzerker",
+    "description": "Olaf gagne de la vitesse d'attaque et du vol de vie selon ses PV manquants."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "OlafAxeThrowCast",
+      "name": "Déchireuse",
+      "description": "Olaf lance sa hache à l'endroit ciblé, infligeant des dégâts aux ennemis traversés et réduisant leur armure et leur vitesse de déplacement. Si Olaf ramasse la hache, le délai de récupération de cette compétence est réduit.",
+      "cooldown": "9",
+      "cost": "50/55/60/65/70",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "OlafFrenziedStrikes",
+      "name": "Force décuplée",
+      "description": "Olaf augmente sa vitesse d'attaque et gagne un bouclier.",
+      "cooldown": "16/15/14/13/12",
+      "cost": "50",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "OlafRecklessStrike",
+      "name": "Frappe sauvage",
+      "description": "Olaf attaque avec tant de force qu'il inflige des dégâts physiques bruts non seulement à sa cible, mais aussi à lui-même. Il récupère le coût en PV s'il tue sa cible.",
+      "cooldown": "11/10/9/8/7",
+      "cost": "0",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "OlafRagnarok",
+      "name": "Ragnarok",
+      "description": "Olaf gagne passivement de l'armure et de la résistance magique. Il peut activer cette compétence pour devenir immunisé contre les entraves aussi longtemps qu'il attaque.",
+      "cooldown": "100/90/80",
+      "cost": "100",
+      "range": "400",
+      "maxRank": 3
+    }
+  ]
+}

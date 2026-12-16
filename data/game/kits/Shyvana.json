@@ -1,0 +1,58 @@
+{
+  "id": "Shyvana",
+  "name": "Shyvana",
+  "title": "Demi-dragon",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Fureur",
+  "attackRange": 150,
+  "moveSpeed": 350,
+  "passive": {
+    "name": "Armure d'écailles",
+    "description": "Les éliminations de champions ennemis, de grands sbires et de grands monstres confèrent à Shyvana des effets Armure d'écailles, améliorant ses résistances."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "ShyvanaQ",
+      "name": "Frappe enflammée",
+      "description": "La prochaine attaque de Shyvana frappe à la fois la cible et la zone environnante. Cette compétence peut être réactivée. Lorsque Shyvana est en forme de dragon, la compétence bénéficie d'une réactivation supplémentaire, infligeant d'énormes dégâts à une cible unique.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "0",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "ShyvanaW",
+      "name": "Égide de feu",
+      "description": "Shyvana gagne un bouclier, de la vitesse de déplacement et, après un court délai, la zone autour d'elle explose. Lorsqu'elle est en forme de dragon, l'explosion lui octroie des soins si elle touche un champion ennemi.",
+      "cooldown": "13/12.25/11.5/10.75/10",
+      "cost": "0",
+      "range": "350",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "ShyvanaE",
+      "name": "Éruption",
+      "description": "Shyvana lance une boule de feu qui explose en touchant un grand ennemi et le ralentit. En forme de dragon, la boule de feu traverse et explose au contact des grands ennemis, laissant derrière elle une traînée de feu.",
+      "cooldown": "12/11/10/9/8",
+      "cost": "0",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "ShyvanaR",
+      "name": "Vol du dragon",
+      "description": "Shyvana se transforme en dragon et bondit en avant, faisant fuir les ennemis sur son passage. Sous forme de dragon, elle devient plus grande et ses compétences de base sont renforcées.",
+      "cooldown": "0",
+      "cost": "0",
+      "range": "1050",
+      "maxRank": 3
+    }
+  ]
+}

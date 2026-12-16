@@ -1,0 +1,58 @@
+{
+  "id": "Darius",
+  "name": "Darius",
+  "title": "Main de Noxus",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Plaie béante",
+    "description": "Les attaques de Darius et ses compétences infligeant des dégâts font saigner les ennemis, ce qui leur inflige des dégâts physiques en 5 sec (cumulable 5 fois). Darius enrage et gagne un énorme bonus en dégâts d'attaque quand sa cible atteint le nombre max d'effets cumulés."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "DariusCleave",
+      "name": "Décimation",
+      "description": "Darius tend tous ses muscles et donne un coup circulaire avec sa hache. Les ennemis touchés par la lame subissent plus de dégâts que ceux touchés par la hampe. Darius récupère des PV en fonction du nombre de champions ennemis et de grands monstres touchés par la lame.",
+      "cooldown": "9/7.75/6.5/5.25/4",
+      "cost": "25/30/35/40/45",
+      "range": "1",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "DariusNoxianTacticsONH",
+      "name": "Estropiaison",
+      "description": "La prochaine attaque de Darius tranche une artère vitale de l'ennemi. Le saignement réduit la vitesse de déplacement de la cible.",
+      "cooldown": "5",
+      "cost": "40",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "DariusAxeGrabCone",
+      "name": "Crampon",
+      "description": "Darius aiguise sa hache, ce qui permet à ses dégâts physiques d'ignorer passivement un pourcentage de l'armure de la cible. À l'activation, Darius attire ses ennemis avec sa hache.",
+      "cooldown": "26/23.5/21/18.5/16",
+      "cost": "70/60/50/40/30",
+      "range": "535",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "DariusExecute",
+      "name": "Guillotine noxienne",
+      "description": "Darius saute sur un champion ennemi et donne un coup fatal, infligeant des dégâts bruts. Plus vous cumulez de Plaies béantes sur la cible, plus les dégâts augmentent. Si Guillotine noxienne tue la cible, son délai de récupération est annulé pendant un court moment.",
+      "cooldown": "120/100/80",
+      "cost": "100/100/0",
+      "range": "460",
+      "maxRank": 3
+    }
+  ]
+}

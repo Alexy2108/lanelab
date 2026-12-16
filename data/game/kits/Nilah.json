@@ -1,0 +1,58 @@
+{
+  "id": "Nilah",
+  "name": "Nilah",
+  "title": "Joie incarnée",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 225,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Joie éternelle",
+    "description": "Nilah gagne plus d'expérience quand elle tue des sbires. De plus, elle renforce et partage les soins et boucliers des alliés proches."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "NilahQ",
+      "name": "Lame fluide",
+      "description": "Nilah donne un coup de lame-fouet dans la direction choisie, infligeant des dégâts aux ennemis sur une ligne droite. Cela augmente sa portée d'attaque pendant un court instant.",
+      "cooldown": "4",
+      "cost": "30",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "NilahW",
+      "name": "Voile de liesse",
+      "description": "Nilah s'enveloppe de brume, ce qui augmente sa vitesse de déplacement et lui permet d'esquiver avec grâce toutes les attaques. Tout allié qu'elle touche pendant la durée de la brume gagne aussi cet effet.",
+      "cooldown": "26/25/24/23/22",
+      "cost": "60/45/30/15/0",
+      "range": "150",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "NilahE",
+      "name": "Torrent",
+      "description": "Nilah se rue avec enthousiasme vers sa cible, infligeant des dégâts aux ennemis sur son chemin.",
+      "cooldown": "0.5",
+      "cost": "40",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "NilahR",
+      "name": "Apothéose",
+      "description": "Faisant gaiement tournoyer sa lame-fouet, Nilah inflige des dégâts aux ennemis qui l'entourent avant de les attirer vers elle.",
+      "cooldown": "110/95/80",
+      "cost": "100",
+      "range": "400",
+      "maxRank": 3
+    }
+  ]
+}

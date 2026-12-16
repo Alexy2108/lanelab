@@ -1,0 +1,58 @@
+{
+  "id": "Nautilus",
+  "name": "Nautilus",
+  "title": "Titan des profondeurs",
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Coup écrasant",
+    "description": "La première attaque de Nautilus contre une cible inflige des dégâts physiques supplémentaires et l'immobilise brièvement."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "NautilusAnchorDrag",
+      "name": "Abordage",
+      "description": "Nautilus lance son ancre devant lui. S'il touche un ennemi, Nautilus et la cible sont tirés l'un vers l'autre et Nautilus lui inflige des dégâts magiques. S'il touche un élément de terrain, Nautilus est tiré vers lui.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "60",
+      "range": "1150",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "NautilusPiercingGaze",
+      "name": "Colère du titan",
+      "description": "Nautilus profite d'un bouclier temporaire. Tant que le bouclier persiste, les attaques de Nautilus infligent des dégâts sur la durée à ses cibles et aux ennemis proches.",
+      "cooldown": "12",
+      "cost": "60",
+      "range": "350",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "NautilusSplashZone",
+      "name": "Répliques",
+      "description": "Nautilus crée trois vagues explosives autour de lui. Chaque explosion blesse et ralentit les ennemis.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": "50/60/70/80/90",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "NautilusGrandLine",
+      "name": "Grenade ASM",
+      "description": "Nautilus lance une onde de choc qui poursuit un ennemi. L'onde de choc transperce le sol et projette les ennemis en l'air. Quand elle atteint l'ennemi, l'onde de choc éclate, projetant la cible en l'air en l'étourdissant.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "825",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Renata",
+  "name": "Renata Glasc",
+  "title": "Baronne de la chimie",
+  "tags": [
+    "Support",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Pression",
+    "description": "Les attaques de Renata infligent des dégâts supplémentaires et marquent les ennemis. Les alliés de Renata peuvent infliger des dégâts supplémentaires aux ennemis marqués."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "RenataQ",
+      "name": "Poignée de main",
+      "description": "Renata tire un projectile qui immobilise le premier ennemi touché. Elle peut réactiver cette compétence pour lancer cet ennemi dans une direction.",
+      "cooldown": "16",
+      "cost": "80",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "RenataW",
+      "name": "Patronage",
+      "description": "Renata renforce un champion allié ; elle retarde sa mort et lui permet même de survivre s'il participe à l'élimination d'un champion.",
+      "cooldown": "28/27/26/25/24",
+      "cost": "80",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "RenataE",
+      "name": "Programme de fidélité",
+      "description": "Renata tire deux projectiles techno-chimiques, octroyant un bouclier à ses alliés et infligeant des dégâts ainsi qu'un ralentissement aux ennemis touchés.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "70/80/90/100/110",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "RenataR",
+      "name": "Prise de contrôle hostile",
+      "description": "Renata envoie un nuage de produits chimiques, rendant fous furieux tous les ennemis touchés.",
+      "cooldown": "150/130/110",
+      "cost": "100",
+      "range": "2000",
+      "maxRank": 3
+    }
+  ]
+}

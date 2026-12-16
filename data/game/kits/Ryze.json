@@ -1,0 +1,57 @@
+{
+  "id": "Ryze",
+  "name": "Ryze",
+  "title": "Mage runique",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Maîtrise des arcanes",
+    "description": "Les compétences de Ryze infligent des dégâts supplémentaires en fonction de son mana supplémentaire, et son mana max est augmenté d'un pourcentage en fonction de sa puissance."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "RyzeQWrapper",
+      "name": "Court-circuit",
+      "description": "Passivement, les autres compétences de base de Ryze réinitialisent le délai de récupération de Court-circuit et chargent une rune. Lorsque Ryze lance Court-circuit avec deux runes chargées, il gagne un bref bonus en vitesse de déplacement. À l'activation, Ryze tire une décharge de pure énergie en ligne droite, infligeant des dégâts au premier ennemi touché. Si la cible est marquée par Flux, Court-circuit inflige des dégâts supplémentaires et rebondit vers les ennemis proches marqués par Flux.",
+      "cooldown": "5",
+      "cost": "40/38/36/34/32",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "RyzeW",
+      "name": "Prison runique",
+      "description": "Ryze piège une cible dans une prison de runes, lui infligeant des dégâts et ralentissant ses déplacements. Si la cible est marquée par Flux, elle est immobilisée au lieu d'être ralentie.",
+      "cooldown": "11/10.5/10/9.5/9",
+      "cost": "50/60/70/80/90",
+      "range": "615",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "RyzeE",
+      "name": "Flux envoûtant",
+      "description": "Ryze projette un orbe de pure énergie magique qui blesse une cible et marque les ennemis proches de sa cible. Les compétences de Ryze ont des effets supplémentaires sur les ennemis marqués.",
+      "cooldown": "3.5/3.25/3/2.75/2.5",
+      "cost": "40/50/60/70/80",
+      "range": "615",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "RyzeR",
+      "name": "Portail transdimensionnel",
+      "description": "Passivement, Court-circuit inflige des dégâts supplémentaires aux cibles marquées par Flux. À l'incantation, Ryze ouvre un portail menant à un endroit proche. Quelques secondes plus tard, tous les alliés près du portail sont transportés à l'endroit ciblé.",
+      "cooldown": "180/160/140",
+      "cost": "100",
+      "range": "3000",
+      "maxRank": 3
+    }
+  ]
+}

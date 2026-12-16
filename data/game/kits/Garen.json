@@ -1,0 +1,58 @@
+{
+  "id": "Garen",
+  "name": "Garen",
+  "title": "Force de Demacia",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Aucune",
+  "attackRange": 175,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Persévérance",
+    "description": "Si Garen n'a pas subi de dégâts ou de compétences ennemies récemment, il régénère un pourcentage de ses PV totaux chaque seconde."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "GarenQ",
+      "name": "Coup décisif",
+      "description": "Garen reçoit un bonus en vitesse de déplacement et purge tous les ralentissements qui l'affectent. Sa prochaine attaque frappe un point vital de son adversaire, infligeant des dégâts supplémentaires et le réduisant au silence.",
+      "cooldown": "8",
+      "cost": "0",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "GarenW",
+      "name": "Courage",
+      "description": "Garen augmente passivement son armure et sa résistance magique quand il tue des ennemis. Il peut également activer cette compétence pour recevoir un bouclier et augmenter grandement sa Ténacité pendant un bref instant, avant de profiter d'un montant moindre de réduction des dégâts pendant une durée plus longue.",
+      "cooldown": "22/19.5/17/14.5/12",
+      "cost": "0",
+      "range": "0",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "GarenE",
+      "name": "Jugement",
+      "description": "Garen donne des coups d'épée tourbillonnants, infligeant des dégâts physiques aux ennemis proches.",
+      "cooldown": "9/8.25/7.5/6.75/6",
+      "cost": "0",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "GarenR",
+      "name": "Justice de Demacia",
+      "description": "Garen en appelle à la puissance de Demacia pour tenter d'exécuter un champion ennemi.",
+      "cooldown": "120/100/80",
+      "cost": "0",
+      "range": "400",
+      "maxRank": 3
+    }
+  ]
+}

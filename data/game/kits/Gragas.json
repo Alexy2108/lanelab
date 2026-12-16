@@ -1,0 +1,58 @@
+{
+  "id": "Gragas",
+  "name": "Gragas",
+  "title": "Agitateur",
+  "tags": [
+    "Fighter",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Tournée",
+    "description": "Gragas récupère des PV quand il utilise une compétence."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "GragasQ",
+      "name": "Fût roulant",
+      "description": "Gragas fait rouler son fût vers une zone ciblée ; le fût explose automatiquement au bout de 4 sec (vous pouvez activer l'explosion manuellement). La puissance de l'explosion augmente sur la durée. La vitesse de déplacement des ennemis touchés est réduite.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "80",
+      "range": "850",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "GragasW",
+      "name": "Rage d'ivrogne",
+      "description": "Gragas boit pendant 1 sec. Il devient alors turbulent et querelleur, ce qui lui permet d'infliger des dégâts magiques à tous les ennemis proches avec sa prochaine attaque de base et de subir moins de dégâts.",
+      "cooldown": "5",
+      "cost": "30",
+      "range": "20",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "GragasE",
+      "name": "Coup de bidon",
+      "description": "Gragas charge vers une zone ciblée et percute le premier ennemi rencontré, infligeant des dégâts à tous les ennemis proches et les étourdissant.",
+      "cooldown": "14/13.5/13/12.5/12",
+      "cost": "50",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "GragasR",
+      "name": "Fût explosif",
+      "description": "Gragas lance son fût, infligeant des dégâts et repoussant les ennemis touchés par l'explosion.",
+      "cooldown": "100/85/70",
+      "cost": "100",
+      "range": "1000",
+      "maxRank": 3
+    }
+  ]
+}

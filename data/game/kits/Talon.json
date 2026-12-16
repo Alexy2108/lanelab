@@ -1,0 +1,57 @@
+{
+  "id": "Talon",
+  "name": "Talon",
+  "title": "Lame des ténèbres",
+  "tags": [
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Saignée fatale",
+    "description": "Les compétences de Talon blessent les champions et les grands monstres (cumulable 3 fois). Quand Talon lance une attaque de base sur un champion portant 3 effets Blessure, ce champion se met à saigner et subit d'importants dégâts sur la durée."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "TalonQ",
+      "name": "Diplomatie noxienne",
+      "description": "Talon poignarde l'unité ciblée. S'il est en mêlée, cette attaque inflige des dégâts critiques. S'il est à distance, Talon saute sur la cible avant de la poignarder. Talon regagne des PV et le délai de récupération est réduit si la compétence tue la cible.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "40",
+      "range": "575",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "TalonW",
+      "name": "Ratissage",
+      "description": "Talon projette une volée de lames qui reviennent ensuite vers lui, infligeant des dégâts physiques à chaque fois qu'elles transpercent un ennemi. En revenant, les lames infligent des dégâts supplémentaires et ralentissent les unités touchées.",
+      "cooldown": "9/8.5/8/7.5/7",
+      "cost": "50/55/60/65/70",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "TalonE",
+      "name": "Voie de l'assassin",
+      "description": "Talon saute par-dessus n'importe quel terrain ou bâtiment, jusqu'à une distance maximale. Cette compétence a un court délai de récupération, mais le terrain franchi a un long délai de récupération.",
+      "cooldown": "0",
+      "cost": "0",
+      "range": "725",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "TalonR",
+      "name": "Assaut ténébreux",
+      "description": "Talon projette des lames autour de lui et devient invisible, augmentant sa vitesse de déplacement. Quand Talon redevient visible, les lames reviennent vers lui. Chaque fois que les lames se déplacent, Assaut ténébreux inflige des dégâts physiques aux ennemis touchés par au moins une lame.",
+      "cooldown": "100/80/60",
+      "cost": "100",
+      "range": "550",
+      "maxRank": 3
+    }
+  ]
+}

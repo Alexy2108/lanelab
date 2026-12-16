@@ -1,0 +1,57 @@
+{
+  "id": "Qiyana",
+  "name": "Qiyana",
+  "title": "Impératrice des éléments",
+  "tags": [
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 150,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Privilège royal",
+    "description": "La première compétence ou attaque de base de Qiyana contre un ennemi inflige des dégâts supplémentaires."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "QiyanaQ",
+      "name": "Courroux élémentaire/Lame d'Ixtal",
+      "description": "Qiyana frappe avec son arme, infligeant des dégâts et un effet supplémentaire selon son élément.",
+      "cooldown": "7",
+      "cost": "35",
+      "range": "525",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "QiyanaW",
+      "name": "Terraforce",
+      "description": "Qiyana se rue vers la zone ciblée et enchante son arme avec un élément. Ses attaques et ses compétences infligent des dégâts supplémentaires quand son arme est enchantée.",
+      "cooldown": "7",
+      "cost": "25/30/35/40/45",
+      "range": "1100",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "QiyanaE",
+      "name": "Audace",
+      "description": "Qiyana se rue sur un ennemi et lui inflige des dégâts.",
+      "cooldown": "11/10/9/8/7",
+      "cost": "40/45/50/55/60",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "QiyanaR",
+      "name": "Tour de force suprême",
+      "description": "Qiyana envoie une onde de choc qui provoque une explosion en touchant un élément, ce qui étourdit et blesse les ennemis proches.",
+      "cooldown": "120",
+      "cost": "100",
+      "range": "950",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Camille",
+  "name": "Camille",
+  "title": "Ombre d'acier",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Protection modulable",
+    "description": "Les attaques de base contre les champions octroient à Camille un bouclier équivalent à un pourcentage de ses PV max contre le type de dégâts de l'ennemi (physique ou magique) pendant un court moment."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "CamilleQ",
+      "name": "Protocole de précision",
+      "description": "La prochaine attaque de Camille infligera des dégâts supplémentaires et lui octroiera un bonus en vitesse de déplacement. Cette compétence peut être relancée pendant un court instant, et Camille inflige des dégâts beaucoup plus importants si elle attend entre les deux attaques.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "25",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "CamilleW",
+      "name": "Balayage tactique",
+      "description": "Après un délai, Camille frappe dans une zone conique, infligeant des dégâts. Les ennemis pris dans la moitié extérieure du cône sont ralentis, subissent des dégâts supplémentaires et rendent des PV à Camille.",
+      "cooldown": "12/11.5/11/10.5/10",
+      "cost": "50/55/60/65/70",
+      "range": "610",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "CamilleE",
+      "name": "Grappin",
+      "description": "Camille se propulse vers un mur et bondit, projetant en l'air tous les champions ennemis à l'atterrissage.",
+      "cooldown": "16/15/14/13/12",
+      "cost": "70",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "CamilleR",
+      "name": "Ultimatum Hextech",
+      "description": "Camille fonce vers le champion ciblé et l'emprisonne dans une zone. Ses attaques de base infligent aussi des dégâts magiques supplémentaires à la cible.",
+      "cooldown": "140/115/90",
+      "cost": "100",
+      "range": "475",
+      "maxRank": 3
+    }
+  ]
+}

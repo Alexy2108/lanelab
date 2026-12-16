@@ -1,0 +1,58 @@
+{
+  "id": "Singed",
+  "name": "Singed",
+  "title": "Chimiste fou",
+  "tags": [
+    "Tank",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Sillage toxique",
+    "description": "Singed bénéficie de l'aspiration des champions proches, gagnant un bref bonus en vitesse de déplacement quand il les dépasse."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "PoisonTrail",
+      "name": "Piste empoisonnée",
+      "description": "Singed laisse une piste empoisonnée derrière lui, infligeant des dégâts aux ennemis sur la route.",
+      "cooldown": "0",
+      "cost": "13",
+      "range": "20",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "MegaAdhesive",
+      "name": "Attrape-mouche",
+      "description": "Lance au sol une fiole contenant un puissant adhésif qui ralentit et rend inertes tous les ennemis passant dans la zone d'effet.",
+      "cooldown": "17/16/15/14/13",
+      "cost": "60/70/80/90/100",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "Fling",
+      "name": "Projection",
+      "description": "Blesse l'ennemi et le projette derrière Singed. Si la cible projetée par Singed atterrit dans Attrape-mouche, elle est aussi immobilisée.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "60/70/80/90/100",
+      "range": "125",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "InsanityPotion",
+      "name": "Potion de démence",
+      "description": "Singed voit plusieurs de ses statistiques largement améliorées grâce à des produits chimiques, et Piste empoisonnée se met à appliquer un effet Hémorragie.",
+      "cooldown": "100",
+      "cost": "100",
+      "range": "20",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "Kennen",
+  "name": "Kennen",
+  "title": "Cœur de la tempête",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Énergie",
+  "attackRange": 550,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Marque de tempête",
+    "description": "Kennen étourdit les ennemis qu'il touche 3 fois avec ses compétences."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KennenShurikenHurlMissile1",
+      "name": "Shuriken foudroyant",
+      "description": "Kennen lance un shuriken rapide dans une direction, infligeant des dégâts et ajoutant une Marque de tempête à tout adversaire touché.",
+      "cooldown": "7/6.25/5.5/4.75/4",
+      "cost": "60/55/50/45/40",
+      "range": "950",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KennenBringTheLight",
+      "name": "Surtension",
+      "description": "Kennen inflige, de façon passive, des dégâts supplémentaires et ajoute une Marque de tempête à sa cible toutes les quelques attaques. Il peut activer cette compétence pour infliger des dégâts et ajouter une autre Marque de tempête aux cibles déjà marquées.",
+      "cooldown": "13/11.25/9.5/7.75/6",
+      "cost": "40",
+      "range": "725",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KennenLightningRush",
+      "name": "Rush foudroyant",
+      "description": "Kennen se transforme en boule d'électricité et peut traverser les unités et leur appliquer une Marque de tempête. En prenant cette forme, Kennen augmente sa vitesse de déplacement. En quittant cette forme, il augmente sa vitesse d'attaque.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "80",
+      "range": "170",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KennenShurikenStorm",
+      "name": "Maelström",
+      "description": "Kennen invoque une tempête qui frappe les champions ennemis proches et leur inflige des dégâts magiques.",
+      "cooldown": "120",
+      "cost": "0",
+      "range": "550",
+      "maxRank": 3
+    }
+  ]
+}

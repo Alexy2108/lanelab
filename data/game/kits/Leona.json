@@ -1,0 +1,58 @@
+{
+  "id": "Leona",
+  "name": "Leona",
+  "title": "Aube radieuse",
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Rayon de soleil",
+    "description": "Les sorts marquent les ennemis d'un Rayon de soleil pendant 1.5 sec. Si des champions alliés blessent ces ennemis, ils dissipent Rayon de soleil et infligent des dégâts magiques supplémentaires."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "LeonaShieldOfDaybreak",
+      "name": "Bouclier de l'aube",
+      "description": "Leona utilise son bouclier pour sa prochaine attaque de base, infligeant des dégâts magiques supplémentaires et étourdissant la cible.",
+      "cooldown": "5",
+      "cost": "30/35/40/45/50",
+      "range": "100",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "LeonaSolarBarrier",
+      "name": "Éclipse",
+      "description": "Leona lève son bouclier et profite d'une amélioration de son armure et de sa résistance magique ainsi que d'une réduction des dégâts. Lorsque l'effet prend fin pour la première fois, s'il y a des ennemis proches, elle leur inflige des dégâts magiques et l'effet de protection est prolongé.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "60",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "LeonaZenithBlade",
+      "name": "Lame du zénith",
+      "description": "Leona projette une image solaire de son épée, infligeant des dégâts magiques à tous les ennemis sur une ligne. Lorsque l'image se dissipe, le dernier champion ennemi touché est brièvement immobilisé et Leona fonce vers lui.",
+      "cooldown": "12/10.5/9/7.5/6",
+      "cost": "40/45/50/55/60",
+      "range": "875",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "LeonaSolarFlare",
+      "name": "Éruption solaire",
+      "description": "Leona invoque un rayon d'énergie solaire qui inflige des dégâts à tous les ennemis dans une zone. Les ennemis au centre de la zone sont étourdis et ceux qui sont en bordure sont ralentis.",
+      "cooldown": "90/75/60",
+      "cost": "100",
+      "range": "1200",
+      "maxRank": 3
+    }
+  ]
+}

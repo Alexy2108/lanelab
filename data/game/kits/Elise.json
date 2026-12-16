@@ -1,0 +1,58 @@
+{
+  "id": "Elise",
+  "name": "Elise",
+  "title": "Reine araignée",
+  "tags": [
+    "Assassin",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Reine araignée",
+    "description": "Forme humaine : quand les compétences d'Elise touchent un ennemi, elle génère une araignée en sommeil. Forme arachnéenne : les attaques de base infligent des dégâts magiques supplémentaires et rendent des PV à Elise."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "EliseHumanQ",
+      "name": "Neurotoxine/Morsure venimeuse",
+      "description": "Forme humaine : inflige des dégâts en fonction des PV actuels de la cible. Forme arachnéenne : fonce sur un ennemi et lui inflige des dégâts en fonction de ses PV manquants.",
+      "cooldown": "6",
+      "cost": "80/85/90/95/100",
+      "range": "615",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "EliseHumanW",
+      "name": "Araignée explosive/Frénésie symbiotique",
+      "description": "Forme humaine : libère une araignée gorgée de venin qui explose en approchant d'une cible. Forme arachnéenne : Elise et ses araignées voient leur vitesse d'attaque augmentée.",
+      "cooldown": "12",
+      "cost": "60/70/80/90/100",
+      "range": "950",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "EliseHumanE",
+      "name": "Cocon/Suspension",
+      "description": "Forme humaine : étourdit la première unité ennemie touchée et la révèle si elle n'est pas furtive. Forme arachnéenne : Elise et ses araignées se suspendent dans les airs puis se laissent tomber sur l'ennemi ciblé. Après qu'Elise est retombée sur un ennemi, les dégâts supplémentaires et les soins de Reine araignée sont augmentés.",
+      "cooldown": "12/11.5/11/10.5/10",
+      "cost": "50",
+      "range": "1075",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "EliseR",
+      "name": "Forme arachnéenne",
+      "description": "Se transforme en une terrifiante araignée, ce qui réduit sa portée d'attaque mais augmente sa vitesse de déplacement, la dote de nouvelles compétences et lui offre une horde d'araignées qui attaque ses ennemis.",
+      "cooldown": "3",
+      "cost": "0",
+      "range": "20",
+      "maxRank": 4
+    }
+  ]
+}

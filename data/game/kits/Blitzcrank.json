@@ -1,0 +1,58 @@
+{
+  "id": "Blitzcrank",
+  "name": "Blitzcrank",
+  "title": "Golem de vapeur",
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Barrière de mana",
+    "description": "Lorsqu'il lui reste peu de PV, Blitzcrank obtient un bouclier dont les PV dépendent de son mana."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "RocketGrab",
+      "name": "Grappin propulsé",
+      "description": "Blitzcrank tire sa main droite pour attraper un adversaire, lui infliger des dégâts et l'attirer vers lui.",
+      "cooldown": "20/19/18/17/16",
+      "cost": "100",
+      "range": "1079",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "Overdrive",
+      "name": "Surcharge",
+      "description": "Blitzcrank entre en surcharge pour augmenter considérablement ses vitesses d'attaque et de déplacement. Il est temporairement ralenti à la fin de l'effet.",
+      "cooldown": "15",
+      "cost": "75",
+      "range": "1",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "PowerFist",
+      "name": "Poing d'acier",
+      "description": "Blitzcrank charge son poing pour que sa prochaine attaque inflige le double de dégâts et projette la cible dans les airs.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": "25",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "StaticField",
+      "name": "Champ de stase",
+      "description": "Les ennemis attaqués par Blitzcrank sont marqués et, après 1 sec, sont frappés par des éclairs. De plus, Blitzcrank peut activer cette compétence pour détruire les boucliers des ennemis proches, blessant ces ennemis et les réduisant brièvement au silence.",
+      "cooldown": "60/40/20",
+      "cost": "100",
+      "range": "600",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Yuumi",
+  "name": "Yuumi",
+  "title": "Gardienne du Grimoire",
+  "tags": [
+    "Support",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 425,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Chat-maraderie",
+    "description": "Périodiquement, quand Yuumi frappe un champion avec une attaque ou une compétence, elle récupère des PV et soigne le prochain allié auquel elle s'attache. Lorsque Yuumi est attachée à un allié, elle génère un lien spécial avec lui. L'allié avec lequel son lien est le plus fort renforce les compétences de Yuumi quand elle est attachée à lui."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "YuumiQ",
+      "name": "Tête chat-sseuse",
+      "description": "Yuumi lance un projectile qui blesse et ralentit le premier ennemi touché. Si le projectile vole au moins 1.35 sec avant d'atteindre un ennemi, il inflige des dégâts supplémentaires et un ralentissement renforcé. Lorsque Yuumi est attachée à son meilleur ami, le ralentissement est toujours renforcé et elle octroie des dégâts à l'impact supplémentaires à son allié. Lorsque Yuumi est attachée à un allié, le projectile peut être brièvement dirigé avec votre curseur.",
+      "cooldown": "6.5",
+      "cost": "50/55/60/65/70/75",
+      "range": "25000",
+      "maxRank": 6
+    },
+    {
+      "key": "W",
+      "id": "YuumiW",
+      "name": "Félin pour l'autre !",
+      "description": "Yuumi se rue vers l'allié ciblé. Dans cet état, seules les tourelles peuvent la cibler. Lorsqu'elle est attachée à son meilleur ami, elle gagne de l'efficacité des soins et boucliers et elle octroie des soins à l'impact à son allié.",
+      "cooldown": "0",
+      "cost": "0",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "YuumiE",
+      "name": "Zouuu !",
+      "description": "Yuumi gagne un bouclier et augmente ses vitesses de déplacement et d'attaque. Si elle est attachée à un allié, seul cet allié bénéficie des effets de la compétence.",
+      "cooldown": "10",
+      "cost": "80/90/100/110/120",
+      "range": "500",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "YuumiR",
+      "name": "Chat-pitre final",
+      "description": "Yuumi canalise cinq vagues qui blessent les ennemis et soignent les alliés. Pendant la canalisation, Yuumi peut se déplacer, s'attacher aux champions alliés et lancer Zouuu ! Lorsque Yuumi est attachée à son meilleur ami, cette compétence suit aussi le curseur de la souris.",
+      "cooldown": "120/110/100",
+      "cost": "100",
+      "range": "1100",
+      "maxRank": 3
+    }
+  ]
+}

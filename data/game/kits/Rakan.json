@@ -1,0 +1,57 @@
+{
+  "id": "Rakan",
+  "name": "Rakan",
+  "title": "Charmeur",
+  "tags": [
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 300,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Plumes enchantées",
+    "description": "Rakan gagne périodiquement un bouclier."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "RakanQ",
+      "name": "Rémige rayonnante",
+      "description": "Rakan tire une plume magique qui inflige des dégâts magiques. Frapper un champion ou un monstre épique permet à Rakan de soigner ses alliés.",
+      "cooldown": "11/10/9/8/7",
+      "cost": "45",
+      "range": "850",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "RakanW",
+      "name": "Entrée triomphale",
+      "description": "Rakan fonce vers l'endroit ciblé, projetant en l'air les ennemis proches de son point d'arrivée.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "50/60/70/80/90",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "RakanE",
+      "name": "Valse guerrière",
+      "description": "Rakan s'envole vers un champion allié en lui octroyant un bouclier. La compétence peut être relancée sans coût pendant un court instant.",
+      "cooldown": "0",
+      "cost": "40/45/50/55/60",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "RakanR",
+      "name": "Danse ultime",
+      "description": "Rakan augmente sa vitesse de déplacement, charme les ennemis touchés et leur inflige des dégâts magiques.",
+      "cooldown": "130/110/90",
+      "cost": "100",
+      "range": "150",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "Vex",
+  "name": "Vex",
+  "title": "Ombre du désespoir",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Malheur et Désespoir",
+    "description": "Vex est régulièrement renforcée, ce qui permet à sa prochaine compétence de base d'effrayer les ennemis et d'interrompre les ruées. Chaque fois qu'un ennemi proche fait une ruée, Vex applique une marque qui, si elle est consommée, inflige des dégâts supplémentaires et réduit le délai de récupération du renforcement."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "VexQ",
+      "name": "Mistral perdant",
+      "description": "Vex lance un projectile qui inflige des dégâts et qui accélère pendant son vol.",
+      "cooldown": "8/7/6/5/4",
+      "cost": "45/50/55/60/65",
+      "range": "1200",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "VexW",
+      "name": "Lâchez-moi !",
+      "description": "Vex gagne un bouclier et blesse les ennemis proches.",
+      "cooldown": "16/15/14/13/12",
+      "cost": "75",
+      "range": "475",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "VexE",
+      "name": "Ténèbres imminentes",
+      "description": "Vex invoque une zone qui blesse et ralentit les ennemis en plus d'appliquer Désespoir sur eux.",
+      "cooldown": "12",
+      "cost": "70/80/90/100/110",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "VexR",
+      "name": "Déferlement d'Ombre",
+      "description": "Vex tire un projectile qui marque un champion ennemi. Elle peut réactiver cette compétence pour se ruer sur cet ennemi et lui infliger des dégâts.",
+      "cooldown": "140/120/100",
+      "cost": "100",
+      "range": "2000/2500/3000",
+      "maxRank": 3
+    }
+  ]
+}

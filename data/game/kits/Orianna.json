@@ -1,0 +1,58 @@
+{
+  "id": "Orianna",
+  "name": "Orianna",
+  "title": "Demoiselle mécanique",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Remontoir",
+    "description": "Les attaques d'Orianna infligent des dégâts magiques supplémentaires. Plus Orianna attaque la même cible, plus les dégâts sont importants."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "OrianaIzunaCommand",
+      "name": "Ordre : Attaque",
+      "description": "Orianna ordonne à sa sphère de voler vers une zone cible, infligeant des dégâts magiques aux cibles sur son passage (les dégâts diminuent à chaque cible supplémentaire). La sphère reste ensuite dans la zone cible.",
+      "cooldown": "7/6/5/4/3",
+      "cost": "35",
+      "range": "815",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "OrianaDissonanceCommand",
+      "name": "Ordre : Dissonance",
+      "description": "Orianna ordonne à sa sphère d'émettre une impulsion énergétique, infligeant des dégâts magiques autour de la sphère. Cela crée une zone qui accélère les alliés et ralentit les ennemis.",
+      "cooldown": "7",
+      "cost": "60/65/70/75/80",
+      "range": "225",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "OrianaRedactCommand",
+      "name": "Ordre : Protection",
+      "description": "Orianna ordonne à sa sphère d'aller se fixer sur un champion allié pour lui octroyer un bouclier, infligeant des dégâts magiques aux ennemis sur son passage. La sphère augmente aussi l'armure et la résistance magique du champion sur lequel elle est fixée.",
+      "cooldown": "9",
+      "cost": "60",
+      "range": "1095",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "OrianaDetonateCommand",
+      "name": "Ordre : Onde de choc",
+      "description": "Orianna ordonne à sa sphère d'émettre une onde de choc, infligeant des dégâts magiques et projetant les ennemis proches vers la sphère après un bref délai.",
+      "cooldown": "110/95/80",
+      "cost": "100",
+      "range": "410",
+      "maxRank": 3
+    }
+  ]
+}

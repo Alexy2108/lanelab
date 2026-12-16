@@ -1,0 +1,58 @@
+{
+  "id": "RekSai",
+  "name": "Rek'Sai",
+  "title": "Traqueuse du Néant",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Rage",
+  "attackRange": 175,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Fureur des Xer'Sai",
+    "description": "Rek'Sai génère de la Fureur avec ses attaques et quand elle frappe un ennemi avec une compétence de base. Quand elle est enfouie, elle consomme sa Fureur pour récupérer ses PV."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "RekSaiQ",
+      "name": "Courroux de la reine/Sondeur explosif",
+      "description": "Les 3 prochaines attaques de base de Rek'Sai infligent des dégâts physiques bonus aux ennemis proches. Enfouie, Rek'Sai tire un projectile chargé en énergie du Néant qui inflige des dégâts aux ennemis touchés, en plus de les révéler.",
+      "cooldown": "4/3.5/3/2.5/2",
+      "cost": "0",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "RekSaiW",
+      "name": "Enfouissement/Jaillissement",
+      "description": "Rek'Sai plonge sous terre, gagnant de nouvelles compétences et augmentant sa vitesse de déplacement. La portée de sa vision est réduite et elle ne peut plus lancer d'attaque de base. Enfouie, Rek'Sai peut utiliser Jaillissement pour projeter en l'air et blesser les ennemis proches.",
+      "cooldown": "4",
+      "cost": "0",
+      "range": "1650",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "RekSaiE",
+      "name": "Morsure féroce/Tunnel",
+      "description": "Rek'Sai mord sa cible, infligeant des dégâts physiques, ou des dégâts bruts bonus si sa jauge de Fureur est pleine. Enfouie, Rek'Sai crée un tunnel durable et réutilisable. Les ennemis peuvent le détruire en se tenant sur l'une des entrées.",
+      "cooldown": "6",
+      "cost": "0",
+      "range": "250",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "RekSaiR",
+      "name": "Rush du Néant",
+      "description": "Rek'Sai marque passivement ses cibles en leur infligeant des dégâts. Elle peut activer cette compétence pour devenir brièvement impossible à cibler et bondir sur une cible marquée, infligeant d'importants dégâts selon les PV max de cette cible.",
+      "cooldown": "120/100/80",
+      "cost": "0",
+      "range": "1500",
+      "maxRank": 3
+    }
+  ]
+}

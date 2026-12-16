@@ -1,0 +1,57 @@
+{
+  "id": "Sivir",
+  "name": "Sivir",
+  "title": "Mercenaire du désert",
+  "tags": [
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 500,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Mille-pattes",
+    "description": "Sivir gagne un bref bonus en vitesse de déplacement quand elle attaque un champion ennemi."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SivirQ",
+      "name": "Lame boomerang",
+      "description": "Sivir lance sa lame comme un boomerang, infligeant des dégâts à l'aller comme au retour.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "55/60/65/70/75",
+      "range": "1200",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SivirW",
+      "name": "Ricochet",
+      "description": "Les prochaines attaques de base de Sivir gagneront de la vitesse d'attaque bonus et rebondiront sur des cibles proches. Les rebonds infligent des dégâts réduits.",
+      "cooldown": "12",
+      "cost": "60",
+      "range": "20",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SivirE",
+      "name": "Bouclier magique",
+      "description": "Sivir crée une barrière magique capable de bloquer une compétence ennemie. Elle récupère des PV et gagne un bref bonus en vitesse de déplacement si une compétence est bloquée.",
+      "cooldown": "24/22.5/21/19.5/18",
+      "cost": "0",
+      "range": "20",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SivirR",
+      "name": "En chasse",
+      "description": "Sivir mène ses alliés au combat, augmentant temporairement leur vitesse de déplacement. De plus, les attaques de Sivir réduisent les délais de récupération de ses compétences.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "1000",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "KSante",
+  "name": "K'Santé",
+  "title": "Fierté de Nazumah",
+  "tags": [
+    "Tank",
+    "Fighter"
+  ],
+  "resource": "Mana",
+  "attackRange": 150,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Instinct intrépide",
+    "description": "Les compétences de K'Santé marquent ses cibles pour que sa prochaine attaque leur inflige plus de dégâts. Dans sa forme Grand jeu, les attaques et les compétences de K'Santé infligent plus de dégâts."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KSanteQ",
+      "name": "Coups de ntofo",
+      "description": "K'Santé frappe le sol, blessant et ralentissant tous les ennemis sur une courte ligne. À l'impact, cela lui octroie un effet Coups de ntofo. À 2 effets cumulés, K'Santé lance une onde de choc qui attire les ennemis à lui. Dans sa forme Grand jeu, le délai de récupération est réduit.",
+      "cooldown": "3.5",
+      "cost": "20",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KSanteW",
+      "name": "Pour Nazumah !",
+      "description": "K'Santé charge son attaque, subissant moins de dégâts avant de se ruer en avant, ce qui repousse et étourdit les ennemis. En forme Grand jeu, K'Santé inflige des dégâts bonus et ne repousse ni n'étourdit plus.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "45",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KSanteE",
+      "name": "Jeu de jambes",
+      "description": "K'Santé se rue vers sa cible et gagne un bouclier. S'il cible un allié, la ruée de K'Santé a une plus grande portée et son allié gagne également un bouclier. Dans sa forme Grand jeu, le délai de récupération est réduit et la vitesse de la ruée est augmentée.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "45/50/55/60/65",
+      "range": "525",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KSanteR",
+      "name": "Grand jeu",
+      "description": "K'Santé repousse un ennemi, le forçant à traverser tout mur sur sa trajectoire. Puis, K'Santé sort le Grand jeu et se rue sur l'ennemi, renforce ses dégâts et ses soins, et transforme ses compétences, au détriment de ses défenses.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "250",
+      "maxRank": 3
+    }
+  ]
+}

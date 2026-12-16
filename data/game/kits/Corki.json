@@ -1,0 +1,58 @@
+{
+  "id": "Corki",
+  "name": "Corki",
+  "title": "Artilleur téméraire",
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Munitions Hextech",
+    "description": "Corki inflige des dégâts bruts bonus équivalents à un pourcentage des dégâts de ses attaques de base."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "PhosphorusBomb",
+      "name": "Bombe au phosphore",
+      "description": "Corki tire une bombe éclairante à l'endroit visé, infligeant des dégâts magiques aux ennemis dans la zone. Cette attaque révèle pendant un temps les unités dans la zone.",
+      "cooldown": "9/8.5/8/7.5/7",
+      "cost": "60/65/70/75/80",
+      "range": "825",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "CarpetBomb",
+      "name": "Valkyrie",
+      "description": "Corki franchit une courte distance, lâchant des bombes et créant une traînée de feu qui inflige des dégâts aux ennemis.",
+      "cooldown": "20/18/16/14/12",
+      "cost": "80/85/90/95/100",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "GGun",
+      "name": "Gatling",
+      "description": "La mitrailleuse de Corki tire rapidement dans une zone conique face à lui, infligeant des dégâts et réduisant l'armure et la résistance magique de l'ennemi.",
+      "cooldown": "12",
+      "cost": "50/55/60/65/70",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "MissileBarrage",
+      "name": "Barrage de projectiles",
+      "description": "Corki tire un projectile dans une direction. Il explose à l'impact et inflige des dégâts aux ennemis dans la zone. Corki stocke des projectiles sur la durée, jusqu'à un maximum donné. Un projectile sur 3 est une grosse Bertha qui inflige plus de dégâts.",
+      "cooldown": "2",
+      "cost": "35",
+      "range": "1225",
+      "maxRank": 3
+    }
+  ]
+}

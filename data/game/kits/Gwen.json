@@ -1,0 +1,57 @@
+{
+  "id": "Gwen",
+  "name": "Gwen",
+  "title": "Couturière sacrée",
+  "tags": [
+    "Fighter"
+  ],
+  "resource": "Mana",
+  "attackRange": 150,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Mille coupures",
+    "description": "Les attaques de Gwen infligent des dégâts magiques supplémentaires selon les PV de la cible. Gwen récupère des PV équivalents à une partie des dégâts que cet effet inflige aux champions."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "GwenQ",
+      "name": "Tchac, tchac !",
+      "description": "Gwen coupe jusqu'à 6 fois avec ses ciseaux, infligeant des dégâts magiques dans une zone conique. Gwen inflige des dégâts bruts aux unités au centre de la zone et applique sa compétence passive sur eux à chaque coup de ciseaux.",
+      "cooldown": "6.5/5.75/5/4.25/3.5",
+      "cost": "40",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "GwenW",
+      "name": "Brume sacrée",
+      "description": "Gwen invoque une brume qui la protège des ennemis hors de la zone. Elle ne peut être ciblée que par les ennemis qui entrent dans la brume.",
+      "cooldown": "22/21/20/19/18",
+      "cost": "60",
+      "range": "0",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "GwenE",
+      "name": "Élan incisif",
+      "description": "Gwen effectue une courte ruée, puis gagne de la vitesse d'attaque, de la portée d'attaque et des dégâts magiques à l'impact pendant quelques secondes. Si elle frappe un ennemi pendant cette durée, le délai de récupération de cette compétence est réduit.",
+      "cooldown": "13/12.5/12/11.5/11",
+      "cost": "35",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "GwenR",
+      "name": "Piqûre",
+      "description": "Gwen lance une aiguille qui ralentit les ennemis touchés, inflige des dégâts magiques et applique Mille coupures sur les champions touchés. Cette compétence peut être activée jusqu'à deux fois de plus. Chaque activation lance des aiguilles supplémentaires et inflige plus de dégâts.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "1200",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Fiora",
+  "name": "Fiora",
+  "title": "Sublime bretteuse",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 150,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Danse de la duelliste",
+    "description": "Fiora a révélé un des points faibles de ce champion. Si elle frappe ce point faible, elle récupère des PV et gagne de la vitesse de déplacement."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "FioraQ",
+      "name": "Fente",
+      "description": "Fiora se fend dans une direction et frappe un ennemi proche, infligeant des dégâts physiques et appliquant ses effets à l'impact.",
+      "cooldown": "13/11.25/9.5/7.75/6",
+      "cost": "20",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "FioraW",
+      "name": "Riposte",
+      "description": "Fiora pare tous les dégâts et toutes les entraves qui la ciblent pendant un court instant, après quoi elle donne un coup d'estoc dans une direction. Ce coup d'estoc ralentit le premier champion ennemi touché. Si Fiora a paré un effet immobilisant, elle étourdit le premier champion ennemi touché.",
+      "cooldown": "24/22/20/18/16",
+      "cost": "50",
+      "range": "750",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "FioraE",
+      "name": "Botte secrète",
+      "description": "Fiora augmente sa vitesse d'attaque pour ses deux prochaines attaques. La première attaque ralentit la cible et la seconde inflige un coup critique.",
+      "cooldown": "11/10/9/8/7",
+      "cost": "40",
+      "range": "425",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "FioraR",
+      "name": "Défi suprême",
+      "description": "Fiora révèle les quatre points faibles d'un champion ennemi et augmente sa vitesse de déplacement à proximité de ce champion. Si Fiora frappe les quatre points faibles ou si l'adversaire meurt après qu'elle en a frappé au moins un, Fiora et ses alliés dans la zone sont soignés pendant quelques secondes.",
+      "cooldown": "110/90/70",
+      "cost": "100",
+      "range": "500",
+      "maxRank": 3
+    }
+  ]
+}

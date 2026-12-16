@@ -1,0 +1,57 @@
+{
+  "id": "Karthus",
+  "name": "Karthus",
+  "title": "Liche",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 450,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Déni de mort",
+    "description": "Lorsqu'il meurt, Karthus prend une forme spirituelle qui lui permet de continuer à lancer des sorts."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "KarthusLayWasteA1",
+      "name": "Dévastation",
+      "description": "Karthus crée une explosion à retardement, infligeant des dégâts aux ennemis proches. Les ennemis isolés subissent plus de dégâts.",
+      "cooldown": "0",
+      "cost": "20/25/30/35/40",
+      "range": "875",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "KarthusWallOfPain",
+      "name": "Mur de douleur",
+      "description": "Karthus crée un mur d'énergie. Les ennemis franchissant le mur voient leur vitesse de déplacement et leur résistance magique temporairement réduites.",
+      "cooldown": "15",
+      "cost": "70",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "KarthusDefile",
+      "name": "Souillure",
+      "description": "Karthus vole passivement l'énergie de ses victimes, gagnant du mana à chaque élimination. Karthus peut aussi s'immerger dans les âmes de ses proies, infligeant des dégâts aux ennemis proches mais au prix d'une grande perte de mana.",
+      "cooldown": "0.5",
+      "cost": "30/42/54/66/78",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "KarthusFallenOne",
+      "name": "Requiem",
+      "description": "Après une canalisation de 3 secondes, Karthus inflige des dégâts à tous les champions ennemis.",
+      "cooldown": "200/180/160",
+      "cost": "100",
+      "range": "10000",
+      "maxRank": 3
+    }
+  ]
+}

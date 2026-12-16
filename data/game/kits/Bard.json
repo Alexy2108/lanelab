@@ -1,0 +1,58 @@
+{
+  "id": "Bard",
+  "name": "Bard",
+  "title": "Gardien errant",
+  "tags": [
+    "Support",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 500,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Instinct du voyageur",
+    "description": "Meeps : Bard attire des esprits inférieurs qui soutiennent ses attaques de base en infligeant des dégâts magiques supplémentaires. Quand Bard a collecté suffisamment de carillons, ses Meeps infligeront en plus des dégâts dans une zone et ralentiront les ennemis touchés. Carillons : d'antiques carillons que peut collecter Bard apparaissent aléatoirement. Ils lui font gagner de l'expérience, lui rendent du mana et lui octroient un bonus en vitesse de déplacement en dehors des combats."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "BardQ",
+      "name": "Lien cosmique",
+      "description": "Bard tire un projectile qui ralentit le premier ennemi touché et qui continue sur sa lancée. S'il touche un mur, il étourdit la cible initiale ; s'il touche un deuxième ennemi, il étourdit les deux cibles.",
+      "cooldown": "11/10/9/8/7",
+      "cost": "60",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "BardW",
+      "name": "Don du gardien",
+      "description": "Révèle un sanctuaire de soin qui gagne en puissance pendant quelques secondes. Il disparaît après avoir soigné et accéléré le premier allié qui le touche.",
+      "cooldown": "0",
+      "cost": "70",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "BardE",
+      "name": "Route magique",
+      "description": "Bard ouvre un portail dans un élément du décor proche. Les alliés et les ennemis peuvent emprunter la route à sens unique ainsi créée en passant par le portail.",
+      "cooldown": "22/20.5/19/17.5/16",
+      "cost": "30",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "BardR",
+      "name": "Destin tempéré",
+      "description": "Bard envoie de l'énergie spirituelle dans une zone, ce qui met brièvement en stase toutes les unités et toutes les tourelles.",
+      "cooldown": "110/95/80",
+      "cost": "100",
+      "range": "3400",
+      "maxRank": 3
+    }
+  ]
+}

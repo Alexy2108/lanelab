@@ -1,0 +1,57 @@
+{
+  "id": "Rammus",
+  "name": "Rammus",
+  "title": "Tatou blindé",
+  "tags": [
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Carapace cloutée",
+    "description": "Rammus gagne des dégâts d'attaque bonus en fonction de son armure et de sa résistance magique."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "PowerBall",
+      "name": "Démolisseur",
+      "description": "Rammus fonce comme une balle vers les ennemis, infligeant des dégâts et ralentissant les cibles touchées.",
+      "cooldown": "12/10.5/9/7.5/6",
+      "cost": "60",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "DefensiveBallCurl",
+      "name": "Boule défensive",
+      "description": "Rammus prend une posture défensive. Son armure et sa résistance magique sont grandement augmentées et il renvoie des dégâts aux ennemis qui l'attaquent.",
+      "cooldown": "7",
+      "cost": "40",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "PuncturingTaunt",
+      "name": "Provocation frénétique",
+      "description": "Rammus provoque un champion ennemi ou un monstre, l'obligeant à s'acharner contre lui.",
+      "cooldown": "12",
+      "cost": "50",
+      "range": "325",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "Tremors2",
+      "name": "Frappe ascendante",
+      "description": "Rammus bondit dans les airs et retombe violemment à l'endroit ciblé, ce qui inflige des dégâts magiques et ralentit les ennemis. Si Frappe ascendante est lancée alors que Démolisseur est actif, les ennemis près du centre de la zone sont également projetés dans les airs.",
+      "cooldown": "120/105/90",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

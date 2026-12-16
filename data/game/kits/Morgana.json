@@ -1,0 +1,58 @@
+{
+  "id": "Morgana",
+  "name": "Morgana",
+  "title": "Déchue",
+  "tags": [
+    "Support",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 450,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Siphon d'âme",
+    "description": "Morgana peut drainer l'esprit de ses ennemis. Elle récupère des PV quand elle blesse des champions, des grands sbires et des monstres grands ou moyens de la jungle."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "MorganaQ",
+      "name": "Entrave sombre",
+      "description": "Morgana utilise la magie noire pour immobiliser un ennemi, l'obligeant à ressentir la douleur qu'il a causée et lui infligeant des dégâts magiques.",
+      "cooldown": "10",
+      "cost": "50/55/60/65/70",
+      "range": "1250",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "MorganaW",
+      "name": "Tourment ténébreux",
+      "description": "Morgana déploie une ombre maudite sur une zone, blessant les ennemis qui osent y mettre les pieds. Ces ennemis subissent des dégâts magiques sur la durée qui augmentent avec leurs PV manquants.",
+      "cooldown": "12",
+      "cost": "70/80/90/100/110",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "MorganaE",
+      "name": "Bouclier noir",
+      "description": "Morgana offre à un allié une barrière de feu stellaire qui absorbe les dégâts magiques et les entraves jusqu'à ce que celle-ci soit brisée.",
+      "cooldown": "26/23.5/21/18.5/16",
+      "cost": "80",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "MorganaR",
+      "name": "Chaînes spirituelles",
+      "description": "Morgana détache ses ailes, libérant toute sa puissance céleste et se mettant à survoler le sol. Elle lance des chaînes sombres sur les champions ennemis proches, gagnant de la vitesse de déplacement. Les chaînes ralentissent ces ennemis et leur infligent des dégâts ; après un délai, les ennemis qui n'ont pas brisé les chaînes sont étourdis.",
+      "cooldown": "120/110/100",
+      "cost": "100",
+      "range": "625",
+      "maxRank": 3
+    }
+  ]
+}

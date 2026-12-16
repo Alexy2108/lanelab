@@ -1,0 +1,58 @@
+{
+  "id": "Varus",
+  "name": "Varus",
+  "title": "Flèche de la vengeance",
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 575,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Vengeance incarnée",
+    "description": "Quand il tue un ennemi ou quand il réussit une assistance, Varus gagne temporairement des dégâts d'attaque et de la puissance. Ce bonus est plus important si l'ennemi tué est un champion."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "VarusQ",
+      "name": "Flèche perforante",
+      "description": "Varus effectue un tir puissant dont les dégâts et la portée augmentent avec la durée de la charge.",
+      "cooldown": "16/15/14/13/12",
+      "cost": "50/55/60/65/70",
+      "range": "925",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "VarusW",
+      "name": "Carquois meurtri",
+      "description": "Passive : les attaques de base de Varus infligent des dégâts magiques supplémentaires ainsi que Meurtrissure. Les autres compétences de Varus déclenchent Meurtrissure, infligeant des dégâts magiques en fonction des PV max de la cible. Active : Varus renforce sa prochaine Flèche perforante.",
+      "cooldown": "40",
+      "cost": "0",
+      "range": "750",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "VarusE",
+      "name": "Pluie de flèches",
+      "description": "Varus tire une pluie de flèches qui inflige des dégâts physiques et souille le sol. Le sol souillé réduit la vitesse de déplacement des ennemis et réduit les soins qu'ils reçoivent et leur régénération.",
+      "cooldown": "18/16/14/12/10",
+      "cost": "90",
+      "range": "925",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "VarusR",
+      "name": "Chaîne corruptrice",
+      "description": "Varus lance une vrille de corruption qui blesse et immobilise le premier champion ennemi touché et qui se propage ensuite vers les champions non infectés proches, les immobilisant eux aussi en les touchant.",
+      "cooldown": "100/80/60",
+      "cost": "100",
+      "range": "1300",
+      "maxRank": 3
+    }
+  ]
+}

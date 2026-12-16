@@ -1,0 +1,58 @@
+{
+  "id": "Malphite",
+  "name": "Malphite",
+  "title": "Éclat du monolithe",
+  "tags": [
+    "Tank",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Bouclier de granit",
+    "description": "Malphite est protégé par un bouclier de roche qui absorbe des dégâts équivalents à 10% de ses PV max. Si Malphite n'est pas touché pendant quelques secondes, l'effet se recharge."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SeismicShard",
+      "name": "Éclat sismique",
+      "description": "Malphite envoie un éclat de terre à son ennemi à travers le sol, infligeant des dégâts à l'impact et lui dérobant sa vitesse de déplacement pendant 3 sec.",
+      "cooldown": "8",
+      "cost": "70/75/80/85/90",
+      "range": "625",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "Obduracy",
+      "name": "Coup de tonnerre",
+      "description": "Malphite attaque avec tant de force qu'il crée des bangs supersoniques. Pendant quelques secondes, ses attaques produisent des ondes de choc devant lui.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "30/35/40/45/50",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "Landslide",
+      "name": "Choc au sol",
+      "description": "Malphite frappe le sol, provoquant une onde de choc qui inflige des dégâts magiques en fonction de son armure et qui réduit brièvement la vitesse d'attaque des ennemis.",
+      "cooldown": "7",
+      "cost": "50/55/60/65/70",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "UFSlash",
+      "name": "Force indomptable",
+      "description": "Malphite fonce vers une position à grande vitesse, blessant les ennemis et les projetant dans les airs.",
+      "cooldown": "130/115/100",
+      "cost": "100",
+      "range": "1000",
+      "maxRank": 3
+    }
+  ]
+}

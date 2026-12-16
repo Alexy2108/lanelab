@@ -1,0 +1,58 @@
+{
+  "id": "Gnar",
+  "name": "Gnar",
+  "title": "Chaînon manquant",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Rage",
+  "attackRange": 175,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Rage génique",
+    "description": "Gnar génère de la Rage quand il combat. Une fois sa jauge de Rage remplie, sa prochaine compétence le transforme en Méga Gnar, ce qui améliore ses défenses et lui octroie de nouvelles compétences."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "GnarQ",
+      "name": "Jet de boomerang/Jet de rocher",
+      "description": "Gnar lance un boomerang qui blesse et ralentit les cibles touchées avant de retourner vers lui. S'il rattrape le boomerang, le délai de récupération est réduit. Méga Gnar lance un rocher qui s'arrête à la première unité touchée, blessant et ralentissant tous les ennemis proches. Gnar peut ensuite ramasser le rocher pour réduire le délai de récupération.",
+      "cooldown": "16/14.5/13/11.5/10",
+      "cost": "0",
+      "range": "1100",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "GnarW",
+      "name": "Agitation/Beigne",
+      "description": "Gnar est agité à force d'attaquer et d'utiliser des compétences, ce qui lui permet d'infliger des dégâts supplémentaires et d'augmenter sa vitesse de déplacement. Méga Gnar est enragé : il se dresse sur ses pattes arrière et frappe devant lui, étourdissant les ennemis dans la zone.",
+      "cooldown": "7",
+      "cost": "0",
+      "range": "0",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "GnarE",
+      "name": "Rebond/Aplatissement",
+      "description": "Gnar bondit dans la direction ciblée et rebondit sur la tête de toute unité sur laquelle il atterrit, ce qui lui permet d'aller plus loin. Méga Gnar est trop gros pour rebondir : il atterrit de façon fracassante et inflige des dégâts de zone.",
+      "cooldown": "22/19.5/17/14.5/12",
+      "cost": "0",
+      "range": "475",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "GnarR",
+      "name": "GNAR !",
+      "description": "Méga Gnar projette tous les ennemis proches dans la direction ciblée, leur infligeant des dégâts et les ralentissant. Si un ennemi percute un mur, il est étourdi et il subit des dégâts supplémentaires.",
+      "cooldown": "90/60/30",
+      "cost": "0",
+      "range": "590",
+      "maxRank": 3
+    }
+  ]
+}

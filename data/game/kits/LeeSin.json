@@ -1,0 +1,58 @@
+{
+  "id": "LeeSin",
+  "name": "Lee Sin",
+  "title": "Moine aveugle",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Énergie",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Rafale",
+    "description": "Après avoir utilisé une compétence, Lee Sin voit sa vitesse d'attaque augmenter pour ses 2 prochaines attaques de base. Ces attaques accélérées lui rendent de l'énergie."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "LeeSinQOne",
+      "name": "Onde sonore/Coup résonant",
+      "description": "Onde sonore : Lee Sin émet une onde sonore pour localiser ses ennemis, infligeant des dégâts physiques au premier ennemi touché. Si Onde sonore touche un ennemi, Lee Sin peut lancer Coup résonant dans les 3 sec qui suivent. Coup résonant : Lee Sin fonce vers l'ennemi touché par Onde sonore, infligeant des dégâts physiques en fonction des PV manquants de l'ennemi.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "50",
+      "range": "1100",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "LeeSinWOne",
+      "name": "Rempart/Force d'âme",
+      "description": "Rempart : Lee Sin fonce vers un allié, se protégeant contre les dégâts. Si l'allié est un champion, il est également protégé. Après avoir lancé Rempart, Lee Sin peut lancer Force d'âme. Force d'âme : l'entraînement intense de Lee Sin lui permet de décupler ses forces pendant un combat. Lee Sin gagne de l'omnivampirisme.",
+      "cooldown": "8",
+      "cost": "50",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "LeeSinEOne",
+      "name": "Trombe/Fracture",
+      "description": "Trombe : Lee Sin frappe le sol, envoyant une onde de choc qui inflige des dégâts magiques et révèle les unités ennemies touchées. Si Trombe touche un ennemi, Lee Sin peut lancer Fracture. Fracture : Lee Sin estropie les ennemis proches blessés par Trombe, réduisant leur vitesse de déplacement. La vitesse de déplacement revient peu à peu à la normale pendant la durée de la compétence.",
+      "cooldown": "8",
+      "cost": "50",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "LeeSinR",
+      "name": "Rage du dragon",
+      "description": "Lee Sin donne un puissant coup de pied qui projette sa cible en arrière, infligeant des dégâts physiques à la cible et à tous les ennemis qu'elle percute. Les ennemis ainsi percutés sont également projetés en l'air un court instant. Cette technique lui a été enseignée par Jesse Perring, mais Lee Sin ne sait pas encore éjecter les joueurs de la carte.",
+      "cooldown": "110/85/60",
+      "cost": "0",
+      "range": "375",
+      "maxRank": 3
+    }
+  ]
+}

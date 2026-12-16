@@ -1,0 +1,58 @@
+{
+  "id": "Lillia",
+  "name": "Lillia",
+  "title": "Fleur timide",
+  "tags": [
+    "Fighter",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 325,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Bâton chargé de rêves",
+    "description": "Toucher un champion ou un monstre avec une compétence lui inflige des dégâts supplémentaires sur la durée équivalents à un pourcentage de ses PV max."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "LilliaQ",
+      "name": "Frappe fleurie",
+      "description": "Passivement, Lillia gagne des bonus cumulables en vitesse de déplacement quand elle touche des ennemis avec ses compétences. Elle peut activer cette compétence pour infliger des dégâts magiques aux ennemis proches, ainsi que des dégâts bruts supplémentaires en bordure de la zone.",
+      "cooldown": "6/5.5/5/4.5/4",
+      "cost": "65",
+      "range": "450",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "LilliaW",
+      "name": "Attention, désolée !",
+      "description": "Lillia lance une attaque dans une zone proche, infligeant d'importants dégâts au centre de la zone.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "50",
+      "range": "500",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "LilliaE",
+      "name": "Graine tournoyante",
+      "description": "Lillia lance une graine qui blesse et ralentit ceux qu'elle touche. Si la graine ne touche rien, elle continue de rouler jusqu'à toucher un mur ou une cible.",
+      "cooldown": "12",
+      "cost": "70",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "LilliaR",
+      "name": "Douce berceuse",
+      "description": "Lillia provoque un effet de somnolence chez tous les ennemis affectés par Poussière de rêve, qui finissent par s'endormir. Ces ennemis subiront des dégâts supplémentaires s'ils sont réveillés de force.",
+      "cooldown": "150/130/110",
+      "cost": "50",
+      "range": "1600",
+      "maxRank": 3
+    }
+  ]
+}

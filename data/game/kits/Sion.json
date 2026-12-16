@@ -1,0 +1,58 @@
+{
+  "id": "Sion",
+  "name": "Sion",
+  "title": "Colosse mort-vivant",
+  "tags": [
+    "Tank",
+    "Fighter"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Gloire posthume",
+    "description": "Après avoir été tué, Sion revient temporairement à la vie, mais ses PV diminuent rapidement. Ses attaques deviennent très rapides, soignent Sion et infligent des dégâts supplémentaires en fonction des PV max de la cible."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SionQ",
+      "name": "Fracas meurtrier",
+      "description": "Sion charge un coup puissant qui s'abattra dans une zone devant lui, infligeant des dégâts aux ennemis quand il relâche l'attaque. S'il charge assez longtemps, il projettera en l'air et étourdira les ennemis touchés.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "45",
+      "range": "10000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SionW",
+      "name": "Feu intérieur",
+      "description": "Sion s'entoure d'un bouclier et peut réactiver la compétence au bout de 3 sec pour infliger des dégâts magiques aux ennemis proches. Quand Sion tue des ennemis, ses PV max sont passivement augmentés.",
+      "cooldown": "15/14/13/12/11",
+      "cost": "75/80/85/90/95",
+      "range": "500",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SionE",
+      "name": "Cri du tueur",
+      "description": "Sion envoie une courte onde de choc qui blesse et ralentit le premier ennemi touché tout en réduisant son armure. Si l'onde de choc atteint un sbire ou un monstre, celui-ci est projeté vers l'arrière : tous les ennemis qu'il touche subissent des dégâts, sont ralentis et perdent de l'armure.",
+      "cooldown": "12/11/10/9/8",
+      "cost": "35/40/45/50/55",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SionR",
+      "name": "Assaut inarrêtable",
+      "description": "Sion charge dans une direction, accélérant peu à peu. Il peut légèrement changer de trajectoire en déplaçant le curseur de la souris. Quand il percute un ennemi, il lui inflige des dégâts et le projette en l'air en fonction de la distance parcourue par sa charge.",
+      "cooldown": "140/100/60",
+      "cost": "100",
+      "range": "7500",
+      "maxRank": 3
+    }
+  ]
+}

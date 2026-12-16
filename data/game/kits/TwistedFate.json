@@ -1,0 +1,58 @@
+{
+  "id": "TwistedFate",
+  "name": "Twisted Fate",
+  "title": "Maître des cartes",
+  "tags": [
+    "Mage",
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 525,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Dé pipé",
+    "description": "Quand il tue une unité, Twisted Fate lance son dé « porte-bonheur » et reçoit entre 1 et 6 PO supplémentaires."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "WildCards",
+      "name": "Atouts",
+      "description": "Twisted Fate tire trois cartes qui infligent des dégâts à toutes les unités qu'elles transpercent.",
+      "cooldown": "6/5.75/5.5/5.25/5",
+      "cost": "60/70/80/90/100",
+      "range": "10000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "PickACard",
+      "name": "Bonne pioche",
+      "description": "Twisted Fate choisit une carte dans son paquet et l'utilise pour l'attaque suivante, gagnant des effets supplémentaires.",
+      "cooldown": "6",
+      "cost": "50/55/60/65/70",
+      "range": "200",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "CardmasterStack",
+      "name": "Paquet",
+      "description": "Twisted Fate inflige des dégâts supplémentaires toutes les 4 attaques. En outre, sa vitesse d'attaque est augmentée.",
+      "cooldown": "0",
+      "cost": "0",
+      "range": "0",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "Destiny",
+      "name": "Destinée",
+      "description": "Twisted Fate prédit le destin de ses ennemis, révélant les champions ennemis et permettant d'utiliser Portail, ce qui téléporte Twisted Fate à un endroit de la carte en 1.5 sec.",
+      "cooldown": "170/140/110",
+      "cost": "100",
+      "range": "5500",
+      "maxRank": 3
+    }
+  ]
+}

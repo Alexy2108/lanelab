@@ -1,0 +1,57 @@
+{
+  "id": "Gangplank",
+  "name": "Gangplank",
+  "title": "Fléau des mers",
+  "tags": [
+    "Fighter"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Épreuve du feu",
+    "description": "Toutes les quelques secondes, les attaques de base de Gangplank mettent le feu à sa cible."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "GangplankQWrapper",
+      "name": "Pourparlers",
+      "description": "Gangplank tire sur une cible. Il gagne des PO supplémentaires si le tir tue la cible.",
+      "cooldown": "4.5",
+      "cost": "50/45/40/35/30",
+      "range": "625",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "GangplankW",
+      "name": "Guérison du scorbut",
+      "description": "Gangplank mange des agrumes pour dissiper les effets de contrôle de foule qui l'affectent et récupérer des PV.",
+      "cooldown": "22/20/18/16/14",
+      "cost": "60/70/80/90/100",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "GangplankE",
+      "name": "Baril de poudre",
+      "description": "Gangplank place un baril de poudre à l'endroit ciblé. S'il l'attaque, le baril explose, étendant les dégâts de l'attaque dans la zone et ralentissant les ennemis.",
+      "cooldown": "0",
+      "cost": "0",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "GangplankR",
+      "name": "Tir de barrage",
+      "description": "Gangplank demande à son navire de bombarder une zone, ralentissant et blessant les ennemis.",
+      "cooldown": "160/140/120",
+      "cost": "100",
+      "range": "30000",
+      "maxRank": 3
+    }
+  ]
+}

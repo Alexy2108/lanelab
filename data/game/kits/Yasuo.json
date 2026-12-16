@@ -1,0 +1,58 @@
+{
+  "id": "Yasuo",
+  "name": "Yasuo",
+  "title": "Disgracié",
+  "tags": [
+    "Fighter",
+    "Assassin"
+  ],
+  "resource": "Impulsion",
+  "attackRange": 175,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Voie du vagabond",
+    "description": "Les chances de coup critique de Yasuo sont augmentées. De plus, Yasuo génère un bouclier quand il se déplace. Le bouclier se déclenche quand un champion ou un monstre lui inflige des dégâts."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "YasuoQ1Wrapper",
+      "name": "Tempête d'acier",
+      "description": "Donne un coup d'estoc, blessant tous les ennemis sur une ligne. À l'impact, octroie un effet Tempête menaçante pendant quelques secondes. Après avoir cumulé 2 effets, Tempête d'acier crée une tornade qui projette dans les airs. Tempête d'acier est considérée comme une attaque de base et est donc renforcée par les mêmes choses.",
+      "cooldown": "4",
+      "cost": "0",
+      "range": "475",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "YasuoW",
+      "name": "Mur de vent",
+      "description": "Crée un mur mobile qui bloque tous les projectiles ennemis pendant 4 sec.",
+      "cooldown": "25/23/21/19/17",
+      "cost": "0",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "YasuoE",
+      "name": "Cercle tranchant",
+      "description": "Yasuo se rue à travers l'ennemi ciblé, infligeant des dégâts magiques. Chaque utilisation augmente les dégâts de la ruée suivante jusqu'à un montant max. Ne peut pas être réutilisé sur le même ennemi pendant quelques secondes. Si Tempête d'acier est lancée pendant cette ruée, elle donne un coup circulaire.",
+      "cooldown": "0.5/0.4/0.3/0.2/0.1",
+      "cost": "0",
+      "range": "475",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "YasuoR",
+      "name": "Dernier soupir",
+      "description": "Bondit sur un champion ennemi projeté dans les airs et lui inflige des dégâts physiques. En outre, tous les ennemis qui étaient projetés dans les airs dans la zone sont maintenus en l'air. Remplit totalement l'Impulsion mais réinitialise tous les effets cumulés de Tempête menaçante. Ensuite, pendant une durée modérée, les coups critiques de Yasuo ont une pénétration du bonus d'armure significativement augmentée.",
+      "cooldown": "70/50/30",
+      "cost": "0",
+      "range": "1400",
+      "maxRank": 3
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Senna",
+  "name": "Senna",
+  "title": "Rédemptrice",
+  "tags": [
+    "Support",
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 600,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Absolution",
+    "description": "Lorsque des unités meurent près de Senna, leurs âmes sont parfois prises au piège dans la Brume noire. Senna peut attaquer ces âmes pour les libérer et absorber la Brume qui les retenait. La Brume renforce son canon en pierre-relique en augmentant ses dégâts d'attaque, sa portée d'attaque et ses chances de coup critique. Les attaques du canon en pierre-relique de Senna tirent plus lentement, infligent des dégâts supplémentaires et lui confèrent brièvement une partie de la vitesse de déplacement de sa cible."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SennaQ",
+      "name": "Ombre perforante",
+      "description": "Le canon en pierre-relique de Senna tire un rayon de lumière et d'ombre à travers sa cible. Ce rayon soigne les alliés et blesse les ennemis.",
+      "cooldown": "15",
+      "cost": "70/80/90/100/110",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SennaW",
+      "name": "Dernière étreinte",
+      "description": "Senna projette une vague de Brume noire. Si elle touche un ennemi, la Brume s'accroche à lui. La cible ainsi que tous les ennemis proches sont immobilisés après un court délai.",
+      "cooldown": "11",
+      "cost": "50/55/60/65/70",
+      "range": "1250",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SennaE",
+      "name": "Malédiction de la Brume noire",
+      "description": "Senna relâche la Brume accumulée dans son arme pour créer une tempête autour d'elle, ce qui la transforme en spectre. Les alliés qui entrent dans cette zone sont camouflés et prennent l'apparence d'un spectre. Les spectres ne peuvent pas être identifiés, ne peuvent pas être sélectionnés et profitent d'un bonus en vitesse de déplacement.",
+      "cooldown": "26/24.5/23/21.5/20",
+      "cost": "70",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SennaR",
+      "name": "Ténèbres aveuglantes",
+      "description": "Senna invoque les pierres-reliques de Sentinelles déchues, ouvrant son canon en pierre-relique pour former un éventail sacré d'ombre et de lumière. Elle tire alors un rayon à portée illimitée qui octroie un bouclier aux alliés touchés et inflige des dégâts aux ennemis pris dans son centre.",
+      "cooldown": "140/120/100",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

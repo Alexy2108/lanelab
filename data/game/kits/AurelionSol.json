@@ -1,0 +1,57 @@
+{
+  "id": "AurelionSol",
+  "name": "Aurelion Sol",
+  "title": "Forgeur d'étoiles",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Créateur cosmique",
+    "description": "Les compétences d'Aurelion Sol qui blessent des ennemis lui octroient de la poussière d'étoile, laquelle améliore définitivement chacune de ses compétences."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "AurelionSolQ",
+      "name": "Souffle de lumière",
+      "description": "Aurelion Sol canalise son souffle de dragon pendant quelques secondes, ce qui blesse le premier ennemi touché et inflige des dégâts secondaires réduits aux ennemis proches. Pour chaque seconde de canalisation dirigée directement sur un ennemi, la compétence inflige des dégâts supplémentaires augmentés par la quantité de poussière d'étoile collectée. Si la cible est un champion, cette compétence collecte aussi de la poussière d'étoile.",
+      "cooldown": "3",
+      "cost": "30/35/40/45/50",
+      "range": "750",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "AurelionSolW",
+      "name": "Vol astral",
+      "description": "Aurelion Sol survole le terrain dans la direction ciblée. Pendant ce temps, il peut lancer d'autres compétences. Souffle de lumière n'a plus de délai de récupération ou de durée maximale de canalisation et inflige plus de dégâts pendant le vol. Le délai de récupération restant de Vol astral est réduit chaque fois qu'un champion ennemi meurt peu après avoir été blessé par Aurelion Sol. La poussière d'étoile augmente la portée maximale de Vol astral.",
+      "cooldown": "22/20/18/16/14",
+      "cost": "50/55/60/65/70",
+      "range": "1500",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "AurelionSolE",
+      "name": "Trou noir",
+      "description": "Aurelion Sol invoque un trou noir qui blesse les ennemis et les attire lentement vers son centre. Cette compétence octroie de la poussière d'étoile chaque fois qu'un ennemi meurt dans le trou noir et à chaque seconde qu'un champion ennemi passe dans le trou noir. Le centre du trou noir exécute les ennemis qui ont moins d'un certain pourcentage de leurs PV max. La poussière d'étoile augmente la taille du trou noir et le seuil d'exécution.",
+      "cooldown": "12",
+      "cost": "90",
+      "range": "750",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "AurelionSolR",
+      "name": "Étoile finale/Apocalypse",
+      "description": "Étoile finale : Aurelion Sol fait s'abattre une étoile au sol. L'impact inflige des dégâts magiques et étourdit les ennemis tout en octroyant à Aurelion Sol de la poussière d'étoile pour chaque champion ennemi touché. Collecter suffisamment de poussière d'étoile transforme la prochaine Étoile finale d'Aurelion Sol en Apocalypse. Apocalypse : Aurelion Sol fait s'abattre au sol une étoile géante, ce qui augmente considérablement la taille de la zone d'impact, augmente les dégâts infligés et projette les ennemis dans les airs au lieu de les étourdir. Une onde de choc s'étend ensuite à partir de la bordure de la zone d'impact, ce qui blesse et ralentit les ennemis touchés. La poussière d'étoile augmente la taille de la zone d'impact d'Étoile finale et d'Apocalypse.",
+      "cooldown": "120/110/100",
+      "cost": "100",
+      "range": "1250",
+      "maxRank": 3
+    }
+  ]
+}

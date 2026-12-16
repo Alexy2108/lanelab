@@ -1,0 +1,58 @@
+{
+  "id": "Alistar",
+  "name": "Alistar",
+  "title": "Minotaure",
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Cri triomphant",
+    "description": "Alistar charge son cri en étourdissant ou en déplaçant des champions ennemis ou quand des ennemis proches meurent. Quand le cri est pleinement chargé, Alistar se soigne et soigne tous les champions alliés proches."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "Pulverize",
+      "name": "Atomisation",
+      "description": "Alistar frappe le sol, infligeant des dégâts magiques aux ennemis proches et les projetant dans les airs.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "50/55/60/65/70",
+      "range": "365",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "Headbutt",
+      "name": "Coup de tête",
+      "description": "Alistar charge une cible, lui inflige des dégâts et la fait tomber à la renverse.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "50/55/60/65/70",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "AlistarE",
+      "name": "Piétinement",
+      "description": "Alistar piétine les unités ennemies proches, ignorant les collisions avec les unités et gagnant un effet s'il blesse un champion ennemi. Au maximum d'effets cumulés, la prochaine attaque de base d'Alistar contre un champion ennemi infligera des dégâts magiques supplémentaires et étourdira la cible.",
+      "cooldown": "12/11.5/11/10.5/10",
+      "cost": "50/55/60/65/70",
+      "range": "350",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "FerociousHowl",
+      "name": "Volonté de fer",
+      "description": "Alistar lâche un puissant rugissement, dissipant tous les effets de contrôle de foule qui l'affectent et réduisant les dégâts physiques et magiques subis pendant la durée d'effet.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "1",
+      "maxRank": 3
+    }
+  ]
+}

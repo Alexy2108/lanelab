@@ -1,0 +1,57 @@
+{
+  "id": "Veigar",
+  "name": "Veigar",
+  "title": "Seigneur des maléfices",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Pouvoir maléfique phénoménal",
+    "description": "Veigar est le plus grand mal qui ait jamais frappé Runeterra, et son pouvoir est encore en pleine croissance ! Frapper un champion ennemi avec une compétence, tuer un champion ou effectuer une assistance octroie à Veigar un bonus permanent en puissance."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "VeigarBalefulStrike",
+      "name": "Coup malin",
+      "description": "Veigar lance une boule d'énergie des ténèbres, infligeant des dégâts magiques aux deux premiers ennemis touchés. Les unités tuées par cette compétence confèrent à Veigar un gain de puissance permanent.",
+      "cooldown": "6/5.5/5/4.5/4",
+      "cost": "30/35/40/45/50",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "VeigarDarkMatter",
+      "name": "Matière noire",
+      "description": "Veigar fait tomber de la matière noire pour infliger des dégâts magiques à ses adversaires. Les effets Pouvoir maléfique phénoménal cumulés réduisent le délai de récupération de Matière noire.",
+      "cooldown": "0",
+      "cost": "60/65/70/75/80",
+      "range": "950",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "VeigarEventHorizon",
+      "name": "Profanation",
+      "description": "Veigar distord l'espace dans la zone ciblée, créant une cage qui étourdit les ennemis qui la traversent.",
+      "cooldown": "20/18.5/17/15.5/14",
+      "cost": "70/75/80/85/90",
+      "range": "725",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "VeigarR",
+      "name": "Explosion primordiale",
+      "description": "Lance de l'énergie explosive sur le champion ennemi ciblé, infligeant d'importants dégâts magiques qui augmentent avec les PV manquants de la cible.",
+      "cooldown": "120/90/60",
+      "cost": "100",
+      "range": "650",
+      "maxRank": 3
+    }
+  ]
+}

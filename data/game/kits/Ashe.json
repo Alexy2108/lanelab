@@ -1,0 +1,58 @@
+{
+  "id": "Ashe",
+  "name": "Ashe",
+  "title": "Archère de givre",
+  "tags": [
+    "Marksman",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 600,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Tir givrant",
+    "description": "Les attaques d'Ashe ralentissent ses cibles et infligent des dégâts supplémentaires aux cibles affectées. Les coups critiques d'Ashe n'infligent pas de dégâts supplémentaires, mais ils appliquent un ralentissement renforcé."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "AsheQ",
+      "name": "Concentration du ranger",
+      "description": "Ashe génère des effets Concentration quand elle attaque. Une fois le maximum d'effets Concentration atteint, Ashe peut lancer Concentration du ranger pour consommer tous les effets, ce qui augmente temporairement sa vitesse d'attaque et transforme son attaque de base en une puissante volée de flèches pendant la durée de la compétence.",
+      "cooldown": "0",
+      "cost": "30",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "Volley",
+      "name": "Salve",
+      "description": "Ashe tire des flèches dans une zone conique pour infliger plus de dégâts. Elle applique aussi Tir givrant.",
+      "cooldown": "18/14.5/11/7.5/4",
+      "cost": "75/70/65/60/55",
+      "range": "1200",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "AsheSpiritOfTheHawk",
+      "name": "Rapace",
+      "description": "Ashe envoie son faucon en reconnaissance à n'importe quel endroit de la carte.",
+      "cooldown": "5",
+      "cost": "0",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "EnchantedCrystalArrow",
+      "name": "Flèche de cristal enchantée",
+      "description": "Ashe tire un trait de glace en ligne droite. Si la flèche touche un champion ennemi, elle le blesse et l'étourdit, la durée de l'étourdissement augmentant avec la distance parcourue par la flèche. De plus, les unités ennemies proches subissent des dégâts et sont ralenties.",
+      "cooldown": "100/80/60",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

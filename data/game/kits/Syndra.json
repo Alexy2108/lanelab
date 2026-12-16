@@ -1,0 +1,57 @@
+{
+  "id": "Syndra",
+  "name": "Syndra",
+  "title": "Souveraine obscure",
+  "tags": [
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Transcendance",
+    "description": "Syndra collecte des éclats de courroux quand elle gagne des niveaux et quand elle blesse des ennemis, ce qui améliore ses compétences. Sphère noire : Syndra peut stocker une charge supplémentaire. Force de la volonté : dégâts bruts supplémentaires. Dispersion des faibles : largeur augmentée et ralentit toutes les cibles. Déchaînement de puissance : exécute les cibles dont les PV sont bas."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SyndraQ",
+      "name": "Sphère noire",
+      "description": "Syndra invoque une sphère noire, infligeant des dégâts magiques. La sphère dure quelques secondes et peut être manipulée grâce aux autres compétences de Syndra.",
+      "cooldown": "7",
+      "cost": "40/45/50/55/60",
+      "range": "800",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SyndraW",
+      "name": "Force de la volonté",
+      "description": "Syndra saisit et lance une sphère noire ou un sbire ennemi, infligeant des dégâts magiques et réduisant la vitesse de déplacement des ennemis.",
+      "cooldown": "13/12/11/10/9",
+      "cost": "60/70/80/90/100",
+      "range": "925",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SyndraE",
+      "name": "Dispersion des faibles",
+      "description": "Syndra repousse les ennemis et les sphères noires, infligeant des dégâts magiques. Les ennemis frappés par les sphères noires sont étourdis.",
+      "cooldown": "17/16.5/16/15.5/15",
+      "cost": "60",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SyndraR",
+      "name": "Déchaînement de puissance",
+      "description": "Syndra bombarde un champion ennemi avec toutes ses sphères noires.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "675",
+      "maxRank": 3
+    }
+  ]
+}

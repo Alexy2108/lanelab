@@ -1,0 +1,58 @@
+{
+  "id": "Smolder",
+  "name": "Smolder",
+  "title": "Dragonnet flamboyant",
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Dragon en herbe",
+    "description": "Toucher des champions avec une compétence et éliminer des ennemis avec Boule de feu draconique octroie à Smolder un effet de Dragon en herbe. Les effets ainsi cumulés augmentent les dégâts des compétences de base de Smolder."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SmolderQ",
+      "name": "Boule de feu draconique",
+      "description": "Smolder crache du feu sur un ennemi. Au fil des effets cumulés, cette compétence devient plus puissante.",
+      "cooldown": "5.5/5/4.5/4/3.5",
+      "cost": "25",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SmolderW",
+      "name": "Atchoum !",
+      "description": "Smolder laisse échapper un adorable éternuement enflammé qui explose s'il touche des champions ennemis.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "50/55/60/65/70",
+      "range": "1500",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SmolderE",
+      "name": "Flap, flap, flap !",
+      "description": "Smolder s'envole, ignorant les obstacles et bombardant l'ennemi qui a le moins de PV.",
+      "cooldown": "24/22/20/18/16",
+      "cost": "65",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SmolderR",
+      "name": "MAMAAAN !",
+      "description": "Smolder fait appel à sa mère pour qu'elle crache du feu depuis les airs, infligeant des dégâts supplémentaires et ralentissant les ennemis au centre de son feu.",
+      "cooldown": "120/110/100",
+      "cost": "100",
+      "range": "4200",
+      "maxRank": 3
+    }
+  ]
+}

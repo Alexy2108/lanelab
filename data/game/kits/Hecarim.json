@@ -1,0 +1,58 @@
+{
+  "id": "Hecarim",
+  "name": "Hecarim",
+  "title": "Ombre de la guerre",
+  "tags": [
+    "Fighter",
+    "Tank"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Galop",
+    "description": "Les dégâts d'attaque d'Hecarim augmentent d'un montant égal à un pourcentage de sa vitesse de déplacement bonus."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "HecarimRapidSlash",
+      "name": "Carnage",
+      "description": "Hecarim tranche les ennemis proches et leur inflige des dégâts physiques. Si Hecarim blesse au moins un ennemi, il augmente les dégâts et réduit le délai de récupération des Carnages suivants.",
+      "cooldown": "4",
+      "cost": "28/26/24/22/20",
+      "range": "350",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "HecarimW",
+      "name": "Essence de la peur",
+      "description": "Hecarim gagne de l'armure et de la résistance magique. Hecarim inflige des dégâts magiques aux ennemis proches. Il regagne un nombre de PV équivalent à un pourcentage de tous les dégâts subis par ces ennemis.",
+      "cooldown": "14",
+      "cost": "50/55/60/65/70",
+      "range": "525",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "HecarimRamp",
+      "name": "Charge dévastatrice",
+      "description": "La vitesse de déplacement d'Hecarim augmente et il peut traverser les unités pendant un court instant. Sa prochaine attaque repousse la cible et inflige des dégâts physiques supplémentaires en fonction de la distance parcourue depuis l'activation de la compétence.",
+      "cooldown": "20/19/18/17/16",
+      "cost": "60",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "HecarimUlt",
+      "name": "Légion des ombres",
+      "description": "Hecarim invoque des cavaliers fantomatiques et charge devant lui, infligeant des dégâts magiques sur une ligne. À la fin de sa charge, Hecarim crée une onde de choc qui effraie les ennemis proches.",
+      "cooldown": "140/120/100",
+      "cost": "100",
+      "range": "50000",
+      "maxRank": 3
+    }
+  ]
+}

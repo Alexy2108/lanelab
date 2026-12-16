@@ -1,0 +1,58 @@
+{
+  "id": "Fizz",
+  "name": "Fizz",
+  "title": "Filou des mers",
+  "tags": [
+    "Assassin",
+    "Fighter"
+  ],
+  "resource": "Mana",
+  "attackRange": 175,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Combattant agile",
+    "description": "Fizz peut traverser les unités et profite d'un montant fixe de réduction des dégâts contre toutes les sources de dégâts."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "FizzQ",
+      "name": "Frappe de l'oursin",
+      "description": "Fizz traverse sa cible, infligeant des dégâts magiques et des effets à l'impact.",
+      "cooldown": "8/7.5/7/6.5/6",
+      "cost": "50",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "FizzW",
+      "name": "Trident marin",
+      "description": "Les attaques de Fizz font saigner ses ennemis, infligeant des dégâts magiques en plusieurs secondes. Fizz peut renforcer sa prochaine attaque pour infliger des dégâts supplémentaires, et renforcer ses attaques suivantes pour une courte durée.",
+      "cooldown": "7/6/5/4/3",
+      "cost": "30/40/50/60/70",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "FizzE",
+      "name": "Joueur/Filou",
+      "description": "Fizz saute et retombe avec grâce sur sa lance, devenant impossible à cibler. Depuis cette position, Fizz peut soit frapper le sol, soit sauter à nouveau avant de retomber.",
+      "cooldown": "16/14/12/10/8",
+      "cost": "75/80/85/90/95",
+      "range": "400",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "FizzR",
+      "name": "Pêche au gros",
+      "description": "Fizz lance un poisson qui s'accroche à tout champion qui le touche, ralentissant la cible. Après un court instant, un requin surgit du sol, projetant la cible dans les airs et repoussant les ennemis proches. Tous les ennemis touchés subissent des dégâts magiques et sont ralentis.",
+      "cooldown": "120/100/80",
+      "cost": "100",
+      "range": "1300",
+      "maxRank": 3
+    }
+  ]
+}

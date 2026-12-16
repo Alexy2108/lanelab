@@ -1,0 +1,58 @@
+{
+  "id": "Fiddlesticks",
+  "name": "Fiddlesticks",
+  "title": "Effroi nocturne",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 480,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Épouvantable épouvantail",
+    "description": "La relique de Fiddlesticks est remplacée par des Effigies d'épouvantail."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "FiddleSticksQ",
+      "name": "Terreur",
+      "description": "Si Fiddlesticks blesse un ennemi avec un sort en n'étant pas visible ou s'il cible un ennemi avec la propriété active de Terreur, il terrifie cet ennemi et le fait fuir aussi longtemps que dure l'effet.",
+      "cooldown": "15/14.5/14/13.5/13",
+      "cost": "65",
+      "range": "575",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "FiddleSticksW",
+      "name": "Moisson fructueuse",
+      "description": "Fiddlesticks draine l'essence vitale des ennemis proches, infligeant des dégâts d'exécution supplémentaires à la fin de l'effet.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "60/65/70/75/80",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "FiddleSticksE",
+      "name": "Fauchaison",
+      "description": "Fiddlesticks donne un coup de faux dans une zone, ralentissant tous les ennemis touchés et réduisant au silence ceux touchés au centre de la zone.",
+      "cooldown": "10/9/8/7/6",
+      "cost": "40/45/50/55/60",
+      "range": "850",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "FiddleSticksR",
+      "name": "Rafale de corbeaux",
+      "description": "Une nuée de corbeaux tourbillonne sauvagement autour de Fiddlesticks, infligeant des dégâts par seconde à toutes les unités ennemies dans la zone.",
+      "cooldown": "140/110/80",
+      "cost": "100",
+      "range": "800",
+      "maxRank": 3
+    }
+  ]
+}

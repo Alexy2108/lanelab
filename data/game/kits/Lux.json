@@ -1,0 +1,58 @@
+{
+  "id": "Lux",
+  "name": "Lux",
+  "title": "Dame de lumière",
+  "tags": [
+    "Mage",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 330,
+  "passive": {
+    "name": "Illumination",
+    "description": "Les compétences de Lux infligeant des dégâts chargent la cible en énergie pendant quelques secondes. La prochaine attaque de Lux embrase l'énergie, infligeant des dégâts magiques supplémentaires à la cible (en fonction du niveau de Lux)."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "LuxLightBinding",
+      "name": "Entrave de lumière",
+      "description": "Lux projette une sphère de lumière qui immobilise et blesse jusqu'à deux unités ennemies.",
+      "cooldown": "10",
+      "cost": "50",
+      "range": "1175",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "LuxPrismaticWave",
+      "name": "Barrière prismatique",
+      "description": "Lux lance son bâton et courbe la lumière autour des cibles alliées touchées, les protégeant contre les dégâts.",
+      "cooldown": "12/11.5/11/10.5/10",
+      "cost": "60/65/70/75/80",
+      "range": "1150",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "LuxLightStrikeKugel",
+      "name": "Anomalie radieuse",
+      "description": "Crée une anomalie composée de lumière dans une zone, ralentissant les ennemis proches. Lux peut la faire exploser pour blesser les ennemis dans la zone d'effet.",
+      "cooldown": "10/9.5/9/8.5/8",
+      "cost": "70/80/90/100/110",
+      "range": "1100",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "LuxR",
+      "name": "Éclat final",
+      "description": "Après avoir chargé de l'énergie, Lux tire un rayon lumineux qui inflige des dégâts à toutes les cibles dans la zone. En outre, Éclat final déclenche la compétence passive de Lux et rafraîchit la durée du sortilège d'Illumination.",
+      "cooldown": "60/50/40",
+      "cost": "100",
+      "range": "3340",
+      "maxRank": 3
+    }
+  ]
+}

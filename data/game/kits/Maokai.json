@@ -1,0 +1,58 @@
+{
+  "id": "Maokai",
+  "name": "Maokai",
+  "title": "Tréant torturé",
+  "tags": [
+    "Tank",
+    "Support"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Sève magique",
+    "description": "L'attaque de base de Maokai a un effet qui lui rend des PV et qui inflige des dégâts supplémentaires, avec un délai de récupération modéré. Chaque fois que Maokai lance une compétence ou est touché par une compétence ennemie, ce délai de récupération est réduit."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "MaokaiQ",
+      "name": "Coup de ronces",
+      "description": "Maokai projette les ennemis proches en arrière avec une onde de choc, leur infligeant des dégâts magiques et les ralentissant.",
+      "cooldown": "7/6.5/6/5.5/5",
+      "cost": "40",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "MaokaiW",
+      "name": "Croissance torturée",
+      "description": "Maokai se transforme en une masse de racines mouvantes, devenant impossible à cibler et fonçant sur la cible. À l'arrivée, il immobilise la cible.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "60",
+      "range": "525",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "MaokaiE",
+      "name": "Jet d'arbrisseau",
+      "description": "Maokai envoie un arbrisseau qui surveille une zone. Plus efficace dans les hautes herbes.",
+      "cooldown": "18/17/16/15/14",
+      "cost": "60/65/70/75/80",
+      "range": "1100",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "MaokaiR",
+      "name": "Emprise de la nature",
+      "description": "Maokai invoque un colossal mur de ronces et d'épines qui avance lentement, blessant et immobilisant les ennemis sur son chemin.",
+      "cooldown": "130/110/90",
+      "cost": "100",
+      "range": "3000",
+      "maxRank": 3
+    }
+  ]
+}

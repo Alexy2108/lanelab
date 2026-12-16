@@ -1,0 +1,58 @@
+{
+  "id": "Soraka",
+  "name": "Soraka",
+  "title": "Enfant des étoiles",
+  "tags": [
+    "Support",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Salut",
+    "description": "Soraka court plus vite en direction des alliés affaiblis à proximité."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "SorakaQ",
+      "name": "Appel de l'étoile",
+      "description": "Une étoile s'abat à l'endroit ciblé, infligeant des dégâts magiques et ralentissant les ennemis. Si un champion ennemi est touché par Appel de l'étoile, Soraka récupère des PV.",
+      "cooldown": "8/7/6/5/4",
+      "cost": "45/50/55/60/65",
+      "range": "810",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "SorakaW",
+      "name": "Infusion astrale",
+      "description": "Soraka sacrifie une partie de ses PV pour soigner un autre champion allié.",
+      "cooldown": "6/5/4/3/2",
+      "cost": "40/45/50/55/60",
+      "range": "550",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "SorakaE",
+      "name": "Équinoxe",
+      "description": "Crée une zone qui réduit au silence tous les ennemis s'y trouvant. Quand la zone disparaît, tous les ennemis qui s'y trouvent encore sont immobilisés.",
+      "cooldown": "20/19/18/17/16",
+      "cost": "70/75/80/85/90",
+      "range": "925",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "SorakaR",
+      "name": "Souhait",
+      "description": "Soraka remplit ses alliés d'espoir, ce qui rend immédiatement des PV à tous les champions alliés et à elle-même.",
+      "cooldown": "150/135/120",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

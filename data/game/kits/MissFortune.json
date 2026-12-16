@@ -1,0 +1,58 @@
+{
+  "id": "MissFortune",
+  "name": "Miss Fortune",
+  "title": "Chasseuse de primes",
+  "tags": [
+    "Marksman",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 550,
+  "moveSpeed": 325,
+  "passive": {
+    "name": "Cœur volage",
+    "description": "Miss Fortune inflige des dégâts physiques supplémentaires quand elle attaque une nouvelle cible."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "MissFortuneRicochetShot",
+      "name": "Doublé",
+      "description": "Miss Fortune tire une balle sur une cible, blessant cette cible et celle qui se trouve derrière. Les deux coups peuvent aussi appliquer Cœur volage.",
+      "cooldown": "7/6/5/4/3",
+      "cost": "40",
+      "range": "650",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "MissFortuneViciousStrikes",
+      "name": "Fanfaronne",
+      "description": "Miss Fortune augmente passivement sa vitesse de déplacement quand elle n'est pas attaquée. Cette compétence peut être activée pour recevoir un bonus en vitesse d'attaque pendant un court instant. Quand cette compétence est en récupération, Cœur volage réduit le délai de récupération restant de Fanfaronne.",
+      "cooldown": "12",
+      "cost": "45",
+      "range": "600",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "MissFortuneScattershot",
+      "name": "Pluie de balles",
+      "description": "Miss Fortune révèle une zone avec une pluie de balles, infligeant des vagues de dégâts aux ennemis et les ralentissant.",
+      "cooldown": "18/17/16/15/14",
+      "cost": "80",
+      "range": "1000",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "MissFortuneBulletTime",
+      "name": "Barrage de plomb",
+      "description": "Miss Fortune déchaîne un déluge de balles dans un cône devant elle, infligeant d'importants dégâts aux ennemis. Chaque vague de Barrage de plomb peut infliger des coups critiques.",
+      "cooldown": "120/110/100",
+      "cost": "100",
+      "range": "25000",
+      "maxRank": 3
+    }
+  ]
+}

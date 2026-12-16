@@ -1,0 +1,58 @@
+{
+  "id": "Chogath",
+  "name": "Cho'Gath",
+  "title": "Terreur noire",
+  "tags": [
+    "Tank",
+    "Mage"
+  ],
+  "resource": "Mana",
+  "attackRange": 125,
+  "moveSpeed": 345,
+  "passive": {
+    "name": "Carnivore",
+    "description": "Lorsque Cho'Gath élimine une unité, il regagne des PV et du mana. Le nombre de PV et points de mana restaurés augmente avec le niveau de Cho'Gath."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "Rupture",
+      "name": "Rupture",
+      "description": "Fracasse le sol de la zone ciblée et envoie les ennemis dans les airs, leur infligeant des dégâts et les ralentissant.",
+      "cooldown": "6",
+      "cost": "50",
+      "range": "950",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "FeralScream",
+      "name": "Cri sauvage",
+      "description": "Cho'Gath pousse un cri terrible dans une zone conique, infligeant des dégâts magiques et réduisant les ennemis au silence pendant quelques secondes.",
+      "cooldown": "11/10.5/10/9.5/9",
+      "cost": "70/75/80/85/90",
+      "range": "300",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "VorpalSpikes",
+      "name": "Piques vorpales",
+      "description": "Les attaques de Cho'Gath lancent des piques mortelles qui blessent et ralentissent tous les ennemis devant lui.",
+      "cooldown": "8/7/6/5/4",
+      "cost": "30",
+      "range": "40",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "Feast",
+      "name": "Festin",
+      "description": "Dévore une unité ennemie, infligeant d'importants dégâts bruts. Si la cible est tuée, Cho'Gath grandit et voit ses PV max augmenter.",
+      "cooldown": "80/70/60",
+      "cost": "100",
+      "range": "175",
+      "maxRank": 3
+    }
+  ]
+}

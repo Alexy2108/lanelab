@@ -1,0 +1,58 @@
+{
+  "id": "Mordekaiser",
+  "name": "Mordekaiser",
+  "title": "Revenant de fer",
+  "tags": [
+    "Fighter",
+    "Mage"
+  ],
+  "resource": "Bouclier",
+  "attackRange": 175,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Vortex de ténèbres",
+    "description": "Après 3 attaques ou compétences contre des champions ou des monstres, Mordekaiser gagne un puissant halo de dégâts et augmente sa vitesse de déplacement."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "MordekaiserQ",
+      "name": "Oblitération",
+      "description": "Mordekaiser frappe le sol avec sa massue, infligeant des dégâts à tous les ennemis touchés. Les dégâts sont augmentés si un seul ennemi est touché.",
+      "cooldown": "8/7/6/5/4",
+      "cost": "0",
+      "range": "675",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "MordekaiserW",
+      "name": "Indestructible",
+      "description": "Mordekaiser stocke une partie des dégâts qu'il inflige et qu'il subit pour créer un bouclier. Il peut consommer ce bouclier pour récupérer des PV.",
+      "cooldown": "12/11/10/9/8",
+      "cost": "0",
+      "range": "25000",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "MordekaiserE",
+      "name": "Emprise funeste",
+      "description": "Mordekaiser attire tous les ennemis qui se trouvent dans une zone.",
+      "cooldown": "16/14/12/10/8",
+      "cost": "0",
+      "range": "700",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "MordekaiserR",
+      "name": "Royaume des morts",
+      "description": "Mordekaiser entraîne sa victime avec lui dans une autre dimension et lui vole une partie de ses stats. S'il la tue, il garde ces stats jusqu'à la réapparition de sa victime.",
+      "cooldown": "120/110/100",
+      "cost": "0",
+      "range": "650",
+      "maxRank": 3
+    }
+  ]
+}

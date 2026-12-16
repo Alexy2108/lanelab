@@ -1,0 +1,58 @@
+{
+  "id": "Lucian",
+  "name": "Lucian",
+  "title": "Purificateur",
+  "tags": [
+    "Marksman",
+    "Assassin"
+  ],
+  "resource": "Mana",
+  "attackRange": 500,
+  "moveSpeed": 335,
+  "passive": {
+    "name": "Pistolero",
+    "description": "Quand Lucian utilise une compétence, sa prochaine attaque devient un double-tir. Quand Lucian est soigné par un allié, quand il reçoit un bouclier de la part d'un allié ou quand un champion ennemi proche est immobilisé, ses 2 prochaines attaques de base infligeront des dégâts magiques supplémentaires."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "LucianQ",
+      "name": "Lumière perforante",
+      "description": "Lucian tire un rayon lumineux qui transperce une cible.",
+      "cooldown": "9/8/7/6/5",
+      "cost": "48/56/64/72/80",
+      "range": "500",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "LucianW",
+      "name": "Flamboiement",
+      "description": "Lucian tire un projectile qui provoque une explosion en forme d'étoile, marquant et révélant brièvement les ennemis. Lucian augmente sa vitesse de déplacement quand il attaque les ennemis marqués.",
+      "cooldown": "14/13/12/11/10",
+      "cost": "60",
+      "range": "900",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "LucianE",
+      "name": "Poursuite inlassable",
+      "description": "Lucian fonce sur une courte distance. Pistolero réduit le délai de récupération de Poursuite inlassable.",
+      "cooldown": "16/15.5/15/14.5/14",
+      "cost": "32/24/16/8/0",
+      "range": "445",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "LucianR",
+      "name": "Déluge de balles",
+      "description": "Lucian tire un déluge de balles avec ses armes.",
+      "cooldown": "110/100/90",
+      "cost": "100",
+      "range": "1400",
+      "maxRank": 3
+    }
+  ]
+}

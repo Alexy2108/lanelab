@@ -1,0 +1,57 @@
+{
+  "id": "Graves",
+  "name": "Graves",
+  "title": "Hors-la-loi",
+  "tags": [
+    "Marksman"
+  ],
+  "resource": "Mana",
+  "attackRange": 425,
+  "moveSpeed": 340,
+  "passive": {
+    "name": "Nouvelle destinée",
+    "description": "Le fusil de Graves dispose de propriétés uniques. Graves doit recharger quand il n'a plus de munitions. Chaque attaque tire 4 balles qui ne traversent pas les unités. Les unités touchées par plusieurs balles sont repoussées (sauf les champions)."
+  },
+  "spells": [
+    {
+      "key": "Q",
+      "id": "GravesQLineSpell",
+      "name": "Terminus",
+      "description": "Graves tire un projectile qui explose au bout de 1 sec, ou quand il entre en contact avec un obstacle.",
+      "cooldown": "13/11.25/9.5/7.75/6",
+      "cost": "80",
+      "range": "925",
+      "maxRank": 5
+    },
+    {
+      "key": "W",
+      "id": "GravesSmokeGrenade",
+      "name": "Écran de fumée",
+      "description": "Graves tire une grenade fumigène qui produit un nuage de fumée réduisant le champ de vision. Les ennemis touchés par l'impact initial subissent des dégâts magiques et sont brièvement ralentis.",
+      "cooldown": "26/24/22/20/18",
+      "cost": "70/75/80/85/90",
+      "range": "950",
+      "maxRank": 5
+    },
+    {
+      "key": "E",
+      "id": "GravesMove",
+      "name": "Ruée vers l'or",
+      "description": "Graves charge devant lui et profite d'un bonus en armure et en résistance magique pendant quelques secondes. Si Graves fonce vers un champion ennemi, il gagne deux effets Nerfs d'acier au lieu d'un. Lorsqu'il touche des ennemis avec ses attaques de base, le délai de récupération de cette compétence est réduit et le bonus est actualisé.",
+      "cooldown": "16/15/14/13/12",
+      "cost": "40",
+      "range": "425",
+      "maxRank": 5
+    },
+    {
+      "key": "R",
+      "id": "GravesChargeShot",
+      "name": "Dégâts collatéraux",
+      "description": "Graves tire un obus explosif qui inflige de lourds dégâts au premier champion touché. Lorsque l'obus touche un champion ou arrive au bout de sa course, il explose et inflige des dégâts dans une zone en forme de cône.",
+      "cooldown": "100/80/60",
+      "cost": "100",
+      "range": "1000",
+      "maxRank": 3
+    }
+  ]
+}
