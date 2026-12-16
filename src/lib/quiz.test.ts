@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import type { ChampionBundle } from '../data/app-types.ts'
 import { makeGuide, makeKit, makeLesson, makeMatchup } from '../test/fixtures.ts'
 import {
-  BOX_INTERVAL_DAYS, cardsFromBundle, cardsFromLessons, deckStats, grade, hash, isDue, pickSession, RETRY_DELAY_MS,
+  BOX_INTERVAL_DAYS, cardsFromBundle, cardsFromLessons, deckCards, deckStats, grade, hash, isDue, pickSession, RETRY_DELAY_MS,
 } from './quiz.ts'
 import type { Card } from './quiz.ts'
 import type { CardProgress } from './state.ts'
@@ -134,5 +134,27 @@ describe('deckStats', () => {
       ailleurs: { box: 2, due: 0, seen: 1, known: 1, updatedAt: 0 },
     }, NOW)
     expect(stats).toEqual({ total: 4, fresh: 1, due: 2, mastered: 2, boxes: [1, 0, 0, 1, 1] })
+  })
+})
+
+describe('deckCards', () => {
+  const cards = [...cardsFromBundle(bundle(), names), ...cardsFromLessons([makeLesson()])]
+  const none = { favorites: new Set<string>(), weak: new Set<string>() }
+  it('filtre par champion, matchup, leçon et fondamentaux', () => {
+    expect(deckCards('all', cards, none)).toHaveLength(cards.length)
+    expect(deckCards('champion:Katarina', cards, none)).toHaveLength(cards.length - 1)
+    expect(deckCards('champion:Zed', cards, none)).toEqual([])
+    expect(deckCards('matchup:Katarina/mid/Zed', cards, none).every((c) => c.matchup === 'Katarina/mid/Zed')).toBe(true)
+    expect(deckCards('matchup:Katarina/mid/Zed', cards, none)).toHaveLength(4)
+    expect(deckCards('fundamentals', cards, none).map((c) => c.kind)).toEqual(['lesson'])
+    expect(deckCards('lesson:gestion-de-vague', cards, none)).toHaveLength(1)
+    expect(deckCards('inconnu', cards, none)).toEqual([])
+  })
+  it('suit les favoris et les matchups au bilan négatif', () => {
+    const ctx = { favorites: new Set(['Katarina/mid/Ahri']), weak: new Set(['Katarina/mid/Zed']) }
+    expect(deckCards('favorites', cards, ctx).every((c) => c.matchup === 'Katarina/mid/Ahri')).toBe(true)
+    expect(deckCards('favorites', cards, ctx).length).toBeGreaterThan(0)
+    expect(deckCards('weak', cards, ctx).every((c) => c.matchup === 'Katarina/mid/Zed')).toBe(true)
+    expect(deckCards('favorites', cards, none)).toEqual([])
   })
 })

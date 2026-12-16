@@ -172,3 +172,31 @@ export function deckStats(cards: readonly Card[], progress: Readonly<Record<stri
   }
   return stats
 }
+
+// ───────────────────────────── paquets ─────────────────────────────────────
+
+export interface DeckContext {
+  /** Clés de matchup en favori. */
+  favorites: ReadonlySet<string>
+  /** Clés de matchup où mon bilan est négatif. */
+  weak: ReadonlySet<string>
+}
+
+/**
+ * Cartes d'un paquet. Identifiants : "all", "champion:<Id>", "favorites", "weak",
+ * "fundamentals", "matchup:<clé>", "lesson:<id>".
+ */
+export function deckCards(deck: string, cards: readonly Card[], context: DeckContext): Card[] {
+  const [kind, ...rest] = deck.split(':')
+  const arg = rest.join(':')
+  switch (kind) {
+    case 'all': return [...cards]
+    case 'champion': return cards.filter((c) => c.champion === arg)
+    case 'favorites': return cards.filter((c) => c.matchup !== undefined && context.favorites.has(c.matchup))
+    case 'weak': return cards.filter((c) => c.matchup !== undefined && context.weak.has(c.matchup))
+    case 'fundamentals': return cards.filter((c) => c.kind === 'lesson')
+    case 'matchup': return cards.filter((c) => c.matchup === arg)
+    case 'lesson': return cards.filter((c) => c.lesson === arg)
+    default: return []
+  }
+}
