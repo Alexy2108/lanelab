@@ -137,6 +137,15 @@ function learnResource(): Resource<LearnBundle> {
   return resource('learn', () => (loader ? loader() : Promise.resolve(EMPTY_LEARN)))
 }
 
+/** Commence à charger le lot d'un de mes champions, pour que sa page s'affiche d'un coup. */
+export function preloadBundle(id: string): void {
+  if (isMine(id)) bundleResource(id)
+}
+/** Idem pour la section Apprendre (leçons, draft, après-game). */
+export function preloadLearn(): void {
+  learnResource()
+}
+
 /** Lot d'un de mes champions (fiches, guide, stats, kits). */
 export const useBundle = (id: string): Loaded<ChampionBundle> => useResource(bundleResource(id))
 /** Leçons, aide à la draft et checklist d'après-game. */

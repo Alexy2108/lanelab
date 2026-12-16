@@ -1,6 +1,7 @@
 /** Petits composants d'interface partagés. */
-import { useEffect, useId, useRef } from 'react'
-import type { ButtonHTMLAttributes, ReactNode } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
+import type { ButtonHTMLAttributes, CSSProperties, ReactNode } from 'react'
+import { reducedMotion } from '../app/motion.ts'
 import type { DifficultyLevel } from '../data/app-types.ts'
 import { DIFFICULTY_LABELS } from '../data/constants.ts'
 import { Icon } from './Icon.tsx'
@@ -56,10 +57,11 @@ export function DifficultyMark({ level }: { level: DifficultyLevel }) {
   )
 }
 
-export function DifficultyPill({ level }: { level: DifficultyLevel }) {
+/** `fill` : les barres montent une à une à l'affichage (en-tête de fiche). */
+export function DifficultyPill({ level, fill = false }: { level: DifficultyLevel; fill?: boolean }) {
   return (
     <span className={`pill diff-pill diff--${level}`}>
-      <span className={`diff diff--${level}`} aria-hidden="true">
+      <span className={`diff diff--${level}${fill ? ' diff--fill' : ''}`} aria-hidden="true">
         {[1, 2, 3, 4, 5].map((i) => (
           <i key={i} className={i <= level ? 'on' : undefined} />
         ))}
@@ -136,8 +138,8 @@ export function Collapsible({ title, open, onToggle, locked = false, count, chil
           </button>
         )}
       </h3>
-      <div id={id} className="fold__body" hidden={!shown}>
-        {children}
+      <div id={id} className="fold__body">
+        <div className="fold__inner">{children}</div>
       </div>
     </section>
   )
@@ -182,14 +184,35 @@ interface SegmentedProps<T extends string> {
 }
 
 export function Segmented<T extends string>({ label, value, options, onChange }: SegmentedProps<T>) {
+  const index = Math.max(0, options.findIndex((o) => o.value === value))
   return (
-    <div className="segmented" role="group" aria-label={label}>
+    <div className="segmented" role="group" aria-label={label} style={{ '--n': options.length, '--i': index } as CSSProperties}>
       {options.map((o) => (
         <button type="button" key={o.value} className="segmented__btn" aria-pressed={o.value === value} onClick={() => onChange(o.value)}>
           {o.label}
         </button>
       ))}
     </div>
+  )
+}
+
+interface SwitchProps {
+  label: string
+  hint?: string
+  checked: boolean
+  onChange: (checked: boolean) => void
+}
+
+/** Interrupteur : toute la ligne est la cible du toucher. */
+export function Switch({ label, hint, checked, onChange }: SwitchProps) {
+  return (
+    <button type="button" role="switch" className="switch" aria-checked={checked} onClick={() => onChange(!checked)}>
+      <span className="switch__text">
+        <span className="switch__label">{label}</span>
+        {hint && <span className="switch__hint">{hint}</span>}
+      </span>
+      <span className="switch__track" aria-hidden="true" />
+    </button>
   )
 }
 
@@ -202,15 +225,36 @@ interface DialogProps {
   children: ReactNode
 }
 
+/** Durée de la sortie (voir `.dialog.is-closing`). */
+const DIALOG_CLOSE_MS = 150
+
 /** Feuille en bas d'écran sur mobile, boîte centrée sur grand écran. S'appuie sur <dialog> natif. */
 export function Dialog({ open, onClose, title, children }: DialogProps) {
   const ref = useRef<HTMLDialogElement>(null)
   const titleId = useId()
+  // Le contenu reste affiché le temps que la feuille redescende.
+  const [shown, setShown] = useState(open)
+  if (open && !shown) setShown(true)
   useEffect(() => {
     const dialog = ref.current
     if (!dialog) return
-    if (open && !dialog.open) dialog.showModal()
-    if (!open && dialog.open) dialog.close()
+    if (open) {
+      dialog.classList.remove('is-closing')
+      if (!dialog.open) dialog.showModal()
+      return
+    }
+    if (!dialog.open || reducedMotion()) {
+      if (dialog.open) dialog.close()
+      setShown(false)
+      return
+    }
+    dialog.classList.add('is-closing')
+    const timer = setTimeout(() => {
+      dialog.classList.remove('is-closing')
+      dialog.close()
+      setShown(false)
+    }, DIALOG_CLOSE_MS)
+    return () => clearTimeout(timer)
   }, [open])
   return (
     <dialog
@@ -218,11 +262,16 @@ export function Dialog({ open, onClose, title, children }: DialogProps) {
       className="dialog"
       aria-labelledby={titleId}
       onClose={onClose}
+      onCancel={(e) => {
+        // Échap : même sortie animée que le bouton « Fermer ».
+        e.preventDefault()
+        onClose()
+      }}
       onClick={(e) => {
         if (e.target === ref.current) onClose()
       }}
     >
-      {open && (
+      {shown && (
         <div className="dialog__panel">
           <header className="dialog__head">
             <h2 id={titleId}>{title}</h2>

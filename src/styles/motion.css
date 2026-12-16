@@ -1,0 +1,232 @@
+/*
+ * Mouvement partagé : transitions de vue entre les pages, entrées de listes, apparitions.
+ * Les réponses au toucher sont avec chaque composant. Tout se coupe en mouvement réduit (base.css).
+ */
+
+/* ── Transitions de vue (navigation, thème) ── */
+/*
+ * La barre d'onglets, la barre du haut (mobile) et les messages gardent leur place pendant que
+ * le contenu bouge : chacun est capturé à part. `data-vt` sur <html> dit quel mouvement jouer.
+ */
+@supports (view-transition-name: none) {
+  .nav {
+    view-transition-name: nav;
+  }
+  .nav__indicator {
+    view-transition-name: nav-indicator;
+  }
+  .toasts {
+    view-transition-name: toasts;
+  }
+  @media (max-width: 899.98px) {
+    .topbar {
+      view-transition-name: topbar;
+    }
+  }
+}
+
+::view-transition-group(*) {
+  animation-duration: 260ms;
+  animation-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: 200ms;
+  animation-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+/* Le portrait qui voyage : une seule image nette, pas un fondu entre deux tailles. */
+::view-transition-group(hero) {
+  animation-duration: 300ms;
+  animation-timing-function: cubic-bezier(0.3, 1.2, 0.4, 1);
+}
+::view-transition-old(hero) {
+  animation: none;
+  opacity: 0;
+}
+::view-transition-new(hero) {
+  animation: none;
+}
+::view-transition-old(hero),
+::view-transition-new(hero) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* L'indicateur d'onglet glisse d'un onglet à l'autre. */
+::view-transition-old(nav-indicator) {
+  animation: none;
+  opacity: 0;
+}
+::view-transition-new(nav-indicator) {
+  animation: none;
+}
+::view-transition-group(nav-indicator) {
+  animation-duration: 280ms;
+  animation-timing-function: cubic-bezier(0.3, 1.3, 0.5, 1);
+}
+
+@keyframes vt-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes vt-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(1.75rem);
+  }
+}
+@keyframes vt-out-left {
+  to {
+    opacity: 0;
+    transform: translateX(-1.25rem);
+  }
+}
+@keyframes vt-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-1.75rem);
+  }
+}
+@keyframes vt-out-right {
+  to {
+    opacity: 0;
+    transform: translateX(1.25rem);
+  }
+}
+@keyframes vt-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(2.5rem);
+  }
+}
+@keyframes vt-out-down {
+  to {
+    opacity: 0;
+    transform: translateY(2.5rem);
+  }
+}
+@keyframes vt-out-back {
+  to {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+@keyframes vt-in-front {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+/* Vers un détail : la page arrive de la droite. Retour : elle repart par là. */
+html[data-vt='forward']::view-transition-old(root) {
+  animation: vt-out-left 160ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+html[data-vt='forward']::view-transition-new(root) {
+  animation: vt-in-right 260ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+html[data-vt='back']::view-transition-old(root) {
+  animation: vt-out-right 160ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+html[data-vt='back']::view-transition-new(root) {
+  animation: vt-in-left 260ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+/* D'un onglet à l'autre : un glissement plus court, dans le sens de la barre. */
+html[data-vt='tab-next']::view-transition-old(root),
+html[data-vt='tab-prev']::view-transition-old(root) {
+  animation: vt-out 120ms linear both;
+}
+html[data-vt='tab-next']::view-transition-new(root) {
+  animation: vt-in-right 220ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+html[data-vt='tab-prev']::view-transition-new(root) {
+  animation: vt-in-left 220ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+/* Mode en game : il monte par-dessus l'app, puis redescend. */
+html[data-vt='rise']::view-transition-old(root) {
+  animation: vt-out-back 200ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+html[data-vt='rise']::view-transition-new(root) {
+  animation: vt-in-up 280ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+html[data-vt='sink']::view-transition-old(root) {
+  animation: vt-out-down 200ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+html[data-vt='sink']::view-transition-new(root) {
+  animation: vt-in-front 260ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+html[data-vt='rise']::view-transition-old(nav) {
+  animation: vt-out-down 200ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+html[data-vt='sink']::view-transition-new(nav) {
+  animation: vt-in-up 260ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+/* Changement de thème : fondu de tout l'écran. */
+html[data-vt='theme']::view-transition-old(*),
+html[data-vt='theme']::view-transition-new(*) {
+  animation-duration: 280ms;
+  animation-timing-function: ease;
+}
+
+/* ── Entrées de listes ── */
+/*
+ * `data-stagger` n'est présent que le temps du premier affichage d'une liste (voir `useStagger`) :
+ * les éléments montent en cascade, l'indice `--i` est plafonné pour qu'une grande grille reste brève.
+ */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+[data-stagger] > * {
+  animation: rise-in 240ms var(--ease) both;
+  animation-delay: calc(min(var(--i, 0), 14) * 16ms);
+}
+/* Au retour, on retrouve la page telle qu'on l'a laissée : pas de cascade. */
+html[data-vt='back'] [data-stagger] > *,
+html[data-vt='sink'] [data-stagger] > * {
+  animation: none;
+}
+
+/* ── Apparition à l'arrivée à l'écran (voir `useReveal`) ── */
+[data-reveal='wait'] {
+  opacity: 0;
+}
+[data-reveal='in'] {
+  animation: rise-in 300ms var(--ease) both;
+}
+
+/* ── Petits effets partagés ── */
+@keyframes pop {
+  0% {
+    transform: scale(0.6);
+  }
+  55% {
+    transform: scale(1.18);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes grow-x {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes grow-y {
+  from {
+    transform: scaleY(0);
+  }
+}

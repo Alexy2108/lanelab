@@ -293,16 +293,20 @@ p.setup__sub {
   background: var(--go-soft);
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--go) 40%, transparent);
 }
-.result__btn--win:hover {
-  background: color-mix(in srgb, var(--go) 18%, transparent);
+@media (hover: hover) {
+  .result__btn--win:hover {
+    background: color-mix(in srgb, var(--go) 18%, transparent);
+  }
 }
 .result__btn--loss {
   color: var(--danger);
   background: var(--danger-soft);
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--danger) 40%, transparent);
 }
-.result__btn--loss:hover {
-  background: color-mix(in srgb, var(--danger) 18%, transparent);
+@media (hover: hover) {
+  .result__btn--loss:hover {
+    background: color-mix(in srgb, var(--danger) 18%, transparent);
+  }
 }
 .result__hint {
   margin-top: 0.625rem;
