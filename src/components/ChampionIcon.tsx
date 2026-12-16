@@ -58,11 +58,19 @@ type GameKind = 'items' | 'runes' | 'summoners'
  * Sans aucune image de ce type dans le build, rien n'est affiché ; s'il en manque une seule
  * (nom inconnu, téléchargement raté), un emplacement vide garde les lignes alignées.
  */
-export function GameIcon({ kind, id, className = '' }: { kind: GameKind; id: string | number | undefined; className?: string }) {
+interface GameIconProps {
+  kind: GameKind
+  id: string | number | undefined
+  className?: string
+  /** Sans image : rien du tout, au lieu de l'emplacement vide (là où aucun alignement n'est à garder). */
+  optional?: boolean
+}
+
+export function GameIcon({ kind, id, className = '', optional = false }: GameIconProps) {
   const url = imageUrl(kind, id)
   const [failed, setFailed] = useState(false)
   if (!hasImages(kind)) return null
-  if (!url || failed) return <span className={`gicon gicon--none ${className}`} aria-hidden="true" />
+  if (!url || failed) return optional ? null : <span className={`gicon gicon--none ${className}`} aria-hidden="true" />
   return <img className={`gicon gicon--${kind} ${className}`} src={url} alt="" loading="lazy" decoding="async" draggable={false} onError={() => setFailed(true)} />
 }
 
@@ -89,6 +97,22 @@ export function SummonerLabel({ id }: { id: SummonerKey }) {
     <span className="glabel">
       <GameIcon kind="summoners" id={id} />
       {summonerName(id)}
+    </span>
+  )
+}
+
+/**
+ * « Moi contre eux » en portraits : mon champion, puis l'adversaire (ou les deux de la botlane).
+ * Décoratif : les noms sont toujours écrits à côté.
+ */
+export function Versus({ me, enemies, size = 1.75 }: { me: string; enemies: readonly string[]; size?: number }) {
+  return (
+    <span className="versus" aria-hidden="true">
+      <ChampionIcon id={me} size={size} />
+      {enemies.length > 0 && <span className="versus__vs">vs</span>}
+      {enemies.map((id) => (
+        <ChampionIcon key={id} id={id} size={size} />
+      ))}
     </span>
   )
 }

@@ -29,6 +29,8 @@ export const HAPTIC = {
 /** Fait vibrer l'appareil si l'API existe (Android) et si le réglage « Vibrations » est actif. */
 export function buzz(pattern: number | readonly number[]): void {
   if (!prefs.get().vibrations) return
+  // Sans geste préalable de l'utilisateur, le navigateur refuse la vibration et le signale en erreur.
+  if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return
   try {
     navigator.vibrate?.(pattern as number | number[])
   } catch {
@@ -133,9 +135,11 @@ export function useCountUp(target: number, options: { from?: number; duration?: 
     if (from === target || typeof requestAnimationFrame !== 'function') return
     const length = reducedMotion() ? 0 : duration
     let frame = 0
-    const t0 = performance.now()
+    // L'horodatage d'une image peut précéder l'appel : on part de la première image, et on borne.
+    let t0 = -1
     const tick = (now: number) => {
-      const p = length === 0 ? 1 : Math.min(1, (now - t0) / length)
+      if (t0 < 0) t0 = now
+      const p = length === 0 ? 1 : Math.min(1, Math.max(0, (now - t0) / length))
       const value = p === 1 ? target : from + (target - from) * (1 - (1 - p) ** 3)
       current.current = value
       setShown(value)

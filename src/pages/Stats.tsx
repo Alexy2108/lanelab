@@ -1,5 +1,6 @@
 /** Suivi : bilan global, par champion et par matchup, parties récentes. */
 import { useMemo, useState } from 'react'
+import type { CSSProperties } from 'react'
 import { MINE, championName } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
 import { act, useAppState } from '../app/stores.ts'
@@ -120,7 +121,7 @@ export function StatsPage() {
               <span className="grow">
                 <span className="list__title">{championName(c.id)}</span>
                 <span className="meter meter--wr" aria-hidden="true">
-                  <i style={{ width: `${rate * 100}%` }} />
+                  <i style={{ '--p': rate } as CSSProperties} />
                 </span>
               </span>
               <span className="statcell num">

@@ -1,7 +1,7 @@
 /** Petits composants d'interface partagés. */
 import { useEffect, useId, useRef, useState } from 'react'
 import type { ButtonHTMLAttributes, CSSProperties, ReactNode } from 'react'
-import { reducedMotion } from '../app/motion.ts'
+import { reducedMotion, useStagger } from '../app/motion.ts'
 import type { DifficultyLevel } from '../data/app-types.ts'
 import { DIFFICULTY_LABELS } from '../data/constants.ts'
 import { Icon } from './Icon.tsx'
@@ -360,6 +360,17 @@ export function Dialog({ open, onClose, title, children }: DialogProps) {
 }
 
 // ───────────────────────────── divers ──────────────────────────────────────
+
+/** Liste bordée (`.list`) dont les lignes entrent en cascade au premier affichage. */
+export function List({ as: Tag = 'div', label, children }: { as?: 'div' | 'ul'; label?: string; children: ReactNode }) {
+  const ref = useRef<HTMLElement>(null)
+  useStagger(ref)
+  return (
+    <Tag className="list" aria-label={label} ref={ref as never}>
+      {children}
+    </Tag>
+  )
+}
 
 /** Liste à puces sobre. */
 export function Bullets({ items, tone }: { items: readonly string[]; tone?: 'bad' | 'good' }) {

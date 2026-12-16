@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import {
   adjustTimer, baseCooldown, chatText, clearTimer, COSMIC_INSIGHT_SUMMONER_HASTE, defaultTimers, effectiveCooldown,
-  FALLBACK_COOLDOWNS, gameTimeAt, IONIAN_BOOTS_SUMMONER_HASTE, isDone, parseClock, progress, pruneFinished,
+  FALLBACK_COOLDOWNS, gameTimeAt, IONIAN_BOOTS_SUMMONER_HASTE, isDone, isSoon, parseClock, progress, pruneFinished,
   readyGameTime, remainingSec, reviveTimers, rowHaste, setClock, setHaste, setSpell, startTimer,
 } from './summoners.ts'
 
@@ -59,6 +59,18 @@ describe('chronos', () => {
     expect(progress(t, T0)).toBe(0)
     expect(progress(t, T0 + 150_000)).toBe(0.5)
     expect(progress(t, T0 + 400_000)).toBe(1)
+  })
+  it('signale un sort bientôt de retour : 30 dernières secondes, ou dernier quart pour un sort court', () => {
+    const flash = startTimer(defaultTimers(), 'mid', 0, 300, T0).timers['mid:0']!
+    expect(isSoon(flash, T0)).toBe(false)
+    expect(isSoon(flash, T0 + 269_000)).toBe(false)
+    expect(isSoon(flash, T0 + 270_000)).toBe(true)
+    expect(isSoon(flash, T0 + 299_999)).toBe(true)
+    // Terminé : ce n'est plus « bientôt », c'est « dispo ».
+    expect(isSoon(flash, T0 + 300_000)).toBe(false)
+    const smite = startTimer(defaultTimers(), 'jungle', 1, 15, T0).timers['jungle:1']!
+    expect(isSoon(smite, T0 + 5_000)).toBe(false)
+    expect(isSoon(smite, T0 + 12_000)).toBe(true)
   })
   it('retire 10 secondes sans passer sous zéro', () => {
     let s = startTimer(defaultTimers(), 'mid', 1, 180, T0)

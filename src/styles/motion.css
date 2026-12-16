@@ -189,6 +189,28 @@ html[data-vt='theme']::view-transition-new(*) {
   animation: rise-in 240ms var(--ease) both;
   animation-delay: calc(min(var(--i, 0), 14) * 16ms);
 }
+/* Listes bordées : le rang vient de la position (les huit premières lignes, puis tout ensemble). */
+.list[data-stagger] > :nth-child(2) {
+  --i: 2;
+}
+.list[data-stagger] > :nth-child(3) {
+  --i: 4;
+}
+.list[data-stagger] > :nth-child(4) {
+  --i: 6;
+}
+.list[data-stagger] > :nth-child(5) {
+  --i: 8;
+}
+.list[data-stagger] > :nth-child(6) {
+  --i: 10;
+}
+.list[data-stagger] > :nth-child(7) {
+  --i: 12;
+}
+.list[data-stagger] > :nth-child(n + 8) {
+  --i: 14;
+}
 /* Au retour, on retrouve la page telle qu'on l'a laissée : pas de cascade. */
 html[data-vt='back'] [data-stagger] > *,
 html[data-vt='sink'] [data-stagger] > * {

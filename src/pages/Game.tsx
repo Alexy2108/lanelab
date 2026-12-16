@@ -4,27 +4,30 @@
  */
 import { useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
-import { INDEX, championName, imageUrl, isMine, summonerName, useBundle } from '../app/content.ts'
+import { INDEX, championName, isMine, summonerName, useBundle } from '../app/content.ts'
 import { useNow } from '../app/hooks.ts'
+import { buzz, HAPTIC } from '../app/motion.ts'
 import { goBack } from '../app/router.ts'
 import { timers as timersStore, useTimers } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
-import { ChampionIcon } from '../components/ChampionIcon.tsx'
+import { ChampionIcon, GameIcon, Versus } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
-import { Button, Dialog, IconButton, KeyCap, Loading } from '../components/ui.tsx'
+import { Button, Dialog, IconButton, KeyCap, Skeleton } from '../components/ui.tsx'
 import type { LaneRoleId, SlimKit } from '../data/app-types.ts'
 import type { Matchup, SummonerKey } from '../data/schema.ts'
 import { formatClock, formatCooldown, formatCountdown, typo } from '../lib/format.ts'
 import { enemiesOf, findSheet, sheetRoute } from '../lib/lane.ts'
 import type { LaneEntry } from '../lib/lane.ts'
 import {
-  adjustTimer, baseCooldown, chatText, clearClock, clearTimer, effectiveCooldown, gameTimeAt, isDone, LANE_ROLES,
+  adjustTimer, baseCooldown, chatText, clearClock, clearTimer, effectiveCooldown, gameTimeAt, isDone, isSoon, LANE_ROLES,
   parseClock, progress, pruneFinished, readyGameTime, remainingSec, resetTimers, ROLE_LABELS, rowHaste, setClock,
   setHaste, setSpell, startTimer, SUMMONER_KEYS, timerId,
 } from '../lib/summoners.ts'
 import type { Slot, TimerId, TimersState } from '../lib/summoners.ts'
 
 const LONG_PRESS_MS = 550
+/** Un chrono lancé depuis moins longtemps que ça vient d'être touché : on le montre (éclair sur la touche). */
+const JUST_STARTED_MS = 700
 
 export function GamePage({ me, lane }: { me?: string | undefined; lane: LaneEntry[] }) {
   const hasLane = me !== undefined && isMine(me) && lane.length > 0
@@ -40,7 +43,18 @@ export function GamePage({ me, lane }: { me?: string | undefined; lane: LaneEntr
     <div className="game">
       <header className="game__bar">
         <IconButton icon="close" label="Quitter le mode en game" onClick={exit} />
-        <h1 className="game__title">{title}</h1>
+        {/* Avec une lane : les portraits disent qui affronte qui, le titre écrit ne garde que les adversaires. */}
+        {hasLane && <Versus me={me} enemies={lane.map((l) => l.enemy)} />}
+        <h1 className="game__title">
+          {hasLane ? (
+            <>
+              <span className="sr-only">{championName(me)} contre </span>
+              {lane.map((l) => championName(l.enemy)).join(' + ')}
+            </>
+          ) : (
+            title
+          )}
+        </h1>
         <ClockButton />
       </header>
       <main id="main" className="game__main" tabIndex={-1}>
@@ -56,7 +70,7 @@ export function GamePage({ me, lane }: { me?: string | undefined; lane: LaneEntr
 function GameEssentials({ me, lane }: { me: string; lane: LaneEntry[] }) {
   const { data: bundle, error } = useBundle(me)
   if (error) return null
-  if (!bundle) return <Loading />
+  if (!bundle) return <Skeleton kind="lines" label="Chargement de la fiche…" />
   return (
     <>
       {lane.map((entry) => {
@@ -230,7 +244,7 @@ function SummonerTimers() {
         if (now - timer.endsAt < 2000) finished = true
       }
     }
-    if (finished) navigator.vibrate?.([180, 90, 180])
+    if (finished) buzz(HAPTIC.done)
     const pruned = pruneFinished(state, now)
     if (pruned !== state) timersStore.set(pruned)
   }, [now, state])
@@ -359,7 +373,6 @@ function TimerSlot({ role, slot, state, now, selected, onSelect }: TimerSlotProp
   const timer = state.timers[id]
   const name = summonerName(spell)
   const base = baseCooldown(spell, INDEX.summoners)
-  const icon = imageUrl('summoners', spell)
   const press = useRef<{ timeout: ReturnType<typeof setTimeout> | null; fired: boolean }>({ timeout: null, fired: false })
 
   const cancelPress = () => {
@@ -373,7 +386,7 @@ function TimerSlot({ role, slot, state, now, selected, onSelect }: TimerSlotProp
     press.current.timeout = setTimeout(() => {
       press.current.fired = true
       timersStore.update((s) => clearTimer(s, id))
-      navigator.vibrate?.(30)
+      buzz(HAPTIC.cancel)
       onSelect(null)
     }, LONG_PRESS_MS)
   }
@@ -384,7 +397,7 @@ function TimerSlot({ role, slot, state, now, selected, onSelect }: TimerSlotProp
     }
     if (!timer) {
       timersStore.update((s) => startTimer(s, role, slot, base, Date.now()))
-      navigator.vibrate?.(10)
+      buzz(HAPTIC.start)
       return
     }
     if (isDone(timer, now)) {
@@ -395,18 +408,20 @@ function TimerSlot({ role, slot, state, now, selected, onSelect }: TimerSlotProp
   }
 
   const done = timer !== undefined && isDone(timer, now)
+  const soon = timer !== undefined && isSoon(timer, now)
+  const fresh = timer !== undefined && !done && now - timer.startedAt < JUST_STARTED_MS
   const left = timer ? remainingSec(timer, now) : 0
   const ready = timer && state.clock ? formatClock(readyGameTime(timer, state.clock)) : null
   const label = !timer
     ? `${name}, ${ROLE_LABELS[role]} : lancer le chrono`
     : done
       ? `${name}, ${ROLE_LABELS[role]} : de nouveau disponible`
-      : `${name}, ${ROLE_LABELS[role]} : encore ${formatCountdown(left)}${ready ? `, retour à ${ready}` : ''}`
+      : `${name}, ${ROLE_LABELS[role]} : ${soon ? 'bientôt de retour, ' : ''}encore ${formatCountdown(left)}${ready ? `, retour à ${ready}` : ''}`
 
   return (
     <button
       type="button"
-      className={`tslot${timer ? (done ? ' is-done' : ' is-running') : ''}${selected ? ' is-selected' : ''}`}
+      className={`tslot${timer ? (done ? ' is-done' : ' is-running') : ''}${soon ? ' is-soon' : ''}${selected ? ' is-selected' : ''}`}
       aria-label={label}
       aria-expanded={timer && !done ? selected : undefined}
       onClick={onClick}
@@ -420,7 +435,8 @@ function TimerSlot({ role, slot, state, now, selected, onSelect }: TimerSlotProp
         <>
           <span className="tslot__name">{name}</span>
           <span className="tslot__sub num">
-            {icon && <img className="gicon" src={icon} alt="" />}
+            {/* Une icône absente ou qui ne se charge pas disparaît : le nom et la durée suffisent. */}
+            <GameIcon kind="summoners" id={spell} optional />
             {formatClock(Math.ceil(effectiveCooldown(base, rowHaste(state.rows[role]))))}
           </span>
         </>
@@ -431,13 +447,15 @@ function TimerSlot({ role, slot, state, now, selected, onSelect }: TimerSlotProp
         </>
       ) : (
         <>
+          {/* Le temps qui reste, en fond qui se vide de droite à gauche. */}
+          <span className="tslot__fill" style={{ transform: `scaleX(${1 - progress(timer, now)})` }} />
           <span className="tslot__time num">{formatCountdown(left)}</span>
           {/* L'heure de retour passe avant le nom : c'est elle qu'on annonce dans le chat. */}
           <span className="tslot__sub">
             {ready && <strong className="num">à {ready} · </strong>}
             {name}
           </span>
-          <span className="tslot__bar" style={{ transform: `scaleX(${1 - progress(timer, now)})` }} />
+          {fresh && <span className="tslot__flash" />}
         </>
       )}
     </button>
@@ -465,10 +483,18 @@ function TimerMenu({ role, slot, state, onDone }: { role: LaneRoleId; slot: Slot
 
   return (
     <div className="tmenu" role="group" aria-label={`Chrono ${summonerName(spell)} ${ROLE_LABELS[role]}`}>
-      <Button onClick={() => timersStore.update((s) => adjustTimer(s, id, -10, Date.now()))}>−10 s</Button>
+      <Button
+        onClick={() => {
+          timersStore.update((s) => adjustTimer(s, id, -10, Date.now()))
+          buzz(HAPTIC.tap)
+        }}
+      >
+        −10 s
+      </Button>
       <Button
         onClick={() => {
           timersStore.update((s) => clearTimer(s, id))
+          buzz(HAPTIC.cancel)
           onDone()
         }}
       >

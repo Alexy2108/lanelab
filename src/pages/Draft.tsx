@@ -1,5 +1,6 @@
 /** Aide à la draft : quel champion prendre face aux picks adverses déjà visibles. */
 import { useMemo, useState } from 'react'
+import type { CSSProperties } from 'react'
 import { INDEX, MINE, championName, findSheetRef, roleOf, useLearn } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
 import { useAppState, usePrefs } from '../app/stores.ts'
@@ -214,7 +215,7 @@ function RankingRow({ result, first, lane, support, role }: RankingRowProps) {
         <div className="rank__score" aria-label={`Score ${result.score} sur 100`}>
           <span className="num">{result.score}</span>
           <span className="rank__bar" aria-hidden="true">
-            <i style={{ width: `${result.score}%` }} />
+            <i style={{ '--p': result.score / 100 } as CSSProperties} />
           </span>
         </div>
       </div>

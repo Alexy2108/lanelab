@@ -1,5 +1,6 @@
 /** Checklist d'après-game : quelques questions, puis un diagnostic et des leçons conseillées. */
 import { useMemo, useState } from 'react'
+import type { CSSProperties } from 'react'
 import { INDEX, championName, useLearn } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
 import { act, useAppState } from '../app/stores.ts'
@@ -115,7 +116,7 @@ function QuestionStep({ postgame, step, chosen, onAnswer, onBack }: QuestionStep
           Question {step + 1} / {total}
         </span>
         <span className="meter" aria-hidden="true">
-          <i style={{ width: `${(step / total) * 100}%` }} />
+          <i style={{ '--p': step / total } as CSSProperties} />
         </span>
       </div>
       <h2 className="wizard__q">{typo(question.question)}</h2>
