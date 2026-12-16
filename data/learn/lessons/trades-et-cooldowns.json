@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "trades-et-cooldowns",
+  "title": "Trader sur ses cooldowns",
+  "category": "combat",
+  "forRole": "all",
+  "patch": "26.24",
+  "draft": true,
+  "summary": "Un bon trade commence quand son sort important vient de partir, pas quand tu en as envie.",
+  "tldr": [
+    "Repère LE sort qui te fait perdre le trade et attends qu'il soit utilisé.",
+    "Trade quand il va chercher un sbire : il ne peut pas taper deux cibles à la fois.",
+    "Arrête le trade dès que tes sorts sont en cooldown."
+  ],
+  "sections": [
+    {
+      "title": "La fenêtre",
+      "body": [
+        { "p": "Chaque champion a un sort qui décide de ses trades : un contrôle, un bouclier, un dash. Tant qu'il est disponible, tu joues sur la défensive. Dès qu'il est en cooldown, tu as quelques secondes où il ne peut plus te punir. Les fiches de matchup te donnent ce sort dans la case Danger." },
+        { "tip": "Dis le cooldown à voix haute quand le sort part. Compter jusqu'à dix t'évite d'engager une seconde trop tard." }
+      ]
+    },
+    {
+      "title": "Les sbires comptent",
+      "body": [
+        { "p": "Avant le niveau 6, une vague de six sbires fait plus de dégâts qu'un champion. Si tu attaques ton adversaire au milieu de ses sbires, ils te ciblent tous. Trade quand ta vague est plus grosse que la sienne, ou recule d'un pas pour sortir de leur portée." },
+        { "warn": "Ne poursuis pas un trade gagné jusque sous sa tour : la moitié des morts en lane viennent d'un trade qui aurait dû s'arrêter deux secondes plus tôt." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Quel est le meilleur moment pour trader contre un champion à contrôle ?", "a": "Juste après qu'il a utilisé ou raté son contrôle : il ne peut plus te punir pendant le cooldown." },
+    { "q": "Pourquoi éviter de trader au milieu de ses sbires avant le niveau 6 ?", "a": "Toute sa vague te cible : elle fait souvent plus de dégâts que le champion lui-même." }
+  ],
+  "sources": []
+}

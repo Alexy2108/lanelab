@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "draft": true,
+  "intro": "Six questions, deux minutes. Réponds honnêtement : le but n'est pas de trouver un coupable, c'est de savoir quoi travailler à la prochaine game.",
+  "questions": [
+    {
+      "id": "premiere-mort",
+      "question": "Comment s'est passée ta première mort ?",
+      "help": "Pense à la toute première, celle qui a lancé la game.",
+      "answers": [
+        { "label": "Je ne suis pas mort en lane", "flag": false, "lessons": [] },
+        { "label": "Un trade que j'ai mal calculé", "flag": true, "diagnosis": "Tu as trade pendant que son sort clé était disponible, ou au milieu de sa vague. Relis le Danger et la fenêtre de la fiche avant la prochaine game.", "lessons": ["trades-et-cooldowns"] },
+        { "label": "Un gank que je n'ai pas vu venir", "flag": true, "diagnosis": "Ta vague était trop avancée sans vision. Balise avant de pousser, ou laisse la vague revenir quand tu ne sais pas où est leur jungler.", "lessons": ["gestion-de-vague"] },
+        { "label": "Un plongeon sous ma tour", "flag": true, "diagnosis": "Une grosse vague sous ta tour avec peu de vie, c'est un plongeon annoncé. Rentre en base avant qu'elle arrive, quitte à perdre quelques sbires.", "lessons": ["gestion-de-vague"] }
+      ]
+    },
+    {
+      "id": "sort-cle",
+      "question": "Le sort à respecter de ton adversaire, tu l'as suivi ?",
+      "help": "C'est le sort indiqué dans la case Danger de la fiche.",
+      "answers": [
+        { "label": "Oui, j'ai joué autour", "flag": false, "lessons": [] },
+        { "label": "Je savais lequel, mais je l'ai oublié en jouant", "flag": true, "diagnosis": "Tu connais le matchup, il te manque l'habitude. Pendant la prochaine lane, annonce à voix haute chaque fois que ce sort part.", "lessons": ["trades-et-cooldowns"] },
+        { "label": "Je ne savais pas lequel c'était", "flag": true, "diagnosis": "Ouvre la fiche en champ select : vingt secondes suffisent pour lire le Danger et les trois consignes.", "lessons": ["trades-et-cooldowns"] }
+      ]
+    },
+    {
+      "id": "vague",
+      "question": "Où était ta vague pendant la plus grande partie de la lane ?",
+      "answers": [
+        { "label": "Là où je la voulais", "flag": false, "lessons": [] },
+        { "label": "Poussée sous sa tour sans que je l'aie décidé", "flag": true, "diagnosis": "Tu tapes trop les sbires. Ne prends que les derniers coups tant que tu n'as pas une raison de pousser.", "lessons": ["gestion-de-vague"] },
+        { "label": "Sous ma tour, je subissais", "flag": true, "diagnosis": "Subir la poussée n'est pas grave si tu farmes proprement. Le vrai coût, ce sont les sbires manqués sous tour et les plaques.", "lessons": ["gestion-de-vague"] },
+        { "label": "Je n'y ai pas fait attention", "flag": true, "diagnosis": "C'est le premier fondamental à installer : regarde le sens de ta vague avant chaque trade et avant chaque retour.", "lessons": ["gestion-de-vague"] }
+      ]
+    },
+    {
+      "id": "carte",
+      "question": "Quand il s'est passé quelque chose ailleurs sur la carte, tu as fait quoi ?",
+      "answers": [
+        { "label": "J'ai bougé en premier", "flag": false, "lessons": [] },
+        { "label": "Je suis arrivé trop tard", "flag": true, "diagnosis": "Ta vague n'était pas poussée au bon moment. Prépare ton départ dès que tu vois un combat se dessiner.", "lessons": ["tempo-et-roams"] },
+        { "label": "Je suis resté en lane", "flag": true, "diagnosis": "Tes champions gagnent leurs games dans les escarmouches. Regarde la carte après chaque vague.", "lessons": ["tempo-et-roams"] },
+        { "label": "J'y suis allé et j'ai perdu ma vague pour rien", "flag": true, "diagnosis": "Un roam se décide avec la vague poussée et une cible à portée. Sinon, mieux vaut prendre des plaques.", "lessons": ["tempo-et-roams"] }
+      ]
+    },
+    {
+      "id": "teamfights",
+      "question": "En teamfight, comment es-tu mort le plus souvent ?",
+      "answers": [
+        { "label": "Je ne mourais pas, ou après avoir fait mon travail", "flag": false, "lessons": [] },
+        { "label": "Je suis entré trop tôt", "flag": true, "diagnosis": "Compte leurs contrôles avant d'entrer. S'il en reste un pour toi, attends encore une seconde.", "lessons": ["trades-et-cooldowns"] },
+        { "label": "Je me suis fait attraper avant le combat", "flag": true, "diagnosis": "Ne marche pas seul dans une zone sans vision après 15 minutes. Reste derrière ta frontline jusqu'à ce que le combat commence.", "lessons": [] }
+      ]
+    },
+    {
+      "id": "mental",
+      "question": "Et dans ta tête ?",
+      "answers": [
+        { "label": "Concentré jusqu'au bout", "flag": false, "lessons": [] },
+        { "label": "J'ai forcé des plays pour me refaire", "flag": true, "diagnosis": "En retard, tu joues pour ne plus mourir. Les plays forcés donnent à l'adversaire l'or qui termine la game.", "lessons": ["reset-mental"] },
+        { "label": "J'ai lâché après les premières morts", "flag": true, "diagnosis": "Une game sur quatre se retourne après 20 minutes. Fais une pause avant la suivante.", "lessons": ["reset-mental"] }
+      ]
+    }
+  ]
+}

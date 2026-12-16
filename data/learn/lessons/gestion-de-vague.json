@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "gestion-de-vague",
+  "title": "Gérer ta vague",
+  "category": "lane",
+  "forRole": "all",
+  "patch": "26.24",
+  "draft": true,
+  "summary": "L'endroit où les sbires se rencontrent décide de qui peut trade, qui peut roam et qui se fait gank.",
+  "tldr": [
+    "Vague près de ta tour : tu es en sécurité et ton adversaire s'expose au gank.",
+    "Vague sous sa tour : tu peux roam ou rentrer en base sans rien perdre.",
+    "Pousse avant de quitter ta lane, freeze quand tu es en avance."
+  ],
+  "sections": [
+    {
+      "title": "Les trois états d'une vague",
+      "body": [
+        { "p": "Une vague ne reste jamais neutre longtemps. Soit elle avance vers lui, soit elle revient vers toi, soit tu la tiens immobile. Avant chaque trade, regarde dans quel sens elle part : c'est elle qui te dit ce que tu as le droit de faire." },
+        { "list": [
+          "Pousser : tu tues ses sbires plus vite que lui. La vague s'écrase sous sa tour et il perd de l'or s'il n'est pas là.",
+          "Freeze : tu gardes trois ou quatre sbires ennemis de plus que les tiens, juste devant ta tour. Il doit avancer pour farmer.",
+          "Reset : tu fais crasher une grosse vague pour qu'elle revienne au milieu pendant ton retour en base."
+        ] }
+      ]
+    },
+    {
+      "title": "Quand pousser, quand freeze",
+      "body": [
+        { "list": [
+          "Tu veux roam, poser une balise ou rentrer acheter : pousse d'abord, sinon tu perds une vague entière.",
+          "Tu es en avance et il n'a pas de fuite : freeze, chaque sbire qu'il vient chercher est une occasion de kill.",
+          "Tu es en retard ou leur jungler rôde : laisse la vague venir à toi et farme sous ta tour."
+        ] },
+        { "tip": "Compte les sbires canons. Une vague avec canon pousse plus fort et met plus de temps à mourir sous une tour : c'est la meilleure vague à faire crasher avant un retour." },
+        { "warn": "Un freeze se casse dès que tu prends une auto de trop sur les sbires. Tape seulement pour le dernier coup." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Tu veux rentrer en base sans perdre de sbires. Que fais-tu de ta vague ?", "a": "Tu la pousses jusqu'à sa tour : elle reviendra vers le milieu pendant ton retour." },
+    { "q": "Pourquoi un freeze près de ta tour est-il si fort quand tu es en avance ?", "a": "Ton adversaire doit avancer loin de sa tour pour farmer : il s'expose à toi et au gank." }
+  ],
+  "sources": []
+}

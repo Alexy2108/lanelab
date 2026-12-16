@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "tempo-et-roams",
+  "title": "Tempo et roams",
+  "category": "macro",
+  "forRole": "mid",
+  "patch": "26.24",
+  "draft": true,
+  "summary": "Bouger en premier te donne l'avantage partout sur la carte, à condition que ta vague soit poussée.",
+  "tldr": [
+    "Pas de roam sans vague poussée.",
+    "Regarde la carte après chaque vague : où est le prochain combat ?",
+    "Un roam raté qui te coûte deux vagues est un roam perdant."
+  ],
+  "sections": [
+    {
+      "title": "Avoir le tempo",
+      "body": [
+        { "p": "Avoir le tempo, c'est être libre de bouger pendant que ton adversaire est encore occupé à farmer sous sa tour. Tu l'obtiens en poussant ta vague plus vite que lui. Tu le dépenses en allant aider ton jungler, poser une balise profonde ou rentrer acheter avant lui." },
+        { "list": [
+          "Vague poussée et combat en rivière : tu y vas, tu arrives avant lui.",
+          "Vague poussée et rien à faire : balise la jungle ennemie puis reviens.",
+          "Vague sous ta tour : reste. Préviens ton équipe que l'adversaire a disparu."
+        ] }
+      ]
+    },
+    {
+      "title": "Suivre ou punir",
+      "body": [
+        { "p": "Quand ton adversaire roam, tu as deux bonnes réponses et une mauvaise. Le suivre si tu peux arriver en même temps que lui. Pousser fort et prendre des plaques si tu arrives trop tard. La mauvaise : rester au milieu de la lane sans rien faire." },
+        { "tip": "Un signal sur la carte dès qu'il quitte ton écran coûte une demi-seconde et sauve souvent ta botlane." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Quelle est la condition avant de partir en roam ?", "a": "Ta vague doit être poussée sous sa tour, sinon tu perds des sbires et des plaques." },
+    { "q": "Ton adversaire roam et tu ne peux pas le suivre. Tu fais quoi ?", "a": "Tu préviens ton équipe, tu pousses et tu prends des plaques de tour." }
+  ],
+  "sources": []
+}

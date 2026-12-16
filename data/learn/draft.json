@@ -1,0 +1,333 @@
+{
+  "schema": 1,
+  "draft": true,
+  "principles": ["Regarde d'abord ce qui peut t'arrêter : un seul contrôle ciblé suffit à annuler un assassin ou un ADC sans dash.", "Compte les cibles fragiles en face. Sans cible à tuer en un combo, un assassin ne sert à rien.", "Vérifie que ton équipe a quelqu'un pour ouvrir les combats. Sans frontline, prends un champion qui se débrouille seul.", "Un matchup de lane difficile se compense si ta composition gagne les teamfights. L'inverse est plus rare.", "En cas de doute, prends le champion que tu maîtrises le mieux : le confort vaut plus qu'un contre théorique en Gold."],
+  "traits": [
+    {
+      "id": "cc-cible",
+      "name": "Contrôles ciblés",
+      "description": "Étourdissements, suppressions ou immobilisations fiables, lancés sur une cible précise."
+    },
+    {
+      "id": "fragile",
+      "name": "Cibles fragiles",
+      "description": "Carries et mages sans défenses, qui meurent en un combo s'ils sont attrapés."
+    },
+    {
+      "id": "tank",
+      "name": "Tanks",
+      "description": "Frontline très résistante, longue à tuer même avec de l'avance."
+    },
+    {
+      "id": "poke",
+      "name": "Poke",
+      "description": "Harcèlement à longue portée qui t'entame avant le combat."
+    },
+    {
+      "id": "engage",
+      "name": "Engage dur",
+      "description": "Champions qui lancent le combat de loin et choisissent quand il commence."
+    },
+    {
+      "id": "peel",
+      "name": "Protection",
+      "description": "Supports et tanks qui protègent leur carry : boucliers, repoussements, contrôles défensifs."
+    },
+    {
+      "id": "dive",
+      "name": "Plongeurs",
+      "description": "Assassins et combattants qui sautent sur la ligne arrière."
+    },
+    {
+      "id": "mobile",
+      "name": "Très mobiles",
+      "description": "Dashs et téléportations à répétition : difficiles à attraper ou à finir."
+    },
+    {
+      "id": "soin",
+      "name": "Soins et boucliers",
+      "description": "Sustain en combat, qui demande des soins réduits pour être tué."
+    },
+    {
+      "id": "projectiles",
+      "name": "Blocage de projectiles",
+      "description": "Mur de vent, bouclier ou tourbillon qui annule les attaques à distance."
+    }
+  ],
+  "mine": {
+    "Katarina": {
+      "goodInto": [
+        {
+          "trait": "fragile",
+          "why": "un combo complet les tue et lance tes resets"
+        },
+        {
+          "trait": "soin",
+          "why": "ton Lotus mortel applique des soins réduits à toute leur équipe"
+        }
+      ],
+      "badInto": [
+        {
+          "trait": "cc-cible",
+          "why": "le moindre contrôle coupe ton Lotus mortel"
+        },
+        {
+          "trait": "peel",
+          "why": "tu n'atteins jamais le carry et tu meurs en essayant"
+        },
+        {
+          "trait": "tank",
+          "why": "pas de cible à finir pour lancer tes resets"
+        }
+      ]
+    },
+    "Akali": {
+      "goodInto": [
+        {
+          "trait": "fragile",
+          "why": "tu les exécutes avec ton ultime et tu ressors dans ton Linceul"
+        },
+        {
+          "trait": "poke",
+          "why": "ils n'ont rien pour t'empêcher d'arriver sur eux"
+        }
+      ],
+      "badInto": [
+        {
+          "trait": "cc-cible",
+          "why": "un contrôle ciblé te sort du Linceul et te tue"
+        },
+        {
+          "trait": "tank",
+          "why": "tu manques de dégâts soutenus pour les traverser"
+        }
+      ]
+    },
+    "Zed": {
+      "goodInto": [
+        {
+          "trait": "fragile",
+          "why": "ta Marque de la mort les tue avant qu'ils réagissent"
+        },
+        {
+          "trait": "poke",
+          "why": "des mages immobiles que tes ombres atteignent facilement"
+        }
+      ],
+      "badInto": [
+        {
+          "trait": "tank",
+          "why": "tes dégâts physiques s'écrasent sur l'armure"
+        },
+        {
+          "trait": "peel",
+          "why": "boucliers et soins annulent ton burst"
+        },
+        {
+          "trait": "cc-cible",
+          "why": "ils te contrôlent dès que tu réapparais derrière ta cible"
+        }
+      ]
+    },
+    "Twitch": {
+      "goodInto": [
+        {
+          "trait": "tank",
+          "why": "tes dégâts soutenus les font fondre en teamfight"
+        },
+        {
+          "trait": "fragile",
+          "why": "une Embuscade bien placée en tue deux avant qu'ils te voient"
+        }
+      ],
+      "badInto": [
+        {
+          "trait": "engage",
+          "why": "sans dash, un engage sur toi est souvent fatal"
+        },
+        {
+          "trait": "dive",
+          "why": "les plongeurs te trouvent dès que tu sors du furtif"
+        },
+        {
+          "trait": "poke",
+          "why": "ta portée courte te fait subir toute la phase de lane"
+        }
+      ]
+    },
+    "Samira": {
+      "goodInto": [
+        {
+          "trait": "engage",
+          "why": "leur engage te met à portée et tu retournes le combat avec ton ultime"
+        },
+        {
+          "trait": "poke",
+          "why": "ton Tourbillon de lames bloque leurs projectiles clés"
+        },
+        {
+          "trait": "fragile",
+          "why": "ton ultime les traverse dès que ton support les attrape"
+        }
+      ],
+      "badInto": [
+        {
+          "trait": "cc-cible",
+          "why": "un contrôle pendant ton ultime et tu meurs sans rien faire"
+        },
+        {
+          "trait": "peel",
+          "why": "ils te repoussent avant que tu atteignes le rang S"
+        }
+      ]
+    },
+    "Jinx": {
+      "goodInto": [
+        {
+          "trait": "tank",
+          "why": "ta portée et tes roquettes punissent une frontline lente"
+        },
+        {
+          "trait": "fragile",
+          "why": "le premier kill lance ton passif et tu enchaînes"
+        }
+      ],
+      "badInto": [
+        {
+          "trait": "dive",
+          "why": "aucun dash pour leur échapper"
+        },
+        {
+          "trait": "engage",
+          "why": "attrapée une fois, tu ne sors pas du combat"
+        }
+      ]
+    }
+  },
+  "champions": {
+    "Aatrox": ["soin"],
+    "Ahri": ["cc-cible", "mobile"],
+    "Akali": ["dive", "mobile"],
+    "Akshan": ["mobile"],
+    "Alistar": ["cc-cible", "tank", "engage", "peel"],
+    "Amumu": ["cc-cible", "tank", "engage"],
+    "Anivia": ["fragile"],
+    "Annie": ["cc-cible"],
+    "Aphelios": ["fragile"],
+    "Ashe": ["fragile"],
+    "AurelionSol": ["fragile"],
+    "Blitzcrank": ["cc-cible", "engage"],
+    "Brand": ["fragile", "poke"],
+    "Braum": ["cc-cible", "tank", "peel", "projectiles"],
+    "Briar": ["dive"],
+    "Caitlyn": ["fragile", "poke"],
+    "Camille": ["dive", "mobile"],
+    "Chogath": ["tank"],
+    "Corki": ["fragile", "poke", "mobile"],
+    "Diana": ["engage", "dive"],
+    "DrMundo": ["tank", "soin"],
+    "Draven": ["fragile"],
+    "Ekko": ["dive", "mobile"],
+    "Elise": ["cc-cible"],
+    "Ezreal": ["fragile", "poke", "mobile"],
+    "Fiddlesticks": ["cc-cible"],
+    "Fizz": ["dive", "mobile"],
+    "Galio": ["cc-cible", "tank", "engage"],
+    "Hecarim": ["engage", "dive"],
+    "Hwei": ["fragile", "poke"],
+    "Irelia": ["dive", "mobile"],
+    "Janna": ["fragile", "peel", "soin"],
+    "JarvanIV": ["engage", "dive"],
+    "Jax": ["dive"],
+    "Jayce": ["poke"],
+    "Jhin": ["fragile", "poke"],
+    "Jinx": ["fragile"],
+    "KSante": ["tank"],
+    "Kaisa": ["fragile", "mobile"],
+    "Kalista": ["mobile"],
+    "Karma": ["fragile", "poke", "peel", "soin"],
+    "Karthus": ["fragile"],
+    "Kassadin": ["dive", "mobile"],
+    "Katarina": ["dive", "mobile"],
+    "Kennen": ["engage"],
+    "Khazix": ["dive"],
+    "KogMaw": ["fragile"],
+    "Leblanc": ["dive", "mobile"],
+    "Leona": ["cc-cible", "tank", "engage"],
+    "Lissandra": ["cc-cible"],
+    "Lucian": ["fragile", "mobile"],
+    "Lulu": ["cc-cible", "peel", "soin"],
+    "Lux": ["fragile", "poke"],
+    "Malphite": ["tank", "engage"],
+    "Malzahar": ["cc-cible"],
+    "Maokai": ["cc-cible", "tank", "engage"],
+    "Milio": ["fragile", "peel", "soin"],
+    "MissFortune": ["fragile"],
+    "MonkeyKing": ["engage", "dive"],
+    "Morgana": ["cc-cible", "peel"],
+    "Naafiri": ["dive"],
+    "Nami": ["fragile", "peel", "soin"],
+    "Nautilus": ["cc-cible", "tank", "engage"],
+    "Nidalee": ["poke"],
+    "Nilah": ["mobile"],
+    "Nocturne": ["cc-cible", "engage", "dive"],
+    "Orianna": ["fragile"],
+    "Ornn": ["tank", "engage"],
+    "Pantheon": ["cc-cible", "dive"],
+    "Poppy": ["tank", "peel"],
+    "Pyke": ["cc-cible", "engage"],
+    "Qiyana": ["dive", "mobile"],
+    "Rakan": ["cc-cible", "engage"],
+    "Rammus": ["cc-cible", "tank"],
+    "Rell": ["cc-cible", "tank", "engage"],
+    "Renata": ["peel", "soin"],
+    "Renekton": ["cc-cible"],
+    "Rengar": ["dive"],
+    "Riven": ["dive", "mobile"],
+    "Samira": ["mobile", "projectiles"],
+    "Sejuani": ["cc-cible", "tank", "engage"],
+    "Senna": ["fragile", "soin"],
+    "Seraphine": ["fragile", "poke", "peel", "soin"],
+    "Sett": ["cc-cible"],
+    "Shen": ["tank"],
+    "Sion": ["tank", "engage"],
+    "Sivir": ["fragile"],
+    "Skarner": ["cc-cible", "tank"],
+    "Smolder": ["fragile"],
+    "Sona": ["fragile", "peel", "soin"],
+    "Soraka": ["fragile", "peel", "soin"],
+    "Swain": ["soin"],
+    "Sylas": ["dive", "mobile", "soin"],
+    "Syndra": ["cc-cible", "fragile"],
+    "TahmKench": ["tank", "peel"],
+    "Talon": ["dive"],
+    "Taric": ["cc-cible", "tank", "peel", "soin"],
+    "Thresh": ["cc-cible", "engage", "peel"],
+    "Tristana": ["fragile", "mobile"],
+    "TwistedFate": ["cc-cible"],
+    "Twitch": ["fragile"],
+    "Varus": ["fragile", "poke"],
+    "Vayne": ["fragile", "mobile"],
+    "Veigar": ["cc-cible"],
+    "Velkoz": ["fragile", "poke"],
+    "Vex": ["cc-cible"],
+    "Vi": ["cc-cible", "engage", "dive"],
+    "Viego": ["dive"],
+    "Viktor": ["fragile"],
+    "Vladimir": ["soin"],
+    "Warwick": ["cc-cible", "soin"],
+    "Xayah": ["fragile"],
+    "Xerath": ["fragile", "poke"],
+    "XinZhao": ["dive"],
+    "Yasuo": ["dive", "mobile", "projectiles"],
+    "Yone": ["dive", "mobile"],
+    "Yuumi": ["fragile", "peel", "soin"],
+    "Zac": ["cc-cible", "tank", "engage"],
+    "Zed": ["dive", "mobile"],
+    "Zeri": ["fragile", "mobile"],
+    "Ziggs": ["fragile", "poke"],
+    "Zilean": ["peel"],
+    "Zoe": ["poke", "mobile"],
+    "Zyra": ["fragile", "poke"]
+  }
+}

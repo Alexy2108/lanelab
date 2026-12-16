@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "reset-mental",
+  "title": "Rester lucide après une mort",
+  "category": "mental",
+  "forRole": "all",
+  "patch": "26.24",
+  "draft": true,
+  "summary": "Une mort coûte 300 PO. Tilter derrière en coûte dix fois plus.",
+  "tldr": [
+    "Pendant le temps de mort, une seule question : qu'est-ce qui m'a tué ?",
+    "Après deux morts en lane, tu joues pour ne plus mourir, pas pour te refaire.",
+    "Deux défaites de suite : pause de dix minutes avant de relancer."
+  ],
+  "sections": [
+    {
+      "title": "Le temps de mort sert à ça",
+      "body": [
+        { "p": "Tu as entre dix et quarante secondes sans rien pouvoir faire. Utilise-les pour ouvrir la fiche du matchup et relire le Danger, plutôt que pour écrire dans le chat. La plupart des morts en lane viennent du même sort oublié deux fois de suite." },
+        { "list": [
+          "Qu'est-ce qui m'a tué : un sort, le jungler, la vague ?",
+          "Est-ce que ça peut se reproduire dans la minute qui vient ?",
+          "Qu'est-ce que je change tout de suite : ma position, mon achat, mon sort d'invocateur gardé ?"
+        ] }
+      ]
+    },
+    {
+      "title": "Jouer en retard",
+      "body": [
+        { "p": "Quand tu es en retard, ton objectif change. Tu ne cherches plus à gagner ta lane, tu cherches à perdre le moins possible en attendant ton équipe. Farme sous ta tour, abandonne les sbires dangereux et garde ton ultime pour une escarmouche à plusieurs." },
+        { "warn": "Chercher le kill solo pour te refaire est le moyen le plus rapide de transformer deux morts en cinq." }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "À quoi sert le temps de mort ?", "a": "À comprendre ce qui t'a tué et à décider ce que tu changes, par exemple en relisant le Danger de la fiche." },
+    { "q": "Tu as deux morts de retard en lane. Quel est ton objectif ?", "a": "Ne plus mourir et perdre le moins possible, en attendant de jouer avec ton équipe." }
+  ],
+  "sources": []
+}
