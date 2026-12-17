@@ -5,7 +5,7 @@
  *   node scripts/sync-ddragon.ts --data-only     seulement data/game/*
  *   node scripts/sync-ddragon.ts --icons-only    seulement public/img/*
  *   node scripts/sync-ddragon.ts --version=16.24.1   forcer une version
- *   node scripts/sync-ddragon.ts --force         retélécharger les images déjà présentes
+ *   node scripts/sync-ddragon.ts --force         retélécharger les images déjà présentes (même version)
  *   node scripts/sync-ddragon.ts --strict        code de sortie 1 au moindre échec
  *   node scripts/sync-ddragon.ts --convert       sans réseau : convertit les PNG de public/img en WebP
  *
@@ -15,7 +15,9 @@
  *
  * Images : chaque PNG téléchargé est aussitôt converti en WebP réduit (`images.ts`) ; seul le
  * WebP est écrit. Après une passe, tout fichier de `public/img/<type>/` qui n'est pas l'icône
- * d'un id actuel (ancien `.png`, objet retiré du jeu) est supprimé.
+ * d'un id actuel (ancien `.png`, objet retiré du jeu) est supprimé. `public/img/versions.json`
+ * retient la version Data Dragon de chaque type d'icônes : quand elle change, toutes les icônes
+ * de ce type sont retéléchargées (une icône de champion peut changer d'un patch à l'autre).
  *
  * `pools.json` ne vient pas de Data Dragon : il n'est jamais touché ici.
  */
@@ -30,7 +32,7 @@ import {
   toRuneList, toSummonerList, urls,
 } from './ddragon.ts'
 import type { DdChampionDetail, DdChampionFile, DdChampionSummary, DdItemFile, DdRuneTree, DdSummonerFile } from './ddragon.ts'
-import { imageFileName, staleImages, toWebp } from './images.ts'
+import { ICON_VERSIONS_FILE, iconsToFetch, imageFileName, staleImages, toWebp } from './images.ts'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const GAME = join(ROOT, 'data', 'game')
@@ -116,7 +118,8 @@ function readJson<T>(file: string): T | undefined {
   }
 }
 
-const hasImage = (file: string) => !force && existsSync(file) && statSync(file).size > 0
+const hasImage = (file: string) => existsSync(file) && statSync(file).size > 0
+const VERSIONS = join(IMG, ICON_VERSIONS_FILE)
 
 const listDir = (dir: string): string[] => {
   try {
@@ -127,15 +130,18 @@ const listDir = (dir: string): string[] => {
 }
 
 /**
- * Télécharge les icônes manquantes d'un type, les convertit en WebP, puis supprime de
- * `public/img/<kind>/` tout ce qui n'est pas l'icône d'un id de `jobs`.
- * Une image qui ne se télécharge pas ou ne se convertit pas n'écrit rien : l'app affiche alors
- * l'avatar ou le texte de secours.
+ * Télécharge les icônes d'un type (les manquantes, ou toutes si la version Data Dragon a changé),
+ * les convertit en WebP, puis supprime de `public/img/<kind>/` tout ce qui n'est pas l'icône
+ * d'un id de `jobs`. Une image qui ne se télécharge pas ou ne se convertit pas n'écrit rien :
+ * l'ancienne reste en place, sinon l'app affiche l'avatar ou le texte de secours.
  */
-async function downloadAll(kind: ImageKind, jobs: { url: string; id: string | number }[], label: string): Promise<void> {
+async function downloadAll(kind: ImageKind, jobs: { url: string; id: string | number }[], label: string, version: string): Promise<void> {
   const dir = join(IMG, kind)
   const fileOf = (id: string | number) => join(dir, imageFileName(id))
-  const todo = jobs.filter((j) => !hasImage(fileOf(j.id)))
+  const versions = readJson<Partial<Record<ImageKind, string>>>(VERSIONS) ?? {}
+  const stored = versions[kind]
+  const { todo, refresh } = iconsToFetch(jobs, { present: (id) => hasImage(fileOf(id)), stored, version, force })
+  if (refresh && !force && jobs.length > 0) info(`${label} : version ${stored ?? 'inconnue'} → ${version}, toutes les icônes sont retéléchargées`)
   let ok = 0
   let failed = 0
   await pool(todo, 12, async ({ url, id }) => {
@@ -149,6 +155,8 @@ async function downloadAll(kind: ImageKind, jobs: { url: string; id: string | nu
     }
   })
   if (failed) warn(`${label} : ${failed} image(s) non téléchargée(s) ou illisible(s) sur ${todo.length}`)
+  // La version n'est retenue qu'après une passe complète : sinon la prochaine synchro recommence.
+  else if (jobs.length > 0 && stored !== version) writeFileAtomic(VERSIONS, `${JSON.stringify({ ...versions, [kind]: version }, null, 2)}\n`)
   // Sans liste d'ids (fichier de données illisible), on ne supprime rien.
   const files = listDir(dir).filter((f) => statSync(join(dir, f)).isFile())
   const stale = jobs.length > 0 ? staleImages(files, jobs.map((j) => j.id)) : []
@@ -250,17 +258,20 @@ async function syncIcons(version: string): Promise<void> {
     'champions',
     champions.map((c) => ({ url: urls.championImage(version, c.id), id: c.id })),
     'icônes de champions',
+    version,
   )
   await downloadAll(
     'summoners',
     Object.entries(SUMMONER_IDS).map(([id, key]) => ({ url: urls.summonerImage(version, id), id: key })),
     "icônes de sorts d'invocateur",
+    version,
   )
   const items = readJson<{ items: { id: number }[] }>(join(GAME, 'items.json'))?.items ?? []
   await downloadAll(
     'items',
     items.map((i) => ({ url: urls.itemImage(version, i.id), id: i.id })),
     "icônes d'objets",
+    version,
   )
   try {
     const trees = await fetchJson<DdRuneTree[]>(urls.runes(version))
@@ -268,6 +279,7 @@ async function syncIcons(version: string): Promise<void> {
       'runes',
       runeIcons(trees).map((r) => ({ url: urls.runeImage(r.icon), id: r.id })),
       'icônes de runes',
+      version,
     )
   } catch (e) {
     warn(`icônes de runes non téléchargées (${(e as Error).message})`)
