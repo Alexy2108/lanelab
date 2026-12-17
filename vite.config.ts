@@ -48,6 +48,9 @@ export default defineConfig(({ command, isPreview }) => ({
     VitePWA({
       registerType: 'prompt',
       injectRegister: false,
+      // Les icônes du manifeste sont déjà dans `icons/*.png` ci-dessous : sans ceci, elles seraient
+      // précachées deux fois.
+      includeManifestIcons: false,
       manifest: {
         name: 'Lanelab',
         short_name: 'Lanelab',
