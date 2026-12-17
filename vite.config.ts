@@ -70,7 +70,21 @@ export default defineConfig(({ command, isPreview }) => ({
         // et les icônes Riot (WebP seulement : un PNG oublié dans public/img ne part pas dans le cache).
         // `data/*.json` (pour un futur overlay) n'est pas utilisé par l'app, donc pas précaché.
         globPatterns: ['**/*.{js,css,html,svg,woff2}', 'icons/*.png', 'img/*/*.webp'],
-        globIgnores: ['data/**'],
+        // Les icônes de sorts (865) ne partent pas dans le précache : elles sont gardées à la
+        // première lecture (ci-dessous), et l'app montre la touche tant qu'une icône manque.
+        globIgnores: ['data/**', 'img/spells/**'],
+        runtimeCaching: [
+          {
+            urlPattern: /\/img\/spells\/[^/?]+\.webp(\?.*)?$/,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'lanelab-spells',
+              // L'adresse change avec la version Data Dragon : les anciennes icônes sortent d'elles-mêmes.
+              expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 60 },
+              cacheableResponse: { statuses: [200] },
+            },
+          },
+        ],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         // Dès la première visite, la page passe sous le contrôle du service worker :

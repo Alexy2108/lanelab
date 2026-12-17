@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { ItemList, Kit, RuneList, SummonerList } from '../src/data/schema.ts'
 import {
-  itemKind, latestVersion, patchFromVersion, runeIcons, stripHtml, toChampionList, toItemList, toKit,
+  itemKind, latestVersion, patchFromVersion, runeIcons, spellIcons, stripHtml, toChampionList, toItemList, toKit,
   toRuneList, toSummonerList, urls,
 } from './ddragon.ts'
 import type { DdChampionDetail, DdItem, DdItemFile, DdRuneTree, DdSummonerFile } from './ddragon.ts'
@@ -52,6 +52,30 @@ const ahri: DdChampionDetail = {
     { id: 'AhriR', name: 'Assaut spirituel', description: 'Ahri se rue en avant.', cooldownBurn: '140/120/100', costBurn: '100', rangeBurn: '450', maxrank: 3 },
   ],
 }
+
+describe('icônes de sorts', () => {
+  const withImages: DdChampionDetail = {
+    ...ahri,
+    passive: { ...ahri.passive, image: { full: 'Ahri_SoulEater2.png' } },
+    spells: ahri.spells!.map((s) => ({ ...s, image: { full: `${s.id}.png` } })),
+  }
+
+  it('liste le passif et les quatre sorts, nommés par touche', () => {
+    expect(spellIcons('16.24.1', withImages)).toEqual([
+      { id: 'Ahri-P', url: 'https://ddragon.leagueoflegends.com/cdn/16.24.1/img/passive/Ahri_SoulEater2.png' },
+      { id: 'Ahri-Q', url: 'https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/AhriQ.png' },
+      { id: 'Ahri-W', url: 'https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/AhriW.png' },
+      { id: 'Ahri-E', url: 'https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/AhriE.png' },
+      { id: 'Ahri-R', url: 'https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/AhriR.png' },
+    ])
+  })
+
+  it("ignore un sort sans nom d'image", () => {
+    expect(spellIcons('16.24.1', ahri)).toEqual([])
+    const partial = { ...withImages, passive: { name: 'Vol essentiel' } }
+    expect(spellIcons('16.24.1', partial).map((j) => j.id)).toEqual(['Ahri-Q', 'Ahri-W', 'Ahri-E', 'Ahri-R'])
+  })
+})
 
 describe('champions et kits', () => {
   it('liste les champions triés par id', () => {

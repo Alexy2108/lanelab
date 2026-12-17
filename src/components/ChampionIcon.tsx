@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import type { CSSProperties } from 'react'
-import { championName, findItem, findRuneId, hasImages, imageUrl, summonerName } from '../app/content.ts'
+import { championName, findItem, findRuneId, hasImages, imageUrl, spellIconUrl, summonerName } from '../app/content.ts'
+import type { SlimKit } from '../data/app-types.ts'
 import type { SummonerKey } from '../data/schema.ts'
 import { hueOf, initials } from '../lib/avatar.ts'
+import { KeyCap } from './ui.tsx'
 
 interface ChampionIconProps {
   id: string
@@ -97,6 +99,23 @@ export function SummonerLabel({ id }: { id: SummonerKey }) {
     <span className="glabel">
       <GameIcon kind="summoners" id={id} />
       {summonerName(id)}
+    </span>
+  )
+}
+
+/**
+ * Touche d'un sort avec son icône (passif, Q, W, E, R), la lettre posée dans le coin : l'icône aide
+ * à reconnaître le sort en jeu, la lettre reste lisible. Sans icône dans le build, ou si elle ne
+ * se charge pas (hors ligne avant toute visite) : la touche seule, comme avant.
+ */
+export function SpellKey({ kit, spellKey, size }: { kit: SlimKit | undefined; spellKey: string; size?: number }) {
+  const url = spellIconUrl(kit, spellKey)
+  const [failed, setFailed] = useState(false)
+  if (!url || failed) return <KeyCap>{spellKey}</KeyCap>
+  return (
+    <span className="skey" style={size ? ({ '--s': `${size}rem` } as CSSProperties) : undefined}>
+      <img ref={settle} src={url} alt="" loading="lazy" decoding="async" draggable={false} onLoad={(e) => arrive(e.currentTarget)} onError={() => setFailed(true)} />
+      <kbd className="skey__key">{spellKey}</kbd>
     </span>
   )
 }

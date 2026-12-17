@@ -19,20 +19,24 @@
  * retient la version Data Dragon de chaque type d'icônes : quand elle change, toutes les icônes
  * de ce type sont retéléchargées (une icône de champion peut changer d'un patch à l'autre).
  *
+ * Icônes de sorts (`public/img/spells/<Champion>-<P|Q|W|E|R>.webp`) : passif et sorts de chaque
+ * champion. Elles ne sont ni précachées ni listées dans l'index (le service worker les garde à la
+ * demande) ; l'app affiche la touche quand une icône manque.
+ *
  * `pools.json` ne vient pas de Data Dragon : il n'est jamais touché ici.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type { ZodType } from 'zod'
-import type { ImageKind } from '../src/data/app-types.ts'
 import { ChampionList, ItemList, Kit, RuneList, SummonerList } from '../src/data/schema.ts'
 import {
-  DEFAULT_SHARDS, latestVersion, runeIcons, SUMMONER_IDS, toChampionList, toItemList, toKit,
+  DEFAULT_SHARDS, latestVersion, runeIcons, spellIcons, SUMMONER_IDS, toChampionList, toItemList, toKit,
   toRuneList, toSummonerList, urls,
 } from './ddragon.ts'
 import type { DdChampionDetail, DdChampionFile, DdChampionSummary, DdItemFile, DdRuneTree, DdSummonerFile } from './ddragon.ts'
 import { ICON_VERSIONS_FILE, iconsToFetch, imageFileName, staleImages, toWebp } from './images.ts'
+import type { IconKind } from './images.ts'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const GAME = join(ROOT, 'data', 'game')
@@ -135,10 +139,17 @@ const listDir = (dir: string): string[] => {
  * d'un id de `jobs`. Une image qui ne se télécharge pas ou ne se convertit pas n'écrit rien :
  * l'ancienne reste en place, sinon l'app affiche l'avatar ou le texte de secours.
  */
-async function downloadAll(kind: ImageKind, jobs: { url: string; id: string | number }[], label: string, version: string): Promise<void> {
+async function downloadAll(
+  kind: IconKind,
+  jobs: { url: string; id: string | number }[],
+  label: string,
+  version: string,
+  /** Faux si la liste est incomplète (source illisible) : rien n'est supprimé, la version n'est pas retenue. */
+  complete = true,
+): Promise<void> {
   const dir = join(IMG, kind)
   const fileOf = (id: string | number) => join(dir, imageFileName(id))
-  const versions = readJson<Partial<Record<ImageKind, string>>>(VERSIONS) ?? {}
+  const versions = readJson<Partial<Record<IconKind, string>>>(VERSIONS) ?? {}
   const stored = versions[kind]
   const { todo, refresh } = iconsToFetch(jobs, { present: (id) => hasImage(fileOf(id)), stored, version, force })
   if (refresh && !force && jobs.length > 0) info(`${label} : version ${stored ?? 'inconnue'} → ${version}, toutes les icônes sont retéléchargées`)
@@ -156,15 +167,15 @@ async function downloadAll(kind: ImageKind, jobs: { url: string; id: string | nu
   })
   if (failed) warn(`${label} : ${failed} image(s) non téléchargée(s) ou illisible(s) sur ${todo.length}`)
   // La version n'est retenue qu'après une passe complète : sinon la prochaine synchro recommence.
-  else if (jobs.length > 0 && stored !== version) writeFileAtomic(VERSIONS, `${JSON.stringify({ ...versions, [kind]: version }, null, 2)}\n`)
-  // Sans liste d'ids (fichier de données illisible), on ne supprime rien.
+  else if (complete && jobs.length > 0 && stored !== version) writeFileAtomic(VERSIONS, `${JSON.stringify({ ...versions, [kind]: version }, null, 2)}\n`)
+  // Sans liste d'ids complète (fichier de données illisible), on ne supprime rien.
   const files = listDir(dir).filter((f) => statSync(join(dir, f)).isFile())
-  const stale = jobs.length > 0 ? staleImages(files, jobs.map((j) => j.id)) : []
+  const stale = complete && jobs.length > 0 ? staleImages(files, jobs.map((j) => j.id)) : []
   for (const name of stale) rmSync(join(dir, name), { force: true })
   info(`${label} : ${ok} téléchargée(s), ${jobs.length - todo.length} déjà là${stale.length ? `, ${stale.length} fichier(s) périmé(s) supprimé(s)` : ''}`)
 }
 
-const IMAGE_KINDS: ImageKind[] = ['champions', 'items', 'runes', 'summoners']
+const IMAGE_KINDS: IconKind[] = ['champions', 'items', 'runes', 'summoners', 'spells']
 
 /**
  * `--convert` : convertit en WebP les PNG déjà présents dans `public/img/` (par le même chemin
@@ -194,6 +205,9 @@ async function convertLocal(): Promise<void> {
 
 // ───────────────────────────── étapes ──────────────────────────────────────
 
+/** Détails des champions lus pendant `syncData` : les icônes de sorts en ont besoin (noms de fichiers). */
+const details = new Map<string, DdChampionDetail>()
+
 async function syncData(version: string): Promise<void> {
   // Champions
   let championIds: string[] = []
@@ -216,6 +230,7 @@ async function syncData(version: string): Promise<void> {
       const file = await fetchJson<DdChampionFile<DdChampionDetail>>(urls.champion(version, id))
       const detail = file.data[id]
       if (!detail) throw new Error('champion absent de la réponse')
+      details.set(id, detail)
       save(Kit, join(GAME, 'kits', `${id}.json`), toKit(detail))
       kits++
     } catch {
@@ -284,6 +299,43 @@ async function syncIcons(version: string): Promise<void> {
   } catch (e) {
     warn(`icônes de runes non téléchargées (${(e as Error).message})`)
   }
+  await syncSpellIcons(version, champions.map((c) => c.id))
+}
+
+/**
+ * Icônes des sorts et passifs de chaque champion (`public/img/spells/<Champion>-<touche>.webp`).
+ * Les noms de fichiers viennent du détail de chaque champion : déjà lu par `syncData`, sinon
+ * (`--icons-only`) relu ici. Un champion illisible n'a pas d'icônes de sorts : l'app montre la touche.
+ */
+async function syncSpellIcons(version: string, championIds: string[]): Promise<void> {
+  const dir = join(IMG, 'spells')
+  const present = (id: string) => hasImage(join(dir, imageFileName(id)))
+  // Même version et icônes déjà là : inutile de relire le détail du champion.
+  const upToDate = !force && readJson<Partial<Record<IconKind, string>>>(VERSIONS)?.spells === version
+  const known = (id: string) => upToDate && present(`${id}-Q`)
+  let unread = 0
+  await pool(
+    championIds.filter((id) => !details.has(id) && !known(id)),
+    8,
+    async (id) => {
+      try {
+        const detail = (await fetchJson<DdChampionFile<DdChampionDetail>>(urls.champion(version, id))).data[id]
+        if (detail) details.set(id, detail)
+        else unread++
+      } catch {
+        unread++
+      }
+    },
+  )
+  if (unread) warn(`icônes de sorts : ${unread} champion(s) illisible(s)`)
+  const jobs = championIds.flatMap((id) => {
+    const detail = details.get(id)
+    if (detail) return spellIcons(version, detail)
+    // Icônes déjà à jour, sans détail relu : elles restent telles quelles (rien à télécharger).
+    return known(id) ? ['P', 'Q', 'W', 'E', 'R'].map((k) => ({ id: `${id}-${k}`, url: '' })).filter((j) => present(j.id)) : []
+  })
+  // Un champion illisible garde ses icônes déjà présentes : rien n'est supprimé si la liste est incomplète.
+  await downloadAll('spells', jobs, 'icônes de sorts', version, unread === 0)
 }
 
 async function main(): Promise<void> {

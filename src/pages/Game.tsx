@@ -10,9 +10,9 @@ import { buzz, HAPTIC } from '../app/motion.ts'
 import { goBack } from '../app/router.ts'
 import { timers as timersStore, useTimers } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
-import { ChampionIcon, GameIcon, Versus } from '../components/ChampionIcon.tsx'
+import { ChampionIcon, GameIcon, SpellKey, Versus } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
-import { Button, Dialog, IconButton, KeyCap, Skeleton } from '../components/ui.tsx'
+import { Button, Dialog, IconButton, Skeleton } from '../components/ui.tsx'
 import type { LaneRoleId, SlimKit } from '../data/app-types.ts'
 import type { Matchup, SummonerKey } from '../data/schema.ts'
 import { formatClock, formatCooldown, formatCountdown, typo } from '../lib/format.ts'
@@ -128,7 +128,7 @@ function GameSheet({ sheet, kit }: { sheet: Matchup; kit: SlimKit | undefined })
           const cooldown = formatCooldown(spell?.cooldown)
           return (
             <li key={t.key} title={t.why}>
-              <KeyCap>{t.key}</KeyCap>
+              <SpellKey kit={kit} spellKey={t.key} />
               {/* Sans le kit (pas encore synchronisé), la touche seule suffit. */}
               {(name ?? (t.key === 'P' ? 'Passif' : null)) && <span className="gtrack__name">{name ?? 'Passif'}</span>}
               {cooldown && <span className="gtrack__cd num">{cooldown}</span>}

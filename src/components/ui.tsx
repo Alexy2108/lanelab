@@ -80,8 +80,11 @@ export function KeyCap({ children }: { children: ReactNode }) {
   return <kbd className="keycap">{children}</kbd>
 }
 
-/** "E → W → Q (dague) → R" : les touches en capuchons, le reste en texte. */
-export function ComboKeys({ keys }: { keys: string }) {
+/**
+ * "E → W → Q (dague) → R" : les touches en capuchons, le reste en texte. Avec le kit du champion,
+ * chaque touche de sort porte son icône quand elle existe (`renderKey`, pour ne pas lier ce module aux images).
+ */
+export function ComboKeys({ keys, renderKey }: { keys: string; renderKey?: (key: string) => ReactNode }) {
   const steps = keys.split(/\s*(?:→|->|>)\s*/).filter((s) => s.length > 0)
   return (
     <span className="combo">
@@ -89,10 +92,11 @@ export function ComboKeys({ keys }: { keys: string }) {
         const m = /^([QWERP]|AA|auto|Flash|Saut éclair|Embrasement)\b\s*(.*)$/i.exec(step)
         const key = m ? m[1]! : null
         const rest = m ? m[2]! : step
+        const label = key && (/^(aa|auto)$/i.test(key) ? 'Auto' : key.length === 1 ? key.toUpperCase() : key)
         return (
           <span className="combo__step" key={i}>
             {i > 0 && <Icon name="chevronRight" size={0.875} className="combo__sep" />}
-            {key && <KeyCap>{/^(aa|auto)$/i.test(key) ? 'Auto' : key.length === 1 ? key.toUpperCase() : key}</KeyCap>}
+            {label && (label.length === 1 && renderKey ? renderKey(label) : <KeyCap>{label}</KeyCap>)}
             {rest && <span className="combo__note">{rest}</span>}
           </span>
         )

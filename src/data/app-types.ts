@@ -28,6 +28,11 @@ export interface SlimKit {
   attackRange?: number
   passive: { name: string; description: string }
   spells: SlimSpell[]
+  /**
+   * Touches dont l'icône existe dans ce build, servie sous `img/spells/<id>-<touche>.webp` ("PQWER").
+   * Absent : aucune icône, l'app montre la touche. Les icônes de sorts ne sont pas précachées.
+   */
+  icons?: string
 }
 
 /** Entrée de la liste des fiches : de quoi afficher une tuile sans charger le lot du champion. */

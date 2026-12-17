@@ -75,6 +75,16 @@ export function imageUrl(kind: ImageKind, id: string | number | undefined): stri
   return `${import.meta.env.BASE_URL}img/${kind}/${id}${IMAGE_EXT}`
 }
 
+/**
+ * URL de l'icône d'un sort (`key` : P, Q, W, E ou R) si le kit dit qu'elle existe, sinon null.
+ * La version Data Dragon est dans l'adresse : après une synchro, le cache du service worker
+ * (premier arrivé, premier servi) prend la nouvelle icône au lieu de garder l'ancienne.
+ */
+export function spellIconUrl(kit: { id: string; icons?: string } | undefined, key: string): string | null {
+  if (!kit?.icons || key.length !== 1 || !kit.icons.includes(key)) return null
+  return `${import.meta.env.BASE_URL}img/spells/${kit.id}-${key}${IMAGE_EXT}${INDEX.ddragon ? `?v=${INDEX.ddragon}` : ''}`
+}
+
 // ───────────────────────────── lots chargés à la demande ───────────────────
 
 interface Resource<T> {

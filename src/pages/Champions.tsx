@@ -4,10 +4,10 @@ import { INDEX, MINE, championName, findSource, hasGuide, isMine, useBundle } fr
 import { Link } from '../components/Link.tsx'
 import { navigate } from '../app/router.ts'
 import { setPrefs } from '../app/stores.ts'
-import { ChampionIcon, ItemLabel, SummonerLabel } from '../components/ChampionIcon.tsx'
+import { ChampionIcon, ItemLabel, SpellKey, SummonerLabel } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
-import { Bullets, Button, ComboKeys, DraftBadge, EmptyState, KeyCap, List, LoadError, SectionTitle, Skeleton } from '../components/ui.tsx'
+import { Bullets, Button, ComboKeys, DraftBadge, EmptyState, List, LoadError, SectionTitle, Skeleton } from '../components/ui.tsx'
 import type { SlimKit } from '../data/app-types.ts'
 import type { Guide, MyRole } from '../data/schema.ts'
 import { NotFoundPage } from './NotFound.tsx'
@@ -145,7 +145,7 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
               {guide.skillOrder.first.map((key, i) => (
                 <span className="combo__step" key={i}>
                   {i > 0 && <Icon name="chevronRight" size={0.875} className="combo__sep" />}
-                  <KeyCap>{key}</KeyCap>
+                  <SpellKey kit={kit} spellKey={key} />
                 </span>
               ))}
             </span>
@@ -154,12 +154,12 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
             <span className="skill__label">Priorité de max</span>
             <span className="combo">
               <span className="combo__step">
-                <KeyCap>R</KeyCap>
+                <SpellKey kit={kit} spellKey="R" />
               </span>
               {guide.skillOrder.max.map((key, i) => (
                 <span className="combo__step" key={i}>
                   <Icon name="chevronRight" size={0.875} className="combo__sep" />
-                  <KeyCap>{key}</KeyCap>
+                  <SpellKey kit={kit} spellKey={key} />
                 </span>
               ))}
             </span>
@@ -168,7 +168,7 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
             <ul className="skill__names">
               {kit.spells.map((s) => (
                 <li key={s.key}>
-                  <KeyCap>{s.key}</KeyCap> {s.name}
+                  <SpellKey kit={kit} spellKey={s.key} /> {s.name}
                 </li>
               ))}
             </ul>
@@ -183,7 +183,7 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
             <div className="card" key={i}>
               <p className="card__title">{combo.name}</p>
               <p className="combo-line" aria-label={combo.keys.replace(/→/g, 'puis')}>
-                <ComboKeys keys={combo.keys} />
+                <ComboKeys keys={combo.keys} renderKey={(key) => <SpellKey kit={kit} spellKey={key} />} />
               </p>
               <p>{combo.when}</p>
               {combo.note && <p className="muted small card__note">{combo.note}</p>}
