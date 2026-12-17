@@ -78,7 +78,7 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
           </>
         ),
         actions: (
-          <Link to={gameTo} className="icon-btn" aria-label="Mode en game" title="Mode en game" tabIndex={scrolled && !wide ? 0 : -1}>
+          <Link to={gameTo} className="icon-btn" aria-label="Mode en game" title="Mode en game">
             <Icon name="bolt" />
           </Link>
         ),

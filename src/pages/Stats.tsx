@@ -1,6 +1,6 @@
 /** Suivi : bilan global, par champion et par matchup, parties récentes. */
 import { useMemo, useRef, useState } from 'react'
-import type { CSSProperties } from 'react'
+import type { CSSProperties, ReactNode } from 'react'
 import { MINE, championName } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
 import { act, useAppState } from '../app/stores.ts'
@@ -91,22 +91,22 @@ export function StatsPage() {
     <Page title="Suivi" home>
       <div className="figures figures--big">
         <div>
-          <strong className="num">
+          <Figure value={formatRate(winrate(overall))}>
             <Count value={winrate(overall) ?? 0} format={formatRate} />
-          </strong>
+          </Figure>
           <span>de victoires</span>
         </div>
         <div>
-          <strong className="num">
+          <Figure value={formatRecord(overall)}>
             <Count value={overall.wins} />V&nbsp;
             <Count value={overall.losses} />D
-          </strong>
+          </Figure>
           <span>bilan</span>
         </div>
         <div>
-          <strong className="num">
+          <Figure value={String(games.length)}>
             <Count value={games.length} />
-          </strong>
+          </Figure>
           <span>partie{games.length > 1 ? 's' : ''}</span>
         </div>
       </div>
@@ -230,6 +230,16 @@ const enemyIds = (game: GameRecord): string[] => (['mid', 'adc', 'support'] as c
 function gameLabel(game: GameRecord): string {
   const enemies = enemyIds(game).map(championName)
   return `${championName(game.me)}${enemies.length ? ` contre ${enemies.join(' + ')}` : ''}`
+}
+
+/** Grand chiffre : la valeur qui roule pour les yeux, la valeur finale pour les lecteurs d'écran. */
+function Figure({ value, children }: { value: string; children: ReactNode }) {
+  return (
+    <strong className="num">
+      <span aria-hidden="true">{children}</span>
+      <span className="sr-only">{value}</span>
+    </strong>
+  )
 }
 
 /** Chiffre qui monte de zéro à l'ouverture de la page, puis suit les changements. */

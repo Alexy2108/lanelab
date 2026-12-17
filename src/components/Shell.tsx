@@ -46,7 +46,12 @@ export function Page({ title, back, actions, compact, home = false, wide = false
           )}
         </div>
         <div className="topbar__actions">
-          {compact?.actions && <div className="topbar__extra">{compact.actions}</div>}
+          {/* Hors de l'en-tête compact, le raccourci est masqué : ni focus, ni lecteur d'écran (le bouton de la page suffit). */}
+          {compact?.actions && (
+            <div className="topbar__extra" inert={!compact.active} aria-hidden={!compact.active || undefined}>
+              {compact.actions}
+            </div>
+          )}
           {actions}
           {!back && (
             <Link to={{ name: 'settings' }} className="icon-btn only-mobile" aria-label="Réglages" title="Réglages">
