@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Ezreal",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Matchup très favorable (57,9 %). Il te harcèle aux niveaux 1 et 2, mais il n'a aucun contrôle et un seul blink : chaque blink utilisé est un kill possible.",
+  "keys": [
+    "Niveaux 1 et 2 : last-hit au Q, derrière tes sbires. Ils arrêtent Tir mystique (Q) et tu gardes tes PV pour le niveau 3.",
+    "All-in dès qu'il utilise Transfert arcanique (E), même pour te poke : hors Saut éclair, il n'a aucune autre sortie.",
+    "Jamais de Lotus mortel (R) avant son blink. Fais-le sortir, reviens sur lui au Shunpo (E), puis ultime."
+  ],
+  "danger": "Flux essentiel (W) traverse tes sbires et reste 4 s sur toi. Son prochain sort ou sa prochaine auto fait exploser l'orbe, Électrocution comprise. Marqué, recule.",
+  "window": "Transfert arcanique utilisé : 26 s de cooldown au rang 1, 14 s au rang 5. Sans blink, il n'a ni sortie ni contrôle : all-in complet, Lotus mortel compris.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Aucun contrôle chez lui : garde les Chaussures de sorcier, rien de défensif à acheter pour cette lane. Sceau noir dès le premier retour."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il t'attaque à 550 de portée dès que tu approches. Last-hit au Q et laisse les sbires trop avancés. Il prend presque toujours le niveau 2 avant toi : recule quand sa vague va le lui donner.",
+      "Niveau 2 : il prend son blink, qu'il maxe en premier sur ce patch. S'il saute vers toi pour trade, il se livre : Q, Shunpo sur la dague, auto, et retiens que son blink est parti pour longtemps.",
+      "Niveau 3 : ton premier vrai all-in, à condition que son blink soit en cooldown et que tu aies gardé tes PV. Il joue lui aussi avec Embrasement : à mi-vie, tu attends la fenêtre suivante.",
+      "Sans marque de Flux essentiel sur toi, le tir de son blink part sur l'ennemi le plus proche de lui. Reste collé derrière tes sbires et il le gaspille sur l'un d'eux."
+    ],
+    "mid": [
+      "Niveau 6, blink en cooldown : tu le tues, rien dans son kit ne coupe ton Lotus mortel. Blink disponible : premier passage sans ultime, récupère Shunpo sur la dague du W, retourne sur lui, puis ultime.",
+      "Arc térébrant (R) : 1 seconde d'incantation, en ligne droite, sur toute la carte. De près, Shunpo sur le côté. Bas en PV, ne recall pas dans l'axe de la lane.",
+      "Il pousse lentement avant ses objets : Tir mystique ne touche qu'une cible. Pousse au Q et aux dagues, puis descends bot. Il ne peut répondre à ton roam qu'avec son ultime.",
+      "Plus il monte son blink, plus il revient vite (14 s au rang 5) : tes fenêtres raccourcissent avec le temps. Prends ton avance tôt, pendant qu'il est à 26 s."
+    ],
+    "late": [
+      "En teamfight, il reste derrière, poke, et garde son blink pour toi. Entre depuis le brouillard ou juste après l'avoir vu blink, jamais de face.",
+      "S'il sort de ton Lotus mortel d'un blink, ne le poursuis pas à pied : coupe l'ultime, prends une autre cible, et reviens sur lui avec un reset.",
+      "Fragile, sans contrôle, souvent isolé sur un côté pour poke : c'est une très bonne première cible pour lancer ta chaîne de resets."
+    ]
+  },
+  "trading": [
+    "Trade court quand son Q vient de partir sur la vague : Q sur un sbire devant lui, Shunpo sur la dague, auto, Préparation (W), recule. S'il blink pour fuir, ton prochain passage est un all-in.",
+    "Marqué par Flux essentiel : sors de sa portée pendant 4 secondes. L'orbe seul ne fait rien, c'est le coup suivant qui le fait exploser.",
+    "Chaque Tir mystique qui touche, sbire compris, lui rend 1,5 s sur tous ses sorts, blink compris. S'il farme au Q, son blink revient plus vite : punis-le tôt, sans attendre.",
+    "Ne reste pas à mi-distance après un trade : il te suit aux autos avec la vitesse d'attaque de son passif. Tu es sur lui ou hors de portée, jamais entre les deux."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : blink utilisé, toi au-dessus de la moitié de tes PV. E, auto, W, dague du W, Q, Shunpo sur la dague, Embrasement.",
+    "Niveau 6 : blink en cooldown et lui à portée de Shunpo. Ramasse tes deux dagues puis Lotus mortel : il n'a plus que le Saut éclair pour sortir de la zone, et rien pour couper la canalisation.",
+    "Blink disponible : force-le d'abord. S'il l'utilise pour fuir ton premier Shunpo, la dague du W te rend Shunpo presque aussitôt et il n'a plus rien."
+  ],
+  "enemyPlan": "Ezreal veut te faire payer chaque sbire aux niveaux 1 et 2, à l'auto et au Tir mystique, pour que tu arrives au niveau 3 trop bas pour all-in. Ensuite il colle Flux essentiel, blink pour le faire exploser avec le tir autoguidé et une auto, puis recule. Dès qu'il te voit avancer, il garde son blink pour fuir et te finit de loin avec Arc térébrant.",
+  "track": [
+    { "key": "E", "why": "Sa seule sortie et le cœur de son burst. Utilisé, il est à pied sans aucun contrôle : c'est ta fenêtre de kill, ultime compris." },
+    { "key": "W", "why": "L'orbe sur toi annonce son burst. Raté ou explosé, il lui faut 8 s pour le relancer : c'est le moment d'avancer." },
+    { "key": "R", "why": "Global, 1 seconde d'incantation. S'il l'a utilisé pour pousser une vague, il ne peut plus finir un kill de loin ni aider ailleurs." }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel alors qu'il a son blink : il sort de la zone et tu as perdu ton ultime pour rien.",
+    "Last-hit à l'auto aux niveaux 1 et 2 et encaisser ses attaques : tu arrives au niveau 3 trop bas pour jouer ton all-in.",
+    "Le poursuivre à pied après son blink : il te kite au Tir mystique et aux autos. Attends la prochaine fenêtre."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 3 : Ezreal vient de blink vers toi pour faire exploser son orbe. Que fais-tu ?",
+      "a": "All-in tout de suite si tu as encore tes PV. Son blink a 26 s de cooldown au rang 1, un peu moins s'il touche ses Q, et il n'a ni contrôle ni autre sortie."
+    },
+    {
+      "q": "Niveau 6, son blink est disponible. Dans quel ordre joues-tu ton all-in ?",
+      "a": "Premier passage sans ultime : Shunpo, auto, W. Il blink. Tu ramasses la dague du W pour récupérer Shunpo, Q, tu retournes sur lui, et seulement là tu lances le Lotus mortel."
+    },
+    {
+      "q": "Lequel de ses sorts tes sbires arrêtent-ils, et lequel passe à travers ?",
+      "a": "Ils arrêtent Tir mystique. Flux essentiel les traverse et reste 4 s sur toi : le tir de son blink vise alors en priorité la cible marquée. Marqué, tu recules hors de portée."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "ugg-ezreal-mid-26-24",
+    "mobalytics-ezreal-mid-26-24",
+    "lol-wiki-ezreal"
+  ]
+}

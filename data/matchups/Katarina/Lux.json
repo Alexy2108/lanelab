@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Lux",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : aucune mobilité et une seule défense, l'Entrave de lumière. Esquivée, tu la tues. Prise sous ta tour, c'est toi qui meurs.",
+  "keys": [
+    "Garde deux sbires entre elle et toi : l'Entrave de lumière (Q) traverse la première cible et immobilise la deuxième.",
+    "Entrave ratée ou lancée sur la vague : Shunpo (E) sur elle tout de suite, tu as 10 secondes sans contrôle en face.",
+    "Anomalie radieuse (E) posée derrière toi : avance vers elle au lieu de reculer dans le ralentissement."
+  ],
+  "danger": "Entrave de lumière (Q) : immobilisé, tu ne peux plus Shunpo et tu prends tout son combo, Anomalie radieuse, auto du passif et Éclat final dès le niveau 6.",
+  "window": "Entrave partie : 10 s de cooldown, elle n'a plus rien pour t'arrêter ni pour fuir. Dès le niveau 2 si elle la rate, all-in au niveau 3 avec Embrasement.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle harcèle à l'Anomalie radieuse (E) puis à l'auto. Chaque sort te marque avec Illumination (P) et son auto suivante fait exploser la marque : touché, sors de sa portée d'auto.",
+      "Niveau 2 : si elle rate l'Entrave de lumière (Q), trade tout de suite. Q sur un sbire devant elle, Shunpo sur la dague, auto. Elle ne peut que reculer à pied.",
+      "Niveau 3 : all-in avec Embrasement sur une Entrave ratée. Si elle dépense son Anomalie sur la vague, prends un trade court : sans ralentissement, elle ne peut pas te tenir à distance.",
+      "Sous ta tour, ne reste jamais immobile pour un last-hit : c'est là qu'elle place l'Entrave, puis tout le reste. Bouge entre chaque sbire."
+    ],
+    "mid": [
+      "Niveau 6 : Éclat final (R) tire en ligne droite après une courte charge, 60 secondes de cooldown au rang 1. Entrave puis Éclat final te tue depuis la moitié de ta vie : Shunpo sur le côté dès que le trait apparaît.",
+      "Lance ton Lotus mortel (R) après son Entrave. Une fois partie, elle n'a plus rien pour t'arrêter, seulement un bouclier avec Barrière prismatique (W).",
+      "Elle pousse vite et ne peut pas suivre tes roams. Pousse à ton tour dès que tu peux et descends bot avec ton ultime.",
+      "Son Éclat final porte très loin. À bas PV, ne repars pas en ligne droite dans la lane : sors de sa vue avant ton rappel."
+    ],
+    "late": [
+      "En teamfight, elle est tout au fond et ne bouge pas. Attends de voir l'Entrave partir sur ta frontline, puis arrive par le côté : c'est ton premier reset.",
+      "En sidelane, elle te tient à distance avec ses sorts. Tu gagnes seulement si tu peux arriver sur elle au Shunpo. Sinon prends la vague et repars."
+    ]
+  },
+  "trading": [
+    "Trade court quand l'Entrave vient de partir : Q sur un sbire devant elle, Shunpo sur la dague, auto, W, et tu ressors avant qu'elle revienne.",
+    "Entrave disponible : pas de Shunpo sur elle sans sbires entre vous. À bout portant, elle ne la rate pas.",
+    "Si elle la lance quand tu es près d'elle, Shunpo sur un sbire à côté d'elle : tu esquives en restant à portée, et tu enchaînes.",
+    "L'Anomalie reste au sol quelques secondes avant d'exploser. Sors-en vers l'avant ou au Shunpo, et ne lui offre pas l'auto qui suit quand tu es marqué."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Entrave ratée et elle sous les trois quarts de sa vie. All-in sans ultime, Embrasement dès le début, elle ne peut pas s'échapper.",
+    "Niveau 6 : Entrave partie. All-in complet, ramasse tes deux dagues puis Lotus mortel. Son bouclier absorbe un peu, pas un combo.",
+    "Elle dépense Entrave et Anomalie pour pousser la vague : elle n'a plus rien pendant une dizaine de secondes. Pars avant qu'elle recule sous sa tour."
+  ],
+  "enemyPlan": "Lux veut te garder loin : elle pousse à l'Anomalie radieuse, te marque avec ses sorts et fait exploser la marque à l'auto. Elle garde l'Entrave de lumière pour ton Shunpo ou pour le moment où tu last-hit sous ta tour, puis enchaîne tout son combo avec Éclat final. En teamfight, elle reste au fond et immobilise deux cibles pour son équipe.",
+  "track": [
+    { "key": "Q", "why": "Son seul contrôle et sa seule défense. Partie : elle est immobile et sans réponse pendant 10 secondes, tu entres." },
+    { "key": "R", "why": "Avec l'Entrave, c'est le combo qui te tue à mi-vie. Utilisé, elle n'a plus le burst pour te punir pendant près d'une minute." },
+    { "key": "E", "why": "Son poke et son ralentissement. Lancée sur la vague : elle ne peut plus te tenir à distance, trade court." }
+  ],
+  "mistakes": [
+    "Shunpo sur elle alors que l'Entrave est disponible et qu'aucun sbire ne vous sépare.",
+    "Te croire à l'abri derrière un seul sbire : l'Entrave immobilise aussi la deuxième cible touchée.",
+    "Reculer en ligne droite dans l'Anomalie radieuse, ralenti, puis prendre l'Entrave et l'Éclat final derrière."
+  ],
+  "quiz": [
+    {
+      "q": "Combien de sbires faut-il entre Lux et toi pour être à l'abri de l'Entrave de lumière ?",
+      "a": "Deux. L'Entrave immobilise jusqu'à deux unités : elle traverse la première cible et s'arrête sur la deuxième. Derrière un seul sbire, tu es pris."
+    },
+    {
+      "q": "Niveau 3, Lux vient de rater son Entrave. Que fais-tu ?",
+      "a": "All-in tout de suite avec Embrasement : elle n'a plus de contrôle pendant 10 secondes et aucun dash. Shunpo, auto, W, dague, Q, Shunpo sur la dague."
+    },
+    {
+      "q": "Elle pose l'Anomalie radieuse juste derrière toi. Tu vas où ?",
+      "a": "Vers elle. Reculer te fait traverser le ralentissement et prendre l'explosion, puis l'Entrave. En avançant, tu sors de la zone et c'est toi qui menaces."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "lolalytics-emerald-plus", "mobatrainer-katarina", "mooostache-mobafire-2019", "lol-wiki-lux"]
+}

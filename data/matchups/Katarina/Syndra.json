@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Syndra",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable, ton meilleur winrate parmi les mids courants (60 %). Mage immobile avec une seule défense : Dispersion des faibles partie, elle est à toi.",
+  "keys": [
+    "Niveau 1 : bouge dès que la Sphère noire (Q) se forme sous toi et last-hit au Q. Garde tes PV pour ton premier trade.",
+    "N'entre qu'après Dispersion des faibles (E) : 17 secondes de cooldown au rang 1, et rien d'autre pour te repousser.",
+    "Si elle joue loin sous sa tour, pousse la vague et descends bot : elle n'a aucun dash pour te suivre."
+  ],
+  "danger": "Dispersion des faibles (E) : elle te repousse, coupe ton Lotus mortel, et une sphère poussée sur toi t'étourdit. Derrière, tu prends tout son combo et son ultime ciblé.",
+  "window": "Dès qu'elle a lancé son E, sur toi ou sur la vague : 17 s au rang 1 sans dash ni contrôle. All-in au niveau 3 avec Embrasement, puis à chaque Lotus mortel.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sceau noir et une Balise de contrôle au premier retour : tu vas pousser et roam, et cette lane te donne des charges."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle te harcèle avec la Sphère noire (Q, 7 secondes) et ses autos. La sphère frappe après un court délai : bouge dès que tu la vois se former et last-hit au Q, de loin.",
+      "Dès qu'elle a son E, ne te place jamais dans l'alignement elle, sphère, toi : la sphère poussée par Dispersion des faibles (E) part en ligne droite et t'étourdit.",
+      "Niveau 3 : c'est ton tour. Si elle vient d'utiliser le E, sur la vague ou dans le vide, all-in sans ultime avec Embrasement. Elle n'a aucun moyen de sortir à pied.",
+      "Elle pousse plus vite que toi. Ne perds pas de PV pour un sbire : avec le Bouclier de Doran tu tiens, et il te faut ta vie entière pour entrer."
+    ],
+    "mid": [
+      "Niveau 6 : Déchaînement de puissance (R) est ciblé, il ne s'esquive pas, et il ramasse les sphères posées autour d'elle. À mi-vie près de ses sphères, tu meurs en un combo.",
+      "Ton Lotus mortel (R) ne se lance qu'une fois son E parti. Sinon elle te repousse hors de la zone au premier couteau.",
+      "Elle ne peut pas suivre tes roams. Pousse dès qu'elle recule, pose ta balise de contrôle sur ton chemin et descends bot avec ton ultime.",
+      "Son étourdissement de loin prépare les ganks de son jungler : garde une dague ou ton W pour ressortir avant d'entrer."
+    ],
+    "late": [
+      "En teamfight, elle garde le E pour celui qui plonge sur elle. Attends de le voir partir sur ton tank ou sur un étourdissement de loin, puis Shunpo : c'est la cible la plus facile de leur backline.",
+      "Son ultime ciblé tue une Katarina entamée avant son premier reset. Entre avec assez de vie pour l'encaisser, par un flanc, pas en face de ses sphères."
+    ]
+  },
+  "trading": [
+    "Trade court quand elle vient de lancer sa sphère sur la vague et que le E est en cooldown : Q sur un sbire devant elle, Shunpo sur la dague, auto, W, recule.",
+    "E disponible : pas de Shunpo sur elle. Elle te repousse à l'arrivée et te combo pendant que tu reviens à pied.",
+    "Si tu la vois lancer le E, Shunpo dans son dos : le cône part devant elle, tu esquives l'étourdissement et tu arrives sur elle pour l'all-in.",
+    "Force de la volonté (W) lance une sphère ou un sbire et te ralentit : la sphère suivante devient presque sûre. Ralenti, recule au lieu de forcer."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : E en cooldown et elle sous les trois quarts de sa vie. All-in sans ultime, Embrasement dès le début, elle ne peut pas fuir.",
+    "Niveau 6 : E parti et pas de sphères autour de toi. All-in complet, ramasse tes deux dagues puis Lotus mortel : elle n'a plus rien pour l'interrompre ni pour sortir de la zone.",
+    "Elle rate un étourdissement de loin (sphère puis E) : c'est la même fenêtre, et la plus fréquente à ton elo. Pars tout de suite."
+  ],
+  "enemyPlan": "Syndra veut te descendre à distance dès le niveau 1, sphères et autos, pour que tu n'aies jamais assez de vie pour entrer. Elle garde Dispersion des faibles pour ton Shunpo : tu es repoussé, étourdi par une sphère, puis tu prends tout le combo et l'ultime ciblé. Elle pousse pour te coincer sous ta tour et t'empêcher de roam.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa seule défense et le seul sort qui coupe ton Lotus mortel. Parti : elle est immobile et sans contrôle, tu entres."
+    },
+    {
+      "key": "R",
+      "why": "Burst ciblé, impossible à esquiver. Tant qu'elle l'a, n'entre pas à mi-vie ni près de ses sphères au sol."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke, et les munitions de son étourdissement et de son ultime. Sphère lancée sur la vague : le moment de ton trade court."
+    }
+  ],
+  "mistakes": [
+    "Shunpo sur elle alors que le E est disponible : c'est exactement ce qu'elle attend pour te repousser et te combo.",
+    "Prendre du poke gratuit aux niveaux 1 et 2 pour quelques sbires. À mi-vie, tu n'as plus de fenêtre et son ultime te tue au 6.",
+    "Lancer le Lotus mortel sans avoir vu partir son E : la canalisation est coupée au premier repoussement."
+  ],
+  "quiz": [
+    {
+      "q": "Quel sort de Syndra décide de ton all-in, et quel est son cooldown ?",
+      "a": "Dispersion des faibles (E), 17 secondes au rang 1. C'est son seul moyen de te repousser, d'étourdir avec une sphère et de couper ton Lotus mortel. Une fois parti, elle n'a ni dash ni contrôle."
+    },
+    {
+      "q": "Niveau 6, tu es à mi-vie et trois sphères traînent autour d'elle. Tu entres ?",
+      "a": "Non. Son ultime est ciblé et ramasse les sphères au sol : plus il y en a, plus il tape. Attends qu'elles disparaissent et que son E soit parti, ou pousse et pars roam."
+    },
+    {
+      "q": "Elle reste sous sa tour et ne te donne aucune ouverture. Que fais-tu ?",
+      "a": "Tu pousses la vague et tu descends bot avec ton Lotus mortel, balise de contrôle sur le chemin. Elle est immobile : elle ne peut pas te suivre à temps."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "lolalytics-emerald-plus",
+    "mobatrainer-katarina",
+    "mooostache-mobafire-2019",
+    "ronges1-katarina-sheet-s12",
+    "lol-wiki-syndra"
+  ]
+}

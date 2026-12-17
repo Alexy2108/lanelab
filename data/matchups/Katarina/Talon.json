@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Talon",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Il gagne les trades tôt avec Ratissage et son saignement. Tu reprends la main au 6 : rien chez lui ne coupe ton Lotus mortel. Matchup gagnant (56,8 %).",
+  "keys": [
+    "Place-toi à côté de ta vague, pas dedans : Ratissage (W) ne doit pas toucher les sbires et toi d'un seul lancer.",
+    "Trade juste après un Ratissage lancé sur la vague : 9 s de cooldown au rang 1, il ne peut plus monter son passif.",
+    "Quand il quitte la lane, ne lui cours pas après : ping, pousse ta vague, et suis seulement par la rivière."
+  ],
+  "danger": "Ratissage (W) touché à l'aller et au retour : 2 Blessures. Diplomatie noxienne (Q) pose la 3e et son auto lance le saignement. Avec Embrasement, ça tue avant le niveau 6.",
+  "window": "Ratissage en cooldown (9 s au rang 1) avant le 6. À partir du 6, dès qu'il vient au corps à corps : il n'a qu'un ralentissement, rien pour arrêter ton Lotus mortel.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Coques en acier tôt s'il prend l'avantage. Si son burst te tue en lane, Protège-bras du savant avant ton premier objet : il deviendra ton Sablier de Zhonya."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il te poke au Ratissage à travers la vague. Les lames reviennent vers lui : sors de la ligne entre lui et l'endroit où elles s'arrêtent, le retour fait plus mal et ralentit.",
+      "Niveau 2 : son all-in. Ratissage aller et retour, saut avec Diplomatie noxienne, auto, Embrasement. Si tu as pris les deux passages des lames, recule hors de portée de son saut au lieu de trade.",
+      "Niveau 3 : la lane s'équilibre si tu esquives le retour des lames, à pied ou au Shunpo. Sans elles, il n'a pas ses 3 Blessures et ton combo complet gagne l'échange.",
+      "Les Blessures durent 6 s. Avec deux marques sur toi, tu ne restes pas à portée de son Q. Marques tombées et Ratissage en cooldown, c'est toi qui avances."
+    ],
+    "mid": [
+      "Niveau 6 : Assaut ténébreux (R) le rend invisible 2,5 s au plus, puis il te saute dessus. Ton Lotus mortel le touche même invisible et rien ne l'interrompt : pose tes dagues et lance-le.",
+      "Il pousse au Ratissage puis saute les murs pour roam. Ping dès qu'il disparaît, pousse ta vague et prends ses plaques. Ne le suis à travers la rivière que si tu peux arriver en même temps que lui.",
+      "Ne le poursuis pas autour du mid : il franchit les murs et tu perds ta vague pour rien. Tu gagnes en tenant les vagues et en annonçant ses roams.",
+      "Après ton premier objet, ton combo le tue s'il rate son Ratissage. Il est aussi fragile que toi et n'a aucun moyen de t'empêcher de jouer."
+    ],
+    "late": [
+      "Il cherche la même chose que toi : un carry isolé sur un flanc. Reste près de ton ADC en début de fight. S'il plonge avec son ultime, il arrive à portée de ton Lotus mortel.",
+      "Il n'a aucun contrôle dur : contre lui seul, ton ultime sort toujours en entier. Ce sont les contrôles de ses alliés que tu comptes avant d'entrer.",
+      "En sidelane, ne passe pas près des murs sans vision : il arrive par-dessus avec tout son combo. En face à face, dagues prêtes, c'est toi qui as l'avantage."
+    ]
+  },
+  "trading": [
+    "Fenêtre : il vient de lancer Ratissage sur la vague. Q sur un sbire devant lui, Shunpo sur la dague, auto, Préparation (W), recule. Il n'a que son Q pour répondre.",
+    "Quand il lance Ratissage sur toi, sors de la trajectoire du retour avec Shunpo ou la vitesse du W. Un seul passage encaissé, il lui manque une Blessure pour le saignement.",
+    "S'il saute sur toi avec son Q alors que tu as une dague au sol, ramasse-la tout de suite : il vient de te donner un trade en mêlée contre tes dégâts de zone.",
+    "S'il joue Électrocution, ses trades courts des niveaux 2 à 5 font plus mal que les tiens : farme au Q et attends ton niveau 6 plutôt que de répondre coup pour coup."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Ratissage raté ou utilisé sur la vague, aucune Blessure sur toi. E, auto, W, dague du W, Q, Shunpo sur la dague, Embrasement.",
+    "Niveau 6 : il engage avec son ultime et vient au corps à corps. Ramasse tes dagues puis Lotus mortel sur place, il n'a rien pour le couper.",
+    "Il revient d'un roam raté avec peu de PV et sans ultime : attends-le sur sa vague, il n'a pas de mur pour fuir au milieu de la lane."
+  ],
+  "enemyPlan": "Talon veut te toucher deux fois avec Ratissage, sauter avec Diplomatie noxienne et déclencher son saignement d'une auto, avec Embrasement pour finir dès le niveau 2 ou 3. S'il ne te tue pas, il pousse la vague au Ratissage et disparaît par-dessus les murs vers une sidelane. Au 6, il approche invisible avec Assaut ténébreux pour te surprendre.",
+  "track": [
+    { "key": "W", "why": "Son poke et deux des trois Blessures de son passif. Lancé sur la vague, tu as quelques secondes pour trade sans risquer le saignement." },
+    { "key": "Q", "why": "Son saut sur toi et la troisième Blessure. S'il l'utilise sur un sbire, il ne peut plus t'atteindre : avance." },
+    { "key": "R", "why": "Invisible puis sur toi. Disponible, garde tes dagues et ton Lotus mortel prêts. Utilisé pour roam, il revient en lane sans engage." }
+  ],
+  "mistakes": [
+    "Farmer au milieu de la vague, sur la ligne du Ratissage : tu prends l'aller et le retour, et le saignement suit.",
+    "Lui courir après quand il part roam : il passe les murs, tu arrives en retard et tu as perdu ta vague.",
+    "Garder le Lotus mortel par peur d'un contrôle : il n'a qu'un ralentissement. S'il vient au corps à corps après le 6, tu le lances."
+  ],
+  "quiz": [
+    {
+      "q": "Talon lance Ratissage sur ta vague alors que tu es sur le côté. Que fais-tu ?",
+      "a": "Tu trades : Ratissage a 9 s de cooldown au rang 1 et sans lui il ne peut pas monter ses 3 Blessures. Q sur un sbire devant lui, Shunpo sur la dague, auto, W."
+    },
+    {
+      "q": "Tu viens de prendre l'aller et le retour du Ratissage. Que risques-tu et que fais-tu ?",
+      "a": "Tu as 2 Blessures : son Q pose la troisième et l'auto suivante lance le saignement. Recule hors de portée de son saut. Les marques tombent au bout de 6 s."
+    },
+    {
+      "q": "Niveau 6 : il disparaît avec Assaut ténébreux juste à côté de toi. Lances-tu le Lotus mortel ?",
+      "a": "Oui, une fois tes dagues ramassées. Le Lotus mortel touche les champions même invisibles, et il n'a aucun contrôle pour l'interrompre."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "lolalytics-emerald-plus",
+    "ronges1-katarina-sheet-s12",
+    "lol-wiki-katarina",
+    "lol-wiki-talon"
+  ]
+}

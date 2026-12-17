@@ -1,5 +1,16 @@
 [
   {
+    "id": "auroraaddict-mobafire-aurora",
+    "title": "The only Grandmaster Aurora guide you'll ever need (Rank 1 Aurora EUNE)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-17-rank-1-aurora-eune-advanced-combos-the-only-grandmaster-aurora-guide-youll-ever-need-646363",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "AuroraAddict",
+    "note": "2026-12, patch 26.17"
+  },
+  {
     "id": "brokenmeta-twitch-26-24",
     "title": "Twitch ADC Build & Guide (brokenmeta.gg)",
     "url": "https://brokenmeta.gg/en/league/guide/twitch/",
@@ -19,6 +30,17 @@
     ],
     "author": "Gon (ChampBop)",
     "note": "2024-06 (page updated 2026-12-08), patch unknown (season 14 text)"
+  },
+  {
+    "id": "counterstats-katarina-vs-gwen",
+    "title": "CounterStats : Katarina vs Gwen (mid)",
+    "url": "https://www.counterstats.net/league-of-legends/katarina/vs-gwen/mid/all",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "CounterStats",
+    "note": "2026-12"
   },
   {
     "id": "daito-mobafire-akali",
@@ -54,6 +76,28 @@
     "note": "2021-02, patch S11, Diamond 2 peak, top-100 Jinx Aug 2019"
   },
   {
+    "id": "esportsgg-locke-kit",
+    "title": "Locke s kit analyzed: best synergies, interactions, and pro viability",
+    "url": "https://esports.gg/guides/league-of-legends/locke-kit-analyzed/",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "XC Enriquez (Esports.gg)",
+    "note": "2026-07, patch 26.13"
+  },
+  {
+    "id": "foxirion-mobafire-swain",
+    "title": "Swain complete guide (14.12)",
+    "url": "https://www.mobafire.com/league-of-legends/build/swain-complete-guid-600592",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Foxirion",
+    "note": "2024-06, patch 14.12"
+  },
+  {
     "id": "kazuki-mobafire-26-23",
     "title": "Katarina guide 26.23 (Kazuki Shroudo)",
     "url": "https://www.mobafire.com/league-of-legends/build/26-12-acee1s-katarina-guide-649538",
@@ -76,9 +120,647 @@
     "note": "unknown (season 11 era), patch unknown (season 11), Challenger ADC main, GM+ for 3 years"
   },
   {
+    "id": "licetepepe-mobafire-gwen-mid",
+    "title": "Gwen mid guide Patch 26.12 (based off Gwen OTPs)",
+    "url": "https://www.mobafire.com/league-of-legends/build/gwen-mid-guide-patch-26-12-based-off-gwen-otps-doing-a-guide-compilating-most-knowledge-652326",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "licetepepe",
+    "note": "2026-06, patch 26.12"
+  },
+  {
+    "id": "lol-wiki-ahri",
+    "title": "Ahri (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ahri",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-akali",
+    "title": "Akali (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Akali",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-akshan",
+    "title": "Akshan (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Akshan",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-anivia",
+    "title": "Anivia (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Anivia",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-annie",
+    "title": "Annie (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Annie",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-aurelion-sol",
+    "title": "Aurelion Sol (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Aurelion_Sol",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.22"
+  },
+  {
+    "id": "lol-wiki-aurora",
+    "title": "Aurora (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Aurora",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.22"
+  },
+  {
+    "id": "lol-wiki-azir",
+    "title": "Azir (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Azir",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-brand",
+    "title": "Brand (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Brand",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-cassiopeia",
+    "title": "Cassiopeia (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Cassiopeia",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-channel",
+    "title": "Channel (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Channel",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12"
+  },
+  {
+    "id": "lol-wiki-diana",
+    "title": "Diana (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Diana",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.20"
+  },
+  {
+    "id": "lol-wiki-ekko",
+    "title": "Ekko (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ekko",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-ezreal",
+    "title": "Ezreal (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ezreal",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-fizz",
+    "title": "Fizz (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Fizz",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-galio",
+    "title": "Galio (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Galio",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-gragas",
+    "title": "Gragas (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Gragas",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.09"
+  },
+  {
+    "id": "lol-wiki-gwen",
+    "title": "Gwen (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Gwen",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-hwei",
+    "title": "Hwei (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Hwei",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-irelia",
+    "title": "Irelia (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Irelia",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-kassadin",
+    "title": "Kassadin (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Kassadin",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lol-wiki-katarina",
     "title": "Katarina (League of Legends Wiki) : compétences",
     "url": "https://wiki.leagueoflegends.com/en-us/Katarina",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-kayle",
+    "title": "Kayle (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Kayle",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-kinematics",
+    "title": "League of Legends Wiki : Kinematics",
+    "url": "https://wiki.leagueoflegends.com/en-us/Kinematics",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-leblanc",
+    "title": "LeBlanc (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/LeBlanc",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-lissandra",
+    "title": "Lissandra (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lissandra",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.10"
+  },
+  {
+    "id": "lol-wiki-locke",
+    "title": "Locke (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Locke",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.22"
+  },
+  {
+    "id": "lol-wiki-lux",
+    "title": "Lux (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lux",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-malphite",
+    "title": "Malphite (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Malphite",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-malzahar",
+    "title": "Malzahar (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Malzahar",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-mel",
+    "title": "Mel (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Mel",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.23"
+  },
+  {
+    "id": "lol-wiki-naafiri",
+    "title": "Naafiri (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Naafiri",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.22"
+  },
+  {
+    "id": "lol-wiki-orianna",
+    "title": "Orianna (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Orianna",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-pantheon",
+    "title": "Pantheon (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Pantheon",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-qiyana",
+    "title": "Qiyana (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Qiyana",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-riven",
+    "title": "Riven (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Riven",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.15"
+  },
+  {
+    "id": "lol-wiki-root",
+    "title": "League of Legends Wiki : Root",
+    "url": "https://wiki.leagueoflegends.com/en-us/Root",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-ryze",
+    "title": "Ryze (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ryze",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-seekers-armguard",
+    "title": "League of Legends Wiki : Seeker's Armguard",
+    "url": "https://wiki.leagueoflegends.com/en-us/Seeker%27s_Armguard",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 14.1"
+  },
+  {
+    "id": "lol-wiki-sion",
+    "title": "Sion (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Sion",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-swain",
+    "title": "Swain (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Swain",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.20"
+  },
+  {
+    "id": "lol-wiki-sylas",
+    "title": "Sylas (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Sylas",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-syndra",
+    "title": "Syndra (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Syndra",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-taliyah",
+    "title": "Taliyah (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Taliyah",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-talon",
+    "title": "Talon (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Talon",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-terminus",
+    "title": "League of Legends Wiki : Terminus",
+    "url": "https://wiki.leagueoflegends.com/en-us/Terminus",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.15"
+  },
+  {
+    "id": "lol-wiki-twisted-fate",
+    "title": "Twisted Fate (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Twisted_Fate",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-veigar",
+    "title": "Veigar (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Veigar",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-velkoz",
+    "title": "Vel Koz (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Vel%27Koz",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-vex",
+    "title": "Vex (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Vex",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-viktor",
+    "title": "Viktor (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Viktor",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.22"
+  },
+  {
+    "id": "lol-wiki-vladimir",
+    "title": "Vladimir (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Vladimir",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-xerath",
+    "title": "Xerath (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Xerath",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-yasuo",
+    "title": "Yasuo (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Yasuo",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-yone",
+    "title": "Yone (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Yone",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-zed",
+    "title": "Zed (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Zed",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-ziggs",
+    "title": "Ziggs (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ziggs",
+    "kind": "wiki",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-zoe",
+    "title": "Zoé (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Zoe",
     "kind": "wiki",
     "champions": [
       "Katarina"
@@ -100,6 +782,50 @@
       "Jinx"
     ],
     "note": "Patch 26.24, Émeraude+, relevé le 16 décembre 2026"
+  },
+  {
+    "id": "lolalytics-katarina-vs-cassiopeia",
+    "title": "Lolalytics : Katarina vs Cassiopeia (mid), Émeraude+",
+    "url": "https://lolalytics.com/lol/katarina/vs/cassiopeia/build/",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-katarina-vs-gwen",
+    "title": "Lolalytics : Katarina vs Gwen (mid contre mid), Émeraude+",
+    "url": "https://lolalytics.com/lol/katarina/vs/gwen/build/?vslane=middle",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-katarina-vs-vladimir",
+    "title": "Lolalytics : Katarina vs Vladimir (mid), Émeraude+",
+    "url": "https://lolalytics.com/lol/katarina/vs/vladimir/build/",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "makilov-mobafire-naafiri",
+    "title": "[26.22] Naafiri Mid/Jungle Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-08-naafiri-mid-guide-651889",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Makilov",
+    "note": "2026-11, patch 26.22"
   },
   {
     "id": "matchupcoach-zed-vs-ahri",
@@ -156,6 +882,17 @@
     "note": "patch 16.9 (=26.9), n/a"
   },
   {
+    "id": "mobalytics-counter-locke",
+    "title": "How to Counter Locke in LoL (Mobalytics)",
+    "url": "https://mobalytics.gg/lol/guides/how-to-counter-locke",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-06, patch 26.13"
+  },
+  {
     "id": "mobalytics-counter-samira",
     "title": "How to counter Samira (Mobalytics)",
     "url": "https://mobalytics.gg/blog/lol-how-to-counter-samira/",
@@ -165,6 +902,17 @@
     ],
     "author": "Mobalytics",
     "note": "2025-10 (stated; content cites patch 10.19)"
+  },
+  {
+    "id": "mobalytics-ezreal-mid-26-24",
+    "title": "Mobalytics : Ezreal mid, build et matchup contre Katarina",
+    "url": "https://mobalytics.gg/lol/champions/ezreal/counters/mid/vs-katarina",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "mobalytics-katarina-build-26-1",
@@ -188,6 +936,28 @@
     "author": "Mobalytics"
   },
   {
+    "id": "mobalytics-katarina-vs-riven",
+    "title": "Mobalytics : Katarina vs Riven (mid)",
+    "url": "https://mobalytics.gg/lol/champions/katarina/counters/mid/vs-riven",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "mobalytics-malphite-vs-katarina",
+    "title": "Mobalytics : Malphite vs Katarina (mid), statistiques du matchup",
+    "url": "https://mobalytics.gg/lol/champions/malphite/counters/mid/vs-katarina",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "mobalytics-twitch-guide",
     "title": "Mobalytics Twitch guide",
     "url": "https://mobalytics.gg/lol/champions/twitch/guide",
@@ -199,6 +969,17 @@
     "note": "patch S26"
   },
   {
+    "id": "mobalytics-ziggs-vs-katarina-26-24",
+    "title": "Mobalytics : Ziggs vs Katarina (mid), statistiques du matchup",
+    "url": "https://mobalytics.gg/lol/champions/ziggs/counters/mid/vs-katarina",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "mobatrainer-akali",
     "title": "MOBA Trainer Akali vs X (mid) matchup pages",
     "url": "https://www.mobatrainer.com/lol/champions/akali/matchup-akali-vs-sylas-tips",
@@ -208,6 +989,17 @@
     ],
     "author": "MOBA Trainer, data credited to unnamed Akali OTPs",
     "note": "2026-11 to 2026-12-11, patch 26.22-26.24, unknown (anonymous OTP contributions)"
+  },
+  {
+    "id": "mobatrainer-katarina",
+    "title": "MOBA Trainer : pages de matchup Katarina vs X (mid)",
+    "url": "https://www.mobatrainer.com/lol/champions/katarina/matchup-katarina-vs-viktor-tips",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "MOBA Trainer (données tirées d'une feuille de matchups d'un OTP Katarina Challen",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "mooostache-mobafire-2019",
@@ -290,6 +1082,17 @@
     "note": "2022-02-12 (last update stated 12/02/2022), patch Season 12 (2022), very old, unknown (sheet gives none)"
   },
   {
+    "id": "sephyrixx-mobafire-locke",
+    "title": "Only Locke guide you ll ever need (Mobafire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/only-locke-guide-youll-ever-need-lt-3-652592",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Sephyrixx",
+    "note": "2026-12"
+  },
+  {
     "id": "skill-capped-katarina-26-23",
     "title": "Katarina Mid Build Guide - Patch 26.23 (Skill-Capped)",
     "url": "https://www.skill-capped.com/lol/guides/builds/katarina",
@@ -298,6 +1101,17 @@
       "Katarina"
     ],
     "author": "Skill-Capped (written by Challenger players, unnamed)",
+    "note": "2026-12, patch 26.23"
+  },
+  {
+    "id": "skill-capped-locke-26-23",
+    "title": "Locke Mid Build Guide - Patch 26.23 (Skill-Capped)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/locke/mid",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Skill-Capped",
     "note": "2026-12, patch 26.23"
   },
   {
@@ -344,6 +1158,28 @@
     "note": "2026-10-15, patch 26.20, n/a (win-rate data)"
   },
   {
+    "id": "turbosmurfs-zed-counters",
+    "title": "Zed Counters: How to Counter and Play Against Him",
+    "url": "https://turbosmurfs.gg/article/zed-counters",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "TurboSmurfs",
+    "note": "2026-08, patch 26.16"
+  },
+  {
+    "id": "ugg-ezreal-mid-26-24",
+    "title": "U.GG : Ezreal mid build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/EZREAL/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-katarina-mid-26-24",
     "title": "U.GG : Katarina mid build, variantes AD et On Hit",
     "url": "https://u.gg/lol/champions/katarina/build/mid",
@@ -353,6 +1189,50 @@
     ],
     "author": "U.GG",
     "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-malphite-mid-26-24",
+    "title": "U.GG : Malphite mid build",
+    "url": "https://u.gg/lol/champions/Malphite/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-patch-26-22-notes",
+    "title": "Patch 26.22 Notes – League of Legends (U.GG)",
+    "url": "https://u.gg/lol/news/patch-26-22-official-notes-league-of-legends",
+    "kind": "official",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "U.GG",
+    "note": "2026-11, patch 26.22"
+  },
+  {
+    "id": "ugg-ryze-mid-26-24",
+    "title": "U.GG : Ryze mid build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/RYZE/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-sion-mid-26-21",
+    "title": "U.GG : Sion mid build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/Sion/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "U.GG",
+    "note": "2026-10, patch 26.21"
   },
   {
     "id": "v222-mobafire-26-14",

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Viktor",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : il te poke et te pousse sous tour dès le niveau 1. Mais il n'a aucun dash : tiens la lane, tue-le quand son contrôle est parti.",
+  "keys": [
+    "Lâche les sbires de mêlée au niveau 1 : chacun te coûte un Siphonnage (Q) et une auto renforcée.",
+    "N'entre que si le Champ gravitationnel (W) est parti, ou ressors de la zone tout de suite : y rester t'étourdit.",
+    "Garde le Lotus mortel (R) tant que sa Tempête arcanique (R) est disponible : elle coupe ta canalisation."
+  ],
+  "danger": "Champ gravitationnel (W) posé sous ton Shunpo : ralenti, puis étourdi si tu restes dedans, et tout son combo passe. Sa Tempête arcanique (R) coupe ton ultime.",
+  "window": "Champ gravitationnel utilisé : 17 s sans contrôle au rang 1. Ton meilleur moment reste les niveaux 2 et 3, avant sa première amélioration.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "runesNote": "Second souffle à la place de Plaque d'os : il te poke à chaque sbire. Téléportation jouable à la place d'Embrasement si tu veux seulement tenir la lane.",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sceau noir au premier retour, puis Fléau de liche sans détour : c'est ton premier vrai moment pour le tuer en lane."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : last-hit à la Lame rebondissante (Q) depuis l'arrière. Son Siphonnage (Q) est ciblé et porte presque aussi loin que ton Q : si tu avances pour un sbire de mêlée, tu prends le sort et l'auto renforcée.",
+      "Niveaux 2 et 3 : ton seul moment fort avant ton premier objet. Dès que Siphonnage part sur un sbire, Q sur un sbire devant lui, Shunpo (E) sur la dague, auto, Préparation (W), et tu ressors.",
+      "Dès qu'il a le Champ gravitationnel (W), souvent au niveau 3, laisse une dague côté tour avant d'entrer et quitte la zone dès qu'elle apparaît.",
+      "Il pousse au Rayon Hextech (E), dur à esquiver de près : accepte ce poke, farme sous tour au Q et recall sur une vague poussée pour le Sceau noir."
+    ],
+    "mid": [
+      "Niveau 6 : sa Tempête arcanique (R) interrompt les canalisations au lancement. Fais tes dégâts aux dagues, force-la, et garde le Lotus mortel (R) pour l'all-in suivant : 120 s de cooldown au rang 1 pour lui, 75 pour toi.",
+      "Chaque sbire qu'il tue le rapproche d'une amélioration. Ne pars pas roam sur une vague qui arrive sous ta tour : pousse d'abord, roam court, reviens.",
+      "Une fois son W amélioré, tous ses sorts ralentissent. Ne reste plus à mi-distance : soit hors de portée de Siphonnage, soit sur lui quand le Champ gravitationnel est parti.",
+      "Fléau de liche terminé : il n'a ni dash ni soin. Dès que son W est parti, il ne sort plus de ton all-in : dagues et Embrasement d'abord, Lotus mortel seulement si sa Tempête arcanique est en cooldown."
+    ],
+    "late": [
+      "En teamfight, il pose le Champ gravitationnel sur l'engage et la Tempête arcanique sur le groupe. Attends de voir les deux au sol avant d'entrer : son ultime coupe ton Lotus mortel si tu es dans la zone au lancement.",
+      "Il joue derrière sa frontline, sans dash. Arrive par le flanc : une fois son W et son ultime utilisés, c'est ta première cible et il ne peut pas sortir de ton Lotus mortel."
+    ]
+  },
+  "trading": [
+    "Trade quand il vient de lancer le Rayon Hextech (E) sur la vague : son poke principal est parti. Encore mieux si Siphonnage vient aussi de partir sur un sbire : plus de bouclier ni d'auto renforcée.",
+    "Q sur un sbire pour que la dague tombe à ses pieds, Shunpo dessus, auto, W, recule. Pas de deuxième rotation : son Q revient avant le tien (9 s contre 11 au rang 1).",
+    "S'il pose le Champ gravitationnel sur lui, sors avec la vitesse du W ou un Shunpo sur une dague ou un sbire hors de la zone. Tu viens de gagner 17 s sans contrôle en face.",
+    "Ne va pas chercher une dague au milieu de sa vague quand son W est disponible : ralenti dans le champ, tu prends le Rayon Hextech, le Q et la vague."
+  ],
+  "killWindow": [
+    "Niveaux 2 et 3 : Siphonnage utilisé, lui déjà entamé par un premier trade, pas de Champ gravitationnel disponible. All-in sans ultime avec Embrasement.",
+    "Après le niveau 6 : son W et sa Tempête arcanique en cooldown. S'il lui reste son ultime, il faut qu'il meure aux dagues, sans ton Lotus mortel.",
+    "Fléau de liche terminé et son W parti : Shunpo, auto, W, dagues, Embrasement. Il n'a aucun moyen de fuir. N'ajoute le Lotus mortel que si sa Tempête arcanique est partie aussi."
+  ],
+  "enemyPlan": "Viktor veut te faire payer chaque sbire avec Siphonnage et son auto renforcée, pousser au Rayon Hextech pour te bloquer sous ta tour, et empiler ses fragments pour améliorer ses sorts. Il garde le Champ gravitationnel pour ton Shunpo et la Tempête arcanique pour couper ton Lotus mortel. Plus la lane dure sans kill, plus il pèse en teamfight.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Disponible, ton Shunpo sur lui finit dans le champ : ralenti puis étourdi. Utilisé, tu peux trade ou all-in jusqu'à son retour."
+    },
+    {
+      "key": "R",
+      "why": "Elle interrompt ton Lotus mortel dès le lancement. Ne lance ton ultime qu'après elle."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke, son bouclier et son auto renforcée. Juste après, il n'a plus que ses autos : c'est le moment du trade court."
+    }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel dès le niveau 6 alors que sa Tempête arcanique est disponible : il la pose sur toi et ton ultime s'arrête.",
+    "Rester dans le Champ gravitationnel pour finir ton combo : tu te fais étourdir au milieu de sa vague.",
+    "Prendre chaque sbire de mêlée aux niveaux 1 à 3 : tu arrives au niveau 6 à moitié de tes PV, sans jamais pouvoir le menacer."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6, Viktor a encore sa Tempête arcanique. Tu all-in avec ton ultime ?",
+      "a": "Non. Elle interrompt les canalisations au lancement et coupe ton Lotus mortel. Fais tes dégâts aux dagues, force-la, puis reviens avec ton ultime : son cooldown est bien plus long que le tien."
+    },
+    {
+      "q": "Tu viens de Shunpo sur lui et le Champ gravitationnel apparaît sous toi. Que fais-tu ?",
+      "a": "Tu sors tout de suite, avec la vitesse de Préparation ou un Shunpo hors de la zone. Rester dedans te ralentit puis t'étourdit. Ensuite, il n'a plus de contrôle pendant 17 s au rang 1."
+    },
+    {
+      "q": "Pourquoi les niveaux 2 et 3 sont-ils ton meilleur moment de la lane ?",
+      "a": "Il n'a encore aucune amélioration et pas toujours son W. Si Siphonnage part sur un sbire, ton trade court passe sans riposte."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "ronges1-katarina-sheet-s12",
+    "mooostache-mobafire-2019",
+    "lolalytics-emerald-plus",
+    "lol-wiki-viktor"
+  ]
+}

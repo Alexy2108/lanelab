@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Yone",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable dès le niveau 2 : tu le harcèles en trades courts et Shunpo (E) esquive sa ruée. Il ne gagne que les longs échanges d'autos, alors ne reste pas collé.",
+  "keys": [
+    "Trade court uniquement : Q, Shunpo (E) sur la dague, auto, et tu ressors avec Préparation (W).",
+    "À 2 effets d'Acier mortel (Q), sa prochaine ruée te projette : sors de portée ou esquive au Shunpo.",
+    "Quand il part en esprit avec Libération spirituelle (E), recule 5 s. Il revient sur son corps : là tu trades."
+  ],
+  "danger": "La ruée d'Acier mortel (Q) à 2 effets et Destin scellé (R) te projettent en l'air : les deux coupent ton Lotus mortel (R), et il enchaîne ses autos derrière.",
+  "window": "Juste après sa ruée (il doit refaire 2 effets) ou à son retour d'esprit, Libération spirituelle (E) en cooldown : 22 s au rang 1.",
+  "setup": {
+    "runes": "conqueror",
+    "runesNote": "Électrocution se joue aussi si tu préfères des trades courts à répétition : Q, Shunpo, auto, puis tu ressors.",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Coques en acier s'il prend l'avantage : il te tue aux autos, pas au burst."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il gagne. Acier mortel (Q) revient toutes les 4 s et ses autos font plus mal que les tiennes. Last-hit à la Lame rebondissante (Q) de loin, sans trade.",
+      "Chaque Acier mortel qui touche, sbire ou toi, lui donne un effet pendant 6 s. À 2 effets, le suivant est une ruée avec projection : garde Shunpo (E) pour sortir de l'axe.",
+      "Niveau 2 : dès qu'il avance pour toucher un sbire, Q, Shunpo sur la dague, auto, puis Préparation (W) pour ressortir. Répète jusqu'à ce qu'il soit bas.",
+      "Niveau 3 : il est entamé et sa ruée vient de partir, all-in. Shunpo, auto, W, dague, et garde ton Q pour le moment où il fuit vers sa tour."
+    ],
+    "mid": [
+      "Libération spirituelle (E) : il part en esprit 5 s puis revient de force sur son corps. Recule pendant ces 5 s : une partie des dégâts qu'il t'inflige en esprit est répétée à la fin.",
+      "Niveau 6 : Destin scellé (R) te projette et t'attire, donc coupe ton Lotus mortel (R). Il a un temps d'incantation : Shunpo sur le côté, hors de la ligne, dès qu'il le lance.",
+      "Lotus mortel seulement après sa ruée ET son ultime. Jamais sur son esprit : il réactive Libération spirituelle, repart sur son corps et sort de ta zone.",
+      "S'il garde tout pour toi, ne force pas : pousse la vague au Q et descends bot. Ton ultime sur leur botlane vaut plus qu'un duel face à deux projections."
+    ],
+    "late": [
+      "En teamfight, il plonge sur ta backline avec Libération spirituelle puis Destin scellé. Laisse-le entrer : son ultime parti sur tes alliés, il ne lui reste que la ruée pour te couper.",
+      "S'il est entré en esprit, ne le prends pas pour premier reset : il repart sur son corps. Entre sur une cible qui ne peut pas fuir, puis reviens sur lui.",
+      "S'il a du vol de vie (Lame du roi déchu), l'Hémorragie de ton Lotus mortel le réduit : lance-le quand il est dans la mêlée, projections parties."
+    ]
+  },
+  "trading": [
+    "Trade court : Q sur un sbire devant lui, Shunpo sur la dague, auto, Préparation, et tu ressors avant qu'il enchaîne ses autos. Chaque seconde de plus au corps à corps est pour lui.",
+    "Trade quand Fendoir spirituel (W) vient de partir sur la vague : sans lui, pas de bouclier pour absorber ta dague. Le bouclier est bien plus gros s'il touche un champion.",
+    "Ne reste pas aligné avec tes sbires : Acier mortel traverse la ligne, te touche en même temps que la vague et lui donne ses effets gratuitement.",
+    "Ruée esquivée : c'est ton tour. Il doit toucher deux Acier mortel avant de pouvoir te projeter de nouveau."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : il est entamé, sa ruée vient de partir et Libération spirituelle est en cooldown. All-in avec Embrasement, Q gardé pour sa fuite.",
+    "Niveau 6 : mêmes conditions, plus Destin scellé utilisé ou esquivé. Avec la ruée et l'ultime disponibles, il a deux projections pour couper ton Lotus mortel."
+  ],
+  "enemyPlan": "Yone veut monter ses deux effets d'Acier mortel sur ta vague, te projeter avec la ruée, puis rester collé à toi aux autos : c'est le long échange qu'il gagne. Avec Libération spirituelle, il engage sans risque et revient sur son corps. Au niveau 6, il attend ton Lotus mortel pour le couper avec Destin scellé ou la ruée.",
+  "track": [
+    { "key": "Q", "why": "À 2 effets, le prochain est une ruée avec projection qui coupe ton ultime. Juste après, il doit en toucher deux avant de recommencer." },
+    { "key": "E", "why": "En esprit 5 s, il engage puis revient de force sur son corps. Ensuite long cooldown : il ne peut plus te coller, tu trades." },
+    { "key": "R", "why": "Projection en ligne qui coupe ton Lotus mortel. Tant qu'il l'a, garde Shunpo pour sortir de l'axe pendant l'incantation." }
+  ],
+  "mistakes": [
+    "Rester au corps à corps après ton trade : il gagne tous les longs échanges d'autos. Tu frappes, tu ressors.",
+    "Lancer le Lotus mortel alors qu'il a 2 effets d'Acier mortel ou son ultime : une projection et tu meurs immobile.",
+    "Te battre contre son esprit : il te blesse pendant 5 s, la part répétée tombe à son retour, et lui repart loin de tes dagues."
+  ],
+  "quiz": [
+    { "q": "Yone a 2 effets d'Acier mortel et avance vers toi. Que va-t-il faire, et quelle est ta réponse ?", "a": "Son prochain Q est une ruée qui te projette en l'air. Sors de portée ou Shunpo sur le côté quand il la lance. Ruée esquivée, tu as ta fenêtre de trade." },
+    { "q": "Il active Libération spirituelle et fonce sur toi. Tu te bats ?", "a": "Non. Recule 5 s avec Préparation ou Shunpo sur un sbire derrière toi. Il revient de force sur son corps, son E part en long cooldown, et là tu trades." },
+    { "q": "Niveau 6 : quand lancer le Lotus mortel sur Yone ?", "a": "Après sa ruée et Destin scellé, et jamais sur son esprit. Les deux projections coupent la canalisation, et en esprit il repart sur son corps hors de ta zone." }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "sko585-mobafire-katablade", "ronges1-katarina-sheet-s12", "lolalytics-emerald-plus", "lol-wiki-yone"]
+}

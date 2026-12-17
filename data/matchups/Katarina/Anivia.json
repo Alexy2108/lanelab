@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Anivia",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable jusqu'au niveau 6 : immobile, et tout repose sur une Lance de glace lente. Ensuite sa tempête te colle sous ta tour, et son œuf te prive du kill.",
+  "keys": [
+    "Esquive la Lance de glace (Q) au Shunpo sur un sbire : sans elle, sa Gelure ne fait que la moitié des dégâts.",
+    "All-in aux niveaux 2 et 3 sur un Q raté. Si elle passe en œuf loin de sa tour, tape l'œuf, sinon recule.",
+    "Après le 6, ne te bats jamais dans la Tempête glaciale (R) : pousse ta vague et roam, elle ne suit pas."
+  ],
+  "danger": "Lance de glace (Q) : étourdi et gelé, tu prends une Gelure (E) doublée. Avec le mur de Cristallisation (W) qui te déplace, c'est ce qui coupe ton Lotus mortel.",
+  "window": "Lance de glace ratée : 11 s de cooldown au rang 1 sans étourdissement. Surtout aux niveaux 2 à 5, avant la tempête. Encore mieux quand son œuf est en cooldown.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle harcèle à l'auto et à la Gelure (E), ciblée, 4 secondes de cooldown. Sans la Lance de glace avant, la Gelure fait peu de dégâts : last-hit au Q sans paniquer.",
+      "La Lance de glace (Q) avance lentement et étourdit en explosant, et elle peut la faire exploser en route. Esquive sur le côté ou Shunpo (E) sur un sbire, jamais en reculant dans l'axe.",
+      "Niveaux 2 et 3 : all-in sur une Lance ratée, avec Embrasement. Renaissance (P) la change en œuf pendant quelques secondes : si tu es loin de sa tour avec un sort ou une dague prêts, tape l'œuf.",
+      "Cristallisation (W) pose un mur derrière toi pour couper ta sortie, ou sur toi pour te pousser. Shunpo passe par-dessus : garde un sbire ou une dague de l'autre côté."
+    ],
+    "mid": [
+      "Niveau 6 : elle pose la Tempête glaciale (R) sur chaque vague. À pleine taille, elle ralentit fort et te gèle : la Gelure est doublée sans même le Q. Ne reste pas dedans.",
+      "Ton Lotus mortel (R) attend que la Lance et le mur soient partis tous les deux : l'étourdissement comme le déplacement du mur coupent la canalisation.",
+      "Elle te pousse sous ta tour en continu mais n'a aucune mobilité. Prends la vague au Q et aux dagues, puis descends bot : elle ne peut pas te suivre.",
+      "Si tu l'as passée en œuf, note l'heure : Renaissance met 4 minutes à revenir. Pendant ce temps, ton prochain all-in est un vrai kill."
+    ],
+    "late": [
+      "L'œuf ne te donne pas ton reset. Ne la prends pas en première cible tant que Renaissance est disponible : commence par un carry qui meurt pour de bon.",
+      "Elle coupe les fights en deux avec le mur et pose sa tempête dans les passages étroits. Entre par un flanc large, après son Q, et pas à travers la zone gelée."
+    ]
+  },
+  "trading": [
+    "Trade court quand la Lance de glace vient de rater : Q sur un sbire devant elle, Shunpo sur la dague, auto, W. Sa Gelure seule ne gagne pas l'échange.",
+    "Touché par la Lance : tu es gelé quelques secondes et la Gelure suivante fait double. Recule hors de sa portée le temps que ça passe, ne réponds pas.",
+    "Elle doit s'approcher pour l'auto et la Gelure : ton Shunpo va plus loin. Chaque fois qu'elle avance sans son Q, tu peux la punir.",
+    "Si elle fait exploser la Lance tôt sur tes sbires pour pousser, c'est le même signal qu'un Q raté."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Lance de glace ratée et toi au-dessus de la moitié de ta vie. All-in sans ultime avec Embrasement, puis l'œuf s'il te reste des dégâts.",
+    "Renaissance en cooldown : la prochaine Lance ratée suffit. C'est la fenêtre à préparer avec ton jungler.",
+    "Après le 6 : Lance et mur utilisés sur la vague ou sur un allié, et toi hors de la tempête. Lotus mortel complet, elle n'a plus rien pour le couper."
+  ],
+  "enemyPlan": "Anivia veut te tenir à distance avec ses autos et sa Gelure, te geler avec la Lance de glace pour doubler ses dégâts, et compter sur son œuf pour survivre à ton premier all-in. Au niveau 6, elle pose la Tempête glaciale sur chaque vague pour te coincer sous ta tour. En fight, elle coupe ta route avec le mur et garde son étourdissement pour ton Lotus mortel.",
+  "track": [
+    { "key": "Q", "why": "Son étourdissement, et ce qui double la Gelure. Ratée ou lancée sur la vague : tu as ta fenêtre de trade ou d'all-in." },
+    { "key": "P", "why": "Œuf disponible : pas de kill en un combo et pas de reset. Œuf utilisé : elle meurt vraiment pendant 4 minutes." },
+    { "key": "W", "why": "Le mur te déplace et coupe ton Lotus mortel, ou ferme ta sortie. Lancé : 17 secondes où elle ne peut plus t'isoler." }
+  ],
+  "mistakes": [
+    "Vider tout ton combo et l'Embrasement pour la passer en œuf sous sa tour : elle revient, et tu n'as plus rien pour la suite.",
+    "Reculer en ligne droite devant la Lance de glace au lieu de sortir sur le côté ou de Shunpo sur un sbire.",
+    "La viser en premier en teamfight alors que l'œuf est disponible : pas de mort, pas de reset, et tu es au milieu de leur équipe."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 4 : tu viens de passer Anivia en œuf, loin de sa tour. Que fais-tu ?",
+      "a": "S'il te reste un sort ou une dague, tu tapes l'œuf : il ne dure que quelques secondes. Sinon tu recules. Dans les deux cas, Renaissance met 4 minutes à revenir : ton prochain all-in la tue pour de bon."
+    },
+    {
+      "q": "Quels sorts d'Anivia peuvent couper ton Lotus mortel ?",
+      "a": "La Lance de glace, qui étourdit, et le mur de Cristallisation, qui te déplace. Attends d'avoir vu les deux avant de canaliser, et ne le lance pas dans sa tempête."
+    },
+    {
+      "q": "Pourquoi ne pas viser Anivia en premier en teamfight ?",
+      "a": "Tant que Renaissance est disponible, elle devient un œuf au lieu de mourir : tu n'as pas ton reset. Prends d'abord un carry qui meurt vraiment, et elle ensuite."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "lolalytics-emerald-plus", "mobatrainer-katarina", "ronges1-katarina-sheet-s12", "mooostache-mobafire-2019", "lol-wiki-anivia"]
+}

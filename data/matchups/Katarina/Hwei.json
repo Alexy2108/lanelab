@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Hwei",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : mage immobile, sans dash. Ses trois contrôles partagent un seul cooldown : dès qu'il en a lancé un, tu lui sautes dessus et il n'a plus rien.",
+  "keys": [
+    "Tous ses contrôles sont sur son E, les Tourments (violet) : un seul lancé, les trois sont en cooldown.",
+    "Entre dès qu'un Tourment part sur la vague ou te rate : Q, Shunpo (E) sur la dague, auto. Il n'a ni dash ni soin.",
+    "Arrive de biais, un sbire dans l'axe : la peur Visage effroyable (EQ) s'arrête sur le premier ennemi touché."
+  ],
+  "danger": "Visage effroyable (EQ) : tir en ligne qui te fait fuir 1 s au rang 1 et coupe ton Lotus mortel (R). Il enchaîne avec Éclair enflammé (QW) pendant que tu subis.",
+  "window": "Un Tourment parti, peur, œil ou mâchoires : plus aucun contrôle pendant 12 s au rang 1. Shunpo sur lui, il n'a pas de dash pour sortir de ton ultime.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il poke avec Feu dévastateur (QQ), une boule de feu qui explose sur le premier ennemi touché et éclabousse autour. Ne te colle pas au sbire visé, last-hit à la Lame rebondissante (Q).",
+      "Niveau 2 : il a en général ses Tourments. Peur esquivée ou dépensée sur la vague, all-in tout de suite : Q, Shunpo (E) sur la dague, auto, Embrasement. Il n'a ni dash ni soin.",
+      "Ses Désastres, les sorts du Q (rouge), ont 10 s de cooldown au rang 1. Q lancé sur la vague : il ne peut plus te punir quand tu vas chercher ta dague, trade court.",
+      "Signature du Visionnaire (P) : touché par un sort, tu es marqué 4 s, et le sort suivant déclenche une explosion sous tes pieds. Après un sort reçu, recule le temps que la marque parte."
+    ],
+    "mid": [
+      "Niveau 6 : Vision de désespoir (R) est un tir en ligne qui s'accroche au premier champion touché, grossit en te ralentissant, puis explose. Esquive-le sur le côté ou au Shunpo.",
+      "Son ultime ralentit mais ne coupe pas ton Lotus mortel (R). Ce qui le coupe : la peur (EQ) et l'attraction des Mâchoires chatoyantes (EE). Un Tourment parti, lance tout.",
+      "Œil des abysses (EW) : un œil posé au sol qui vise le champion le plus proche, puis tire une immobilisation. Elle bloque ton Shunpo : contourne l'œil ou laisse un sbire devant.",
+      "Il pousse vite avec Champ de lave (QE) et reste loin. Prends la vague au Q près de ta tour, puis roam bot quand il a vidé ses sorts sur les sbires : sans dash, il suit mal."
+    ],
+    "late": [
+      "En teamfight, il arrose de loin derrière sa frontline. Dès qu'un Tourment est parti sur un allié, arrive par le flanc et saute-lui dessus : il n'a plus rien pour t'arrêter.",
+      "Les Mâchoires chatoyantes se referment après un court délai et attirent au centre : si la zone apparaît sous toi, Shunpo dehors avant de canaliser ton Lotus mortel.",
+      "Vision de désespoir sur un allié : la zone grossit pendant 3 s puis explose. N'entre pas dedans pour lancer ton ultime, passe par l'autre côté."
+    ]
+  },
+  "trading": [
+    "Poke au Q sur un sbire devant lui, mais ne va chercher la dague que si un Tourment vient de partir : c'est sur ta dague qu'il t'attend avec la peur.",
+    "Arrive de biais et garde un sbire dans l'axe : Visage effroyable (EQ) est un tir en ligne qui s'arrête sur le premier ennemi touché.",
+    "De près, la peur te ralentit presque totalement. Tourments disponibles : frappe, ramasse ta dague et ressors avec Préparation (W), ne reste pas collé à lui.",
+    "Éclair enflammé (QW) tombe après 1 s et fait bien plus mal à une cible seule ou immobilisée, surtout entamée. Bas en PV, reste près de tes sbires et bouge sans arrêt."
+  ],
+  "killWindow": [
+    "Dès le niveau 2 : Tourment utilisé et lui entamé. All-in avec Embrasement. Il lui reste l'Étang (WW), un bouclier de zone, et le Ruisseau (WQ) pour courir : pose ton Q sur sa fuite.",
+    "Niveau 6 : Tourment parti, Lotus mortel complet. Si Vision de désespoir t'accroche en plein all-in, finis-le : c'est un ralentissement, et reculer ralenti dans sa zone est pire."
+  ],
+  "enemyPlan": "Hwei veut te tenir à distance : poke avec Feu dévastateur, vague poussée au Champ de lave, et un Tourment gardé pour le moment où tu sautes. S'il te fait peur ou t'immobilise, il enchaîne avec l'Éclair enflammé et l'explosion de sa Signature. Au niveau 6, il t'accroche Vision de désespoir pour te ralentir et placer tout le reste.",
+  "track": [
+    { "key": "E", "why": "Peur, immobilisation, attraction : un seul cooldown pour les trois. Utilisé : 12 s au rang 1 sans aucun contrôle, tu all-in." },
+    { "key": "Q", "why": "Tous ses dégâts à distance. Dépensé sur la vague : 10 s au rang 1 pendant lesquelles il ne répond pas à ton trade court." },
+    { "key": "W", "why": "Bouclier de zone ou chemin de vitesse : sa seule défense une fois le E parti. Long cooldown, 18 s au rang 1." }
+  ],
+  "mistakes": [
+    "Shunpo sur lui de face alors que ses Tourments sont disponibles : peur à bout portant, et il déroule ses dégâts pendant que tu marches dans le mauvais sens.",
+    "Lancer le Lotus mortel sans avoir vu partir un Tourment : la peur ou l'attraction des Mâchoires chatoyantes coupe la canalisation.",
+    "Rester à mi-distance à prendre son poke sans jamais entrer : à cette portée il gagne. Sois hors de portée ou sur lui, jamais entre les deux."
+  ],
+  "quiz": [
+    { "q": "Hwei lance Visage effroyable sur ta vague au niveau 3. Combien de temps reste-t-il sans contrôle, et que fais-tu ?", "a": "12 s au rang 1 : peur, œil et mâchoires partagent le même cooldown. All-in immédiat : Q, Shunpo sur la dague, auto, W, Embrasement." },
+    { "q": "Lesquels de ses sorts coupent ton Lotus mortel ?", "a": "La peur de Visage effroyable (EQ) et l'attraction des Mâchoires chatoyantes (EE). L'Œil des abysses (EW) immobilise sans couper, et son ultime ne fait que ralentir." },
+    { "q": "Comment aborder Hwei pour ne pas prendre la peur ?", "a": "De biais, jamais en ligne droite, avec un sbire dans l'axe : le tir s'arrête sur le premier ennemi touché. Et en trade court tant que ses Tourments sont disponibles." }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "lolalytics-emerald-plus", "lol-wiki-hwei", "wiki-katarina-death-lotus"]
+}

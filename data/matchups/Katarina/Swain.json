@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Swain",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : il est immobile et tout son jeu repose sur Capture. Esquivée, tu gagnes les trades. Mais ne reste pas dans son ultime : le combat long est pour lui.",
+  "keys": [
+    "Esquive Capture (E) : la vague immobilise à son retour, pas à l'aller. Sors de la ligne dès qu'elle t'a dépassé.",
+    "Capture ratée : entre tout de suite. 12 secondes sans contrôle au rang 1, et il n'a aucun moyen de fuir.",
+    "Dans son Incarnation démoniaque (R), fais ton combo puis ressors : sans champion à drainer, elle s'éteint."
+  ],
+  "danger": "Capture (E) : immobilisé au retour de la vague, puis attiré contre lui. Cette traction coupe ton Lotus mortel et te place au milieu de son ultime et de son Q.",
+  "window": "Capture ratée ou lancée sur la vague : 12 s de cooldown au rang 1. All-in dès le niveau 3. Après le 6, encore mieux quand son ultime vient de s'éteindre.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Rien à adapter. Lance l'Embrasement dès qu'il active son ultime : il réduit son drain, tout comme ton Lotus mortel."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Poigne mortifère (Q) tire un cône de projectiles à courte portée. Plus tu es près, plus tu en prends. Last-hit au Q de loin, sans rester collé à lui.",
+      "Dès qu'il a Capture (E) : l'aller ne fait rien, c'est le retour qui explose sur le premier ennemi touché et immobilise autour. Après l'aller, écarte-toi de la ligne et de tes sbires, ou Shunpo (E).",
+      "Niveau 3 : all-in avec Embrasement sur une Capture ratée. Il n'a ni dash ni bouclier, seulement les soins de ses fragments d'âme, que l'Embrasement réduit.",
+      "Œil de l'empire (W) se pose de très loin, explose après un délai, ralentit et te révèle. Sors du cercle : ralenti, tu ne peux plus esquiver la Capture qui suit."
+    ],
+    "mid": [
+      "Niveau 6 : Incarnation démoniaque (R) draine tout ce qui est près de lui et le soigne, tant qu'il touche un champion. Si ton combo ne tue pas, sors de la zone : son ultime s'éteint en quelques secondes.",
+      "Ton Lotus mortel (R) se lance quand Capture est en cooldown. Ses ralentissements ne te coupent pas. La traction après Capture, si.",
+      "Immobilisé puis attiré, tu es une cible facile pour son jungler. Garde une dague ou ton W pour ressortir, et regarde la carte avant d'entrer.",
+      "Il n'a aucun dash et ne suit pas tes roams. Pousse dès que Capture est partie sur la vague, puis descends bot avec ton ultime."
+    ],
+    "late": [
+      "En teamfight, il marche au milieu de ton équipe avec son ultime. Ne le prends pas pour cible : il encaisse et se soigne. Passe par le côté sur ses carries.",
+      "Il garde Capture pour celui qui canalise près de lui. Attends de la voir partir avant ton Lotus mortel, ou lance-le hors de sa portée.",
+      "Ses PV max montent à chaque fragment d'âme. Plus la partie dure, moins un combo le tue : prends ton avance tôt, sur lui ou sur la carte."
+    ]
+  },
+  "trading": [
+    "Trade court après une Capture ratée : Q sur un sbire devant lui, Shunpo sur la dague, auto, W, et tu sors du cône de son Q.",
+    "Capture disponible : ne reste pas au corps à corps. À bout portant, l'aller te traverse et le retour te prend sans que tu puisses réagir.",
+    "Son Q revient de plus en plus vite avec les rangs. Les échanges longs sont pour lui : frappe en rafale, puis recule.",
+    "S'il t'immobilise, tu ne peux plus Shunpo. Lance ton W tout de suite pour la vitesse, et sors du cône de son Q dès que tu peux bouger."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Capture ratée, lui sous les trois quarts de sa vie. All-in sans ultime, Embrasement dès le début pour couper ses soins.",
+    "Niveau 6 : Capture en cooldown et lui déjà entamé. Deux dagues puis Lotus mortel : rien ne t'interrompt, et ton ultime réduit son drain.",
+    "Il active son ultime trop tôt ou pour pousser : recule quelques secondes, laisse-le s'éteindre, puis reviens. Il met 120 secondes à le récupérer."
+  ],
+  "enemyPlan": "Swain veut te toucher avec Capture : immobilisé puis attiré contre lui, tu prends tous les projectiles de Poigne mortifère et il se soigne avec le fragment d'âme arraché. Au niveau 6, il active Incarnation démoniaque dès que tu sautes et gagne le combat long en te drainant. En teamfight, il avance au milieu de ton équipe et garde Capture pour toi.",
+  "track": [
+    { "key": "E", "why": "Son seul contrôle et ce qui coupe ton ultime. Partie : il est immobile et sans défense pendant une dizaine de secondes." },
+    { "key": "R", "why": "Actif, il gagne le combat long. Laisse-le s'éteindre avant de te battre : ensuite il n'a plus de drain pendant près de 2 minutes." },
+    { "key": "W", "why": "Ralentit et révèle de très loin. S'il tombe sur toi, la Capture suit : sors du cercle avant l'explosion." }
+  ],
+  "mistakes": [
+    "Rester dans son ultime à échanger des coups : chaque seconde passée à côté de lui le soigne et prolonge sa forme.",
+    "Reculer en ligne droite quand Capture part : le retour revient par le même axe et t'attrape.",
+    "Lancer le Lotus mortel à côté de lui alors que Capture est disponible : immobilisé, attiré, ultime coupé."
+  ],
+  "quiz": [
+    {
+      "q": "À quel moment la Capture de Swain t'immobilise-t-elle ?",
+      "a": "Au retour. L'aller traverse sans effet, puis la vague revient vers lui, explose sur le premier ennemi touché et immobilise autour. Écarte-toi de la ligne après l'aller, ou Shunpo."
+    },
+    {
+      "q": "Niveau 6 : tu sautes sur lui et il active son ultime. Tu restes ?",
+      "a": "Tu fais ton combo avec l'Embrasement, et si ça ne tue pas, tu ressors. Son ultime ne dure que tant qu'il draine un champion. Reviens quand il s'est éteint : il a 120 secondes de cooldown."
+    },
+    {
+      "q": "Qu'est-ce qui peut couper ton Lotus mortel dans le kit de Swain ?",
+      "a": "Seulement la traction qui suit Capture : immobilisé, il peut t'attirer vers lui, et ce déplacement arrête ta canalisation. Ses ralentissements ne la coupent pas."
+    }
+  ],
+  "sources": ["lolalytics-emerald-plus", "ronges1-katarina-sheet-s12", "mooostache-mobafire-2019", "lol-wiki-swain", "lol-wiki-channel", "foxirion-mobafire-swain"]
+}

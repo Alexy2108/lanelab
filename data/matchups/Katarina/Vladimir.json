@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Vladimir",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile, ton pire winrate parmi les mids courants (47 %). Il se soigne de tes trades et sa flaque annule ton all-in. Gagne tôt et sur la carte, pas en duel.",
+  "keys": [
+    "Force le Bain de sang (W) avec un premier combo, puis all-in à sa sortie : 28 secondes de cooldown au rang 1.",
+    "Ne trade pas quand sa jauge est pleine : la Transfusion (Q) suivante est renforcée, elle te fait mal et le soigne.",
+    "Joue tes niveaux 2 à 5 puis tes roams. Plus la lane dure, plus il se soigne et moins tu peux le tuer."
+  ],
+  "danger": "Bain de sang (W) : impossible à cibler pendant 2 secondes. Lancé pendant ton Lotus mortel, plus aucun couteau ne le touche et ton ultime est perdu.",
+  "window": "Juste après son Bain de sang : 28 s de cooldown au rang 1, et la flaque lui a coûté des PV. Surtout avant le niveau 6, quand sa Transfusion est encore lente.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Lance l'Embrasement au début de l'all-in, pas à la fin : avec ton Lotus mortel, il réduit ses soins."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : la Transfusion (Q) est ciblée, tu ne l'esquives pas. Elle a 9 secondes de cooldown au rang 1 : avance pour tes sbires juste après qu'il l'a lancée.",
+      "Niveau 2 : ton niveau 2 bat le sien. Q sur un sbire devant lui, Shunpo (E) sur la dague, auto, pendant que sa Transfusion est en cooldown.",
+      "Compte ses Q. Après deux Transfusions sa jauge se remplit et la troisième est renforcée : gros dégâts, gros soin. Sors de sa portée quelques secondes, la jauge se vide vite.",
+      "Niveau 3 : force la flaque. Shunpo, auto, W. S'il plonge, sors de la zone qui ralentit et garde ton Q : tu le lances quand il réapparaît, puis Shunpo sur la dague."
+    ],
+    "mid": [
+      "Niveau 6 : pas de Lotus mortel (R) avant d'avoir vu le Bain de sang. Flaque partie, il n'a plus rien pour sortir de ta canalisation : aucun contrôle dans son kit.",
+      "Peste sanguine (R) : infecté, tu subis plus de dégâts pendant quelques secondes, puis la zone explose et le soigne. Recule le temps de l'explosion au lieu de continuer le duel.",
+      "Ne laisse pas une grosse vague arriver sous ta tour quand tu es bas : il plonge, se met à l'abri de la tour dans sa flaque et te finit. Rentre à la base avant.",
+      "Il pousse lentement tôt et n'a aucun moyen de t'arrêter : dès que ta vague est poussée, descends bot. C'est là que se gagne cette partie."
+    ],
+    "late": [
+      "En teamfight, ne le prends pas pour cible : flaque, puis souvent un Sablier de Zhonya, tu n'auras pas ton reset. Saute sur ses carries pendant qu'il est au milieu de ton équipe.",
+      "Il n'a aucun contrôle dur : rien chez lui ne coupe ton Lotus mortel. Le danger, c'est d'entrer déjà infecté par Peste sanguine et à mi-vie.",
+      "Il devient plus fort que toi avec les objets. Force les fights autour des objectifs dès tes deux premiers objets, ne laisse pas la partie traîner."
+    ]
+  },
+  "trading": [
+    "Bonne fenêtre : sa Transfusion vient de partir et sa jauge est vide. Q, Shunpo sur la dague, auto, W, et tu ressors avant le Q suivant.",
+    "Les petits échanges ne servent à rien, il se soigne sur la vague. Soit tu forces la flaque pour all-in derrière, soit tu farmes.",
+    "Vagues de sang (E) : il charge un orbe qui explose autour de lui. Les projectiles s'arrêtent sur la première unité touchée, mets-toi derrière un sbire quand il charge.",
+    "Dans sa flaque, il ne peut ni attaquer ni lancer ses sorts, mais il bouge. Ne dépense rien dessus : sors de la zone et prépare ta dague pour sa sortie."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : flaque utilisée et lui sous les deux tiers de sa vie. All-in sans ultime, Embrasement tout de suite pour couper ses soins.",
+    "Niveau 6 : flaque en cooldown et jauge vide. Ramasse tes deux dagues, puis Lotus mortel : il ne peut ni fuir ni t'interrompre.",
+    "Il utilise la flaque pour avancer sur toi ou esquiver un simple Q : c'est le signal, tu as près d'une demi-minute."
+  ],
+  "enemyPlan": "Vladimir veut passer les premiers niveaux en se soignant sur la vague et sur toi, puis te harceler avec une Transfusion de plus en plus rapide. Il garde le Bain de sang pour ton all-in ou ton ultime, et s'en sert pour plonger sous ta tour si tu es bas. Avec le niveau 6 et des objets, il te tue en un combo et retourne les teamfights avec Peste sanguine.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa seule défense. Tant qu'il l'a, ton all-in et ton Lotus mortel tombent dans le vide. Parti : tu as une demi-minute pour le tuer."
+    },
+    {
+      "key": "Q",
+      "why": "Compte-les : la troisième est renforcée. Jauge pleine, tu recules. Juste après, tu peux trade."
+    },
+    {
+      "key": "R",
+      "why": "Infecté, tu prends plus de dégâts puis ça explose et le soigne. Sans elle, il ne gagne plus un duel long contre toi."
+    }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel avant sa flaque : il passe les 2 secondes dedans, ressort soigné, et tu n'as plus d'ultime.",
+    "Continuer ton combo pendant qu'il est dans la flaque : dague et Q partent dans le vide. Garde-les pour sa sortie.",
+    "Le viser en teamfight parce qu'il est devant toi, alors que ses carries sont à portée de Shunpo."
+  ],
+  "quiz": [
+    {
+      "q": "Vladimir plonge dans sa flaque au milieu de ton combo. Que fais-tu pendant ces 2 secondes ?",
+      "a": "Tu sors de la zone qui ralentit et tu gardes ton Q. Quand il réapparaît : Q, Shunpo sur la dague, et tu vas au bout. Son Bain de sang met 28 secondes à revenir au rang 1."
+    },
+    {
+      "q": "Pourquoi ne jamais lancer le Lotus mortel avant d'avoir vu son Bain de sang ?",
+      "a": "Dans la flaque il est impossible à cibler : tes couteaux ne le touchent plus pendant 2 secondes, soit presque toute la canalisation. Il ressort avec ses sorts et toi sans ultime."
+    },
+    {
+      "q": "Sa jauge de ressource est pleine et il avance vers toi. Tu trades ?",
+      "a": "Non. Sa prochaine Transfusion est renforcée : beaucoup plus de dégâts et un gros soin. Sors de sa portée, la jauge se vide en quelques secondes, puis reviens."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "lolalytics-emerald-plus",
+    "mobatrainer-katarina",
+    "ronges1-katarina-sheet-s12",
+    "mooostache-mobafire-2019",
+    "lol-wiki-vladimir"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Irelia",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane dure avant le 6 : elle gagne le combat long dans sa vague. Mais matchup gagnant (55,7 %) : survis, esquive son étourdissement, puis domine avec l'ultime.",
+  "keys": [
+    "Garde Shunpo pour sortir de Duo parfait (E). Étourdissement esquivé, le trade est pour toi.",
+    "Ne te bats jamais dans sa vague ni quand elle a 4 charges de Ferveur ionienne (P). Recule et laisse-les tomber.",
+    "Arrête ton burst dès qu'elle charge Danse de défi (W) : elle encaisse moins de dégâts. Reprends après."
+  ],
+  "danger": "Duo parfait (E), 16 s au rang 1 : étourdi entre les deux lames et marqué, tu lui rends Rush fatal (Q) et tu prends ses autos à 4 charges. Il coupe aussi ton Lotus mortel.",
+  "window": "Duo parfait raté, pas de charges de Ferveur, et elle loin de ses sbires : trade court avant le 6, all-in complet avec le Lotus mortel après.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Coques en acier dès le premier ou le deuxième retour si elle prend l'avantage. Si la draft t'impose le build AD à l'impact, pars Lame de Doran à la place du Sceau noir."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tue un sbire bas en PV avec Rush fatal, ce qui lui rend le sort, puis fonce sur toi. Last-hit au Q à distance et ne reste jamais à côté d'un sbire presque mort.",
+      "Niveaux 2 à 5 : tu ne gagnes pas le combat long. Compte ses charges de Ferveur : à 4, elle frappe plus vite et plus fort. Elles tombent au bout de 6 s si elle ne touche plus rien.",
+      "Quand elle pose la première lame de Duo parfait, la seconde peut suivre tout de suite (au plus 3,5 s après). Shunpo sur le côté, hors de la ligne entre les deux lames. Sans étourdissement, elle n'a plus de reset sur toi.",
+      "Trade court seulement après un Duo parfait raté et sans charges : Q, Shunpo sur la dague, auto, puis recule loin de sa vague. Chaque sbire à tuer est un dash de plus pour elle."
+    ],
+    "mid": [
+      "Niveau 6 et premier retour : le rapport s'inverse. Duo parfait parti, E, auto, W, dagues, Lotus mortel. Elle n'a plus rien pour couper la canalisation.",
+      "Pointe de l'avant-garde (R) te marque et pose un mur de lames qui ralentit fort ceux qui le traversent. Marqué, tu lui rends Rush fatal : Shunpo loin d'elle plutôt que de traverser le mur à pied.",
+      "Elle veut rester en lane et se battre dans les sbires. Pousse au Q et au W, puis roam : tes resets valent plus en escarmouche que ses duels, et tu reviens avec un objet d'avance.",
+      "Si elle a pris l'avantage, ne joue plus la vague au corps à corps. Farme au Q, Coques en acier, et attends ton équipe."
+    ],
+    "late": [
+      "En sidelane, elle a une vague entière pour ses dashs. Affronte-la loin des sbires ou avec ton équipe, jamais au milieu de sa vague.",
+      "En teamfight, elle plonge sur ta backline avec son ultime et son étourdissement. Laisse-la entrer : une fois Duo parfait utilisé sur un allié, elle est une cible pour ton Lotus mortel.",
+      "Ton ultime réduit ses soins pendant qu'elle enchaîne les Rush fatal. Attends seulement que Danse de défi soit passée avant de le lancer."
+    ]
+  },
+  "trading": [
+    "Duo parfait esquivé : 16 s au rang 1 sans étourdissement. C'est ta fenêtre, à condition qu'elle n'ait pas ses 4 charges.",
+    "Elle charge Danse de défi : jusqu'à 1,5 s où elle encaisse moins (surtout les dégâts physiques) et ne peut pas être interrompue. Sors de l'axe de son coup, garde tes dagues, et reprends quand elle relâche.",
+    "Place tes dagues loin de sa vague. Une dague au milieu de ses sbires, c'est elle qui choisit le combat : elle tue un sbire, récupère son dash et te tombe dessus.",
+    "Pas d'échange d'autos prolongé avant le 6, même avec Conquérant : sa vitesse d'attaque à 4 charges et ses soins sur Rush fatal gagnent la durée."
+  ],
+  "killWindow": [
+    "Avant le 6 : Duo parfait raté, zéro charge, elle loin de ses sbires et déjà entamée. All-in avec Embrasement, qui réduit aussi ses soins.",
+    "Après le 6 : Duo parfait et Danse de défi utilisés. Ramasse tes deux dagues puis Lotus mortel. Il lui reste Rush fatal pour fuir vers un sbire : bats-toi loin de la vague.",
+    "Elle plonge sous ta tour de sbire en sbire avec peu de PV : garde Shunpo pour son étourdissement, puis retourne le combat sous la tour."
+  ],
+  "enemyPlan": "Irelia monte ses 4 charges de Ferveur sur les sbires bas en PV avec Rush fatal, puis te saute dessus : Duo parfait pour t'étourdir et te marquer, Rush fatal rendu, autos à pleine vitesse. Si tu ripostes, elle charge Danse de défi pour avaler ton burst. Si tu fuis, elle te rattrape de sbire en sbire. Au 6, son ultime te marque de loin et relance tout.",
+  "track": [
+    { "key": "E", "why": "Son seul étourdissement : il lui rend son dash sur toi et coupe ton Lotus mortel. Raté, tu as tout son cooldown pour trade ou all-in." },
+    { "key": "P", "why": "À 4 charges, elle gagne tous les échanges d'autos. À zéro, elle doit d'abord toucher des sorts : c'est là que tu peux avancer." },
+    { "key": "W", "why": "Pendant la charge, elle réduit tes dégâts et ne peut pas être interrompue. Utilisée, elle prend ton combo plein pot pendant son cooldown." }
+  ],
+  "mistakes": [
+    "Engager au Shunpo alors que Duo parfait est disponible : étourdi et marqué, tu lui offres un dash gratuit et le trade.",
+    "Se battre au milieu de sa vague : chaque sbire tué lui rend Rush fatal, la soigne et recharge sa Ferveur.",
+    "Vider ton combo ou ton Lotus mortel pendant Danse de défi au lieu d'attendre qu'elle la relâche."
+  ],
+  "quiz": [
+    {
+      "q": "Irelia a 4 charges de Ferveur et deux sbires presque morts à côté de toi. Que fais-tu ?",
+      "a": "Tu recules hors de portée de ces sbires. Chaque sbire tué au Rush fatal lui rend le sort, et à 4 charges elle gagne le combat. Reviens quand ses charges sont tombées : 6 s sans rien toucher."
+    },
+    {
+      "q": "Elle pose la première lame de Duo parfait derrière toi. Quelle est ta réaction ?",
+      "a": "Shunpo sur une dague ou un sbire à côté, hors de la ligne entre les deux lames. Sans étourdissement ni marque, elle n'a pas de reset sur toi : 16 s de cooldown au rang 1, à toi de trade."
+    },
+    {
+      "q": "Niveau 6 : elle charge Danse de défi au moment où tu vas lancer le Lotus mortel. Que fais-tu ?",
+      "a": "Tu attends. Pendant la charge, jusqu'à 1,5 s, elle encaisse moins et rien ne l'interrompt. Écarte-toi de son coup, puis lance l'ultime quand elle a relâché."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "lolalytics-emerald-plus",
+    "ronges1-katarina-sheet-s12",
+    "mooostache-mobafire-2019",
+    "lol-wiki-irelia"
+  ]
+}

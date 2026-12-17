@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Brand",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : sans dash ni bouclier, il perd l'all-in dès le niveau 2. Mais ses flammes punissent les demi-trades : va au bout ou n'y va pas.",
+  "keys": [
+    "En flammes, mets un sbire entre lui et toi : Brûlure (Q) s'arrête sur le premier ennemi et n'étourdit qu'une cible qui brûle.",
+    "All-in dès que Brûlure est partie : 8 s au rang 1 sans étourdissement, et il ne peut pas fuir.",
+    "Pas de trade puis recul avec deux ou trois charges de flammes : finis-le, ou ne prends qu'un seul sort."
+  ],
+  "danger": "Brûlure (Q) sur toi en flammes : étourdi 1,75 s, ton Lotus mortel s'arrête, il pose le reste et son passif explose 2 s après la troisième charge.",
+  "window": "Brûlure ratée ou lancée sur la vague : 8 s au rang 1 sans étourdissement. Tu n'es pas en flammes ou il vient de gaspiller Conflagration (E) : all-in complet.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il te vise avec Colonne de flammes (W) quand tu viens last-hit. Elle éclate après un court délai : fais un pas de côté dès que le cercle apparaît, et last-hit au Q.",
+      "Niveau 2 : tu peux déjà all-in. Il lui manque un sort pour enchaîner flammes et étourdissement à coup sûr. Shunpo sur lui, auto, Q, ramasse la dague, Embrasement s'il descend.",
+      "Niveau 3 : il a son combo. Conflagration est ciblée et t'enflamme à coup sûr, puis la Brûlure étourdit. Entre quand sa Brûlure vient de sortir, ou garde un sbire entre vous tant que tu brûles.",
+      "Les flammes durent 4 s et chaque sort touché en ajoute une charge. À une charge, recule derrière ta vague et laisse-les s'éteindre. Ne lui laisse pas le temps d'en poser trois."
+    ],
+    "mid": [
+      "Niveau 6 : même règle, avec le Lotus mortel en plus. Brûlure en cooldown, tu le tues sur place. Brûlure disponible et toi en flammes, tu ne canalises pas.",
+      "Pyrolyse (R) rebondit entre toi, ses sbires et lui-même, en visant d'abord les champions. Collé à lui, tu prends plusieurs rebonds : le combat doit être court, tue-le avant la fin des rebonds.",
+      "Il pousse vite avec sa colonne et ses flammes qui se propagent, mais il est lent et sans dash. Prends la vague sous ta tour, pousse à ton tour, puis roam : il arrive toujours après toi.",
+      "Appelle ton jungler quand il pousse : un Brand avancé sans Saut éclair n'a aucun moyen de repartir."
+    ],
+    "late": [
+      "En teamfight, ses flammes font des dégâts en pourcentage des PV et Pyrolyse rebondit sur les groupes. N'entre pas au milieu de trois ennemis en feu : attends qu'il ait lancé son ultime.",
+      "Il reste derrière et lance tout sur le premier qui approche. Entre par un flanc après sa Brûlure : immobile et fragile, c'est une très bonne première cible.",
+      "Si tu brûles avec trois charges, éloigne-toi de tes alliés : l'explosion de son passif touche tout ce qui est autour de toi."
+    ]
+  },
+  "trading": [
+    "Contre lui, pas de trade moyen. Soit un échange très court sur une Brûlure ratée, soit l'all-in complet. Rester à mi-distance en flammes, c'est lui offrir ses trois charges.",
+    "Brûlure ratée : Q sur un sbire devant lui, Shunpo sur la dague, auto, Préparation (W). S'il descend sous la moitié de ses PV, enchaîne et finis-le avec Embrasement.",
+    "Tu brûles et sa Brûlure est disponible : colle-toi derrière un sbire, sur le côté. Reculer en ligne droite à découvert, c'est prendre l'étourdissement dans le dos.",
+    "Esquive sa colonne avec la vitesse de ton W ou un Shunpo sur une dague. Sans elle, il n'a que Conflagration pour t'enflammer, et elle a une portée courte : il doit s'approcher pour la lancer."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Brûlure en cooldown, toi au-dessus de la moitié de tes PV. E, auto, W, dague du W, Q, Shunpo sur la dague, Embrasement. Ne ressors pas avant qu'il soit mort.",
+    "Niveau 6 : Brûlure partie, ramasse tes deux dagues puis Lotus mortel. Il n'a plus rien pour interrompre la canalisation ni pour sortir de la zone.",
+    "Il a vidé ses trois sorts sur la vague pour pousser : il lui reste des autos. C'est le kill le plus simple de la lane."
+  ],
+  "enemyPlan": "Brand veut te brûler de loin : colonne de flammes chaque fois que tu last-hit, Conflagration si tu approches, puis Brûlure pour t'étourdir dès que tu es en flammes. Trois sorts touchés, et son passif explose 2 s plus tard pour une grosse part de tes PV. Il cherche les trades où tu recules en feu, et au 6 il ajoute Pyrolyse pour finir.",
+  "track": [
+    { "key": "Q", "why": "Son seul étourdissement, et seulement si tu brûles. Parti, tu as tout son cooldown pour all-in et canaliser le Lotus mortel." },
+    { "key": "E", "why": "Ciblée : elle t'enflamme à coup sûr et prépare l'étourdissement. En cooldown, il doit toucher sa colonne pour pouvoir t'étourdir." },
+    { "key": "R", "why": "Ses rebonds font très mal dans un combat qui dure ou dans un groupe. Utilisé, tu peux te battre près de lui plus longtemps." }
+  ],
+  "mistakes": [
+    "Faire un trade puis reculer avec trois charges de flammes : l'explosion du passif et la brûlure te finissent pendant que tu fuis.",
+    "Lancer le Lotus mortel en étant en flammes alors que sa Brûlure est disponible : étourdi, ultime perdu.",
+    "Reculer à découvert quand tu brûles, au lieu de te mettre derrière un sbire qui arrête sa Brûlure."
+  ],
+  "quiz": [
+    {
+      "q": "Tu viens de prendre Conflagration et sa Brûlure est disponible. Où te places-tu ?",
+      "a": "Derrière un sbire. Brûlure s'arrête sur le premier ennemi touché et n'étourdit que si la cible est en flammes. Les flammes durent 4 s : attends qu'elles s'éteignent à l'abri."
+    },
+    {
+      "q": "Niveau 3 : Brand rate sa Brûlure sur toi. Que fais-tu ?",
+      "a": "All-in, et jusqu'au bout. Il n'a plus d'étourdissement pendant 8 s au rang 1, ni dash ni bouclier. Combo complet et Embrasement : ne ressors pas à mi-chemin en flammes."
+    },
+    {
+      "q": "Pourquoi le trade suivi d'un recul est-il le pire choix contre Brand ?",
+      "a": "Ses flammes continuent de brûler 4 s après chaque sort, et à trois charges son passif explose 2 s plus tard, en pourcentage de tes PV max. Tu perds le trade en t'éloignant."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "lolalytics-emerald-plus",
+    "ronges1-katarina-sheet-s12",
+    "mooostache-mobafire-2019",
+    "lol-wiki-brand"
+  ]
+}

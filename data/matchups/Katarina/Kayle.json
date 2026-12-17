@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Kayle",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Lane favorable : jusqu'au niveau 6 elle est au corps à corps, sans contrôle. Mais elle gagne les parties longues (46 % de winrate) : tue-la tôt et finis vite.",
+  "keys": [
+    "Niveaux 2 à 5 : punis chaque last-hit. Elle est au corps à corps, sans dash : Q, Shunpo (E) sur la dague, auto.",
+    "Garde ton Lotus mortel (R) tant que Jugement divin (R) est prêt : 2,5 s d'invulnérabilité annulent ta canalisation.",
+    "Force son ultime aux dagues, sors du cercle d'épées, puis reviens la tuer : 140 s de cooldown au rang 1."
+  ],
+  "danger": "Jugement divin (R) : 2,5 s d'invulnérabilité sur elle ou sur un allié, la durée exacte de ton Lotus mortel. Bien placé, il annule ton ultime et te prive du reset.",
+  "window": "Avant son niveau 6 : chaque fois qu'elle avance sur un sbire. Après : dès que Jugement divin (R) est parti, 140 s au rang 1, alors que ton ultime revient en 75 s.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : pas de duel aux autos. Chacune de ses attaques accélère la suivante, et Lame de feu stellaire (E) lui donne une auto à distance. Last-hit à la Lame rebondissante (Q).",
+      "Niveau 2 : la lane bascule. Dès qu'elle vient au corps à corps pour un sbire, Q, Shunpo (E) sur la dague, auto, et ressors. Sa seule gêne : le ralentissement d'Incandescence (Q).",
+      "Niveau 3 : all-in complet dès qu'elle est entamée. L'Embrasement réduit le soin de Bénédiction céleste (W), sa seule réponse, à 15 s de cooldown.",
+      "Garde la vague près de ta tour : au corps à corps, elle doit avancer loin pour farmer et s'expose à chaque sbire. Chaque vague perdue retarde ses niveaux 6 et 11."
+    ],
+    "mid": [
+      "Niveau 6 : elle attaque à distance et gagne Jugement divin (R). Tu ne la zones plus gratuitement, mais elle reste fragile : entre dès qu'Incandescence est partie.",
+      "Ne lance pas ton Lotus mortel (R) en premier. Burst aux dagues, elle utilise son ultime : sors du cercle, les épées tombent à la fin des 2,5 s, puis reviens avec ton ultime.",
+      "Échanger ton ultime contre le sien t'arrange : le tien revient en 75 s, le sien en 140 s au rang 1. Entre les deux, elle est sans défense.",
+      "Avant son niveau 11, transforme ton avance : roam bot, dragons, tours. Chaque minute passée à farmer en face d'elle joue pour elle."
+    ],
+    "late": [
+      "Aux niveaux 11 puis 16, ses attaques frappent en zone et de plus loin : tu ne la duels plus de face. Prends-la par le flanc, après son ultime, ou choisis une autre cible.",
+      "En teamfight, elle pose Jugement divin sur l'allié que tu es en train de tuer : pas de kill, pas de reset. Entame ta cible aux dagues, et garde le Lotus mortel pour après l'invulnérabilité.",
+      "Elle n'a aucun contrôle dur : rien chez elle ne coupe ton Lotus mortel. Ultime parti, c'est ta meilleure première cible."
+    ]
+  },
+  "trading": [
+    "Avant le niveau 6, trade à chaque sbire qu'elle prend : Q sur le sbire devant elle, Shunpo sur la dague, auto, Préparation (W). De loin, elle n'a que son Q et l'auto de son E.",
+    "Incandescence (Q) est un tir en ligne qui ralentit et réduit tes résistances. Esquive sur le côté ou au Shunpo : ratée, elle n'a plus rien pour te décoller, 10 s au rang 1.",
+    "N'échange pas d'autos : sa vitesse d'attaque monte à chaque coup, et l'auto renforcée de son E fait plus mal quand il te manque des PV. Frappe, ramasse ta dague, ressors.",
+    "Après son niveau 6, elle te tape à distance pendant que tu farmes. Sois hors de portée ou sur elle : entre au Shunpo plutôt que de rester à mi-distance."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : elle est entamée et avance sur un sbire. All-in avec Embrasement. Elle se soigne et accélère avec Bénédiction céleste : garde ton Q pour sa fuite.",
+    "Après le niveau 6 : seulement une fois Jugement divin parti. Force-le, sors du cercle, reviens. Sans ultime, elle n'a que son soin pour survivre à ton combo complet."
+  ],
+  "enemyPlan": "Kayle veut traverser la lane sans donner de kill : last-hit avec Lame de feu stellaire, soin de Bénédiction céleste, et patience jusqu'aux niveaux 6, 11 et 16. Au niveau 6, elle garde Jugement divin pour annuler ton Lotus mortel. Plus tard, elle le pose sur l'allié que tu veux tuer pour te priver du reset, et elle te tue à distance.",
+  "track": [
+    { "key": "R", "why": "2,5 s d'invulnérabilité, sur elle ou un allié : ton Lotus mortel ne fait rien. Parti : 140 s au rang 1 sans défense." },
+    { "key": "Q", "why": "Tir en ligne qui ralentit et réduit tes résistances. Raté : 10 s au rang 1 où elle ne peut pas te décoller." },
+    { "key": "W", "why": "Soin et vitesse pour fuir, 15 s de cooldown. Dépensé pour tenir la lane : ton prochain all-in passe en entier." }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel alors qu'elle a Jugement divin : 2,5 s d'invulnérabilité, ton ultime est gaspillé et les épées te tombent dessus.",
+    "La laisser farmer avant le niveau 6 : c'est la phase où tu la domines le plus, et elle gagne les parties longues.",
+    "Rester dans le cercle de Jugement divin pour finir le kill : elle est invulnérable, toi non. Sors, puis reviens."
+  ],
+  "quiz": [
+    { "q": "Tu burst Kayle à mi-vie au niveau 7 et elle lance Jugement divin. Que fais-tu ?", "a": "Tu arrêtes : elle est invulnérable 2,5 s. Sors du cercle avant la chute des épées, garde ton Lotus mortel, puis reviens la tuer. Son ultime est parti pour 140 s." },
+    { "q": "Pourquoi la lane est-elle à toi entre les niveaux 2 et 5 ?", "a": "Elle est au corps à corps jusqu'au niveau 6, sans dash ni contrôle dur. Chaque last-hit l'oblige à venir à portée de ton trade Q, Shunpo, auto." },
+    { "q": "En teamfight, Kayle a son ultime. Comment prendre ton premier reset ?", "a": "Entame ta cible aux dagues et garde le Lotus mortel : elle peut rendre cet allié invulnérable 2,5 s. Jugement divin parti, lance ton ultime, ou vise une cible loin d'elle." }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "sko585-mobafire-katablade", "mooostache-mobafire-2019", "lolalytics-emerald-plus", "lol-wiki-kayle"]
+}

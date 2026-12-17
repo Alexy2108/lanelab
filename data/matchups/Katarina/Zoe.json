@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Zoe",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup : la lane se subit jusqu'au niveau 6 à cause du poke, mais tout tient à la bulle. Bulle esquivée ou gaspillée, elle n'a plus rien et tu la tues.",
+  "keys": [
+    "Reste derrière tes sbires : Bulle soporifique (E) et son Q (Astro-pong !) s'arrêtent sur le premier ennemi touché.",
+    "Bulle lancée sur la vague ou ratée : Shunpo sur elle tout de suite, c'est son seul contrôle.",
+    "Colle-la : son Q fait très mal de loin et bien moins de près. Une fois sur elle, reste sur elle."
+  ],
+  "danger": "Bulle soporifique (E), 18 s au rang 1 : somnolent 1,4 s, puis endormi. Les dégâts qui te réveillent sont doublés. Elle traverse un mur et reste 5 s au sol si elle rate.",
+  "window": "Bulle en cooldown : elle n'a plus de contrôle et aucune vraie fuite, Bond dimensionnel (R) la ramène toujours à son point de départ. All-in complet.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sandales de Mercure si la bulle te touche souvent : la ténacité raccourcit le sommeil. Sinon Chaussures de sorcier. Sceau noir au premier retour."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son Q fait d'autant plus mal qu'il vient de loin. Garde des sbires entre elle et toi, sans te coller à celui qu'elle va finir : l'explosion touche autour. Last-hit au Q.",
+      "Niveau 2 : elle a en général la bulle. Si elle la rate, le trade est pour toi : Q, Shunpo sur la dague, auto, recule. Elle n'a plus rien pour te répondre pendant de longues secondes.",
+      "Niveaux 3 à 5 : c'est sa meilleure période. Farme au Q, laisse le Bouclier de Doran absorber le poke, et ne tente l'all-in que sur une bulle partie avec plus de la moitié de tes PV.",
+      "Une bulle ratée reste au sol comme un piège pendant 5 s. Regarde où elle est tombée avant d'aller chercher une dague ou un sbire."
+    ],
+    "mid": [
+      "Niveau 6 : Bond dimensionnel la téléporte environ 1 seconde puis la ramène à son point de départ. Ne la poursuis pas là où elle apparaît : pose ta dague ou ton Shunpo là où elle va revenir.",
+      "Ton Lotus mortel (R) se joue bulle partie. Somnolent, tu canalises encore 1,4 s, puis le sommeil coupe l'ultime et elle te finit.",
+      "Avec son ultime, elle lance le Q en arrière puis le redirige pour un tir très long. Dès que tu la vois reculer pour viser, mets un sbire sur la trajectoire.",
+      "Quand elle quitte la lane, méfie-toi des murs : la bulle en traverse un et gagne de la portée. Dans la rivière et la jungle, ne longe pas les murs sans vision."
+    ],
+    "late": [
+      "Elle cherche un pick : bulle par-dessus un mur, puis Q long sur la cible endormie. Reste hors de vue jusqu'à ce que la bulle soit sortie sur quelqu'un d'autre.",
+      "Bulle partie, c'est une de tes meilleures cibles : fragile, et son ultime ne l'éloigne jamais vraiment. Entre par un flanc et lance ta chaîne de resets sur elle.",
+      "Tu la dépasses avec les objets. Pendant la lane, farme proprement à travers le poke plutôt que de forcer un kill avec la bulle disponible : ton tour vient ensuite."
+    ]
+  },
+  "trading": [
+    "Fenêtre : bulle ratée ou lancée sur la vague. Q sur un sbire devant elle, Shunpo sur la dague, auto, Préparation (W). Entamée, tu enchaînes l'all-in.",
+    "Si la bulle te touche, tu as 1,4 s avant de dormir. Ne tape pas : Shunpo derrière tes sbires ou hors de portée, pour qu'elle n'ait pas de tir long sur toi endormi.",
+    "Garde Embrasement pour finir. Voleuse de sorts (W) lui permet de ramasser l'éclat de ton sort d'invocateur et de le retourner contre toi, avec trois projectiles en plus.",
+    "Ne trade pas à mi-distance : c'est là que son Q et ses autos renforcées après chaque sort font le plus mal. Tu es sur elle ou à l'abri derrière la vague."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : bulle en cooldown, toi au-dessus de la moitié de tes PV. E, auto, W, dague du W, Q, Shunpo sur la dague, Embrasement en dernier.",
+    "Niveau 6 et après : bulle partie, tu ramasses tes dagues puis Lotus mortel. Si elle utilise son ultime pour s'écarter, elle revient dans ta zone une seconde plus tard.",
+    "Elle utilise Bond dimensionnel vers l'avant pour te toucher alors que sa bulle est en cooldown : va l'attendre à son point de retour."
+  ],
+  "enemyPlan": "Zoé veut t'endormir avec la bulle, puis lancer son Q en arrière et le rediriger sur toi : dégâts maximum, doublés au réveil. Tant que la bulle n'a pas touché, elle t'use au Q long et aux autos renforcées. Elle surveille tes sorts d'invocateur pour en ramasser l'éclat, et après le niveau 6 elle allonge sa portée avec Bond dimensionnel.",
+  "track": [
+    { "key": "E", "why": "Son seul contrôle et le départ de tout son burst. Partie, tu as tout son cooldown pour all-in. Disponible, tu restes derrière la vague." },
+    { "key": "Q", "why": "Son poke. Juste après un Q tiré, tu peux avancer sur la vague sans prendre le suivant avant plusieurs secondes." },
+    { "key": "R", "why": "Elle revient toujours à son point de départ après environ 1 seconde : c'est là que tu poses ta dague, pas là où elle apparaît." }
+  ],
+  "mistakes": [
+    "Shunpo sur elle alors que la bulle est disponible : à bout portant elle ne peut pas la rater, et tu t'endors au milieu de son combo.",
+    "Lancer Embrasement au début du trade : elle ramasse l'éclat et te le renvoie.",
+    "Continuer à taper après avoir pris la bulle, au lieu d'utiliser les 1,4 s pour te mettre derrière tes sbires."
+  ],
+  "quiz": [
+    {
+      "q": "La bulle de Zoé vient de te toucher. Que fais-tu pendant la somnolence ?",
+      "a": "Tu as 1,4 s : Shunpo derrière tes sbires ou hors de sa portée. Son Q s'arrête sur le premier ennemi touché, et les dégâts qui te réveillent sont doublés : ne lui laisse pas de tir long."
+    },
+    {
+      "q": "Niveau 4 : elle lance sa bulle sur ta vague pour pousser. Que fais-tu ?",
+      "a": "Tu vas sur elle. La bulle a 18 s de cooldown au rang 1, c'était son seul contrôle. Q, Shunpo sur la dague, auto, W, et all-in avec Embrasement si elle est entamée."
+    },
+    {
+      "q": "Elle utilise Bond dimensionnel pour avancer sur toi. Où va ton Shunpo ?",
+      "a": "Vers son point de départ, pas vers l'endroit où elle vient d'apparaître. Elle y revient après environ 1 seconde : tes dagues et ton Lotus mortel doivent l'attendre là."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "lolalytics-emerald-plus",
+    "ronges1-katarina-sheet-s12",
+    "lol-wiki-zoe"
+  ]
+}

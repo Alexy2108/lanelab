@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Akali",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane perdante : son nuage annule tes trades et elle te tue au niveau 6. La partie reste jouable (51,6 %) : farme, pousse, roam, et ne la 1v1 jamais.",
+  "keys": [
+    "Ne trade que si Linceul nébuleux (W) et Lancer acrobatique (E) sont tous les deux en cooldown.",
+    "Sors du nuage dès qu'elle le pose : dedans tu ne peux ni la voir ni la cibler. Reviens quand il disparaît.",
+    "Tant qu'elle a son shuriken ou son ultime, ton Shunpo (E) sert à esquiver, pas à engager."
+  ],
+  "danger": "Maîtrise absolue (R) au niveau 6 : une ruée ciblée sur toi, puis une seconde 2,5 s après, d'autant plus forte que tu es bas en PV. Entamé, tu restes loin d'elle.",
+  "window": "Le nuage vient de se dissiper et son shuriken est parti, les deux en cooldown : sans nuage ni ruée, c'est une mêlée fragile. Trade avant le retour de l'un des deux.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Sandales de Mercure tôt pour la résistance magique. Sablier de Zhonya en 2e ou 3e objet : active-le sur la seconde ruée de son ultime."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : last-hit au Q. Sa Vague de kunais (Q) coûte 110 d'énergie au rang 1 : après deux Q de suite elle est à sec, c'est le moment d'avancer sur la vague.",
+      "Niveau 2 : trade court possible si tu esquives son Q. Ne le prends pas gratuitement en allant last-hit : chaque sort touché lui donne une auto renforcée à portée doublée dès qu'elle sort du cercle.",
+      "Niveau 3 : elle a le nuage et le shuriken. À partir de là, ne trade que si les deux sont partis, et reste derrière tes sbires : le shuriken s'arrête sur le premier ennemi touché.",
+      "Niveaux 4 et 5 : pousse au Q et au W, puis roam court. Pour te suivre, elle doit vider son énergie sur la vague. Tu gagnes plus sur la carte que dans ce duel."
+    ],
+    "mid": [
+      "Niveau 6 : plus de 1v1. Elle arrive avec la première ruée, enchaîne Q et autos, puis termine avec la seconde. Farme au Q à distance et ne reste jamais en lane avec peu de PV.",
+      "Si elle te saute dessus, garde Shunpo pour la seconde ruée, disponible 2,5 s après la première : c'est une ligne droite. Shunpo sur une dague ou un sbire loin d'elle quand elle part.",
+      "Elle n'a aucun contrôle pour couper ton Lotus mortel (R), et il la touche même invisible dans le nuage. Mais elle en sort d'une ruée : lance-le seulement si son shuriken et son ultime sont partis.",
+      "Son ultime a 120 s de cooldown au rang 1, le tien 75 s. Quand elle vient de l'utiliser, tu retrouves ton Lotus mortel bien avant elle : pousse et pars bot avec."
+    ],
+    "late": [
+      "En sidelane, évite-la : prends la vague près de ta tour et ne force rien, même en avance. Avec le build AP, tu ne gagnes pas ce duel.",
+      "En teamfight, elle plonge sur la backline comme toi et pose son nuage au milieu. Entre après elle, sur une autre cible, une fois ses deux ruées d'ultime utilisées.",
+      "Sablier de Zhonya : active-le sur sa seconde ruée, pas avant. Tes dagues frappent en zone et le Lotus mortel n'a pas besoin de la voir : continue de frapper dans le nuage."
+    ]
+  },
+  "trading": [
+    "Fenêtre : nuage dissipé et shuriken lancé. Q, Shunpo sur la dague, auto, Préparation (W), recule. Tu n'as pas mieux dans cette lane, ne la rate pas.",
+    "Elle pose le nuage pour récupérer de l'énergie et te frapper dedans : sors-en tout de suite. Dedans, ni Q ni Shunpo ne peuvent la cibler, et elle enchaîne sans riposte.",
+    "Fais-lui gâcher le nuage : avance comme pour engager, recule dès qu'elle le pose. Il dure 5 s au rang 1. Attends dehors, puis reviens trade.",
+    "Ne Shunpo pas sur elle tant que son shuriken est disponible : elle recule d'un salto, te marque et revient sur toi alors que tu n'as plus de quoi esquiver."
+  ],
+  "killWindow": [
+    "Avant le niveau 6 : nuage et shuriken en cooldown, elle déjà entamée par tes Q. All-in complet avec Embrasement, elle n'a plus aucune sortie.",
+    "Après le niveau 6 : il faut en plus que son ultime soit en cooldown. Avec ses deux ruées disponibles, elle retourne le combat ou s'en va.",
+    "Avant le 6, shuriken raté puis nuage posé pour fuir : attends à la sortie du nuage avec une dague prête. Elle en ressort sans aucun sort de fuite."
+  ],
+  "enemyPlan": "Akali te poke à la Vague de kunais quand tu viens last-hit, puis sort du cercle pour placer son auto renforcée. Elle attend ton Shunpo : dès qu'il est parti, tu ne peux plus esquiver son shuriken. Elle pose son nuage pour annuler ta riposte et recharger son énergie. Au niveau 6, elle te plonge dessus avec l'ultime dès que tu es entamé.",
+  "track": [
+    { "key": "W", "why": "Tant qu'il est disponible, elle annule n'importe quel trade. Une fois le nuage dissipé, tu as ta seule vraie fenêtre de la lane." },
+    { "key": "E", "why": "Shuriken disponible : reste derrière tes sbires et garde Shunpo pour l'esquiver. Parti : elle n'a plus de ruée hors ultime." },
+    { "key": "R", "why": "Disponible, elle te tue dès que tu es entamé. Utilisé, son cooldown est bien plus long que celui de ton Lotus mortel." }
+  ],
+  "mistakes": [
+    "Rester dans le nuage pour la chercher : tu ne peux pas la cibler, elle enchaîne Q et autos renforcées sur toi.",
+    "Engager au Shunpo alors que son shuriken est disponible : elle recule, te marque, et revient te finir pendant que ton Shunpo est en cooldown.",
+    "La 1v1 en sidelane parce que tu es en avance : en AP tu perds quand même le duel et tu rends ta prime."
+  ],
+  "quiz": [
+    {
+      "q": "Akali pose Linceul nébuleux sur toi en plein trade. Que fais-tu ?",
+      "a": "Tu sors du nuage et tu attends dehors : il dure 5 s au rang 1. Dedans, tu ne peux ni la voir ni la cibler. Quand il disparaît, elle n'a plus de nuage et c'est toi qui peux trade."
+    },
+    {
+      "q": "Quelles sont les deux conditions pour trade Akali à partir du niveau 3 ?",
+      "a": "Linceul nébuleux et Lancer acrobatique en cooldown. Si l'un des deux est disponible, elle annule ton trade dans le nuage ou revient sur toi avec le shuriken."
+    },
+    {
+      "q": "Niveau 6 : elle vient de te traverser avec la première ruée de son ultime. À quoi sert ton Shunpo ?",
+      "a": "À esquiver la seconde ruée, disponible 2,5 s après la première. Elle part en ligne droite et frappe plus fort si tu es bas en PV : Shunpo sur une dague ou un sbire loin d'elle."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "lolalytics-emerald-plus",
+    "ronges1-katarina-sheet-s12",
+    "daito-mobafire-akali",
+    "mobatrainer-akali",
+    "lol-wiki-katarina",
+    "lol-wiki-akali"
+  ]
+}

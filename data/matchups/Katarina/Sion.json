@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Sion",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane sans kill des deux côtés : tu ne le tues pas en burst, il ne te touche que si tu restes dans son Q. Joue Conquérant en AD, et suis ses roams.",
+  "keys": [
+    "Dès qu'il charge Fracas meurtrier (Q), sors par le côté ou Shunpo (E) derrière lui et frappe-le dans le dos.",
+    "Trade aux autos quand son Q vient de partir, 10 s au rang 1, et jamais dans le bouclier de Feu intérieur (W).",
+    "Préviens dès qu'il quitte la lane au niveau 6 : Assaut inarrêtable (R) lui sert à roam."
+  ],
+  "danger": "Fracas meurtrier (Q) chargé : il te projette en l'air et t'étourdit, puis fait exploser son bouclier sur toi. Cette projection coupe aussi ton Lotus mortel.",
+  "window": "Fracas meurtrier (Q) raté ou utilisé sur la vague : 10 s au rang 1 pour trade aux autos et aux dagues, et pour canaliser ton ultime sans être coupé.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-blade",
+    "build": "ad-onhit",
+    "buildNote": "Pas à l'aise en AD ? Reste en AP burst avec Conquérant et le Sceau noir : tu ne le tues pas en lane, tu joues tes roams et leur backline."
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 à 3 : il pousse la vague avec Fracas meurtrier (Q). Avec la Lame de Doran et Conquérant, échange aux autos quand son Q est en cooldown, 10 s au rang 1, puis recule avant qu'il revienne.",
+      "Fracas meurtrier : il se fige et charge une zone devant lui. Chargé assez longtemps, il projette en l'air et étourdit. Dès qu'il commence, sors par le côté ou Shunpo (E) derrière lui : il ne peut pas bouger pendant la charge.",
+      "Feu intérieur (W) : un bouclier qu'il peut faire exploser après 3 secondes. Ne dépense pas tes dagues dedans, et éloigne-toi quand il arrive à terme : l'explosion tape selon tes PV max.",
+      "Cri du tueur (E) : s'il touche un sbire, le sbire est projeté et tout ce qu'il traverse est ralenti et perd de l'armure. Ne reste pas aligné derrière ta vague : ralenti, tu ne sors plus de son Q."
+    ],
+    "mid": [
+      "Niveau 6 : Assaut inarrêtable (R) est sa charge de roam et d'engage, insensible aux contrôles. Il tourne très mal : sors de sa trajectoire par le côté, et préviens ton équipe dès qu'il disparaît.",
+      "Ton Lotus mortel (R) sur lui : seulement quand son Q vient de partir. S'il peut le charger à côté de toi, sa projection coupe ta canalisation.",
+      "Il gagne des PV max à chaque sbire tué et pousse tout. Tu ne le feras pas reculer : prends tes vagues, puis joue les escarmouches et la botlane, là où tes resets existent.",
+      "Quand il meurt, il se relève quelques secondes : attaques très rapides, qui le soignent et frappent selon tes PV max. Shunpo loin de lui, ses PV fondent tout seuls."
+    ],
+    "late": [
+      "En teamfight, il engage avec Assaut inarrêtable puis charge son Q au milieu de ton équipe. Attends ces deux sorts, puis entre sur leur backline : il est loin devant et ne peut plus te couper.",
+      "En AD à l'impact avec Conquérant, tu peux aussi le découper lui si leurs carries sont hors d'atteinte. Sors de la zone dès qu'il charge son Q, puis reviens.",
+      "Après sa mort, son cadavre fonce sur tes carries. Ne reste pas à côté avec peu de PV : prends ton reset sur une autre cible."
+    ]
+  },
+  "trading": [
+    "Trade quand son Q vient de partir : Lame rebondissante (Q), Shunpo sur la dague, deux ou trois autos pour monter Conquérant, Préparation (W), et tu ressors avant le retour de son Q.",
+    "Fais-lui rater son Q : entre dans la zone, ressors par le côté dès qu'il se fige. Chaque Q raté t'ouvre 10 s au rang 1.",
+    "Bouclier actif : recule hors de portée de l'explosion et attends. Il dure quelques secondes, et son cooldown ne démarre qu'une fois le bouclier disparu.",
+    "Ne te bats pas ralenti : après un Cri du tueur reçu, lâche l'échange et sors avec la vitesse du W."
+  ],
+  "killWindow": [
+    "En lane, rarement. Il faut qu'il rate son Q déjà bien entamé : Conquérant monté, dagues, Lotus mortel entier, Embrasement.",
+    "Avec ton jungler, quand son ultime est en cooldown, 140 s au rang 1 : c'est son seul moyen de fuir.",
+    "Ne le poursuis pas à bas PV pour le finir : s'il meurt à côté de toi, son cadavre te rattrape et se soigne sur toi."
+  ],
+  "enemyPlan": "Sion veut pousser chaque vague au Fracas meurtrier pour grossir ses PV max, te bloquer sous ta tour et partir roam avec Assaut inarrêtable. En lane, il cherche à te ralentir avec Cri du tueur, souvent en projetant un sbire sur toi, pour placer un Q chargé qui t'étourdit. Il ne te tue pas vite : il mise sur ses roams, les tours et sa solidité en teamfight.",
+  "track": [
+    { "key": "Q", "why": "Sa projection en l'air : elle lance son combo et coupe ton Lotus mortel. En cooldown, tu trades et tu peux canaliser." },
+    { "key": "R", "why": "Son roam et son engage. Utilisé, il n'a plus aucun moyen de fuir un gank ni d'arriver vite sur un fight." },
+    { "key": "W", "why": "Bouclier puis explosion autour de lui. Garde tes dégâts pour le moment où il a disparu." }
+  ],
+  "mistakes": [
+    "Rester dans la zone de son Q pour finir un trade : projeté, étourdi, tu prends l'explosion du bouclier en plus.",
+    "Vouloir le tuer en un combo comme un mage : il encaisse, tu n'as plus de sorts et il te charge son Q dessus.",
+    "Rester à côté de son cadavre après l'avoir tué au lieu de t'éloigner."
+  ],
+  "quiz": [
+    {
+      "q": "Sion commence à charger Fracas meurtrier face à toi. Que fais-tu ?",
+      "a": "Tu sors de la zone par le côté ou tu Shunpo derrière lui. Il ne peut pas bouger pendant la charge : frappe-le dans le dos, puis ressors."
+    },
+    {
+      "q": "Quand peux-tu lancer le Lotus mortel sur lui ?",
+      "a": "Quand son Q vient de partir, 10 s de cooldown au rang 1. Sinon il le charge à côté de toi et sa projection en l'air coupe ta canalisation."
+    },
+    {
+      "q": "Tu viens de tuer Sion. Que fais-tu dans les secondes qui suivent ?",
+      "a": "Tu t'éloignes : il se relève avec des attaques très rapides qui le soignent et frappent selon tes PV max. Ses PV fondent tout seuls, inutile de le combattre."
+    }
+  ],
+  "sources": ["lol-wiki-sion", "ugg-sion-mid-26-21", "lolalytics-emerald-plus"]
+}

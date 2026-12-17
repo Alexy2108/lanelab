@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Mel",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : elle te poke de loin et sa Réfutation détruit ton Q et les couteaux de ton ultime. Mais elle est immobile : Piège solaire raté, tu la tues.",
+  "keys": [
+    "Reste mobile sur le côté tant que le Piège solaire (E) est disponible : immobilisé, tu prends toute sa salve.",
+    "Piège solaire raté : all-in tout de suite, elle n'a aucun dash pour te fuir.",
+    "Fais sortir Réfutation (W) avant ton Lotus mortel (R) : 30 s de cooldown au rang 1, tes couteaux passent ensuite."
+  ],
+  "danger": "Piège solaire (E), 11 s au rang 1 : touché par le centre, tu es immobilisé sans Shunpo et elle vide son Q et ses autos sur toi. Bas, son ultime global te finit.",
+  "window": "Piège solaire esquivé : une dizaine de secondes pour entrer. Réfutation (W) utilisée : 30 s au rang 1 où ton Q et ton ultime ne peuvent plus être détruits.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "ap-burst"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle poke au Barrage lumineux (Q), une salve qui tombe sur une zone, puis aux autos chargées de projectiles bonus après chaque sort. Last-hit à la Lame rebondissante (Q) et sors de la zone dès la première explosion.",
+      "Chaque coup t'ajoute de l'Accablement. Quand il y en a assez pour te tuer, le coup suivant t'exécute, et un repère s'affiche sur ta barre de vie. Recall avant d'y arriver.",
+      "Niveaux 2 et 3 : fais tomber la dague du Q près d'elle en visant un sbire, et attends son Piège solaire (E). S'il part à côté : Shunpo (E) sur la dague, auto, Préparation (W), dague, Embrasement.",
+      "Ne lance pas ton Q directement sur elle quand Réfutation (W) est disponible : sa nova détruit le projectile et te renvoie des tirs."
+    ],
+    "mid": [
+      "Niveau 6 : Éclipse dorée (R) frappe à n'importe quelle distance toute cible qui porte de l'Accablement, 120 s de cooldown au rang 1. Bas et encore marqué après un échange, tu n'es en sécurité nulle part, même sous ta tour.",
+      "Ton all-in : Shunpo sur une dague, auto, W. Si elle répond par Réfutation, la nova dure moins d'une seconde : ramasse ta dague, puis Lotus mortel (R). Ultime lancé en premier, tes premiers couteaux sont détruits.",
+      "Elle pousse fort et ne bouge pas : après un Piège solaire utilisé sur la vague, elle n'a rien pour fuir un gank de ton jungler. Pour tes roams, prends d'abord ta vague au Q.",
+      "Réfutation lui donne bouclier et vitesse pendant deux secondes. Garde la dague du Q sur son chemin de fuite pour la rattraper au Shunpo."
+    ],
+    "late": [
+      "En teamfight, elle reste derrière et garde Réfutation pour le premier burst qui arrive sur elle. Entre sur elle une fois la nova partie, ou commence par leur ADC.",
+      "N'entre pas déjà entamé et marqué : Éclipse dorée finit en même temps toutes les cibles qui portent de l'Accablement.",
+      "Sans Saut éclair, elle ne sort pas de ton Lotus mortel : aucun dash, et son seul contrôle est une immobilisation, qui ne coupe pas ta canalisation."
+    ]
+  },
+  "trading": [
+    "Le trade se joue sur son Piège solaire. Disponible : reste sur le côté et poke au Q sur un sbire proche d'elle. Parti : Shunpo sur la dague, auto, W, et tu ressors ou tu vas au bout.",
+    "Après chaque sort, sa prochaine auto tire des projectiles en plus. Ne reste pas à portée d'auto juste après sa salve : ressors avec la vitesse du W.",
+    "Si elle dépense Réfutation pour détruire un simple Q, tu as gagné l'échange : 30 s au rang 1 pendant lesquelles ton ultime passe en entier.",
+    "Esquive le Barrage lumineux en sortant de la zone, pas en reculant dans l'axe : chaque salve qui te touche lui rend un peu de cooldown."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Piège solaire raté, elle déjà entamée. All-in sans ultime avec Embrasement. Si Réfutation sort, laisse passer la nova puis reprends.",
+    "Niveau 6 : Piège solaire raté ou Réfutation en cooldown. Shunpo, auto, W, dagues, Lotus mortel : elle n'a aucun dash pour sortir de la zone.",
+    "Pris dans le Piège solaire alors qu'elle est basse et à portée : lance quand même Q, W et l'ultime, une immobilisation ne les empêche pas."
+  ],
+  "enemyPlan": "Mel veut te poke de loin au Barrage lumineux et aux autos pour empiler l'Accablement, puis t'exécuter, au besoin avec son ultime global. Elle garde le Piège solaire pour ton Shunpo, et Réfutation pour détruire ta Lame rebondissante ou les couteaux de ton Lotus mortel au moment où tu entres. Elle pousse et ne s'approche jamais.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle. Raté ou utilisé, plus rien ne t'empêche d'arriver sur elle."
+    },
+    {
+      "key": "W",
+      "why": "Nova qui détruit ton Q et les couteaux de ton ultime, avec bouclier et vitesse. Très long cooldown : après elle, all-in."
+    },
+    {
+      "key": "R",
+      "why": "Global, sur les cibles marquées par Accablement. Disponible, ne reste pas bas en lane, même loin d'elle."
+    }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel en premier : sa nova détruit tes premiers couteaux, lui donne un bouclier et te renvoie des tirs.",
+    "Shunpo sur elle en ligne droite alors que le Piège solaire est disponible : immobilisé à portée de toute sa salve.",
+    "Rester en lane bas et marqué : son ultime global te finit, même sous ta tour."
+  ],
+  "quiz": [
+    {
+      "q": "Que fait Réfutation à tes sorts ?",
+      "a": "Pendant moins d'une seconde, la nova détruit les projectiles qui la touchent : ta Lame rebondissante et les couteaux du Lotus mortel. Mel gagne bouclier et vitesse, puis te renvoie des tirs. 30 s de cooldown au rang 1."
+    },
+    {
+      "q": "Mel vient de rater son Piège solaire au niveau 3. Tu fais quoi ?",
+      "a": "All-in : Shunpo sur la dague, auto, W, dague du W, Q, Embrasement. Elle n'a aucun dash, et son contrôle ne revient que dans une dizaine de secondes."
+    },
+    {
+      "q": "Niveau 7, tu es bas sous ta tour après un échange. Es-tu en sécurité ?",
+      "a": "Pas tant que tu portes de l'Accablement : Éclipse dorée frappe à n'importe quelle distance les cibles marquées. Les marques durent quelques secondes : éloigne-toi de ses sorts, puis recall."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "lolalytics-emerald-plus",
+    "lol-wiki-mel",
+    "lol-wiki-channel"
+  ]
+}

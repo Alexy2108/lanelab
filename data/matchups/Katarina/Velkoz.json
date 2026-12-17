@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Velkoz",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Matchup favorable : il est immobile et aucun de ses sorts n'est ciblé. Son seul moyen de t'arrêter est Dislocation tectonique : ratée, il meurt.",
+  "keys": [
+    "Place-toi en diagonale par rapport à lui : Fission du plasma (Q) part tout droit puis se divise à angle droit.",
+    "Fais-lui rater ou dépenser Dislocation tectonique (E), 12 s de cooldown au rang 1, puis all-in.",
+    "Pas de Lotus mortel (R) tant que son E est disponible : la projection en l'air coupe ta canalisation."
+  ],
+  "danger": "Dislocation tectonique (E) : une zone qui te projette en l'air et t'étourdit. Touché, tu prends tout son combo et les dégâts bruts de son passif. Ton ultime est coupé.",
+  "window": "Dislocation tectonique (E) ratée ou utilisée : 12 s au rang 1 sans contrôle ni moyen de fuir. Ça marche dès les niveaux 2 et 3.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Bottes dès le premier retour : avec la vitesse en plus, tu esquives son Q et sa Dislocation tectonique à pied."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il poke avec Fission du plasma (Q) et Ouverture de faille (W). Last-hit à la Lame rebondissante (Q) en restant en diagonale : pas dans l'axe de ta vague, pas pile à côté d'un sbire, là où partent les deux moitiés du Q.",
+      "Ouverture de faille a deux charges, longues à revenir. S'il vient de poser les deux sur la vague, il ne lui reste que son Q pour te répondre.",
+      "Niveaux 2 et 3 : ton all-in, avant qu'il ait Dislocation tectonique (E) ou juste après un E raté. Q sur un sbire pour poser la dague près de lui, Shunpo (E), auto, Préparation (W), dague, Embrasement.",
+      "Trois sorts touchés déclenchent Décomposition organique (P) : des dégâts bruts. Après deux touches, sors de sa portée quelques secondes au lieu de rester devant lui."
+    ],
+    "mid": [
+      "Niveau 6 : s'il touche Dislocation tectonique, il enchaîne W, Q, puis Désintégrateur de formes de vie (R), un rayon canalisé qui passe en dégâts bruts une fois que son passif t'a marqué. Tout dépend encore de son E.",
+      "Pendant son rayon, il ne peut ni bouger ni lancer un sort sans couper le rayon. S'il le canalise à ta portée, Shunpo sur lui, dagues, puis Lotus mortel (R) si son E est déjà parti.",
+      "Son E en cooldown au niveau 6 : all-in complet. Il n'a ni dash, ni bouclier, ni soin.",
+      "Il pousse fort de loin. Prends ta vague au Q et aux dagues avant de roam : il ne te suit pas, mais il prend des plaques si tu traînes."
+    ],
+    "late": [
+      "En teamfight, il reste loin derrière et canalise son rayon sur le groupe. C'est ta cible : arrive par le flanc pendant qu'il canalise ou juste après son E, et il meurt sans pouvoir fuir.",
+      "S'il garde Dislocation tectonique pour ton entrée, prends d'abord un autre carry hors de sa portée, puis reviens sur lui avec tes sorts rendus.",
+      "N'approche pas de face : son rayon ralentit tout ce qui reste dans l'axe et ses sorts empilent les dégâts bruts. Le flanc ou rien."
+    ]
+  },
+  "trading": [
+    "Rien n'est ciblé chez lui : chaque sort esquivé est un trade gagné. Avance juste après un Q raté, 7 s de cooldown, et pose ta dague.",
+    "S'il entre à portée de ton Shunpo pour prendre un sbire, punis : Q sur le sbire, Shunpo sur la dague, auto, W.",
+    "Ne lance pas d'all-in quand ton Shunpo est en cooldown : sans lui, tu ne peux ni esquiver son E ni rester sur lui.",
+    "Son E lancé tout près de lui te repousse légèrement en plus de te projeter : entre par le côté, pas en ligne droite face à lui."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Dislocation tectonique ratée ou pas encore apprise. All-in sans ultime avec Embrasement, il ne peut pas fuir.",
+    "Niveau 6 : son E en cooldown, ou lui en train de canaliser son rayon. Shunpo, auto, W, dagues, Lotus mortel.",
+    "Son E disponible : approche pour le lui faire lancer, esquive sur le côté, puis entre. N'y va pas directement."
+  ],
+  "enemyPlan": "Vel'Koz veut te tenir à distance avec Fission du plasma et Ouverture de faille, empiler trois touches pour les dégâts bruts de son passif et pousser la vague sous ta tour. Il garde Dislocation tectonique pour le moment où tu Shunpo sur lui : projeté en l'air, tu prends tout, et après 6 son rayon te finit.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle et sa seule défense. Disponible, pas de Lotus mortel. Raté ou utilisé, all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke principal et son ralentissement. Raté, tu as quelques secondes pour avancer et poser ta dague."
+    },
+    {
+      "key": "R",
+      "why": "Rayon canalisé : il est immobile et ne peut rien lancer d'autre. C'est le moment de lui sauter dessus, pas de reculer dans l'axe."
+    }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel alors que Dislocation tectonique est disponible : projeté en l'air, ultime coupé.",
+    "Reculer en ligne droite dans l'axe de son rayon au lieu de Shunpo sur le côté ou sur lui.",
+    "Lui laisser la lane par prudence : c'est un matchup où tu dois chercher le kill dès les niveaux 2 et 3."
+  ],
+  "quiz": [
+    {
+      "q": "Vel'Koz canalise son rayon sur toi, à portée de Shunpo. Que fais-tu ?",
+      "a": "Shunpo sur lui : tant qu'il canalise, il ne peut ni bouger ni lancer Dislocation tectonique. Dagues, puis Lotus mortel si son E est parti : il peut couper son rayon pour te la lancer."
+    },
+    {
+      "q": "Où te placer face à Fission du plasma ?",
+      "a": "En diagonale : le projectile part tout droit, puis se divise en deux à angle droit quand il touche un ennemi ou quand il le réactive."
+    },
+    {
+      "q": "Quel sort décide de ton all-in contre lui ?",
+      "a": "Dislocation tectonique, 12 s de cooldown au rang 1 : sa projection en l'air te livre à son combo et coupe ton ultime. Dès qu'elle est ratée ou utilisée, tu entres."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "ronges1-katarina-sheet-s12",
+    "lolalytics-emerald-plus",
+    "lol-wiki-velkoz"
+  ]
+}

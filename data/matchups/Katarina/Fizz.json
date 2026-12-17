@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Fizz",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : son burst dépasse le tien et Joueur/Filou (E) esquive tes dagues et ton ultime. Tout se joue sur ce saut : 16 s de cooldown au rang 1.",
+  "keys": [
+    "Pas d'all-in ni de Lotus mortel (R) tant que Joueur/Filou (E) est disponible : pendant le saut, il est inciblable.",
+    "Il vient de sauter : Shunpo (E) sur lui dès qu'il a atterri. Il n'a plus d'esquive pendant 16 s au rang 1.",
+    "Niveau 6 : esquive le poisson de Pêche au gros (R) sur le côté ou au Shunpo. Accroché, tu es projeté 2 s après."
+  ],
+  "danger": "Pêche au gros (R) : le poisson s'accroche à toi, le requin te projette en l'air et coupe ton Lotus mortel. Tout son combo suit et tu meurs.",
+  "window": "Joueur/Filou (E) utilisé, sur la vague ou pour sortir d'un trade : 16 s au rang 1 sans esquive. Après le niveau 6, attends aussi que le poisson soit parti.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "runesNote": "Plaque d'os absorbe une bonne part de son trade Frappe de l'oursin (Q), auto, Trident marin (W). Garde-la telle quelle.",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sceau noir au premier retour, puis Sandales de Mercure tôt : la résistance magique réduit tout son burst. Le Sablier de Zhonya annule le requin si tu l'actives à sa sortie."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il doit venir au corps à corps pour last-hit et n'a rien pour te répondre de loin. Lame rebondissante (Q) sur lui ou sur le sbire devant lui à chaque sbire qu'il prend.",
+      "Niveau 2 : il n'a que deux sorts, ton trade Q, Shunpo (E) sur la dague, auto reste jouable. Au niveau 3 ça s'inverse : il a tout son combo et son burst passe devant le tien.",
+      "Son trade : Trident marin (W), Frappe de l'oursin (Q) à travers toi, auto, puis Joueur/Filou (E) pour repartir inciblable. Avec Plaque d'os et le Bouclier de Doran, tu l'encaisses.",
+      "Fais-lui gaspiller son saut : avance comme pour Shunpo sur lui, puis recule. S'il saute, ou s'il s'en sert pour pousser la vague, entre dès qu'il a atterri."
+    ],
+    "mid": [
+      "Niveau 6 : Pêche au gros (R) est un tir en ligne qui s'accroche au premier champion touché, pas aux sbires. Le requin sort 2 s plus tard et te projette. Esquive sur le côté.",
+      "Plus le poisson vient de loin, plus le requin est gros. De près, il le lance juste après Frappe de l'oursin pour ne pas le rater : ne reste pas à sa portée de dash, ultime prêt.",
+      "Poisson accroché : ne lance pas le Lotus mortel (R), la projection le coupe. Recule vers ta tour et encaisse. Pêche au gros a 120 s de cooldown au rang 1 : note l'heure.",
+      "À cooldowns égaux tu perds le duel. S'il utilise son saut sur la vague, punis-le ou pousse et descends bot : ton ultime vaut plus sur leur botlane que face à lui."
+    ],
+    "late": [
+      "En teamfight, il vise un carry avec le requin puis ressort avec Joueur/Filou. Entre après les deux : sans saut, c'est un corps à corps fragile, une très bonne cible à reset.",
+      "Le requin repousse et ralentit tous ceux qui entourent la cible. Si un allié porte le poisson, ne canalise pas ton Lotus mortel à côté de lui : tu serais repoussé et coupé.",
+      "Avec le Sablier de Zhonya, tu peux entrer avec le poisson sur toi : active-le au moment où le requin sort, puis reprends ton combo."
+    ]
+  },
+  "trading": [
+    "Poke au Q tant qu'il n'est pas sur toi : il est au corps à corps, toi tu touches de loin. Vise le sbire devant lui pour que la dague tombe à ses pieds et le gêne pour last-hit.",
+    "Quand il traverse avec Frappe de l'oursin, il arrive dans ton dos : Préparation (W) tout de suite et auto. S'il repart avec Joueur/Filou, attends son atterrissage et retrade.",
+    "Jamais de Shunpo sur lui en premier quand son saut est disponible : il saute, tes dagues frappent dans le vide et il retombe sur toi avec des dégâts de zone et un ralentissement.",
+    "Trident marin fait saigner après chaque auto et renforce sa prochaine attaque. N'échange pas d'autos avec lui : frappe, ramasse ta dague, ressors."
+  ],
+  "killWindow": [
+    "Avant le niveau 6 : Joueur/Filou vient de partir et il est entamé. All-in avec Embrasement. Il peut encore fuir avec Frappe de l'oursin sur un sbire : garde ton Q pour sa fuite.",
+    "Après le niveau 6 : son saut en cooldown ET le poisson esquivé ou utilisé. Là, Lotus mortel complet : il ne peut plus ni l'esquiver ni le couper."
+  ],
+  "enemyPlan": "Fizz attend le niveau 3 pour te sauter dessus avec Frappe de l'oursin et Trident marin, puis repartir avec Joueur/Filou avant ta riposte. Il garde son saut pour esquiver ta dague ou ton Lotus mortel. Au niveau 6, il t'accroche le poisson, attend la projection du requin et te tue avec tout son combo pendant que tu es en l'air.",
+  "track": [
+    { "key": "E", "why": "Inciblable pendant le saut : il esquive dagues et Lotus mortel. Utilisé, il n'a plus d'esquive pendant 16 s au rang 1 : ta seule vraie fenêtre." },
+    { "key": "R", "why": "Poisson accroché : projection 2 s plus tard, ton ultime est coupé. Esquivé ou utilisé, tu peux all-in pendant un long cooldown." },
+    { "key": "Q", "why": "Son dash d'engage et de fuite, sur toi ou sur un sbire. Quand il vient de partir, il ne peut plus te coller ni s'échapper." }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel alors que Joueur/Filou est disponible : il saute, ne prend rien, et retombe sur toi pendant que tu es immobile.",
+    "Reculer en ligne droite face au poisson : il te rattrape. Esquive sur le côté, ou Shunpo sur une dague ou un sbire décalé.",
+    "Répondre à son all-in du niveau 3 par le tien alors qu'il a encore son saut : il esquive ta dague et gagne l'échange."
+  ],
+  "quiz": [
+    { "q": "Fizz utilise Joueur/Filou pour pousser la vague au niveau 4. Que fais-tu ?", "a": "Tu entres dès qu'il a atterri : Q, Shunpo sur la dague, auto, W. Il n'a plus d'esquive pendant 16 s au rang 1. S'il est déjà bas, all-in avec Embrasement." },
+    { "q": "Le poisson de Pêche au gros est accroché sur toi. Que se passe-t-il, et que fais-tu ?", "a": "Le requin sort après 2 s et te projette en l'air. Ne lance pas le Lotus mortel : recule vers ta tour. Avec le Sablier de Zhonya, active-le à la sortie du requin." },
+    { "q": "Quelles runes et quel départ contre Fizz, et pourquoi ?", "a": "Conquérant défensif (Plaque d'os, Inébranlable) et Bouclier de Doran : tu encaisses son burst du niveau 3. Sceau noir au premier retour, Sandales de Mercure tôt." }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "ronges1-katarina-sheet-s12", "mooostache-mobafire-2019", "lolalytics-emerald-plus", "lol-wiki-fizz"]
+}

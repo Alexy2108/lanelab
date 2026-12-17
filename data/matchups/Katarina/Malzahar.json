@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Malzahar",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane à deux visages : tu le tues aux niveaux 2 et 3, mais dès le 6 sa suppression ciblée coupe ton Lotus mortel. Prends ton avance tôt, puis joue la carte.",
+  "keys": [
+    "Casse d'abord son bouclier Plan du Néant (P) avec un rebond de Q ou une auto : il absorbe ton premier coup.",
+    "All-in aux niveaux 2 et 3, il est très faible tôt. Tue ses créatures d'une auto chacune avant qu'elles te mordent.",
+    "Après le 6, pas de Lotus mortel sur lui tant qu'il a Poigne du Néant (R) : pousse et roam, ou Ceinture de mercure."
+  ],
+  "danger": "Poigne du Néant (R) au niveau 6 : suppression ciblée, impossible à esquiver. Elle coupe ton Lotus mortel et te tient immobile pour son combo et son jungler.",
+  "window": "Niveaux 2 et 3, bouclier passif cassé. Après le 6 : seulement quand sa Poigne du Néant est partie (140 s de cooldown au rang 1) ou avec une Ceinture de mercure.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Ceinture de mercure après le Fléau de liche s'il est en avance ou si tu veux le tuer après le 6 : elle retire la suppression de son ultime."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : last-hit au Q et vise un sbire près de lui. Le rebond retire Plan du Néant (P), qui met une trentaine de secondes à revenir en début de partie.",
+      "Niveau 2 : ton niveau 2 bat le sien. Q pour casser le bouclier, Shunpo (E) sur la dague, auto, recule. Ne casse jamais le bouclier avec la dague : le coup qui le retire est presque annulé.",
+      "Niveau 3 : all-in avec Embrasement s'il vient de lancer Appel du Néant (Q) sur la vague. Tape ses créatures de Nuée du Néant (W) à l'auto : une auto de champion en tue une.",
+      "Ne reste pas à côté d'un sbire qui meurt sous Visions maléfiques (E) : elles sautent sur l'ennemi le plus proche, et ses créatures foncent sur la cible infectée."
+    ],
+    "mid": [
+      "Niveau 6 : il garde Poigne du Néant (R) pour ton Shunpo. Supprimé, tu prends ses créatures, ses Visions et le gank qui suit. Ne plonge pas sur lui sans savoir où est son jungler.",
+      "Il pousse chaque vague avec Visions maléfiques et ses créatures. Laisse-lui la priorité, prends les sbires sous ta tour au Q et aux dagues, sans perdre de PV pour rien.",
+      "Il est immobile et suit mal les roams. Dès que ta vague est propre, descends bot avec ton ultime : c'est là que ton avance du début de lane rapporte.",
+      "Avec la Ceinture de mercure : Shunpo, laisse-le lancer son ultime, retire la suppression, puis combo complet. Garde le Lotus mortel pour après, sinon il est coupé quand même."
+    ],
+    "late": [
+      "En teamfight, il attrape le premier qui plonge. Entre en deuxième : Poigne du Néant partie sur un allié, il canalise sans bouger et ne peut plus rien contre toi.",
+      "Son bouclier passif revient de plus en plus vite avec les niveaux. Retire-le d'un Q avant chaque Shunpo, et entre par le côté pour éviter la ligne de silence de son Q."
+    ]
+  },
+  "trading": [
+    "Q sur un sbire devant lui : le rebond casse le bouclier et pose la dague. Shunpo dessus, auto, W, et tu ressors avant que ses créatures arrivent.",
+    "Appel du Néant ouvre deux portails et réduit au silence la ligne entre eux après un court délai. Réduit au silence, tu n'as ni Shunpo ni W : sors de la ligne dès que tu vois les portails.",
+    "Ses créatures sont ses vrais dégâts tôt. Trois créatures sur toi avec les Visions : tu perds le trade. Tue-les à l'auto ou recule le temps qu'elles disparaissent.",
+    "Laisse-le pousser, puis saute sur lui quand il avance pour finir sa vague : il a déjà dépensé ses sorts sur les sbires."
+  ],
+  "killWindow": [
+    "Niveaux 2 et 3 : bouclier cassé, son Q lancé sur la vague ou esquivé, pas de créatures sur toi. All-in sans ultime avec Embrasement.",
+    "Après le 6 : Poigne du Néant utilisée, sur toi sous ta tour ou sur un allié en rivière. Tu as une fenêtre complète de Lotus mortel avant qu'elle revienne.",
+    "Avec la Ceinture de mercure prête : tu forces son ultime, tu l'annules et tu le tues derrière. Son Q reste à esquiver, il coupe aussi ta canalisation."
+  ],
+  "enemyPlan": "Malzahar veut passer les premiers niveaux à l'abri de son bouclier passif, puis pousser chaque vague avec Visions maléfiques et ses créatures pour te coller sous ta tour. Au niveau 6, il garde Poigne du Néant pour ton Shunpo : supprimé, tu prends tout son combo et son jungler arrive. En teamfight, il attrape le premier qui plonge.",
+  "track": [
+    { "key": "R", "why": "Suppression ciblée qui coupe ton ultime. Tant qu'il l'a, tu ne l'all-in pas. Partie : il n'a plus que son silence pour t'arrêter." },
+    { "key": "P", "why": "Bouclier actif : ton premier coup est presque annulé et il ignore les contrôles. Retire-le au Q avant d'entrer." },
+    { "key": "Q", "why": "Silence en ligne, 6 secondes de cooldown : il coupe ton Lotus mortel et bloque Shunpo. Lancé sur la vague, tu peux trade." }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel sur lui alors que Poigne du Néant est disponible : suppression immédiate, ultime perdu, et souvent la mort.",
+    "Shunpo sur une dague pendant que son bouclier passif est actif : c'est ton plus gros dégât qui part dans le bouclier.",
+    "T'acharner sur lui après le 6 au lieu de roam, puis perdre des vagues entières parce qu'il pousse plus vite que toi."
+  ],
+  "quiz": [
+    {
+      "q": "Comment retirer le bouclier passif de Malzahar avant un trade ?",
+      "a": "Avec n'importe quel dégât qui ne vient pas d'un sbire : un rebond de Q ou une auto. Le coup qui le casse est presque entièrement absorbé, donc jamais avec ta dague."
+    },
+    {
+      "q": "Niveau 6 : il a Poigne du Néant, tu as ton Lotus mortel. Tu l'all-in ?",
+      "a": "Non, sauf avec une Ceinture de mercure. Sa suppression est ciblée : elle coupe ton ultime et te tient pour son jungler. Pousse ce que tu peux et pars roam bot."
+    },
+    {
+      "q": "Il vient de lancer son ultime sur ton jungler dans la rivière. Que fais-tu ?",
+      "a": "Tu entres tout de suite : il canalise sans bouger, et Poigne du Néant met 140 secondes à revenir au rang 1. Évite seulement la ligne de silence de son Q pendant ton Lotus mortel."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "lolalytics-emerald-plus", "mobatrainer-katarina", "ronges1-katarina-sheet-s12", "mooostache-mobafire-2019", "lol-wiki-malzahar"]
+}

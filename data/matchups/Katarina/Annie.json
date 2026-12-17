@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Annie",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile : son étourdissement est ciblé, tu ne l'esquives pas, et il coupe ton Lotus mortel (R). Tu n'entres que juste après l'avoir vu partir.",
+  "keys": [
+    "Compte ses charges de Pyromanie (P) : à 4, ou à 3 avec Bouclier en fusion (E) prêt, tu n'approches pas.",
+    "Entre juste après l'étourdissement dépensé, sur toi ou sur un sbire : elle doit relancer quatre sorts.",
+    "Farme au Q à portée maximale et garde tes PV hauts : au niveau 6, Tibbers et l'étourdissement te tuent d'un combo."
+  ],
+  "danger": "Pyromanie (P) à 4 charges : son prochain sort offensif étourdit, 1,25 s en début de partie. Avec Désintégration (Q), c'est ciblé : aucune esquive, ultime coupé.",
+  "window": "Étourdissement dépensé : charges à zéro, il lui faut quatre sorts pour le retrouver. Quelques secondes pour trader, ou all-in si elle est entamée. Elle n'a aucun dash.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "runesNote": "Plaque d'os et Inébranlable sont faites pour cette lane : avec elles, tu peux trader aux niveaux 2 et 3 dès que l'étourdissement est parti.",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sceau noir au premier retour, Sandales de Mercure tôt contre l'étourdissement. Voile de la banshee si elle est leur seul contrôle : le bouclier absorbe le sort qui étourdit."
+  },
+  "phases": {
+    "early": [
+      "Elle commence la partie avec Pyromanie (P) prête : son premier sort offensif étourdit dès le niveau 1. Ne te présente pas à portée de Désintégration (Q) avant qu'elle l'ait dépensé.",
+      "Sa portée d'auto égale celle de ta Lame rebondissante (Q) : elle te tape à chaque last-hit. Q à portée maximale sur les sbires de devant, et laisse la vague venir vers ta tour.",
+      "Si l'étourdissement part sur un sbire, trade tout de suite : Q, Shunpo (E) sur la dague, auto, Préparation (W), et ressors avant qu'elle ait refait ses charges.",
+      "Niveaux 2 et 3 : avec Plaque d'os, tu gagnes ce trade court. Si elle est entamée et sans charges, all-in avec Embrasement : elle n'a ni dash ni contrôle pendant quelques secondes."
+    ],
+    "mid": [
+      "Niveau 6 : son ultime (R), Tibbers, frappe en zone. Avec Pyromanie prête, il étourdit et tout son combo suit : elle te tue de très haut, surtout avec le Saut éclair.",
+      "Tant qu'elle a Tibbers et quatre charges, reste à portée de Q, pas plus près, et garde tes PV hauts. Ton Lotus mortel (R) ne finira jamais face à un étourdissement prêt.",
+      "Tu ne gagnes pas ce duel après le niveau 6. Pousse la vague quand elle a dépensé ses sorts sur les sbires, puis descends bot : elle n'a aucun dash pour te suivre.",
+      "Tibbers sorti et charges à zéro : c'est le seul moment où tu peux la tuer. Shunpo sur elle, pas sur l'ours, et sors de la zone où il brûle. Il revient en 130 s au rang 1."
+    ],
+    "late": [
+      "En teamfight, elle garde Saut éclair, Tibbers et l'étourdissement pour le premier groupe à portée, souvent toi. Reste hors de vue sur le flanc et n'entre qu'après avoir vu l'ours tomber.",
+      "Tibbers lancé, vérifie encore ses charges avant de canaliser : à 4, Désintégration ou Incinération (W) coupent ton Lotus mortel. Choisis une cible loin d'elle ou attends.",
+      "Fragile et immobile : sans charges, c'est un reset facile. Avec le Voile de la banshee, tu peux lui sauter dessus, le premier sort est absorbé."
+    ]
+  },
+  "trading": [
+    "Lis ses charges avant chaque pas en avant. 0 à 2 : tu peux trader. 3 : son Bouclier en fusion (E) lui donne la quatrième d'un clic. 4 : tu recules.",
+    "Trade court uniquement, juste après l'étourdissement : Q sur un sbire devant elle, Shunpo sur la dague, auto, Préparation, et tu ressors. Elle refait ses charges en quelques secondes.",
+    "Poke au Q à portée maximale quand elle vient last-hit. Ne va pas chercher la dague tant que l'étourdissement est prêt : c'est là qu'elle t'attend.",
+    "Son Bouclier en fusion blesse ceux qui tapent dedans et lui donne de la vitesse pour sortir de tes dagues. Utilisé, il a 10 s de cooldown : ton burst passe en entier."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : étourdissement dépensé, elle entamée, Bouclier en fusion utilisé. All-in avec Embrasement, elle n'a aucun dash pour sortir.",
+    "Après le niveau 6 : Tibbers en cooldown ET charges à zéro. Sinon, seulement en teamfight, une fois qu'elle a tout lancé sur quelqu'un d'autre."
+  ],
+  "enemyPlan": "Annie veut te taper à l'auto à chaque last-hit, monter ses quatre charges de Pyromanie et garder l'étourdissement jusqu'à ce que tu approches : avec Désintégration il est ciblé, jamais raté. Au niveau 6, elle attend que tu sois à portée de Saut éclair pour lancer Tibbers avec l'étourdissement et te tuer d'un combo. En teamfight, elle le garde pour toi.",
+  "track": [
+    { "key": "P", "why": "À 4 charges, son prochain sort offensif étourdit et coupe ton ultime. Juste après, il lui faut quatre sorts : c'est ta fenêtre." },
+    { "key": "R", "why": "Étourdissement de zone si Pyromanie est prête, et l'ours brûle autour de lui. En cooldown, elle ne te tue plus d'un seul combo." },
+    { "key": "E", "why": "Bouclier, vitesse, et une charge de Pyromanie gratuite : à 3 charges avec le E prêt, considère l'étourdissement comme disponible." }
+  ],
+  "mistakes": [
+    "Shunpo sur elle sans avoir regardé ses charges : étourdi à l'arrivée, tu prends tout son combo sans pouvoir répondre.",
+    "Lancer le Lotus mortel parce que Tibbers est en cooldown, alors qu'elle a 4 charges : Désintégration te coupe quand même.",
+    "Rester en lane à mi-vie après son niveau 6 : Saut éclair, Tibbers avec l'étourdissement, et tu meurs avant d'avoir bougé."
+  ],
+  "quiz": [
+    { "q": "Annie a 3 charges de Pyromanie et son Bouclier en fusion disponible. Peux-tu entrer ?", "a": "Non. Le bouclier lui donne la 4e charge d'un clic et le sort suivant étourdit. Traite 3 charges avec le E prêt comme un étourdissement disponible." },
+    { "q": "Elle vient d'étourdir un sbire avec Désintégration au niveau 3. Que fais-tu ?", "a": "Trade tout de suite : Q, Shunpo sur la dague, auto, W. Ses charges sont à zéro et il lui faut quatre sorts. Si elle est déjà entamée, all-in avec Embrasement." },
+    { "q": "Niveau 1 : pourquoi ne pas avancer sur Annie dès le début ?", "a": "Elle commence la partie avec Pyromanie prête : son premier sort offensif étourdit 1,25 s et elle enchaîne les autos. Attends qu'elle l'ait dépensé." }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "sko585-mobafire-katablade", "ronges1-katarina-sheet-s12", "lolalytics-emerald-plus", "lol-wiki-annie"]
+}

@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Ziggs",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane de poke à subir : il te bombarde et pousse sous ta tour. Mais il est immobile et n'a que sa Charge explosive pour se défendre. Matchup gagnant (54,6 %).",
+  "keys": [
+    "Farme derrière ta vague sans te coller aux sbires : Bombe rebondissante (Q) explose en zone dès qu'elle retombe près d'un ennemi.",
+    "All-in quand Charge explosive (W) vient de sortir : 20 s de cooldown au rang 1, il n'a plus que des mines.",
+    "Roams courts seulement : avec son passif et sa Charge, il rase ta tour pendant ton absence."
+  ],
+  "danger": "Charge explosive (W) : elle te repousse, le propulse à l'opposé et coupe ton Lotus mortel. Tant qu'il l'a, ton all-in s'arrête net et tu repars sous les bombes.",
+  "window": "Charge explosive utilisée, sur la vague, sur ta tour ou pour te repousser : 20 s au rang 1. Ou sa barre de mana sous 80 : il ne peut plus la lancer.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sceau noir au premier retour. Garde les Chaussures de sorcier : la ténacité ne réduit pas le recul de sa Charge explosive."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend le plus souvent le niveau 2 avant toi et te bombarde à chaque sbire. Last-hit au Q, place-toi derrière ta vague mais à l'écart des sbires, et laisse le Bouclier de Doran travailler.",
+      "Niveaux 2 et 3 : pas d'all-in tant qu'il a sa Charge. Fais un premier Shunpo pour la faire sortir, encaisse le recul, et note l'heure : ton vrai all-in est le Shunpo suivant.",
+      "Regarde sa barre de mana. Il spamme pour pousser et sa Charge coûte 80 de mana : un Ziggs presque à sec n'a plus de défense, même si le sort n'est pas en cooldown.",
+      "Il te pousse sous ta tour. Prends les sbires au Q et aux dagues sans avancer. Un Ziggs installé devant ta tour est loin de la sienne : s'il a gaspillé sa Charge, c'est un kill."
+    ],
+    "mid": [
+      "Niveau 6 : Charge en cooldown, tu le tues. E, auto, W, dagues, Lotus mortel : il est immobile et fragile. Charge disponible, tu gardes l'ultime, sinon il le coupe en te repoussant.",
+      "Méga bombe infernale (R) : elle met plus d'une seconde et demie à tomber. Shunpo hors du cercle. Il s'en sert pour te finir sous ta tour ou pour frapper le fight où tu viens de roam.",
+      "Sa Charge exécute une tourelle basse en PV et son passif tape fort sur les bâtiments. Avant de roam, pousse la vague loin, et reviens vite : chaque minute d'absence lui donne des plaques.",
+      "Ses mines ralentissent mais ne t'arrêtent pas. Ne marche pas dedans : Shunpo par-dessus, sur lui, une dague ou un sbire."
+    ],
+    "late": [
+      "Avant les fights, il use ton équipe aux bombes et assiège les tours. Ne reste pas groupé sous son poke : mets-toi sur un flanc, hors de vue, et attends l'engage.",
+      "Entre sur lui en deux temps si sa Charge est prête : un premier Shunpo pour la faire partir, puis reviens par la dague du W. S'il l'a déjà utilisée sur un allié, vas-y directement.",
+      "Sans sa Charge, c'est une des meilleures premières cibles : immobile, fragile, sans contrôle pour couper ton Lotus mortel."
+    ]
+  },
+  "trading": [
+    "Fenêtre courte : il vient de lancer sa bombe (6 s de cooldown au rang 1). Q sur un sbire devant lui, Shunpo sur la dague, auto, Préparation (W), recule avant la bombe suivante.",
+    "S'il pose sa Charge à ses pieds quand tu arrives, tu es repoussé et lui part à l'opposé. Ne force pas : il vient de dépenser sa seule défense, reviens au Shunpo suivant.",
+    "Ne trade pas à mi-distance. Entre les bombes, les mines et son auto renforcée, c'est sa zone. Tu es sur lui, ou hors de portée derrière ta vague.",
+    "Ses bombes s'esquivent sur le côté, pas en reculant : elles rebondissent dans l'axe du lancer et vont plus loin que tu ne le crois."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Charge utilisée, toi au-dessus de la moitié de tes PV. E, auto, W, dague du W, Q, Shunpo sur la dague, Embrasement. Les mines le protègent mal : saute par-dessus.",
+    "Niveau 6 : Charge en cooldown ou mana sous 80. Ramasse tes deux dagues puis Lotus mortel, il n'a plus rien pour le couper.",
+    "Il avance pour taper ta tour avec sa Charge : elle est partie sur la tour. Shunpo sur lui tout de suite."
+  ],
+  "enemyPlan": "Ziggs veut te bombarder à chaque sbire, pousser la vague sous ta tour et la raser très tôt avec son passif et l'exécution de sa Charge explosive. Il garde la Charge pour le moment où tu sautes : elle te repousse et le met hors de portée, puis il sème ses mines et recule en lançant des bombes. Il te finit de loin avec la Méga bombe infernale.",
+  "track": [
+    { "key": "W", "why": "Sa seule défense et le seul sort qui coupe ton Lotus mortel. Utilisée, il est immobile et sans réponse : all-in." },
+    { "key": "E", "why": "Les mines ralentissent ta sortie après un trade. Posées ailleurs, tu peux ressortir à pied sans te faire rattraper par ses bombes." },
+    { "key": "R", "why": "Sa finition à très longue portée. Utilisée sur une vague, il ne peut plus te finir sous ta tour ni peser sur ton roam." }
+  ],
+  "mistakes": [
+    "Lancer l'all-in ou le Lotus mortel alors que sa Charge est disponible : repoussé, ultime coupé, et tu rentres sous les bombes.",
+    "Partir roam longtemps avec une tour mid entamée : il l'achève avec l'exécution de sa Charge.",
+    "Farmer collé à tes sbires de mêlée : chaque bombe sur la vague te touche aussi."
+  ],
+  "quiz": [
+    {
+      "q": "Ziggs vient d'utiliser Charge explosive pour finir ta vague sous la tour. Que fais-tu ?",
+      "a": "All-in tout de suite si tu as tes PV. La Charge a 20 s de cooldown au rang 1, c'était sa seule défense et le seul sort capable de couper ton Lotus mortel."
+    },
+    {
+      "q": "Tu sautes sur lui, il pose sa Charge à ses pieds et vous êtes projetés chacun de votre côté. Et maintenant ?",
+      "a": "Tu ne forces pas dans ses mines. Tu retiens que la Charge est partie, tu récupères Shunpo sur une dague, et tu retournes sur lui : cette fois il n'a plus rien."
+    },
+    {
+      "q": "Pourquoi tes roams doivent-ils rester courts contre Ziggs ?",
+      "a": "Il pousse très vite, son passif tape fort sur les bâtiments et sa Charge exécute une tourelle basse en PV. Pousse avant de partir et reviens vite, sinon tu perds ta tour."
+    }
+  ],
+  "sources": [
+    "ronges1-katarina-sheet-s12",
+    "mooostache-mobafire-2019",
+    "lolalytics-emerald-plus",
+    "mobalytics-ziggs-vs-katarina-26-24",
+    "lol-wiki-ziggs"
+  ]
+}

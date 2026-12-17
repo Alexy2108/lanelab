@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Zed",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane dure : poke sûr au shuriken et all-in mortel au 6. Mais tu gagnes ce matchup (55 %) : survis à la lane, prends ta stase, et joue les fights.",
+  "keys": [
+    "Sors de l'axe des sbires qu'il va finir : son Shuriken-rasoir (Q) prend le sbire et toi. Garde Shunpo (E) pour l'esquiver.",
+    "Entre seulement quand son Ombre vivante (W) vient de partir : elle met 20 secondes à revenir au rang 1.",
+    "Marque de la mort (R) sur toi : stase tout de suite, ou W sur place puis Shunpo loin de lui."
+  ],
+  "danger": "Marque de la mort (R) au niveau 6 : il arrive dans ton dos sans pouvoir être ciblé, et la marque explose après 3 secondes en répétant une part de ses dégâts.",
+  "window": "Ombre vivante (W) en cooldown, 20 s au rang 1 : il n'a plus de sortie. Après le 6, attends aussi qu'il ait utilisé son ultime. Au niveau 2 si tu esquives son Q.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "runesNote": "Plaque d'os est la rune qui compte ici : elle amortit le combo d'ombre et le début de sa Marque de la mort.",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Protège-bras du savant dès qu'il prend l'avantage, sinon juste après le Fléau de liche, puis Sablier de Zhonya en 2e. Coques en acier s'il te domine en lane."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il lance le Shuriken-rasoir (Q, 6 secondes) sur un sbire à finir pour te toucher en même temps. Décale-toi de cet axe et last-hit au Q : derrière un sbire, le shuriken fait déjà moins mal.",
+      "Niveau 2 : ton Q puis Shunpo (E) bat son niveau 2 si tu esquives le shuriken. Trade court juste après son Q sur la vague, puis recule avant le suivant.",
+      "Niveau 3 : il a son combo Ombre vivante (W), Taillade des ombres (E), double shuriken. Quand l'ombre part vers toi, décale-toi ou Shunpo sur un sbire : la taillade de l'ombre ralentit et prépare les shurikens.",
+      "Juste après ce combo, il n'a plus d'ombre pour fuir et presque plus d'énergie. C'est ton seul vrai moment pour entrer avant le niveau 6."
+    ],
+    "mid": [
+      "Niveau 6 : s'il lance la Marque de la mort (R), W sur place et Shunpo sur un sbire éloigné. Moins il te touche pendant les 3 secondes, moins la marque fait mal. Reviens sur la dague du W s'il reste là.",
+      "Ne lance pas le Lotus mortel (R) tant qu'il a son ultime : il devient impossible à cibler, puis il peut revenir sur son ombre de départ, hors de ta zone.",
+      "Avec la stase du Protège-bras du savant (une seule utilisation), active-la dès qu'il apparaît dans ton dos : son combo part dans le vide et il se retrouve sans ultime à côté de toi.",
+      "Il n'a aucun contrôle pour couper ton Lotus mortel. Pousse quand il recule et descends bot : c'est hors de la lane que tu gagnes ce matchup."
+    ],
+    "late": [
+      "En teamfight, il saute sur un carry avec la Marque de la mort. Laisse-le entrer, puis prends leur backline : rien dans son kit n'arrête ta canalisation.",
+      "Garde le Sablier de Zhonya pour sa marque, mais pas juste après avoir entamé une cible : la stase te fait perdre le reset si elle meurt trop tard.",
+      "Il part en sidelane chercher un 1v1. Ne le suis pas seul sans stase disponible : force les fights groupés pendant qu'il est loin."
+    ]
+  },
+  "trading": [
+    "Trade court quand son shuriken vient de partir sur la vague : Q sur un sbire devant lui, Shunpo sur la dague, auto, W, et tu recules avant le prochain Q.",
+    "Ne saute pas sur lui tant que l'Ombre vivante est disponible : il échange sa place avec l'ombre, elle te ralentit à la taillade et tu prends le double shuriken sans pouvoir répondre.",
+    "Sous la moitié de ta vie, ses autos font des dégâts magiques en plus avec Mépris des faibles (P). À mi-vie, ne reste plus au corps à corps : farme au Q.",
+    "Il joue à l'énergie : après un combo complet, il ne peut plus rien lancer pendant quelques secondes. Compte ses sorts avant de Shunpo."
+  ],
+  "killWindow": [
+    "Avant le 6 : Ombre vivante utilisée pour te poke et shurikens esquivés. All-in complet avec Embrasement, il n'a aucune sortie avant le retour de son W.",
+    "Après le 6 : Marque de la mort et Ombre vivante en cooldown toutes les deux. Son ultime met 120 secondes à revenir au rang 1, ton Lotus mortel 75.",
+    "Il te lance son ultime dans ta vague : W, Shunpo sur un sbire, puis retour sur la dague du W. Il est sans ultime, à ta portée, et tu as encore ton Q et ton Lotus mortel."
+  ],
+  "enemyPlan": "Zed veut te poker au shuriken à travers la vague sans s'exposer, en gardant l'Ombre vivante comme sortie. Au niveau 6, il te tue d'un combo : Marque de la mort, taillade, triple shuriken, Embrasement. S'il n'y arrive pas, il pousse, part chercher un kill sur un côté, puis joue la sidelane pour attraper un carry isolé.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son poke et sa seule sortie. Ombre partie : il ne peut plus fuir ni échanger sa place, c'est ta fenêtre de trade ou d'all-in."
+    },
+    {
+      "key": "R",
+      "why": "Tant qu'il l'a, tu gardes ton Lotus mortel et ta stase. Une fois utilisée, c'est toi qui menaces pendant près de deux minutes."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke principal. Shuriken parti dans la vague ou esquivé : tu as quelques secondes pour ton trade court."
+    }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel alors qu'il a encore son ultime ou son ombre : il sort de la zone en une touche et tu as donné ton all-in.",
+    "Garder la stase pour la fin du combo. À 20 % de vie, la marque a déjà tout enregistré : active-la dès qu'il arrive sur toi.",
+    "Utiliser Shunpo pour aller chercher un sbire au niveau 3 : il n'attend que ça pour poser l'ombre et te toucher avec les deux shurikens."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 4 : Zed pose son ombre vers toi, lance taillade et shurikens, et tu esquives. Que fais-tu ?",
+      "a": "Tu entres. Son Ombre vivante revient dans près de 20 secondes, il n'a presque plus d'énergie et aucune sortie. Q, Shunpo sur la dague, W, et tu vas au bout avec l'Embrasement s'il est déjà entamé."
+    },
+    {
+      "q": "Niveau 6, il te lance la Marque de la mort. Quels sont tes deux réflexes possibles ?",
+      "a": "Stase tout de suite si tu as le Protège-bras ou le Sablier. Sinon W sur place et Shunpo sur un sbire éloigné : la marque répète une part des dégâts subis pendant 3 secondes, donc moins il te touche, moins elle explose fort."
+    },
+    {
+      "q": "Pourquoi garder ton Lotus mortel tant que Zed a son ultime ?",
+      "a": "La Marque de la mort le rend impossible à cibler, puis il peut revenir sur son ombre, hors de ta zone : tu canalises dans le vide. Attends qu'il l'ait utilisée, elle met 120 secondes à revenir au rang 1."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "lolalytics-emerald-plus",
+    "mobatrainer-katarina",
+    "mooostache-mobafire-2019",
+    "lol-wiki-zed",
+    "turbosmurfs-zed-counters"
+  ]
+}

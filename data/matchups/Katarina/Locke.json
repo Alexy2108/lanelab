@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Locke",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Matchup favorable : il n'a que des ralentissements, rien pour couper ton Lotus mortel, et il perd l'échange long. Respecte ses clous tôt et ne reste jamais bas.",
+  "keys": [
+    "Esquive les Clous rituels (Q) par le côté : à deux marques tu es très ralenti et il te saute dessus.",
+    "All-in quand Traque cendrée (E) vient de partir : c'est son seul saut, 10 s de cooldown.",
+    "Recall plutôt que rester bas : ses autos tapent plus fort sur une cible entamée et Purgatoire (R) exécute."
+  ],
+  "danger": "Rester en lane avec peu de PV : Pieu argenté (P) grossit ses autos selon tes PV manquants et, après 6, Purgatoire (R) te marque de loin et t'exécute.",
+  "window": "Traque cendrée (E) utilisée, sur toi ou sur la vague : 10 s sans saut, et aucun de ses sorts ne coupe ton Lotus mortel. Encore mieux sans Brûlure d'âme (W).",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "dark-seal",
+    "build": "ap-burst"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il lance jusqu'à trois Clous rituels (Q) à la suite, de bien plus loin que ta Lame rebondissante (Q). Last-hit au Q et décale-toi après chaque clou : deux marques sur toi et le ralentissement devient très fort.",
+      "Avec Traque cendrée (E), souvent prise au niveau 2, son trade devient : les clous, une téléportation à côté de toi, puis une ruée qui consomme les marques. Si les clous te ratent, il n'a pas de burst et c'est toi qui trades.",
+      "Niveau 3 : Brûlure d'âme (W), 18 s au rang 1, lui donne vitesse, vitesse d'attaque et un soin d'une partie des dégâts subis pendant l'effet. N'envoie pas ton burst dedans : recule quelques secondes et reviens quand elle est finie.",
+      "C'est son moment le plus fort de la partie. Garde tes PV hauts jusqu'au niveau 3 : avec Préparation (W) et tes deux dagues, l'all-in tourne en ta faveur dès que son E est parti."
+    ],
+    "mid": [
+      "Niveau 6 : il n'a toujours aucun contrôle dur. Dès que Traque cendrée est en cooldown, all-in complet : il ne peut pas couper ton Lotus mortel (R), seulement courir hors de la zone avec la vitesse de Brûlure d'âme si elle est prête.",
+      "Purgatoire (R) : un artefact lancé au sol qui blesse, ralentit presque à l'arrêt et marque. Marqué et très bas, tu es exécuté. Shunpo (E) hors de la zone quand tu le vois arriver, et ne prolonge pas un fight à bas PV une fois marqué.",
+      "Il peut nettoyer la vague en plantant ses clous dans les sbires puis en les traversant avec Traque cendrée. S'il le fait devant toi, il vient de dépenser son seul saut : entre.",
+      "Il pousse puis roam sur les cibles basses, comme toi. Préviens ton équipe et suis-le : en escarmouche, attends sa Traque cendrée, puis saute sur lui."
+    ],
+    "late": [
+      "En teamfight, c'est un assassin à resets comme toi : Traque cendrée revient à chaque kill ou assist, et Purgatoire exécute les cibles basses. Laisse-le entrer d'abord : son E utilisé, il est fragile et fait un bon premier reset.",
+      "Purgatoire marque toute une zone : ne reste pas groupé à bas PV dans un couloir de jungle près d'un objectif. Sors de la zone au Shunpo avant que l'artefact se déclenche.",
+      "Tout contrôle allié l'arrête net. Si ton équipe en a, reste près de la cible qu'il vise et ramasse-le quand il plonge."
+    ]
+  },
+  "trading": [
+    "Trade juste après ses clous lancés sur la vague : 10 s de cooldown au rang 1 s'il les a tous lancés, moins s'il en a gardé. Sans marques sur toi, son auto ne fait pas de burst.",
+    "S'il se téléporte sur toi avec Traque cendrée, ne fuis pas en ligne droite : W sous tes pieds, ramasse la dague, Q, Shunpo sur la dague. Il est venu au corps à corps sans sortie, et l'échange qui dure est pour toi.",
+    "Brûlure d'âme active : il récupère une partie de ce que tu lui infliges. Laisse passer l'effet avant de claquer tes dagues, ou mets l'Embrasement pour réduire le soin si tu vas au bout.",
+    "Reste au-dessus de la moitié de tes PV avant de proposer un échange : plus tu es bas, plus ses autos font mal."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Traque cendrée utilisée sur la vague ou sur toi, Brûlure d'âme en cooldown. All-in sans ultime avec Embrasement : il n'a plus ni sortie ni soin.",
+    "Niveau 6 : Traque cendrée en cooldown suffit. Shunpo, auto, W, dagues, Lotus mortel : rien dans son kit n'interrompt ta canalisation.",
+    "Ne lance pas l'all-in à bas PV quand son ultime est disponible : marqué par Purgatoire en plein combo, tu meurs avant lui."
+  ],
+  "enemyPlan": "Locke veut te planter deux ou trois Clous rituels, puis se téléporter et se ruer sur toi avec Traque cendrée pour consommer les marques d'un coup, souvent avec Électrocution. Il répète ce trade court jusqu'à te mettre bas, là où Pieu argenté grossit ses autos, puis te finit avec l'exécution de Purgatoire. Il évite tout échange long contre toi.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son engage et son seul saut. Utilisée, il n'a plus de dash pour quitter ton Lotus mortel : c'est ta fenêtre de kill."
+    },
+    {
+      "key": "W",
+      "why": "Vitesse et soin d'une partie des dégâts subis. En cooldown, il est fragile. Active, attends la fin avant ton burst."
+    },
+    {
+      "key": "R",
+      "why": "Marque une zone et exécute les champions très bas. Tant qu'il l'a, ne reste ni en lane ni en fight avec peu de PV."
+    }
+  ],
+  "mistakes": [
+    "Rester en lane à bas PV pour quelques sbires : ses autos font plus mal sur toi et, après 6, Purgatoire t'exécute.",
+    "Reculer en ligne droite sous ses clous : les suivants te ralentissent fortement et il arrive avec Traque cendrée.",
+    "Garder ton Lotus mortel par peur d'un contrôle qui n'existe pas. La seule question à te poser : sa Traque cendrée est-elle partie ?"
+  ],
+  "quiz": [
+    {
+      "q": "Locke a-t-il un moyen de couper ton Lotus mortel ?",
+      "a": "Non : ses Clous rituels et Purgatoire ne font que ralentir. Il peut seulement sortir de la zone avec Traque cendrée ou la vitesse de Brûlure d'âme. Lance ton ultime quand son E est en cooldown."
+    },
+    {
+      "q": "Tu es à un tiers de tes PV au niveau 7 et sa vague arrive. Tu restes farmer ?",
+      "a": "Non, recall. Pieu argenté augmente ses dégâts selon tes PV manquants, et Purgatoire exécute les champions marqués très bas."
+    },
+    {
+      "q": "Il vient de traverser sa vague avec Traque cendrée pour la nettoyer. Que fais-tu ?",
+      "a": "Tu entres : son seul saut est en cooldown pour 10 s. Shunpo, dagues, et Lotus mortel si tu es niveau 6."
+    }
+  ],
+  "sources": [
+    "lol-wiki-locke",
+    "skill-capped-locke-26-23",
+    "sephyrixx-mobafire-locke",
+    "esportsgg-locke-kit",
+    "mobalytics-counter-locke",
+    "lolalytics-emerald-plus",
+    "lol-wiki-channel"
+  ]
+}

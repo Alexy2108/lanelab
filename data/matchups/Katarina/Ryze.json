@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Ryze",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : son immobilisation est ciblée, tu ne l'esquives pas, et il te distance à pied. Farme, et n'all-in que lorsque son W est en cooldown.",
+  "keys": [
+    "N'entre qu'après sa Prison runique (W), 11 s de cooldown au rang 1 : immobilisé, tu ne peux plus Shunpo (E).",
+    "Écarte-toi de tes sbires : Flux envoûtant (E) passe d'un sbire à toi, puis Court-circuit (Q) rebondit.",
+    "Immobilisé, tu peux encore lancer Q, W et ton ultime : garde ton Q pour ce moment au lieu de subir."
+  ],
+  "danger": "Flux envoûtant (E) puis Prison runique (W) : immobilisation ciblée, impossible à esquiver. Pas de Shunpo pendant ce temps, et Court-circuit (Q) te touche à coup sûr.",
+  "window": "Prison runique (W) en cooldown, 11 s au rang 1 : il n'a plus aucun contrôle. C'est le seul moment où ton Shunpo sur lui n'est pas puni.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sandales de Mercure tôt, et un Manteau de Négatron si son combo te fait trop mal : tous ses sorts infligent des dégâts magiques."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Court-circuit (Q) s'arrête sur le premier ennemi touché. Garde un sbire entre lui et toi et last-hit à la Lame rebondissante (Q).",
+      "Dès le niveau 2 : Flux envoûtant (E) marque sa cible et les ennemis proches, et Court-circuit rebondit sur les cibles marquées. Ne reste plus collé à tes sbires : il te touche à travers eux.",
+      "Niveau 3 : son combo complet. Flux, puis Prison runique (W) qui t'immobilise, puis le Q. Tu ne trades plus que si la Prison runique vient de partir.",
+      "Ne prends pas de retard d'expérience : lâche des sbires s'il le faut, mais reste à portée de la vague. Recall sur une vague poussée pour le Sceau noir."
+    ],
+    "mid": [
+      "Niveau 6 : son ultime est un portail de déplacement, pas un sort de combat. Ton niveau 6 pèse plus que le sien : all-in complet dès que sa Prison runique est en cooldown.",
+      "Une immobilisation ne coupe pas le Lotus mortel (R). S'il t'immobilise à portée, lance Q, Préparation (W) et l'ultime sur place au lieu d'attendre.",
+      "Il gagne de la vitesse quand il lance Court-circuit avec deux runes chargées : il peut sortir de ton ultime en marchant. Coupe la canalisation et suis-le au Shunpo sur la dague du Q.",
+      "Il pousse vite grâce au Flux qui se propage, puis roam ou plonge avec son jungler par le Portail transdimensionnel (R). Préviens quand il quitte la lane avec son ultime disponible."
+    ],
+    "late": [
+      "En teamfight, il garde la Prison runique pour le premier qui plonge. Entre quand il vient de l'utiliser sur un allié : immobilisé au milieu d'eux, tu ne ressors pas.",
+      "En sidelane, ne le chasse pas : il recule en lançant ses sorts et sa vitesse te distance. Prends la vague et rejoins ton équipe pour l'objectif.",
+      "Il devient plus solide avec ses objets. Prends ton premier reset sur un carry fragile, et reviens sur lui avec tes sorts rendus."
+    ]
+  },
+  "trading": [
+    "Pas de trade court gratuit : dès que tu arrives à portée, il répond Flux, Prison runique, Court-circuit. Poke au Q sur un sbire proche de lui et laisse la dague tant que son W est disponible.",
+    "Après une Prison runique, tu as environ 11 s au rang 1 : Q, Shunpo sur la dague, auto, W. Sans elle, il ne peut pas te retenir et tu ressors avec la vitesse du W.",
+    "Immobilisé à côté de lui, ne subis pas : Q sur lui, W sur place. Tu ramasses les dagues dès que tu peux bouger, puis tu choisis de finir ou de sortir.",
+    "Ne le poursuis pas après ton combo : il recule plus vite que toi et se retourne dès que ses sorts reviennent, toutes les quelques secondes."
+  ],
+  "killWindow": [
+    "Prison runique en cooldown et lui déjà entamé : all-in avec Embrasement. Avant 6, il faut qu'il soit sous la moitié de ses PV.",
+    "Après 6 : ramasse tes deux dagues, puis Lotus mortel. S'il sort de la zone grâce à sa vitesse, coupe l'ultime et Shunpo sur la dague du Q pour rester sur lui.",
+    "Avec la Prison runique disponible, il doit être assez bas pour mourir pendant que tu es immobilisé : rare sans une vraie avance."
+  ],
+  "enemyPlan": "Ryze veut te garder à portée de ses sorts ciblés, te marquer avec Flux envoûtant à travers tes sbires et placer Flux, Prison runique, Court-circuit dès que tu approches. Il pousse vite, prend la priorité, puis utilise son portail pour roam ou plonger avec son jungler. Il ne prend aucun risque en lane : chaque objet le rend plus fort.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Immobilisation ciblée si tu es marqué par Flux. En cooldown, ton Shunpo sur lui n'est plus puni : c'est ta fenêtre."
+    },
+    {
+      "key": "R",
+      "why": "Son portail pour roam ou plonger avec son jungler. Disponible, préviens ton équipe dès qu'il disparaît."
+    }
+  ],
+  "mistakes": [
+    "Shunpo sur lui alors que la Prison runique est disponible : immobilisé au contact, tu prends le combo entier sans pouvoir ressortir.",
+    "Rester collé à tes sbires : Flux envoûtant te marque à travers eux et Court-circuit rebondit sur toi.",
+    "Le poursuivre après ton combo : sa vitesse te distance et il se retourne dès que ses sorts reviennent."
+  ],
+  "quiz": [
+    {
+      "q": "Ryze vient de t'immobiliser à côté de lui. Que peux-tu encore faire ?",
+      "a": "Tout sauf bouger et Shunpo : Lame rebondissante sur lui, Préparation sur place, et même le Lotus mortel, qu'une immobilisation ne coupe pas. Tu ramasses tes dagues dès que tu es libre."
+    },
+    {
+      "q": "Quel sort de Ryze décide de ton all-in ?",
+      "a": "La Prison runique : 11 s de cooldown au rang 1. Tant qu'elle est disponible, ton Shunpo sur lui finit immobilisé. Juste après, tu peux entrer."
+    },
+    {
+      "q": "Pourquoi t'écarter de tes sbires contre lui ?",
+      "a": "Flux envoûtant marque sa cible et les ennemis proches, et Court-circuit rebondit sur les cibles marquées : il te poke à travers ta propre vague."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "ronges1-katarina-sheet-s12",
+    "mooostache-mobafire-2019",
+    "lolalytics-emerald-plus",
+    "lol-wiki-ryze",
+    "lol-wiki-channel"
+  ]
+}

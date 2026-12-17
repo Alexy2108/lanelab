@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Riven",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : elle te bat en échange direct avec ses dashs, son bouclier et son étourdissement. Mais elle n'a rien à distance : joue sur ses cooldowns.",
+  "keys": [
+    "Farme et poke à la Lame rebondissante (Q) : elle n'a aucun sort à distance, elle doit dasher sur toi pour te toucher.",
+    "N'échange au contact que lorsque ses trois Ailes brisées (Q) et Bravoure (E) viennent de partir.",
+    "Pas de Lotus mortel (R) tant que Décharge de ki (W) est disponible : son étourdissement coupe ta canalisation."
+  ],
+  "danger": "Son all-in : Bravoure (E) pour arriver, Décharge de ki (W) qui t'étourdit, trois Ailes brisées (Q) et une auto renforcée après chaque sort. Souvent dès le niveau 2.",
+  "window": "Ses trois Ailes brisées et Bravoure dépensées sur la vague ou dans le vide : elle ne peut plus te rattraper. Si Décharge de ki est aussi partie, 11 s au rang 1, entre.",
+  "setup": {
+    "runes": "conqueror",
+    "runesNote": "Si son niveau 2 te fait peur, prends plutôt la page Conquérant défensif : Plaque d'os absorbe une partie de son combo.",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Coques en acier en premières bottes. Protège-bras du savant tôt si elle te tue en lane : il devient ensuite ton Sablier de Zhonya."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : last-hit à la Lame rebondissante (Q) depuis l'arrière. Elle n'a aucun sort à distance : quand elle vient prendre un sbire, un Q sur elle est gratuit tant que tu restes hors de portée de ses dashs.",
+      "Niveau 2 : elle cherche à l'atteindre avant toi pour te sauter dessus aussitôt. Recule derrière tes sbires quand sa deuxième vague arrive, et garde Shunpo (E) pour sortir.",
+      "Son combo : Bravoure (E) pour arriver avec un bouclier, Décharge de ki (W) pour t'étourdir, puis Ailes brisées (Q) trois fois, une auto renforcée après chaque sort. Le troisième Q te repousse. N'échange pas quand tout est disponible.",
+      "Si elle dépense ses trois Q pour avancer ou farmer, c'est ton tour : Q sur un sbire, Shunpo sur la dague, auto, Préparation (W), et tu ressors avant le retour de ses dashs."
+    ],
+    "mid": [
+      "Niveau 6 : Lame de l'exilée (R) lui donne de l'attaque et de la portée pendant une quinzaine de secondes, puis Taillade du vent, un tir à distance qui fait plus mal sur une cible basse. Ne reste pas en lane entamé.",
+      "Quand elle active son ultime, refuse le combat et recule. Il a 120 s de cooldown au rang 1 : une fois l'effet terminé, tu as plus d'une minute pour la jouer sans lui.",
+      "Ton Lotus mortel (R) : seulement après Décharge de ki et son troisième Q. L'étourdissement comme la projection coupent ta canalisation.",
+      "Elle veut le 1v1, toi les escarmouches. Prends ta vague quand elle est à la base ou qu'elle vient de dépenser ses dashs, puis roam bot avec ton ultime."
+    ],
+    "late": [
+      "En teamfight, elle plonge sur ta backline avec ses dashs et garde Décharge de ki pour interrompre. Entre après son étourdissement, sur leurs carries, pas sur elle.",
+      "En sidelane, ne la duel pas tant que ses sorts sont disponibles : prends la vague de loin au Q et rejoins ton équipe.",
+      "Une Riven qui a tout dépensé pour plonger n'a plus de dash pour ressortir : si elle est basse au milieu de ton équipe, c'est un reset facile."
+    ]
+  },
+  "trading": [
+    "Poke au Q quand elle vient last-hit, puis recule : ton Q porte loin, elle doit dépenser un dash pour répondre.",
+    "Ne ramasse une dague près d'elle que si Décharge de ki est en cooldown, 11 s au rang 1. Sinon tu es étourdi au contact et elle déroule ses Q.",
+    "Le bouclier de Bravoure ne dure qu'un instant : n'envoie pas tes dégâts dedans, attends qu'il disparaisse, puis frappe.",
+    "Si elle saute sur toi, Shunpo sur un sbire ou une dague côté tour dès son premier Q. Ne reste pas pour l'échange d'autos : chaque sort lui charge une auto renforcée."
+  ],
+  "killWindow": [
+    "Avant 6 : pas seul. Avec ton jungler, quand ses trois Q et Bravoure viennent de partir : elle n'a plus aucun moyen de fuir.",
+    "Après 6 : son ultime en cooldown, Décharge de ki et troisième Q partis, elle déjà entamée. All-in complet avec Embrasement.",
+    "Si elle te plonge sous ta tour avec tout son kit et que tu survis à l'étourdissement, retourne-toi : elle n'a plus rien pendant plusieurs secondes."
+  ],
+  "enemyPlan": "Riven veut le niveau 2 avant toi pour te sauter dessus, puis répéter des échanges courts : Bravoure pour encaisser ta riposte, Décharge de ki pour t'étourdir, ses Q et ses autos renforcées. Elle cherche à te sortir de la lane, ou à te tuer au niveau 6 avec son ultime et Taillade du vent. Elle garde son étourdissement pour couper ton Lotus mortel.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Étourdissement autour d'elle : il ouvre son combo et coupe ton Lotus mortel. En cooldown, tu peux ramasser une dague près d'elle."
+    },
+    {
+      "key": "Q",
+      "why": "Trois dashs, le troisième repousse. Une fois les trois partis, elle ne peut plus te rattraper ni fuir."
+    },
+    {
+      "key": "R",
+      "why": "Plus de dégâts, plus de portée et un tir qui finit les cibles basses. Actif, tu recules. En cooldown, elle perd son kill."
+    }
+  ],
+  "mistakes": [
+    "Te battre aux niveaux 2 et 3 comme contre un mage : elle gagne l'échange direct.",
+    "Lancer le Lotus mortel à côté d'elle alors que Décharge de ki est disponible.",
+    "Rester en lane à bas PV après le niveau 6 : Taillade du vent te finit à distance."
+  ],
+  "quiz": [
+    {
+      "q": "Riven vient de dépenser ses trois Ailes brisées et Bravoure sur la vague. Que fais-tu ?",
+      "a": "Tu trades : elle n'a plus de dash pour te suivre ni de bouclier. Q, Shunpo sur la dague, auto, W. Si Décharge de ki est disponible, ressors vite : elle peut encore t'étourdir au contact."
+    },
+    {
+      "q": "Quels sorts de Riven coupent ton Lotus mortel ?",
+      "a": "Décharge de ki, son étourdissement de zone, et le troisième coup d'Ailes brisées, qui te repousse. Il faut les deux partis avant de canaliser."
+    },
+    {
+      "q": "Niveau 6, elle active son ultime et avance sur toi. Tu fais quoi ?",
+      "a": "Tu recules et tu refuses le combat : l'effet dure une quinzaine de secondes, pour 120 s de cooldown au rang 1. C'est une fois l'effet terminé que tu peux la jouer."
+    }
+  ],
+  "sources": [
+    "lol-wiki-riven",
+    "mobalytics-katarina-vs-riven",
+    "lolalytics-emerald-plus",
+    "lol-wiki-channel"
+  ]
+}

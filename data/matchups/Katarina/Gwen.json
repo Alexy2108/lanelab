@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Gwen",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Un de tes pires winrates (42 %, sur peu de parties). Tu gagnes les trades courts en début de lane, mais sa brume annule ton burst et elle te bat sur la durée.",
+  "keys": [
+    "Trades courts uniquement : Q, Shunpo sur la dague, auto, W, et tu ressors. Tout combat qui dure est pour elle.",
+    "Brume sacrée (W) posée : sors et attends dehors. Reviens quand elle a disparu, 22 secondes de cooldown au rang 1.",
+    "Prends ton avance avant son niveau 6 et son premier objet, puis joue la carte : elle te dépasse ensuite."
+  ],
+  "danger": "Rester au corps à corps : chaque auto te retire une part de tes PV max et la soigne, et ses autos chargent Tchac, tchac ! (Q), dégâts bruts au centre du cône.",
+  "window": "Brume sacrée (W) en cooldown, 22 s au rang 1, avant son premier objet. Poke au Q dès qu'elle vient last-hit : elle n'a aucun sort à distance.",
+  "setup": {
+    "runes": "electrocute",
+    "runesNote": "Électrocution, pas Conquérant malgré son profil de bruiser : les combats longs sont pour elle, tu ne gagnes que les échanges en rafale.",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Sandales de Mercure si elle prend l'avantage : l'essentiel de ses dégâts est magique. Plus tard, Bâton du vide contre les résistances que lui donne sa brume."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle est en mêlée et n'a aucun sort à distance. Chaque fois qu'elle vient finir un sbire, Q sur ce sbire : le rebond la touche. Ne reste pas à portée de ses autos.",
+      "Niveau 2 : trade court. Q devant elle, Shunpo (E) sur la dague, auto, puis tu ressors. Avant le niveau 6, elle perd les échanges en rafale et gagne tous ceux qui durent.",
+      "Niveau 3 : elle a Brume sacrée (W). De l'extérieur, tu ne peux plus la cibler. À l'intérieur, elle gagne armure et résistance magique. Quand la brume apparaît, recule et laisse-la finir.",
+      "Élan incisif (E) est une ruée courte qui lui donne vitesse d'attaque et portée : elle s'en sert pour te recoller après ton Shunpo. Si elle rue sur toi, pars au W au lieu de répondre à l'auto."
+    ],
+    "mid": [
+      "Tant qu'elle n'a pas son premier objet, c'est toi qui menaces. All-in quand la brume est en cooldown, Embrasement dès le début pour réduire les soins de Mille coupures (P).",
+      "Niveau 6 : Piqûre (R) lance des aiguilles en ligne qui ralentissent, jusqu'à trois fois. Ralenti, tu ne t'enfuis plus à pied : garde Shunpo ou une dague derrière toi pour sortir.",
+      "Elle n'a aucun contrôle pour couper ton Lotus mortel (R). Mais lance-le brume en cooldown : sinon elle l'active, s'éloigne avec, et plus aucun couteau ne la touche dès que tu es dehors.",
+      "Elle ne peut pas arrêter tes roams. Pousse au Q et aux dagues, descends bot avec ton ultime, et creuse l'écart sur la carte plutôt que sur elle."
+    ],
+    "late": [
+      "Avec deux objets, ne la prends plus en duel et ne la suis pas en sidelane : elle encaisse ton combo dans sa brume, puis te découpe.",
+      "En teamfight, traite la brume comme un contrôle à attendre. Elle plonge ta backline avec : saute sur ses carries pendant ce temps, ou sur elle quand la brume est finie.",
+      "Si tu dois la frapper dans la brume, entre dedans au Shunpo sur une dague ou un allié : de l'extérieur, ton ultime ne la touche pas."
+    ]
+  },
+  "trading": [
+    "Poke gratuit : Q sur le sbire qu'elle vient finir. Elle doit s'approcher pour chaque last-hit, pas toi.",
+    "Compte ses autos sur toi. Chacune ajoute un coup de ciseaux à son prochain Q, jusqu'à six coups. Ne lui en donne pas quatre d'affilée.",
+    "Sors de l'axe central de son cône quand elle lance Tchac, tchac ! : c'est le centre qui inflige les dégâts bruts. Son Q a 6,5 secondes de cooldown au rang 1, trade juste après.",
+    "N'entre jamais dans la brume pour finir un trade : tu es à sa portée, elle a ses résistances, et ton Shunpo est souvent déjà parti."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : brume en cooldown ou pas encore apprise, elle sous les deux tiers de sa vie. All-in sans ultime avec Embrasement, puis sors si elle ne meurt pas.",
+    "Niveau 6, avant son premier objet : brume partie. Deux dagues puis Lotus mortel, elle n'a rien pour l'interrompre.",
+    "Elle gaspille la brume sur ton poke ou pour farmer sous pression : tu as une vingtaine de secondes où tout ton combo passe."
+  ],
+  "enemyPlan": "Gwen veut survivre aux premiers niveaux, puis t'imposer des combats longs : ruée avec Élan incisif, autos qui chargent ses ciseaux, puis Tchac, tchac ! centré sur toi, en se soignant à chaque coup. Elle active Brume sacrée dès que ton burst ou ton ultime part. Avec deux objets, elle te bat en duel et plonge ta backline à l'abri dans sa brume.",
+  "track": [
+    { "key": "W", "why": "Dans la brume, tu ne la cibles plus de l'extérieur et elle encaisse mieux. En cooldown : ton combo et ton ultime passent en entier." },
+    { "key": "Q", "why": "Ses dégâts bruts. Juste après, elle n'a plus que ses autos pendant quelques secondes : c'est le moment du trade court." },
+    { "key": "E", "why": "Sa ruée pour te recoller. Utilisée : tu ressors librement après ton trade, elle ne peut plus te suivre." }
+  ],
+  "mistakes": [
+    "Rester sur elle après ton combo pour la finir aux autos : c'est exactement le combat long qu'elle cherche.",
+    "Lancer le Lotus mortel alors que sa brume est disponible : elle l'active, s'écarte, et tu canalises sans la toucher.",
+    "Jouer la lane lentement en attendant le niveau 6. Ton avantage est tôt : passé son premier objet, la lane est à elle."
+  ],
+  "quiz": [
+    {
+      "q": "Gwen active Brume sacrée au milieu de ton all-in. Que fais-tu ?",
+      "a": "Tu sors et tu attends hors de sa portée. De l'extérieur tu ne peux plus la cibler, et dedans elle gagne des résistances. La brume dure quelques secondes : reviens ensuite, elle met 22 secondes à revenir au rang 1."
+    },
+    {
+      "q": "Pourquoi tes trades doivent-ils rester courts contre elle ?",
+      "a": "Chaque auto de Gwen retire une part de tes PV max et la soigne, et ses autos chargent son Q jusqu'à six coups de ciseaux, avec des dégâts bruts au centre. En rafale tu gagnes, sur la durée elle gagne."
+    },
+    {
+      "q": "Gwen peut-elle interrompre ton Lotus mortel ?",
+      "a": "Non, elle n'a aucun contrôle dur, seulement le ralentissement de Piqûre. Mais sa brume la rend impossible à cibler si tu es dehors : lance ton ultime quand la brume est en cooldown."
+    }
+  ],
+  "sources": ["lolalytics-emerald-plus", "lol-wiki-gwen", "licetepepe-mobafire-gwen-mid", "counterstats-katarina-vs-gwen"]
+}

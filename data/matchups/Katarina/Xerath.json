@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Xerath",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Lane facile : il est immobile et n'a qu'un seul contrôle dur. Tu subis son poke au début, puis chaque Orbe ratée est un kill. Prends ton avance tôt (53,4 %).",
+  "keys": [
+    "Ne farme jamais dans l'axe du sbire qu'il vise : Rayon arcanique (Q) traverse toute la vague.",
+    "Garde un sbire entre vous deux : Orbe d'électrocution (E) s'arrête sur le premier ennemi touché.",
+    "Orbe ratée ou utilisée : all-in immédiat. Une fois sur lui, reste collé, il n'a aucun dash."
+  ],
+  "danger": "Orbe d'électrocution (E), 13 s au rang 1 : son seul contrôle dur. Plus elle vient de loin, plus elle étourdit longtemps, et elle coupe ton Lotus mortel.",
+  "window": "Orbe partie : 13 s au rang 1 sans contrôle dur, c'est ton all-in. Rayon arcanique tiré (9 s au rang 1) : fenêtre pour un trade court derrière un sbire.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sceau noir dès le premier retour : c'est une lane à kills, les charges montent vite. Pas de Sandales de Mercure pour lui seul."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il te poke au Rayon arcanique à travers la vague. Place-toi sur le côté des sbires, jamais derrière celui qu'il est en train de finir. Last-hit au Q, le Bouclier de Doran encaisse le reste.",
+      "Niveau 2 : quand il charge son Q, il est ralenti. Décale-toi d'un pas, puis Q sur un sbire devant lui, Shunpo sur la dague, auto. Son rayon ne revient que dans 9 s au rang 1.",
+      "Niveau 3 : il a l'Orbe. Poke-le au Q deux ou trois fois avant de sauter. Dès qu'il la lance et la rate, all-in complet avec Embrasement : il ne peut ni fuir ni t'arrêter.",
+      "Il pousse fort avec Q et Œil de la destruction (W). Prends la vague sous ta tour sans paniquer : un Xerath avancé jusqu'à ta tour est à portée de Shunpo et loin de la sienne."
+    ],
+    "mid": [
+      "Niveau 6 : Orbe en cooldown, tu le tues avec le Lotus mortel. Orbe disponible, tu le forces d'abord : approche derrière un sbire, laisse-le la lancer, puis seulement Shunpo.",
+      "Rite arcanique (R) : il s'immobilise pour tirer de très loin. S'il le lance à portée de Shunpo, saute-lui dessus. S'il vise un allié, tu as plusieurs secondes pour pousser ou le rejoindre.",
+      "Quand tu roam, il ne te suit pas à pied : il tire son ultime depuis le mid. Préviens ta botlane, et reviens le punir s'il s'est avancé pour canaliser.",
+      "Après deux kills, il joue collé à sa tour. Ne plonge pas sans Sablier de Zhonya : pousse et va chercher tes resets sur les côtés."
+    ],
+    "late": [
+      "En teamfight, il est loin derrière son équipe et poke. Entre par un flanc : dans le brouillard, il ne peut pas viser l'Orbe sur toi.",
+      "Pendant qu'il canalise Rite arcanique, il regarde ailleurs et ne bouge pas. C'est le meilleur moment pour Shunpo sur lui et prendre ton premier reset.",
+      "Compte l'Orbe avant le Lotus mortel : si elle n'est pas sortie, tue-le au combo et garde l'ultime pour les suivants."
+    ]
+  },
+  "trading": [
+    "Signal du trade : il charge Rayon arcanique. Esquive sur le côté, à pied ou au Shunpo sur une dague, puis Q, Shunpo, auto, Préparation (W). Son Q est en cooldown, il n'a plus de poke.",
+    "Approche toujours avec un sbire entre lui et toi. Sans sbire, l'Orbe te prend en chemin et il enchaîne W et Q sur une cible étourdie.",
+    "Tu peux aussi Shunpo sur lui au moment où il lance l'Orbe : elle part vers ton ancienne position et tu es déjà sur lui.",
+    "Une fois au corps à corps, tu gagnes. Son W ralentit plus fort au centre de la zone : sors du centre et reste sur lui au lieu de reculer."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Orbe ratée ou utilisée sur la vague, lui déjà entamé par tes Q. E, auto, W, dague du W, Q, Shunpo sur la dague, Embrasement.",
+    "Niveau 6 : même condition, et tu ajoutes le Lotus mortel après tes deux dagues. Sans Orbe, rien dans son kit n'arrête la canalisation.",
+    "Il canalise son ultime à portée de Shunpo : il est immobile. Saute, il doit choisir entre annuler son ultime et mourir."
+  ],
+  "enemyPlan": "Xerath veut te tenir à distance. Il tire Rayon arcanique à travers la vague chaque fois que tu viens last-hit, te ralentit avec Œil de la destruction, et garde l'Orbe pour le moment où tu sautes : étourdi, tu prends tout. Il pousse sous ta tour pour te faire rater des sbires, puis finit les cibles basses de très loin avec Rite arcanique.",
+  "track": [
+    { "key": "E", "why": "Son seul contrôle dur. Disponible, tu approches derrière un sbire et tu gardes le Lotus mortel. Utilisé, il est sans défense : all-in." },
+    { "key": "Q", "why": "Son poke principal. Pendant qu'il le charge il est ralenti, et une fois tiré tu as plusieurs secondes pour trade sans rien prendre." },
+    { "key": "R", "why": "Il s'immobilise pour tirer. En lane, c'est une occasion de lui sauter dessus. En roam, il peut finir ta cible ou toi de très loin." }
+  ],
+  "mistakes": [
+    "Farmer derrière le sbire qu'il last-hit : tu prends chaque Rayon arcanique et tu arrives au niveau 3 trop bas pour all-in.",
+    "Lancer le Lotus mortel alors que l'Orbe est disponible : même à bout portant, elle coupe la canalisation.",
+    "Rester à mi-distance après un trade : c'est sa portée idéale. Tu es sur lui, ou hors de portée derrière tes sbires."
+  ],
+  "quiz": [
+    {
+      "q": "Qu'est-ce qui arrête l'Orbe d'électrocution, et qu'est-ce qui n'arrête pas Rayon arcanique ?",
+      "a": "L'Orbe s'arrête sur le premier ennemi touché : garde un sbire entre vous. Le rayon traverse toute la vague : ne te place jamais derrière le sbire qu'il vise."
+    },
+    {
+      "q": "Niveau 4 : Xerath rate son Orbe, il lui reste environ les deux tiers de ses PV. Que fais-tu ?",
+      "a": "All-in tout de suite. L'Orbe a 13 s de cooldown au rang 1, c'était son seul contrôle dur et il n'a aucun dash. Combo complet et Embrasement."
+    },
+    {
+      "q": "Il lance Rite arcanique depuis sa lane, à portée de ton Shunpo. Que fais-tu ?",
+      "a": "Tu lui sautes dessus. Il est immobile pendant la canalisation : soit il annule son ultime, soit il encaisse ton combo sans bouger. Vérifie juste que l'Orbe est déjà partie avant de lancer le Lotus mortel."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "lolalytics-emerald-plus",
+    "ronges1-katarina-sheet-s12",
+    "lol-wiki-xerath"
+  ]
+}

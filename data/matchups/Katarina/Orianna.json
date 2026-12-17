@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Orianna",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (57,1 %). Elle te poke fort, mais elle est immobile et n'a qu'un ralentissement avant le niveau 6 : tout se joue sur la position de sa sphère.",
+  "keys": [
+    "Regarde la sphère, pas Orianna : tous ses sorts partent d'elle. Bats-toi toujours loin de la sphère.",
+    "All-in quand son Q (Ordre : Attaque) vient de partir sur la vague : 7 s de cooldown au rang 1, et la sphère est loin d'elle.",
+    "À partir du 6, garde ton Lotus mortel tant qu'elle a son ultime (Ordre : Onde de choc)."
+  ],
+  "danger": "Son ultime (Ordre : Onde de choc) t'attire vers la sphère et t'étourdit : ton Lotus mortel s'arrête et tu prends tout son combo. Pas de Lotus près de la sphère.",
+  "window": "Sphère lancée sur la vague, loin d'elle : son Q est en cooldown (7 s au rang 1, 3 s au rang 5). Après le 6, il faut en plus que son ultime soit parti.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Bottes dès le premier retour : la vitesse t'aide à esquiver la sphère. Le reste du build ne change pas."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle t'attaque à 525 de portée, et ses autos font plus mal quand elle frappe la même cible plusieurs fois de suite. Last-hit au Q, ne prends jamais deux autos d'affilée.",
+      "Niveau 2 : dès que sa sphère part sur tes sbires, Q sur un sbire devant elle, Shunpo sur la dague, auto, recule du côté opposé à la sphère. Son Q ne revient que dans 7 s au rang 1.",
+      "Niveau 3 : all-in complet si son Q et son W (Ordre : Dissonance) viennent de sortir (7 s chacun au rang 1). Il ne lui reste qu'un bouclier, et rien pour t'arrêter avant le niveau 6.",
+      "Elle monte son Q en premier : 7 s au rang 1, 3 s au rang 5. Tes fenêtres sont larges aux niveaux 2 à 5 et se referment ensuite. Prends ton avance maintenant."
+    ],
+    "mid": [
+      "Niveau 6 : Onde de choc coupe ton Lotus mortel. Tant qu'elle l'a, tu trades court sans ultime. Elle a 110 s de cooldown au rang 1, toi 75 s : chaque Onde de choc utilisée t'ouvre un all-in complet.",
+      "L'Onde de choc part après une courte incantation, autour de la sphère. Si la sphère arrive sur toi, Shunpo tout de suite sur une dague ou un sbire hors de la zone.",
+      "Elle pousse vite avec Q et W, mais elle n'a aucun dash. Prends la vague sous ta tour, pousse à ton tour, puis roam : elle arrive toujours après toi."
+    ],
+    "late": [
+      "En teamfight, la sphère est souvent sur son engageur, avec le bouclier de son E (Ordre : Protection). L'Onde de choc partira de lui : n'entre pas près du porteur de la sphère tant qu'elle n'est pas sortie.",
+      "Onde de choc partie : Orianna devient ta meilleure cible. Immobile, fragile, il ne lui reste qu'un bouclier et un ralentissement pour te répondre.",
+      "Avant de canaliser le Lotus mortel, vérifie où est la sphère. Sur toi ou à côté de toi, tu ne canalises pas."
+    ]
+  },
+  "trading": [
+    "Trade court : son Q part sur la vague, tu Q un sbire devant elle, Shunpo sur la dague, auto, Préparation (W), et tu ressors du côté opposé à la sphère.",
+    "Une dague tombée à côté de la sphère ne se ramasse pas : elle n'a qu'à appuyer sur W pour te blesser et te ralentir dessus.",
+    "Elle ramène la sphère sur elle avec Ordre : Protection : la sphère blesse ce qu'elle traverse et lui donne un bouclier. Ne reste pas sur la ligne entre la sphère et elle.",
+    "Sphère posée sur elle : ton Shunpo arrive dans sa Dissonance. Attends qu'elle la lance ailleurs, ou trade seulement si son W vient de sortir."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : sphère loin d'elle, Q en cooldown, elle déjà entamée par tes Q. E, auto, W, dague du W, Q, Shunpo sur la dague, Embrasement.",
+    "Niveau 6 et après : même situation, et son Onde de choc en cooldown. Ramasse tes dagues, puis Lotus mortel : elle n'a plus rien pour couper la canalisation.",
+    "Elle vient d'utiliser Onde de choc sur un gank ou une escarmouche : tu as plus d'une minute et demie au rang 1 pour la tuer avec ton ultime."
+  ],
+  "enemyPlan": "Orianna te frappe à l'auto et à la sphère chaque fois que tu approches d'un sbire, pousse la vague sous ta tour et te garde bas en PV. Elle laisse la sphère sur elle ou entre vous deux pour punir ton Shunpo : Dissonance pour te ralentir, puis, à partir du niveau 6, Onde de choc dès que tu arrives sur elle ou que tu canalises.",
+  "track": [
+    { "key": "Q", "why": "Sphère lancée : quelques secondes sans poke et une sphère loin d'elle. C'est ta fenêtre pour Shunpo, à condition d'arriver loin de la sphère." },
+    { "key": "R", "why": "Prête, elle coupe ton Lotus mortel et te tue derrière. Utilisée, elle n'a plus rien pour couper ta canalisation : all-in avec l'ultime." },
+    { "key": "E", "why": "Son bouclier, et le moyen de ramener la sphère sur elle. Utilisé, la sphère reste où elle est pendant ton trade." }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel alors qu'elle a Onde de choc : tu es attiré, étourdi, et l'ultime est perdu.",
+    "Aller ramasser une dague posée près de la sphère, ou Shunpo sur Orianna quand la sphère est sur elle.",
+    "Last-hit au corps à corps aux niveaux 1 et 2 et encaisser ses autos : tu arrives trop bas pour jouer tes fenêtres des niveaux 3 à 5."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 3 : Orianna vient de lancer sa sphère sur ta vague, loin d'elle. Que fais-tu ?",
+      "a": "Tu vas sur elle, loin de la sphère : son Q est en cooldown 7 s au rang 1 et elle n'a qu'un ralentissement avant le 6. Q, Shunpo sur la dague, auto, W. Si elle est entamée, all-in."
+    },
+    {
+      "q": "Niveau 6, elle est à mi-vie et n'a pas encore utilisé son ultime. Tu lances le Lotus mortel ?",
+      "a": "Non. Onde de choc t'attire vers la sphère et t'étourdit : la canalisation s'arrête. Trade court sans ultime, et garde le Lotus mortel pour le moment où son ultime est en cooldown."
+    },
+    {
+      "q": "Pourquoi tes meilleures fenêtres sont-elles entre les niveaux 2 et 5 ?",
+      "a": "Son Q a 7 s de cooldown au rang 1 et seulement 3 s au rang 5, et elle n'a pas encore Onde de choc. Plus la partie avance, moins tu as de temps entre deux sphères."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "lolalytics-emerald-plus",
+    "lol-wiki-orianna"
+  ]
+}

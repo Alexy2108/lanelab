@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Galio",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Ton pire matchup (47,5 %) : bouclier anti-magie, provocation et projection coupent ton jeu. Tu ne gagnes pas la lane : survis en AD et joue la carte.",
+  "keys": [
+    "Préparation au niveau 2, farm au Q de loin. Aucun Shunpo sur lui si Bouclier de Durand (W) ou Horion de la justice (E) est prêt.",
+    "Joue AD à l'impact avec Conquérant : son bouclier passif n'absorbe que la magie, tes autos passent à travers.",
+    "Roam quand Entrée héroïque (R) est en cooldown. Sinon il atterrit sur ta cible et coupe ton Lotus mortel."
+  ],
+  "danger": "Bouclier de Durand (W) : sa provocation en zone coupe ton Lotus mortel et te tient jusqu'à 1,5 s. Horion de la justice (E) te projette. Jamais d'ultime à sa portée.",
+  "window": "Horion (11 s au rang 1) et Bouclier de Durand (18 s au rang 1) tous les deux partis : quelques secondes pour un trade court aux autos. Sinon, tu ne trades pas.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "ad-onhit",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes : résistance magique, et la ténacité raccourcit sa provocation (pas ses projections en l'air)."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : last-hit au Q. Vents de guerre (Q) porte plus loin que ta Lame : sors de la tornade, elle tape en pourcentage de tes PV max. Écarte-toi du sbire qu'il frappe, l'auto de son passif fait des dégâts de zone.",
+      "Niveau 2 : prends Préparation (W), pas Shunpo. La vitesse te sort de la tornade et de l'axe de son Horion, la dague te donne des sbires. Un Shunpo sur lui à ce niveau est un trade perdu d'avance.",
+      "Niveau 3 et après : quand il fait un pas en arrière, l'Horion part en ligne droite. Écarte-toi sur le côté, hors de sa trajectoire, avec la vitesse de Préparation si tu l'as.",
+      "Ne poke pas : tes Q partent dans son bouclier anti-magie, qui revient tout seul après quelques secondes sans dégâts. Garde le Q pour les sbires."
+    ],
+    "mid": [
+      "Niveau 6 : Entrée héroïque a 180 s de cooldown au rang 1, ton Lotus mortel 75 s. Note l'heure quand il l'utilise : pendant ces trois minutes, il ne peut suivre ton roam qu'à pied.",
+      "S'il a son ultime, ton roam doit tuer vite : il canalise 2,75 s, puis s'envole et s'abat. Kill pas fait avant son arrivée ? Coupe le Lotus mortel et sors au Shunpo, il projette tout ce qui est dans la zone.",
+      "Quand il s'envole vers une autre lane, tu ne peux pas le suivre à temps. Ping, pousse ta vague sous sa tour et prends ses plaques.",
+      "Shunpo utilisé près de lui, tu es mort au premier gank : projection, puis provocation, et son jungler n'a plus qu'à taper. Garde toujours une dague ou ton W pour ressortir."
+    ],
+    "late": [
+      "En teamfight, il garde provocation et Horion pour protéger ses carries, ou il tombe du ciel avec son ultime. Attends de voir ces contrôles partir avant d'entrer.",
+      "Après Entrée héroïque, ses alliés dans la zone ont son bouclier anti-magie pendant 5 s. En AD, tes autos passent. Sinon attends qu'il disparaisse avant de lancer ton burst.",
+      "Il n'est jamais ta cible. Entre par le côté opposé à lui : sa provocation est une zone courte autour de lui, pas un sort à distance."
+    ]
+  },
+  "trading": [
+    "Seule fenêtre : il vient d'utiliser Horion ET Bouclier de Durand. Shunpo sur une dague près de lui, deux ou trois autos pour monter Conquérant, puis tu ressors avant le retour de l'Horion.",
+    "Pendant qu'il charge Bouclier de Durand (jusqu'à 2 s), il encaisse moins et sa provocation grandit. Sors de la zone au lieu de taper dedans.",
+    "Horion raté : il n'a plus de dash pour te rattraper pendant 11 s au rang 1. Avance, pose ton Q sur la vague et prends les sbires qu'il te refusait.",
+    "Tes autos font des dégâts physiques : elles ignorent son bouclier anti-magie. C'est la raison de la Lame de Doran et de Conquérant dans cette lane."
+  ],
+  "killWindow": [
+    "Seul, tu ne le tues pas. Kill possible sur un gank allié seulement : Horion et provocation utilisés, lui entamé et loin de sa tour.",
+    "Ton vrai kill est ailleurs : une botlane entamée pendant que son ultime est en cooldown. C'est là que tu prends ton avance, pas au mid."
+  ],
+  "enemyPlan": "Galio pousse avec sa tornade et l'auto de son passif, puis attend ton Shunpo. Dès que tu es sur lui : Horion, provocation, tornade, et tu perds la moitié de ta vie sans avoir joué. Son bouclier anti-magie efface ton poke. Au niveau 6, il regarde la carte et s'abat avec Entrée héroïque sur le fight où tu viens d'entrer, pour te couper en plein Lotus mortel.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Provocation en zone : elle coupe ton Lotus mortel. Tant qu'il l'a, aucun ultime à sa portée et aucun Shunpo sur lui."
+    },
+    {
+      "key": "E",
+      "why": "Son engage et son second contrôle. Raté ou utilisé, il ne peut plus te rattraper : tu respires et tu prends tes sbires."
+    },
+    {
+      "key": "R",
+      "why": "Prêt, il annule ton roam en atterrissant sur ta cible. En cooldown, c'est ton créneau pour descendre bot."
+    }
+  ],
+  "mistakes": [
+    "Shunpo sur lui pour un trade comme contre un mage : Horion, provocation, tornade. Tu perds l'échange à tous les niveaux.",
+    "Lancer le Lotus mortel dans un fight où il n'a pas encore utilisé sa provocation : il marche vers toi et l'ultime s'arrête.",
+    "Roam bot sans vérifier son ultime : il arrive sur son ADC avec un bouclier anti-magie et une projection."
+  ],
+  "quiz": [
+    {
+      "q": "Quel sort prends-tu au niveau 2 contre Galio, et pourquoi ?",
+      "a": "Préparation. Un trade au Shunpo se termine par Horion puis provocation, tu le perds. La vitesse du W esquive la tornade et la dague t'aide à farmer."
+    },
+    {
+      "q": "Tu veux descendre bot au niveau 6 avec ton Lotus mortel. Que vérifies-tu d'abord ?",
+      "a": "Son Entrée héroïque. Prête, il atterrit sur ta cible, lui donne un bouclier anti-magie et te projette en plein ultime. En cooldown (180 s au rang 1), le roam est à toi."
+    },
+    {
+      "q": "Pourquoi le build AD à l'impact plutôt que l'AP burst contre lui ?",
+      "a": "Bouclier de Durand lui donne en passif un bouclier qui n'absorbe que les dégâts magiques, et il encaisse très bien la magie. Tes autos font des dégâts physiques : elles passent."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "principeq-mobafire-26-15",
+    "mobatrainer-katarina",
+    "lolalytics-emerald-plus",
+    "lol-wiki-galio"
+  ]
+}

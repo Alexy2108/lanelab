@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "AurelionSol",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Lane facile : il doit rester immobile pour te taper et n'a qu'un contrôle, son ultime. Mais il te dépasse avec le temps : prends tes kills tôt et ferme vite.",
+  "keys": [
+    "Dès le niveau 2, Shunpo (E) sur lui à chaque cooldown : il doit s'arrêter pour canaliser son Souffle de lumière (Q).",
+    "Ne reste pas en face de son souffle : mets un sbire entre vous, ou saute dans son dos quand les dégâts montent.",
+    "Prends ton avance avant le niveau 6, puis roam : chaque minute de farm gratuit le rend plus dangereux."
+  ],
+  "danger": "Rester dans le Souffle de lumière (Q) : chaque seconde sur toi ajoute un pic de dégâts. Après le 6, son ultime (R) étourdit en zone et coupe ton Lotus mortel.",
+  "window": "Tout le temps avant le 6, dès que tu as Shunpo. Le meilleur moment : Vol astral (W) en cooldown, 22 s au rang 1, il n'a plus aucune sortie.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il te harcèle au Souffle de lumière (Q), qui porte plus loin que ton Q. Le rayon s'arrête sur le premier ennemi touché : reste derrière un sbire et last-hit au Q.",
+      "Niveau 2 : Q sur un sbire devant lui, Shunpo (E) sur la dague, auto. Il ne peut répondre qu'en s'arrêtant pour canaliser, et bouger coupe son sort. Tu gagnes chaque échange.",
+      "Niveau 3 : all-in avec Embrasement. S'il pose le Trou noir (E), il t'attire lentement vers le centre sans t'empêcher de jouer. Ne reste au centre que si tu n'es pas très bas : il exécute.",
+      "S'il décolle avec Vol astral (W) pour fuir, il met un instant à partir. Suis-le au Shunpo sur une dague ou un sbire près de son point de chute, pas à pied dans son rayon."
+    ],
+    "mid": [
+      "Niveau 6 : Étoile finale, son ultime (R), tombe après un délai visible et étourdit dans la zone. C'est son seul contrôle. Si le cercle apparaît pendant ton Lotus mortel (R), coupe au Shunpo et reviens.",
+      "Le Trou noir t'attire mais ne coupe pas ta canalisation. Lance ton ultime dedans sans hésiter si son étoile est déjà tombée.",
+      "Il nettoie les vagues de loin et part roam avec Vol astral, qui porte très loin. Préviens ton équipe dès qu'il s'envole, et pousse ou suis-le vers la bot.",
+      "Ne le laisse pas farmer en paix. Un Aurelion Sol tué deux fois avant le 6 ne pèse plus pendant de longues minutes : c'est ta partie."
+    ],
+    "late": [
+      "Avec assez de poussière d'étoile, son ultime devient Apocalypse : zone immense qui projette en l'air. N'attends pas ce stade, force les objectifs dès tes deux objets.",
+      "En teamfight, il canalise sans bouger depuis l'arrière. Laisse tomber son étoile sur ton équipe, puis Shunpo sur lui : c'est la cible la plus simple de leur backline.",
+      "Ne te bats pas à bas PV au centre de son Trou noir : sa zone grandit avec la partie et exécute les cibles presque mortes."
+    ]
+  },
+  "trading": [
+    "Trade type : Q, Shunpo sur la dague, auto, W, et tu restes sur lui s'il ne peut pas fuir. Il perd tous les échanges au corps à corps.",
+    "S'il canalise sur toi, sors du rayon au lieu d'encaisser : saute dans son dos ou derrière un sbire. Il doit tourner son rayon pour te suivre et tu prends beaucoup moins de dégâts.",
+    "Son souffle a 3 secondes de cooldown après la canalisation. Entre deux souffles, il n'a que ses autos : avance à ce moment.",
+    "Garde ta dague du W près de lui : s'il recule en marchant, elle te rend Shunpo pour le recoller."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Vol astral utilisé ou en cooldown, et lui sous les deux tiers de sa vie. All-in avec Embrasement, il ne peut pas s'échapper à pied.",
+    "Niveau 6 : son étoile est tombée à côté ou il l'a utilisée ailleurs. Lotus mortel complet, il n'a plus rien pour l'arrêter.",
+    "Il utilise Vol astral pour avancer sur toi en soufflant : esquive sur le côté, puis rentre à son atterrissage. Il n'a plus de sortie."
+  ],
+  "enemyPlan": "Aurelion Sol veut survivre à la lane en nettoyant les vagues de loin, amasser de la poussière d'étoile et partir roam avec Vol astral. Contre toi, il garde le Trou noir et l'Étoile finale pour ton saut : attiré, étourdi, puis brûlé au souffle. Son vrai plan est d'atteindre le milieu de partie, où ses zones immenses gagnent les fights.",
+  "track": [
+    { "key": "R", "why": "Son seul contrôle, le seul sort qui coupe ton Lotus mortel. Utilisé : tu canalises sans risque pendant près de deux minutes." },
+    { "key": "W", "why": "Sa fuite et ses roams. En cooldown : il ne peut plus t'échapper en lane. S'il s'envole vers un côté, préviens." },
+    { "key": "E", "why": "Sa zone d'attraction, qui exécute au centre les cibles très basses. Posée sur la vague : il n'a plus rien pour te gêner." }
+  ],
+  "mistakes": [
+    "Jouer la lane passivement. Il est faible tôt et monstrueux tard : chaque vague laissée sans pression travaille pour lui.",
+    "Rester planté dans son souffle pour finir un sbire : les dégâts grimpent à chaque seconde passée dedans.",
+    "Finir la canalisation du Lotus mortel alors que le cercle de son étoile est apparu sous toi, au lieu de couper au Shunpo."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi Aurelion Sol perd-il les trades contre toi aux niveaux 2 et 3 ?",
+      "a": "Pour te blesser, il doit rester immobile et canaliser son Souffle de lumière : bouger coupe son sort. Tu arrives au Shunpo, tu fais ton trade, et tu sors du rayon avant le pic de dégâts."
+    },
+    {
+      "q": "Son Trou noir t'attire pendant ton Lotus mortel. Tu coupes ton ultime ?",
+      "a": "Non, l'attraction ne coupe pas la canalisation. Seule son Étoile finale t'étourdit. Coupe seulement si tu es très bas au centre du trou noir, qui exécute."
+    },
+    {
+      "q": "Un grand cercle apparaît sous toi pendant ton ultime. Que fais-tu ?",
+      "a": "Shunpo hors du cercle, sur une dague ou un sbire : l'Étoile finale tombe après un court délai et étourdit tout ce qui est dessous. Reviens sur lui ensuite, il n'a plus de contrôle."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "lolalytics-emerald-plus", "mobatrainer-katarina", "lol-wiki-aurelion-sol"]
+}

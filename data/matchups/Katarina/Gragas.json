@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Gragas",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane sans kill : il gagne les trades avec sa réduction de dégâts et ses soins, et deux de ses sorts coupent ton ultime. Farme, esquive, gagne par tes roams.",
+  "keys": [
+    "Garde un sbire entre lui et toi, sans t'y coller : Coup de bidon (E) s'arrête sur le premier ennemi rencontré.",
+    "Ne trade pas quand il vient de boire : Rage d'ivrogne (W) réduit tes dégâts et renforce sa prochaine auto.",
+    "Lotus mortel (R) seulement après son Coup de bidon et son Fût explosif (R) : les deux coupent ta canalisation."
+  ],
+  "danger": "Coup de bidon (E) : il charge, te percute et t'étourdit, puis enchaîne auto renforcée et Fût roulant (Q). Après 6, Fût explosif (R) te projette et coupe ton ultime.",
+  "window": "Coup de bidon (E) raté dans le vide : 14 s au rang 1 sans étourdissement. S'il percute quoi que ce soit, même un sbire, il le récupère bien plus vite.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Sandales de Mercure dès que la lane se complique : étourdissement, ralentissement et burst magique, tout y passe."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : last-hit à la Lame rebondissante (Q) et sors de la zone du Fût roulant (Q). Plus il le laisse fermenter au sol, plus il fait mal, et il te ralentit.",
+      "Niveaux 2 à 5 : il boit avec Rage d'ivrogne (W), charge avec Coup de bidon (E), t'étourdit et frappe. Reste derrière un sbire, ou Shunpo (E) sur le côté au moment où il part.",
+      "L'impact de sa charge étourdit tout ce qui est proche, pas seulement la cible percutée. Garde un sbire entre vous, mais à distance de ce sbire.",
+      "S'il rate Coup de bidon dans le vide, punis : Q, Shunpo sur la dague, deux autos pour Conquérant, Préparation (W). Sinon farme : un bon Gragas gagne les trades, ne force rien."
+    ],
+    "mid": [
+      "Niveau 6 : Fût explosif (R) projette loin du centre de l'explosion, 100 s de cooldown au rang 1. Il s'en sert pour te renvoyer vers lui ou vers son jungler, ou pour te sortir de ton Lotus mortel (R).",
+      "Ton ultime : seulement quand Coup de bidon et Fût explosif sont partis. L'un étourdit, l'autre projette.",
+      "Tu ne le tues pas seul en lane. Prends tes vagues au Q et aux dagues, puis roam : tes kills sont en rivière et en botlane.",
+      "Place une balise sur le côté de la lane après 6 : son combo Coup de bidon puis Fût explosif te livre à son jungler sans que tu puisses Shunpo."
+    ],
+    "late": [
+      "En teamfight, son Fût explosif sert à isoler un carry ou à disperser ton équipe. Attends-le avant d'entrer : projeté pendant ton Lotus mortel, tu perds ton ultime.",
+      "Il garde Coup de bidon pour le premier qui plonge. Entre par un flanc loin de lui, sur leurs carries.",
+      "Il encaisse et se soigne à chaque sort : n'en fais pas ton premier reset, sauf s'il est déjà très bas."
+    ]
+  },
+  "trading": [
+    "Pas d'échange au contact tant que Coup de bidon est disponible : étourdi, tu prends l'auto renforcée et le fût sans pouvoir ressortir.",
+    "Rage d'ivrogne réduit les dégâts qu'il subit pendant quelques secondes : s'il vient de boire, recule et laisse passer l'effet avant de poser une dague.",
+    "N'attends rien d'un poke léger : son passif le soigne après un sort, toutes les quelques secondes. Garde plutôt tes PV pour tes roams.",
+    "Fût roulant au sol : sors de la zone tout de suite, même si un sbire s'y trouve. Ralenti dedans, tu n'esquives plus sa charge."
+  ],
+  "killWindow": [
+    "Seul en lane, presque jamais. Il faut un Coup de bidon raté dans le vide, Fût explosif en cooldown, lui déjà bas, et Embrasement pour réduire ses soins.",
+    "Avec ton jungler : juste après un Coup de bidon raté, il n'a plus de dash pour fuir.",
+    "En escarmouche, une fois ses deux contrôles utilisés sur tes alliés, ton Lotus mortel passe en entier sur le groupe."
+  ],
+  "enemyPlan": "Gragas veut te poke au Fût roulant, puis te sauter dessus dès qu'aucun sbire ne te couvre : Rage d'ivrogne, Coup de bidon pour t'étourdir, auto renforcée, fût. Il encaisse ta riposte et se soigne à chaque sort. Au niveau 6, il te projette avec Fût explosif vers lui ou vers son jungler, et garde toujours un contrôle pour couper ton Lotus mortel.",
+  "track": [
+    { "key": "E", "why": "Charge qui étourdit : elle lance son combo et coupe ton Lotus mortel. Ratée dans le vide, tu as une vraie fenêtre." },
+    { "key": "R", "why": "Projection de zone : elle te sort de ton ultime ou te renvoie vers son équipe. En cooldown, un contrôle de moins à compter." },
+    { "key": "W", "why": "Réduction de dégâts et auto renforcée pendant quelques secondes. Ne mets pas ton burst dedans." }
+  ],
+  "mistakes": [
+    "Forcer des trades comme contre un mage : il réduit tes dégâts, se soigne, et te rend plus que ce qu'il a pris.",
+    "Lancer le Lotus mortel alors que Coup de bidon ou Fût explosif est disponible.",
+    "Rester collé au sbire qu'il percute : l'étourdissement touche tout ce qui est proche de l'impact."
+  ],
+  "quiz": [
+    {
+      "q": "Qu'est-ce qui arrête son Coup de bidon ?",
+      "a": "Le premier ennemi rencontré, sbire compris. Mais l'impact étourdit tout ce qui est proche : garde un sbire entre vous sans rester collé à lui."
+    },
+    {
+      "q": "Combien de ses sorts peuvent couper ton Lotus mortel ?",
+      "a": "Deux : Coup de bidon, qui étourdit, et Fût explosif, qui projette. Compte les deux avant de canaliser."
+    },
+    {
+      "q": "Gragas vient de boire et avance sur toi. Tu trades ?",
+      "a": "Non. Rage d'ivrogne réduit les dégâts qu'il subit pendant quelques secondes et renforce sa prochaine auto, et il se soigne à chaque sort. Recule derrière tes sbires et laisse passer."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "ronges1-katarina-sheet-s12", "lolalytics-emerald-plus", "lol-wiki-gragas", "lol-wiki-channel"]
+}

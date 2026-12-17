@@ -25,7 +25,7 @@
   ],
   "weaknesses": [
     "Aucun contrôle : tu ne peux ni engager ni protéger, ton équipe doit commencer le fight",
-    "Lotus mortel coupé par n'importe quel contrôle, et tu restes immobile pendant la canalisation",
+    "Lotus mortel coupé par les étourdissements, projections, attractions et silences, et tu restes immobile pendant la canalisation",
     "Mêlée sans sustain : la lane se subit contre les mages qui pokent et poussent",
     "Sans premier kill, ton burst ne suffit plus à tuer en un combo et tu pèses peu",
     "Shunpo utilisé sans dague au sol : tu es à pied, cible parfaite pour un gank"
@@ -83,7 +83,7 @@
     {
       "name": "Récupérer Shunpo avec le W",
       "keys": "W → reste sur place → dague du W → E",
-      "when": "Shunpo est en cooldown et il te le faut pour rentrer, suivre ou fuir. La dague du W retombe sur toi après 1,25 seconde et rend presque tout son cooldown.",
+      "when": "Shunpo est en cooldown et il te le faut pour rentrer, suivre ou fuir. La dague du W retombe là où tu l'as lancée après 1,25 seconde et rend presque tout son cooldown.",
       "note": "Une dague ramassée rend 78 % du cooldown de Shunpo au niveau 1 et 96 % au niveau 16. En teamfight, c'est W puis Shunpo qui t'amène sur la cible suivante."
     },
     {
@@ -155,7 +155,7 @@
       "id": "doran-shield",
       "name": "Bouclier de Doran",
       "items": ["Bouclier de Doran", "Potion de soin"],
-      "when": "Mages à poke et tireurs (Xerath, Lux, Viktor, Syndra, Akshan), ou lane où tu vas subir un gros burst (Fizz, Diana, Vex). Achète le Sceau noir au premier retour."
+      "when": "Mages à poke et tireurs (Xerath, Lux, Viktor, Syndra, Mel, Akshan), ou lane où tu vas subir un gros burst (Fizz, Diana, Vex). Achète le Sceau noir au premier retour."
     },
     {
       "id": "doran-blade",

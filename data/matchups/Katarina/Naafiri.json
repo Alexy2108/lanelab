@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Naafiri",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane dure tant que sa meute vit : poke aux dagues, burst AD au 6. Mais tu gagnes 59 % des parties : survis à la lane, elle n'a aucun contrôle contre ton ultime.",
+  "keys": [
+    "Tue ses chiens avant de trade : tes autos leur font double dégâts, et sans meute elle perd l'échange.",
+    "Ne te bats que lorsque Appel de la meute (W) est en cooldown : 26 secondes au rang 1.",
+    "Hallali (R) sur toi : W sur place tout de suite, et bats-toi sur ta dague quand elle arrive."
+  ],
+  "danger": "Niveau 6 : Hallali (R) te désigne de très loin, elle arrive avec toute sa meute, puis Appel de la meute (W) la rend impossible à cibler un instant et renforce ses dégâts.",
+  "window": "Appel de la meute (W) en cooldown, 26 s au rang 1 : plus d'esquive ni de bonus de dégâts. Encore mieux quand ses chiens viennent de mourir.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "runesNote": "Plaque d'os amortit le début de son all-in : l'arrivée de Hallali, puis ses premières attaques.",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Coques en acier au premier ou deuxième retour. Protège-bras du savant si elle te tue en lane : la stase annule son entrée avec Hallali. Sablier de Zhonya en 2e."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Dagues des Darkin (Q) se lance deux fois. La première fait saigner, la seconde tape bien plus fort sur une cible qui saigne, et ses chiens te sautent dessus dès qu'une dague te touche. Esquive la première.",
+      "Tape ses chiens à l'auto dès qu'ils approchent : les autos de mêlée leur font double dégâts. Chaque chien mort lui retire des dégâts jusqu'à ce qu'il revienne.",
+      "Niveau 2 : une fois la meute morte, ton niveau 2 bat le sien. Q sur elle, Shunpo (E) sur la dague, qui frappe aussi les chiens autour, auto, puis recule.",
+      "Éviscération (E) est sa ruée : elle rappelle ses chiens et les soigne entièrement. Finis un chien entamé avant qu'elle l'utilise, sinon tu as tapé pour rien."
+    ],
+    "mid": [
+      "Niveau 6 : Hallali (R) est ciblé, se canalise un court instant en te révélant, puis elle fonce sur toi où que tu ailles. Pose ton W dès que tu la vois canaliser : la dague tombe quand elle arrive.",
+      "Garde le Lotus mortel (R) pour après son Appel de la meute. Elle n'a aucun contrôle pour le couper, mais ce sort la rend impossible à cibler un instant et sa ruée la sort de la zone.",
+      "Elle pousse puis part chercher un kill sur un côté : Hallali se relance après une élimination. Préviens, et suis-la, tes resets valent mieux que les siens dans une escarmouche.",
+      "Avec les Coques en acier et une stase, son all-in ne te tue plus. C'est là que la lane bascule."
+    ],
+    "late": [
+      "En teamfight, elle plonge sur un carry avec Hallali. Laisse-la entrer et dépenser son W, puis prends leur backline : rien dans son kit n'arrête ta canalisation.",
+      "Ses chiens ne bloquent pas ton Lotus mortel, qui ne vise que les champions. Mais ne commence pas un fight au milieu de la meute sans tes dagues pour la nettoyer.",
+      "Garde la stase du Sablier pour son entrée sur toi, pas juste après avoir entamé ta cible : tu perdrais le reset."
+    ]
+  },
+  "trading": [
+    "D'abord la meute : autos sur les chiens, Q sur elle pour que les rebonds en touchent d'autres. Ensuite seulement le trade sur elle.",
+    "Trade court quand ses deux dagues sont parties : Q, Shunpo sur la dague, auto, W, recule. Si une de ses dagues t'a touché, attends la fin du saignement.",
+    "Elle active Appel de la meute pendant l'échange : recule. Pendant 5 secondes elle tape plus fort avec des chiens en plus. Reviens après, elle n'a plus rien.",
+    "Sa deuxième dague la soigne si elle touche un champion qui saigne. Esquiver la première compte double : pas de saignement, donc pas de soin."
+  ],
+  "killWindow": [
+    "Avant le 6 : Appel de la meute en cooldown et meute morte ou entamée. All-in sans ultime avec Embrasement, elle n'a plus que sa ruée pour fuir.",
+    "Elle utilise Éviscération pour avancer sur toi : elle n'a plus de sortie. Si son W est parti aussi, va au bout.",
+    "Après le 6 : Hallali utilisé sur toi et W dépensé. Lotus mortel complet sur elle et ses chiens à portée de tes dagues, rien ne peut l'interrompre."
+  ],
+  "enemyPlan": "Naafiri veut te toucher avec ses deux dagues pour lancer sa meute sur toi, puis te finir d'une ruée avec Éviscération. Au niveau 6, elle te désigne avec Hallali depuis très loin, arrive avec tous ses chiens et active Appel de la meute pour esquiver ton burst. Si la lane ne donne rien, elle pousse et part chercher un kill sur un côté.",
+  "track": [
+    { "key": "W", "why": "Son esquive et son bonus de dégâts. En cooldown : elle prend tout ton combo et ton Lotus mortel. Disponible : tu attends." },
+    { "key": "R", "why": "Son entrée ciblée de très loin. Utilisé : elle ne peut plus te surprendre, et tu peux roam sans la craindre dans ton dos." },
+    { "key": "E", "why": "Sa ruée, qui soigne aussi toute la meute. Utilisée pour avancer : elle n'a plus de sortie et ses chiens restent bas." }
+  ],
+  "mistakes": [
+    "Trade contre elle sans toucher aux chiens : une grosse part de ses dégâts vient de la meute, et elle te suit partout.",
+    "Lancer le Lotus mortel alors que son W est disponible : elle disparaît un instant, ressort d'une ruée, et te finit pendant ton cooldown.",
+    "Rester à mi-vie en lane au niveau 6 sans Coques ni stase : Hallali part de très loin et te suit même si tu Shunpo."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi taper les chiens de Naafiri avant de trade ?",
+      "a": "Ils attaquent la cible de ses sorts et font une grosse part de ses dégâts. Tes autos leur font double dégâts et ton Q les achève tôt. Sans meute, ton niveau 2 bat le sien."
+    },
+    {
+      "q": "Niveau 6 : elle te désigne avec Hallali. Que fais-tu ?",
+      "a": "W sur place tout de suite : elle arrive avec ses chiens au moment où la dague tombe, et la dague les frappe tous. Stase si tu l'as. Garde le Lotus mortel pour après son Appel de la meute."
+    },
+    {
+      "q": "Quel sort de Naafiri attends-tu avant ton all-in ?",
+      "a": "Appel de la meute (W), 26 secondes de cooldown au rang 1. Il la rend impossible à cibler un instant, ajoute des chiens et des dégâts. Sans lui, elle n'a aucun moyen d'éviter ton combo."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "lolalytics-emerald-plus", "lol-wiki-naafiri", "makilov-mobafire-naafiri"]
+}

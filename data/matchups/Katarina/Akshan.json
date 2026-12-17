@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Akshan",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane dure avant 6 : il te harcèle aux autos et son bouclier annule tes trades courts. Au niveau 6, une fois sa corde utilisée, il meurt à ton all-in.",
+  "keys": [
+    "Avant 6, lâche des sbires et garde tes PV : pas de trade court, le bouclier de Fourberie (P) l'absorbe.",
+    "Attends qu'Envolée héroïque (E) soit utilisée, 18 s au rang 1, puis all-in au niveau 6 avec Embrasement.",
+    "Bas en PV, mets un sbire ou ta tour entre lui et toi : les balles de son ultime s'arrêtent dessus."
+  ],
+  "danger": "Ses autos doubles à distance et le bouclier de Fourberie (P) tous les trois coups : avant 6, chaque trade court te coûte plus qu'à lui. Bas, son ultime te finit de loin.",
+  "window": "Envolée héroïque (E) utilisée : 18 s au rang 1 sans mobilité, et il n'a aucun contrôle. Au niveau 6, c'est ton all-in avec Embrasement.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Coques en acier s'il prend l'avantage en lane : presque tous ses dégâts passent par ses attaques de base."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tire deux fois par attaque et te touche de loin. Last-hit à la Lame rebondissante (Q) depuis l'arrière et lâche les sbires qui t'obligent à entrer dans sa portée.",
+      "Niveaux 2 à 5 : pas de trade court. Trois coups, par exemple une auto double et Vengerang (Q), lui donnent des dégâts bonus et un bouclier : il absorbe ton Q, Shunpo, auto, puis te tire dessus pendant que tu recules.",
+      "Vengerang frappe à l'aller et au retour, et va plus loin à chaque ennemi touché. Ne reste pas dans l'axe derrière ta vague : décale-toi sur le côté.",
+      "Ton objectif jusqu'au niveau 6 : rester haut en PV avec le Bouclier de Doran, prendre les sbires faciles au Q, et recall sur une vague poussée pour le Sceau noir."
+    ],
+    "mid": [
+      "Niveau 6 : fais-lui utiliser Envolée héroïque (E), puis all-in complet avec Embrasement. Sans sa corde, il ne peut pas sortir du Lotus mortel (R), et rien dans son kit ne peut le couper.",
+      "S'il se balance quand même pendant ton all-in, mets-toi sur sa trajectoire : percuter un champion le fait tomber de la corde.",
+      "Bien mérité ! (R) : il te verrouille, stocke des balles en canalisant, puis tire. Elles s'arrêtent sur le premier champion, sbire ou bâtiment touché : Shunpo (E) derrière un sbire ou reste derrière ta tour.",
+      "Cavalier seul (W) le camoufle pour roam : préviens dès qu'il disparaît de la lane, puis pousse ta vague ou pars de ton côté."
+    ],
+    "late": [
+      "Après chacun de tes kills, tu portes une marque Crapule pendant une minute : si Akshan participe à ta mort, les alliés que tu as tués ressuscitent. Ressors avant qu'il te touche, ou fais de lui ton reset suivant.",
+      "En teamfight, il tourne autour du combat avec sa corde et finit les cibles basses avec son ultime. Garde un Shunpo pour passer derrière un allié ou un sbire quand il te verrouille.",
+      "Il est fragile et sans contrôle : dès que sa corde est partie, c'est une très bonne première cible pour ton entrée."
+    ]
+  },
+  "trading": [
+    "Avant 6, ton seul échange rentable est le poke : Q sur un sbire proche de lui pour que les rebonds le touchent, sans aller chercher la dague.",
+    "S'il utilise Envolée héroïque pour te tirer dessus, sors de la zone qu'il balaie ou mets-toi sur sa trajectoire pour le faire tomber. Ensuite c'est ton tour : il vient de dépenser sa seule mobilité.",
+    "Ne recule pas en ligne droite après un trade : ses autos doubles te suivent sur toute la longueur de la lane. Ressors avec la vitesse de Préparation (W) vers le côté, derrière tes sbires.",
+    "Chaque PV compte pour le niveau 6 : un sbire perdu vaut mieux que deux autos doubles encaissées."
+  ],
+  "killWindow": [
+    "Niveau 6, Envolée héroïque en cooldown, lui déjà un peu entamé : Shunpo, auto, W, dagues, Lotus mortel, Embrasement. Il ne peut ni fuir ni t'interrompre.",
+    "Avant 6, seulement s'il gaspille sa corde pour t'agresser et se retrouve près de ta vague : all-in du niveau 3 avec Embrasement, pas de trade à moitié.",
+    "Sa corde revient presque tout de suite s'il participe à un kill pendant qu'il se balance : en escarmouche, ne compte pas son E comme parti si un allié vient de mourir."
+  ],
+  "enemyPlan": "Akshan veut te harceler aux autos doubles dès le niveau 1, te priver de sbires et te garder trop bas pour un all-in. Il attend ton Shunpo pour s'éloigner avec Envolée héroïque en te tirant dessus, puis te finir de loin avec son ultime. Dès qu'il a la priorité, il se camoufle et roam sur tes sidelanes.",
+  "track": [
+    { "key": "E", "why": "Sa seule mobilité, long cooldown. Utilisée, il ne peut plus sortir de ton all-in ni de ton Lotus mortel." },
+    { "key": "R", "why": "Te finit de loin quand tu es bas. Les balles s'arrêtent sur le premier sbire ou bâtiment touché : cache-toi derrière." },
+    { "key": "P", "why": "Tous les trois coups, dégâts bonus et bouclier. C'est ce qui te fait perdre les trades courts avant le niveau 6." }
+  ],
+  "mistakes": [
+    "Forcer des trades courts avant 6 : son bouclier absorbe ta dague et ses autos te suivent quand tu recules.",
+    "Lancer l'all-in alors qu'Envolée héroïque est disponible : il sort de ton Lotus mortel en te tirant dessus.",
+    "Fuir bas en ligne droite, sans sbire ni tour entre vous : son ultime fait plus mal quand il te manque des PV."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6 : Akshan vient d'utiliser sa corde pour te harceler. Que fais-tu ?",
+      "a": "All-in complet avec Embrasement : Envolée héroïque a 18 s de cooldown au rang 1, c'était sa seule mobilité et il n'a aucun contrôle pour couper ton Lotus mortel."
+    },
+    {
+      "q": "Il te verrouille avec son ultime et tu es bas. Où vas-tu ?",
+      "a": "Derrière un sbire, un allié ou ta tour : les balles s'arrêtent sur le premier champion, sbire ou bâtiment touché. Shunpo sur un sbire pour te mettre à l'abri."
+    },
+    {
+      "q": "Pourquoi éviter les trades courts avant le niveau 6 ?",
+      "a": "Trois coups lui donnent des dégâts bonus et un bouclier. Il absorbe ton trade, puis te tire dessus à distance pendant que tu ressors. Tu perds plus que lui à chaque fois."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "mobatrainer-katarina", "lolalytics-emerald-plus", "lol-wiki-akshan"]
+}

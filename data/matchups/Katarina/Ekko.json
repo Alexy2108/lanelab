@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Ekko",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup de cooldowns. Tu gagnes les trades quand son Q ou son E vient de partir, tu perds dans sa zone d'étourdissement ou en oubliant son ultime.",
+  "keys": [
+    "Trade seulement quand Rétrobang (Q) ou Rush déphasé (E) vient de partir : avec les deux, c'est lui qui gagne.",
+    "Sors de la Convergence parallèle (W) dès que le cercle apparaît : s'il y entre avec toi, tu es étourdi.",
+    "Après le 6, force sa Chronofracture (R) avec un premier combo. Lotus mortel et Embrasement viennent après."
+  ],
+  "danger": "Convergence parallèle (W) : la zone se forme quelques secondes après le lancer. S'il y entre pendant que tu es dedans, tu es étourdi et ton Lotus mortel est coupé.",
+  "window": "Trade court quand son Q ou son E est en cooldown (9 s au rang 1). All-in quand sa Chronofracture est partie : 110 s au rang 1, contre 75 pour ton Lotus mortel.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Sandales de Mercure s'il prend l'avantage : dégâts magiques et étourdissement de zone. L'Embrasement réduit le soin de sa Chronofracture : garde-le pour ce moment."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Rétrobang (Q) part, ralentit, puis revient vers lui. Sors de la ligne sur le côté pour ne pas le prendre deux fois, et last-hit au Q.",
+      "Niveau 2 : ton Q puis Shunpo (E) bat son niveau 2, son Rétrobang fait encore peu de dégâts. Prends ce trade court dès que tu as tes deux sorts.",
+      "Niveau 3 : son trade, c'est Rush déphasé (E), auto, Rétrobang. Le troisième coup déclenche RéZonance (P) : dégâts bonus et vitesse pour lui. Avec deux marques sur toi, recule et laisse-les expirer.",
+      "Il pose Convergence parallèle (W) sur toi avant d'entrer. Cercle au sol : Shunpo dehors, sur une dague ou un sbire. Zone ratée, il n'a plus d'étourdissement pendant 22 secondes au rang 1."
+    ],
+    "mid": [
+      "Niveau 6 : Chronofracture (R) le rend impossible à cibler, le ramène là où il était 4 secondes plus tôt, le soigne et blesse autour de ce point. Ne te bats pas à l'endroit d'où il vient.",
+      "Ne lance jamais le Lotus mortel (R) tant qu'il a son ultime : il sort de ta canalisation en une touche et revient soigné. Entame-le d'abord avec tes dagues.",
+      "Une fois sa Chronofracture utilisée, il n'a plus de filet : ton ultime revient avant le sien. C'est ta vraie fenêtre de kill en lane.",
+      "Il roam autant que toi. Pousse en même temps que lui et arrive en deuxième sur la rivière, après que sa zone d'étourdissement est tombée."
+    ],
+    "late": [
+      "En teamfight, il passe par un flanc et pose sa zone sur le groupe. Reste hors du cercle et n'y lance pas ton ultime tant qu'elle est active : l'étourdissement te coupe.",
+      "Ne le prends pas en première cible s'il a son ultime : il s'échappe, se soigne, et tu n'as pas ton reset. Vise un carry sans échappatoire, et lui quand la Chronofracture est partie."
+    ]
+  },
+  "trading": [
+    "Trade court quand Rétrobang vient de partir sur la vague : Q sur un sbire devant lui, Shunpo sur la dague, auto, W, recule. Il lui manque un coup pour sa RéZonance.",
+    "S'il te saute dessus au Rush déphasé juste après ton W, reste sur place : la dague tombe sur vous deux pendant qu'il revient au corps à corps, et tu gagnes l'échange.",
+    "Après son Rush déphasé, sa prochaine auto porte plus loin et le téléporte sur toi : reculer à pied ne l'évite pas. Shunpo hors de portée avant qu'il frappe, ou encaisse et réponds : son E est parti.",
+    "Sous 30 % de ta vie, ses autos font des dégâts bonus (passif de son W). À bas PV, ne reste pas au corps à corps pour un sbire."
+  ],
+  "killWindow": [
+    "Avant le 6 : Convergence parallèle ratée et Rush déphasé utilisé. Il n'a plus ni étourdissement ni dash, all-in sans ultime avec Embrasement.",
+    "Après le 6 : il a utilisé sa Chronofracture, pour fuir ou pour t'agresser. Tu as une fenêtre de Lotus mortel complète avant que son ultime revienne.",
+    "Il est bas et tu n'as pas vu son ultime : finis-le aux dagues et à l'Embrasement, sans canaliser. S'il remonte le temps, garde le Lotus mortel pour son retour."
+  ],
+  "enemyPlan": "Ekko veut placer trois coups (Rush déphasé, auto, Rétrobang) pour déclencher RéZonance et gagner chaque trade court. Il pose Convergence parallèle là où tu vas te battre et y entre pour t'étourdir. Après le 6, il plonge sans risque : si ça tourne mal, Chronofracture le ramène en arrière, le soigne et te blesse. Il pousse et roam autant que toi.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Tant qu'il l'a, ton Lotus mortel ne le tue pas : il disparaît et revient soigné. Une fois partie, ton ultime revient avant le sien."
+    },
+    {
+      "key": "W",
+      "why": "Le seul contrôle qui coupe ton ultime. Zone ratée ou déjà explosée : tu peux te battre où tu veux."
+    },
+    {
+      "key": "E",
+      "why": "Son entrée et sa sortie. En cooldown, il ne peut ni te coller ni esquiver ta dague : c'est le moment du trade."
+    }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel sur un Ekko qui a encore son ultime : il remonte le temps, se soigne, et te finit pendant que tu n'as plus rien.",
+    "Continuer le trade alors que le cercle de sa zone vient d'apparaître sous toi, au lieu de Shunpo dehors.",
+    "Trade quand son Q et son E sont disponibles tous les deux : il place ses trois coups et repart plus vite que toi."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6 : Ekko est à un tiers de vie avec son ultime, tu as tout ton kit. Tu lances le Lotus mortel ?",
+      "a": "Non. Chronofracture le rend impossible à cibler et le soigne. Finis-le aux dagues et à l'Embrasement, ou force d'abord son ultime : il met 110 secondes à revenir au rang 1 et ton Lotus mortel devient alors un vrai kill."
+    },
+    {
+      "q": "Un cercle apparaît au sol sous toi pendant un trade. Que fais-tu ?",
+      "a": "Shunpo hors du cercle, sur une dague ou un sbire. C'est Convergence parallèle : s'il entre dedans avec toi, tu es étourdi et il enchaîne tout son combo."
+    },
+    {
+      "q": "Quel est le bon moment pour un trade court contre Ekko en lane ?",
+      "a": "Juste après son Rétrobang ou son Rush déphasé, 9 secondes de cooldown au rang 1. Avec les deux disponibles, il place trois coups, déclenche RéZonance et repart avec le bonus de vitesse."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "lolalytics-emerald-plus",
+    "mobatrainer-katarina",
+    "ronges1-katarina-sheet-s12",
+    "lol-wiki-ekko"
+  ]
+}

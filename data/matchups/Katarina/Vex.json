@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Vex",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : son passif effraie et punit chaque Shunpo près d'elle. Tu n'entres que dans les secondes qui suivent sa peur. Subis proprement.",
+  "keys": [
+    "Sache où en est sa peur avant tout Shunpo (E) : Malheur et Désespoir (P) revient en 25 s au niveau 1.",
+    "Farme sur le côté de ta vague : Mistral perdant (Q) traverse les sbires et te touche derrière eux.",
+    "Peur lancée sur la vague ou esquivée : trade court tout de suite, puis ressors avant son retour."
+  ],
+  "danger": "Malheur et Désespoir (P) : son prochain sort effraie. Si tu Shunpo sur elle, son W te fait fuir et tout son combo passe. Cette peur coupe aussi ton Lotus mortel.",
+  "window": "Juste après sa peur : elle met 25 s à revenir au niveau 1, 16 s en fin de partie, et moins chaque fois qu'elle consomme une marque posée par tes Shunpo.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "runesNote": "Second souffle à la place de Plaque d'os : elle te poke à distance pendant toute la lane.",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sandales de Mercure si la lane tourne mal : ses dégâts sont magiques et la ténacité raccourcit sa peur."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : last-hit à la Lame rebondissante (Q), placé sur le côté de ta vague. Mistral perdant (Q) traverse les sbires et accélère en vol : esquive-le tôt, par un pas de côté.",
+      "Chaque Shunpo (E) près d'elle te pose une marque. Son prochain sort ou sa prochaine auto sur toi fait des dégâts bonus et rapproche sa peur suivante : tant que la peur est prête, tes trades courts lui profitent.",
+      "Elle effraie avec son prochain sort de base, quel qu'il soit. Au contact, c'est Lâchez-moi ! (W), autour d'elle. À distance, Ténèbres imminentes (E) ou son Q.",
+      "Si elle dépense sa peur sur la vague ou sur un poke raté, c'est ton tour : Q, Shunpo sur la dague, auto, Préparation (W), et tu ressors."
+    ],
+    "mid": [
+      "Niveau 6 : pas de Lotus mortel (R) tant que sa peur est prête, elle arrête ta canalisation. All-in seulement dans les secondes qui suivent sa peur, et mieux encore quand le bouclier de son W est aussi parti.",
+      "Déferlement d'Ombre (R) : un projectile à très longue portée qui s'arrête sur le premier champion touché, puis elle se rue sur lui. Bas en PV, ne reste pas en ligne droite face à elle : recall hors de vue ou derrière ta tour.",
+      "Si la cible de son ultime meurt dans les secondes qui suivent, elle peut le relancer gratuitement. En escarmouche, elle enchaîne les cibles basses : n'y arrive pas entamé.",
+      "Elle pousse plus vite que toi. Prends ta vague au Q et aux dagues avant de roam, et préviens quand elle disparaît : son ultime porte très loin."
+    ],
+    "late": [
+      "En teamfight, elle garde sa peur pour le premier qui plonge. Entre quand elle vient d'effrayer quelqu'un d'autre : effrayé, ton Lotus mortel s'arrête et tu es au milieu d'eux.",
+      "Tout dash ou blink près d'elle marque son auteur. Choisis une cible loin d'elle pour ton entrée, et ne multiplie pas les Shunpo dans sa zone.",
+      "Une fois sa peur et son bouclier partis, elle n'a ni dash défensif ni soin : c'est une cible fragile pour un reset."
+    ]
+  },
+  "trading": [
+    "Peur prête : poke seulement. Q sur un sbire proche d'elle pour que les rebonds la touchent, et laisse la dague au sol.",
+    "Peur partie : Q, Shunpo sur la dague, auto, W, recule. Un seul Shunpo par trade : chaque Shunpo de plus est une marque de plus pour elle.",
+    "N'utilise pas Shunpo pour esquiver son Q quand un pas de côté suffit : tu te marques tout seul et sa peur revient plus vite.",
+    "Touché par Ténèbres imminentes, tu es ralenti 2 s et marqué : son prochain sort te fait plus mal. Recule avec la vitesse du W avant de penser à échanger."
+  ],
+  "killWindow": [
+    "Peur utilisée et son W en cooldown, 16 s au rang 1 : all-in avec Embrasement. Après 6, ajoute le Lotus mortel une fois tes dagues ramassées.",
+    "Elle se rue sur toi avec son ultime alors que sa peur n'est pas prête : retourne-toi, elle est au corps à corps sans contrôle.",
+    "Jamais d'all-in quand la peur est prête, même si elle est basse : effrayé, tu ne finis pas ton combo et c'est elle qui te tue."
+  ],
+  "enemyPlan": "Vex veut te poke au Mistral perdant à travers ta vague et garder sa peur pour ton Shunpo. Dès que tu arrives sur elle, son W t'effraie, puis Ténèbres imminentes et son Q finissent le travail. Chacun de tes Shunpo lui donne une marque et une peur plus rapide. Au niveau 6, elle te finit de très loin avec Déferlement d'Ombre quand tu es bas.",
+  "track": [
+    { "key": "P", "why": "Sa peur. Prête, tu n'entres pas et tu ne lances pas ton ultime. Juste après, tu as ta fenêtre." },
+    { "key": "W", "why": "Bouclier et dégâts autour d'elle : c'est souvent le sort qui porte la peur quand tu arrives au contact." },
+    { "key": "R", "why": "Elle te finit de très loin quand tu es bas, ou suit ton roam. En cooldown, tu peux rester en lane entamé." }
+  ],
+  "mistakes": [
+    "Shunpo sur elle sans savoir si sa peur est prête : effrayé au contact, tu prends tout son combo.",
+    "Multiplier les Shunpo pour esquiver ses sorts : chacun te marque et accélère le retour de sa peur.",
+    "Rester en lane à bas PV après le niveau 6 : Déferlement d'Ombre te trouve de très loin."
+  ],
+  "quiz": [
+    {
+      "q": "Que se passe-t-il chaque fois que tu Shunpo près de Vex ?",
+      "a": "Tu es marqué : son prochain sort ou sa prochaine auto sur toi fait des dégâts bonus et lui rend une partie du cooldown de sa peur."
+    },
+    {
+      "q": "Elle vient de dépenser sa peur sur ta vague au niveau 4. Que fais-tu ?",
+      "a": "Tu trades tout de suite : Q, Shunpo sur la dague, auto, W. Sa peur met environ 25 s à revenir à ce niveau, moins si elle consomme une marque sur toi."
+    },
+    {
+      "q": "Niveau 6, sa peur est prête et elle est à mi-vie. Tu lances l'all-in avec ton ultime ?",
+      "a": "Non. Son sort renforcé t'effraie, ta canalisation s'arrête et tu prends son combo. Attends qu'elle dépense sa peur, puis entre."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "mobatrainer-katarina", "lolalytics-emerald-plus", "lol-wiki-vex", "lol-wiki-channel"]
+}

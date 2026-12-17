@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Pantheon",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable si tu respectes son saut : avant le 6, son étourdissement te domine. Fais sortir Assaut martial puis Égide, et c'est toi qui tues (53,2 %).",
+  "keys": [
+    "Reste hors de portée d'Assaut martial (W) tant qu'il est prêt : 600 de portée, 13 s de cooldown au rang 1.",
+    "Ne tape jamais de face dans Égide impénétrable (E) : tout est bloqué. Passe dans son dos ou attends la fin.",
+    "Lotus mortel (R) seulement quand son étourdissement ET son Égide sont partis."
+  ],
+  "danger": "Assaut martial (W) : étourdissement ciblé d'une seconde, triple coup si son passif est chargé, puis Lance astrale (Q), plus forte sous 20 % de PV. Il coupe ton ultime.",
+  "window": "Assaut martial en cooldown (13 s au rang 1) et Égide utilisée (22 s au rang 1) : il n'a plus ni contrôle ni protection. All-in complet, Lotus mortel compris.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Coques en acier tôt : tous ses dégâts de lane sont physiques. Sceau noir au premier retour si tu n'es pas mort."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il commence la lane avec son passif chargé, sa première compétence est renforcée. Il jette sa lance de plus loin que ton Q : traite-le comme un tireur, last-hit au Q et laisse les sbires avancés.",
+      "Niveau 2 : il a son étourdissement. Tant qu'il est disponible, reste à plus de 600 de lui ou collé à tes sbires arrière. S'il avance pour sauter, Shunpo vers tes sbires avant qu'il soit à portée.",
+      "Niveaux 3 à 5 : tu ne trades que si Assaut martial vient de sortir. Q, Shunpo sur la dague, auto, recule. S'il lève son Égide face à toi, arrête tout : rien ne passe pendant 1,5 s.",
+      "Ne reste jamais en lane sous 20 % de PV : sa lance fait bien plus mal sur une cible basse, et il te la jette par-dessus la vague."
+    ],
+    "mid": [
+      "Niveau 6 : ton all-in suit un ordre. Il utilise son étourdissement, tu fais sortir l'Égide avec ton premier passage, tu te replaces dans son dos, et seulement là tu lances le Lotus mortel.",
+      "L'Égide ne bloque que ce qui vient de la direction où il regarde. Shunpo sur une dague derrière lui : tes dégâts passent, dagues et Lotus mortel compris.",
+      "Météore (R) : il pousse puis s'envole sur une sidelane, de très loin. Ping dès qu'il disparaît. Pendant ce temps, pousse et prends ses plaques, ou descends si le fight dure.",
+      "Son ultime a 180 s de cooldown au rang 1. S'il l'a utilisé pour roam, tu as trois minutes où c'est toi qui choisis les roams."
+    ],
+    "late": [
+      "En teamfight, il saute sur un carry avec son étourdissement ciblé. Entre après l'avoir vu partir sur quelqu'un d'autre : il n'a pas d'autre contrôle.",
+      "S'il lève l'Égide pour protéger sa backline, change de cible ou passe derrière lui au Shunpo. Ne canalise pas ton ultime face à son bouclier.",
+      "Coques en acier puis Sablier de Zhonya rendent ses plongeons sur toi beaucoup moins dangereux : il pèse surtout en début de partie."
+    ]
+  },
+  "trading": [
+    "Fenêtre : Assaut martial utilisé, sur toi ou sur un sbire. Pendant son cooldown, il doit lever l'Égide pour ne pas perdre le trade : Q, Shunpo, auto, puis attends derrière lui.",
+    "Ne lance pas ton Q de face quand son Égide est levée : elle annule ses dégâts. Garde le Q pour après, ou lance-le sur un sbire à côté de lui.",
+    "Esquive haut niveau : au moment où il saute sur toi, Shunpo sur une dague ou un sbire le plus loin possible, dans l'axe opposé. S'il atterrit trop loin de toi, l'étourdissement ne s'applique pas.",
+    "Sa lance tapée de près lui rend une bonne partie du cooldown. Ne reste pas au corps à corps à échanger des autos : tu trades court et tu ressors."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : étourdissement et Égide en cooldown, toi au-dessus de la moitié de tes PV. E, auto, W, dague du W, Q, Shunpo sur la dague, Embrasement.",
+    "Niveau 6 : mêmes conditions, plus le Lotus mortel après tes deux dagues. Si l'Égide revient pendant le combat, Shunpo dans son dos avant de continuer.",
+    "Il plonge sous ta tour : son Égide ne bloque pas les tirs de la tourelle. Shunpo dans son dos et frappe pendant que la tour tape."
+  ],
+  "enemyPlan": "Pantheon veut te tuer avant le niveau 6. Il t'use à la lance de loin, puis saute avec Assaut martial : étourdissement, triple coup du passif, Lance astrale, Embrasement. Si tu ripostes, il lève l'Égide face à toi et annule tes dégâts. Au 6, il pousse la vague et s'abat sur une sidelane avec Météore pour étendre son avance.",
+  "track": [
+    { "key": "W", "why": "Étourdissement ciblé : il lance son all-in et coupe ton Lotus mortel. En cooldown, il ne peut plus engager ni t'arrêter." },
+    { "key": "E", "why": "Bloque tout ce qui vient de face pendant 1,5 s, ton Q et ton ultime compris. Utilisée, il encaisse ton combo complet." },
+    { "key": "R", "why": "Roam à longue portée, long cooldown. Parti, ping tes sidelanes. Utilisé, tu as la main sur les roams." }
+  ],
+  "mistakes": [
+    "Lancer ton Q ou le Lotus mortel de face dans l'Égide : zéro dégât pendant 1,5 s, et ton ultime part pour rien.",
+    "Rester à portée de son saut aux niveaux 2 à 5 pour un sbire : étourdissement, triple coup, lance, et tu rentres à la base ou tu meurs.",
+    "Lancer le Lotus mortel alors qu'il a encore son étourdissement : une seconde de contrôle suffit à couper l'ultime."
+  ],
+  "quiz": [
+    {
+      "q": "Il lève Égide impénétrable face à toi en plein trade. Que fais-tu ?",
+      "a": "Tu arrêtes de taper de face et tu ne lances pas ton Q. Shunpo ou marche dans son dos, ou attends 1,5 s. Ensuite l'Égide a 22 s de cooldown au rang 1 : c'est ton tour."
+    },
+    {
+      "q": "Quelles sont les deux conditions avant de lancer le Lotus mortel sur Pantheon ?",
+      "a": "Assaut martial en cooldown, sinon son étourdissement coupe la canalisation. Et Égide utilisée, ou toi placé dans son dos, sinon elle bloque tous tes couteaux."
+    },
+    {
+      "q": "Niveau 3, son étourdissement est disponible et il marche vers toi. Que fais-tu ?",
+      "a": "Tu recules derrière tes sbires arrière, au Shunpo s'il le faut, pour rester à plus de 600 de lui. Tu ne reviens trade qu'après son saut, pendant ses 13 s de cooldown."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "mobatrainer-katarina",
+    "lolalytics-emerald-plus",
+    "ronges1-katarina-sheet-s12",
+    "lol-wiki-pantheon"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Yasuo",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane dure et matchup perdant (48,9 %). Mur de vent bloque ton Q et ton Lotus mortel, sa tornade coupe l'ultime : tu ne gagnes qu'en comptant ses sorts.",
+  "keys": [
+    "Fais sauter son bouclier avec le Q ou une auto, laisse-le disparaître (1 seconde), puis lance ton vrai combo.",
+    "Pas de Lotus mortel (R) tant que Mur de vent (W) est disponible ou que sa tornade est chargée.",
+    "Combats loin de sa vague : sans sbire à traverser, Cercle tranchant (E) ne lui sert qu'une fois sur toi."
+  ],
+  "danger": "Tempête d'acier (Q) chargée en tornade : elle te projette, coupe ton Lotus mortel et lui ouvre Dernier soupir (R). Deux charges sur lui, garde Shunpo pour l'esquiver.",
+  "window": "Mur de vent utilisé (25 s au rang 1), pas de tornade chargée, et lui à l'écart de ses sbires : all-in complet, il n'a plus rien pour arrêter ton ultime.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Coques en acier dès le premier ou le deuxième retour. Si la draft t'impose le build AD à l'impact (deux tanks en face), pars Lame de Doran à la place du Sceau noir."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il te bat aux autos. Last-hit au Q à distance. Quand sa barre d'Impulsion est pleine, un rebond du Q déclenche son bouclier dans le vide : il doit marcher un moment pour le recharger.",
+      "Niveau 2 : trade court juste après une Tempête d'acier ratée ou lancée sur un sbire. Q, Shunpo (E) sur la dague, auto, puis recule : son Q revient en quelques secondes, tu ne restes pas aux autos.",
+      "Niveau 3 : ton all-in passe s'il est à l'écart de ses sbires. Dans sa vague, il traverse un sbire à chaque Cercle tranchant, sort de tes dagues et revient sur toi : là, tu ne te bats pas.",
+      "Laisse-le pousser et farme près de ta tour. Sous tour, prends les sbires canons à l'auto : il pose Mur de vent sur ton Q pour te les faire rater. Avancé, il n'a que ses sbires pour repartir : appelle ton jungler."
+    ],
+    "mid": [
+      "Niveau 6 : avant le Lotus mortel, vérifie deux choses. Mur de vent parti (25 s au rang 1) et aucune tornade chargée. S'il en manque une, tu gardes l'ultime et tu trades court.",
+      "S'il pose le mur en plein combat, Shunpo de son côté du mur, collé à lui : seuls les couteaux qui traversent le mur sont détruits. Tes dagues ramassées et Shunpo ne sont pas des projectiles.",
+      "Deux charges de Tempête menaçante : place-toi sur le côté, pas dans l'axe de la vague, la tornade traverse les sbires. Shunpo au moment où elle part, puis tu as ta fenêtre.",
+      "Lane fermée ? Pousse au Q et au W puis descends bot avec le Lotus mortel. Tu pèses plus que lui hors de la lane tant qu'il n'a pas ses objets."
+    ],
+    "late": [
+      "Refuse le duel en sidelane : une fois équipé, il gagne le combat long. Tu le tues groupé, quand il a traversé ta frontline et que Mur de vent est parti.",
+      "En teamfight, il garde Mur de vent pour ton Lotus mortel ou pour son ADC. Entre après le mur, ou arrive du même côté que ta cible : aucun couteau ne doit le traverser.",
+      "Dernier soupir part sur n'importe quel champion projeté en l'air. Si son équipe a d'autres projections, attends qu'elles soient sorties avant de canaliser."
+    ]
+  },
+  "trading": [
+    "Ouvre au Q quand son Impulsion est pleine : le bouclier part et ne dure qu'une seconde, la dague tombe juste après. Shunpo dessus, auto, Préparation (W), et tu ressors avec la vitesse.",
+    "Ne lance pas le Q à travers Mur de vent : il est détruit en vol. Le mur dure 4 secondes : attends qu'il tombe ou contourne-le, et ne pars pas en Shunpo vers une dague que tu n'as pas vue au sol.",
+    "Après un Cercle tranchant sur toi, il ne peut plus te cibler pendant 10 secondes au rang 1. Shunpo loin de ses sbires à ce moment-là : il ne peut plus te suivre.",
+    "Pas de trade long aux autos avant ton premier objet : Tempête d'acier revient trop vite et son bouclier se recharge pendant qu'il se déplace."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Mur de vent utilisé, zéro charge de tornade, lui loin de ses sbires. Casse le bouclier, puis all-in avec Embrasement.",
+    "Niveau 6 : mêmes conditions, et tu ramasses tes deux dagues avant de lancer le Lotus mortel. S'il lui reste une charge de Q, un seul coup lui rend la tornade : coupe l'ultime et Shunpo dès qu'il la charge.",
+    "Tornade esquivée au Shunpo sur une dague : son contrôle est parti, il n'a plus de Dernier soupir possible. C'est le meilleur moment pour retourner sur lui."
+  ],
+  "enemyPlan": "Yasuo veut se battre dans sa vague. Il empile Tempête d'acier sur les sbires, traverse la vague avec Cercle tranchant pour te coller, auto, Q, puis ressort pendant que son bouclier encaisse ta riposte. Il garde Mur de vent pour ton Q ou ton Lotus mortel, et sa tornade pour couper ton ultime et enchaîner Dernier soupir.",
+  "track": [
+    { "key": "W", "why": "Disponible, il détruit ton Q et les couteaux du Lotus mortel. Utilisé, tu as tout son cooldown pour all-in ou poser tes dagues tranquille." },
+    { "key": "Q", "why": "Compte les charges : à deux, la tornade est prête. Elle coupe ton ultime et lance le sien. Esquivée, il n'a plus aucun contrôle." },
+    { "key": "P", "why": "Impulsion pleine : ton premier coup part dans le bouclier. Fais-le sauter au Q, il ne dure qu'une seconde." }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel avec Mur de vent disponible : il le pose entre vous deux, tes couteaux disparaissent et tu restes immobile devant lui.",
+    "Aller ramasser une dague au milieu de ses sbires : chaque sbire est un dash pour lui, il esquive la dague et prend le trade.",
+    "Mettre tout ton combo dans son bouclier au lieu de le faire sauter d'abord avec un Q ou une auto."
+  ],
+  "quiz": [
+    {
+      "q": "Yasuo a deux charges de Tempête menaçante et tu es niveau 6, dagues au sol. Tu lances le Lotus mortel ?",
+      "a": "Non. La tornade te projette, coupe l'ultime et lui ouvre Dernier soupir. Reste sur le côté, esquive-la au Shunpo quand elle part, puis retourne sur lui : il n'a plus de contrôle."
+    },
+    {
+      "q": "Il pose Mur de vent entre vous deux pendant ton all-in. Que fais-tu ?",
+      "a": "Shunpo de son côté du mur, collé à lui. Le mur ne détruit que les projectiles qui le traversent : ton Q et les couteaux du Lotus mortel. Shunpo et les dagues ramassées passent."
+    },
+    {
+      "q": "Pourquoi ouvrir le trade au Q plutôt qu'au Shunpo quand sa barre d'Impulsion est pleine ?",
+      "a": "Le Q déclenche son bouclier, qui ne dure qu'une seconde. La dague tombe environ une seconde après : quand tu Shunpo dessus, tes dégâts arrivent sur ses PV, pas dans le bouclier."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "lolalytics-emerald-plus",
+    "ronges1-katarina-sheet-s12",
+    "mobatrainer-katarina",
+    "lol-wiki-katarina",
+    "lol-wiki-yasuo"
+  ]
+}

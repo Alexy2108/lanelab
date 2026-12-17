@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Malphite",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : un tank que tu ne tues plus après ses premiers objets, et son ultime coupe le tien. Presse-le tôt en AD, puis gagne par les roams et les fights.",
+  "keys": [
+    "Garde ton Lotus mortel (R) tant que Force indomptable (R) est disponible : il fonce et te projette 1,5 s.",
+    "Casse son Bouclier de granit (P) au Q avant chaque trade : tant qu'il tient, son armure grimpe et tes autos font très peu.",
+    "Niveaux 1 à 5 : zone-le et prends ton avance. Après ses premiers objets, ne le chasse plus : pousse et roam."
+  ],
+  "danger": "Force indomptable (R) : ruée impossible à arrêter, projection de 1,5 s en zone. Elle coupe ton Lotus mortel et lance le gank ou le fight sur toi.",
+  "window": "Son ultime vient de partir, sur toi ou ailleurs : 130 s au rang 1 où rien ne coupe ton Lotus mortel. Avant le niveau 6, entre juste après Choc au sol (E).",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-blade",
+    "build": "ad-onhit",
+    "buildNote": "Il joue surtout tank en mid : le build AD à l'impact est fait pour l'entamer. S'il te harcèle trop au Q, Sandales de Mercure à la place des Jambières gloutonnes."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il vient au corps à corps pour last-hit. Lame rebondissante (Q) pour casser son Bouclier de granit (P), puis une ou deux autos avec la Lame de Doran s'il reste à portée.",
+      "Éclat sismique (Q) est ciblé, à la même portée que ton Q : il te ralentit 3 s et lui donne ta vitesse. Impossible à esquiver. Recule hors de portée d'auto le temps du ralentissement.",
+      "Niveau 3 : all-in possible s'il est entamé et sans bouclier. Shunpo (E), auto, Préparation (W), dague, Q, puis autos avec Conquérant et Embrasement.",
+      "Choc au sol (E) réduit ta vitesse d'attaque pendant 3 s : en AD, tes dégâts s'effondrent. Recule, attends la fin de l'effet, puis reprends tes autos. 7 s de cooldown."
+    ],
+    "mid": [
+      "Niveau 6 : Force indomptable (R) part de loin, ne s'arrête pas et te projette 1,5 s. Seul, il te tue rarement à pleine vie. Avec son jungler, oui : garde tes PV hauts et une balise sur le côté.",
+      "Pas de Lotus mortel (R) sur lui ni près de lui tant que son ultime est disponible. S'il l'utilise, même pour un roam, tu as 130 s au rang 1 de liberté totale.",
+      "Après ses premiers objets de tank, tu ne le tues plus seul. Pousse la vague et descends bot : en dehors de son ultime, il n'a aucun dash pour te suivre.",
+      "Il roam aussi : son ultime sur ta botlane lance un kill presque sûr. Ping dès qu'il quitte la lane et suis-le : tu arrives en deuxième sur un fight déjà lancé."
+    ],
+    "late": [
+      "En teamfight, son plan est Saut éclair puis Force indomptable sur ton équipe groupée. Tiens-toi à l'écart, sur le flanc : tu es hors de la zone et tu entres juste après.",
+      "Ultime parti, il n'a plus de contrôle dur : Éclat sismique ralentit et Choc au sol réduit la vitesse d'attaque. Plus rien chez lui ne coupe ton Lotus mortel.",
+      "S'il garde son ultime pour toi, ne canalise pas à sa portée. En AD à l'impact, tu pèses avec tes autos et tes dagues sans le Lotus : ignore-le et frappe ce qui est fragile."
+    ]
+  },
+  "trading": [
+    "Bouclier d'abord : un Q pour le faire sauter, puis le trade. Il se recharge après quelques secondes sans dégâts : pas de pause entre ton poke et ton entrée.",
+    "Trade aux autos entre deux Choc au sol : entre juste après qu'il l'a lancé sur la vague, frappe, et ressors avant qu'il revienne.",
+    "Son trade : Éclat sismique pour te ralentir, puis il avance avec Coup de tonnerre (W). Bouclier tombé, réponds avec Préparation et tes autos. Sinon, Shunpo sur une dague derrière toi."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : bouclier cassé, Choc au sol en cooldown, lui déjà entamé. All-in avec Embrasement et Conquérant. Après ses premiers objets d'armure, oublie le kill en solo.",
+    "Plus tard : seulement à plusieurs, quand il a plongé dans ton équipe ultime dépensé. Sinon tes kills sont sur ses carries."
+  ],
+  "enemyPlan": "Malphite veut farmer tranquille en te harcelant avec Éclat sismique, monter son armure et devenir intuable. Il ne cherche pas le duel : il garde Force indomptable pour un gank de son jungler, un roam bot, ou le moment où tu canalises ton Lotus mortel. En teamfight, il ouvre avec son ultime sur le plus de monde possible et laisse son équipe finir.",
+  "track": [
+    { "key": "R", "why": "Ruée et projection de zone : elle coupe ton Lotus mortel et lance leurs fights. Partie : 130 s au rang 1 sans rien pour t'arrêter." },
+    { "key": "E", "why": "Réduit ta vitesse d'attaque 3 s : mauvais moment pour trader en AD. Lancé sur la vague, tu as 7 s pour entrer." },
+    { "key": "P", "why": "Bouclier de 10 % de ses PV max, qui revient hors combat. Tant qu'il tient, son armure monte : casse-le au Q avant d'entrer." }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel à sa portée alors que son ultime est prêt : projeté 1,5 s, canalisation coupée, et son équipe suit.",
+    "Échanger des autos pendant Choc au sol ou sur son bouclier intact : tu perds le trade sans lui faire de dégâts.",
+    "T'acharner sur lui après ses objets d'armure : tu ne le tues plus. Tes kills sont sur ses carries et sur la botlane."
+  ],
+  "quiz": [
+    { "q": "Malphite a son ultime et tu veux lancer ton Lotus mortel en teamfight. Que vérifies-tu ?", "a": "Que Force indomptable est partie. Tant qu'il l'a, il fonce sur toi et te projette 1,5 s : canalisation coupée. Ensuite il n'a plus de contrôle dur pendant 130 s au rang 1." },
+    { "q": "Pourquoi poke au Q avant d'entrer aux autos sur lui ?", "a": "Pour casser son Bouclier de granit : tant qu'il tient, le bonus d'armure de son W est triplé et tes autos font très peu. Il revient après quelques secondes sans dégâts." },
+    { "q": "Il vient de lancer Choc au sol sur toi. Tu continues ton trade ?", "a": "Non : ta vitesse d'attaque est réduite pendant 3 s. Sors, attends la fin de l'effet, puis reviens. Il a 7 s de cooldown." }
+  ],
+  "sources": ["ronges1-katarina-sheet-s12", "lolalytics-emerald-plus", "lol-wiki-malphite", "mobalytics-malphite-vs-katarina", "ugg-malphite-mid-26-24"]
+}

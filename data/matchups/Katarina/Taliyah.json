@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Taliyah",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile (57 % de winrate) : Shunpo (E) est un blink, il ne déclenche pas ses mines. Sa seule défense est Poussée sismique (W) : esquive-la.",
+  "keys": [
+    "Shunpo (E) directement sur elle : c'est un blink, les mines de Défilage tellurique (E) n'explosent pas.",
+    "Esquive Poussée sismique (W) avec la vitesse de Préparation (W) : le sol se soulève après un court délai.",
+    "Reste derrière tes sbires face à Rafale filée (Q) : chaque pierre explose sur le premier ennemi touché."
+  ],
+  "danger": "Poussée sismique (W) : elle te projette et coupe ton Lotus mortel (R). Si tu retombes sur ses mines, tu es étourdi et tu prends tout. 14 s de cooldown au rang 1.",
+  "window": "Poussée sismique (W) utilisée ou esquivée : elle n'a plus ni contrôle, ni dash, ni bouclier. Shunpo sur elle et all-in, dès le niveau 3.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Rafale filée (Q) tire cinq pierres, et chacune explose sur le premier ennemi touché. Reste derrière tes sbires et last-hit à la Lame rebondissante (Q).",
+      "Niveau 2 : Q, Shunpo (E) sur la dague, auto. Si elle a posé son champ de mines, n'y marche pas, tu y es ralenti : entre et sors au Shunpo, le blink ne déclenche rien.",
+      "Dès qu'elle a Poussée sismique (W) : une zone ronde apparaît sous toi et se soulève après un court délai. Sors-en avec Préparation (W) ou un Shunpo sur une dague, puis all-in.",
+      "Elle pousse vite avec Rafale filée, 7 s de cooldown au rang 1. Pendant qu'elle tire ses pierres sur la vague, saute-lui dessus : son Q ne te punira pas."
+    ],
+    "mid": [
+      "Niveau 6 : Mur de la tisseuse (R) sert à roam, pas à te tuer. Ping dès qu'elle quitte la lane, puis pousse la vague ou roam de ton côté. 180 s de cooldown au rang 1.",
+      "Elle ne peut pas lancer son mur dans les 3 s qui suivent des dégâts d'un champion. Quand elle s'écarte pour partir, un Q sur elle la retarde et prévient ton équipe à temps.",
+      "Ton all-in : Shunpo sur elle, dagues, et Lotus mortel (R) seulement après sa Poussée sismique. Tant qu'elle l'a, elle te sort de ta canalisation.",
+      "Si elle farme sous sa tour, pousse au Q et descends bot en premier. Mur en cooldown, elle n'a aucun dash pour te suivre."
+    ],
+    "late": [
+      "En teamfight, elle coupe le terrain avec son mur et cherche Poussée sismique dans les mines sur un groupe. Entre après sa Poussée : mage immobile sans défense, un reset facile.",
+      "Le champ de mines devant sa backline ne t'arrête pas : passe par-dessus au Shunpo, sur une cible ou une dague, au lieu de marcher dedans.",
+      "Son mur peut te couper de ta sortie. Avant d'entrer, repère un allié, un sbire ou une dague de l'autre côté : Shunpo traverse le mur."
+    ]
+  },
+  "trading": [
+    "Trade court : Q sur un sbire devant elle, Shunpo sur la dague, auto, Préparation. La vitesse de Préparation te sert aussi à sortir de la zone de sa Poussée.",
+    "Elle vise ton point d'arrivée avec Poussée sismique. Bouge dès l'atterrissage, tu as moins d'une seconde : sors sur le côté, pas vers ses mines.",
+    "Ne reste pas dans le champ de mines : tu y es ralenti, et si la Poussée te projette dessus, tu es étourdi avec des dégâts en plus.",
+    "Sans sbire entre vous, ses cinq pierres te touchent toutes : c'est son vrai poke. Garde la vague dans l'axe, ou sois déjà sur elle."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Poussée sismique utilisée ou esquivée, all-in complet avec Embrasement. Elle n'a ni dash, ni bouclier, ni soin.",
+    "Niveau 6 : même condition, puis Lotus mortel. Si elle garde sa Poussée, fais d'abord ton combo de dagues et ne canalise qu'une fois le sol soulevé et esquivé."
+  ],
+  "enemyPlan": "Taliyah veut te harceler avec Rafale filée, pousser la vague et poser son champ de mines pour t'interdire d'avancer. Si tu entres, elle te projette avec Poussée sismique sur les mines pour t'étourdir et te burst. Au niveau 6, elle pousse puis part sur une sidelane avec Mur de la tisseuse. Contre toi, les mines seules ne font rien : il lui reste la Poussée.",
+  "track": [
+    { "key": "W", "why": "Sa seule réponse à ton all-in : une projection qui coupe ton ultime. Utilisée ou esquivée, 14 s au rang 1 sans défense." },
+    { "key": "E", "why": "Champ de mines : il ralentit, et étourdit si tu es projeté dessus. Ton Shunpo ne le déclenche pas, mais n'y marche pas." },
+    { "key": "R", "why": "Son roam, 180 s au rang 1. Bloqué 3 s après des dégâts de champion : touche-la quand elle veut partir." }
+  ],
+  "mistakes": [
+    "Avoir peur des mines et rester à distance à prendre son poke : Shunpo est un blink, elles n'explosent pas. Ta place est sur elle.",
+    "Rester immobile après ton Shunpo : la Poussée sismique arrive sous tes pieds. Bouge d'abord, frappe ensuite.",
+    "Lancer le Lotus mortel alors que la Poussée est disponible : projeté, ultime coupé, et tu retombes dans ses mines."
+  ],
+  "quiz": [
+    { "q": "Taliyah a posé son champ de mines entre vous deux. Peux-tu Shunpo sur elle ?", "a": "Oui. Les mines n'explosent que sur une ruée ou une projection, et Shunpo est un blink. Ne marche simplement pas dedans : tu y es ralenti." },
+    { "q": "Quel sort de Taliyah coupe ton Lotus mortel, et comment l'éviter ?", "a": "Poussée sismique : le sol se soulève après un court délai et te projette. Sors de la zone avec la vitesse de Préparation ou un Shunpo. Ensuite, 14 s au rang 1 sans défense." },
+    { "q": "Elle est niveau 6 et s'écarte de la lane pour roam avec son mur. Que fais-tu ?", "a": "Q sur elle si tu es à portée : des dégâts de champion bloquent son mur pendant 3 s. Puis ping, et pousse la vague ou roam de ton côté." }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "mooostache-mobafire-2019", "lolalytics-emerald-plus", "lol-wiki-taliyah", "lol-wiki-katarina"]
+}

@@ -160,7 +160,11 @@ function checkSpellMentions(file: string, value: unknown, kitIds: string[]) {
         const before = norm(m[1])
         const key = m[2]
         const expected = available.map((k) => nameFor(k, key)).filter((n): n is string => !!n)
-        if (expected.some((n) => before.endsWith(norm(n)))) continue
+        // Le motif s'arrête sur « : » et « ! » : relire le texte complet qui précède la touche,
+        // pour accepter les noms qui en contiennent (« Ordre : Attaque », « Astro-pong ! »).
+        const end = (m.index ?? 0) + m[1].length
+        const head = norm(v.slice(Math.max(0, end - 80), end))
+        if (expected.some((n) => before.endsWith(norm(n)) || head.endsWith(norm(n)))) continue
         if (generic.test(before)) continue
         warn(file, where, `mention « …${m[1].trim().slice(-28)} (${key}) » : nom officiel attendu pour ${key} : ${expected.map((n) => `« ${n} »`).join(' ou ')}`)
       }

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "TwistedFate",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "En 1v1 tu le tues dès que sa carte est partie. Mais au niveau 6 il joue ailleurs avec Destinée (R) : sans priorité de vague, ce sont ses roams qui gagnent.",
+  "keys": [
+    "N'entre qu'après sa carte de Bonne pioche (W) lancée : la dorée est un étourdissement ciblé, sans esquive.",
+    "Reste hors de sa portée d'auto et poke au Q sur un sbire devant lui : ta Lame rebondissante (Q) porte plus loin.",
+    "Dès le niveau 6, pousse chaque vague avant lui et ping dès qu'il disparaît : Destinée (R) le téléporte en 1,5 s."
+  ],
+  "danger": "Carte dorée de Bonne pioche (W) : étourdissement ciblé sur sa prochaine auto. Elle coupe ton Lotus mortel (R) et laisse son jungler te finir.",
+  "window": "Sa carte vient de partir, sur un sbire ou sur toi : il doit relancer Bonne pioche et attendre la dorée. Entre dans la seconde, il n'a ni dash ni bouclier.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Voile de la banshee si la carte dorée est le seul contrôle qui t'empêche d'entrer : le bouclier la bloque. Sandales de Mercure si leur équipe en ajoute d'autres."
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 et 2 : il te harcèle aux autos et avec Atouts (Q), qui traverse toute la vague. Reste hors de sa portée d'attaque, last-hit à la Lame rebondissante (Q) et sors de l'axe de tes sbires.",
+      "Regarde au-dessus de sa tête : les cartes de Bonne pioche (W) défilent dans l'ordre bleue, rouge, dorée. Dorée verrouillée : recule hors de portée d'auto, il a 6 s pour s'en servir.",
+      "Niveau 3 : dès qu'une carte part sur un sbire, entre. Q, Shunpo (E) sur la dague, auto, Préparation (W). Il farme et pousse avec ses cartes : chacune est une ouverture.",
+      "S'il vient de pousser avec la carte rouge et Atouts, il n'a plus rien pendant quelques secondes : c'est le meilleur moment pour l'all-in avec Embrasement."
+    ],
+    "mid": [
+      "Niveau 6 : Destinée (R) révèle tout le monde puis le téléporte après 1,5 s de canalisation. Tu n'as aucun contrôle pour l'interrompre : ta réponse se prépare avant, avec la vague.",
+      "Pousse chaque vague avant lui avec Q et les dagues. S'il part quand même, il perd des sbires sous sa tour. Ping tout de suite, puis prends ses plaques ou roam de l'autre côté.",
+      "Garde-le bas en PV : entamé, il hésite à se téléporter dans un fight. Carte partie au niveau 6, all-in complet : il n'a aucun dash pour sortir de ton Lotus mortel (R).",
+      "Destinée a 170 s de cooldown au rang 1. Ultime utilisé : tu as presque trois minutes pour roam bot sans réponse de sa part depuis l'autre bout de la carte."
+    ],
+    "late": [
+      "En teamfight, il garde la carte dorée pour le premier assassin qui plonge. Reste sur le flanc et entre quand elle est partie sur quelqu'un d'autre.",
+      "Il pousse une sidelane puis se téléporte dans le dos de ton équipe. Fragile et sans dash : s'il arrive dans la mêlée carte lancée, c'est ton premier reset.",
+      "Destinée te révèle sur ton flanc. S'il l'active avant le fight, change d'angle avant d'entrer : leur équipe sait où tu attendais."
+    ]
+  },
+  "trading": [
+    "Carte lancée : trade court immédiat. Q sur un sbire devant lui, Shunpo sur la dague, auto, Préparation, et tu ressors. La fenêtre est courte, n'hésite pas.",
+    "Les cartes se mettent à tourner alors que tu es déjà sur lui : la dorée arrive en une seconde environ. Ressors avec Préparation au lieu de continuer.",
+    "Carte rouge : dégâts et ralentissement en zone autour de la cible. S'il la verrouille, écarte-toi de tes sbires de mêlée, sinon tu es ralenti dans l'axe d'Atouts.",
+    "Carte bleue : des dégâts et du mana pour lui, mais aucun contrôle. Dès qu'elle est verrouillée, avance et prépare ta dague : elle va partir sur un sbire."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : carte lancée et lui entamé par ton poke au Q. All-in avec Embrasement : il lui reste le Saut éclair, rien d'autre.",
+    "Niveau 6 : carte lancée, combo complet et Lotus mortel sans attendre. Tu as le temps d'un combo, pas de deux : s'il survit et que les cartes tournent, coupe l'ultime et ressors."
+  ],
+  "enemyPlan": "Twisted Fate veut farmer à distance, te harceler aux autos et garder une carte dorée chaque fois que tu approches. Au niveau 6, il pousse la vague avec la carte rouge et Atouts, puis se téléporte avec Destinée derrière une de tes sidelanes pour un kill en surnombre. Il ne cherche pas à te tuer : il veut gagner la partie ailleurs pendant que tu farmes.",
+  "track": [
+    { "key": "W", "why": "Carte lancée : pas d'étourdissement pendant quelques secondes, tu entres. Dorée verrouillée au-dessus de sa tête : tu recules hors de portée d'auto." },
+    { "key": "R", "why": "Disponible et vague poussée chez toi : il part sur une sidelane. Utilisé : long cooldown, tes roams n'ont plus de réponse globale." },
+    { "key": "Q", "why": "Son seul poke et son clear à distance. Lancé sur la vague, il ne peut plus te punir quand tu vas chercher ta dague." }
+  ],
+  "mistakes": [
+    "Shunpo sur lui alors que Bonne pioche est disponible : il sort la dorée en une seconde, ton combo s'arrête et ton Lotus mortel est coupé.",
+    "Farmer tranquillement pendant qu'il pousse au niveau 6 : il se téléporte bot, prend ses kills, et tu n'as rien pris en échange.",
+    "Le suivre à pied après Destinée : tu arrives trop tard. Ping, puis pousse la vague dans sa tour ou roam de l'autre côté."
+  ],
+  "quiz": [
+    { "q": "Dans quel ordre défilent les cartes de Bonne pioche, et laquelle t'interdit d'entrer ?", "a": "Bleue, rouge, dorée. La dorée étourdit sur sa prochaine auto, sans esquive possible : tu attends qu'il ait lancé sa carte avant d'entrer." },
+    { "q": "Twisted Fate vient de lancer une carte rouge sur ta vague au niveau 4. Tu fais quoi ?", "a": "Tu entres tout de suite : Q, Shunpo sur la dague, auto, W, et Embrasement s'il est entamé. Il n'a ni dash ni bouclier, et pas de carte dorée avant quelques secondes." },
+    { "q": "Il est niveau 6 et disparaît de la lane, vague poussée chez toi. Ta réponse ?", "a": "Ping immédiat. Tu ne peux ni interrompre Destinée ni arriver à temps à pied : pousse la vague dans sa tour pour les plaques, ou roam du côté opposé." }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "ronges1-katarina-sheet-s12", "mooostache-mobafire-2019", "lolalytics-emerald-plus", "lol-wiki-twisted-fate"]
+}

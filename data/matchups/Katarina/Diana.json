@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Diana",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : si son Croissant lunaire te touche, elle te saute dessus et gagne l'échange avec son bouclier. Tout se joue sur l'esquive de ce Q.",
+  "keys": [
+    "Esquive le Croissant lunaire (Q) : sans la marque, son Rush lunaire (E) lui coûte 22 s de cooldown au rang 1.",
+    "Ne trade pas dans son bouclier : attends la fin de Corps célestes (W), 15 s de cooldown au rang 1.",
+    "Garde ton ultime tant qu'Attraction lunaire (R) est disponible : elle t'attire et coupe ta canalisation."
+  ],
+  "danger": "Croissant lunaire (Q) touché : Rush lunaire (E) sans cooldown, elle arrive sur toi avec bouclier et sphères. Après 6, Attraction lunaire (R) coupe ton Lotus mortel.",
+  "window": "Q raté, ou Rush lunaire utilisé sans marque : plus de dash sûr pour elle. L'all-in demande aussi son bouclier terminé et, après 6, son ultime en cooldown.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sandales de Mercure si elle prend l'avantage en lane : tout son burst est magique, et la ténacité raccourcit le ralentissement de son ultime."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle poke au Croissant lunaire (Q), qui porte plus loin que ta Lame rebondissante (Q). L'arc tourne toujours dans le même sens et passe par sa droite à elle : esquive vers sa gauche.",
+      "Niveaux 2 à 5 : Q touché, Rush lunaire (E) gratuit, Corps célestes (W), autos. Tu ne gagnes pas cet échange avant 6. Si le Q te touche, recule tout de suite vers ta tour au lieu de répondre.",
+      "Si le Q te rate, c'est ton tour : Q, Shunpo (E) sur la dague, auto, Préparation (W). Ressors dès que son bouclier apparaît.",
+      "Elle est au corps à corps : prends tes sbires au Q à distance, garde tes PV avec le Bouclier de Doran, et recall sur une vague poussée pour le Sceau noir."
+    ],
+    "mid": [
+      "Niveau 6 : Attraction lunaire (R) t'attire et te ralentit, puis une frappe tombe autour d'elle après un court délai. Garde Shunpo pour sortir de la zone avant la frappe, sur un sbire ou une dague loin d'elle.",
+      "Ne lance pas le Lotus mortel (R) avant son ultime : l'attraction coupe la canalisation. Le sien a 100 s de cooldown au rang 1, le tien 75 : ta fenêtre s'ouvre juste après qu'elle l'a utilisé.",
+      "À mi-vie, elle te plonge sous ta tour dès que le Q touche. Reste hors de portée du Q quand tu es entamé, ou recall : ne compte pas sur la tour pour te sauver.",
+      "Elle nettoie vite ses vagues et part en escarmouche. Suis-la, mais entre après son Attraction lunaire : son ultime fait plus de dégâts à chaque champion attiré en plus."
+    ],
+    "late": [
+      "En teamfight, elle plonge avec Q, E puis Attraction lunaire au milieu de ton équipe. Laisse-la entrer : son ultime parti, elle n'a plus rien pour couper ton Lotus mortel.",
+      "Ne reste pas collé à tes alliés quand elle cherche l'angle : chaque champion attiré en plus augmente les dégâts de sa frappe.",
+      "Elle encaisse mieux que leurs carries. Sauf si elle est déjà basse, passe à côté d'elle et prends ton premier reset sur leur backline."
+    ]
+  },
+  "trading": [
+    "Trade seulement après un Croissant lunaire raté. Si elle fait quand même Rush lunaire sans marque, il part pour 22 s au rang 1 : garde tes distances et punis chaque Q raté jusqu'à son retour.",
+    "Son bouclier se renforce si ses trois sphères explosent sur toi : quand elle l'active, sors du contact avec la vitesse du W, laisse-le se terminer, puis reviens.",
+    "N'accepte pas l'échange aux autos : après un sort, sa vitesse d'attaque grimpe et son coup renforcé frappe en zone. Tes trades durent le temps d'une dague, pas plus.",
+    "Ne Shunpo pas sur une dague proche d'elle quand son Q est disponible : elle le lance sur ton point d'arrivée et enchaîne."
+  ],
+  "killWindow": [
+    "Avant 6 : pas de kill sans grosse avance ou sans ton jungler. Tu punis un Q raté par un trade court, rien de plus.",
+    "Après 6 : Croissant lunaire raté, bouclier terminé, Attraction lunaire en cooldown. All-in complet avec Embrasement.",
+    "Elle a plongé avec tout, Q, E, W et ultime, et tu as survécu en sortant de la zone : retourne-toi. Elle n'a plus rien pendant plusieurs secondes et ton Lotus mortel ne peut plus être coupé."
+  ],
+  "enemyPlan": "Diana veut te toucher avec le Croissant lunaire, puis te sauter dessus au Rush lunaire sans cooldown et gagner l'échange avec le bouclier et les sphères de Corps célestes. Au niveau 6, elle ajoute Attraction lunaire pour te tuer en un combo ou couper ton Lotus mortel. Dès que tu es à mi-vie, elle te plonge sous ta tour.",
+  "track": [
+    { "key": "Q", "why": "Touché, son Rush lunaire est gratuit et elle te saute dessus. Raté, elle n'a plus d'engage sûr : c'est ton moment de trade." },
+    { "key": "R", "why": "Elle t'attire et coupe ton Lotus mortel. Ne lance ton ultime qu'après le sien." },
+    { "key": "W", "why": "Bouclier et sphères : tant qu'ils tournent, tu perds l'échange. Attends la fin pour entrer." }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel avant son Attraction lunaire : attiré, ultime coupé, et sa frappe te tombe dessus.",
+    "Répondre à son engage au lieu de sortir : bouclier actif, tu perds l'échange à chaque fois avant 6.",
+    "Shunpo sur une dague près d'elle alors que son Croissant lunaire est disponible."
+  ],
+  "quiz": [
+    {
+      "q": "Diana vient de rater son Croissant lunaire au niveau 4. Que peux-tu faire ?",
+      "a": "Un trade court : Q, Shunpo sur la dague, auto, W. Sans marque, son Rush lunaire lui coûte 22 s de cooldown au rang 1. Ressors dès que son bouclier s'active."
+    },
+    {
+      "q": "Elle t'attire avec Attraction lunaire. Quelle est ta priorité ?",
+      "a": "Sortir de la zone autour d'elle avant la frappe, qui tombe après un court délai : Shunpo sur un sbire, une dague ou un allié éloigné."
+    },
+    {
+      "q": "Quand ton Lotus mortel est-il sûr contre elle ?",
+      "a": "Juste après son Attraction lunaire : 100 s de cooldown au rang 1. Tant qu'elle l'a, son attraction coupe ta canalisation."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "mobatrainer-katarina", "ronges1-katarina-sheet-s12", "mooostache-mobafire-2019", "lolalytics-emerald-plus", "lol-wiki-diana"]
+}

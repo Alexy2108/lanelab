@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Aurora",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable après un début à subir. Elle te domine au niveau 1 avec sa portée, mais elle n'a aucun contrôle pour arrêter ton all-in, et tu gagnes le duel ensuite.",
+  "keys": [
+    "Niveau 1 : aucun trade. Reste hors de portée du Maléfice (Q), last-hit au Q et garde tes PV.",
+    "Niveaux 2 et 3 : trade court dès que son Sortilège (E) est parti, puis ressors au W avant sa réponse.",
+    "Garde ton Lotus mortel pour le moment où Derrière le voile (W) est en cooldown : 22 secondes au rang 1."
+  ],
+  "danger": "Maléfice (Q), Sortilège (E), auto : au troisième coup, Abjuration spirituelle fait des dégâts bonus et la soigne. Répété aux niveaux 1 à 3, tu sors de la lane.",
+  "window": "Sortilège (E) parti : 15 s au rang 1 sans ralentissement ni recul pour elle. All-in quand Derrière le voile (W) est aussi en cooldown, 22 s au rang 1.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sceau noir au premier retour. Téléportation possible à la place de l'Embrasement si son poke te sort souvent de lane, mais tu y perds ton kill des niveaux 3 à 6."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle est plus forte que toi. Un Maléfice (Q) qui touche compte deux fois, l'aller puis le rappel : une auto de plus et son passif part. Sors de la ligne et last-hit au Q.",
+      "Niveau 2 : trade à l'Électrocution. Q sur un sbire devant elle, Shunpo (E) sur la dague, auto, puis tu ressors. Fais-le quand son Sortilège (E) vient de partir, sinon elle te ralentit et recule.",
+      "Niveau 3 : même trade, et tu ressors avec la vitesse du W. Deux échanges gagnés et c'est elle qui doit reculer : elle est fragile et n'a que le soin de son passif.",
+      "Elle pousse vite. Prends les sbires sous ta tour sans avancer quand tu ne la vois pas : Derrière le voile (W) la rend invisible un instant, le temps de te placer son combo."
+    ],
+    "mid": [
+      "Aucun contrôle dur dans son kit : rien ne coupe ton Lotus mortel (R). Elle ne peut qu'en sortir, d'un saut avec Derrière le voile ou en traversant la zone de son ultime.",
+      "Entre les mondes (R) : elle bondit, l'onde de choc ralentit, puis une zone se forme. Son bord ralentit ceux qui le touchent à pied, mais ton Shunpo passe par-dessus.",
+      "Dans sa zone, tu es au contact avec elle : si son W est parti, c'est toi qui gagnes. Garde un Shunpo pour la suivre quand elle se téléporte d'un bord à l'autre.",
+      "Avec les niveaux et ton premier objet, tu gagnes le duel. Ne lui laisse pas le temps de respirer : trade à chaque Sortilège dépensé sur la vague."
+    ],
+    "late": [
+      "En teamfight, elle pose sa zone sur ton équipe et joue sur les bords. Arrive après, au Shunpo, par l'extérieur : elle est fragile, c'est une bonne première cible une fois son W parti.",
+      "Son W se recharge quand elle participe à un kill. Si ton équipe perd le début du fight, elle enchaîne les sauts : n'entre pas dans un fight déjà perdu.",
+      "En sidelane, tu la bats en duel vers les niveaux 9 à 11, selon un joueur Aurora haut elo. Avant, ne la poursuis pas dans son brouillard."
+    ]
+  },
+  "trading": [
+    "Trade court seulement après son Sortilège : Q sur un sbire devant elle, Shunpo sur la dague, auto, W, recule. Sans lui, elle ne peut ni te ralentir ni se décaler.",
+    "Touché par le Sortilège, tu es très ralenti pendant un instant : n'avance pas, elle enchaîne Maléfice et auto pour son troisième coup.",
+    "Maléfice et Sortilège partent en ligne droite. Esquives-en au moins un des deux, à pied ou au Shunpo sur une dague de côté : si tu prends les deux, le trade est perdu.",
+    "Ne la suis pas quand elle disparaît avec son W près d'un buisson ou de la rivière : elle revient sur toi avec tout son combo prêt."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Sortilège et Derrière le voile en cooldown, elle sous les deux tiers de sa vie. All-in sans ultime avec Embrasement, elle n'a plus rien pour s'éloigner.",
+    "Niveau 6 : son W est parti. All-in complet, ramasse tes deux dagues puis Lotus mortel. Elle n'a aucun moyen de l'interrompre.",
+    "Elle utilise son W pour avancer et te surprendre : encaisse, puis rentre. Elle n'a plus de sortie pendant 22 secondes au rang 1."
+  ],
+  "enemyPlan": "Aurora veut te harceler dès le niveau 1 avec sa portée : Maléfice, Sortilège, auto, trois coups qui déclenchent son passif et la soignent. Elle garde le Sortilège pour te ralentir et reculer quand tu Shunpo, et Derrière le voile pour disparaître. Tu la bats en duel plus tard : elle doit prendre son avance tôt, puis jouer les fights autour de sa zone.",
+  "track": [
+    { "key": "W", "why": "Sa sortie : saut, invisibilité, vitesse. Tant qu'elle l'a, elle quitte la zone de ton Lotus mortel. En cooldown, elle est à toi." },
+    { "key": "E", "why": "Son ralentissement et son recul. Parti : elle ne peut plus te décrocher, c'est le moment du trade court." },
+    { "key": "R", "why": "Sa zone lui permet de se téléporter hors de portée. Utilisée, il ne lui reste que son W pour fuir pendant plus de deux minutes au rang 1." }
+  ],
+  "mistakes": [
+    "Trade au niveau 1 ou avancer pour un sbire à l'auto : elle place ses trois coups et tu commences la lane à mi-vie.",
+    "Lancer le Lotus mortel alors qu'elle a encore Derrière le voile : elle saute hors de la zone et tu as dépensé ton ultime.",
+    "Shunpo sur elle quand son Sortilège est disponible : ralenti, tu regardes partir une cible qui recule en te tapant."
+  ],
+  "quiz": [
+    {
+      "q": "Quel sort d'Aurora attends-tu avant ton trade court des niveaux 2 et 3 ?",
+      "a": "Le Sortilège (E), 15 secondes de cooldown au rang 1. C'est lui qui te ralentit et la fait reculer. Une fois parti : Q, Shunpo sur la dague, auto, et tu ressors au W."
+    },
+    {
+      "q": "Aurora peut-elle interrompre ton Lotus mortel ?",
+      "a": "Non, elle n'a aucun contrôle dur. Elle peut seulement en sortir : saut de Derrière le voile ou téléportation dans la zone de son ultime. Lance-le quand son W est en cooldown."
+    },
+    {
+      "q": "Elle a posé la zone de son ultime et tu veux en sortir ou y entrer. Comment ?",
+      "a": "Au Shunpo, sur une dague, un sbire ou un champion : le bord ne ralentit que ceux qui le touchent à pied. Traverser en marchant te ralentit fortement."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "lolalytics-emerald-plus", "mobatrainer-katarina", "lol-wiki-aurora", "auroraaddict-mobafire-aurora"]
+}

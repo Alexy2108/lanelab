@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Azir",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Lane très dure face à un bon Azir : soldats et ultime t'interdisent l'all-in. Mais matchup dans ta moyenne (52,7 %) : il se punit, et tu gagnes par les roams.",
+  "keys": [
+    "Ne farme jamais à portée d'un soldat de sable. Last-hit au Q, et laisse les sbires qu'il garde.",
+    "Shunpo sur lui à l'instant où il lance Sables conquérants (Q) : ses soldats partent loin de lui.",
+    "Pas de Lotus mortel (R) tant qu'il a son ultime : le mur te repousse et coupe la canalisation."
+  ],
+  "danger": "Partition impériale (R), 120 s au rang 1 : le mur de soldats te repousse, coupe ton Lotus mortel et te barre la route 5 s. Près de sa tour, il t'envoie dessous.",
+  "window": "Soldats envoyés loin de lui au Q et Sables mouvants (E) en cooldown (22 s au rang 1). À partir du 6, seulement si son ultime est parti aussi.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "runesNote": "Second souffle à la place de Plaque d'os : ses soldats te touchent à chaque sbire, c'est une lane de poke.",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "ap-burst",
+    "buildNote": "Sceau noir au premier retour. Tes kills viennent des roams : garde Embrasement pour eux, pas pour un all-in forcé au mid."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il pose un soldat avec son W (Dresse-toi !) et te frappe dès que tu entres dans sa zone. Les coups du soldat traversent en ligne : ne te mets pas derrière un sbire aligné avec lui.",
+      "Un soldat dure 10 s. Regarde où ils sont, pas où est Azir : la zone dangereuse est autour de chaque soldat. Avance quand il disparaît, recule quand il en repose un.",
+      "Niveau 2 : ta seule vraie fenêtre de lane, il n'a pas encore son dash. S'il envoie ses soldats sur toi au Q, Shunpo sur lui, auto, et ressors avant qu'il en repose un.",
+      "Laisse-le pousser. Près de ta tour, ses soldats disparaissent deux fois plus vite : c'est là que tu farmes le mieux, et il est loin de la sienne si ton jungler passe."
+    ],
+    "mid": [
+      "Niveau 6 : son ultime a 120 s de cooldown au rang 1, ton Lotus mortel 75 s. Tu ne lances le tien sur lui que si le sien est parti. Sinon tu le gardes pour un roam.",
+      "Ne saute pas sur lui près de sa tour sans sortie : le mur t'enferme dessous. Pose une dague de ton côté avant d'entrer, ou garde le Saut éclair : Shunpo sur la dague te fait repasser le mur.",
+      "Plan par défaut : pousse la vague au Q et au W, puis descends bot avec ton ultime. Ne force rien au mid, c'est sur les côtés que tu prends ton avance.",
+      "S'il utilise Partition impériale pour une escarmouche ou pour te repousser, note l'heure : pendant deux minutes, un Q mal placé de sa part devient un all-in complet pour toi."
+    ],
+    "late": [
+      "En teamfight, il garde son ultime pour renvoyer celui qui plonge sur lui ou sur son ADC. Attends de voir le mur sortir avant d'entrer, ou entre sur une cible loin de lui.",
+      "Ne canalise jamais le Lotus mortel dans la zone de ses soldats : il te frappe sans bouger et te ralentit au Q.",
+      "Il devient très fort avec les objets. Ton avance prise en roam doit se convertir vite en objectifs : plus la partie dure, plus ses soldats pèsent."
+    ]
+  },
+  "trading": [
+    "Fenêtre : il envoie ses soldats sur toi avec Sables conquérants. Shunpo sur lui dans la foulée : tu esquives les soldats et il n'en a plus à côté de lui. Q, auto, Préparation (W), ressors.",
+    "Compte ses soldats : il en garde deux en réserve au maximum. Deux soldats posés sur la vague, il ne peut plus en poser un à ses pieds quand tu arrives.",
+    "S'il a Sables mouvants, il fuit vers un soldat avec un bouclier. Ne le poursuis pas au milieu de ses soldats : prends ce que tu as pris et recule.",
+    "Ne trade pas aux autos dans sa vague, même avec Conquérant. Chaque seconde passée près d'un soldat te coûte plus que ce que tu lui fais."
+  ],
+  "killWindow": [
+    "Avant le 6 : soldats loin de lui, dash en cooldown, lui déjà entamé. E, auto, W, dague du W, Q, Shunpo sur la dague, Embrasement. Loin de sa tour seulement.",
+    "Après le 6 : il faut en plus que son ultime soit en cooldown. Avec le mur disponible, tu ne le tues pas seul.",
+    "Ton kill le plus sûr est en bas : sa botlane entamée, lui encore au mid en train de pousser."
+  ],
+  "enemyPlan": "Azir pose un soldat près de la vague et te frappe à travers tes sbires chaque fois que tu viens last-hit. Il envoie ses soldats sur toi au Q pour te ralentir et enchaîner. Si tu sautes sur lui, il fuit vers un soldat avec Sables mouvants ou te renvoie avec son mur, sous sa tour si possible. Il veut farmer tranquille : il devient très fort avec les objets.",
+  "track": [
+    { "key": "R", "why": "Disponible, il annule ton all-in et ton Lotus mortel. Utilisé, il n'a plus que son dash pour t'échapper : c'est ta vraie fenêtre." },
+    { "key": "E", "why": "Son bouclier et sa fuite vers un soldat. En cooldown, un Azir sans soldat à côté de lui ne peut plus partir." },
+    { "key": "Q", "why": "Quand il l'utilise, ses soldats quittent sa position. C'est le signal pour Shunpo sur lui." }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel alors qu'il a son ultime : repoussé, ultime coupé, et tu prends ses soldats sur le chemin du retour.",
+    "Aller last-hit au corps à corps dans la zone d'un soldat pour ne pas perdre un sbire.",
+    "Sauter sur lui près de sa tour sans dague de sortie ni Saut éclair : le mur t'enferme sous la tour."
+  ],
+  "quiz": [
+    {
+      "q": "Azir vient d'envoyer ses deux soldats sur toi avec Sables conquérants. Que fais-tu ?",
+      "a": "Shunpo sur lui tout de suite : tu sors de la zone des soldats et il n'en a plus à côté de lui. Trade court. Tu ne vas au bout que si son dash et son ultime sont en cooldown."
+    },
+    {
+      "q": "Niveau 6, il est à mi-vie et n'a pas utilisé son ultime. Tu lances le Lotus mortel ?",
+      "a": "Non. Partition impériale te repousse et coupe la canalisation. Garde ton ultime pour un roam, ou pour le moment où le sien est en cooldown (120 s au rang 1)."
+    },
+    {
+      "q": "Où et comment farmes-tu contre lui ?",
+      "a": "Au Q à distance, hors de la zone et de la ligne de ses soldats. Laisse la vague venir à ta tour : ses soldats y disparaissent deux fois plus vite."
+    }
+  ],
+  "sources": [
+    "kazuki-mobafire-26-23",
+    "principeq-mobafire-26-15",
+    "mobatrainer-katarina",
+    "lolalytics-emerald-plus",
+    "lol-wiki-azir"
+  ]
+}

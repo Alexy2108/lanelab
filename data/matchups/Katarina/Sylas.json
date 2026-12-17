@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Sylas",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : ses échanges longs et le soin de Régicide (W) le favorisent. Mais le matchup se gagne (54,6 %) : tue-le dès que la chaîne de son E est ratée.",
+  "keys": [
+    "Garde un sbire entre lui et toi : la chaîne d'Évasion / Enlèvement (E) s'arrête sur le premier ennemi touché.",
+    "Trade court puis ressors : chaque sort lui charge une auto renforcée, tout échange qui dure est pour lui.",
+    "Après 6, s'il canalise ton Lotus mortel (R) volé, Shunpo (E) hors de la zone tout de suite."
+  ],
+  "danger": "Évasion / Enlèvement (E), 13 s au rang 1 : la chaîne t'étourdit, il arrive sur toi, te projette en l'air et déroule son combo. Elle coupe aussi ton Lotus mortel.",
+  "window": "Enlèvement raté ou utilisé : un peu moins de 13 s au rang 1 sans étourdissement, le cooldown part dès l'Évasion. Mieux si Régicide (W) est parti : ni soin ni dash.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "ignite"],
+    "start": "dark-seal",
+    "build": "ap-burst",
+    "buildNote": "Sandales de Mercure s'il prend l'avantage en lane : presque tous ses dégâts sont magiques. Sinon, Chaussures de sorcier."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il est au corps à corps. Lame rebondissante (Q) sur lui quand il vient last-hit, sans avancer. Ne reste pas près des sbires qu'il frappe : son auto chargée par Volée de pétricite (P) tape en zone autour de lui.",
+      "Niveau 2 : trade court. Q, Shunpo (E) sur la dague, auto, et tu ressors avant qu'il ait enchaîné deux sorts.",
+      "Niveau 3 : il a son combo complet. Évasion / Enlèvement (E) pour t'étourdir, Régicide (W), Croix du forçat (Q), une auto renforcée entre chaque sort. Reste derrière un sbire et n'entre plus tant que l'Enlèvement est disponible.",
+      "S'il rate l'Enlèvement, c'est ton all-in du niveau 3 : Shunpo, auto, Préparation (W), dagues, et Embrasement dès qu'il passe sous la moitié de ses PV pour réduire le soin de Régicide."
+    ],
+    "mid": [
+      "Niveau 6 : Détournement (R) vole ton Lotus mortel, 80 s de cooldown au rang 1. S'il le canalise sur toi, Shunpo sur un sbire ou une dague hors de la zone, puis reviens quand il a fini : ses sorts d'engage sont déjà partis.",
+      "Ton propre Lotus mortel (R) : jamais tant que l'Enlèvement est disponible. L'étourdissement de la chaîne coupe ta canalisation.",
+      "Régicide descend à 6 s de cooldown au rang 5 : plus la partie avance, moins tu peux jouer sur son absence. Ta vraie fenêtre devient l'Enlèvement.",
+      "Il roam pour voler l'ultime de ton jungler ou de ton support. Préviens et suis-le : en escarmouche, entre après son Enlèvement, sur la cible qu'il a déjà entamée."
+    ],
+    "late": [
+      "En teamfight, il plonge au milieu avec un ultime volé et garde l'Enlèvement pour le premier qui approche. Laisse-le entrer sur ta frontline, puis saute sur leur backline : il est alors derrière toi.",
+      "S'il lance un Lotus mortel volé au milieu de ton équipe, sors de la zone au Shunpo. Tant qu'il canalise, il ne bouge pas : cible facile pour les contrôles de tes alliés.",
+      "Il encaisse et se soigne : ne le prends pas comme premier reset, sauf s'il est déjà bas. Ton Lotus mortel et l'Embrasement réduisent ses soins."
+    ]
+  },
+  "trading": [
+    "Trade court quand l'Enlèvement vient de partir : Q sur un sbire devant lui, Shunpo sur la dague, auto, W, recule.",
+    "Compte ses sorts : chacun lui stocke une auto renforcée. S'il vient d'en lancer deux ou trois sur la vague, n'entre pas, ses prochaines autos font la moitié de son combo.",
+    "Quand il fait Évasion vers toi, la chaîne arrive juste après : décale-toi derrière un sbire ou Shunpo sur le côté au moment où elle part. Ton Shunpo gardé pour ça vaut plus qu'un Shunpo d'engage.",
+    "Ne reste pas collé à ses sbires pour farmer : ses autos renforcées frappent en zone et te pokent sans qu'il dépense un sort sur toi."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Enlèvement raté, lui sous la moitié de ses PV. All-in sans ultime, Embrasement tôt : le soin de Régicide grossit quand il lui manque des PV.",
+    "Après 6 : Enlèvement utilisé, puis all-in complet. S'il a déjà volé et lancé ton ultime, il n'a plus rien pour répondre à ton Lotus mortel.",
+    "Méfie-toi du Sylas presque mort : c'est là que Régicide le soigne le plus. Garde une dague ou l'Embrasement pour finir avant qu'il saute sur toi."
+  ],
+  "enemyPlan": "Sylas veut te toucher avec la chaîne de l'Enlèvement dès qu'aucun sbire ne te couvre, puis enchaîner sorts et autos renforcées en se soignant avec Régicide. Il gagne tout échange qui dure. Au niveau 6, il vole ton Lotus mortel et le canalise sur toi pendant que tu es étourdi ou ralenti. Ensuite il roam pour voler les ultimes de tes alliés.",
+  "track": [
+    { "key": "E", "why": "Son étourdissement : il lance son combo et coupe ton Lotus mortel. Disponible, reste derrière un sbire. Parti, tu peux entrer." },
+    { "key": "W", "why": "Son dash ciblé et son soin. En cooldown, il perd l'échange et ne peut plus remonter ses PV." },
+    { "key": "R", "why": "Il vole ton Lotus mortel. S'il le canalise sur toi, sors de la zone au Shunpo au lieu de finir ton combo." }
+  ],
+  "mistakes": [
+    "Lancer le Lotus mortel avec son Enlèvement disponible : étourdi, projeté en l'air, ultime coupé.",
+    "Rester au corps à corps après ton trade : chaque sort lui donne une auto renforcée, et Régicide lui rend les PV que tu as pris.",
+    "Rester dans son Lotus mortel volé pour finir ton combo au lieu de Shunpo dehors."
+  ],
+  "quiz": [
+    {
+      "q": "Sylas vient de rater la chaîne de l'Enlèvement au niveau 4. Tu fais quoi ?",
+      "a": "Tu entres : un peu moins de 13 s au rang 1 sans étourdissement en face. Shunpo, auto, W, dagues, et Embrasement tôt pour réduire le soin de Régicide."
+    },
+    {
+      "q": "Niveau 6 : il canalise ton Lotus mortel volé sur toi. Ta réaction ?",
+      "a": "Shunpo sur un sbire, une dague ou un allié hors de la zone. Tant qu'il canalise il ne bouge pas, et ses sorts d'engage sont déjà partis : c'est à toi de rejouer."
+    },
+    {
+      "q": "Pourquoi éviter les échanges longs contre lui ?",
+      "a": "Chaque sort lui donne une charge de Volée de pétricite, donc une auto renforcée en zone, et Régicide le soigne davantage quand il est bas. Il gagne tout ce qui dure."
+    }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "mobatrainer-katarina", "ronges1-katarina-sheet-s12", "mooostache-mobafire-2019", "lolalytics-emerald-plus", "lol-wiki-sylas"]
+}

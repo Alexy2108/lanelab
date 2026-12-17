@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "me": "Katarina",
+  "enemy": "Kassadin",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Tu domines la lane jusqu'au niveau 5, il gagne la partie après le 11 (47,9 % de winrate). Prends ton avance tôt, en AD, et finis avant qu'il scale.",
+  "keys": [
+    "Avant le niveau 6, zone-le et all-in dès que l'Orbe du Néant (Q) est parti : il n'a aucun dash.",
+    "Jamais de Lotus mortel (R) tant que l'Orbe du Néant est disponible : ciblé, il coupe ta canalisation.",
+    "Après son niveau 6, ne le chasse plus : pousse, roam bot et joue les objectifs avant son niveau 11."
+  ],
+  "danger": "Orbe du Néant (Q) : sort ciblé qui interrompt ton Lotus mortel et lui donne un bouclier anti-magie. Après le niveau 6, Fissure (R) le sort de toutes tes dagues.",
+  "window": "Orbe du Néant (Q) lancé, sur toi ou sur un sbire : 9 s au rang 1 sans interruption possible. Avant le niveau 6, all-in. Après, il faut aussi Fissure (R) utilisée.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-blade",
+    "build": "ad-onhit",
+    "buildNote": "Tes autos, le Tueur de krakens et la Lame du roi déchu font des dégâts physiques : ils ignorent sa Pierre du Néant (P) et le bouclier de l'Orbe, qui n'absorbe que la magie."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il est au corps à corps et last-hit à l'Orbe du Néant (Q) pour ne pas approcher. Lame rebondissante (Q) dès qu'il vient sur un sbire, et une auto s'il reste à portée.",
+      "Niveau 2 : Préparation (W), comme le prévoit ton guide face à lui. La vitesse te colle à lui pour deux ou trois autos et la dague retombe sur vous. Shunpo (E) d'abord seulement s'il est déjà à tuer.",
+      "Niveau 3 : Shunpo et all-in complet dès que l'Orbe vient de partir. Shunpo, auto, W, dague, Q, Embrasement. Il n'a ni dash ni soin avant le niveau 6.",
+      "Garde la vague de ton côté de la rivière : il doit avancer loin de sa tour pour chaque sbire. Chaque sbire et chaque niveau que tu lui refuses retarde son niveau 6."
+    ],
+    "mid": [
+      "Niveau 6 : Fissure (R) est un blink à 5 s de cooldown au rang 1. Il sort de tes dagues et de ton Lotus mortel (R) quand il veut : seul, tu ne le tues plus sans contrôle allié.",
+      "Chaque Fissure rapprochée double son coût en mana pendant 15 s. S'il vient d'en enchaîner deux ou trois pour te poursuivre, il n'a plus de quoi fuir : c'est là que tu te retournes.",
+      "Ne le chasse pas sous sa tour. Pousse la vague, descends bot avec ton ultime : il est encore faible aux niveaux 6 à 10 et ses réponses lui coûtent du mana.",
+      "Force les dragons et les larves du Néant avec ton équipe pendant cette fenêtre. Ton avance doit devenir des objectifs avant son niveau 11, où Fissure passe à 3,5 s."
+    ],
+    "late": [
+      "Au niveau 16, Fissure revient en 2 s : il saute sur tes carries et ressort. Ne le poursuis pas, joue le fight autour de lui et prends tes resets sur les autres.",
+      "Il garde l'Orbe pour couper ton Lotus mortel. Attends de le voir partir sur un allié avant de canaliser : au rang 5, tu as 7 s.",
+      "En AD à l'impact, tu n'as pas besoin de l'ultime pour peser : colle une cible aux autos et aux dagues, et garde le Lotus mortel pour l'instant où son Orbe est en cooldown."
+    ]
+  },
+  "trading": [
+    "Punis chaque last-hit : il vient au corps à corps ou dépense l'Orbe sur un sbire. Dans le premier cas, Q et auto. Dans le second, tu as 9 s au rang 1 pour entrer.",
+    "Le bouclier de l'Orbe ne dure que 1,5 s et n'absorbe que la magie. Ne gaspille pas tes dagues dedans : auto d'abord, dague ensuite, ou attends qu'il tombe.",
+    "Lame éthérée (W) renforce sa prochaine auto et lui rend du mana, bien plus sur un champion. Quand il l'active, recule d'un pas, puis reviens trader : 7 s de cooldown.",
+    "Tes sorts lancés près de lui accélèrent le retour de Pulsation (E), son cône qui ralentit. Après un long échange, attends-toi à le prendre et garde Shunpo pour rester collé."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Orbe du Néant utilisé, all-in complet avec Embrasement. C'est ta meilleure fenêtre de la partie : il ne peut ni fuir, ni couper ton ultime.",
+    "Après le niveau 6 : seulement s'il vient d'utiliser Fissure ET l'Orbe, ou avec un contrôle de ton jungler. Sinon il sort de ta zone en un blink."
+  ],
+  "enemyPlan": "Kassadin veut traverser les cinq premiers niveaux sans mourir : il last-hit à l'Orbe du Néant, abandonne des sbires et attend son niveau 6. Avec Fissure, il esquive tes dagues et te harcèle sans risque, et il garde l'Orbe pour couper ton Lotus mortel. Son vrai but est le niveau 11 puis 16, où Fissure revient presque sans arrêt et où il tue tes carries.",
+  "track": [
+    { "key": "Q", "why": "Ciblé : il coupe ton Lotus mortel et le protège de la magie 1,5 s. Utilisé : 9 s au rang 1 pour all-in sans interruption." },
+    { "key": "R", "why": "Blink à cooldown très court : il sort de tes dagues et de ton ultime. Enchaîné, son coût en mana double à chaque fois." },
+    { "key": "E", "why": "Cône qui ralentit. Les sorts lancés près de lui, les tiens compris, accélèrent son retour." }
+  ],
+  "mistakes": [
+    "Jouer la lane passivement : c'est lui qui scale. Chaque sbire que tu lui laisses avant le niveau 6 se paie après le 11.",
+    "Lancer le Lotus mortel alors que l'Orbe du Néant est disponible : sort ciblé, canalisation coupée, aucune esquive possible.",
+    "Le poursuivre au Shunpo après son niveau 6 : il Fissure hors de portée, tu es loin de ta tour sans sortie, et son jungler arrive."
+  ],
+  "quiz": [
+    { "q": "Pourquoi le build AD à l'impact contre Kassadin ?", "a": "Sa Pierre du Néant (P) réduit les dégâts magiques et le bouclier de l'Orbe n'absorbe que la magie. Tes autos, le Tueur de krakens et la Lame du roi déchu font des dégâts physiques : ils passent à travers les deux." },
+    { "q": "Quel sort apprendre au niveau 2 contre Kassadin, et quand all-in ?", "a": "Préparation au niveau 2, Shunpo au niveau 3. All-in complet dès que l'Orbe du Néant vient de partir : 9 s au rang 1 où il ne peut ni couper ton ultime, ni se protéger." },
+    { "q": "Il est niveau 6 et tu ne l'as pas tué. Quel est ton plan ?", "a": "Ne plus le chasser : Fissure le sort de tout. Pousse la vague, roam bot avec ton ultime et transforme ton avance en objectifs avant son niveau 11." }
+  ],
+  "sources": ["kazuki-mobafire-26-23", "ronges1-katarina-sheet-s12", "mooostache-mobafire-2019", "lolalytics-emerald-plus", "lol-wiki-kassadin", "sko585-mobafire-katablade"]
+}
