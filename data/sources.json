@@ -1,5 +1,38 @@
 [
   {
+    "id": "acee1-mobafire-26-18",
+    "title": "[ALL MATCHUPS] [26.18] Acee1's Zed Guide (Mobafire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/all-matchups-26-18-acee1s-zed-guide-650580",
+    "kind": "guide",
+    "champions": [
+      "Zed"
+    ],
+    "author": "Kazuki Shroudo (crédité à Acee1)",
+    "note": "2026-09, patch 26.18"
+  },
+  {
+    "id": "aikopanda-mobafire-26-24",
+    "title": "Master your Shadows | AikoZed | Grandmaster Guide (Mobafire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/master-your-shadows-aikozed-grandmaster-652800",
+    "kind": "guide",
+    "champions": [
+      "Zed"
+    ],
+    "author": "AikoPanda",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "anguish-mobafire-akali-26-24",
+    "title": "Anguish 2000LP GrandMasters EUW / Challenger EUNE Akali mid/top guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-20-anguish-2000lp-grandmasters-euw-challenger-eune-akali-mid-top-s16-guide-every-matchup-item-rune-explained-625064",
+    "kind": "guide",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Anguish333",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "auroraaddict-mobafire-aurora",
     "title": "The only Grandmaster Aurora guide you'll ever need (Rank 1 Aurora EUNE)",
     "url": "https://www.mobafire.com/league-of-legends/build/26-17-rank-1-aurora-eune-advanced-combos-the-only-grandmaster-aurora-guide-youll-ever-need-646363",
@@ -96,6 +129,17 @@
     ],
     "author": "Foxirion",
     "note": "2024-06, patch 14.12"
+  },
+  {
+    "id": "iwontdominatelol-mobafire-akali-26-18",
+    "title": "The Ultimate Guide to Akali the Rogue Assassin",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-18-the-ultimate-guide-to-akali-the-rogue-assassin-587802",
+    "kind": "guide",
+    "champions": [
+      "Akali"
+    ],
+    "author": "iwontdominatelol",
+    "note": "2026-09, patch 26.18"
   },
   {
     "id": "kazuki-mobafire-26-23",
@@ -769,6 +813,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolalytics-akali-build-26-24",
+    "title": "Lolalytics : Akali mid build, et Akali vs Galio (Émeraude+)",
+    "url": "https://lolalytics.com/lol/akali/build/?lane=middle",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lolalytics-emerald-plus",
     "title": "Lolalytics : winrates par matchup",
     "url": "https://lolalytics.com/",
@@ -837,6 +892,28 @@
     ],
     "author": "MatchupCoach.gg (no named author, possibly generated)",
     "note": "2026-09-23, patch 26.15"
+  },
+  {
+    "id": "metabot-akali-runes-26-24",
+    "title": "Metabot : Akali mid, runes (Émeraude+)",
+    "url": "https://metabot.gg/en/league/champion/Akali/runes?role=MIDDLE",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Metabot",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "metasrc-zed-mid-26-24",
+    "title": "METAsrc : Zed mid build 26.24",
+    "url": "https://www.metasrc.com/lol/build/zed/mid",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "METAsrc",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "mobafire-saiyan-samira",
@@ -969,6 +1046,17 @@
     "note": "patch S26"
   },
   {
+    "id": "mobalytics-zed-build-26-1",
+    "title": "Mobalytics : Zed builds",
+    "url": "https://mobalytics.gg/lol/champions/zed/build",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-01, patch 26.1"
+  },
+  {
     "id": "mobalytics-ziggs-vs-katarina-26-24",
     "title": "Mobalytics : Ziggs vs Katarina (mid), statistiques du matchup",
     "url": "https://mobalytics.gg/lol/champions/ziggs/counters/mid/vs-katarina",
@@ -1013,12 +1101,34 @@
     "note": "2019-11-25, patch unknown (2019)"
   },
   {
+    "id": "opgg-akali-mid-26-24",
+    "title": "OP.GG : Akali mid, runes, objets et départs (Émeraude+)",
+    "url": "https://op.gg/lol/champions/akali/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "opgg-katarina-mid-26-24",
     "title": "OP.GG : Katarina mid, runes et objets (Émeraude+)",
     "url": "https://op.gg/lol/champions/katarina/build/mid",
     "kind": "stats",
     "champions": [
       "Katarina"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-zed-mid-26-24",
+    "title": "OP.GG : Zed mid, runes et objets (Émeraude+), avec filtres par adversaire",
+    "url": "https://op.gg/lol/champions/zed/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Zed"
     ],
     "author": "OP.GG",
     "note": "2026-12, patch 26.24"
@@ -1093,6 +1203,17 @@
     "note": "2026-12"
   },
   {
+    "id": "skill-capped-akali-26-23",
+    "title": "Akali Mid Build Guide - Patch 26.23 (Skill-Capped)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/akali",
+    "kind": "guide",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Skill-Capped (écrit par des joueurs Challenger, non nommés)",
+    "note": "2026-12, patch 26.23"
+  },
+  {
     "id": "skill-capped-katarina-26-23",
     "title": "Katarina Mid Build Guide - Patch 26.23 (Skill-Capped)",
     "url": "https://www.skill-capped.com/lol/guides/builds/katarina",
@@ -1124,6 +1245,17 @@
     ],
     "author": "Skill-Capped (written by Challenger players, unnamed)",
     "note": "2026-12, patch 26.23, Challenger (claimed, unnamed)"
+  },
+  {
+    "id": "skill-capped-zed-26-23",
+    "title": "Zed Mid Build Guide - Patch 26.23 (Skill-Capped)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/zed/mid",
+    "kind": "guide",
+    "champions": [
+      "Zed"
+    ],
+    "author": "Skill-Capped (written by Challenger players, unnamed)",
+    "note": "2026-12, patch 26.23"
   },
   {
     "id": "sko585-mobafire-katablade",
@@ -1167,6 +1299,17 @@
     ],
     "author": "TurboSmurfs",
     "note": "2026-08, patch 26.16"
+  },
+  {
+    "id": "ugg-akali-mid-26-24",
+    "title": "U.GG : Akali mid build et rune sets (Émeraude+)",
+    "url": "https://u.gg/lol/champions/akali/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "ugg-ezreal-mid-26-24",
@@ -1235,6 +1378,17 @@
     "note": "2026-10, patch 26.21"
   },
   {
+    "id": "ugg-zed-mid-26-24",
+    "title": "U.GG : Zed mid build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/zed/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "v222-mobafire-26-14",
     "title": "[ALL MATCHUPS] [26.13] ZED Guide 2000LP+ EUW Challenger",
     "url": "https://www.mobafire.com/league-of-legends/build/all-matchups-26-13-zed-guide-2000lp-euw-challenger-652354",
@@ -1244,6 +1398,39 @@
     ],
     "author": "V222",
     "note": "2026-07 (updated 2026-07-17), patch 26.14, Challenger EUW (claimed, 2000 LP peak)"
+  },
+  {
+    "id": "wiki-akali-ability-data",
+    "title": "Akali ability data (League of Legends Wiki) : Twilight Shroud, Shuriken Flip, Perfect Execution",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Akali/Twilight_Shroud",
+    "kind": "wiki",
+    "champions": [
+      "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-bastionbreaker",
+    "title": "Bastionbreaker (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Bastionbreaker",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-dark-seal",
+    "title": "Dark Seal (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Dark_Seal",
+    "kind": "wiki",
+    "champions": [
+      "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "wiki-dragon-pit",
@@ -1262,6 +1449,28 @@
     "champions": [],
     "author": "League of Legends Wiki",
     "note": "2026-12"
+  },
+  {
+    "id": "wiki-first-strike",
+    "title": "First Strike (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/First_Strike",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-hextech-gunblade",
+    "title": "Hextech Gunblade (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Hextech_Gunblade",
+    "kind": "wiki",
+    "champions": [
+      "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-07, patch 26.24"
   },
   {
     "id": "wiki-katarina-death-lotus",
@@ -1289,5 +1498,38 @@
     "champions": [],
     "author": "League of Legends Wiki",
     "note": "2026-12"
+  },
+  {
+    "id": "wiki-shadowflame",
+    "title": "Shadowflame (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Shadowflame",
+    "kind": "wiki",
+    "champions": [
+      "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-zed-death-mark",
+    "title": "Zed, Death Mark (League of Legends Wiki, ability data)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Zed/Death_Mark",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-zed-living-shadow",
+    "title": "Zed, Living Shadow (League of Legends Wiki, ability data)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Zed/Living_Shadow",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
   }
 ]
