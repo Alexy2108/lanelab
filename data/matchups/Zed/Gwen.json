@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Gwen",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Tu la pokes avant le 6, puis sa brume te refuse la Marque de la mort et elle te bat sur la durée. 43,9 % sur peu de parties : prends ton avance tôt.",
+  "keys": [
+    "Avant le 6, poke au Shuriken-rasoir (Q) chaque fois qu'elle vient last-hit : elle n'a aucun sort à distance.",
+    "Brume sacrée (W) posée : sors et attends dehors. De l'extérieur tu ne peux pas la cibler, dedans elle a des résistances.",
+    "Trades courts uniquement : W, E, Q, et tu recules. Tout combat qui dure au contact est pour elle."
+  ],
+  "danger": "Rester au contact : chaque auto te retire une part de tes PV max et la soigne, et ses autos chargent Tchac, tchac ! (Q), dégâts bruts au centre du cône.",
+  "window": "Brume sacrée (W) en cooldown, 22 s au rang 1, avant son premier objet. Élan incisif (E) parti en plus : elle n'a plus de ruée pour te recoller.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Sandales de Mercure à la place des Bottes de lucidité si elle prend l'avantage : l'essentiel de ses dégâts est magique ou brut."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle est au corps à corps et n'a aucun sort à distance. Q sur elle à chaque last-hit, sans avancer. Reste hors de portée de ses autos : Mille coupures (P) te retire une part de tes PV max à chaque coup.",
+      "Niveaux 2 et 3 : ombre à côté d'elle, E, Q, et tu recules à pied. Elle perd les échanges en rafale et gagne tous ceux qui durent.",
+      "Brume sacrée (W) dure 4 s : de l'extérieur, tu ne peux pas la cibler, et dedans elle gagne armure et résistance magique. Recule, laisse-la finir, puis reviens.",
+      "Élan incisif (E) est une ruée courte qui lui donne portée d'auto et vitesse d'attaque : elle s'en sert pour te recoller après ton trade. Garde ton W pour repartir."
+    ],
+    "mid": [
+      "Niveau 6 : Marque de la mort quand sa brume est en cooldown, Embrasement dès le début pour réduire ses soins. Si elle active la brume pendant ton combo, reviens sur ton ombre au lieu de rester dedans.",
+      "Piqûre (R) lance des aiguilles en ligne, jusqu'à trois lancers en 8 s, qui ralentissent. Ralenti, échange avec ton ombre : elle n'a aucun contrôle dur pour bloquer ton W.",
+      "Avant son premier objet, c'est toi qui menaces. Pousse au Q, descends bot avec ton ultime et creuse l'écart sur la carte plutôt que sur elle.",
+      "Elle se soigne de ses coups sur toi : ne reste pas en lane à mi-vie en espérant la finir aux autos. Rentre, puis reviens avec ton avance."
+    ],
+    "late": [
+      "Avec deux objets, ne la prends plus en duel en sidelane : elle encaisse ton combo dans sa brume, puis te découpe.",
+      "En teamfight, elle plonge ta backline à l'abri dans sa brume. Pendant ce temps, prends leurs carries : elle est occupée et loin d'eux.",
+      "Si tu dois la tuer, attends la fin de la brume. Ta Marque de la mort et l'Embrasement passent alors en entier, et son soin est réduit."
+    ]
+  },
+  "trading": [
+    "Poke gratuit : Q quand elle s'avance pour un sbire. C'est elle qui doit venir au contact, pas toi.",
+    "Chaque auto sur toi ajoute un coup de ciseaux à son prochain Tchac, tchac ! (Q), et le centre du cône fait des dégâts bruts. Sors de l'axe du cône quand elle le lance.",
+    "Son Q a 6,5 s de cooldown au rang 1 : trade juste après qu'elle l'a lancé, elle n'a plus que ses autos.",
+    "N'entre jamais dans la brume pour finir un trade : tu es à sa portée, elle a ses résistances, et elle se soigne à chaque coup."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : brume en cooldown, elle sous les deux tiers de sa vie. W, E, Q, auto et Embrasement, puis tu ressors si elle ne meurt pas.",
+    "Niveau 6, avant son premier objet : brume partie. Marque de la mort, Embrasement, combo, puis retour sur ton ombre. Elle n'a rien pour t'arrêter.",
+    "Elle gaspille sa brume sur ton poke ou pour farmer sous pression : son cooldown de 22 s au rang 1 commence, et tout ton combo passe."
+  ],
+  "enemyPlan": "Gwen veut survivre aux premiers niveaux, puis t'imposer des combats longs : ruée avec Élan incisif, autos qui chargent ses ciseaux, puis Tchac, tchac ! centré sur toi, en se soignant à chaque coup. Elle garde Brume sacrée pour ta Marque de la mort et ton combo. Avec deux objets, elle te bat en duel et plonge ta backline à l'abri de sa brume.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Dans la brume, tu ne la cibles plus de l'extérieur et elle encaisse mieux. En cooldown : ta Marque de la mort passe en entier."
+    },
+    {
+      "key": "E",
+      "why": "Sa ruée pour te recoller. Utilisée : tu ressors librement après ton trade, elle n'a plus de ruée pour te suivre."
+    },
+    {
+      "key": "R",
+      "why": "Ses aiguilles ralentissent et la soignent. Garde ton W tant qu'elle peut les relancer : ralenti sans ombre, tu ne sors plus."
+    }
+  ],
+  "mistakes": [
+    "Rester au contact après ton combo pour la finir aux autos : c'est exactement le combat long qu'elle cherche.",
+    "Lancer la Marque de la mort avec sa brume prête : elle l'active, gagne ses résistances, et tu finis ton combo dans sa zone.",
+    "Jouer la lane lentement en attendant le 6 : ton avantage est avant son premier objet."
+  ],
+  "quiz": [
+    {
+      "q": "Gwen active Brume sacrée en plein trade. Que fais-tu ?",
+      "a": "Tu sors et tu attends dehors. La brume dure 4 s : de l'extérieur tu ne peux pas la cibler, et dedans elle gagne des résistances. Reviens quand elle s'est dissipée : 22 s de cooldown au rang 1."
+    },
+    {
+      "q": "Peut-elle bloquer ton W ou ton retour de R ?",
+      "a": "Non. Elle n'a aucun contrôle dur, seulement le ralentissement de Piqûre. Tant que tu gardes une ombre, tu ressors toujours."
+    },
+    {
+      "q": "Pourquoi garder tes trades courts contre elle ?",
+      "a": "Chaque auto de Gwen te retire une part de tes PV max et la soigne, et ses autos chargent ses ciseaux, avec des dégâts bruts au centre du cône. En rafale tu gagnes, sur la durée elle gagne."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-gwen",
+    "licetepepe-mobafire-gwen-mid",
+    "mobalytics-gwen-vs-zed-mid"
+  ]
+}

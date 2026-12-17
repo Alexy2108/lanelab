@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Veigar",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile (52,5 %) : ni dash ni soin, tu le pokes de loin avec ton ombre. Punis chaque cage ratée et ferme la partie avant qu'il empile sa puissance.",
+  "keys": [
+    "Poke au Shuriken-rasoir (Q) doublé par ton ombre quand son Coup malin (Q) part sur un sbire : il n'a ni dash ni soin.",
+    "Ne touche pas le bord de Profanation (E), il t'étourdit. Enfermé avec lui, reste au centre et continue ton combo.",
+    "Manteau de la nuit en 2e objet : son bouclier bloque la cage qu'il garde pour ta sortie de Marque de la mort."
+  ],
+  "danger": "Profanation (E) : toucher le bord t'étourdit 1,5 s au rang 1. Suivent Matière noire (W), Coup malin et, au 6, Explosion primordiale (R), plus forte sur une cible entamée.",
+  "window": "Coup malin parti sur un sbire, 6 s au rang 1 : trade W, E, Q. Cage utilisée ou ratée, 20 s de cooldown au rang 1 : all-in, et Marque de la mort au 6.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Manteau de la nuit en 2e objet, comme le prévoit le guide contre Veigar : son bouclier bloque la cage ou son ultime au moment où tu réapparais."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il veut finir ses sbires au Coup malin (Q) pour gagner de la puissance, et chaque sort qui te touche lui en donne aussi. Sors de la ligne : il touche les deux premières cibles.",
+      "Niveaux 2 et 3 : poke-le avec ton ombre à côté de lui puis Q, juste après son Coup malin. Il n'a ni dash pour te rattraper ni soin pour effacer ton poke.",
+      "Matière noire (W) tombe un peu plus d'une seconde après son lancement : bouge entre chaque sort, surtout quand tu es dans sa cage.",
+      "La cage se forme une demi-seconde après qu'il la lance. Sors avant qu'elle se ferme, ou reste à l'intérieur loin du bord : c'est en le traversant qu'on est étourdi."
+    ],
+    "mid": [
+      "Niveau 6 : Explosion primordiale (R) est ciblée et frappe plus fort sur une cible entamée. Ne reste pas en lane à bas PV, rentre avant qu'il t'achève.",
+      "Ta Marque de la mort : après sa cage, ou avec le Manteau de la nuit. Sinon il pose la cage autour de toi quand tu réapparais derrière lui.",
+      "Lancée pendant son incantation, ta Marque de la mort annule son ultime, mais il ne part pas en cooldown : il peut le relancer à ta sortie. Finis vite ou reviens sur ton ombre.",
+      "Il est immobile et farm souvent sous sa tour. Pousse, puis descends bot avec ton ultime : il n'a aucun dash pour suivre ton roam."
+    ],
+    "late": [
+      "Il empile sa puissance toute la partie et finit par tuer en un combo. Joue les objectifs tôt : pick, puis tour avec le Briseur de bastion.",
+      "En teamfight, attends que la cage parte sur ta frontline, puis entre par le côté : il est au fond et immobile, c'est ta cible.",
+      "Regarde ses objets avant ton ultime : avec un Sablier de Zhonya prêt, il annule ta marque. Attends qu'il le gaspille."
+    ]
+  },
+  "trading": [
+    "Signal du trade : Coup malin lancé sur un sbire. W à côté de lui, E, Q, et tu recules : son prochain Q n'arrive que 6 s plus tard au rang 1.",
+    "Cage disponible : poke au Q de loin, sans aller au contact. S'il la lance et la rate, c'est ton all-in.",
+    "Enfermé avec lui dans la cage : reste loin du bord et continue ton combo. Seul le bord étourdit.",
+    "Ne lui donne pas de charges gratuites : chaque Coup malin qui te traverse le rend plus fort pour toute la partie."
+  ],
+  "killWindow": [
+    "Niveaux 2 et 3 : son Q vient de partir et sa cage est en cooldown ou pas encore prise. W, E, Q, auto et Embrasement : il n'a que Saut éclair pour fuir.",
+    "Niveau 6 : cage partie, lui vers 60 %. Marque de la mort, combo, Embrasement, puis retour sur ton ombre avant qu'il relance son ultime.",
+    "Avec le Manteau de la nuit, tu peux entrer même cage disponible : le bouclier la prend, et il n'a plus rien pour t'arrêter."
+  ],
+  "enemyPlan": "Veigar veut farmer ses charges au Coup malin sans mourir et te toucher au passage pour gagner de la puissance. Il garde Profanation pour ta sortie de Marque de la mort : étourdi sur le bord, tu prends Matière noire, Coup malin et, après le 6, Explosion primordiale qui achève les cibles entamées. Plus la partie dure, plus il tue en un combo.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle dur et sa seule défense. En cooldown, plus rien pour t'arrêter, et seulement Saut éclair pour fuir : tu all-in."
+    },
+    {
+      "key": "R",
+      "why": "Ciblé, plus fort sur une cible entamée. Tant qu'il l'a, ne te bats pas à bas PV près de lui."
+    },
+    {
+      "key": "Q",
+      "why": "Son farm et son poke. Lancé sur un sbire, il n'a plus rien pour répondre à ton trade pendant quelques secondes."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort avec sa cage disponible et sans Manteau de la nuit : il t'enferme à ta sortie et son combo suit.",
+    "Rester en lane à bas PV après son niveau 6 : son ultime ciblé t'achève.",
+    "Jouer lentement parce que la lane est facile : chaque minute lui donne de la puissance, et il finit par te tuer en un combo."
+  ],
+  "quiz": [
+    {
+      "q": "Il lance Explosion primordiale et tu réponds par ta Marque de la mort pendant son incantation. A-t-il perdu son ultime ?",
+      "a": "Non. Si tu deviens impossible à cibler pendant son incantation, son ultime s'annule sans partir en cooldown. Il peut le relancer quand tu réapparais : finis vite ou reviens sur ton ombre."
+    },
+    {
+      "q": "Pourquoi le Manteau de la nuit en 2e objet contre lui ?",
+      "a": "Son bouclier bloque le prochain sort, souvent la cage qu'il pose à ta sortie de Marque de la mort. Sans cage, il n'a plus aucun contrôle."
+    },
+    {
+      "q": "Tu es enfermé dans sa cage avec lui. Que fais-tu ?",
+      "a": "Tu restes au centre et tu continues ton combo : seul le bord étourdit. Bouge pour esquiver Matière noire."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-veigar"
+  ]
+}

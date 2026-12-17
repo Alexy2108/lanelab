@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Yasuo",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane dure : il te colle par ta vague et Mur de vent mange tes shurikens. Mais 50,2 % sur près de 5 000 parties : survis, farme, punis ses erreurs.",
+  "keys": [
+    "Farme sur le côté de ta vague, jamais derrière : chaque sbire est un tremplin pour son Cercle tranchant (E).",
+    "Impulsion pleine : vide son bouclier au Shuriken-rasoir (Q) de loin, puis trade W, E, Q au Q suivant.",
+    "Pas de Marque de la mort (R) tant que Mur de vent (W) est prêt ou que sa tornade est chargée."
+  ],
+  "danger": "Tempête d'acier (Q) chargée en tornade : elle traverse la vague et te projette. En l'air, tu ne peux pas revenir sur ton ombre, et au 6 Dernier soupir (R) suit.",
+  "window": "Mur de vent parti (25 s au rang 1) et aucune charge de tornade : W à côté de lui, E, Q. Au 6, mêmes conditions et lui loin de ses sbires pour l'all-in.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il gagne l'échange aux autos (175 de portée contre 125 pour toi) et Tempête d'acier (Q) revient en 4 s au plus. Last-hit au Shuriken-rasoir (Q) de loin et ne reste pas au corps à corps.",
+      "Niveaux 2 et 3 : place-toi sur le côté de ta vague. Sans sbire entre vous, Cercle tranchant (E) ne le rapproche qu'une fois, sur toi, et il doit marcher le reste du chemin sous tes shurikens.",
+      "Quand sa barre d'Impulsion est pleine, son premier coup encaissé déclenche un bouclier d'une seconde. Vide-le avec un Q de loin : il lui faut ensuite près de 17 s de marche au niveau 1 pour le recharger.",
+      "Il pousse vite avec sa tornade. Laisse la vague venir vers ta tour au lieu de te battre dans ses sbires : avant le Cyclosabre voltaïque, tu joues pour le farm, pas pour le kill."
+    ],
+    "mid": [
+      "Niveau 6 : avant la Marque de la mort (R), deux vérifications. Mur de vent (W) en cooldown, sinon il mange tes shurikens et ceux des ombres. Aucune charge de tornade, sinon il te projette à ta sortie.",
+      "Dernier soupir (R) a besoin d'une cible projetée en l'air. En lane, seule sa tornade la lui donne, mais son jungler peut en apporter une : face à un gank, garde ton W pour sortir.",
+      "Après le Cyclosabre voltaïque, ton poke au Q pèse enfin. Pique-le chaque fois qu'il avance seul pour farmer, sans jamais entrer dans sa vague pour finir le travail.",
+      "Il disparaît de la lane ? Ping tout de suite : Dernier soupir part sur toute cible projetée par un allié, et un jungler ou un support à projection lui offre un kill facile. Pousse ta vague et prends sa plaque."
+    ],
+    "late": [
+      "En sidelane, frappe vite ou pas du tout. Un combat long dans tes sbires lui recharge sa tornade et son bouclier. Tu le tues quand mur et tornade sont partis sur ton équipe.",
+      "En teamfight, il pose Mur de vent devant son ADC. Tes shurikens n'y passent pas, ta Marque de la mort si : entre par le côté ou attends les 4 s du mur.",
+      "Dernier soupir part sur toute cible projetée par son équipe. Avant d'entrer, regarde si leurs projections sont sorties : en l'air au milieu d'eux, tu ne reviens pas sur ton ombre."
+    ]
+  },
+  "trading": [
+    "Ouvre au Q de loin quand son Impulsion est pleine : le bouclier encaisse le shuriken puis disparaît après 1 s. Au Q suivant (6 s), ton W, E, Q passe en entier pendant qu'il recharge en marchant.",
+    "Mur de vent levé : ne lance pas ton Q dedans, il bloque aussi celui de l'ombre. Le mur dure 4 s : recule, puis retrade quand il est tombé, tu as alors 25 s au rang 1 devant toi.",
+    "Il te saute dessus par un sbire : W derrière toi, échange, Q puis E. L'ombre reste à côté de lui et le ralentit, et il ne peut plus refaire Cercle tranchant sur toi avant 10 s au rang 1.",
+    "Pas de trade long aux autos avant ton premier objet : sa portée d'attaque est plus grande que la tienne, et son Q revient toutes les 4 s au plus, contre 6 s pour le tien."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : bouclier vidé, Mur de vent parti, aucune charge de tornade et lui sous 60 % de ses PV, loin de ses sbires. W, E, Q, autos et Embrasement.",
+    "Niveau 6 : mêmes conditions. S'il a déjà utilisé Cercle tranchant sur toi, il ne peut pas le refaire avant 10 s au rang 1 : marque posée, reviens sur ton ombre de R, il lui faut un sbire, un autre ennemi ou Saut éclair pour te suivre.",
+    "Sa tornade ratée ou lancée sur la vague : plus de projection avant deux nouveaux Q réussis. C'est le meilleur moment pour retourner sur lui."
+  ],
+  "enemyPlan": "Yasuo veut se battre dans ta vague. Il empile Tempête d'acier sur tes sbires, traverse avec Cercle tranchant, te colle et gagne l'échange aux autos pendant que son bouclier encaisse ta riposte. Il garde Mur de vent pour tes shurikens et sa tornade pour te projeter quand tu ressors de ta Marque de la mort, puis lance Dernier soupir.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Levé, il mange tes shurikens et ceux de tes ombres. Parti, tu as 25 s au rang 1 pour trade ou all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Compte les charges : à deux, la tornade est prête, elle te projette et lui ouvre son ultime. Ratée, c'est ta fenêtre."
+    },
+    {
+      "key": "P",
+      "why": "Impulsion pleine : ton premier coup part dans le bouclier. Vide-le au Q de loin avant d'engager."
+    }
+  ],
+  "mistakes": [
+    "Farmer derrière ta vague : il enchaîne Cercle tranchant de sbire en sbire jusqu'à toi et gagne le combat au corps à corps.",
+    "Engager W, E, Q sur un bouclier plein ou dans son Mur de vent : ton combo part dans le vide et tu n'as plus d'énergie pour sa riposte.",
+    "Lancer la Marque de la mort avec sa tornade chargée : il te projette quand tu réapparais, et tu ne peux plus revenir sur ton ombre."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6, son Mur de vent est en cooldown mais il a deux charges de Tempête d'acier. Tu lances la Marque de la mort ?",
+      "a": "Non. La tornade te projette à la fin de ta ruée, en l'air tu ne peux pas revenir sur ton ombre, et Dernier soupir suit. Attends qu'il la lance sur la vague ou qu'il la rate."
+    },
+    {
+      "q": "Sa barre d'Impulsion est pleine. Comment ouvres-tu le trade ?",
+      "a": "Par un Shuriken-rasoir de loin, qui fait sauter le bouclier (il ne dure qu'une seconde). Il doit ensuite marcher longtemps pour le recharger : au Q suivant, ton W, E, Q passe en entier."
+    },
+    {
+      "q": "Il traverse ta vague au Cercle tranchant et te saute dessus. Ta réponse ?",
+      "a": "W derrière toi, échange, Q puis E. L'ombre reste à sa place, le ralentit et double ton shuriken. Il ne peut plus refaire Cercle tranchant sur toi avant 10 s au rang 1 : il doit marcher."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-yasuo",
+    "lol-wiki-zed"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Zoe",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup (51,3 %) : avant le 6, son poke et sa bulle te tuent si tu laisses filer ta vie. Bulle partie, elle n'a plus aucun contrôle : all-in.",
+  "keys": [
+    "Farme derrière tes sbires : Astro-pong ! (Q) explose sur le premier ennemi touché et frappe plus fort quand il vient de loin.",
+    "Bulle soporifique (E) prête : reste derrière ta vague. Ratée, elle a un long cooldown et plus aucun contrôle : all-in.",
+    "Garde ta vie haute avant le 6 : sur une bulle, elle tue une Akali entamée en un seul combo."
+  ],
+  "danger": "Bulle soporifique (E) : 1,4 s de somnolence, puis 2,25 s de sommeil. Le coup qui te réveille fait des dégâts doublés, et elle le garde pour un Astro-pong ! (Q) de loin.",
+  "window": "Bulle ratée ou lancée sur la vague : long cooldown sans contrôle, et Bond dimensionnel (R) la ramène toujours à son point de départ. All-in complet.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Astro-pong ! (Q) frappe plus fort selon la distance parcourue et explose autour du premier ennemi touché. Garde des sbires entre vous, sans te coller à celui qu'elle vise. Last-hit à la Vague de kunais (Q).",
+      "Plus d'étincelles ! (P) : après chaque sort, sa prochaine auto fait des dégâts magiques en plus. Juste après un de ses sorts, ne reste pas à portée d'auto.",
+      "Niveaux 2 à 5 : sa meilleure période. Farme au Q, laisse le Bouclier de Doran absorber le poke, et n'all-in que sur une bulle partie, avec plus de la moitié de ta vie.",
+      "Bulle ratée : elle reste au sol comme un piège pendant 5 s. Regarde où elle est tombée avant d'aller chercher un sbire."
+    ],
+    "mid": [
+      "Niveau 6 : Bond dimensionnel (R) la téléporte environ 1 s, puis la ramène à son point de départ. Ne la poursuis pas où elle apparaît : attends-la à son retour.",
+      "Elle allonge son Q avec Bond dimensionnel pour un tir plus long, donc plus fort. Quand elle saute en arrière pour viser, mets un sbire entre vous.",
+      "Ton Embrasement, ton Saut éclair et l'actif de ta Pistolame laissent un éclat au sol : Voleuse de sorts (W) le ramasse et le retourne contre toi. Garde-les pour finir.",
+      "Hors de la lane, ne longe pas les murs sans vision : sa bulle traverse un mur et te prend de l'autre côté."
+    ],
+    "late": [
+      "Elle cherche un pick : bulle par-dessus un mur, puis Q long sur la cible endormie. Reste hors de sa vue jusqu'à ce que la bulle sorte sur quelqu'un d'autre.",
+      "Bulle partie, c'est une de tes meilleures cibles : fragile, et son ultime ne l'éloigne jamais vraiment. R1 de flanc, combo, puis R2 vers ton équipe."
+    ]
+  },
+  "trading": [
+    "Fenêtre : bulle ratée ou lancée sur la vague. Vague de kunais, sors du cercle, auto renforcée. Entamée, enchaîne E1, E2 et l'all-in.",
+    "Ne trade pas à mi-distance : c'est là que son Q et ses autos renforcées font le plus mal. Sois sur elle, ou à l'abri derrière ta vague.",
+    "Bulle sur toi : pendant la somnolence, recule derrière tes sbires, au salto de ton E1 si besoin. Son Q explosera sur eux.",
+    "Une bulle qui touche un champion lui rend une partie de son cooldown : chaque bulle prise, c'est la suivante plus tôt."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : bulle partie, toi au-dessus de la moitié de ta vie. E1, E2, Q, auto, W, Q, Embrasement en dernier.",
+    "Niveau 6 : bulle partie. E1, E2, Q, auto, R1, W, Q, puis R2. Si elle saute au Bond dimensionnel, attends son retour au même endroit, environ 1 s plus tard.",
+    "Elle utilise Bond dimensionnel vers l'avant pour te toucher alors que sa bulle est partie : va l'attendre à son point de retour."
+  ],
+  "enemyPlan": "Zoé veut t'endormir avec la bulle, puis lancer son Q de loin et le rediriger sur toi : dégâts maximum, et le coup qui te réveille est doublé. Tant que la bulle n'a pas touché, elle t'use au Q et aux autos renforcées. Elle ramasse l'éclat de tes sorts d'invocateur, et dès le 6 elle allonge son Q avec Bond dimensionnel.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle et le départ de tout son burst. Partie, long cooldown : all-in. Prête, reste derrière ta vague."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke. Juste après un Q tiré, tu peux avancer sur la vague sans prendre le suivant avant plusieurs secondes."
+    },
+    {
+      "key": "R",
+      "why": "Elle revient toujours à son point de départ après environ 1 s : c'est là que tu l'attends, pas là où elle apparaît."
+    }
+  ],
+  "mistakes": [
+    "All-in avec sa bulle disponible : endormie au milieu de ton combo, tu prends son Q et ses autos en double.",
+    "Poser le W pour te cacher de la bulle : elle voit une cible endormie, même dans ton nuage.",
+    "Laisser filer ta vie aux niveaux 2 à 5 : sur une bulle, son combo et son Embrasement te tuent d'un coup."
+  ],
+  "quiz": [
+    {
+      "q": "Sa bulle te touche. Tu as 1,4 s avant de dormir : que fais-tu ?",
+      "a": "Tu recules derrière tes sbires, au salto de ton E1 si besoin : son Q explosera sur eux. Ton nuage ne sert à rien, elle voit une cible endormie."
+    },
+    {
+      "q": "Elle saute vers toi au Bond dimensionnel pour te toucher. Où l'attendre ?",
+      "a": "À son point de départ : elle y revient environ 1 s plus tard. Si sa bulle est partie, c'est là que ton all-in commence."
+    },
+    {
+      "q": "Pourquoi garder Embrasement pour finir ?",
+      "a": "Voleuse de sorts ramasse l'éclat que laissent tes sorts d'invocateur et l'actif de ta Pistolame, puis s'en sert contre toi. Lance-les quand elle meurt, pas avant."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-zoe",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

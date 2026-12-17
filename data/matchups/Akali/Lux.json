@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Lux",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (51,6 %) : lane de patience avant le 6, à toi ensuite. Esquive son Entrave de lumière et elle n'a plus rien pour t'arrêter ni pour fuir.",
+  "keys": [
+    "Ne prends jamais son Entrave de lumière (Q) pour rien. Un seul sbire ne la bloque pas : elle immobilise les deux premiers touchés.",
+    "Entrave partie (10 s) : E1, E2 et combo. Elle n'a ni dash ni second contrôle dur, seulement un ralentissement et un bouclier.",
+    "Si elle refuse le combat sous sa tour, pousse et roam : elle ne te suit pas, et la sidelane sera à toi plus tard."
+  ],
+  "danger": "Entrave de lumière (Q) : 2 s immobilisé, plus d'E2 ni de R. Suivent Anomalie radieuse, l'auto de son passif et, dès le 6, Éclat final : à mi-vie, tu meurs.",
+  "window": "Entrave lancée sur la vague ou ratée : 10 s sans contrôle dur. Avant le 6, trade, ou all-in au niveau 3 si elle est entamée. Après le 6, all-in complet.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 et 2 : elle pousse et harcèle à l'Anomalie radieuse (E), puis à l'auto qui fait exploser la marque d'Illumination (P), active 6 s. Touché par un de ses sorts, recule hors de ses 550 de portée d'auto.",
+      "Last-hit au Q en bougeant. Sous ta tour, ne reste jamais immobile pour un sbire : c'est là qu'elle place l'Entrave, puis tout le reste.",
+      "Niveau 3 : Entrave ratée ou lancée sur la vague, all-in. E1 quand aucun sbire n'est devant elle, E2, Q, auto, W, Q, Embrasement. Elle ne peut reculer qu'à pied ou au Saut éclair.",
+      "Elle lance l'Anomalie quand tu entres : avance droit vers elle pour sortir de la zone par l'avant, au lieu de reculer dans le ralentissement et l'explosion."
+    ],
+    "mid": [
+      "Niveau 6 : la lane passe de ton côté. Ton R1 couvre la distance qu'elle te refusait : Entrave partie, R1 sur elle, Q, auto, E1, E2, R2 en dernier.",
+      "Éclat final (R) : 1 s de charge, puis un rayon très long, 60 s au rang 1. Entrave puis Éclat final te tue depuis la moitié de ta vie. Le nuage ne t'en protège pas : sors de la ligne.",
+      "Elle pousse vite mais ne suit pas tes roams. Vague poussée, descends bot ou va en rivière avec ton jungler, puis reviens pour la vague suivante.",
+      "Barrière prismatique (W) lui donne un bouclier à l'aller et un au retour, 2,5 s chacun. Lancée juste avant ton all-in, attends qu'il expire ou garde ton R2 pour finir."
+    ],
+    "late": [
+      "En teamfight, elle reste au fond et immobilise deux cibles. Attends de voir l'Entrave partir sur ta frontline, puis arrive par le côté : c'est ta cible la plus simple.",
+      "Son Éclat final traverse toute une ligne. Après ton kill, à bas PV, ne ressors pas en ligne droite vers ton équipe."
+    ]
+  },
+  "trading": [
+    "Trade court quand l'Entrave vient de partir : Q, sors du cercle, auto renforcée, recule avant qu'elle revienne.",
+    "Entrave disponible : pas d'E1 de face. Elle te voit venir, et immobilisé, tu ne peux plus faire ton E2.",
+    "Marqué par Illumination, ne reste pas à portée de son auto : elle fait exploser la marque et gagne l'échange.",
+    "Ton nuage ne la gêne pas : son Anomalie et son Éclat final sont des zones qui te touchent dedans. Garde ton W pour l'énergie de l'all-in."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Entrave ratée et elle sous les trois quarts de ses PV. Combo de niveau 3 avec Embrasement.",
+    "Niveau 6 : Entrave partie. All-in de niveau 6 : son bouclier absorbe un peu, pas ton combo.",
+    "Elle dépense Entrave et Anomalie pour pousser : une dizaine de secondes sans rien. Pars avant qu'elle recule sous sa tour."
+  ],
+  "enemyPlan": "Lux veut te garder loin : elle pousse à l'Anomalie radieuse, te marque avec ses sorts et fait exploser la marque à l'auto. Elle garde l'Entrave de lumière pour ton E1, ou pour le moment où tu last-hit immobile sous ta tour, puis enchaîne tout son combo avec Éclat final. Si tu la menaces, elle refuse le combat et attend son jungler.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Son seul contrôle dur. Partie : 10 s où elle ne peut ni t'arrêter ni t'immobiliser pour son combo, tu entres."
+    },
+    {
+      "key": "R",
+      "why": "Avec l'Entrave, le combo qui te tue à mi-vie. Utilisé, elle n'a plus ce burst pendant une minute au rang 1."
+    },
+    {
+      "key": "E",
+      "why": "Son poke et son ralentissement. Lancée sur la vague : elle ne peut plus te tenir à distance, trade court."
+    }
+  ],
+  "mistakes": [
+    "Te cacher derrière un seul sbire contre son Entrave : elle traverse le premier et t'immobilise quand même.",
+    "Lancer ton E1 de face alors que son Entrave est prête : immobilisé, ton E2 ne part plus et tu prends tout son combo.",
+    "Rester dans ton nuage face à son Anomalie ou à son Éclat final : tu es invisible, pas intouchable."
+  ],
+  "quiz": [
+    {
+      "q": "Un sbire est entre toi et Lux. Son Entrave de lumière est-elle bloquée ?",
+      "a": "Non : elle immobilise les deux premiers ennemis touchés. Il te faut deux sbires devant toi, ou sortir de la ligne."
+    },
+    {
+      "q": "Elle lance l'Anomalie radieuse pendant que tu entres. De quel côté sors-tu ?",
+      "a": "Vers elle : tu sors de la zone par l'avant et tu restes à portée pour ton combo. Reculer te garde dans le ralentissement et l'explosion."
+    },
+    {
+      "q": "Niveau 7, elle vient de rater son Entrave. Que fais-tu ?",
+      "a": "All-in tout de suite : 10 s sans contrôle dur, et elle ne fuit qu'à pied ou au Saut éclair. E1, E2, Q, auto, R1, W, Q, puis R2 en dernier."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-lux"
+  ]
+}

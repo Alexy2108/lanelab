@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Vex",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "L'un de tes pires matchups (43,8 %) : chacune de tes ruées la renforce, et sa peur coupe ton E2 et ton R. Farme, attends sa peur, puis frappe vite.",
+  "keys": [
+    "Regarde la barre de sa peur : Malheur et Désespoir (P) prêt, aucune ruée près d'elle, ni E2 ni R1. Sa peur les coupe.",
+    "Esquive le Mistral perdant (Q) par le côté, dès qu'il part : il accélère en vol. Bouclier de Doran et farm au Q jusqu'au 6.",
+    "Peur dépensée sur la vague ou sur un allié : entre tout de suite, avec une seule ruée, et finis avant son retour."
+  ],
+  "danger": "Malheur et Désespoir (P) : son prochain sort de base effraie et coupe les ruées. Après ton E2 ou ton R1 sur elle, tu es effrayée au milieu de son combo, nuage ou pas.",
+  "window": "Juste après sa peur : environ 25 s en début de partie, moins chaque fois qu'elle consomme une marque posée par tes ruées. Entre avec une seule ruée et finis vite.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "gunblade",
+    "buildNote": "Sandales de Mercure à la place des Chaussures de sorcier : leur ténacité raccourcit sa peur, et tous ses dégâts sont magiques."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : farme à ta Vague de kunais (Q) sur le côté de ta vague. Mistral perdant (Q) part lentement puis accélère : décale-toi dès qu'il part, pas au dernier moment.",
+      "Chaque ruée près d'elle te marque, le salto de ton E1 compris. Son prochain coup sur toi fait des dégâts bonus et rapproche sa peur suivante : ne lance pas ton E pour esquiver ou pour poker.",
+      "Sa peur part avec son prochain sort de base. Au contact, c'est Lâchez-moi ! (W) autour d'elle, qui te touche aussi dans ton nuage. À distance, Ténèbres imminentes (E) ou son Q.",
+      "Elle gaspille sa peur sur la vague ou sur un poke raté : trade tout de suite. Q, sors du cercle, auto renforcée, W, Q, et une seule ruée si tu veux finir."
+    ],
+    "mid": [
+      "Niveau 6 : pas d'all-in avec sa peur prête. Peur partie et bouclier de son W en cooldown : E1, E2, Q, auto, R1, W, Q, R2. Ses deux protections sont parties, va au bout.",
+      "Déferlement d'Ombre (R) : un projectile à très longue portée qui s'arrête sur le premier champion touché, puis elle se rue dessus. Si elle arrive sur toi sans peur prête, retourne-toi : elle est au contact.",
+      "Si sa cible meurt dans les 8 s, elle peut relancer son ultime gratuitement. En escarmouche, n'arrive pas entamée près d'elle : elle enchaîne les cibles basses.",
+      "Elle pousse plus vite que toi. Prends ta vague avant de roam et préviens dès qu'elle disparaît : son ultime porte très loin."
+    ],
+    "late": [
+      "En teamfight, elle garde sa peur pour la première ruée. Entre quand elle vient d'effrayer un allié : ton R1 passe sans être coupé.",
+      "Choisis une cible loin d'elle pour ton entrée : chaque ruée dans son rayon la recharge. Une fois sa peur et son bouclier partis, c'est une cible fragile pour ton combo."
+    ]
+  },
+  "trading": [
+    "Peur prête : poke seulement. Q puis auto renforcée de loin, sans aucune ruée.",
+    "Peur partie : trade court avec une seule ruée. Chaque ruée en plus est une marque de plus pour elle, et sa peur revient plus vite.",
+    "N'utilise pas le salto de l'E1 pour esquiver son Q : un pas de côté suffit, et le salto te marque.",
+    "Touchée par Ténèbres imminentes, tu es ralentie et marquée : son prochain sort te fait plus mal. Recule avec la vitesse du W avant de penser à répondre."
+  ],
+  "killWindow": [
+    "Peur utilisée et Lâchez-moi ! en cooldown, 16 s au rang 1 : all-in avec Embrasement. Après 6, ajoute R1 et R2.",
+    "Elle se rue sur toi avec son ultime alors que sa peur n'est pas prête : retourne-toi, elle est au corps à corps.",
+    "Jamais d'all-in quand la peur est prête, même si elle est basse : effrayée, tu ne finis pas ton combo et c'est elle qui te tue."
+  ],
+  "enemyPlan": "Vex veut te poke au Mistral perdant et attendre ta ruée. Chaque E ou R près d'elle te marque, et son sort renforcé t'effraie en coupant ta ruée, puis Ténèbres imminentes et son Q finissent le travail. Après 6, elle te finit de très loin avec Déferlement d'Ombre dès que tu es basse.",
+  "track": [
+    {
+      "key": "P",
+      "why": "Sa peur. Prête, aucune ruée près d'elle et pas d'ultime. Juste après, tu as ta fenêtre."
+    },
+    {
+      "key": "W",
+      "why": "Bouclier et dégâts autour d'elle, souvent le sort qui porte la peur au contact. En cooldown, ton all-in passe sans bouclier."
+    },
+    {
+      "key": "R",
+      "why": "Elle te finit de très loin quand tu es basse, ou suit ton roam. En cooldown, tu peux rester en lane entamée."
+    }
+  ],
+  "mistakes": [
+    "E2 ou R1 sur elle avec sa peur prête : ta ruée est coupée et tu restes effrayée à ses pieds.",
+    "Te cacher dans le nuage à côté d'elle : Lâchez-moi ! touche autour d'elle, nuage ou pas, et peut porter la peur.",
+    "Esquiver ses sorts avec le salto de l'E1 : tu te marques toute seule et sa peur revient plus vite."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi tes ruées sont-elles un problème contre Vex ?",
+      "a": "Chaque ruée près d'elle te marque, E1, E2, R1 et R2 compris. Son prochain coup fait des dégâts bonus et rend une partie du cooldown de sa peur, et sa peur coupe les ruées."
+    },
+    {
+      "q": "Niveau 6, sa peur est prête et elle est à mi-vie. Tu all-in ?",
+      "a": "Non. Son sort renforcé coupe ton E2 ou ton R1, tu es effrayée et tu prends tout son combo. Attends qu'elle dépense sa peur, puis entre."
+    },
+    {
+      "q": "Elle se rue sur toi avec Déferlement d'Ombre et sa peur n'est pas prête. Que fais-tu ?",
+      "a": "Tu te retournes : elle est au corps à corps sans sa peur. Q, auto renforcée, E1, E2, et ton ultime si tu l'as."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lol-wiki-vex",
+    "wiki-akali-ability-data",
+    "lolalytics-emerald-plus"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "TwistedFate",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Tu gagnes le 1v1 dès que sa carte est partie. Mais 47 % de victoires : ses roams avec Destinée et sa carte dorée gagnent la partie. Suis-le sur la carte.",
+  "keys": [
+    "N'entre qu'après sa carte de Bonne pioche (W) lancée : la dorée t'étourdit dès que tu sors de ton nuage.",
+    "Dès le niveau 6, pousse ta vague avant lui et ping dès qu'il disparaît : Destinée (R) le téléporte en 1,5 s.",
+    "Destinée active : ton Linceul nébuleux (W) ne te cache plus, elle te révèle 6 s au rang 1. N'entre pas à ce moment-là."
+  ],
+  "danger": "Carte dorée de Bonne pioche (W) : un étourdissement ciblé sur sa prochaine auto, 1 s au rang 1 et plus ensuite. Elle coupe ton combo et laisse son jungler te finir.",
+  "window": "Sa carte vient de partir, sur un sbire ou sur toi : Bonne pioche a 6 s de cooldown après la carte lancée, puis il doit retomber sur la dorée. Entre tout de suite.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "gunblade",
+    "buildNote": "Voile de la banshee si la carte dorée t'arrête à chaque entrée : son bouclier la bloque. Sandales de Mercure si leur équipe ajoute d'autres contrôles."
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 et 2 : il pousse avec Atouts (Q), un éventail de cartes qui traverse toute la vague, et ses autos portent à 525. Last-hit à ta Vague de kunais (Q) et sors de l'axe de tes sbires pour ne pas prendre ses cartes en plus.",
+      "Paquet (E) : sa 4e auto fait un gros bonus de dégâts. Ne commence pas un trade quand il vient d'en placer trois : laisse-le la dépenser sur un sbire.",
+      "Les cartes de Bonne pioche (W) défilent bleue, rouge, dorée au-dessus de sa tête. Dorée verrouillée : il a 6 s pour la lancer, tu recules hors de sa portée d'auto.",
+      "Niveau 3 : carte partie sur un sbire et lui entamé, all-in. E1 quand il est sorti de sa vague, E2, Q, auto, W, Q. Il n'a aucun dash, seulement le Saut éclair."
+    ],
+    "mid": [
+      "Niveau 6 : Destinée (R) révèle tous les champions ennemis, toi compris, puis le Portail le téléporte après 1,5 s de canalisation. Tu n'as rien pour l'interrompre : ta réponse, c'est ta vague poussée avant qu'il parte.",
+      "Il disparaît : ping tout de suite, puis prends ses plaques ou va jouer côté opposé avec ton jungler. Destinée a 170 s de cooldown au rang 1, qui ne démarre qu'à la fin de l'effet.",
+      "Ton all-in du 6 le tue quand sa carte est partie : E1, E2, Q, auto, R1, W, Q, R2. S'il se canalise vers sa tour avec le Portail, il ne bouge plus pendant 1,5 s : finis-le.",
+      "Pistolame terminée, roam toi aussi après chaque vague poussée. Si tu restes farmer pendant qu'il tourne, c'est lui qui gagne la partie."
+    ],
+    "late": [
+      "En teamfight, il garde la carte dorée pour l'assassin qui plonge, donc pour toi. Reste sur le flanc et entre quand elle est partie sur un autre : sans dash, il n'a que le Saut éclair face à ton R1.",
+      "Il pousse une sidelane puis se téléporte dans le dos de ton équipe. S'il active Destinée avant le fight, ton nuage ne te cache plus pendant l'effet : change d'angle ou attends qu'il se termine."
+    ]
+  },
+  "trading": [
+    "Carte lancée : trade court immédiat. Q, sors du cercle, auto renforcée, recule. Bonne pioche ne revient que 6 s après la carte lancée.",
+    "Les cartes se mettent à tourner alors que tu es sur lui : W tout de suite et recule dans le nuage. Invisible, il ne peut pas te cibler, mais il garde la carte 6 s : ne ressors pas vers lui.",
+    "Carte rouge verrouillée : dégâts et ralentissement en zone autour de la cible. Écarte-toi de tes sbires de mêlée, sinon tu es ralentie en plein dans ses Atouts.",
+    "Carte bleue : des dégâts et du mana pour lui, aucun contrôle. Dès qu'elle part sur un sbire, c'est ton ouverture."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : carte lancée et lui entamé par ton trade au Q. All-in avec Embrasement : il ne lui reste que le Saut éclair.",
+    "Niveau 6 : carte lancée, combo complet sans attendre. S'il survit au premier passage et que les cartes retournent, sors au R2 ou au W au lieu de rester au contact."
+  ],
+  "enemyPlan": "Twisted Fate veut farmer de loin avec Atouts, garder une carte dorée chaque fois que tu approches et attendre que tu sortes de ton nuage pour t'étourdir. Au 6, il pousse sa vague avec la carte rouge et Atouts, puis part avec Destinée sur une sidelane pour un kill à plusieurs. Il ne cherche pas à te tuer : il veut gagner la partie ailleurs.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Carte lancée : pas d'étourdissement pendant au moins 6 s, tu entres. Dorée verrouillée au-dessus de sa tête : tu recules hors de portée d'auto."
+    },
+    {
+      "key": "R",
+      "why": "Disponible et sa vague poussée : il va partir sur une sidelane. Active : ton nuage ne te cache plus. Utilisée : tes roams n'ont plus de réponse globale."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke et son clear à distance. Lancé sur la vague, il ne lui reste que ses autos et sa carte pour te répondre."
+    }
+  ],
+  "mistakes": [
+    "Entrer alors qu'une carte dorée est verrouillée : il attend juste que tu sois visible pour t'étourdir sous son jungler.",
+    "Rester farmer quand il disparaît avec Destinée : tu gagnes ta lane et ton équipe perd la partie. Pousse, ping, et joue de ton côté.",
+    "Compter sur ton nuage pendant Destinée : elle te révèle, et la carte dorée t'attrape au milieu de la fumée."
+  ],
+  "quiz": [
+    {
+      "q": "Tu es sur lui en plein trade et il verrouille la carte dorée. Que fais-tu ?",
+      "a": "W tout de suite et recule dans le nuage : invisible, il ne peut pas te cibler. Ne ressors pas vers lui : il a 6 s pour lancer sa carte. Reviens quand elle est partie."
+    },
+    {
+      "q": "Il est niveau 6 et disparaît de la lane, sa vague poussée chez toi. Ta réponse ?",
+      "a": "Ping immédiat. Tu ne peux pas interrompre le Portail : pousse ta vague dans sa tour pour les plaques, ou va jouer avec ton jungler du côté opposé."
+    },
+    {
+      "q": "Destinée vient d'être activée et tu veux entrer dans le fight par ton nuage. Bonne idée ?",
+      "a": "Non. Destinée révèle les champions ennemis même invisibles, 6 s au rang 1. Dans la fumée, la carte dorée t'attrape quand même. Attends la fin de l'effet."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "doxamid-mobafire-akali",
+    "daito-mobafire-akali",
+    "lol-wiki-twisted-fate",
+    "wiki-akali-ability-data",
+    "lolalytics-emerald-plus"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Galio",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile pour deux guides haut elo, 52,2 % : tu le dépasses en portée et en scaling, et son bouclier anti-magie ne bloque pas tes dégâts physiques.",
+  "keys": [
+    "Pique-le de loin au Shuriken-rasoir (Q) : son Vents de guerre (Q) porte moins loin, et il doit charger pour t'atteindre.",
+    "Il fait un pas en arrière ? C'est Horion de la justice (E) : W derrière toi, échange, puis Q et E sur lui.",
+    "Il s'envole avec Entrée héroïque (R) ? Pousse ta vague sous sa tour et prends ses plaques."
+  ],
+  "danger": "Horion de la justice (E) te projette, puis Bouclier de Durand (W) te provoque jusqu'à 1,5 s. Provoqué ou en l'air, tu ne peux pas réactiver ton ombre pour sortir.",
+  "window": "Horion (11 s au rang 1) parti, ou Bouclier de Durand (18 s au rang 1) lancé dans le vide : W, E, Q et autos. Les deux partis, all-in avec Embrasement.",
+  "setup": {
+    "runes": "first-strike",
+    "runesNote": "Conquérant et build bruiser seulement si Galio a une autre frontline avec lui : c'est un choix de draft, pas de lane.",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Vents de guerre (Q) porte à 825, ton Shuriken-rasoir (Q) à 900. Last-hit au Q de loin et sors de sa tornade : elle tape en pourcentage de tes PV max.",
+      "Frappe colossale (P) renforce une de ses autos toutes les quelques secondes et touche aussi autour de sa cible. Ne farme pas collé au sbire qu'il frappe.",
+      "Niveau 3 : trade W à côté de lui, E, Q. Ton combo est physique : le bouclier passif de Bouclier de Durand (W) n'absorbe que la magie, il n'arrête presque rien de ton combo.",
+      "Horion de la justice (E) : il recule d'un pas pendant 0,4 s, puis charge et te projette 0,75 s. Dès que tu vois ce pas en arrière, W derrière toi et échange : il charge dans le vide."
+    ],
+    "mid": [
+      "Niveau 6 : Entrée héroïque (R) a 180 s de cooldown au rang 1. Note l'heure quand il l'utilise : pendant trois minutes, tes roams sont libres.",
+      "Il canalise 2,75 s avant de s'envoler. S'il part vers une autre lane, ping, pousse ta vague sous sa tour et prends ses plaques : il revient à pied.",
+      "Sur ton roam, son ultime donne à ta cible un bouclier qui n'absorbe que la magie : tes dégâts passent. Le vrai danger est l'atterrissage, qui projette. Sors de la zone au W avant qu'il tombe.",
+      "Après le Cyclosabre voltaïque, ton W, E, Q le descend vite. Pour te punir, il doit charger à l'Horion : garde ton W pour cette charge et tu gagnes chaque échange."
+    ],
+    "late": [
+      "En sidelane, tu gagnes le duel une fois à niveau. Pousse ta vague vers le prochain objectif : s'il vient te défendre, son ultime n'est plus avec son équipe.",
+      "En teamfight, sa provocation est une zone courte autour de lui. Pas de Marque de la mort sur un carry collé à lui tant que Bouclier de Durand est prêt : provoqué, tu ne reviens pas sur ton ombre.",
+      "Son ultime tombe sur l'allié que tu attaques. Garde le W ou le retour du R pour sortir de la zone d'atterrissage, puis reviens sur ta cible."
+    ]
+  },
+  "trading": [
+    "Horion de la justice raté : 11 s au rang 1 sans engage. Avance, W, E, Q, et prends les sbires qu'il te refusait.",
+    "Il canalise Bouclier de Durand : il encaisse moins, et plus il canalise, plus la provocation dure. Recule hors de portée au lieu de taper dedans, puis retrade quand il l'a lâché.",
+    "Tes autos et tes sorts sont physiques : son bouclier anti-magie ne bloque que les dégâts magiques de Mépris des faibles (P). Inutile d'attendre qu'il tombe pour trader.",
+    "Ne trade jamais dans sa tornade : sors-en avant de taper, elle te retire une part de tes PV max chaque demi-seconde."
+  ],
+  "killWindow": [
+    "Horion et Bouclier de Durand partis, lui sous 60 % de ses PV : W, réactive, E, Q, autos et Embrasement. Il n'a plus de contrôle pour te retenir.",
+    "Niveau 6 : mêmes conditions, puis Marque de la mort. C'est un mage solide : sans trade préalable, ton combo ne le tue pas. Descends-le d'abord avec tes shurikens.",
+    "Son ultime parti sur une autre lane : il n'a plus de renfort à t'opposer pendant 180 s au rang 1. Si ton jungler est près, c'est le moment de jouer à deux."
+  ],
+  "enemyPlan": "Galio veut pousser vite avec sa tornade et son auto renforcée, puis partir aider ses autres lanes avec Entrée héroïque. En lane, il attend que tu viennes trop près : pas en arrière, Horion de la justice, provocation, tornade. Si tu roams, il s'envole sur ta cible pour te projeter en plein combo.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son engage en lane. Raté ou utilisé, il ne peut plus te rattraper pendant 11 s au rang 1 : tu trades sans risque."
+    },
+    {
+      "key": "W",
+      "why": "Provocation autour de lui : tu ne peux plus réactiver ton ombre. Tant qu'il l'a, pas de Marque de la mort à sa portée."
+    },
+    {
+      "key": "R",
+      "why": "Prêt, il tombe sur ton roam ou ton fight. En cooldown, pousse et descends bot."
+    }
+  ],
+  "mistakes": [
+    "Entrer pendant sa canalisation de Bouclier de Durand : la provocation te tient jusqu'à 1,5 s, sans réactivation possible de ton ombre.",
+    "Roam bot sans vérifier son ultime : il tombe sur toi en plein combo et te projette sous les sorts de sa botlane.",
+    "Jouer la lane trop passivement : tu le dépasses en portée, chaque Horion raté est un trade gratuit pour toi."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi son bouclier passif ne te gêne pas ?",
+      "a": "Bouclier de Durand lui donne un bouclier qui n'absorbe que les dégâts magiques. Tes shurikens, ta taillade et tes autos sont physiques : seuls les dégâts magiques de ton passif s'y arrêtent."
+    },
+    {
+      "q": "Il fait un pas en arrière face à toi. Que fais-tu ?",
+      "a": "Il prépare Horion de la justice. W derrière toi et échange tout de suite : il charge dans le vide. Puis Q et E sur lui, son Horion est en cooldown 11 s au rang 1."
+    },
+    {
+      "q": "Il lance son ultime vers une autre lane. Ta réaction ?",
+      "a": "Ping, puis pousse ta vague sous sa tour et prends ses plaques. Son ultime est parti pour 180 s au rang 1 : ton prochain roam est libre."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-galio"
+  ]
+}

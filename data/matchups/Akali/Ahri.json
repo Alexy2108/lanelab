@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Ahri",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup : esquive Charme (E) et tu gagnes tes trades. Mais elle pousse plus vite et ses dashs la sauvent : 48,2 % aux stats, ne force pas la lane.",
+  "keys": [
+    "Garde un sbire entre vous tant que Charme (E) est prêt : il s'arrête sur le premier ennemi touché et coupe ton E2 ou ton R.",
+    "Charme parti : 12 s sans contrôle. E1, E2, Q, sors du cercle, auto. Avant, tu ne trades qu'au Q.",
+    "Elle avance avec Lucioles (W) : pose Linceul nébuleux (W). Ses flammes ne ciblent que les ennemis visibles."
+  ],
+  "danger": "Charme (E) : touché, tu marches vers elle, ton E2 ou ton R est coupé, et Orbe d'illusion (Q) te traverse deux fois, en dégâts bruts au retour. Après le 6, tu meurs.",
+  "window": "Charme (E) vient de partir : 12 s pour trade ou all-in. Après le 6, attends en plus qu'elle ait brûlé ses dashs d'Assaut spirituel (R), sinon elle esquive ton R2.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550 de portée, toi à 125. Last-hit à la Vague de kunais (Q) et laisse un sbire plutôt que de prendre Orbe d'illusion (Q) à l'aller et au retour.",
+      "Niveaux 2 et 3 : elle cherche auto, Lucioles (W), auto. Quand elle avance avec la vitesse des Lucioles, pose Linceul nébuleux (W) : les flammes ne te visent plus et tu récupères 100 d'énergie.",
+      "Charme (E) raté avant le 6 : elle n'a aucun dash, seulement la vitesse des Lucioles et Saut éclair. E1 sur elle quand elle est sortie de sa vague, E2, Q, auto, puis recule avant le retour du Charme.",
+      "Elle pousse plus vite que toi à l'Orbe. Ne la laisse pas farmer tranquille : reste entre elle et sa vague pour qu'elle doive te toucher avant de pousser."
+    ],
+    "mid": [
+      "Niveau 6 : Assaut spirituel (R) lui donne trois dashs, à lancer dans les 15 secondes. Elle les garde pour esquiver ton E2 et ton R2 : pas d'all-in tant qu'elle les a, sauf si elle est déjà basse.",
+      "Ne lance pas ton ultime en même temps que le sien. Attends qu'elle dépense ses trois dashs pour t'engager ou fuir : 140 s de cooldown au rang 1, compté dès le premier. Là, R1 sur elle, R2 en dernier.",
+      "Elle roam dès que sa vague est poussée. Pousse au Q avant elle, et suis-la par ta rivière avec ton W prêt : dans la jungle, aucun sbire ne bloque son Charme.",
+      "Après la Pistolame Hextech, son actif ralentit à 700 de portée. Garde-le pour après ses dashs : il l'empêche de reprendre de la distance."
+    ],
+    "late": [
+      "En teamfight, elle cherche un Charme sur celui qui entre seul, donc sur toi. Reste sur le flanc, attends que Charme parte sur un autre, puis R1 par-dessus la frontline.",
+      "Chaque élimination pendant son ultime lui rend un dash, jusqu'à trois en réserve. Si ton équipe perd le fight, ressors tôt avec ton W : ses traits ne visent que les ennemis visibles."
+    ]
+  },
+  "trading": [
+    "Trade court sans E : Q quand elle avance pour un sbire, sors du cercle, auto renforcée à portée doublée, recule. Ne relance pas un Q juste derrière, tu restes sans énergie face à ses autos.",
+    "Trade long seulement Charme (E) parti : E1, E2, Q, auto, Électrocution. Si elle répond aux Lucioles (W), W tout de suite : dans le nuage, ses flammes ne te visent plus et le W paie ton Q suivant.",
+    "Charme s'esquive sur le côté, pas en reculant dans son axe. La vitesse du W aide, mais un W brûlé pour ça te manque pour le trade suivant.",
+    "Orbe d'illusion (Q) lancé sur la vague : 7 s sans son poke principal. Avance pour ton Q, elle ne peut te répondre qu'aux autos et aux Lucioles."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Charme (E) raté et elle déjà entamée. E1, E2, Q, auto, W, Q, Embrasement : sans dash, elle n'a que Saut éclair pour sortir.",
+    "Après le 6 : Charme et Assaut spirituel (R) partis, elle vers 70 % de PV. Combo complet, R1 côté tour pour couper sa fuite, R2 en dernier quand elle est basse.",
+    "Elle a brûlé ses trois dashs pour roam ou pour te poursuivre : son R ne revient pas avant longtemps. C'est le moment de la chercher, même sur un gank de ton jungler."
+  ],
+  "enemyPlan": "Ahri veut te harceler à l'auto et à l'Orbe d'illusion pendant que tu farmes, pousser sa vague et te charmer dès que tu avances sans sbire devant toi. Elle garde Charme pour ton E2 ou ton R1, et ses trois dashs d'ultime pour esquiver ton R2. Sa vague poussée, elle part roam avant toi.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Disponible : sbire entre vous et aucune ruée sur elle, il coupe ton E2 et ton R. Parti : 12 s pour trade ou all-in."
+    },
+    {
+      "key": "R",
+      "why": "Trois dashs pour esquiver ton R2 ou te poursuivre. Utilisés, 140 s au rang 1 : ta vraie fenêtre de kill après le 6."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke et sa poussée, en dégâts bruts au retour. Lancé sur la vague : avance pour ton Q."
+    }
+  ],
+  "mistakes": [
+    "Lancer E2 ou R1 sur elle avec Charme disponible : il interrompt ta ruée et tu restes charmé à côté d'elle, sans sortie.",
+    "Lancer R2 pendant qu'elle a encore un dash d'ultime : elle sort de ta ligne et ton exécution, qui est aussi ta sortie, part dans le vide.",
+    "Croire que le nuage te protège de tout : ses Lucioles et les traits de son ultime ne te visent plus, mais Orbe d'illusion et Charme te touchent même invisible."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 4 : Charme (E) est prêt et Ahri s'avance pour un sbire, hors de sa vague. Tu lances E1 sur elle ?",
+      "a": "Non. Ton E2 la rejoint en ligne droite et Charme interrompt ta ruée. Trade court au Q, sors du cercle, auto, et attends qu'elle lance Charme : 12 s de cooldown pour ton vrai trade."
+    },
+    {
+      "q": "Elle avance avec la vitesse de Lucioles (W) pour te taper. Que fais-tu ?",
+      "a": "Linceul nébuleux (W) : ses flammes ne ciblent que les ennemis visibles, et le nuage te rend 100 d'énergie pour répondre au Q. Bouge quand même : son Orbe et son Charme te touchent invisible."
+    },
+    {
+      "q": "Niveau 6 : Charme est parti mais elle a ses trois dashs d'Assaut spirituel (R). Tu engages avec ton ultime ?",
+      "a": "Pas encore. Elle esquivera ton R2 avec un dash. Attends qu'elle les dépense pour attaquer, roam ou fuir, puis combo complet et R2 en dernier quand elle est basse."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lolalytics-akali-vs-ahri",
+    "lol-wiki-ahri",
+    "lol-wiki-akali"
+  ]
+}

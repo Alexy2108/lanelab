@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Ryze",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : ses sorts ciblés te piquent et, marqué par Flux, sa Prison runique bloque ton ombre. Mais il n'a aucun dash : farme, trade après son W.",
+  "keys": [
+    "N'arrive sur lui qu'après sa Prison runique (W) : marqué par le Flux, elle t'immobilise et bloque ton ombre.",
+    "Écarte-toi de tes sbires : Flux envoûtant (E) passe d'un sbire à toi, puis Court-circuit (Q) rebondit.",
+    "Il ouvre son Portail transdimensionnel (R) : ping, puis frappe sa tour du mid et prends les plaques."
+  ],
+  "danger": "Flux envoûtant (E) puis Prison runique (W) : immobilisation ciblée qui t'empêche d'échanger avec ton ombre. Court-circuit (Q) suit, et son jungler arrive.",
+  "window": "Prison runique (W) en cooldown, 11 s au rang 1 : il n'a plus aucun contrôle pour te retenir. C'est le moment du trade complet ou de l'all-in.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Court-circuit (Q) porte à 1000 et s'arrête sur le premier ennemi touché. Garde un sbire entre lui et toi et last-hit au Shuriken-rasoir (Q) : ses premiers niveaux font mal, respecte-les.",
+      "Dès qu'il a Flux envoûtant (E) : il marque sa cible et les ennemis autour, et Court-circuit rebondit sur les marqués. Écarte-toi de tes sbires, il te touche à travers eux.",
+      "Niveau 3 : marqué par Flux, sa Prison runique (W) t'immobilise au lieu de te ralentir, et immobilisé tu ne peux plus échanger avec ton ombre. Trade W, E, Q puis recule aussitôt.",
+      "Il pousse vite grâce au Flux qui se propage. Ne force pas pour les sbires : farme au Q sous ta tour, garde tes PV et ton énergie pour le trade suivant."
+    ],
+    "mid": [
+      "Niveau 6 : son ultime est un portail, pas un sort de combat. All-in avec ta Marque de la mort (R) dès que sa Prison runique est en cooldown, 11 s au rang 1.",
+      "Marqué par Flux pendant l'all-in, ne compte pas sur ton W pour ressortir : la Prison runique t'immobilise et bloque l'échange. Finis le combo sur place ou attends qu'il l'ait lancée.",
+      "Portail transdimensionnel (R) : il roam ou plonge avec son jungler. Ping dès qu'il disparaît, puis frappe sa tour du mid pendant qu'il est parti : 180 s de cooldown au rang 1.",
+      "Il gagne de la vitesse en lançant Court-circuit avec deux runes chargées. Ne le poursuis pas à pied après ton combo : il te distance et se retourne quand ses sorts reviennent."
+    ],
+    "late": [
+      "En teamfight, il garde la Prison runique pour le premier qui plonge. Entre quand il l'a utilisée sur un allié, sinon tu es immobilisé au milieu d'eux sans ton ombre.",
+      "Il devient solide avec ses objets et son mana : ne le prends pas comme première cible. Tue leur carry fragile, et reviens sur lui seulement si sa Prison runique est partie."
+    ]
+  },
+  "trading": [
+    "Poke au Shuriken-rasoir (Q) quand il avance, et W, E, Q seulement juste après sa Prison runique (W). Avant, il te marque au Flux envoûtant (E) et t'immobilise.",
+    "Après le niveau 3 : trade complet puis recule tout de suite. Ses sorts reviennent vite, Flux en quelques secondes, et il gagne l'échange long.",
+    "Ne reste pas collé à tes sbires : un Flux sur un sbire à côté de toi te marque aussi, et Court-circuit (Q) rebondit sur toi.",
+    "Pose ton ombre à côté de lui sans la réactiver : la taillade et les deux shurikens touchent, et toi tu restes à distance au lieu d'arriver au contact de sa Prison runique."
+  ],
+  "killWindow": [
+    "Prison runique (W) en cooldown et lui entamé : W, E, Q, auto, Embrasement. Sans immobilisation, il ne peut pas t'empêcher de repasser sur ton ombre.",
+    "Niveau 6 : même fenêtre, avec Marque de la mort, auto, E, Q, Embrasement, retour sur l'ombre du R. Il n'a aucun dash, seulement sa vitesse sur Court-circuit (Q)."
+  ],
+  "enemyPlan": "Ryze veut te garder à portée de ses sorts ciblés, te marquer au Flux envoûtant à travers tes sbires et placer Flux, Prison runique, Court-circuit dès que tu approches. Il pousse vite, prend la priorité, puis ouvre son portail pour roam ou plonger avec son jungler. Il ne cherche pas le kill en lane : il veut scaler.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Immobilisation si tu es marqué par Flux, qui bloque ton ombre. En cooldown, 11 s au rang 1 : tu peux entrer et ressortir."
+    },
+    {
+      "key": "R",
+      "why": "Son portail pour roam ou plonger avec son jungler. Ouvert : ping, puis frappe sa tour du mid pendant son absence."
+    }
+  ],
+  "mistakes": [
+    "Réactiver ton W pour aller sur lui avec sa Prison runique (W) prête : marqué par le Flux, tu es immobilisé à son contact sans pouvoir ressortir.",
+    "Rester collé à tes sbires : Flux envoûtant (E) te marque à travers eux et Court-circuit (Q) rebondit sur toi.",
+    "Le laisser partir au portail sans rien prendre : son roam rapporte, et tu n'as pas touché sa tour. Ping, puis frappe la tour du mid."
+  ],
+  "quiz": [
+    {
+      "q": "Ryze vient de te marquer au Flux envoûtant (E). Tu comptes sur ton ombre pour sortir ?",
+      "a": "Non : marqué par Flux, sa Prison runique t'immobilise, et immobilisé tu ne peux plus échanger avec ton ombre. Recule avant le W, ou entre seulement après."
+    },
+    {
+      "q": "Quel sort de Ryze décide de ton all-in ?",
+      "a": "La Prison runique (W) : 11 s de cooldown au rang 1. En cooldown, il n'a aucun contrôle pour t'empêcher de repasser sur ton ombre."
+    },
+    {
+      "q": "Il ouvre son Portail transdimensionnel (R). Que fais-tu ?",
+      "a": "Ping tout de suite, puis frappe sa tour du mid et prends les plaques pendant son absence : son portail a 180 s de cooldown au rang 1."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-ryze",
+    "lol-wiki-zed",
+    "lol-wiki-root"
+  ]
+}

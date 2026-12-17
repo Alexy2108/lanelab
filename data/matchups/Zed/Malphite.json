@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Malphite",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Très dur (48 %) : il encaisse ta létalité, te pique sans esquive possible et son ultime t'attrape dès que tu entres. Farm, Téléportation, gagne ailleurs.",
+  "keys": [
+    "Ne le chasse pas : farm au Q de loin et prends tes kills sur la botlane et en sidelane, jamais sur lui.",
+    "Éclat sismique (Q) est ciblé à 625 : hors de tes last-hits, reste au-delà de cette portée pour ne pas te faire user.",
+    "Avant chaque engage sur un carry, vérifie que Force indomptable (R) est partie. Prête, elle t'attend à ta sortie."
+  ],
+  "danger": "Force indomptable (R) : ruée impossible à arrêter qui projette en zone. Projeté, plus de W ni de retour de R : son équipe te tue à la sortie de ta marque.",
+  "window": "Avant le 6 : W, E, Q quand Choc au sol (E) vient de partir et que son bouclier est cassé. Après : son ultime parti, 130 s au rang 1 pour roam et marquer ses carries.",
+  "setup": {
+    "runes": "first-strike",
+    "runesNote": "Conquérant et build bruiser seulement si leur équipe aligne un autre tank ou bruiser, comme le prévoit le guide.",
+    "summoners": [
+      "flash",
+      "teleport"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Sandales de Mercure à la place des Bottes de lucidité s'il joue AP et te domine. Avec un deuxième tank en face, build bruiser et Éclipse en premier objet."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il vient au corps à corps pour last-hit, toi tu farmes au Shuriken-rasoir (Q). Bouclier de granit (P) absorbe ton premier poke : un shuriken isolé finit surtout dans le bouclier.",
+      "Éclat sismique (Q), 8 s de cooldown, te ralentit 3 s et te vole ta vitesse. Impossible à esquiver : ne reste pas à sa portée pour rien, et garde ton W pour fuir un gank.",
+      "Pas d'échange au contact : Choc au sol (E) réduit ta vitesse d'attaque et Coup de tonnerre (W) frappe en cône. Tes trades se font de loin, bouclier tombé.",
+      "Ne force pas de kill : V222 et AikoPanda jouent cette lane pour le farm. Avec Téléportation, rentre dès que tu es bas et reviens sans perdre de vague."
+    ],
+    "mid": [
+      "Niveau 6 : Force indomptable (R) part de 1000 de portée, ne s'arrête pas et projette en zone. Avec son jungler, c'est son plan de kill : balise sur le côté et ne pousse pas sans vision.",
+      "Il joue AP et lance son ultime sur toi : ta Marque de la mort sur une cible à portée te rend impossible à cibler pendant sa projection, comme le conseille AikoPanda.",
+      "Son ultime parti, 130 s au rang 1 : descends bot ou va sur la rivière. Il n'a plus rien pour te punir à ton arrivée sur un fight.",
+      "Il roam aussi : son ultime sur ta botlane lance un kill. Ping dès qu'il quitte la lane, et Téléportation sur le fight si un allié y a une balise ou un sbire."
+    ],
+    "late": [
+      "En teamfight, il ouvre au Saut éclair et à l'ultime sur ton équipe groupée. Reste sur le flanc, hors de la zone, et entre juste après sur leur carry.",
+      "Ne l'attaque pas, même seul en sidelane : avec ses objets d'armure, ton combo ne le tue pas. Pousse ta vague et va chercher les cibles fragiles.",
+      "S'il garde son ultime pour toi, attends qu'il le lance sur quelqu'un d'autre avant ta Marque de la mort : sinon il te projette à ta sortie."
+    ]
+  },
+  "trading": [
+    "Poke W, Q de loin quand il s'avance pour un sbire : ton shuriken porte à 900, son Éclat à 625. Recule avant qu'il soit à portée.",
+    "Casse son Bouclier de granit avant un vrai trade. Il revient après quelques secondes sans dégâts : enchaîne tout de suite.",
+    "Choc au sol vient de partir sur la vague : 7 s de cooldown, c'est le moment de W, E, Q, puis recule.",
+    "Pas d'autos au contact : Coup de tonnerre et Choc au sol gagnent ce trade, et ses dégâts montent avec son armure."
+  ],
+  "killWindow": [
+    "En solo, presque jamais après ses premiers objets d'armure. Avant, seulement s'il est très bas après un trade raté de sa part, ultime parti.",
+    "Sur un gank de ton jungler : son ultime en cooldown, il a tout dépensé. Entre après le contrôle de ton jungler, pas avant."
+  ],
+  "enemyPlan": "Malphite veut farmer tranquille en te piquant à l'Éclat sismique, monter son armure et devenir intuable pour toi. Il ne cherche pas le duel : il garde Force indomptable pour un gank, un roam bot ou le moment où tu entres sur son carry. En teamfight, il ouvre avec son ultime sur le plus de monde possible, toi compris.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Ruée impossible à arrêter et projection en zone. Partie : 130 s au rang 1 pour roam et marquer ses carries sans risque."
+    },
+    {
+      "key": "Q",
+      "why": "Ciblé, impossible à esquiver : il te ralentit 3 s. En cooldown, tu peux avancer farmer."
+    },
+    {
+      "key": "E",
+      "why": "Réduit ta vitesse d'attaque. Lancé sur la vague, 7 s pour ton W, E, Q."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort sur Malphite : il encaisse ta létalité, ton ultime part pour 120 s, et il te projette.",
+    "Engager sur leur carry avec son ultime prêt : il te projette à ta sortie, sans W ni retour de R.",
+    "Rester en lane à mi-vie pour un sbire : Éclat sismique te ralentit et son jungler arrive. Avec Téléportation, rentre."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi Téléportation contre Malphite ?",
+      "a": "Tu ne gagnes pas cette lane : il encaisse ta létalité. Téléportation te ramène vite en lane et te fait rejoindre un fight bot, comme le conseillent le guide et AikoPanda."
+    },
+    {
+      "q": "Tu veux marquer leur ADC en teamfight. Que vérifies-tu sur Malphite ?",
+      "a": "Que Force indomptable est partie. Prête, il te projette à ta sortie : plus de W ni de retour de R, et son équipe te tue. Partie, tu as 130 s au rang 1."
+    },
+    {
+      "q": "Malphite joue AP et lance son ultime sur toi. Que fais-tu ?",
+      "a": "Marque de la mort sur une cible à portée : impossible à cibler, tu esquives sa projection. C'est le conseil d'AikoPanda contre un Malphite AP."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-malphite",
+    "wiki-zed-death-mark"
+  ]
+}

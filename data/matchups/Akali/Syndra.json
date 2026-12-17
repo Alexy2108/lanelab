@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Syndra",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup (52,4 %) : elle te poke avant le 6, mais n'a que Dispersion des faibles pour se défendre. Ce sort parti, elle n'a que Saut éclair pour fuir.",
+  "keys": [
+    "Fais sortir Dispersion des faibles (E) avant chaque engage : 17 s au rang 1 sans repousser ni étourdir. Sans ça, ni E2 ni R1.",
+    "Jamais dans l'axe elle, sphère, toi : la Sphère noire (Q) poussée par son E t'étourdit 1,25 s, même dans ton nuage.",
+    "Au 6, son E parti, tue-la en un seul combo : un all-in à moitié et elle se replace pour te renvoyer son ultime."
+  ],
+  "danger": "Dispersion des faibles (E) te repousse et coupe ton E2 ou tes ruées de Maîtrise absolue (R). Une sphère poussée t'étourdit et te révèle, puis vient son ultime ciblé.",
+  "window": "Son E vient de partir, sur la vague ou dans le vide : 17 s au rang 1 sans contrôle dur ni dash. E1, E2 et all-in, au 6 même si elle est pleine vie.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Sphère noire (Q) toutes les 7 s et ses autos. La sphère frappe 0,6 s après le lancer : bouge dès que tu la vois se former, et last-hit à la Vague de kunais (Q) de loin.",
+      "Dès qu'elle a Dispersion des faibles (E), farme en décalé : jamais une sphère entre elle et toi. Poussée par le E, elle part en ligne droite et t'étourdit de loin.",
+      "Deux de ses sorts sur toi en 4 s lui donnent des éclats de Transcendance (P) : du mana rendu et des sorts plus forts. Laisse-la pousser plutôt que d'encaisser pour un sbire.",
+      "Niveau 3 : Lancer acrobatique (E) seulement si son E est parti. Sinon elle te repousse en plein E2, ta ruée est coupée, et tu atterris à pied dans ses sphères."
+    ],
+    "mid": [
+      "Niveau 6 : Déchaînement de puissance (R) est ciblé, à 675 de portée, et ramasse les sphères posées autour d'elle. Trois sphères au sol et toi à mi-vie : recule, elles disparaissent en 6 s.",
+      "Son E parti, all-in même si elle est pleine vie : E1, E2, Q, auto, R1 par-dessus elle côté tour, W, Q, puis R2 en dernier. Elle n'a ni dash ni contrôle dur pour s'en sortir.",
+      "Ne lance pas E, R1 et W d'un coup alors qu'elle a son E : elle te repousse, recule, et tu n'as plus rien pour la rattraper. Garde toujours R2.",
+      "Elle n'a aucun dash pour suivre tes roams. Pistolame Hextech en poche, pousse au Q et va jouer avec ton jungler en rivière."
+    ],
+    "late": [
+      "En teamfight, elle garde Dispersion des faibles pour toi. Attends qu'elle la lance sur ton tank ou ton engage, puis R1 de flanc : sans E, c'est la cible la plus facile de leur backline.",
+      "Son ultime ciblé tue une Akali entamée. N'entre pas à mi-vie près de ses sphères : sors, et reviens quand ton E et tes PV sont revenus."
+    ]
+  },
+  "trading": [
+    "Sphère lancée sur la vague et E en cooldown : avance, Vague de kunais, sors du cercle, auto renforcée, recule. La pointe du Q ralentit : elle recule moins vite.",
+    "E disponible : pas d'E2 sur elle. Garde la marque (3 s) et attends qu'elle gaspille son E, sinon laisse tomber le trade.",
+    "Force de la volonté (W) te ralentit de 25 % pendant 1,5 s : sa sphère suivante devient facile. Ralentie, recule au lieu de forcer.",
+    "Ton Linceul nébuleux (W) ne te protège pas de son combo : son E frappe en cône, la sphère part en ligne, et l'étourdissement te révèle."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : son E parti et elle entamée par un trade. E1, E2, Q, auto, W, Q avec Embrasement : elle n'a que Saut éclair pour fuir.",
+    "Niveau 6 : E en cooldown et ta vie haute, même si elle est pleine : combo complet, R2 en dernier quand elle est basse.",
+    "Elle rate son combo sphère plus E de loin : c'est la fenêtre la plus fréquente. Pars tout de suite, son E ne revient pas avant 17 s au rang 1."
+  ],
+  "enemyPlan": "Syndra veut te descendre à distance avant le 6, sphères et autos, pour que tu n'aies jamais la vie d'entrer. Elle garde Dispersion des faibles pour ton E2 ou ton R1 : tu es repoussée, étourdie par une sphère, puis elle lance Déchaînement de puissance avec toutes les sphères au sol. Elle pousse vite pour te bloquer sous ta tour.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa seule défense : elle coupe tes ruées et étourdit avec une sphère. Partie, elle n'a ni dash ni contrôle dur : tu entres."
+    },
+    {
+      "key": "R",
+      "why": "Burst ciblé, plus fort avec chaque sphère au sol. Tant qu'elle l'a, n'entre pas à mi-vie."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke et les munitions de son étourdissement. Sphère lancée sur la vague : c'est ton moment pour un trade court."
+    }
+  ],
+  "mistakes": [
+    "E2 ou R1 sur elle avec son E disponible : repoussée en plein vol, ta ruée est perdue et tu restes à pied dans ses sphères.",
+    "Poser le W en te croyant à l'abri : son E et ses sphères touchent le nuage, et l'étourdissement te révèle.",
+    "Encaisser trois sphères pour des sbires avant le 6 : à mi-vie, son ultime te tue au premier combo."
+  ],
+  "quiz": [
+    {
+      "q": "Son E est disponible et ton shuriken la touche. Tu relances E2 ?",
+      "a": "Non. Elle te repousse en plein vol et ta ruée est coupée. La marque dure 3 s : relance seulement si elle gaspille son E entre-temps, sinon laisse tomber."
+    },
+    {
+      "q": "Niveau 6, elle vient de lancer Dispersion des faibles sur la vague. Que fais-tu ?",
+      "a": "All-in tout de suite : 17 s au rang 1 sans contrôle dur ni dash. E1, E2, Q, auto, R1, W, Q, puis R2 en dernier. Même pleine vie, elle tombe si tu as la tienne."
+    },
+    {
+      "q": "Pourquoi reculer quand trois sphères sont au sol autour d'elle ?",
+      "a": "Son ultime ciblé ramasse les sphères posées : plus il y en a, plus il frappe. Elles disparaissent en 6 s : attends, puis reviens."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-syndra",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

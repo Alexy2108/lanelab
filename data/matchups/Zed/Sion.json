@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Sion",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : ton burst ne le tue pas, et son Q chargé ne te touche que si tu restes dedans. Winrate au-dessus de ta moyenne : pique-le, et gagne par tes roams.",
+  "keys": [
+    "Il charge Fracas meurtrier (Q) : sors de la zone par le côté, ou échange avec ton ombre posée hors de la zone.",
+    "Pas de combo dans le bouclier de Feu intérieur (W) : recule, laisse-le exploser ou disparaître, puis trade.",
+    "Ne gaspille pas ta Marque de la mort sur lui : pousse ta vague et va tuer un carry fragile en roam."
+  ],
+  "danger": "Fracas meurtrier (Q) chargé : projeté et étourdi, tu ne peux plus revenir sur ton ombre, puis l'explosion de Feu intérieur (W) et ses autos suivent.",
+  "window": "Fracas meurtrier (Q) relâché, sur la vague ou dans le vide : 10 s au rang 1 à partir du relâchement. Trade W, E, Q avec autos, et ressors avant son retour.",
+  "setup": {
+    "runes": "first-strike",
+    "runesNote": "Si leur équipe a une autre frontline que Sion, Conquérant et build bruiser : ta létalité ne tue plus deux tanks.",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 à 3 : il pousse au Fracas meurtrier (Q). Last-hit au Shuriken-rasoir (Q) et pique-le quand il avance pour un sbire : il frappe au corps à corps, toi tu trades de loin.",
+      "Fracas meurtrier : il se fige et charge une zone devant lui. Chargé assez longtemps, il projette et étourdit. Dès qu'il commence, sors par le côté : il ne peut pas bouger pendant la charge.",
+      "Feu intérieur (W) : un bouclier qu'il peut faire exploser après 3 s, avec des dégâts selon tes PV max. Ne mets pas ton combo dedans et éloigne-toi quand il arrive à terme.",
+      "Cri du tueur (E) : s'il touche un sbire, le sbire est projeté et tout ce qu'il traverse est ralenti. Ne reste pas aligné derrière ta vague : ralenti, tu ne sors plus de son Q."
+    ],
+    "mid": [
+      "Niveau 6 : il encaisse ton combo. Ta Marque de la mort (R) sert aux carries fragiles : pousse ta vague et descends bot, c'est là que tu gagnes cette partie.",
+      "Assaut inarrêtable (R) : sa charge de roam et d'engage, que tes sorts n'arrêtent pas, 140 s au rang 1. Elle tourne mal : sors de sa trajectoire par le côté, et ping dès qu'il quitte la lane.",
+      "Il gagne des PV max à chaque ennemi tué avec Feu intérieur et pousse tout. Tu ne le feras pas reculer : frappe sa tour pendant ses roams.",
+      "Quand il meurt, il se relève quelques secondes : attaques très rapides qui le soignent et frappent selon tes PV max. Échange avec ton ombre pour t'éloigner, ses PV fondent tout seuls."
+    ],
+    "late": [
+      "En teamfight, il engage avec Assaut inarrêtable puis charge son Q au milieu de ton équipe. Attends ces deux sorts, puis marque leur carry : il est loin devant et ne peut plus te retenir.",
+      "En sidelane, ne t'acharne pas sur lui : il encaisse et te charge son Q dessus. Pousse l'autre côté de la carte, ou prends sa tour quand il roam."
+    ]
+  },
+  "trading": [
+    "Trade quand son Q vient d'être relâché : W à côté de lui, E, Q, deux autos, et ressors avant son retour, 10 s au rang 1.",
+    "Fais-lui rater son Q : approche, et dès qu'il se fige pour charger, sors par le côté. Chaque Q raté t'ouvre un trade gratuit.",
+    "Bouclier de Feu intérieur (W) actif : recule hors de portée de l'explosion et attends. Son cooldown ne démarre qu'une fois le bouclier disparu.",
+    "Ralenti par un Cri du tueur (E), lâche l'échange : W pour t'éloigner, sinon son Q chargé t'attrape."
+  ],
+  "killWindow": [
+    "En lane, rarement : il faut qu'il rate son Q en étant déjà bien entamé. W, E, Q, autos, Embrasement, et Marque de la mort seulement s'il est bas.",
+    "Avec ton jungler, quand Assaut inarrêtable est en cooldown, 140 s au rang 1 : il n'a plus de charge pour fuir.",
+    "Ne le poursuis pas bas en PV : s'il meurt à côté de toi, il se relève, et ses attaques te frappent selon tes PV max."
+  ],
+  "enemyPlan": "Sion veut pousser chaque vague au Fracas meurtrier pour grossir ses PV max, te bloquer sous ta tour et partir roam avec Assaut inarrêtable. En lane, il cherche à te ralentir au Cri du tueur, souvent en projetant un sbire sur toi, pour placer un Q chargé qui t'étourdit. Il ne te tue pas vite : il mise sur ses roams, les tours et sa solidité en teamfight.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Sa projection et son étourdissement, qui bloquent ton ombre. Relâché, 10 s au rang 1 pour trader."
+    },
+    {
+      "key": "R",
+      "why": "Son roam et son engage. Lancé : ping, frappe sa tour. En cooldown, il n'a plus de quoi fuir un gank."
+    },
+    {
+      "key": "W",
+      "why": "Bouclier puis explosion autour de lui. Garde tes dégâts pour le moment où il a disparu."
+    }
+  ],
+  "mistakes": [
+    "Rester dans la zone de son Fracas meurtrier (Q) pour finir un trade : projeté et étourdi, tu prends l'explosion du bouclier en plus.",
+    "Lancer ta Marque de la mort sur lui : il encaisse, ton ultime est parti pour 120 s au rang 1, et leurs carries sont libres.",
+    "Le laisser roam sans rien prendre : ping et frappe sa tour pendant son Assaut inarrêtable (R)."
+  ],
+  "quiz": [
+    {
+      "q": "Sion commence à charger Fracas meurtrier (Q) face à toi. Que fais-tu ?",
+      "a": "Tu sors de la zone par le côté, ou tu échanges avec ton ombre posée hors de la zone. Il ne bouge pas pendant la charge : punis-le au Q dès qu'il relâche."
+    },
+    {
+      "q": "Niveau 6 : tu mets ta Marque de la mort sur Sion ?",
+      "a": "Non, il encaisse ton burst. Pousse ta vague et cherche un carry fragile en roam bot. Sur Sion, garde ton R pour un kill sûr avec ton jungler."
+    },
+    {
+      "q": "Leur équipe a Sion mid et un tank top. Quelle page de runes ?",
+      "a": "Conquérant avec le build bruiser : ta létalité ne tue plus deux tanks. Tu entres après leur engage et tu charges Conquérant au W, E, Q et aux autos avant ton R."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "mobalytics-zed-vs-sion",
+    "lol-wiki-sion"
+  ]
+}

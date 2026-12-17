@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Yone",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (52 %) : il ne bloque pas tes shurikens et doit venir au contact. Poke de loin, jamais au corps à corps, et le Cyclosabre voltaïque te donne la lane.",
+  "keys": [
+    "Poke au Q de loin : il n'a aucun mur de vent pour bloquer tes shurikens. Pas d'échange aux autos, il gagne au corps à corps.",
+    "Garde le W pour sa ruée d'Acier mortel (Q) ou son esprit : W derrière toi, échange, puis Q et E de loin.",
+    "Marque de la mort (R) juste après son E, quand son esprit est revenu sur son corps. Pendant, il y repart d'une réactivation."
+  ],
+  "danger": "La ruée d'Acier mortel (Q) à 2 effets, puis Destin scellé (R) au 6 : projeté, tu ne peux plus rejoindre ton ombre. Il reste collé et ses autos gagnent l'échange.",
+  "window": "Sa ruée vient de partir (il doit retoucher 2 fois) et Libération spirituelle (E) est en cooldown : plus rien pour te coller. Trade, ou all-in s'il est entamé.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : ses autos font plus mal que les tiennes, une sur deux en magique avec Voie du chasseur (P). Last-hit au Shuriken-rasoir (Q) de loin et ne va pas au contact.",
+      "Chaque Acier mortel (Q) qui touche, sbire ou toi, lui donne un effet. Au deuxième, le suivant est une ruée qui projette : ne te place plus en ligne avec lui.",
+      "Niveaux 2 et 3 : W, Q dès qu'il avance pour toucher la vague. Les deux shurikens le touchent, et son Acier mortel ne porte qu'à 450 contre 900 pour ton Q.",
+      "Avant le 6, il ne te colle qu'avec la ruée d'Acier mortel et Libération spirituelle (E). Les deux partis et lui entamé : all-in W, E, Q, Embrasement."
+    ],
+    "mid": [
+      "Libération spirituelle : son esprit fonce sur toi 5 s, puis revient de force sur son corps, et une partie des dégâts qu'il t'inflige en esprit se répète. Recule sur ton ombre au lieu de trader dedans.",
+      "Niveau 6 : Destin scellé (R) a 0,75 s d'incantation, puis il apparaît derrière le dernier champion touché et le projette. Esquive-le avec ta Marque de la mort (R), impossible à cibler, ou un W sur le côté.",
+      "Ton R sur lui : seulement quand sa ruée et son E sont partis. Sur son esprit, il réactive le E, repart sur son corps loin de toi, et ta taillade et tes shurikens ne le touchent plus.",
+      "Avec le Cyclosabre voltaïque, ton W, E, Q le chasse de sa vague : prends les plaques, et descends bot quand il recule sous sa tour."
+    ],
+    "late": [
+      "En teamfight, il entre avec Libération spirituelle puis Destin scellé sur plusieurs cibles. Laisse son ultime partir sur ton équipe, puis entre sur leur carry : il est loin d'eux.",
+      "En sidelane, ne le prends pas au corps à corps. Shurikens de loin, et R seulement quand sa ruée et son E sont partis, sortie par ton ombre de R."
+    ]
+  },
+  "trading": [
+    "Trade W, Q de loin quand il avance sur la vague. Tu restes à distance et tu recules avant qu'il recharge ses 2 effets.",
+    "Il plonge avec la ruée ou son esprit : W derrière toi, échange, puis Q et E. Tu reprends ta distance et il doit repartir vers son corps ou recharger sa ruée.",
+    "Ne reste jamais pour une deuxième auto : ses chances de critique sont augmentées et une attaque sur deux frappe en magique. Il gagne chaque échange long.",
+    "Fendoir spirituel (W) vient de partir sur les sbires : il n'a plus de bouclier pour absorber ton combo pendant un moment. C'est le meilleur moment pour W, E, Q."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : ruée utilisée, Libération spirituelle en cooldown et lui sous la moitié de sa vie. W, E, Q, auto, Embrasement : il n'a plus rien pour te coller.",
+    "Après le 6 : ruée, E et Destin scellé partis. R depuis un endroit sûr, auto, E, Q, Embrasement, puis ressors par ton ombre de R.",
+    "Il rate Destin scellé : il est seul, sans projection pendant son cooldown, et doit retoucher 2 fois pour sa ruée. Ton R passe tout de suite."
+  ],
+  "enemyPlan": "Yone veut monter ses 2 effets d'Acier mortel sur ta vague, plonger avec la ruée ou Libération spirituelle, puis rester collé à toi : au corps à corps, ses autos gagnent. Au 6, il attend que tu t'alignes avec tes sbires ou que tu lances ta Marque de la mort pour te projeter avec Destin scellé, et son jungler finit le travail.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "À 2 effets, la prochaine est une ruée qui projette. Juste après, il doit retoucher 2 fois avant de pouvoir plonger : c'est ton trade."
+    },
+    {
+      "key": "E",
+      "why": "Son engage sans risque. En cooldown, il n'a plus que la ruée pour te coller, et ton R ne risque plus de frapper son esprit."
+    },
+    {
+      "key": "R",
+      "why": "Projection en ligne qui bloque ton W. Tant qu'il l'a, ne t'aligne pas avec tes sbires et garde ton R pour l'esquiver."
+    }
+  ],
+  "mistakes": [
+    "Trader aux autos au corps à corps comme contre un mage : il gagne tous les échanges longs.",
+    "Utiliser le W pour farmer ou poker alors que sa ruée est chargée : plus de sortie quand il plonge.",
+    "Lancer la Marque de la mort sur son esprit : il repart sur son corps, loin de ta taillade et de tes shurikens, et ta marque n'enregistre presque rien."
+  ],
+  "quiz": [
+    {
+      "q": "Il a 2 effets d'Acier mortel et avance vers toi. Que fais-tu ?",
+      "a": "Tu sors de sa ligne et tu gardes le W prêt. S'il lance la ruée : W derrière toi, échange, puis Q et E de loin. Il doit ensuite retoucher 2 fois pour recommencer."
+    },
+    {
+      "q": "Il fonce sur toi en esprit avec Libération spirituelle. Tu le marques ?",
+      "a": "Non. Il revient sur son corps d'une réactivation, loin de ta taillade et de tes shurikens. Recule, laisse passer les 5 s, puis R quand son E est en cooldown."
+    },
+    {
+      "q": "Pourquoi ton poke au Q marche-t-il si bien contre lui ?",
+      "a": "Il n'a aucun mur de vent pour bloquer tes shurikens, et son Acier mortel ne porte qu'à 450. Ton Q à 900 le touche sans que tu entres dans sa portée."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-yone",
+    "lol-wiki-zed"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Leblanc",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : elle te burst et repart avant ta riposte. Mais la partie est équilibrée (51,4 %) : survis jusqu'à ta Pistolame et punis chaque Distorsion (W).",
+  "keys": [
+    "Sceau de malveillance (Q) reçu : recule hors de portée de son saut jusqu'à ce que la marque tombe, 3,5 s.",
+    "Garde un sbire entre vous : Chaînes éthérées (E) s'arrêtent au premier ennemi touché, et elles te révèlent dans le nuage.",
+    "Elle saute sur toi avec Distorsion (W) : E1 sur elle. Si elle revient à son point de départ, E2 te ramène sur elle."
+  ],
+  "danger": "Sceau de malveillance (Q), Distorsion (W) qui fait exploser la marque, puis Chaînes éthérées (E) qui te révèlent et t'immobilisent. Au 6, Imitation (R) en relance un.",
+  "window": "Distorsion (W) partie et retour consommé : un peu moins de 15 s au rang 1 sans dash. Après le 6, regarde son dernier sort : si c'était W, Imitation (R) lui rend un saut.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle commence souvent Distorsion (W) pour auto, saut, auto. Last-hit à la Vague de kunais (Q) en restant hors de portée de son saut, et ne prends pas Sceau puis Distorsion pour un sbire.",
+      "Son trade : Sceau de malveillance (Q) sur toi, Distorsion pour faire exploser la marque, puis retour à son point de départ. Marque reçue : recule, elle disparaît après 3,5 s.",
+      "Elle saute sur toi : réponds tout de suite. E1 sur elle, Q, auto. Si elle revient à son point de départ, E2 te ramène sur elle, et Distorsion est partie pour un moment.",
+      "Chaînes éthérées (E) : 1,5 s de lien, puis 1,5 s d'immobilisation si tu restes à portée. Elles te révèlent dans le nuage : éloigne-toi tout de suite, salto de l'E1 vers l'arrière ou vitesse du W."
+    ],
+    "mid": [
+      "Niveau 6 : Imitation (R) relance son dernier sort de base. W puis R : deux sauts et deux retours. Q puis R : deux Sceaux et un burst bien plus gros. Regarde son dernier sort avant d'entrer.",
+      "Si elle lance Distorsion en premier puis Q ou E, son Imitation n'est plus un saut. Une fois son retour utilisé, ou ses 4 s passées, elle n'a plus de dash : all-in.",
+      "Sous 40 % de PV, elle devient invisible 1 s et laisse un clone qui ne fait aucun dégât. Embrasement lancé avant aide à repérer la vraie. Garde ton R2 tant que tu ne sais pas laquelle c'est.",
+      "Elle pousse puis roam. Ne la poursuis pas basse sous sa tour : elle repart à son point de départ ou à l'Imitation. Ping, pousse au Q et prends ses plaques."
+    ],
+    "late": [
+      "En teamfight, elle saute sur un carry puis revient à son point de départ. Entre quand elle a dépensé Distorsion et Imitation : fragile et sans dash, ton R2 l'exécute.",
+      "Si elle te cherche, reste derrière un allié ou tes sbires : les Chaînes s'arrêtent sur le premier ennemi touché, et ton nuage ne te cache plus une fois lié."
+    ]
+  },
+  "trading": [
+    "Punis la Distorsion (W) : dès qu'elle saute sur toi, E1, Q, auto. Elle revient à son point de départ ? E2 te ramène sur elle et l'Électrocution part.",
+    "Q quand elle avance pour un sbire avec Distorsion en cooldown : sors du cercle, auto renforcée, recule. Distorsion prête, elle te répond en sautant sur toi.",
+    "Chaînes accrochées : ne pose pas le nuage pour te cacher, le lien te révèle. Éloigne-toi pour le casser avant 1,5 s, à l'E1 ou avec la vitesse du W.",
+    "Marque du Sceau sur toi : n'importe lequel de ses sorts la fait exploser. Reste hors de portée de Distorsion et des Chaînes pendant 3,5 s."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Distorsion (W) partie avec son retour, Chaînes ratées, elle entamée. E1, E2, Q, auto, W, Q, Embrasement : sans dash, elle ne fuit qu'au Saut éclair.",
+    "Niveau 6 : Distorsion et Imitation (R) parties, ou son dernier sort n'est pas W. Combo complet, Embrasement avant les 40 %, R1 côté tour pour couper sa fuite, R2 en dernier."
+  ],
+  "enemyPlan": "LeBlanc veut te marquer au Sceau de malveillance, sauter sur toi avec Distorsion pour faire exploser la marque, puis revenir à son point de départ avant ta riposte. Elle garde les Chaînes éthérées pour te révéler dans le nuage et t'immobiliser. Au 6, Imitation double son burst. Si tu tiens, elle pousse et part roam.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son dash d'attaque et sa fuite. Lancée et retour fait : un peu moins de 15 s au rang 1 sans dash, c'est ton trade."
+    },
+    {
+      "key": "E",
+      "why": "Lien de 1,5 s, puis immobilisation, et tu restes révélé dans le nuage. Lancées et ratées : tu peux entrer."
+    },
+    {
+      "key": "R",
+      "why": "Relance son dernier sort : un 2e saut ou un 2e burst. Cooldown court, 45 s au rang 1 : regarde son dernier sort avant d'all-in."
+    }
+  ],
+  "mistakes": [
+    "Poser le nuage avec les Chaînes accrochées : elles te révèlent, et ton W est perdu pour rien.",
+    "Poursuivre une LeBlanc basse sous sa tour : elle repart à son point de départ ou à l'Imitation, et c'est toi qui restes sous la tour.",
+    "Prendre Sceau puis Distorsion gratuitement pour un sbire aux niveaux 1 et 2 : à mi-vie, tu ne peux plus jouer ta lane."
+  ],
+  "quiz": [
+    {
+      "q": "LeBlanc saute sur toi avec Distorsion (W). Que fais-tu ?",
+      "a": "Tu réponds tout de suite : E1 sur elle, Q, auto. Si elle revient à son point de départ, E2 te ramène sur elle. Distorsion repart sur un peu moins de 15 s au rang 1 : c'est ton trade."
+    },
+    {
+      "q": "Chaînes éthérées (E) accrochées. Tu poses Linceul nébuleux (W) pour disparaître ?",
+      "a": "Pas pour te cacher : le lien te révèle. Éloigne-toi pour le casser avant 1,5 s, au salto de l'E1 ou avec la vitesse du W. Sinon, tu es immobilisé 1,5 s."
+    },
+    {
+      "q": "Niveau 6 : elle a lancé Distorsion puis Sceau de malveillance (Q), et elle est entamée. Tu all-in ?",
+      "a": "Oui, dès que son retour est utilisé ou que ses 4 s sont passées. Son Imitation (R) copiera le Sceau, pas la Distorsion : plus de saut pour fuir. Combo complet, Embrasement avant les 40 %, R2 en dernier."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "doxamid-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lolalytics-akali-vs-leblanc",
+    "lol-wiki-leblanc",
+    "lol-wiki-akali"
+  ]
+}

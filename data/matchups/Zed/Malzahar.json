@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Malzahar",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Tu le pokes de loin avant le 6, puis sa suppression ciblée bloque ton all-in. Léger désavantage aux stats (48,9 %) : prends ton avance tôt, puis joue la carte.",
+  "keys": [
+    "Casse son Plan du Néant (P) d'un seul Shuriken-rasoir (Q) avant chaque trade : tant qu'il l'a, il réduit tes dégâts de 90 %.",
+    "Trade quand il lance ses sorts sur la vague : W, E, Q pendant qu'il pousse, puis recule avant ses créatures.",
+    "Au 6, pas de Marque de la mort tant qu'il a Poigne du Néant (R) : il te supprime à ta sortie. Pousse et roam."
+  ],
+  "danger": "Poigne du Néant (R) : jusqu'à 2,5 s de suppression ciblée quand tu réapparais près de lui. Ni retour sur ton ombre ni fuite, puis son Q, ses créatures et son jungler.",
+  "window": "Avant le 6 : bouclier cassé et Appel du Néant (Q) lancé sur la vague, 6 s de cooldown. Après le 6 : seulement sans Poigne du Néant, plus de deux minutes au rang 1.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Ceinture de mercure s'il bloque chacun de tes all-in : son actif retire la suppression de son ultime. Purge ne la retire pas, garde l'Embrasement."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : farm au Q. Quand il s'approche, vise-le d'un seul shuriken : le bouclier de Plan du Néant saute et met une trentaine de secondes à revenir en début de partie.",
+      "Appel du Néant (Q) ouvre deux portails de chaque côté de toi et tire entre eux après un court délai. Sors de la ligne : réduit au silence, tu ne peux plus réactiver ton W.",
+      "Niveau 3 : il pousse avec Visions maléfiques (E) et Nuée du Néant (W). Juste après, W à côté de lui, E, Q, et tu recules : ses sorts sont sur la vague, pas sur toi.",
+      "Ne reste pas près d'un sbire qui meurt sous Visions maléfiques : elles passent sur l'ennemi le plus proche, et ses créatures foncent sur la cible infectée."
+    ],
+    "mid": [
+      "Niveau 6 : il garde Poigne du Néant pour ta sortie de Marque de la mort. Ne lance ton ultime que s'il a utilisé le sien, sur toi ou sur un allié.",
+      "Il pousse chaque vague. Laisse-le faire et prends tes sbires au Q sous ta tour, sans perdre de PV : ta lane se joue après son ultime.",
+      "Il n'a aucun dash et suit mal tes roams. Vague propre et ton ultime prêt : descends bot, le temps qu'il pousse sa vague tu y es déjà.",
+      "Balise ta rivière : une suppression de 2,5 s suffit à son jungler pour te tuer. Sans vision, ne pousse pas au-delà du milieu de la lane."
+    ],
+    "late": [
+      "En teamfight, il attrape le premier qui entre. Entre en deuxième, quand sa Poigne du Néant tient un allié : il canalise sans bouger, c'est ta cible.",
+      "Casse son bouclier d'un Q avant ta Marque de la mort : sinon ton premier coup est presque annulé, et la marque répète moins de dégâts.",
+      "Sans son ultime, sans dash et sans Sablier de Zhonya, c'est un mage fragile : tue-le depuis le brouillard dès qu'il a utilisé sa Poigne du Néant."
+    ]
+  },
+  "trading": [
+    "Un seul Q pour casser le bouclier, pas le double shuriken : la réduction dure encore un court instant après le premier coup, et le second shuriken serait presque annulé.",
+    "Bouclier cassé : W à côté de lui, E, Q. Il est immobile, ta taillade le ralentit et tes deux shurikens touchent.",
+    "Ses créatures font ses dégâts tôt. Trois créatures sur toi avec les Visions : tu perds le trade. Recule le temps qu'elles disparaissent, 8 s au rang 1.",
+    "Garde ton W quand ses portails s'ouvrent près de toi : le silence de son Q bloque ta sortie, et ses créatures arrivent derrière."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : bouclier cassé, son Q lancé sur la vague, lui sous 60 % de ses PV. W, E, Q, auto et Embrasement : il n'a aucun dash, seulement Saut éclair.",
+    "Après le 6 : Poigne du Néant utilisée, sur toi sous ta tour ou sur un allié en rivière. Tu as plus de deux minutes au rang 1 pour l'all-in au R.",
+    "Avec la Ceinture de mercure prête : tu forces son ultime, tu retires la suppression, puis tu finis ton combo avant qu'elle revienne."
+  ],
+  "enemyPlan": "Malzahar passe les premiers niveaux derrière son bouclier passif et pousse chaque vague avec Visions maléfiques et ses créatures pour te tenir sous ta tour. Il garde Poigne du Néant pour l'instant où tu réapparais après ta Marque de la mort : supprimé, tu prends tout son combo et son jungler arrive. En teamfight, il attrape le premier qui plonge.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Jusqu'à 2,5 s de suppression ciblée à la sortie de ton ultime. Tant qu'il l'a, pas d'all-in. Partie : plus de deux minutes au rang 1."
+    },
+    {
+      "key": "P",
+      "why": "Bouclier actif : ton premier coup est réduit de 90 % et il ignore les contrôles. Casse-le d'un seul Q avant d'entrer."
+    },
+    {
+      "key": "Q",
+      "why": "Silence en ligne, 6 s de cooldown : il bloque ton W et ton R. Lancé sur la vague, c'est ton moment de trade."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort alors qu'il a son ultime : il te supprime dès ta sortie et son jungler arrive.",
+    "Ouvrir le trade au double shuriken sur son bouclier : le premier le casse, le second est presque annulé, et ton W est parti pour rien.",
+    "Rester dans une vague infectée par ses Visions : elles sautent sur toi et ses créatures suivent."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi casser son bouclier avec un seul Q plutôt qu'avec le double shuriken ?",
+      "a": "Plan du Néant réduit de 90 % les dégâts des champions et dure encore un court instant après le premier coup. Le second shuriken serait presque annulé : casse-le d'abord, trade ensuite."
+    },
+    {
+      "q": "Niveau 6 : il a Poigne du Néant et il est à mi-vie. Tu lances ta Marque de la mort ?",
+      "a": "Non. Il te supprime jusqu'à 2,5 s dès que tu réapparais à côté de lui, et tu ne peux pas revenir sur ton ombre. Pousse, roam, et attends qu'il utilise son ultime."
+    },
+    {
+      "q": "Purge retire-t-elle la suppression de son ultime ?",
+      "a": "Non. Seuls la Ceinture de mercure et le Cimeterre mercuriel la retirent. Garde l'Embrasement et achète la Ceinture s'il bloque chacun de tes all-in."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-malzahar",
+    "wiki-quicksilver-sash"
+  ]
+}

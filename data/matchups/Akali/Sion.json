@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Sion",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane dure et sans kill : ton burst ne tue pas ce tank et il pousse sans arrêt. Joue Conquérant, punis ses Q ratés, et gagne la partie sur la carte.",
+  "keys": [
+    "Dès qu'il charge Fracas meurtrier (Q), sors par le côté : il ne bouge plus pendant la charge, et après 1 s il t'étourdit.",
+    "Esquive Cri du tueur (E), sbire projeté compris : ralentie et sans armure, tu ne sors plus de son Q chargé.",
+    "Ping dès qu'il disparaît au 6 : Assaut inarrêtable (R) est sa charge de roam, et aucun contrôle ne l'arrête."
+  ],
+  "danger": "Cri du tueur (E) puis Fracas meurtrier (Q) chargé : ralentie, tu restes dans la zone, projetée puis étourdie, et son Feu intérieur (W) t'explose dessus.",
+  "window": "Fracas meurtrier raté ou lancé sur la vague : 10 s au rang 1 à partir du relâchement. Trade aux autos et au Q, puis ressors avant l'explosion de son bouclier.",
+  "setup": {
+    "runes": "conqueror",
+    "runesNote": "Si Sion n'est pas ta cible et que leurs carries sont fragiles, Électrocution et la Pistolame restent jouables : la plupart des Akali les prennent.",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "lich-bane"
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 à 3 : il pousse au Fracas meurtrier (Q). Farme à ta Vague de kunais (Q) et trade à l'auto renforcée quand son Q vient de partir : 10 s au rang 1, à partir du relâchement.",
+      "Fracas meurtrier : il se fige et charge une zone devant lui. Après 1 s de charge, il projette en l'air puis étourdit. Dès qu'il commence, sors par le côté, ou E1 vers lui : le salto t'éloigne.",
+      "Feu intérieur (W) : un bouclier qu'il fait exploser au bout de 3 s, ou qui explose seul à la fin. L'explosion tape selon tes PV max : recule avant, et ne vide pas ton combo dans le bouclier.",
+      "Cri du tueur (E) ralentit et retire 25 % de ton armure pendant 4 s. S'il touche un sbire, le sbire est projeté et blesse tout ce qu'il traverse : ne reste pas alignée derrière ta vague."
+    ],
+    "mid": [
+      "Niveau 6 : Assaut inarrêtable (R), insensible aux contrôles, lui sert à roam et à engager. Il tourne très mal : sors de sa trajectoire par le côté, et préviens ton équipe dès qu'il quitte la lane.",
+      "Il gagne des PV max à chaque sbire tué et pousse tout. Tu ne le feras pas reculer : prends tes vagues au Q, puis joue avec ton jungler et sur la botlane, là où sont tes kills.",
+      "Fléau de liche terminé, ton trade devient plus long : Q, auto renforcée, E1, E2 et son auto. Conquérant se charge et tu le grignotes, mais ressors toujours avant son Q chargé.",
+      "Quand il meurt, il se relève jusqu'à 60 s : attaques très rapides qui le soignent et frappent selon tes PV max. Éloigne-toi, ses PV fondent tout seuls."
+    ],
+    "late": [
+      "En teamfight, il engage avec Assaut inarrêtable puis charge son Q dans ton équipe. Attends ces deux sorts, puis entre sur leur backline : il est loin devant et ne peut plus t'arrêter.",
+      "Ne le combats pas de face : il encaisse et te bat sur la durée. Tes dégâts vont sur leurs carries, et Sion n'est ta cible que s'il est seul et déjà entamé."
+    ]
+  },
+  "trading": [
+    "Trade quand son Q vient de partir : Q, sors du cercle, auto renforcée, et tu ressors avant son retour. Pas d'échange long dans sa face avant ton Fléau de liche.",
+    "Fais-lui rater son Q : approche juste à portée de la zone, et sors par le côté dès qu'il se fige. Chaque Q raté t'ouvre 10 s au rang 1.",
+    "Bouclier actif : recule hors de portée de l'explosion et attends. Son cooldown ne démarre qu'une fois le bouclier disparu : tu as le temps de revenir après.",
+    "Après un Cri du tueur reçu, lâche l'échange et sors avec la vitesse du W : ralentie et sans armure, tu ne sors plus de son Q."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : tes rares vraies fenêtres. Q raté, E en cooldown et lui entamé : E1, E2, Q, auto, W, Q, Embrasement. Une avance prise tôt est très dure à garder ensuite.",
+    "Avec ton jungler, quand son ultime est en cooldown, 140 s au rang 1 : sans lui, il n'a plus de fuite rapide.",
+    "Ne le poursuis pas basse en PV pour le finir : s'il meurt à côté de toi, il se relève et se soigne en te frappant."
+  ],
+  "enemyPlan": "Sion veut pousser chaque vague au Fracas meurtrier pour grossir ses PV max, te bloquer sous ta tour et partir roam avec Assaut inarrêtable. En lane, il cherche à te ralentir avec Cri du tueur, souvent en projetant un sbire sur toi, pour placer un Q chargé qui t'étourdit. Il ne te tue pas vite : il joue ses roams, les tours et sa solidité en teamfight.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Sa projection puis son étourdissement, qui lancent son combo. En cooldown, tu as 10 s au rang 1 pour trader."
+    },
+    {
+      "key": "E",
+      "why": "Ralentit et retire de l'armure, même par un sbire projeté. Touchée, lâche l'échange : son Q chargé arrive derrière."
+    },
+    {
+      "key": "R",
+      "why": "Son roam et son engage. Utilisé, il n'a plus de fuite rapide contre un gank et n'arrive plus vite sur un fight."
+    }
+  ],
+  "mistakes": [
+    "Rester dans la zone de Fracas meurtrier pour finir un combo : projetée puis étourdie, tu prends son bouclier explosif en plus.",
+    "Échanger longtemps dans sa face avant ton Fléau de liche : il encaisse, et c'est toi qui recules sans PV.",
+    "Rester farmer quand il disparaît au 6 : Assaut inarrêtable arrive sur une autre lane, et son équipe gagne le fight."
+  ],
+  "quiz": [
+    {
+      "q": "Sion commence à charger Fracas meurtrier face à toi. Que fais-tu ?",
+      "a": "Tu sors de la zone par le côté, ou E1 vers lui pour que le salto t'éloigne. Il ne bouge pas pendant la charge : reviens sur lui juste après le relâchement, 10 s de cooldown au rang 1."
+    },
+    {
+      "q": "Pourquoi Conquérant et Fléau de liche contre lui ?",
+      "a": "Ton burst ne tue pas un tank qui gagne des PV à chaque sbire. Conquérant et le Fléau de liche te donnent des dégâts sur la durée, aux autos comme aux sorts."
+    },
+    {
+      "q": "Tu viens de tuer Sion. Que fais-tu dans les secondes qui suivent ?",
+      "a": "Tu t'éloignes : il se relève avec des attaques très rapides qui le soignent et frappent selon tes PV max. Ses PV fondent tout seuls, inutile de le combattre."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lol-wiki-sion",
+    "lolalytics-emerald-plus"
+  ]
+}

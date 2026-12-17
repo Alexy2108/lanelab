@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Taliyah",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Matchup perdant (45,7 %) mais lane jouable : ses mines punissent chaque ruée et elle roam plus vite que toi. Esquive Poussée sismique (W) et elle meurt.",
+  "keys": [
+    "Jamais de ruée au-dessus de Défilage tellurique (E) : E1, E2, R1 ou R2 sur une mine, tu es étourdi. Attends 4 s ou contourne.",
+    "Poussée sismique (W) se soulève moins d'une seconde après : sors de la zone sur le côté, jamais vers ses mines.",
+    "W esquivé et mines disparues : 14 s au rang 1 avant sa prochaine Poussée. Va sur elle, combo complet."
+  ],
+  "danger": "Défilage tellurique (E) puis Poussée sismique (W) : elle te projette sur ses mines et tu es étourdi. Toute ruée au-dessus d'une mine fait pareil, tes E et R compris.",
+  "window": "Poussée sismique (W) esquivée ou lancée, et mines disparues (4 s) : 14 s au rang 1 sans projection. Va sur elle et combo complet, elle n'a aucun dash.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Rafale filée (Q) tire 5 pierres, et chacune explose sur le premier ennemi touché. Reste derrière tes sbires et last-hit à la Vague de kunais (Q). Le Bouclier de Doran encaisse ce qui passe.",
+      "Sur son sol ouvragé, son Q devient un seul gros rocher qui ralentit et te révèle 0,5 s, même dans ton nuage. Ne reste pas aligné avec elle quand elle tire depuis cette zone.",
+      "Niveau 3 : Défilage tellurique (E) pose des mines pendant 4 s. Toute ruée au-dessus, salto de l'E1 compris, t'étourdit 0,75 s. Marche autour, ou attends qu'elles disparaissent.",
+      "Elle enchaîne souvent ses mines avec Poussée sismique (W) : la zone apparaît sous toi et se soulève moins d'une seconde plus tard. Sors-en sur le côté, à l'opposé des mines."
+    ],
+    "mid": [
+      "Niveau 6 : Mur de la tisseuse (R) lui sert à roam plus vite que toi. Ping dès qu'elle quitte la lane. Tu ne la rattrapes pas : pousse et prends ses plaques, ou joue de l'autre côté.",
+      "Elle ne peut pas lancer son mur dans les 3 s qui suivent des dégâts d'un champion. Quand elle s'écarte pour partir, un Q sur elle la retarde et prévient ton équipe.",
+      "All-in : W et mines partis. R1 sur elle, Q, auto, E1, E2, R2 en dernier. Si un champ de mines t'a déjà étourdi, il ne t'étourdit plus : continue ton combo.",
+      "Elle pousse vite avec Rafale filée. Reprends la vague au Q dès qu'elle tire ses pierres sur les sbires : c'est aussi le moment où elle ne peut plus te poker."
+    ],
+    "late": [
+      "En teamfight, elle cherche Poussée sismique dans ses mines sur un groupe. Entre après sa Poussée, par le flanc : mage immobile, ton R2 l'exécute.",
+      "Avec ses objets, son champ de mines fait très mal. Ne force jamais un E2 ou un R1 à travers : attends 4 s qu'il disparaisse, ou prends une autre cible."
+    ]
+  },
+  "trading": [
+    "Trade au Q quand elle tire sa Rafale filée (Q) sur la vague : 7 s au rang 1, elle ne peut plus te répondre de loin. Sors du cercle, auto renforcée, recule.",
+    "Ne la laisse pas poker gratuitement : réponds au Q à chaque pierre qu'elle te met, sinon tu arrives au 6 sans PV pour entrer.",
+    "Ne reste pas dans le champ de mines : il ralentit de 20 %, et sa Poussée sur toi devient un étourdissement presque garanti.",
+    "Ton nuage ne te protège ni des mines ni de la Poussée, ce sont des zones. Il l'oblige seulement à deviner où tu es : bouge dedans."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : W esquivé ou lancé, mines parties, elle entamée. E1, E2, Q, auto, W, Q, Embrasement : elle n'a aucun dash pour fuir.",
+    "Niveau 6 : même condition, ultime prêt, elle vers 70 % de PV. R1 sur elle sans survoler de mine, combo complet, R2 en dernier.",
+    "Elle revient d'un roam au mur : 180 s au rang 1 avant le prochain. Sans mur et W parti, elle ne peut que marcher."
+  ],
+  "enemyPlan": "Taliyah veut te poker à la Rafale filée, pousser vite et poser ses mines entre vous pour t'interdire tes ruées. Si tu entres, elle te projette sur les mines avec Poussée sismique pour t'étourdir et te burst. Au 6, elle pousse puis roam avec Mur de la tisseuse, plus vite que tu ne peux la suivre.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Projection moins d'une seconde après, vers ses mines. Esquivée ou lancée : 14 s au rang 1, c'est ton all-in."
+    },
+    {
+      "key": "E",
+      "why": "Mines pendant 4 s : toute ruée au-dessus t'étourdit. Lancées et disparues : tes E et R repassent."
+    },
+    {
+      "key": "R",
+      "why": "Son roam, 180 s au rang 1. Bloqué 3 s après des dégâts de champion : touche-la au Q quand elle veut partir."
+    }
+  ],
+  "mistakes": [
+    "Lancer E1 au-dessus de ses mines pour fuir : le salto est une ruée, tu t'étourdis tout seul.",
+    "Engager avec R1 ou E2 à travers un champ de mines au lieu d'attendre 4 s qu'il disparaisse.",
+    "Courir après elle quand elle part sur son mur : tu perds ta vague et tu arrives trop tard."
+  ],
+  "quiz": [
+    {
+      "q": "Taliyah vient de poser Défilage tellurique (E) entre vous. Tu E2 sur elle ?",
+      "a": "Non. E2 est une ruée : au-dessus d'une mine, tu es étourdi 0,75 s et sa Poussée sismique (W) arrive. Attends 4 s que les mines disparaissent, ou contourne-les à pied."
+    },
+    {
+      "q": "Une zone apparaît sous toi : Poussée sismique (W). Que fais-tu ?",
+      "a": "Sors-en tout de suite sur le côté, à l'opposé des mines : elle se soulève moins d'une seconde après. Son W part alors en cooldown, 14 s au rang 1 : c'est ton all-in."
+    },
+    {
+      "q": "Un champ de mines t'a déjà étourdi une fois. Les autres mines du même champ t'étourdissent encore ?",
+      "a": "Non : un même champ ne t'étourdit qu'une fois. Continue ton combo à travers, au lieu de reculer et de lui laisser le temps de relancer ses sorts."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-taliyah",
+    "lol-wiki-akali"
+  ]
+}

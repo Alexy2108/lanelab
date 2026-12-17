@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Kayle",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Lane favorable : avant le 6, elle est au corps à corps sans contrôle dur. Mais 50 % sur peu de parties : elle te dépasse dès le 11. Tue-la tôt et finis vite.",
+  "keys": [
+    "Niveaux 2 à 5 : punis chaque last-hit au corps à corps. Q, sors du cercle, auto renforcée, recule. Jamais de long échange d'autos.",
+    "Esquive Incandescence (Q) sur le côté : ratée, elle n'a plus de ralentissement ni de réduction de résistances. C'est ton all-in.",
+    "Jugement divin (R) : 2,5 s d'invulnérabilité. Sors de la zone des épées, puis reviens la finir au R2 quand c'est fini."
+  ],
+  "danger": "Ses autos : au niveau 1, chacune accélère la suivante et elle te bat au contact. Dès le 6, elle tape à 525, et Jugement divin (R) annule ton all-in pendant 2,5 s.",
+  "window": "Avant le 6 : chaque fois qu'elle avance au corps à corps pour un sbire. Après : Incandescence (Q) ratée, ou Jugement divin (R) parti, 140 s au rang 1.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : pas de duel aux autos. Chaque auto lui donne de la vitesse d'attaque, et Lame de feu stellaire (E) lui donne une auto à 525 de portée. Last-hit à la Vague de kunais (Q), trade court seulement.",
+      "Niveaux 2 et 3 : la lane bascule. Dès qu'elle vient au corps à corps pour un sbire, Q, sors du cercle, auto renforcée, recule. Niveau 3 : E1, E2, Q, auto, W, Q sur une Kayle entamée.",
+      "Incandescence (Q) est un tir en ligne qui ralentit 2 s et réduit tes résistances de 15 % pendant 4 s. Esquive-la sur le côté : ratée, elle ne peut plus te décoller.",
+      "Embrasement réduit le soin de Bénédiction céleste (W), son soin et sa vitesse pour fuir, à 15 s de cooldown. Lance-le au début de l'all-in."
+    ],
+    "mid": [
+      "Niveau 6 : elle passe à distance, 525 de portée, et gagne Jugement divin (R). Elle reste fragile et sans dash : entre dès qu'Incandescence est partie.",
+      "Elle pose son ultime sur elle en plein combo : sors de la zone, au salto de l'E1 ou à pied. Quand l'invulnérabilité et les épées sont passées, reviens et termine au R2.",
+      "Échanger ton ultime contre le sien t'arrange : 120 s pour toi au rang 1, 140 s pour elle. Entre les deux, elle n'a plus rien pour annuler ton all-in.",
+      "Avant son niveau 11, transforme ton avance : roam, dragons, tours. Chaque minute passée à farmer en face d'elle joue pour elle."
+    ],
+    "late": [
+      "Au 11, ses autos lancent des vagues de feu, au 16 elle tape à 625. Tu ne la duels plus de face : prends-la par le flanc, après son ultime, ou choisis une autre cible.",
+      "En teamfight, elle pose Jugement divin sur l'allié que tu es en train de tuer. Garde ton R2 pour après les 2,5 s d'invulnérabilité, et recule de la pluie d'épées."
+    ]
+  },
+  "trading": [
+    "Avant le 6, trade à chaque sbire qu'elle prend : Q, sors du cercle, auto renforcée à portée doublée. De loin, elle ne te répond que par son Q et l'auto de son E.",
+    "Ne reste pas au contact : sa vitesse d'attaque monte à chaque auto, et l'auto de son E fait plus mal quand il te manque des PV.",
+    "Elle avance avec Lame de feu stellaire (E) prête : pose ton nuage. Ses autos, renforcées ou non, ne te ciblent plus, et tu reviens au Q.",
+    "Après le 6, elle te tape de loin pendant que tu farmes : sois hors de portée ou sur elle, jamais entre les deux."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : elle entamée, Incandescence (Q) partie. E1, E2, Q, auto, W, Q, Embrasement : elle n'a ni dash ni contrôle dur.",
+    "Niveau 6 : son ultime parti, ou fais-le-lui lancer avec ton combo sans R2. Une fois l'invulnérabilité finie, R2 pour l'exécuter.",
+    "Elle a posé Jugement divin (R) sur un allié ou dans le vide : 140 s au rang 1 sans invulnérabilité. Va la chercher."
+  ],
+  "enemyPlan": "Kayle veut traverser la lane sans donner de kill : last-hit à l'auto de Lame de feu stellaire, soin de Bénédiction céleste, et patience jusqu'aux niveaux 6, 11 et 16. Au 6, elle garde Jugement divin pour annuler ton all-in. Plus tard, elle te bat en duel à distance et protège l'allié que tu veux tuer.",
+  "track": [
+    {
+      "key": "R",
+      "why": "2,5 s d'invulnérabilité sur elle ou un allié, puis une pluie d'épées. Parti : 140 s au rang 1 sans rien pour annuler ton all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Tir en ligne qui ralentit et réduit tes résistances. Raté : 10 s au rang 1 où elle ne peut pas te décoller."
+    },
+    {
+      "key": "W",
+      "why": "Soin et vitesse pour fuir, 15 s de cooldown. Dépensé : ton prochain all-in passe en entier."
+    }
+  ],
+  "mistakes": [
+    "Échanger des autos au niveau 1 : sa vitesse d'attaque monte à chaque coup et elle gagne le duel.",
+    "Lancer R2 pendant son Jugement divin : elle est invulnérable, ton exécution ne fait rien et ta sortie est partie.",
+    "Farmer tranquillement en face d'elle jusqu'au 11 : chaque niveau qu'elle prend sans risque joue pour elle."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 1 : Kayle avance au corps à corps pour un sbire. Tu engages aux autos ?",
+      "a": "Non. Chaque auto lui donne de la vitesse d'attaque, elle gagne l'échange long. Q, sors du cercle, auto renforcée, recule : trade court seulement."
+    },
+    {
+      "q": "Elle lance Jugement divin (R) sur elle en plein combo. Que fais-tu ?",
+      "a": "Tu sors de la zone, au salto de l'E1 ou à pied : elle est invulnérable 2,5 s, puis les épées tombent autour d'elle. Ensuite, reviens sur elle et finis au R2."
+    },
+    {
+      "q": "Pourquoi finir vite contre Kayle ?",
+      "a": "Au 6 elle tape à distance, au 11 ses autos lancent des vagues de feu, au 16 elle tape à 625. Ton avance d'avant le 6 doit devenir objectifs avant son 11."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-kayle",
+    "lol-wiki-akali"
+  ]
+}

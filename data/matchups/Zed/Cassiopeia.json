@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Cassiopeia",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : Miasmes (W) te bloque au contact et son ultime t'attend à la sortie de ta marque. Mais tu gagnes ce matchup (54 %) : poke de loin et survis.",
+  "keys": [
+    "Esquive chaque Bombe nocive (Q) : sans poison sur toi, Morsure fatale (E) fait peu de dégâts et ne la soigne pas.",
+    "Pas de Marque de la mort (R) tant que Miasmes (W) est prêt : posé sous elle, il t'empêche de revenir sur une ombre.",
+    "Après ton R, retour sur ton ombre ou dos tourné : Regard de la Méduse (R) étourdit seulement ceux qui la regardent."
+  ],
+  "danger": "Miasmes (W) : dans le nuage, tu es inerte, ni échange de W ni Marque de la mort (R). Puis Regard de la Méduse (R) t'étourdit si tu la regardes, et ses Morsures finissent.",
+  "window": "Miasmes (W) parti : au moins 24 s au rang 1 sans nuage. Poke W, E, Q quand sa Bombe nocive (Q) te rate. Au 6, R quand Miasmes est parti, et ressors tout de suite.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Bombe nocive (Q) tombe après un court délai dans un petit cercle, toutes les 3,5 s. Bouge dès que tu le vois. Last-hit au Shuriken-rasoir (Q) : il porte à 900, sa Bombe à 850.",
+      "Empoisonné, recule hors des 700 de Morsure fatale (E) : c'est sur une cible empoisonnée qu'elle fait ses dégâts et qu'elle se soigne.",
+      "Niveau 3 : poke W, E, Q de loin quand sa Bombe vient de te rater. Ne va pas au contact : elle se met dans Miasmes (W), et dedans, ton W ne t'échange plus.",
+      "Elle pousse fort et t'installe sous ta tour. Perds des sbires plutôt que des PV, et rentre tôt plutôt que de rester à mi-vie face à ses Morsures."
+    ],
+    "mid": [
+      "Niveau 6 : Regard de la Méduse (R), 0,5 s d'incantation, étourdit 2 s ceux qui la regardent et ralentit seulement ceux qui lui tournent le dos.",
+      "Ta Marque de la mort, jamais sur une Cassiopeia qui a Miasmes. Dans le nuage, tu es inerte : ni W, ni retour de R, et tu restes collé à elle.",
+      "Miasmes parti : R, auto, E, Q, puis retour immédiat sur ton ombre de R. Si tu restes à côté d'elle en la regardant, son ultime t'étourdit à la sortie.",
+      "Elle n'a aucun dash pour suivre tes roams. Pousse quand elle a vidé sa Bombe sur la vague, puis descends bot avec ton R."
+    ],
+    "late": [
+      "En teamfight, elle garde Miasmes et son ultime pour celui qui plonge : toi. Entre par le flanc après les avoir vus partir sur ton équipe.",
+      "Son ultime parti, 120 s au rang 1, c'est la cible la plus simple de leur backline : aucun dash. Marque-la, puis ressors sans traîner dans ses nuages."
+    ]
+  },
+  "trading": [
+    "Poke W, E, Q de loin : ton shuriken porte à 900, sa Bombe à 850 et sa Morsure à 700. Recule hors de portée de Morsure après ton combo.",
+    "Esquive la Bombe avant tout : sans poison, sa Morsure fait peu de dégâts et ne la soigne pas. Une Bombe ratée, c'est ton moment.",
+    "Pas de trade au contact tant que Miasmes est prêt : elle le pose sous elle, tu es ralenti et bloqué, et ses Morsures pleuvent.",
+    "Elle lance son ultime alors que Miasmes est parti : ta Marque de la mort pendant ses 0,5 s d'incantation te rend impossible à cibler et l'esquive."
+  ],
+  "killWindow": [
+    "Avant le 6 : Miasmes parti, Bombe esquivée, elle entamée. W, E, Q, auto, Embrasement : sans dash, elle ne fuit qu'à pied ou au Saut éclair.",
+    "Après le 6 : Miasmes et Regard de la Méduse partis. R, auto, E, Q, Embrasement, puis retour sur ton ombre de R.",
+    "Son ultime est parti mais pas Miasmes : poke de loin seulement. Le nuage sous elle t'empêche toujours de ressortir."
+  ],
+  "enemyPlan": "Cassiopeia veut t'empoisonner à la Bombe nocive, puis enchaîner les Morsures fatales pour te sortir de la lane en se soignant. Elle garde Miasmes pour l'instant où tu entres : inerte dans le nuage, tu ne peux plus ni revenir sur ton ombre ni lancer ton R. Au 6, elle attend ta sortie de Marque de la mort pour t'étourdir avec Regard de la Méduse.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Nuage de 5 s qui rend inerte : ni W, ni R, ni retour. Tant qu'il est prêt, tu ne vas pas au contact."
+    },
+    {
+      "key": "R",
+      "why": "Étourdit 2 s si tu la regardes, ralentit si tu lui tournes le dos. Prêt, tu ressors tout de suite après ton R."
+    },
+    {
+      "key": "Q",
+      "why": "Le poison qui active ses Morsures. Ratée, ses Morsures font peu de dégâts jusqu'à la suivante : poke-la."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort sur une Cassiopeia qui a Miasmes : elle le pose sous elle, et tu restes bloqué au contact.",
+    "Rester face à elle après ton R : son ultime t'étourdit 2 s. Retour sur ton ombre, ou dos tourné.",
+    "Lâcher la lane parce qu'elle est dure : tu gagnes ce matchup sur la partie. Survis, poke de loin, et attends ses cooldowns."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi ne jamais marquer Cassiopeia quand elle a Miasmes ?",
+      "a": "Elle pose le nuage sous elle. Dedans, tu es inerte : ni échange de W, ni retour de R, et ses Morsures te tuent. Attends que Miasmes parte, au moins 24 s au rang 1."
+    },
+    {
+      "q": "Tu viens de la marquer et elle a son ultime. Que fais-tu ?",
+      "a": "Retour sur ton ombre de R tout de suite, ou tourne-lui le dos : son ultime n'étourdit que ceux qui la regardent, les autres sont seulement ralentis."
+    },
+    {
+      "q": "Lane dure, mais 54 % de winrate. Comment l'expliquer ?",
+      "a": "Elle te domine en lane, mais elle n'a aucun dash : une fois Miasmes et son ultime partis, elle meurt dans ta marque. Survis, poke de loin, et gagne les fights d'après."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-cassiopeia",
+    "wiki-zed-death-mark",
+    "wiki-zed-living-shadow"
+  ]
+}

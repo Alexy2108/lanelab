@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Hwei",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup (50,3 %) : il te poke de loin et garde son Tourment pour ta ruée. Fais-lui lancer son E, puis saute-lui dessus : il n'a aucun dash.",
+  "keys": [
+    "Pas d'E2 tant que Sujet : Tourments (E) est prêt : Visage effroyable (EQ) te fait fuir et coupe ta ruée.",
+    "Un Tourment lancé, sur toi ou sur la vague : 12 s au rang 1 sans contrôle dur. E1, E2, Q, auto.",
+    "Reste entre lui et ses sbires : pour farmer, il doit s'avancer à portée de ton E1. Sinon il rase la vague de loin."
+  ],
+  "danger": "Visage effroyable (EQ) sur ton E2 : peur et gros ralentissement, puis Éclair enflammé (QW), bien plus fort sur une cible seule ou immobilisée, et sa Signature.",
+  "window": "Un sort de Sujet : Tourments (E) parti, peur, œil ou mâchoires : 12 s au rang 1 sans contrôle dur. E1, E2, Q, auto, il n'a aucun dash pour sortir.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Feu dévastateur (QQ) explose sur le premier ennemi touché et prend un pourcentage de tes PV max. Reste hors de son axe et last-hit à la Vague de kunais (Q). Bouclier de Doran et Second souffle te gardent en vie.",
+      "Signature du Visionnaire (P) : un sort reçu te marque 4 s, et le sort suivant fait exploser une signature sous toi après un court délai. Touché une fois, recule le temps que la marque parte.",
+      "Éclair enflammé (QW) tombe 1 s après le lancer et frappe bien plus fort une cible isolée ou immobilisée. Bouge dès qu'il le lance, ne reste pas immobile pour un last-hit.",
+      "Reste entre lui et ses sbires : pour farmer, il doit s'avancer à portée de ton E1. Sinon il rase la vague de loin au Champ de lave (QE) et part avant toi."
+    ],
+    "mid": [
+      "Niveaux 4 à 7 : tes meilleures fenêtres. Dès qu'il gaspille un Tourment sur la vague, avance et trade. Avec ta vague de canon sous sa tour, il est plongeable : tous ses contrôles durs sont dans son E.",
+      "Œil des abysses (EW) ne vise que le champion visible le plus proche. Pose ton nuage avant d'entrer dans sa portée : invisible, l'œil ne t'immobilise pas.",
+      "Niveau 6 : Vision de désespoir (R) s'accroche au premier champion touché, te révèle et grossit 3 s en te ralentissant, puis explose. Esquive sur le côté. Accroché, éloigne-toi de tes alliés.",
+      "Après ton R1, il prend Ruisseau (WQ) pour courir plus vite ou Étang (WW) pour un bouclier. Garde R2 et l'actif de la Pistolame Hextech pour le rattraper."
+    ],
+    "late": [
+      "En teamfight, il arrose de loin et garde un Tourment pour celui qui plonge. Attends qu'il le lance sur un allié, puis arrive par le flanc : sans E, il n'a qu'Étang et Ruisseau pour survivre.",
+      "Seul sur lui, tu es la cible idéale d'Éclair enflammé. Entre quand ta frontline est au contact, pas avant, et ressors au W ou au R2 dès le kill."
+    ]
+  },
+  "trading": [
+    "Trade court : Q quand il s'avance pour un sbire, sors du cercle, auto renforcée, puis recule hors de l'axe de Feu dévastateur.",
+    "E1 touché : ne relance pas E2 par réflexe. Il garde Visage effroyable pour ta ruée. Attends qu'il le lance ailleurs, ou laisse la marque expirer.",
+    "Son E parti, il lance Étang (WW) : bouclier qui grossit tant qu'il reste dedans. Pousse-le à le lancer avec un Q, puis all-in : son W a un long cooldown.",
+    "Bas en PV, bouge sans arrêt près de tes sbires : Éclair enflammé tombe 1 s après et punit la cible seule ou immobile."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Tourment parti, lui entamé par ton poke. E1, E2, Q, auto, W, Q, Embrasement : sans dash, il ne fuit qu'avec Ruisseau et Saut éclair.",
+    "Niveau 6 : Tourment parti, lui vers 70 % de PV. Combo complet, R1 côté tour pour couper sa fuite, R2 en dernier : il n'a plus rien pour couper tes ruées.",
+    "Vague de canon sous sa tour et Tourment parti : tu peux plonger. Sans peur, sans œil ni mâchoires, il ne peut que te ralentir."
+  ],
+  "enemyPlan": "Hwei veut te tenir à distance : poke au Feu dévastateur, vague rasée au Champ de lave, et un Tourment gardé pour ta ruée. Dès que ton E1 le touche, il attend ton E2 pour te faire fuir au Visage effroyable, puis enchaîne Éclair enflammé et sa Signature. Au 6, il t'accroche Vision de désespoir pour te révéler et te ralentir.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Peur, immobilisation, attraction : un seul cooldown pour les trois. Lancé : 12 s au rang 1 sans contrôle dur, tu entres."
+    },
+    {
+      "key": "R",
+      "why": "S'accroche au premier champion touché, te révèle dans le nuage, ralentit 3 s puis explose. Lancé : 120 s au rang 1 pour ton all-in."
+    },
+    {
+      "key": "W",
+      "why": "Étang (WW) pour un bouclier, Ruisseau (WQ) pour fuir : sa défense une fois son E parti. Lancé, il est à toi."
+    }
+  ],
+  "mistakes": [
+    "Relancer E2 par réflexe dès que l'E1 touche : il attendait ta ruée pour le Visage effroyable.",
+    "Rester immobile dans le nuage : Feu dévastateur, Éclair enflammé et Champ de lave te touchent même invisible.",
+    "Laisser la vague de son côté : il rase les sbires de loin, puis roam ou te poke sans risque."
+  ],
+  "quiz": [
+    {
+      "q": "Ton E1 vient de toucher Hwei, et son Sujet : Tourments (E) est prêt. Tu relances E2 ?",
+      "a": "Non. Il attend ta ruée pour Visage effroyable : peur, ralentissement, puis Éclair enflammé sur une cible isolée. Laisse la marque expirer, ou attends qu'il lance son Tourment ailleurs."
+    },
+    {
+      "q": "Il pose Œil des abysses (EW) devant toi. Que fais-tu ?",
+      "a": "Linceul nébuleux (W) : l'œil ne vise que le champion visible le plus proche. Invisible, il ne t'immobilise pas. Vision de désespoir (R), elle, te révèle si elle t'accroche."
+    },
+    {
+      "q": "Quand l'all-in est-il ouvert contre Hwei ?",
+      "a": "Dès qu'il a lancé un sort de Tourment : 12 s au rang 1 sans peur, sans œil, sans mâchoires. Il n'a aucun dash : E1, E2, Q, auto, et R2 en dernier après le 6."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "softheadpats-mobafire-hwei-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-hwei",
+    "lol-wiki-akali"
+  ]
+}

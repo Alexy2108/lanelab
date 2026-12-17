@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Brand",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup : il te brûle de loin, mais n'a ni dash ni bouclier. Garde un sbire entre vous et punis chaque Brûlure ratée par un all-in.",
+  "keys": [
+    "Reste loin de ta vague : Conflagration (E) se propage d'un sbire en feu jusqu'à toi.",
+    "En flammes, garde un sbire entre vous : Brûlure (Q) s'arrête sur le premier ennemi et n'étourdit qu'une cible en feu.",
+    "Brûlure partie (8 s au rang 1) : W, échange, E, Q, Embrasement. Il n'a aucun dash pour fuir."
+  ],
+  "danger": "Brûlure (Q) sur toi en flammes : étourdi 1,75 s, sans pouvoir réactiver ton ombre. Il pose le reste, et Flammes (P) explose 2 s après la troisième charge.",
+  "window": "Brûlure ratée ou lancée sur la vague : 8 s au rang 1 sans étourdissement. W, échange, E, Q, Embrasement, et au 6 Marque de la mort dans la même fenêtre.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Sandales de Mercure à la place des Bottes de lucidité si la lane tourne mal : la ténacité raccourcit son étourdissement, la résistance magique réduit ses flammes."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Colonne de flammes (W) frappe après un court délai quand tu viens last-hit. Pas de côté dès que le cercle apparaît, et last-hit au Shuriken-rasoir (Q) de loin.",
+      "Ne farme pas collé à ta vague : sur un sbire en flammes, Conflagration (E) se propage deux fois plus loin et te touche avec lui.",
+      "Niveau 3 : trade W à côté de lui, E, Q juste après une Brûlure lancée. Ses flammes durent 4 s : avec déjà une ou deux charges, recule derrière un sbire au lieu de rester à mi-distance.",
+      "Il pousse vite avec sa colonne et ses flammes. Farme à ta tour sans perdre de PV : ton all-in arrive dès qu'il gaspille sa Brûlure."
+    ],
+    "mid": [
+      "Niveau 6 : Brûlure en cooldown, Marque de la mort (R), auto, E, Q, Embrasement. Il n'a ni dash ni stase pour sortir de ta marque.",
+      "Pyrolyse (R) rebondit entre toi, ses sbires et lui-même. Collé à lui près de sa vague, tu prends plusieurs rebonds : tue-le vite, ou fais le combat loin des sbires.",
+      "Il est lent et sans dash : pousse et descends bot. Sans dash, il te suit à pied et arrive après toi.",
+      "Appelle ton jungler quand il pousse : un Brand avancé sans Saut éclair ne peut que ralentir la poursuite avec sa Brûlure."
+    ],
+    "late": [
+      "En teamfight, ses flammes et Pyrolyse punissent les groupes. Attends qu'il lance son ultime, puis entre par le flanc : immobile et fragile, c'est une bonne première cible.",
+      "Tu brûles avec trois charges ? Éloigne-toi de tes alliés : l'explosion de Flammes touche tout ce qui est autour de toi."
+    ]
+  },
+  "trading": [
+    "Pas de trade moyen : un W, E, Q court juste après une Brûlure ratée, ou l'all-in. Rester à mi-distance en flammes, c'est lui offrir son étourdissement.",
+    "Tu brûles et sa Brûlure est prête : mets-toi derrière un sbire, sur le côté. Reculer en ligne droite à découvert, c'est prendre l'étourdissement dans le dos.",
+    "Conflagration est ciblée mais courte (625) : pour te l'appliquer directement, il doit s'approcher. Punis-le au W, E, Q quand il avance.",
+    "Esquive sa colonne : sans elle et sans sbire en feu près de toi, il n'a que Conflagration pour t'enflammer avant sa Brûlure."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Brûlure partie, lui sous 60 % de ses PV : W, réactive, E, Q, autos et Embrasement. Ne ressors pas avant qu'il soit mort.",
+    "Niveau 6 : Brûlure en cooldown, Marque de la mort, auto, E, Q, Embrasement. Sans dash ni bouclier, il ne peut ni fuir ni encaisser ton combo.",
+    "Il a vidé ses trois sorts sur la vague pour pousser : il ne lui reste que ses autos. C'est le kill le plus simple de la lane."
+  ],
+  "enemyPlan": "Brand veut te brûler de loin : colonne de flammes à chaque last-hit, Conflagration propagée par tes sbires, puis Brûlure pour t'étourdir dès que tu es en flammes. Trois charges, et son passif explose 2 s plus tard. Il cherche les trades où tu recules en feu, et au 6 il ajoute Pyrolyse pour finir.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Son seul étourdissement, et seulement si tu brûles. Partie, 8 s au rang 1 pour ton all-in."
+    },
+    {
+      "key": "E",
+      "why": "Ciblée et propagée par tes sbires : elle t'enflamme et prépare l'étourdissement."
+    },
+    {
+      "key": "R",
+      "why": "Ses rebonds punissent les combats longs près des sbires. Utilisée, tu peux rester sur lui plus longtemps."
+    }
+  ],
+  "mistakes": [
+    "Farmer collé à ta vague : sa Conflagration se propage des sbires en feu jusqu'à toi.",
+    "Réactiver ton ombre sur lui en flammes alors que sa Brûlure est prête : étourdi 1,75 s à côté de lui.",
+    "Reculer à découvert quand tu brûles, au lieu de te mettre derrière un sbire qui arrête sa Brûlure."
+  ],
+  "quiz": [
+    {
+      "q": "Tu es en flammes et sa Brûlure est prête. Que fais-tu ?",
+      "a": "Mets un sbire entre lui et toi : Brûlure s'arrête sur le premier ennemi et n'étourdit qu'une cible en feu. Attends que les flammes s'éteignent (4 s) avant de revenir."
+    },
+    {
+      "q": "Quand lancer ton all-in ?",
+      "a": "Dès que Brûlure est partie, sur la vague ou ratée : 8 s au rang 1 sans étourdissement. Il n'a ni dash ni bouclier pour sortir."
+    },
+    {
+      "q": "Quelles bottes si la lane tourne mal ?",
+      "a": "Sandales de Mercure à la place des Bottes de lucidité : la ténacité raccourcit son étourdissement, et la résistance magique réduit ses flammes et son ultime."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-brand"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Qiyana",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile : son burst court dépasse le tien et elle te colle par tes sbires. Poke-la de loin et survis à son 6 : sur la partie, c'est 50 %.",
+  "keys": [
+    "Écarte-toi de ta vague : Audace (E) se lance aussi sur tes sbires pour te coller. Poke au Q de loin, jamais au contact.",
+    "Élément rivière sur son arme : son Q t'immobilise un instant, et immobilisé, ton W ne t'échange plus. Garde tes distances.",
+    "Pas de Marque de la mort (R) sans W posé : elle répond avec Tour de force suprême (R). W d'abord, puis R."
+  ],
+  "danger": "Tour de force suprême (R) : l'onde te repousse, et t'étourdit près d'un mur, de la rivière ou d'un buisson. Repoussé ou étourdi, tu ne rejoins plus ton ombre.",
+  "window": "Audace (E) et Terraforce (W) partis : plus de dash pendant quelques secondes. Trade W, E, Q tout de suite. Au 6, R seulement si son ultime est parti aussi.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "exhaust"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Brouilleur oraculaire au premier retour, comme AikoPanda : il révèle les ennemis invisibles autour de toi quand elle disparaît dans son herbe."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : sans élément, son Q ne porte qu'à 525. Poke au Shuriken-rasoir (Q) quand elle vient last-hit, avant qu'elle ait un élément sur son arme.",
+      "Niveau 2 : respecte-la. Son Q et Terraforce (W), avec le bonus de Privilège royal (P) sur le premier coup, font un burst plus fort que ton W, Q. Recule dès qu'elle avance.",
+      "Niveau 3 : Audace (E) la colle à toi ou à un sbire proche. Reste écarté de ta vague, et si elle te saute dessus : W derrière toi, échange, puis Q et E.",
+      "Regarde l'élément de son arme. Rivière : son Q t'immobilise un instant. Herbe : elle devient invisible dans une zone. Roche : plus de dégâts sous la moitié de tes PV."
+    ],
+    "mid": [
+      "Niveau 6 : Tour de force suprême repousse, puis l'onde explose le long des murs, de la rivière et des buissons qu'elle atteint, et étourdit. 120 s de cooldown : note l'heure quand il part.",
+      "Reste au centre de la lane, loin des murs et de la rivière. Entamé alors qu'elle a son ultime, rentre : avec Saut éclair, elle te prend contre un mur.",
+      "Ta Marque de la mort : W d'abord, puis R. Marquée sans que tu aies d'ombre posée, elle répond avec son ultime et tu n'as plus de sortie.",
+      "Elle pousse vite puis roam par la rivière et la jungle, où tout est mur pour son ultime. Ping dès qu'elle disparaît, et ne la suis pas seul dans la jungle."
+    ],
+    "late": [
+      "En teamfight, elle cherche son ultime sur plusieurs cibles contre un mur. Reste hors de l'axe et entre après l'onde : dashs et ultime dépensés, elle est tuable.",
+      "Elle vise les cibles fragiles et isolées, toi compris. Quand elle disparaît dans son herbe, active ton Brouilleur oraculaire avant de chercher ta Marque de la mort."
+    ]
+  },
+  "trading": [
+    "Poke au Q de loin quand son arme n'a pas d'élément ou que Terraforce vient de partir. Pas d'échange au contact : elle te bat au burst court.",
+    "Elle a vidé Audace, son Q et Terraforce sur toi et tu es en vie : riposte tout de suite, W, E, Q. Ses dashs ne reviennent pas avant quelques secondes.",
+    "Élément herbe : elle disparaît dans sa zone. N'avance pas dedans à l'aveugle : recule, ou active ton Brouilleur oraculaire.",
+    "Face à l'élément roche, ne reste pas en lane sous la moitié de ta vie : son Q fait bien plus mal à ce seuil."
+  ],
+  "killWindow": [
+    "Avant le 6 : Audace et Terraforce dépensés, elle entamée. W, E, Q, auto : sans dash, elle ne peut plus te recoller ni fuir autrement qu'au Saut éclair.",
+    "Après le 6 : son ultime parti et le combat loin d'un mur. R, auto, E, Q, puis retour sur ton ombre de R.",
+    "Elle te saute dessus en premier : Fatigue sur elle, W derrière toi, échange, puis Q et E. Ralentie et affaiblie, son combo fait bien moins mal, et tes shurikens finissent le trade."
+  ],
+  "enemyPlan": "Qiyana veut te sauter dessus aux niveaux 2 et 3 avec Audace, souvent par un sbire de ta vague, vider son burst et repartir avec Terraforce avant ta riposte. Elle t'use jusqu'à la moitié de ta vie, où l'élément roche fait mal. Au 6, elle t'attend près d'un mur ou de la rivière pour son ultime, et répond à ta Marque de la mort avec le sien.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Repousse, et étourdit près des murs, de la rivière et des buissons. Tant qu'elle l'a, ton R se lance avec un W posé."
+    },
+    {
+      "key": "E",
+      "why": "Son dash ciblé, sur toi ou sur tes sbires. Parti, elle ne peut plus engager : tu peux reprendre ta vague."
+    },
+    {
+      "key": "W",
+      "why": "Petit dash et nouvel élément. Tant qu'il est prêt, son combo a un deuxième coup et une sortie."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort en premier sans W posé : elle répond avec son ultime et tu n'as plus de sortie.",
+    "Rester collé à ta vague : Audace passe par tes sbires pour te coller.",
+    "Te battre près d'un mur ou dans la rivière après son 6 : l'onde t'étourdit en plus de te repousser."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi Fatigue plutôt qu'Embrasement contre elle ?",
+      "a": "Son burst court dépasse le tien. Fatigue la ralentit et réduit ses dégâts au moment où elle te saute dessus : tu survis à son combo et tu ripostes. V222 et le guide la conseillent."
+    },
+    {
+      "q": "Tu veux la marquer et elle a encore son ultime. Comment ?",
+      "a": "W d'abord, puis R. Si elle répond avec son ultime, ton ombre te sert de sortie dès que tu peux agir. Sans W posé, tu restes au milieu de son combo."
+    },
+    {
+      "q": "Elle a pris l'élément rivière. Qu'est-ce que ça change ?",
+      "a": "Son Q t'immobilise un instant, et immobilisé, tu ne peux plus échanger avec ton ombre. Garde tes distances tant qu'elle ne l'a pas lancé."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-qiyana",
+    "wiki-oracle-lens",
+    "wiki-zed-living-shadow"
+  ]
+}

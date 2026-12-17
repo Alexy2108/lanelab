@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Locke",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : ses clous puis sa ruée font un gros burst, mais il n'a aucun contrôle dur. Esquive les clous, réponds à son E par ton ombre, ne reste pas bas.",
+  "keys": [
+    "Décale-toi après chaque clou de Clous rituels (Q) : à deux marques, tu es très ralenti et il arrive avec sa ruée.",
+    "Il saute sur toi avec Traque cendrée (E) : W derrière toi, échange, Q, E. L'ombre reste sur lui et le ralentit.",
+    "All-in : Embrasement avant qu'il réactive Brûlure d'âme (W), pour réduire le soin qu'il stocke."
+  ],
+  "danger": "Trois Clous rituels (Q) puis Traque cendrée (E) : la ruée consomme les marques d'un coup. Bas en PV, Pieu argenté (P) grossit ses autos et Purgatoire (R) t'exécute.",
+  "window": "Traque cendrée (E) utilisée : 10 s de cooldown après sa ruée, et aucun contrôle dur pour bloquer ton ombre ou ton retour de R. Encore mieux sans Brûlure d'âme (W).",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : ses Clous rituels (Q) portent à 950 et il peut en lancer trois à la suite. Last-hit au Shuriken-rasoir (Q) et décale-toi après chaque clou : à deux marques, le ralentissement devient très fort.",
+      "Son trade : les clous, puis Traque cendrée (E) pour se téléporter près de toi et se ruer en consommant les marques. Si les clous ratent, son combo perd l'essentiel de ses dégâts : c'est toi qui trades.",
+      "Niveau 3 : Brûlure d'âme (W) lui donne vitesse, vitesse d'attaque et un soin à la fin de l'effet, 5 s plus tard. Ne trade pas dans son W actif : recule le temps de l'effet, puis reviens W, E, Q.",
+      "Garde tes PV hauts : c'est son moment le plus fort de la partie, et Pieu argenté (P) tape plus fort sur une cible entamée. Recall plutôt que rester bas pour une vague."
+    ],
+    "mid": [
+      "Niveau 6 : il n'a aucun contrôle dur, rien ne bloque ton échange d'ombre ni ton retour de R. Attends que Traque cendrée soit partie, puis Marque de la mort (R), auto, E, Q, Embrasement, retour.",
+      "Purgatoire (R) : un artefact qui ralentit presque à l'arrêt et marque les champions autour, puis exécute les marqués très bas. Touché, échange avec ton ombre pour t'éloigner : le ralentissement ne bloque pas l'échange.",
+      "Embrasement avant qu'il réactive Brûlure d'âme : ses Blessures graves réduisent le soin qu'il stocke pendant l'effet. Lancé après, ton all-in le laisse repartir.",
+      "Sa Traque cendrée se réinitialise sur chaque kill ou assist de champion. En escarmouche à plusieurs, il enchaîne les ruées : n'y entre pas bas en PV quand son ultime est prêt."
+    ],
+    "late": [
+      "En teamfight, il plonge à la Traque cendrée et exécute au Purgatoire. Laisse-le entrer, puis Marque de la mort sur lui une fois son E parti : sans contrôle dur, il ne t'empêche pas de ressortir.",
+      "Ne reste pas groupé à bas PV dans un couloir près d'un objectif : Purgatoire marque toute une zone et exécute les plus bas. Entre plein de vie, ressors dès le kill."
+    ]
+  },
+  "trading": [
+    "Trade juste après ses clous lancés sur la vague : 10 s de cooldown au rang 1 s'il a lancé les trois, moins s'il en a gardé. W à côté de lui, E, Q, et recule avant sa ruée.",
+    "Il arrive sur toi au E : W derrière toi, échange, Q, E. Tu ressors hors de son contact, l'ombre reste à côté de lui, le ralentit et double ton shuriken. Ne reste pas au corps à corps.",
+    "Brûlure d'âme active : il récupère une partie de tes dégâts à la fin de l'effet. Recule le temps des 5 s, ou mets l'Embrasement avant sa réactivation si tu vas au bout.",
+    "Reste au-dessus de la moitié de tes PV avant de proposer un échange : plus tu es bas, plus ses autos font mal avec Pieu argenté."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Traque cendrée (E) utilisée et Brûlure d'âme (W) en cooldown. W, E, Q, auto, Embrasement : il n'a plus ni saut ni soin pour retourner l'échange.",
+    "Niveau 6 : son E parti suffit. Marque de la mort, auto, E, Q, Embrasement, retour sur l'ombre du R. Pas d'all-in bas en PV s'il a son ultime : marqué par Purgatoire, tu es exécuté."
+  ],
+  "enemyPlan": "Locke veut te planter deux ou trois Clous rituels, puis se téléporter et se ruer sur toi avec Traque cendrée pour consommer les marques d'un coup. Il répète ce trade pour te mettre bas, là où Pieu argenté grossit ses autos, et garde Brûlure d'âme pour gagner l'échange long en se soignant. Au 6, Purgatoire finit ce qui reste.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son engage et son seul saut. Utilisée, 10 s après la ruée : il ne peut plus te sauter dessus ni sortir de ton all-in."
+    },
+    {
+      "key": "W",
+      "why": "Vitesse et soin à la fin de l'effet. Active, recule ou prépare l'Embrasement. En cooldown, il perd l'échange long."
+    },
+    {
+      "key": "R",
+      "why": "Ralentit et marque une zone, exécute les champions très bas. Tant qu'il l'a, ne reste ni en lane ni en fight avec peu de PV."
+    }
+  ],
+  "mistakes": [
+    "Reculer en ligne droite sous ses Clous rituels (Q) : les suivants te ralentissent fortement et il arrive avec Traque cendrée (E).",
+    "Envoyer tout ton combo pendant Brûlure d'âme (W) sans Embrasement : il se soigne d'une partie à la fin, et ton trade ne sert à rien.",
+    "Rester en lane bas en PV pour une vague : ses autos font plus mal sur toi, et après 6 Purgatoire (R) t'exécute."
+  ],
+  "quiz": [
+    {
+      "q": "Il se téléporte sur toi avec Traque cendrée (E). Ton réflexe ?",
+      "a": "W derrière toi, échange, Q, E : tu ressors hors de son contact, l'ombre reste à côté de lui, le ralentit et double ton shuriken. Il n'a aucun contrôle dur pour bloquer ton échange."
+    },
+    {
+      "q": "Pourquoi l'Embrasement avant qu'il réactive Brûlure d'âme (W) ?",
+      "a": "À la fin de l'effet ou à la réactivation, il se soigne de ce qu'il a stocké. Les Blessures graves de l'Embrasement réduisent ce soin : lancé avant, ton all-in le tue au lieu de le laisser repartir."
+    },
+    {
+      "q": "Quand revient sa Traque cendrée après une ruée ?",
+      "a": "10 s après la fin de l'effet, pas au lancement. Et un kill ou une assist de champion la réinitialise : en escarmouche, il peut la relancer tout de suite."
+    }
+  ],
+  "sources": [
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-locke",
+    "lol-wiki-zed"
+  ]
+}

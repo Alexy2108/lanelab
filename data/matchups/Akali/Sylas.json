@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Sylas",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (53,1 %) : lane équilibrée avant le 6, à toi ensuite. Gagne les trades courts des niveaux 1 à 3 et ne lui offre jamais d'échange long.",
+  "keys": [
+    "Fais partir son Évasion / Enlèvement (E) avant ton Q ou ton E1 : sinon il esquive au dash et t'enchaîne au retour.",
+    "Trade court : Q, sors du cercle, auto renforcée, recule. Ne reste jamais taper après son Régicide (W).",
+    "Garde Embrasement pour l'all-in, au moment où il lance Régicide : son soin grossit quand il est bas."
+  ],
+  "danger": "Évasion / Enlèvement (E) : la chaîne t'étourdit, il arrive sur toi et te projette en l'air. Puis Régicide, Croix du forçat et autos de zone : un échange long qu'il gagne.",
+  "window": "Enlèvement raté ou utilisé : un peu moins de 13 s au rang 1 sans étourdissement. Encore mieux s'il a aussi lancé Régicide (W) : plus de soin ni de dash.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade",
+    "buildNote": "Orbe de l'oubli tôt si Régicide lui fait gagner vos échanges : son soin décide ses all-in."
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 à 3 : c'est là que tu prends l'avance. Il doit venir au corps à corps pour last-hit : Q, sors du cercle, auto renforcée, recule. Ne reste pas collé à sa vague, son auto chargée par Volée de pétricite (P) frappe en zone.",
+      "Sa Croix du forçat (Q) porte à 775, ta Vague de kunais (Q) à 550. L'explosion arrive après un délai au croisement des chaînes : sors de la croix au lieu de rester à mi-distance.",
+      "Niveau 3 : il a son combo complet. Tant que son E est disponible, garde un sbire entre vous : la chaîne s'arrête sur le premier ennemi touché.",
+      "Il rate l'Enlèvement : all-in de niveau 3. E1 quand il est sorti de sa vague, E2, Q, auto, W, Q, et Embrasement quand il lance Régicide."
+    ],
+    "mid": [
+      "Niveau 6 : la lane passe de ton côté. Ta Maîtrise absolue (R) ajoute une ruée et une exécution : s'il a utilisé son E, all-in de niveau 6, R2 en dernier.",
+      "Détournement (R) vole ta Maîtrise absolue : 80 s de cooldown au rang 1. Sous la moitié de tes PV, ne reste pas à sa portée : entre ses mains, ta propre exécution te finit.",
+      "Il roam pour voler l'ultime de ton jungler ou de ton support. Préviens dès qu'il quitte la lane, pousse ta vague et suis-le par la rivière : en escarmouche, entre après sa chaîne.",
+      "Si Régicide gagne vos échanges malgré tout, Orbe de l'oubli au retour suivant : chaque Q et chaque auto renforcée réduit son soin."
+    ],
+    "late": [
+      "En teamfight, il entre avec un ultime volé et garde l'Enlèvement pour le premier qui plonge sur lui. Ne le prends pas en premier : attends que sa chaîne parte sur un allié, puis passe sur leur backline.",
+      "Il encaisse et se soigne plus il est bas : ne le chasse pas à travers son équipe. Si tu dois le finir, Embrasement avant ton R2."
+    ]
+  },
+  "trading": [
+    "Ton auto renforcée frappe de deux fois plus loin que tes autos normales, et lui doit être au corps à corps : frappe et recule au lieu de rester dans sa zone.",
+    "Ne réponds pas à un Régicide (W) en restant taper : il saute sur toi, se soigne, et ses autos de zone finissent l'échange. Recule, Q quand il te suit.",
+    "Compte ses sorts : chacun charge une auto renforcée de zone. S'il vient d'en lancer deux sur la vague, ne t'approche pas de lui.",
+    "Évasion parti, ton Q et ton E1 touchent : c'est le moment du trade Électrocution, W, Q, sors du cercle, auto, Q."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Enlèvement raté, lui sous la moitié de ses PV. Combo de niveau 3, Embrasement au moment de son Régicide.",
+    "Après le 6 : E utilisé et ton ultime prêt. All-in de niveau 6 : R1 par-dessus lui côté tour, R2 en dernier quand il est bas.",
+    "Il a volé ton ultime et l'a lancé sans te tuer : s'il a aussi utilisé son E, reviens sur lui avec ton propre R."
+  ],
+  "enemyPlan": "Sylas veut te toucher avec la chaîne d'Enlèvement quand aucun sbire ne te couvre, puis enchaîner Régicide, Croix du forçat et ses autos de zone dans un échange long où il se soigne. Il garde Évasion pour esquiver ton Q et ton E1. Au 6, il vole ta Maîtrise absolue pour t'exécuter quand tu es bas, puis il roam pour voler l'ultime de tes alliés.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son esquive et son étourdissement. Disponible : garde un sbire entre vous et ne lance ni Q ni E1 dans le vide. Parti : tu trades."
+    },
+    {
+      "key": "W",
+      "why": "Son dash ciblé et son soin. En cooldown, il perd tout échange. Dans l'all-in, c'est le moment de ton Embrasement."
+    },
+    {
+      "key": "R",
+      "why": "Il vole ta Maîtrise absolue. Tant qu'il l'a, ne reste pas à sa portée sous la moitié de tes PV."
+    }
+  ],
+  "mistakes": [
+    "Lancer Q ou E1 alors que son Évasion est disponible : il esquive au dash et la chaîne t'étourdit au retour.",
+    "Rester taper après son Régicide : l'échange long et le soin sont pour lui.",
+    "Lancer Embrasement au début du combo : son gros soin arrive avec Régicide quand il est bas, et l'anti-soin est déjà fini."
+  ],
+  "quiz": [
+    {
+      "q": "Sylas a son E disponible. Tu lances ton Q pour le poke ?",
+      "a": "Non : il esquive à l'Évasion et la chaîne d'Enlèvement t'étourdit au retour. Fais-lui utiliser son E d'abord, puis trade : il n'a plus d'esquive pendant un peu moins de 13 s au rang 1."
+    },
+    {
+      "q": "Pourquoi garder Embrasement jusqu'à son Régicide dans l'all-in ?",
+      "a": "Régicide le soigne d'autant plus qu'il lui manque des PV. Embrasement lancé à ce moment réduit ce gros soin, au lieu d'être déjà fini quand il arrive."
+    },
+    {
+      "q": "Niveau 7, tu es à 40 % de PV et Sylas a son ultime. Que crains-tu ?",
+      "a": "Qu'il vole ta Maîtrise absolue : sa ruée d'exécution fait bien plus de dégâts sur une cible basse. Recule hors de sa portée avant de reprendre la lane."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-sylas",
+    "wiki-akali-ability-data"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "TwistedFate",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Tu gagnes le 1v1 dès que sa carte dorée est partie, mais au 6 il roam avec Destinée (R). Pousse avant lui et prends ses plaques à chaque départ.",
+  "keys": [
+    "N'arrive sur lui au W ou au R qu'après sa carte lancée : la dorée de Bonne pioche (W) t'étourdit à l'arrivée.",
+    "Trade de loin : ombre à côté de lui, E, Q, sans réactiver le W. Tu restes hors de portée de sa dorée.",
+    "Dès le 6, pousse chaque vague avant lui et ping dès qu'il lance Destinée (R) : ses plaques sont à toi."
+  ],
+  "danger": "Carte dorée de Bonne pioche (W) : étourdissement ciblé sur son auto, à 525 de portée. Étourdi, tu ne peux plus revenir sur ton ombre, et son jungler finit le travail.",
+  "window": "Carte lancée, sur un sbire ou sur toi : Bonne pioche (W) revient 6 s plus tard, puis il doit refaire tourner ses cartes. Entre tout de suite, il n'a aucun dash.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 et 2 : il farme et pousse avec Atouts (Q), qui traverse toute la vague, et ses cartes. Last-hit au Shuriken-rasoir (Q) et ne reste pas aligné derrière tes sbires.",
+      "Regarde les cartes qui tournent au-dessus de sa tête : bleue, rouge, dorée. Dorée verrouillée, recule hors de ses 525 de portée d'auto : elle est ciblée, tu ne l'esquives pas.",
+      "Niveau 3 : dès qu'une carte part sur un sbire, W à côté de lui, E, Q, et recule. Bonne pioche (W) ne revient que 6 s après la carte lancée : ton trade passe sans étourdissement.",
+      "Compte ses autos : son Paquet (E) renforce une attaque sur quatre. Ne va pas chercher un sbire au contact quand la prochaine est la quatrième."
+    ],
+    "mid": [
+      "Niveau 6 : Destinée (R) révèle toute ton équipe, puis il se téléporte après 1,5 s. Tu n'as aucun contrôle dur pour l'en empêcher : ta réponse se prépare avant, avec la vague.",
+      "Pousse chaque vague avant lui. S'il part quand même, ping tout de suite, puis frappe sa tour et prends ses plaques : il perd la vague et l'or de sa lane.",
+      "Carte lancée et lui entamé : Marque de la mort (R), auto, E, Q, Embrasement, retour sur l'ombre du R. Sans dash ni bouclier, il meurt s'il n'a plus sa dorée.",
+      "Destinée a 170 s de cooldown au rang 1. S'il vient de la lancer, tu as près de trois minutes de roams et de plaques sans réponse globale de sa part."
+    ],
+    "late": [
+      "En teamfight, il garde la dorée pour l'assassin qui plonge sur lui. Attends qu'elle parte sur ton tank ou ton engage, puis R depuis le flanc : sans dash, c'est ta cible la plus facile.",
+      "Il pousse une sidelane puis se téléporte dans votre dos. Destinée te révèle aussi : s'il l'active avant un fight, change d'angle avant d'entrer, son équipe sait où tu attends."
+    ]
+  },
+  "trading": [
+    "Carte lancée sur un sbire : trade W, E, Q immédiat. Bonne pioche (W) revient 6 s après la carte lancée, et il doit encore attendre la dorée en faisant tourner les cartes.",
+    "Pose l'ombre à côté de lui et reste à distance : ta taillade et tes shurikens partent de l'ombre et de loin, et ta position reste hors de portée de sa dorée.",
+    "Cartes qui tournent pendant ton trade : ne réactive pas le W pour aller au contact. Recule, il gaspille sa dorée sur un sbire ou la garde sans pouvoir la placer.",
+    "Carte rouge verrouillée : écarte-toi de tes sbires, elle ralentit tout autour de la cible. Ralenti dans l'axe d'Atouts (Q), tu prends tout son poke."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : carte lancée et lui entamé par tes shurikens. W à côté de lui, E, Q, puis échange pour l'auto et Embrasement : il n'a ni dash ni bouclier pour s'en sortir.",
+    "Niveau 6 : dorée partie, sur toi ou sur un sbire. Marque de la mort, auto, E, Q, Embrasement, retour sur l'ombre du R avant qu'il refasse tourner ses cartes."
+  ],
+  "enemyPlan": "Twisted Fate veut farmer à distance avec Atouts et ses cartes, garder une dorée prête dès que tu approches, et pousser pour partir. Au 6, il pousse la vague puis se téléporte avec Destinée sur une autre lane pour un kill en surnombre. Il ne cherche pas à te battre en 1v1 : il veut gagner la partie ailleurs pendant que tu farmes.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Carte lancée : 6 s de cooldown, puis les cartes à refaire tourner. Tu entres. Dorée verrouillée au-dessus de sa tête : tu recules."
+    },
+    {
+      "key": "R",
+      "why": "Disponible et vague poussée chez toi : il va partir. Utilisé : 170 s au rang 1 sans réponse globale à tes roams."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke et son clear à distance. Lancé sur la vague, il a moins de quoi te punir pendant ton trade."
+    }
+  ],
+  "mistakes": [
+    "Arriver sur lui au W ou au R avec sa dorée prête : il t'étourdit à l'arrivée, ton combo s'arrête et tu ne peux plus revenir sur ton ombre.",
+    "Farmer tranquillement pendant qu'il pousse au 6 : il se téléporte bot, prend ses kills, et tu n'as rien pris en échange. Pousse et frappe sa tour.",
+    "Le suivre à pied après Destinée : tu arrives trop tard et tu perds ta vague. Ping, puis prends ses plaques ou roam de l'autre côté."
+  ],
+  "quiz": [
+    {
+      "q": "Ses cartes tournent au-dessus de sa tête et ton W est prêt. Tu vas sur lui ?",
+      "a": "Non. La dorée est un étourdissement ciblé sur sa prochaine auto : tu ne l'esquives pas, et étourdi tu ne peux plus revenir sur ton ombre. Attends qu'il lance sa carte, puis trade."
+    },
+    {
+      "q": "Il lance Destinée (R) au niveau 6. Que fais-tu ?",
+      "a": "Tu pings tout de suite, puis tu pousses la vague dans sa tour et tu prends ses plaques. La suivre à pied ne sert à rien. Ensuite, 170 s de cooldown au rang 1 sans réponse globale à tes roams."
+    },
+    {
+      "q": "Quand Bonne pioche (W) revient-elle après une carte lancée ?",
+      "a": "6 s après la carte lancée : le cooldown ne démarre qu'à ce moment-là. Il doit ensuite refaire tourner les cartes pour retrouver la dorée. C'est ta fenêtre de trade."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-twisted-fate"
+  ]
+}

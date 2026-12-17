@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Vladimir",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (48,7 %) : il se soigne de tes trades et son Bain de sang efface ton all-in. Prends l'avance avant le niveau 7 : ensuite, tes fenêtres se ferment.",
+  "keys": [
+    "N'all-in qu'après son Bain de sang (W) : près d'une demi-minute au rang 1. Ne lance rien dans la flaque.",
+    "Jauge pleine, sa Transfusion (Q) suivante est renforcée : recule hors de sa portée, ou W en plein trade, elle est ciblée.",
+    "Embrasement dès que l'all-in part, flaque utilisée, et Orbe de l'oubli tôt : ses soins décident chaque échange."
+  ],
+  "danger": "Bain de sang (W) : 2 s impossible à cibler, il ralentit et se soigne. Lancé pendant ton all-in, ton combo et ton R2 partent dans le vide et il revient en Transfusion.",
+  "window": "Juste après son Bain de sang : 28 s de cooldown au rang 1, et la flaque lui a coûté 15 % de ses PV actuels. Surtout avant le 7, quand ses cooldowns sont encore longs.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade",
+    "buildNote": "Orbe de l'oubli au premier ou au deuxième retour : tes Q et tes autos renforcées réduisent ses soins."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : sa Transfusion (Q) est ciblée, tu ne l'esquives pas, 9 s au rang 1. Avance pour tes sbires juste après qu'il l'a lancée et trade : Q, sors du cercle, auto renforcée.",
+      "Sa jauge se remplit pendant le cooldown de la Transfusion. Pleine, la suivante fait plus de dégâts, le soigne plus et lui donne de la vitesse pendant environ 2,5 s. Recule hors de ses 600 de portée le temps qu'elle se vide.",
+      "Vagues de sang (E) : il charge jusqu'à 1,5 s, puis l'orbe explose autour de lui et ralentit en charge complète. Ses projectiles s'arrêtent sur les unités ennemies : mets un sbire entre vous pendant qu'il charge.",
+      "Niveau 3 : force la flaque. E1 quand il est sorti de sa vague, E2, Q. S'il plonge, sors de la zone qui ralentit et garde la suite pour sa sortie : W, Q, auto, avec Embrasement."
+    ],
+    "mid": [
+      "Niveau 6 : pas de R2 tant qu'il a son Bain de sang. Il plonge au moment de ton exécution, elle passe sans le toucher et il revient soigné.",
+      "Peste sanguine (R) : infecté, tu prends 10 % de dégâts en plus pendant 4 s, puis la zone explose et le soigne. Ne prends aucun échange pendant ces 4 s : recule et reviens après l'explosion.",
+      "Après le niveau 7, ses cooldowns raccourcissent avec ses rangs et ses objets : tes fenêtres se ferment. Sans avance à ce moment, pousse ta vague et joue la carte.",
+      "Il pousse lentement tôt et n'a aucun contrôle dur. Dès que ta vague est poussée, descends bot ou envahis avec ton jungler : c'est là que tu gagnes cette partie."
+    ],
+    "late": [
+      "En teamfight, ne le prends pas pour cible : flaque, puis souvent un Sablier de Zhonya, et tu as vidé tes sorts. Passe sur ses carries pendant qu'il est au milieu de ton équipe.",
+      "Avec ses objets, il te bat en duel long. Force les objectifs dès ta Flamme-ombre et ne laisse pas la partie traîner."
+    ]
+  },
+  "trading": [
+    "Trade quand sa Transfusion vient de partir et que sa jauge est vide : Q, sors du cercle, auto renforcée, recule avant la suivante.",
+    "Ne lance pas ton Q dans sa flaque : il est impossible à cibler, la zone te ralentit et il se soigne sur toi. Sors-en et garde ton énergie pour sa sortie.",
+    "Les petits échanges ne servent à rien, il se soigne sur la vague et sur toi. Soit tu forces la flaque pour all-in derrière, soit tu farmes.",
+    "Jauge pleine en plein trade : W avant qu'il lance sa Transfusion renforcée. Dans le nuage, elle ne peut pas te cibler et il perd son plus gros soin."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : flaque utilisée et lui sous les deux tiers de ses PV. All-in avec Embrasement dès le début pour couper ses soins.",
+    "Niveau 6 : flaque en cooldown et jauge vide. All-in de niveau 6, R2 en dernier : sans flaque, il ne peut plus esquiver ton exécution.",
+    "Il lance sa flaque pour avancer sur toi ou pour esquiver un simple Q : c'est le signal, tu as près d'une demi-minute."
+  ],
+  "enemyPlan": "Vladimir veut passer les premiers niveaux à se soigner sur la vague et sur toi à la Transfusion, sans te donner de vrai trade. Il garde le Bain de sang pour ton all-in et ton exécution, ou pour plonger sous ta tour quand tu es bas. Après le 7 et ses objets, ses cooldowns raccourcissent : il gagne les échanges longs et les teamfights.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son esquive contre ton all-in. Disponible, ton combo et ton R2 tombent dans le vide. Parti : près d'une demi-minute pour le tuer."
+    },
+    {
+      "key": "Q",
+      "why": "Ciblée, impossible à esquiver. Jauge pleine, la suivante est renforcée : tu recules. Juste après, tu trades."
+    },
+    {
+      "key": "R",
+      "why": "Infecté, tu prends plus de dégâts puis l'explosion le soigne. Utilisée, il n'a plus ce burst ni ce soin pendant environ deux minutes."
+    }
+  ],
+  "mistakes": [
+    "Lancer ton combo ou ton R2 dans sa flaque : impossible à cibler pendant 2 s, tout part dans le vide et il revient soigné.",
+    "Multiplier les petits trades : il se soigne sur la vague, toi pas. Force la flaque ou farme.",
+    "Arriver au niveau 7 sans avance en pensant le tuer plus tard : ses fenêtres se ferment, et le Vladimir à deux objets te bat."
+  ],
+  "quiz": [
+    {
+      "q": "Vladimir plonge dans son Bain de sang au début de ton combo. Que fais-tu ?",
+      "a": "Rien dans la flaque : il est impossible à cibler 2 s et elle ralentit. Sors-en, attends sa sortie, puis finis ton combo avec Embrasement. Son W ne revient pas avant près d'une demi-minute au rang 1."
+    },
+    {
+      "q": "Comment sais-tu que sa prochaine Transfusion sera renforcée ?",
+      "a": "Sa jauge se remplit pendant le cooldown du Q. Pleine, la Transfusion suivante fait plus de dégâts, le soigne plus et lui donne de la vitesse. Recule hors de sa portée, ou W en plein trade : elle est ciblée."
+    },
+    {
+      "q": "Pourquoi l'Orbe de l'oubli tôt contre lui ?",
+      "a": "Ses soins de Transfusion et de Peste sanguine décident chaque échange. Tes Q et tes autos renforcées font des dégâts magiques : l'Orbe réduit ses soins à chaque coup."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "doxamid-mobafire-akali",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-vladimir"
+  ]
+}

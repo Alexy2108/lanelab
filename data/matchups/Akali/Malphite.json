@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Malphite",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (55,3 % sur peu de parties) : seul, il ne te tue pas, et en tank tu ne le burst pas. Use-le avec Conquérant et respecte son ultime avec son jungler.",
+  "keys": [
+    "Casse son Bouclier de granit (P) au Q avant chaque trade : tant qu'il tient, son armure passive est triplée.",
+    "Choc au sol (E) réduit ta vitesse d'attaque 3 s : recule, et reviens trader aux autos quand l'effet est fini.",
+    "Au 6, garde tes PV hauts et une balise sur le côté : Force indomptable (R) avec son jungler, c'est ta mort."
+  ],
+  "danger": "Force indomptable (R) : ruée que rien n'arrête, projection de 1,5 s en zone. Avec son jungler ou sous sa tour, tu meurs avant de pouvoir répondre.",
+  "window": "Choc au sol (E) lancé sur la vague, 7 s de cooldown, et bouclier cassé : trade aux autos et au Q. Son ultime parti : 130 s au rang 1 pour jouer sans crainte.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "lich-bane"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il vient au corps à corps pour last-hit. Vague de kunais (Q) pour casser son Bouclier de granit (P), sors du cercle, auto renforcée. Le bouclier revient après quelques secondes sans dégâts : poke régulièrement.",
+      "Éclat sismique (Q) est ciblé : il te ralentit 3 s et te vole ta vitesse. Dans ton Linceul nébuleux (W), il ne peut plus te viser. Sinon, encaisse : Second souffle te rend la vie.",
+      "Coup de tonnerre (W) renforce sa prochaine auto, avec un peu plus de portée, puis ses autos frappent en cône pendant 5 s. Ne reste pas au contact quand il l'active.",
+      "Choc au sol (E) réduit ta vitesse d'attaque 3 s, et il le lance dès que tu viens chercher ton auto renforcée. Ne lui offre pas l'échange : recule, puis reviens."
+    ],
+    "mid": [
+      "Niveau 6 : Force indomptable (R) part de 1000 de portée, rien ne l'arrête et elle projette 1,5 s. Seul, il te tue rarement. Avec son jungler, oui : balise sur le côté et PV hauts.",
+      "Avec Conquérant et le Fléau de liche, les trades longs sont pour toi : Q, auto, E1, E2, auto, le Fléau renforce l'auto qui suit un sort. Lance-les son Choc au sol parti.",
+      "Il roam avec son ultime : sur ta botlane, c'est un kill presque sûr. Ping dès qu'il quitte la lane, et suis-le ou pousse sa tour.",
+      "Son ultime parti : 130 s au rang 1. Pousse, prends ses plaques et joue avec ton jungler : sans R, il n'a aucun dash pour te rattraper."
+    ],
+    "late": [
+      "En teamfight, il ouvre avec Saut éclair et Force indomptable sur ton équipe groupée. Reste sur le flanc, hors de la zone, et entre juste après la projection.",
+      "Ne le prends jamais en première cible : avec son armure, même Conquérant ne le tue pas vite. Frappe leur carry, et laisse-le à ton équipe."
+    ]
+  },
+  "trading": [
+    "Bouclier d'abord : un Q pour le casser, puis le trade. Il revient après quelques secondes sans dégâts : enchaîne poke et trade sans pause.",
+    "Trade quand Choc au sol (E) vient de partir sur la vague : 7 s où tes autos tapent à pleine vitesse.",
+    "Il t'envoie Éclat sismique (Q) puis avance avec Coup de tonnerre (W) : pose ton nuage. Ses autos ne te ciblent plus, et tu retrades quand le cône s'arrête.",
+    "Ne cherche pas le burst : ton trade, c'est Q, auto renforcée, recule, répété. Conquérant monte et te soigne, Second souffle couvre son Q."
+  ],
+  "killWindow": [
+    "Avant ses objets de tank : bouclier cassé, Choc au sol (E) parti, lui entamé par ton poke. E1, E2, Q, auto, W, Q, Embrasement.",
+    "Niveau 6 : son ultime parti, sinon il te le lance au milieu de ton all-in. R1, Q, autos, E1, E2, R2 quand il est bas.",
+    "Après ses premiers objets, tu ne le tues plus seul : le kill vient avec ton jungler, son ultime en cooldown."
+  ],
+  "enemyPlan": "Malphite veut farmer tranquille en te harcelant à l'Éclat sismique, garder son bouclier plein et monter son armure. Il ne cherche pas le duel : il garde Force indomptable pour un gank de son jungler, un roam bot ou ton all-in. En teamfight, il ouvre avec son ultime sur le plus de monde possible.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Ruée que rien n'arrête et projection de 1,5 s en zone. Partie : 130 s au rang 1 sans rien pour te rattraper."
+    },
+    {
+      "key": "E",
+      "why": "Réduit ta vitesse d'attaque 3 s. Lancé sur la vague : 7 s pour trader aux autos."
+    },
+    {
+      "key": "P",
+      "why": "Bouclier de 10 % de ses PV max, et tant qu'il tient son armure passive est triplée. Casse-le au Q avant d'entrer."
+    }
+  ],
+  "mistakes": [
+    "Trader aux autos juste après son Choc au sol : ta vitesse d'attaque est réduite, il gagne l'échange.",
+    "Entrer sans casser son Bouclier de granit : son armure est triplée tant qu'il tient.",
+    "Rester bas en lane au 6 sans vision : Force indomptable avec son jungler, et tu meurs sans pouvoir répondre."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi casser son Bouclier de granit (P) avant de trader ?",
+      "a": "Il absorbe 10 % de ses PV max, et tant qu'il tient, l'armure passive de son Coup de tonnerre (W) est triplée. Un Q le casse : enchaîne ton trade avant qu'il revienne."
+    },
+    {
+      "q": "Il lance Choc au sol (E) quand tu arrives pour ton auto renforcée. Que fais-tu ?",
+      "a": "Tu recules : ta vitesse d'attaque est réduite 3 s. Reviens ensuite, Choc au sol est en cooldown 7 s : c'est là que tes autos comptent."
+    },
+    {
+      "q": "Quelle page de runes et quel build contre Malphite ?",
+      "a": "Conquérant et Fléau de liche, avec l'Anneau de Doran : ton burst ne tue pas un tank. Tu l'uses en trades longs aux sorts et aux autos, Second souffle contre son Éclat sismique (Q)."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "ugg-malphite-mid-26-24",
+    "lol-wiki-malphite",
+    "lol-wiki-akali"
+  ]
+}

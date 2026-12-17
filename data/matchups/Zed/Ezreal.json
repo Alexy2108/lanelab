@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Ezreal",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable, l'un de tes meilleurs winrates (57,9 % sur près de 3 000 parties). Il te pique aux niveaux 1 et 2, mais n'a aucun contrôle et un seul blink.",
+  "keys": [
+    "Niveaux 1 et 2 : last-hit derrière tes sbires. Ils arrêtent Tir mystique (Q), garde tes PV pour le niveau 3.",
+    "Il blink pour fuir ? W dans sa direction et réactive : Ombre vivante (W) porte à 650, son blink à 475.",
+    "Au 6, son blink ne retire pas ta marque : Marque de la mort (R) dès qu'il est entamé, W gardé pour le suivre."
+  ],
+  "danger": "Flux essentiel (W) collé sur toi, puis Transfert arcanique (E) : le tir autoguidé fait exploser l'orbe, Électrocution en plus. Marqué, recule pendant 4 s.",
+  "window": "Transfert arcanique utilisé : 26 s au rang 1, un peu moins à chaque Q qu'il touche. Sans blink, il n'a plus que Saut éclair et aucun contrôle : all-in, ultime compris.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son Tir mystique (Q) porte à 1150, ton Shuriken-rasoir (Q) à 900, et il attaque à 550. Reste derrière tes sbires, qui arrêtent son Q, et last-hit au shuriken.",
+      "Niveau 2 : il prend Transfert arcanique (E), qu'il monte en premier au mid sur ce patch. S'il blink vers toi pour faire exploser son orbe, il se livre : son blink est parti pour 26 s au rang 1.",
+      "Niveau 3 : ton premier vrai trade. W à côté de lui, E, Q, puis recule. Il joue lui aussi Embrasement et Électrocution : à mi-vie, attends la fenêtre suivante au lieu de forcer.",
+      "Sans marque de Flux essentiel sur toi, le tir de son blink part sur l'ennemi le plus proche de lui. Collé derrière tes sbires, tu lui fais gaspiller ce tir sur l'un d'eux."
+    ],
+    "mid": [
+      "Niveau 6 : Marque de la mort (R) sur lui dès qu'il est vers 60 % de ses PV. S'il blink pendant la marque, elle explose quand même : suis-le au W pour que tes shurikens comptent dedans.",
+      "Ton retour par l'ombre du R et ton W suffisent à sortir : il n'a aucun contrôle pour te retenir. Le vrai risque, c'est son jungler, alors ne lance pas l'ultime sans l'avoir localisé.",
+      "Il pousse lentement avant ses objets : son Q ne touche qu'une cible. Pousse au Q et descends bot avec ton ultime. Il ne répond à ton roam qu'avec Arc térébrant (R), de loin.",
+      "Arc térébrant traverse toute la carte après 1 s de préparation. Bas en PV, ne recall pas dans l'axe de la lane et ne fuis pas en ligne droite."
+    ],
+    "late": [
+      "En teamfight, il reste derrière et poke. C'est une cible idéale : fragile, sans contrôle, souvent isolée sur un côté. Marque de la mort depuis le brouillard, W gardé pour suivre son blink.",
+      "S'il blink hors de ta portée de W, ne le poursuis pas au milieu de son équipe : la marque explose de toute façon. Reviens sur ton ombre de R et attends ta prochaine fenêtre."
+    ]
+  },
+  "trading": [
+    "Trade W, E, Q juste après un Tir mystique lancé sur un sbire : son meilleur poke est en cooldown, tu touches et tu recules avant qu'il revienne.",
+    "Marqué par Flux essentiel : sors de sa portée pendant 4 s. L'orbe seul ne fait rien, c'est son coup suivant ou son blink qui le fait exploser.",
+    "Chaque Tir mystique qui touche lui retire 1,5 s sur tous ses sorts, blink compris. S'il farme au Q, son blink revient plus vite : punis-le tôt.",
+    "Ne reste pas à mi-distance après un trade : à 550 de portée d'attaque, avec la vitesse d'attaque de son passif, il gagne l'échange long. Tu es sur lui ou hors de portée."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : blink utilisé et lui sous 60 % de ses PV. W, réactive, E, Q, autos et Embrasement : il n'a que Saut éclair pour sortir.",
+    "Niveau 6 : Marque de la mort, auto, E, Q, Embrasement. S'il blink, W derrière lui et Q : la marque rejoue une part de ces dégâts quand elle explose.",
+    "Il a lancé son blink sur toi pour trade et tu as encore tes PV : retourne tout de suite sur lui. C'est l'erreur à punir à ton elo."
+  ],
+  "enemyPlan": "Ezreal veut te faire payer chaque sbire aux niveaux 1 et 2, à l'auto et au Tir mystique, pour que tu arrives au niveau 3 trop bas pour trader. Ensuite il colle Flux essentiel, blink pour le faire exploser avec le tir autoguidé et Électrocution, puis recule. Dès que tu avances, il garde son blink pour fuir et te finit de loin avec Arc térébrant.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul blink et le cœur de son burst. Utilisé, il est à pied sans aucun contrôle : c'est ta fenêtre de kill."
+    },
+    {
+      "key": "W",
+      "why": "L'orbe sur toi annonce son burst. Raté ou explosé, il lui faut 8 s pour le relancer : c'est le moment d'avancer."
+    },
+    {
+      "key": "R",
+      "why": "Global, 1 s de préparation. Utilisé pour pousser une vague, il ne peut plus finir ta fuite ni aider ailleurs."
+    }
+  ],
+  "mistakes": [
+    "Last-hit à découvert aux niveaux 1 et 2 : tu prends Q et autos gratuits, et ton premier trade au niveau 3 n'existe plus.",
+    "Laisser repartir un Ezreal qui vient de blink : ton W porte plus loin que son blink, il est encore à ta portée.",
+    "Le poursuivre à pied une fois ton W utilisé : il te kite aux autos et au Q, et son jungler te trouve sans sortie."
+  ],
+  "quiz": [
+    {
+      "q": "Il blink en arrière pour fuir ton trade. Que fais-tu ?",
+      "a": "W dans sa direction et réactive : ton ombre porte à 650, son blink à 475. Il n'a plus de sortie pour 26 s au rang 1, un peu moins à chaque Q qu'il touche."
+    },
+    {
+      "q": "Niveau 6, il est à 60 % de ses PV et garde son blink. Tu lances la Marque de la mort ?",
+      "a": "Oui. Son blink ne retire pas la marque, elle explose au bout de 3 s. Garde ton W pour le suivre : une part de chaque dégât infligé pendant la marque est rejouée à l'explosion."
+    },
+    {
+      "q": "Lequel de ses sorts tes sbires arrêtent-ils ?",
+      "a": "Tir mystique. Flux essentiel les traverse et reste 4 s sur toi : son blink tire alors en priorité sur toi. Marqué, tu recules hors de portée."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "ugg-ezreal-mid-26-24",
+    "lol-wiki-ezreal",
+    "wiki-zed-death-mark",
+    "wiki-untargetability"
+  ]
+}

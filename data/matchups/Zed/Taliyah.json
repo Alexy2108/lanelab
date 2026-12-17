@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Taliyah",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile (53 %) : mage sans dash, elle n'esquive pas tes shurikens. Sa seule défense est Poussée sismique (W) : esquive-la et elle est à toi.",
+  "keys": [
+    "Poke W, E, Q dès qu'elle vide Rafale filée (Q) sur la vague : sans dash, elle prend les deux shurikens.",
+    "Avant ta Marque de la mort (R), pose ton W à quelques pas d'elle. Quand Poussée sismique (W) se forme sous toi, réactive-le.",
+    "Au 6, touche-la quand elle s'écarte pour roam : des dégâts de champion bloquent Mur de la tisseuse (R) pendant 3 s."
+  ],
+  "danger": "Poussée sismique (W) : le sol se soulève sous toi après un court délai et te projette, sur ses mines si elle en a posé. En l'air, plus de W ni de retour de R.",
+  "window": "Poussée sismique (W) partie ou esquivée : un peu moins de 14 s au rang 1 sans contrôle. All-in ou R tout de suite : elle n'a ni dash ni bouclier.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Rafale filée (Q) tire cinq pierres qui explosent chacune sur le premier ennemi touché, et porte à 1000, plus loin que ton Shuriken-rasoir (Q). Reste derrière tes sbires et last-hit de loin.",
+      "Elle pousse vite avec Rafale filée, 7 s de cooldown au rang 1. Dès qu'elle la vide sur la vague, W à côté d'elle, E, Q : elle ne peut rien esquiver.",
+      "Défilage tellurique (E) pose un champ de mines qui ralentit. N'y reste pas : si sa Poussée te projette dessus, tu es étourdi en plus.",
+      "Niveau 3 : Poussée esquivée et elle entamée, all-in W, E, Q, auto, Embrasement. Si elle avance trop pour poker, Embrasement et poursuis-la : sans dash, elle n'a que Saut éclair."
+    ],
+    "mid": [
+      "Niveau 6 : ta Marque de la mort ne déclenche pas ses mines, tu es impossible à cibler pendant la ruée. Le vrai risque est la Poussée sur ton point d'arrivée : W posé avant, réactive-le dès que le sol se forme.",
+      "Mur de la tisseuse (R) lui sert à roam, 180 s de cooldown au rang 1. Elle ne peut pas le lancer dans les 3 s qui suivent des dégâts d'un champion : un Q sur elle quand elle s'écarte retarde son départ.",
+      "Quand elle part sur son mur, ping tout de suite, puis pousse ta vague et prends ses plaques, ou descends de ton côté si ton R est prêt.",
+      "Si elle farme sous sa tour, pousse au Q et pars bot avant elle : mur en cooldown, elle n'a aucun moyen de te suivre à temps."
+    ],
+    "late": [
+      "En teamfight, elle cherche une Poussée sur un groupe pris dans ses mines. Entre après sa Poussée : mage immobile sans défense, c'est ta cible.",
+      "Son mur peut couper le terrain. Lance ta Marque de la mort depuis le côté du mur où est ton équipe : ton ombre de R y reste, et c'est elle qui te ramène."
+    ]
+  },
+  "trading": [
+    "W, E, Q quand Rafale filée vient de partir sur la vague : sans dash, les deux shurikens la touchent.",
+    "Sans sbire entre vous, toutes ses pierres te touchent. Reste derrière ta vague tant que son Q est prêt.",
+    "Après ton W, bouge : la Poussée vise souvent l'endroit où tu arrives. Le sol se soulève après un court délai, sors sur le côté, pas vers ses mines.",
+    "Sur le sol déjà travaillé, Rafale filée lance un seul gros rocher qui ralentit. Quand elle tire depuis cette zone, sors de son axe."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Poussée utilisée ou esquivée et elle entamée. W, E, Q, auto, Embrasement : ni dash, ni bouclier, ni soin pour se sauver.",
+    "Après le 6 : même condition, puis R, auto, E, Q, Embrasement. Si elle garde sa Poussée, W à quelques pas d'elle avant ton R pour pouvoir sortir de la zone.",
+    "Elle avance trop pour poker : Embrasement et poursuis-la. Sans dash, elle ne s'en sort qu'au Saut éclair."
+  ],
+  "enemyPlan": "Taliyah veut te harceler avec Rafale filée, pousser la vague et poser son champ de mines pour t'empêcher d'avancer. Si tu entres, elle te projette avec Poussée sismique, sur ses mines si possible, et te burst. Au 6, elle pousse puis part sur une autre lane avec Mur de la tisseuse. Sans sa Poussée, elle n'a plus rien contre toi.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa seule réponse à ton all-in : une projection qui bloque ton W et ton retour de R. Partie ou esquivée, tu entres."
+    },
+    {
+      "key": "R",
+      "why": "Son roam, 180 s au rang 1. Bloqué 3 s après des dégâts de champion : touche-la quand elle veut partir."
+    },
+    {
+      "key": "E",
+      "why": "Champ de mines qui ralentit, et étourdit si sa Poussée t'y projette. Posé entre vous, entre par le côté."
+    }
+  ],
+  "mistakes": [
+    "Rester à distance à prendre son poke par peur des mines : ta Marque de la mort ne les déclenche pas, et elle n'a aucun dash.",
+    "Rester immobile après ton W ou ton R : la Poussée sismique arrive sous tes pieds. Bouge d'abord, frappe ensuite.",
+    "La laisser partir en roam sans la toucher : des dégâts de champion bloquent son mur pendant 3 s."
+  ],
+  "quiz": [
+    {
+      "q": "Ses mines sont posées entre vous. Ta Marque de la mort les déclenche-t-elle ?",
+      "a": "Non : tu es impossible à cibler pendant la ruée, et les mines n'explosent pas sur une ruée impossible à cibler. Seule sa Poussée qui te projette dessus t'étourdit."
+    },
+    {
+      "q": "Tu veux la marquer alors qu'elle a encore sa Poussée. Comment ?",
+      "a": "W à quelques pas d'elle d'abord, puis R. Quand le sol se forme sous toi, réactive le W : tu sors de la zone, et l'ombre double encore tes shurikens."
+    },
+    {
+      "q": "Pourquoi poker juste après sa Rafale filée ?",
+      "a": "C'est son poke et son seul moyen de pousser vite. Lancée sur la vague, il lui faut 7 s au rang 1 pour te répondre, et sans dash elle prend ton W, E, Q en entier."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-taliyah"
+  ]
+}

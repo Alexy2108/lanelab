@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Yasuo",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup (51,6 %) : Mur de vent bloque ton Q et ton shuriken, sa tornade t'ouvre à son ultime. Fais sortir le mur, puis all-in loin des sbires.",
+  "keys": [
+    "Feinte ta Vague de kunais (Q) pour faire sortir Mur de vent (W). Mur posé : attends ses 4 s, puis trade, il n'en a plus pour 25 s.",
+    "Trade loin de tes sbires : ce sont eux qu'il traverse au Cercle tranchant (E) pour te coller et ressortir.",
+    "Deux charges de Tempête d'acier (Q) : la tornade est prête. Sors de son axe avant de farmer, elle lui ouvre son ultime."
+  ],
+  "danger": "La tornade de Tempête d'acier (Q) te projette 0,9 s. Dès le 6, Dernier soupir (R) suit et tu prends tout son combo sans pouvoir répondre.",
+  "window": "Mur de vent (W) parti (25 s au rang 1), aucune tornade chargée, pas de sbire entre vous : all-in, ton Q et ton E touchent enfin.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il gagne l'échange long aux autos et aux Tempête d'acier (Q). Farme à la Vague de kunais (Q) de loin, elle porte plus loin que son Q. Ne reste jamais au contact après ton Q.",
+      "Niveau 2 : prends Linceul nébuleux (W). S'il traverse ta vague au Cercle tranchant (E) pour te coller, pose-le : tant que tu ne tapes pas, il ne peut pas te cibler. Ne le gaspille pas pour farmer.",
+      "Niveau 3 : Lancer acrobatique (E) seulement sans sbire entre vous et avec Mur de vent (W) en cooldown. Le mur détruit ton shuriken, et sans marque tu n'as pas d'E2.",
+      "Impulsion pleine (barre sous sa vie) : Voie du vagabond (P) lui donne un bouclier d'une seconde au premier coup. Ouvre au Q pour le faire sauter, et laisse passer cette seconde avant ton auto renforcée."
+    ],
+    "mid": [
+      "Niveau 6 : R1 et R2 de Maîtrise absolue (R) sont des ruées, le mur ne les arrête pas. Mais ton Q et ton shuriken, si : n'engage qu'avec le mur parti, ou garde R2 pour finir une cible basse.",
+      "Dès qu'il a Dernier soupir (R), chaque tornade qui te touche peut te tuer. Deux charges sur lui : recule hors de portée de la tornade avant d'aller au last-hit.",
+      "Mur posé en plein combat : il dure 4 s. Recule, laisse-le tomber, puis reviens avec ton Q. Ne paie pas 110 d'énergie au rang 1 pour un sort qui disparaît.",
+      "Lane fermée et Pistolame Hextech en poche : pousse au Q et va jouer avec ton jungler. En rivière, il a peu de sbires pour sauter : c'est là que vos ganks le prennent."
+    ],
+    "late": [
+      "En teamfight, il garde Mur de vent pour son ADC ou pour toi. Entre au R1 de flanc, laisse le mur tomber, puis Q. Tes ruées passent, tes kunais non.",
+      "Dernier soupir part sur tout champion projeté en l'air par son équipe. Entre après leurs projections, pas avant, sinon tu leur offres sa cible.",
+      "Une fois équipé, il gagne le duel long aux critiques. Ne le prends pas en sidelane : tue-le en un combo quand il plonge sur ta backline."
+    ]
+  },
+  "trading": [
+    "Trade court : Vague de kunais quand il vient de taper un sbire ou de poser le mur, sors du cercle, auto renforcée, recule. Pas de deuxième Q au rang 1 : à sec d'énergie, il te colle.",
+    "Jamais de Q ni d'E1 dans Mur de vent : les deux sont détruits en vol. Attends que le mur tombe ou passe sur le côté avant de relancer.",
+    "Il t'a traversé au Cercle tranchant : il ne peut plus le relancer sur toi pendant 10 s au rang 1. Recule loin de tes sbires : ce sont ses tremplins pour te suivre.",
+    "Pas de trade long aux autos avant la Pistolame : son Q revient en 4 s, moins avec de la vitesse d'attaque, et son bouclier se recharge en marchant."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : mur en cooldown, zéro charge de tornade, lui entamé et loin de tes sbires. E1, E2, Q, auto, W, Q avec Embrasement.",
+    "Niveau 6 : mêmes conditions. E1, E2, Q, auto, R1 par-dessus lui côté tour, W, Q, puis R2 quand il est bas. Il ne te reste qu'à surveiller sa tornade.",
+    "Tornade esquivée : il doit recharger deux Q avant sa prochaine projection : pas de Dernier soupir sans l'aide de son jungler. C'est le meilleur moment pour engager."
+  ],
+  "enemyPlan": "Yasuo veut te battre aux autos et aux Tempête d'acier dès le niveau 1, au milieu de ta vague, où chacun de tes sbires lui sert de tremplin. Il garde Mur de vent pour ton Q ou ton shuriken, puis te colle au Cercle tranchant quand tu n'as plus d'énergie. Au 6, il attend qu'une tornade te touche pour lancer Dernier soupir et finir le combo.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Disponible, il détruit ta Vague de kunais et ton shuriken. Parti (25 s au rang 1), ton combo complet passe."
+    },
+    {
+      "key": "Q",
+      "why": "Compte les charges : à deux, la tornade est prête et lui ouvre son ultime. Esquivée, il n'a plus de projection."
+    },
+    {
+      "key": "R",
+      "why": "Il lui faut une projection, la sienne ou celle d'un allié. En cooldown (70 s au rang 1), ses all-in perdent leur fin."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Vague de kunais ou le shuriken dans Mur de vent : 110 d'énergie perdue au rang 1, et il te colle pendant que tu es à sec.",
+    "Trader au milieu de ta vague : il saute de sbire en sbire, sort de ton cercle et ressort avant ta riposte.",
+    "Farmer dans l'axe de sa tornade au 6 : projection, Dernier soupir, et tu es morte avant d'avoir pu poser ton W."
+  ],
+  "quiz": [
+    {
+      "q": "Il a Mur de vent et tu veux trade. Que fais-tu ?",
+      "a": "Tu feintes : avance comme pour lancer ta Vague de kunais. S'il pose le mur, attends ses 4 s, puis trade. Il n'en a plus pendant 25 s au rang 1."
+    },
+    {
+      "q": "Niveau 6, son mur est disponible. Qu'est-ce qui passe, qu'est-ce qui ne passe pas ?",
+      "a": "R1 et R2 sont des ruées : ils passent. Ta Vague de kunais et le shuriken de ton E sont des projectiles : le mur les détruit. N'engage qu'après le mur, sauf pour finir au R2."
+    },
+    {
+      "q": "Il traverse ta vague au Cercle tranchant pour te coller. Ta réponse ?",
+      "a": "Linceul nébuleux : invisible, tu ne peux plus être ciblé par son E tant que tu ne tapes pas. Bouge dans le nuage, sa tornade te touche quand même."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-yasuo",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Swain",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (47,1 %, sur peu de parties) : tout passe par sa Capture. Esquivée, tu gagnes le trade. Prise, son combo et son ultime te drainent.",
+  "keys": [
+    "Esquive Capture (E) : au retour, la vague immobilise 1,5 s le premier ennemi touché. Ratée, all-in avec Embrasement.",
+    "Niveau 1, regarde son sort : Poigne mortifère (Q), garde tes distances. Capture, joue près et trade dès qu'elle part.",
+    "Contre Incarnation démoniaque (R), pas de combat long : burst, puis sors de sa zone. Sans champion à drainer, elle s'éteint."
+  ],
+  "danger": "Capture (E) : immobilisé 1,5 s et révélé, puis attiré contre lui. Tu prends tout son Q et, après le 6, son ultime te draine pendant qu'il se soigne.",
+  "window": "Capture ratée ou lancée sur la vague : 12 s au rang 1 sans contrôle dur, all-in. Après le 6, mieux encore quand son ultime vient de s'éteindre.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-ring",
+    "build": "gunblade",
+    "buildNote": "Orbe de l'oubli tôt : les soins de ses fragments d'âme et de son ultime décident ses combats longs."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : regarde son premier sort. Poigne mortifère (Q) tire cinq projectiles en cône, et plus tu es près, plus tu en prends : last-hit de loin. S'il a pris Capture, joue plus près et trade dès qu'elle part.",
+      "Capture (E) : la vague part, puis revient vers lui et s'arrête sur le premier ennemi touché. Après l'aller, écarte-toi de la ligne de retour au lieu de rester derrière tes sbires.",
+      "Niveau 3 : Capture ratée, all-in E1, E2, Q, auto, W, Q, Embrasement. Il n'a ni dash ni bouclier, seulement les soins de ses fragments d'âme.",
+      "Œil de l'empire (W) se pose de très loin et explose 1,5 s après : il ralentit de 50 % et te révèle 6 s. Sors du cercle, et ne lance pas ton retour à la base à sa portée."
+    ],
+    "mid": [
+      "Niveau 6 : Incarnation démoniaque (R) draine tout ce qui est à 650 de lui et le soigne tant qu'il touche un champion. Si ton combo ne le tue pas, sors de la zone : son énergie baisse et l'ultime s'éteint.",
+      "Ton all-in attend que sa Capture soit partie. Immobilisé, tu n'as plus ni E2 ni R pour sortir, et tu restes dans son drain.",
+      "Il n'a aucun dash et ne suit pas tes roams. Pousse dès que Capture est partie sur la vague, puis descends bot ou va en rivière avec ton jungler.",
+      "Embrasement au moment où il active son ultime : il réduit son soin. S'il n'a pas acheté de résistance magique, ton combo le tue même dans son ultime."
+    ],
+    "late": [
+      "En teamfight, il marche au milieu de ton équipe avec son ultime. Ne le prends pas pour cible : il encaisse et se soigne. Passe par le côté sur ses carries.",
+      "Il garde Capture pour celui qui plonge près de lui. Attends de la voir partir sur un allié avant d'entrer à portée."
+    ]
+  },
+  "trading": [
+    "Trade court après une Capture ratée : Q, sors du cercle, auto renforcée, recule hors du cône de son Q.",
+    "Capture disponible : ne reste pas au corps à corps. À bout portant, le retour de la vague te prend sans que tu puisses réagir.",
+    "Son Q revient de plus en plus vite : 7 s au rang 1, 3 s au rang 5. Les échanges longs sont pour lui : frappe en rafale, puis recule.",
+    "Immobilisé par Capture, tu es aussi révélé : ton W ne te cache pas à ce moment. Garde-le pour la fin de l'immobilisation et sors du cône."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Capture ratée et lui entamé. Combo de niveau 3, Embrasement dès le début pour couper ses soins.",
+    "Niveau 6 : Capture en cooldown et lui déjà entamé. All-in de niveau 6, R2 en dernier, et sors de sa zone s'il active son ultime sans mourir.",
+    "Il active son ultime trop tôt ou pour pousser : recule, laisse-le s'éteindre, puis reviens. Il ne le récupère que 120 s après l'avoir lancé."
+  ],
+  "enemyPlan": "Swain veut te toucher avec Capture : immobilisé puis attiré contre lui, tu prends tous les projectiles de Poigne mortifère et il se soigne avec le fragment d'âme arraché. Il pose l'Œil de l'empire pour te ralentir avant sa Capture. Au 6, il active Incarnation démoniaque dès que tu sautes et gagne le combat long en te drainant.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle dur et le début de tout son combo. Partie : 12 s au rang 1 où il est immobile et sans défense."
+    },
+    {
+      "key": "R",
+      "why": "Active, il gagne le combat long. Laisse-la s'éteindre avant de te battre : ensuite plus de drain pendant près de deux minutes."
+    },
+    {
+      "key": "W",
+      "why": "Ralentit et révèle de très loin. S'il tombe sur toi, la Capture suit : sors du cercle avant l'explosion."
+    }
+  ],
+  "mistakes": [
+    "Rester au corps à corps alors que sa Capture est prête : le retour de la vague te prend à bout portant.",
+    "Faire un combat long contre son ultime : il te draine et se soigne. Burst, puis sors de la zone.",
+    "Rester dans le cercle de l'Œil de l'empire : ralenti de 50 %, tu ne peux plus esquiver la Capture qui suit."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 1, Swain a pris Capture. Comment joues-tu ?",
+      "a": "Plus près que contre son Q : sans Poigne mortifère, il n'a pas de poke. Trade dès qu'il rate sa Capture, il n'a plus de contrôle pendant 12 s au rang 1."
+    },
+    {
+      "q": "Pourquoi ton W ne te sauve pas quand Capture t'immobilise ?",
+      "a": "L'immobilisation te révèle pendant 1,5 s : le nuage ne te cache pas. Encaisse, puis sors du cône de son Q dès que tu peux bouger."
+    },
+    {
+      "q": "Il active son ultime au début de ton all-in. Que fais-tu ?",
+      "a": "Si ton combo ne le tue pas, tu sors de sa zone : sans champion à drainer, son ultime s'éteint. Reviens ensuite, il ne le récupère que 120 s après l'avoir lancé."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-swain"
+  ]
+}

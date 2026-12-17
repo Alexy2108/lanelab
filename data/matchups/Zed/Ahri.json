@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Ahri",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup : elle gagne les niveaux 1 et 2 et Charme (E) coupe ton all-in. Charme parti, tes trades passent, et le winrate penche pour toi (51 %).",
+  "keys": [
+    "Niveaux 1 et 2 : farm au Q derrière tes sbires. Ils bloquent son Charme (E), et ses autos gagnent les échanges à ce niveau.",
+    "Trade W, E, Q juste après un Charme raté ou lancé sur la vague : 12 s sans contrôle en face.",
+    "Pas de Marque de la mort (R) tant que Charme est prêt. Charme parti : R, puis W vers l'endroit où elle dashe, et Q."
+  ],
+  "danger": "Charme (E), 12 s de cooldown : il te prend à l'approche ou à la sortie de ta Marque de la mort (R). Charmé, tu ne lances plus rien et tu ne rejoins plus ton ombre.",
+  "window": "Charme parti, sur toi ou sur un sbire : 12 s sans contrôle. Avant le 6, trade ou all-in. Après, R dès que Charme est parti, et garde ton W pour suivre ses dashs.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : ses autos portent à 550 et son Orbe d'illusion (Q) à 970, plus loin que ton Shuriken-rasoir (Q) à 900. Last-hit au Q depuis l'arrière de ta vague et perds un sbire plutôt que des PV.",
+      "L'Orbe repasse par elle au retour et fait alors des dégâts bruts. Décale-toi sur le côté de sa trajectoire au lieu de reculer dans l'axe.",
+      "Niveau 3 : dès qu'elle lance l'Orbe ou Charme sur la vague, W à côté d'elle, E, Q, puis recule. Vol essentiel (P) la soigne tous les 9 sbires : enchaîne les trades, un shuriken isolé ne suffit pas.",
+      "Avant le 6, elle n'a aucun dash, seulement la vitesse de Lucioles (W) et Saut éclair. Charme raté alors qu'elle est à mi-vie : all-in avec Embrasement."
+    ],
+    "mid": [
+      "Niveau 6 : Assaut spirituel (R) lui donne trois dashs, 140 s de cooldown au rang 1. Une bonne Ahri garde Charme et ses dashs pour ta Marque de la mort : charme à ton arrivée, puis dashs hors de portée.",
+      "Tu la marques et elle dashe : W vers l'endroit où elle atterrit, puis Q, et les deux shurikens la touchent. La marque explose quand même au bout de 3 s, où qu'elle soit.",
+      "Si elle dépense son ultime pour roam ou pour t'agresser, c'est ta fenêtre : pendant ce cooldown, elle n'a plus que Lucioles et Saut éclair pour fuir ton R.",
+      "Elle pousse vite avec l'Orbe et Lucioles pour roam avec ses dashs. Quand elle quitte la lane, ping tout de suite et prends ses plaques plutôt que de la suivre sans ton R."
+    ],
+    "late": [
+      "En teamfight, elle cherche un Charme sur une cible isolée. Reste dans le brouillard sur le flanc et entre quand Charme est parti sur quelqu'un d'autre.",
+      "Pendant son ultime, chaque élimination à laquelle elle participe lui rend un dash d'Assaut spirituel. Avec ses dashs, elle s'éloigne avant la fin de ton combo : prends l'ADC et garde-la pour après son ultime."
+    ]
+  },
+  "trading": [
+    "Pose l'ombre à côté d'elle, pas sur elle, puis E et Q depuis ta position. Tu restes derrière tes sbires, et son Charme bute sur eux.",
+    "Charme part en ligne droite : décale-toi sur le côté. Si ton ombre est déjà posée de côté, réactive le W pour sortir de la ligne.",
+    "Pas d'auto au corps à corps quand Charme est prêt : charmé à bout portant, tu prends l'Orbe, Lucioles et ses autos sans répondre.",
+    "Lucioles lui donne un coup de vitesse : si elle l'active en avançant vers toi, elle cherche l'angle du Charme. Recule derrière un sbire."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Charme raté et elle à mi-vie. W, E, Q, auto, Embrasement : elle n'a aucun dash avant le 6.",
+    "Après le 6 : Charme en cooldown. R depuis un endroit sûr, auto, E, Q, Embrasement, et garde le W pour la suivre quand elle dashe.",
+    "Charme et Assaut spirituel partis tous les deux : il ne lui reste que Saut éclair. C'est ton meilleur all-in de la lane, même sans ton jungler."
+  ],
+  "enemyPlan": "Ahri veut te piquer à l'auto et à l'Orbe d'illusion aux niveaux 1 et 2, se soigner avec son passif, puis pousser. Elle garde Charme pour le moment où tu avances ou ressors de ta Marque de la mort : charmé, tu ne peux plus rien lancer. Au 6, ses trois dashs lui servent à sortir de ta portée, ou à roam pendant que ta vague s'écrase sous ta tour.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Prêt : pas de Marque de la mort, joue derrière tes sbires. Parti : 12 s sans contrôle en face, trade ou all-in."
+    },
+    {
+      "key": "R",
+      "why": "Trois dashs pour fuir ton combo. Partis, elle n'a plus que Saut éclair : ton all-in au R passe."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke, avec des dégâts bruts au retour. Lancé sur la vague, c'est le moment de ton trade W, E, Q."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort avec son Charme disponible : elle te charme à l'arrivée, te combote et dashe hors de portée.",
+    "Réactiver le W pour aller au contact : tu arrives à portée de Charme sans sbire devant toi.",
+    "Courir après elle quand elle dashe. Lance le W vers son point d'arrivée, puis le Q : ils vont plus loin que tes pas."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6, elle a Charme et son ultime et elle est à 60 % de vie. Tu lances la Marque de la mort ?",
+      "a": "Non. Elle te charme à ton arrivée, puis dashe hors de portée. Attends que Charme parte sur toi ou sur un sbire : 12 s, et ton R passe."
+    },
+    {
+      "q": "Tu la marques et elle s'enfuit avec Assaut spirituel. Que fais-tu ?",
+      "a": "W vers l'endroit où elle atterrit, puis Q : les deux shurikens la touchent. La marque explose quand même au bout de 3 s, où qu'elle soit."
+    },
+    {
+      "q": "Pourquoi farmer derrière tes sbires aux niveaux 1 et 2 ?",
+      "a": "Elle gagne ces niveaux aux autos et à l'Orbe, et Charme touche le premier ennemi sur sa route : un sbire devant toi le bloque."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "matchupcoach-zed-vs-ahri",
+    "lolalytics-emerald-plus",
+    "lol-wiki-ahri",
+    "wiki-zed-death-mark"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Annie",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile : son étourdissement est ciblé et elle te tape de loin à chaque last-hit. Mais 49,9 % : la partie reste jouable si tu entres étourdissement parti.",
+  "keys": [
+    "Lis ses charges de Pyromanie (P) : à 4, son prochain sort étourdit. À 3 avec son E prêt, compte 4. Avance seulement en dessous.",
+    "Étourdissement dépensé, sur toi ou sur la vague : il lui faut 4 sorts pour le refaire. E1, E2, Q, auto, elle n'a aucun dash.",
+    "Désintégration (Q) est ciblée : dans ton Linceul nébuleux (W), elle ne te vise plus. Reste hors du cône d'Incinération (W)."
+  ],
+  "danger": "Pyromanie (P) chargée : Désintégration (Q), ciblée, t'étourdit 1,25 s, puis Incinération (W) et, au 6, Invocation : Tibbers (R). Elle te tue d'un seul combo.",
+  "window": "Juste après son étourdissement : il lui faut 4 sorts pour le refaire. Trade ou all-in avant, elle n'a aucun dash. Après le 6, attends aussi que Tibbers soit sorti.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade",
+    "buildNote": "Sandales de Mercure tôt, à la place des Chaussures de sorcier : la ténacité raccourcit son étourdissement et la résistance magique encaisse son combo."
+  },
+  "phases": {
+    "early": [
+      "Elle commence la partie avec Pyromanie (P) chargée : son premier sort offensif étourdit dès le niveau 1. Last-hit à la Vague de kunais (Q) hors de portée de Désintégration (Q) tant qu'elle ne l'a pas dépensé.",
+      "Elle te tape à 625 de portée à chaque last-hit. Laisse la vague venir vers ta tour et ne la laisse pas te grignoter gratuitement à l'auto.",
+      "Bouclier en fusion (E) : bouclier de 3 s qui blesse une fois celui qui tape dedans, et une charge de Pyromanie de plus. Pas de Q seul dedans : si tu tapes, fais un vrai trade, Q, auto, Q.",
+      "Niveaux 3 à 5 : étourdissement parti sur un sbire ou dans le vide, E1, E2, Q, auto, W, Q. Descends-la vers 60 à 70 % de PV au poke : là, elle devient facile à all-in."
+    ],
+    "mid": [
+      "Niveau 6 : Invocation : Tibbers (R) frappe en zone et étourdit si Pyromanie est prête, puis l'ours brûle tout ce qui est à 350 de lui. Avec Saut éclair, elle te tue de très haut : garde tes PV hauts.",
+      "Tibbers est une unité : il arrête ton shuriken comme un sbire. Lance E1 quand l'ours n'est pas entre vous, sinon ton E2 t'envoie sur lui.",
+      "Dans le nuage, elle ne peut plus te viser au Q ni à l'auto. Pour t'étourdir, il lui reste Incinération (W), un cône de 600 devant elle, et Tibbers : reste hors du cône.",
+      "Elle n'a aucun dash. Pousse au Q quand elle a vidé ses sorts sur la vague, puis va jouer avec ton jungler : elle ne peut pas suivre ton roam à temps."
+    ],
+    "late": [
+      "En teamfight, elle garde Saut éclair, Tibbers et l'étourdissement pour le premier qui plonge, souvent toi. Reste sur le flanc et n'entre qu'après les avoir vus partir sur un autre.",
+      "Sans charges ni ours, elle est fragile et immobile : R1 sur elle, combo, R2. Avec le Voile de la banshee, son premier sort ciblé est absorbé."
+    ]
+  },
+  "trading": [
+    "Lis ses charges avant chaque pas : 0 à 2, tu peux trader. 3 avec son E prêt, ou 4 : tu recules et tu laisses le sbire.",
+    "Trade juste après l'étourdissement : Q, sors du cercle, auto renforcée, Q. Elle refait ses charges en quelques sorts, ressors avant.",
+    "Bouclier en fusion (E) actif : ton premier coup dedans te renvoie des dégâts. Un Q seul ne vaut pas le coup. Si tu entres, enchaîne tout le trade.",
+    "À 4 charges, ton nuage l'empêche de te viser au Q. Elle doit passer par Incinération (W) ou Tibbers, deux zones : sors du cône et son étourdissement part dans le vide."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : étourdissement dépensé, elle vers 60 à 70 % de PV. E1, E2, Q, auto, W, Q, Embrasement : sans dash, elle n'a que la vitesse de son E et Saut éclair.",
+    "Niveau 6 : étourdissement et Tibbers partis. Combo complet, R1 côté tour, R2 en dernier. Si l'ours est encore là, vise-la, pas lui, et sors de sa zone de brûlure.",
+    "Elle dépense l'étourdissement sur un sbire pour farmer : pars tout de suite, il lui faut 4 sorts pour le refaire."
+  ],
+  "enemyPlan": "Annie veut te taper à l'auto à chaque last-hit, monter ses 4 charges de Pyromanie et garder l'étourdissement jusqu'à ce que tu approches : avec Désintégration, il est ciblé. Au 6, elle attend que tu sois à portée de Saut éclair pour lancer Tibbers avec l'étourdissement. Son Bouclier en fusion te blesse quand tu tapes dedans.",
+  "track": [
+    {
+      "key": "P",
+      "why": "À 4 charges, son prochain sort étourdit. Juste après, il lui faut 4 sorts pour le refaire : c'est ta fenêtre."
+    },
+    {
+      "key": "R",
+      "why": "Étourdissement de zone si Pyromanie est prête, puis l'ours brûle et bloque ton E1. En cooldown, elle ne te tue plus d'un seul combo."
+    },
+    {
+      "key": "E",
+      "why": "Bouclier qui te renvoie des dégâts, vitesse, et une charge de plus. À 3 charges avec le E prêt, compte l'étourdissement comme prêt."
+    }
+  ],
+  "mistakes": [
+    "Avancer pour un sbire avec ses 4 charges : Désintégration est ciblée, tu ne l'esquives pas.",
+    "Lancer E1 avec Tibbers entre vous : le shuriken s'arrête sur l'ours, et E2 t'envoie au milieu de sa zone.",
+    "Taper son Bouclier en fusion d'un Q seul pour poker : tu prends ses dégâts de retour pour rien."
+  ],
+  "quiz": [
+    {
+      "q": "Annie est à 3 charges de Pyromanie (P) et Bouclier en fusion (E) est prêt. Tu avances pour trader ?",
+      "a": "Non. Son E lui donne la 4e charge d'un clic, et son sort suivant t'étourdit. Attends qu'elle dépense l'étourdissement, sur toi ou sur la vague."
+    },
+    {
+      "q": "Pourquoi poser Linceul nébuleux (W) quand elle a 4 charges ?",
+      "a": "Désintégration (Q) est ciblée : invisible, tu n'es plus une cible. Il lui reste Incinération (W), un cône de 600 devant elle, et Tibbers. Reste hors du cône et elle ne t'étourdit pas."
+    },
+    {
+      "q": "Niveau 6 : Tibbers est entre vous et elle n'a plus de charges. Comment entres-tu ?",
+      "a": "Pas d'E1 à travers l'ours : il arrête le shuriken. R1 sur elle par-dessus Tibbers, Q, auto, E1 une fois la voie libre, puis R2 en dernier quand elle est basse."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-annie",
+    "lol-wiki-akali"
+  ]
+}

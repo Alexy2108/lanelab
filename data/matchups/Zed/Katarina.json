@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Katarina",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (48 %) : elle esquive tes shurikens au Shunpo et attend ton W gâché pour t'all-in. Garde ton ombre, et ton ultime pour répondre au sien.",
+  "keys": [
+    "Garde ton W tant que Shunpo (E) est prêt : elle attend que ton ombre parte pour sauter sur toi. Poke au Q seul, de loin.",
+    "Lance ton Q sur la dague où elle va atterrir, et recule de celle de Préparation (W) : en la ramassant, elle frappe autour d'elle.",
+    "Au 6, pas de Marque de la mort (R) en premier. Attends son Lotus mortel (R), marque-la pendant qu'elle canalise, puis W loin."
+  ],
+  "danger": "Ton W gâché : elle Shunpo (E) sur toi, ramasse ses dagues et lance le Lotus mortel (R) au 6. Rien dans ton kit ne coupe sa canalisation, et sans ombre tu ne sors pas.",
+  "window": "Shunpo (E) parti et aucune dague au sol près d'elle : elle n'a plus de saut. Trade W, E, Q. Au 6, ton R passe après son Lotus mortel (R) ou sa stase.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Lame rebondissante (Q) est ciblée à 625, ton Shuriken-rasoir (Q) porte à 900. Last-hit de loin et poke-la quand elle avance pour un sbire.",
+      "Niveau 2 : respecte-la. Son Q puis Shunpo (E) sur la dague bat ton niveau 2 : reste hors de portée de sa lame tant que tu n'as pas ton combo.",
+      "Niveau 3 : W, E, Q seulement quand Shunpo vient de partir, sur un sbire ou sur une dague. Sinon elle saute sur toi dès que ton ombre est posée, et tu n'as plus de sortie.",
+      "Elle Shunpo sur un sbire pour esquiver ton shuriken et aucune dague n'est au sol : elle n'a plus de saut pendant un moment. W, E, Q tout de suite."
+    ],
+    "mid": [
+      "Niveau 6 : Lotus mortel (R) frappe les trois champions les plus proches dans un rayon de 550, et elle ne bouge pas pendant la canalisation. Ton kit ne la coupe pas : sors de la zone.",
+      "Elle lance le Lotus sur toi : Marque de la mort (R) sur elle, impossible à cibler pendant ta ruée, puis W loin et Q à distance. Elle reste plantée ou coupe son ultime, et la marque explose.",
+      "Regarde ses objets (Tab) : avec un Protège-bras du savant ou un Sablier de Zhonya, elle se met en stase à ton arrivée et ton combo part dans le vide. Attends que la stase soit utilisée.",
+      "Elle roam tôt, sans mana, en Shunpo sur les sbires et ses alliés. Quand elle quitte la lane, ping tout de suite, puis pousse et prends ses plaques."
+    ],
+    "late": [
+      "En teamfight, elle entre quand le fight a commencé pour enchaîner les kills avec Voracité (P). Garde ton R pour elle : dès qu'elle canalise, elle est immobile, et sa mort coupe le Lotus et ses resets.",
+      "Après ton kill, ressors tout de suite par ton ombre. Si elle prend un reset sur ton équipe, ses cooldowns reviennent et elle te trouve sans W."
+    ]
+  },
+  "trading": [
+    "Q seul de loin quand elle avance pour un sbire : ton shuriken porte plus loin que sa lame. Pas de W tant que Shunpo est prêt.",
+    "Prédis son Shunpo : elle saute sur ses dagues au sol. Lance ton Q sur la dague au moment où elle part, elle atterrit dedans.",
+    "Recule de la dague de Préparation dès qu'elle la lance : quand elle la ramasse, elle frappe tous les ennemis proches.",
+    "Elle saute sur toi : W derrière toi, échange, puis Q et E. Tu sors de ses dagues, et elle se retrouve sans Shunpo face à tes shurikens."
+  ],
+  "killWindow": [
+    "Avant le 6 : elle a gâché Shunpo et tu as gardé ton W. Plus de saut ni de dague : W, E, Q, auto, Embrasement. Il ne lui reste que la vitesse de Préparation et Saut éclair.",
+    "Après le 6 : Lotus mortel et Shunpo partis, stase utilisée ou absente. R, auto, E, Q, Embrasement, puis retour sur ton ombre de R.",
+    "Elle canalise le Lotus sur toi alors que tu as R et W : marque-la, W hors de sa zone, Q. Ultime gâché (75 s au rang 1), elle est à toi dès ton prochain W."
+  ],
+  "enemyPlan": "Katarina veut que tu gâches ton W pour poker ou farmer, puis Shunpo sur toi, ramasser ses dagues et te finir au Lotus mortel dès le 6. Elle esquive tes shurikens en sautant sur ses sbires et ses dagues, roam tôt quand tu ne peux pas la suivre, et dans les fights elle attend que tu sois entamé pour entrer et enchaîner les resets.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son engage et son esquive. Parti sans dague au sol, elle n'a plus de saut : c'est ta fenêtre de trade W, E, Q."
+    },
+    {
+      "key": "R",
+      "why": "Tant qu'elle l'a, garde ton W et ton R pour sortir de sa zone. Utilisé, elle redevient une cible pour ton all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Sa dague tombe derrière sa première cible : c'est là qu'elle va Shunpo. Vise ton shuriken sur cette dague."
+    }
+  ],
+  "mistakes": [
+    "Poser le W pour poker ou farmer alors que Shunpo est prêt : elle saute sur toi dès que ton ombre est loin.",
+    "Lancer la Marque de la mort en premier sur une Katarina pleine vie : elle sort de ton combo au Shunpo ou te répond au Lotus, et ton ultime est parti pour 120 s.",
+    "Rester au milieu de ses dagues pour taper : chaque dague ramassée frappe en zone et lui rend presque tout son Shunpo."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 3, Shunpo est prêt et elle est à 70 % de vie. Tu lances W, E, Q ?",
+      "a": "Non. Elle attend ton ombre pour sauter sur toi, et sans W tu ne sors plus. Poke au Q seul, et garde ton combo pour le moment où Shunpo part."
+    },
+    {
+      "q": "Niveau 6, elle te lance le Lotus mortel. Que fais-tu ?",
+      "a": "Marque de la mort sur elle : impossible à cibler pendant ta ruée. Puis W hors de sa zone de 550 et Q à distance. Elle reste plantée ou coupe son ultime, et la marque explose."
+    },
+    {
+      "q": "Elle a un Protège-bras du savant. Que change-t-il pour ton ultime ?",
+      "a": "Elle se met en stase à ton arrivée et ton combo part dans le vide. Attends qu'elle l'utilise, ou garde ton R pour une autre cible."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-katarina",
+    "wiki-katarina-death-lotus",
+    "wiki-zed-death-mark"
+  ]
+}

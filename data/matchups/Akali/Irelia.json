@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Irelia",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré avant le 6, à toi après (54,8 %) : ne te bats ni au milieu de tes sbires ni dans sa Danse de défi. Duo parfait esquivé, elle perd son reset sur toi.",
+  "keys": [
+    "Rush fatal (Q) fonce sur toi : Lancer acrobatique (E) tout de suite. Collée à toi, elle ne peut pas esquiver le shuriken.",
+    "Esquive Duo parfait (E) : sors de la ligne entre les deux lames. Étourdie, tu es marquée et elle récupère Rush fatal.",
+    "Pas de combo dans Danse de défi (W) : attends qu'elle relâche, et bats-toi loin de tes sbires, ce sont ses dashs."
+  ],
+  "danger": "Duo parfait (E) : 0,75 s d'étourdissement et une marque qui lui rend Rush fatal (Q) sur toi. Puis ses autos à 4 charges de Ferveur ionienne (P), que tu ne gagnes pas.",
+  "window": "Duo parfait raté, aucune charge de Ferveur, elle loin de tes sbires : trade court avant le 6. Au 6, même chose avec Danse de défi partie : all-in complet.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle achève tes sbires bas en PV au Rush fatal (Q), qui lui revient, puis fonce sur toi pour ses charges. Ne reste pas à côté d'un de tes sbires presque morts. Réponds à la Vague de kunais (Q), auto, recule.",
+      "Niveau 2 : Linceul nébuleux (W). Dans le nuage, elle ne peut pas te cibler au Rush fatal : pose-le avant qu'elle ne relance sur toi, et sa chaîne de dashs s'arrête.",
+      "Niveau 3 : elle fonce sur toi ? Lancer acrobatique (E) tout de suite : collée à toi, le shuriken la touche, et le salto te sort de ses autos. E2 seulement si Duo parfait (E) est parti.",
+      "Compte ses charges de Ferveur ionienne (P) : à 4, ses autos frappent beaucoup plus vite et plus fort. Elles tombent 6 s après son dernier coup : trade à ce moment-là."
+    ],
+    "mid": [
+      "Niveau 6 : le rapport s'inverse. Duo parfait parti et aucun de tes sbires autour d'elle : E1, E2, Q, auto, R1, W, Q, R2. Sans tes sbires à portée, elle n'a plus qu'un Rush fatal, sur toi.",
+      "Pointe de l'avant-garde (R) te marque et pose un mur de lames : le traverser te ralentit de 90 % pendant 1,5 s. Ne le franchis pas à pied, contourne-le ou attends 2,5 s qu'il tombe.",
+      "Danse de défi (W) réduit surtout les dégâts physiques, mais elle encaisse aussi une partie de ta magie. Pendant la charge (1,5 s au plus), sors de l'axe et garde ton combo pour après.",
+      "Si elle a gagné le début de lane, ne lui offre plus de trade au contact : farme au Q de loin jusqu'au 6, où le matchup bascule pour toi."
+    ],
+    "late": [
+      "En sidelane, chaque sbire est un dash pour elle. Affronte-la loin des vagues ou avec ton équipe, jamais au milieu des sbires.",
+      "En teamfight, elle plonge sur ta backline avec son ultime et Duo parfait. Laisse-la entrer : étourdissement parti sur un allié, R1 sur elle, combo, et Embrasement contre ses soins."
+    ]
+  },
+  "trading": [
+    "Duo parfait esquivé et zéro charge : trade. Vague de kunais, sors du cercle, auto renforcée, puis recule loin de tes sbires.",
+    "Pas d'échange d'autos : avec ses charges et le soin de Rush fatal, elle gagne la durée. Tu tapes, tu sors, tu reviens.",
+    "Elle charge Danse de défi : rien ne l'interrompt. Sors de l'axe, laisse-la relâcher, puis déclenche ton Électrocution.",
+    "La seconde lame de Duo parfait peut suivre jusqu'à 3,5 s après la première. Sors de la ligne par le côté : ton nuage ne te protège pas, et l'étourdissement te révèle."
+  ],
+  "killWindow": [
+    "Avant le 6 : Duo parfait raté, zéro charge, elle loin de tes sbires et entamée. All-in avec Embrasement, qui réduit aussi ses soins.",
+    "Au 6 : Duo parfait et Danse de défi partis, aucun de tes sbires autour d'elle. E1, E2, Q, auto, R1, W, Q, puis R2 en dernier quand elle est basse."
+  ],
+  "enemyPlan": "Irelia monte ses 4 charges de Ferveur sur tes sbires avec Rush fatal, puis te saute dessus : Duo parfait pour t'étourdir et te marquer, Rush fatal rendu, autos à pleine vitesse. Si tu ripostes, elle charge Danse de défi pour avaler ton burst. Si tu fuis, elle te rattrape de sbire en sbire. Au 6, son ultime te marque de loin et relance tout.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul étourdissement : il lui rend son dash sur toi. Raté, tu as tout son cooldown pour trader ou all-in."
+    },
+    {
+      "key": "P",
+      "why": "À 4 charges, elle gagne tous les échanges d'autos. À zéro, elle doit d'abord toucher des sorts : c'est là que tu avances."
+    },
+    {
+      "key": "W",
+      "why": "Pendant la charge, elle réduit tes dégâts et rien ne l'interrompt. Partie, elle prend ton combo en entier."
+    }
+  ],
+  "mistakes": [
+    "Lancer ton combo pendant Danse de défi : elle encaisse, relâche, et te reprend tout aux autos.",
+    "Te battre au milieu de ta vague : chaque sbire bas qu'elle achève lui rend Rush fatal.",
+    "Échanger des autos avec elle à 4 charges de Ferveur : tu perds la durée à tous les coups."
+  ],
+  "quiz": [
+    {
+      "q": "Elle fonce sur toi au Rush fatal. Quel sort lances-tu ?",
+      "a": "Lancer acrobatique : collée à toi, elle ne peut pas esquiver le shuriken, et le salto te sort de ses autos. Garde E2 pour quand Duo parfait est parti."
+    },
+    {
+      "q": "Elle charge Danse de défi devant toi. Tu lances ton combo ?",
+      "a": "Non : pendant la charge, elle réduit tes dégâts et rien ne l'interrompt. Sors de l'axe, laisse-la relâcher, puis trade avec ton Électrocution."
+    },
+    {
+      "q": "À partir de quand le matchup bascule-t-il pour toi ?",
+      "a": "Au niveau 6. Bats-toi loin de tes sbires pour lui retirer ses dashs, attends Duo parfait, puis combo complet avec Embrasement."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-irelia",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

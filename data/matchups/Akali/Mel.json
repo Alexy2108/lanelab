@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Mel",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : elle poke de loin et sa Réfutation détruit ton Q et ton E1. Mais elle est immobile, et c'est 51,4 % : Piège solaire raté, elle meurt.",
+  "keys": [
+    "Esquive le Piège solaire (E) par le côté : immobilisée, plus d'E2 ni de R1, et elle vide sa salve sur toi.",
+    "Fais sortir Réfutation (W) avant ton combo : sa nova détruit tes kunais et ton shuriken. Ensuite, 30 s au rang 1.",
+    "Reste au-dessus de la moitié de tes PV : chaque coup t'ajoute de l'Accablement, et à la fin elle t'exécute."
+  ],
+  "danger": "Piège solaire (E) : immobilisation plus longue de loin. Sans ruée, tu prends son Q et ses autos, et l'Accablement t'exécute. Après 6, Éclipse dorée (R) te finit.",
+  "window": "Piège solaire raté : 11 s au rang 1 sans contrôle. Réfutation déjà partie en plus : 30 s où tes sorts passent en entier. Elle n'a aucun dash : entre.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle poke au Barrage lumineux (Q), une salve qui tombe sur une zone, puis à l'auto chargée de projectiles bonus après chaque sort. Farme à ta Vague de kunais (Q) et sors de la zone dès la première explosion.",
+      "Chaque coup t'ajoute de l'Accablement, qui dure 5 s et se rafraîchit à chaque touche. Quand les dégâts stockés dépassent tes PV, le coup suivant t'exécute : recall avant d'en arriver là.",
+      "Niveaux 2 et 3 : attends son Piège solaire (E). Plus l'orbe voyage loin, plus l'immobilisation dure : reste mobile sur le côté. S'il part à côté : E1, E2, Q, auto, W, Q.",
+      "Ne lance pas ton Q ni ton E1 dans sa Réfutation (W) : la nova détruit tes kunais et ton shuriken, puis les lui renvoie sur toi en tirs."
+    ],
+    "mid": [
+      "Niveau 6 : Éclipse dorée (R) frappe à n'importe quelle distance chaque ennemi qui porte de l'Accablement, 120 s au rang 1. Basse et encore marquée après un échange, même sous ta tour tu n'es pas à l'abri.",
+      "Ton all-in : Piège solaire raté, puis E1, E2, Q, auto, R1, W, Q, R2. Tes R1 et R2 sont des ruées, sa nova ne les arrête pas. Si elle lance Réfutation, attends la fin de la nova pour ton Q.",
+      "Elle pousse fort et ne bouge pas. Piège solaire utilisé sur la vague, elle n'a rien pour fuir un gank de ton jungler, à part le Saut éclair : appelle-le.",
+      "Pour tes roams, pousse d'abord ta vague au Q : si tu pars sur une vague qui arrive chez toi, elle prend tes plaques sans bouger."
+    ],
+    "late": [
+      "En teamfight, elle reste derrière et garde Réfutation pour le premier burst qui arrive sur elle. Entre une fois la nova partie, ou commence par leur ADC.",
+      "N'entre pas déjà entamée et marquée : Éclipse dorée finit en même temps toutes les cibles qui portent de l'Accablement.",
+      "Elle n'a aucun dash : une fois son Piège solaire parti, ton R1 et ton E2 arrivent sur elle et il ne lui reste que le Saut éclair."
+    ]
+  },
+  "trading": [
+    "Le trade se joue sur son Piège solaire. Disponible : farme et poke au Q de loin. Parti : E1, E2, Q, auto, puis tu ressors.",
+    "Après chaque sort, sa prochaine auto tire des projectiles en plus. Ne reste pas à portée d'auto juste après sa salve : ressors avec la vitesse du W.",
+    "Si elle dépense Réfutation pour un simple Q, tu as gagné l'échange : 30 s au rang 1 où tes kunais et ton shuriken passent.",
+    "Esquive le Barrage lumineux en sortant de la zone : chaque salve qui te touche lui rend un peu de cooldown."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Piège solaire raté et elle déjà entamée. All-in E1, E2, Q, auto, W, Q avec Embrasement, si tu es au-dessus de la moitié de tes PV.",
+    "Niveau 6 : Piège solaire raté ou Réfutation en cooldown. Combo complet, R2 en dernier : elle n'a aucun dash, seulement le Saut éclair.",
+    "Sous la moitié de tes PV, pas d'all-in même si elle est basse : son Accablement t'exécute avant que tu la finisses."
+  ],
+  "enemyPlan": "Mel veut te poke de loin au Barrage lumineux et aux autos pour empiler l'Accablement, puis t'exécuter, au besoin avec son ultime global. Elle garde le Piège solaire pour ton E2 et Réfutation pour détruire ton Q et ton shuriken au moment où tu entres. Elle pousse et ne s'approche jamais.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle. Raté ou utilisé, plus rien ne t'empêche d'arriver sur elle pendant 11 s au rang 1."
+    },
+    {
+      "key": "W",
+      "why": "Nova qui détruit tes kunais et ton shuriken, avec bouclier et vitesse. Très long cooldown : après elle, all-in."
+    },
+    {
+      "key": "R",
+      "why": "Global, sur les cibles marquées par Accablement. Disponible, ne reste pas basse en lane, même loin d'elle."
+    }
+  ],
+  "mistakes": [
+    "Lancer ton E1 dans sa Réfutation : le shuriken est détruit, pas de marque, et tu as gaspillé ton engage.",
+    "Avancer en ligne droite face au Piège solaire : plus l'orbe voyage, plus l'immobilisation dure.",
+    "Chercher le kill sous la moitié de tes PV : l'Accablement stocké t'exécute au premier coup de trop."
+  ],
+  "quiz": [
+    {
+      "q": "Que fait Réfutation à tes sorts ?",
+      "a": "Sa nova détruit les projectiles qui la touchent, tes kunais et le shuriken de ton E1 compris, et les lui renvoie en tirs. Tes ruées passent. 30 s de cooldown au rang 1."
+    },
+    {
+      "q": "Mel vient de rater son Piège solaire au niveau 3. Que fais-tu ?",
+      "a": "All-in si tu es au-dessus de la moitié de tes PV : E1, E2, Q, auto, W, Q, Embrasement. Elle n'a aucun dash, et son contrôle revient en 11 s au rang 1."
+    },
+    {
+      "q": "Niveau 7, tu es basse sous ta tour après un échange. Es-tu en sécurité ?",
+      "a": "Pas tant que tu portes de l'Accablement : Éclipse dorée frappe à n'importe quelle distance. Les marques tombent 5 s après son dernier coup : éloigne-toi, puis recall."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "lol-wiki-mel",
+    "lol-wiki-akali",
+    "lolalytics-emerald-plus"
+  ]
+}

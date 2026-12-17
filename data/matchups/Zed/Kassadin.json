@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Kassadin",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile (55 %) : tes dégâts sont physiques, et sa Pierre du Néant (P) ne réduit que la magie. Prends-lui tout avant le 6 et finis avant qu'il scale.",
+  "keys": [
+    "Shuriken à chaque sbire qu'il vient chercher : il est au corps à corps et ne répond de loin qu'avec l'Orbe du Néant (Q).",
+    "Niveau 1 : pas d'échange d'autos au contact. Son auto renforcée par Lame éthérée (W) gagne à ce niveau.",
+    "Après son 6, garde W et Q pour après sa Fissure (R) : W vers son point d'arrivée, puis Q."
+  ],
+  "danger": "Trader au contact au niveau 1 contre Lame éthérée (W), puis, après le 6, gaspiller W et Q avant sa Fissure (R) : il blink hors de portée et revient sur toi.",
+  "window": "Orbe du Néant (Q) parti, sur un sbire ou sur toi : plus rien à distance pendant 9 s au rang 1. Avant le 6, trade W, E, Q à chaque fois. Après, attends sa Fissure (R).",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il last-hit à l'Orbe du Néant (Q) pour ne pas approcher. Shuriken-rasoir (Q) à chaque sbire qu'il vient chercher, mais pas d'autos au contact : son auto renforcée gagne.",
+      "Tes shurikens, ta taillade et tes autos sont physiques : Pierre du Néant (P) ne réduit que la magie, et le bouclier de l'Orbe n'absorbe que la magie. Trade comme s'il n'avait rien.",
+      "Niveau 3 : W à côté de lui, E, Q dès que l'Orbe part sur un sbire. Avant le 6, il n'a ni dash ni contrôle dur, seulement le ralentissement de Pulsation (E).",
+      "Garde la vague de ton côté et refuse-lui des sbires : chaque niveau de retard repousse son 6. S'il tombe sous la moitié aux niveaux 3 ou 4, all-in avec Embrasement."
+    ],
+    "mid": [
+      "Niveau 6 : Fissure (R) est un blink de 500 avec 5 s de cooldown au rang 1. Il s'en sert pour entrer sur toi ou sortir de ta portée : garde W et Q pour l'endroit où il atterrit.",
+      "Chaque Fissure enchaînée lui coûte plus de mana et fait plus mal. S'il en lance plusieurs pour te poursuivre, sa barre de mana fond : sur un long combat, il s'épuise.",
+      "Il Fissure dès qu'il est marqué : la marque explose quand même. W vers son point d'arrivée, Q, et tes shurikens s'ajoutent à la marque.",
+      "Fissure passe à 3,5 s au niveau 11. Avant, transforme ton avance en tours et dragons : pousse, descends bot, reviens prendre ses plaques."
+    ],
+    "late": [
+      "Au niveau 16, Fissure revient en 2 s : il plonge tes carries et ressort. Ne le poursuis pas à travers la carte, garde ta marque pour leur ADC.",
+      "Une fois ses objets finis, ne lui offre pas de duel en sidelane s'il a plus de farm que toi. Prends la sidelane opposée et tue-le quand il plonge sur ton équipe, Fissure utilisée."
+    ]
+  },
+  "trading": [
+    "Punis chaque last-hit : il vient au corps à corps ou dépense l'Orbe sur un sbire. Dans le premier cas, Q. Dans le second, W, E, Q.",
+    "Lame éthérée renforce sa prochaine auto et lui rend du mana, bien plus contre un champion. Quand il l'active, recule hors de portée et reviens après.",
+    "Tes sorts lancés près de lui chargent Pulsation, son cône qui ralentit. Trade court, W, E, Q puis recule, au lieu de rester au contact.",
+    "Après le 6, ne pose ton W qu'après sa Fissure : posé avant, il blink hors de l'axe de tes shurikens et revient quand ton ombre est partie."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Orbe parti et lui sous la moitié. W, E, Q, auto, Embrasement : sans dash avant le 6, il ne s'en sort qu'au Saut éclair.",
+    "Après le 6 : Fissure vient de partir pour entrer ou fuir. R, auto, E, Q, Embrasement, tout de suite : elle revient en 5 s au rang 1.",
+    "Il a enchaîné plusieurs Fissures et sa barre de mana est presque vide : il ne peut plus blink longtemps. R et finis."
+  ],
+  "enemyPlan": "Kassadin veut survivre aux cinq premiers niveaux : last-hit à l'Orbe du Néant, sbires abandonnés, et un échange d'autos avec Lame éthérée si tu restes au contact au niveau 1. Au 6, Fissure lui sert à esquiver tes shurikens et ta marque. Son vrai but est le niveau 11 puis 16, quand il blink presque sans arrêt sur tes carries.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Blink à 500, 5 s au rang 1. Garde W et Q pour son point d'arrivée, puis punis-le pendant le cooldown."
+    },
+    {
+      "key": "Q",
+      "why": "Son seul sort à distance, il farm avec. Parti sur un sbire, il ne te répond plus de loin pendant 9 s au rang 1."
+    },
+    {
+      "key": "W",
+      "why": "Auto renforcée qui gagne les échanges au contact. Activée, recule d'un pas et reviens après."
+    }
+  ],
+  "mistakes": [
+    "Le laisser farmer tranquille : c'est lui qui scale. Chaque sbire refusé avant le 6 compte.",
+    "Échanger des autos au niveau 1 : son auto renforcée par Lame éthérée gagne ce trade.",
+    "Lancer W et Q avant sa Fissure après le 6 : il blink hors de portée et revient quand ton ombre est partie."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi tes trades passent-ils si bien contre Kassadin ?",
+      "a": "Tes dégâts sont physiques : sa Pierre du Néant et le bouclier de l'Orbe ne réduisent que la magie. Et avant le 6, il n'a aucun dash."
+    },
+    {
+      "q": "Après son 6, il te saute dessus avec Fissure. Que fais-tu de ton W et ton Q ?",
+      "a": "Tu les as gardés pour ça : W vers son point d'arrivée, puis Q. Sa Fissure revient en 5 s au rang 1, enchaîne tout de suite."
+    },
+    {
+      "q": "Tu as gagné la lane. Quel est le plan ?",
+      "a": "Tue-le encore et transforme l'avance en tours et dragons avant son niveau 11, quand Fissure passe à 3,5 s. Plus la partie dure, plus elle est à lui."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-kassadin"
+  ]
+}

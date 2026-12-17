@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Zoe",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane pénible et matchup perdant (48,7 % sur 1 650 parties) : sa bulle t'endort, son Q te punit de loin. Joue Purge et frappe quand la bulle est partie.",
+  "keys": [
+    "Reste derrière tes sbires : Bulle soporifique (E) éclate sur le premier ennemi touché.",
+    "Touché par la bulle ? Purge tout de suite, pendant la somnolence. Endormi, il est trop tard pour éviter ses dégâts doublés.",
+    "Bulle partie (18 s au rang 1) : W, E, Q. Bond dimensionnel (R) la ramène à son point de départ : vise ton Q là."
+  ],
+  "danger": "Bulle soporifique (E) : somnolent 1,4 s puis endormi, et son Astro-pong ! (Q) tiré de loin te réveille avec des dégâts doublés. Garde Purge pour la somnolence.",
+  "window": "Bulle lancée, dans le vide ou purgée : 18 s au rang 1 sans contrôle. W, E, Q, et au 6 Marque de la mort : son R ne la sort pas de ta portée, il la ramène.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "cleanse"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Manteau de la nuit en 2e objet : son bouclier bloque la Bulle soporifique quand tu entres sur elle."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Astro-pong ! (Q) tape plus fort plus il voyage, et Plus d'étincelles ! (P) renforce son auto après chaque sort. Last-hit au Shuriken-rasoir (Q) et ne reste pas à portée d'auto (550) juste après un de ses sorts.",
+      "Dès qu'elle a son E, reste derrière tes sbires : la bulle éclate sur le premier ennemi touché. Si elle ne touche personne, elle reste au sol en piège 5 s au bout de sa course, même derrière un mur : contourne-la.",
+      "Niveau 3 : trade W à côté d'elle, E, Q seulement quand sa bulle est en cooldown. Bulle prête, n'avance pas : somnolent au milieu de la lane, tu prends tout son combo.",
+      "Voleuse de sorts (W) : chaque sort d'invocateur que tu utilises laisse au sol un éclat qu'elle peut ramasser et réutiliser. Ne brûle pas Saut éclair ou Purge près d'elle sans raison."
+    ],
+    "mid": [
+      "Niveau 6 : Bond dimensionnel (R) la téléporte environ 1 s, puis la ramène à son point de départ. Ce n'est pas une fuite : vise tes shurikens et ceux de tes ombres là où elle va revenir.",
+      "Marque de la mort (R) quand sa bulle est partie. Si elle te touche à ton arrivée, Purge pendant la somnolence, puis reviens sur ton ombre : la marque explose quand même.",
+      "Avec le Cyclosabre voltaïque puis le Manteau de la nuit, la lane bascule : la bulle ne t'arrête plus à l'entrée, et ton W, E, Q la descend de loin.",
+      "Avec ton jungler, joue le deux contre un : sa bulle n'endort qu'une cible. Entrez juste après qu'elle l'a lancée sur l'un de vous."
+    ],
+    "late": [
+      "En teamfight, elle garde la bulle pour le premier qui plonge. Attends qu'elle la lance sur ton tank, ou entre avec ton Manteau de la nuit chargé.",
+      "Purge en cooldown et sa bulle prête : n'entre pas. Endormi au milieu de son équipe, tu meurs avant de revenir sur ton ombre.",
+      "Bulle partie, c'est ta première cible : fragile, et son R la ramène toujours au même endroit."
+    ]
+  },
+  "trading": [
+    "Bulle en cooldown (18 s au rang 1) : W à côté d'elle, E, Q, recule. Bulle prête : pas de W vers elle, ton ombre te ramène dans sa portée.",
+    "Fais-lui rater la bulle avant de trader : avance d'un pas puis recule derrière tes sbires. Bulle partie, c'est ton trade.",
+    "Elle saute avec Bond dimensionnel pour esquiver : vise ton Q sur son point de départ, elle y revient environ 1 s plus tard.",
+    "Ne reste pas à portée d'auto juste après un de ses sorts : Plus d'étincelles ! rend sa prochaine auto bien plus forte."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : bulle partie et elle sous 60 % de ses PV : W, réactive, E, Q, autos. Sans Embrasement, il faut qu'elle soit déjà bien entamée.",
+    "Niveau 6 : bulle en cooldown, Marque de la mort, auto, E, Q, et un shuriken sur son point de retour si elle utilise son R.",
+    "Elle a utilisé Saut éclair : son R la ramène toujours au même endroit, il ne lui reste qu'un éventuel sort volé avec son W pour fuir."
+  ],
+  "enemyPlan": "Zoé veut te piquer de loin à l'Astro-pong et aux autos renforcées, puis t'endormir avec Bulle soporifique dès que tu avances ou réactives ton ombre. Endormie, sa cible prend un Astro-pong tiré de loin aux dégâts doublés. Elle ramasse les sorts d'invocateur que tu lâches et saute avec son R pour esquiver tes shurikens.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle et son burst. Partie, 18 s au rang 1 sans contrôle dans son kit : c'est ta fenêtre."
+    },
+    {
+      "key": "R",
+      "why": "Elle revient à son point de départ environ 1 s plus tard. Vise ton Q là, pas où elle saute."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke, plus fort à longue distance. Lancé, quelques secondes pour avancer et farmer."
+    }
+  ],
+  "mistakes": [
+    "Attendre d'être endormi pour Purge : le sommeil part, mais les dégâts doublés de son réveil restent possibles.",
+    "W vers elle avec sa bulle prête : somnolent au milieu de la lane, tu ne repars pas.",
+    "Viser tes shurikens là où elle saute avec son R au lieu de là où elle va revenir."
+  ],
+  "quiz": [
+    {
+      "q": "La bulle te touche et tu es somnolent. Quand utiliser Purge ?",
+      "a": "Tout de suite, pendant la somnolence (1,4 s). Une fois endormi, Purge enlève le sommeil, mais ses dégâts doublés au réveil restent possibles."
+    },
+    {
+      "q": "Elle lance Bond dimensionnel pour esquiver ton combo. Où vises-tu ?",
+      "a": "Sur son point de départ : elle y revient environ 1 s plus tard. Ton shuriken et celui de ton ombre visés là la touchent à son retour."
+    },
+    {
+      "q": "Quels sorts d'invocateur et quel 2e objet contre Zoé ?",
+      "a": "Saut éclair et Purge, pour enlever la somnolence avant le sommeil. En 2e objet, Manteau de la nuit : son bouclier bloque la bulle."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-zoe"
+  ]
+}

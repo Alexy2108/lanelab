@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Diana",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : si son Croissant lunaire (Q) touche, elle te saute dessus avec son bouclier. Esquive ce Q, survis, puis pique-la après le Cyclosabre.",
+  "keys": [
+    "Décale-toi au lancement du Croissant lunaire (Q) : sans la marque, son Rush lunaire (E) coûte 22 s au rang 1.",
+    "Elle te saute dessus : W derrière toi, échange, Q, E. Ne reste pas au contact de son bouclier.",
+    "Pas de Marque de la mort tant qu'Attraction lunaire (R) est prête : garde ton R pour l'esquiver."
+  ],
+  "danger": "Croissant lunaire (Q) touché : Rush lunaire (E) sans cooldown, puis bouclier et sphères au contact. Après 6, Attraction lunaire (R) t'attire au milieu de sa frappe.",
+  "window": "Croissant lunaire raté, ou Rush lunaire lancé sans marque : 22 s au rang 1 sans dash sûr. Attends aussi la fin du bouclier de Corps célestes (W), puis trade.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son Croissant lunaire (Q) porte à 900 et explose au point visé. Last-hit au Shuriken-rasoir (Q), décale-toi dès qu'elle lance, et ne recule pas en ligne droite.",
+      "Niveaux 2 à 5 : Q touché, Rush lunaire (E) gratuit, Corps célestes (W), autos. Tu ne gagnes pas cet échange avant le Cyclosabre voltaïque : touché par le Q, recule vers ta tour.",
+      "Elle te saute dessus : W derrière toi, échange, Q, E. Tu ressors hors de son contact, l'ombre reste à côté d'elle, la ralentit et double ton shuriken.",
+      "Son bouclier dure jusqu'à 5 s et se renforce si les trois sphères explosent sur toi : ne trade pas dedans, recule et reviens quand il a disparu."
+    ],
+    "mid": [
+      "Niveau 6 : Attraction lunaire (R) t'attire, te ralentit, puis sa frappe tombe 1 s après le lancement. Pose ton W vers ta sortie avant d'entrer : attiré, réactive-le pour quitter la zone avant la frappe.",
+      "Mieux : lance ta Marque de la mort (R) au moment où elle lance son ultime. Impossible à cibler pendant le lancement, tu l'évites, puis tu repars sur l'ombre du W.",
+      "Ne lance pas ta marque en premier quand son ultime est prêt : elle t'attend à ta sortie derrière elle, t'attire et te frappe. Son R a 100 s de cooldown au rang 1 : ta fenêtre s'ouvre juste après.",
+      "Elle nettoie vite et part en escarmouche avec son jungler. Ping, pousse ta vague, et ne la suis pas dans sa jungle sans avoir vu son ultime partir."
+    ],
+    "late": [
+      "En teamfight, elle plonge avec Q, E puis Attraction lunaire sur ton équipe. Attends que son ultime parte, puis entre sur leurs carries : elle a tout dépensé et n'a plus rien pour toi.",
+      "Ne reste pas collé à tes alliés quand elle cherche l'angle : son ultime fait plus de dégâts pour chaque champion attiré en plus.",
+      "Après le Cyclosabre voltaïque, pique-la de loin avant chaque objectif : W à côté d'elle, E, Q. Elle arrive entamée au fight."
+    ]
+  },
+  "trading": [
+    "Trade seulement après un Croissant lunaire (Q) raté : sans marque, Rush lunaire (E) lui coûte 22 s au rang 1. W à côté d'elle, E, Q, et recule avant son bouclier.",
+    "Corps célestes (W) actif : bouclier et sphères autour d'elle. Ne réponds pas, recule hors de portée des sphères et attends la fin de l'effet.",
+    "Pas d'échange aux autos : après chaque sort, sa vitesse d'attaque grimpe et une auto sur trois frappe en zone. Ton trade se fait de loin, avec l'ombre à côté d'elle.",
+    "Elle fait quand même Rush lunaire sans marque : il part pour 22 s au rang 1. Garde tes distances et punis chaque Q raté jusqu'à son retour."
+  ],
+  "killWindow": [
+    "Avant 6 : pas de kill sans ton jungler. Tu punis un Q raté par un trade court, rien de plus.",
+    "Après 6 : Croissant lunaire raté, bouclier terminé, Attraction lunaire (R) en cooldown. Marque de la mort, auto, E, Q, Embrasement, retour sur l'ombre du R.",
+    "Elle a plongé avec Q, E, W et ultime, et tu as survécu en repassant sur une ombre : retourne-toi. Elle n'a plus rien pour te répondre pendant plusieurs secondes."
+  ],
+  "enemyPlan": "Diana veut te toucher au Croissant lunaire, puis te sauter dessus au Rush lunaire sans cooldown et gagner l'échange avec le bouclier et les sphères de Corps célestes. Au 6, elle ajoute Attraction lunaire pour t'attirer au milieu de sa frappe, ou t'attendre à la sortie de ta marque. Dès que tu es à mi-vie, elle te plonge sous ta tour.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Touché, son Rush lunaire est gratuit et elle te saute dessus. Raté, elle n'a plus d'engage sûr : c'est ton moment de trade."
+    },
+    {
+      "key": "R",
+      "why": "Elle t'attire et te frappe à la sortie de ta marque. Garde ta Marque de la mort pour l'esquiver, ou attends qu'elle la lance."
+    },
+    {
+      "key": "W",
+      "why": "Bouclier et sphères : tant qu'ils tournent, tu perds l'échange au contact. Attends la fin pour entrer."
+    }
+  ],
+  "mistakes": [
+    "Répondre à son engage au corps à corps avant le Cyclosabre voltaïque : bouclier actif et vitesse d'attaque, tu perds l'échange à chaque fois.",
+    "Lancer ta Marque de la mort sur elle avec son Attraction lunaire (R) prête : elle t'attire à ta sortie et sa frappe te tue.",
+    "Reculer en ligne droite face au Croissant lunaire (Q) : il explose au point visé. Décale-toi sur le côté au moment du lancement."
+  ],
+  "quiz": [
+    {
+      "q": "Diana vient de rater son Croissant lunaire au niveau 4. Que fais-tu ?",
+      "a": "Un trade court : W à côté d'elle, E, Q, et tu recules. Sans marque, son Rush lunaire lui coûte 22 s de cooldown au rang 1. Ressors dès que son bouclier apparaît."
+    },
+    {
+      "q": "Elle lance Attraction lunaire (R) sur toi. Comment t'en sortir ?",
+      "a": "Ta Marque de la mort au bon moment : impossible à cibler pendant le lancement. Sinon, avec ton W posé vers ta sortie, réactive-le dès que tu retombes : la frappe tombe 1 s après son lancement."
+    },
+    {
+      "q": "Pourquoi ne pas trader pendant Corps célestes (W) ?",
+      "a": "Bouclier jusqu'à 5 s, renforcé si les trois sphères explosent sur toi, et sa vitesse d'attaque grimpe après chaque sort. Recule, laisse l'effet finir, puis reviens."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-diana"
+  ]
+}

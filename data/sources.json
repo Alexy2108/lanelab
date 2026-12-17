@@ -54,6 +54,17 @@
     "note": "2026-12-07, patch 26.24"
   },
   {
+    "id": "burnvictim-mobafire-brand-mid-25-20",
+    "title": "Brand Mid, APC Guide [Patch 25.20]",
+    "url": "https://www.mobafire.com/league-of-legends/build/brand-mid-apc-guide-patch-25-20-649510",
+    "kind": "guide",
+    "champions": [
+      "Akali"
+    ],
+    "author": "BurnVictim69",
+    "note": "2025-10, patch 25.20"
+  },
+  {
     "id": "champbop-adc-matchup-guide",
     "title": "The Complete ADC Matchup Guide",
     "url": "https://champbop.com/league-of-legends/the-complete-adc-matchup-guide-for-season-14/",
@@ -85,6 +96,28 @@
     ],
     "author": "daitolol",
     "note": "2024-08 (last update), patch 14.15, Challenger EUW (peak 1011 LP S13), long-time EUW rank 1 Akali"
+  },
+  {
+    "id": "daymico-mobafire-ezreal-mid",
+    "title": "Ezreal Mid Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/ezreal-mid-guide-649636",
+    "kind": "guide",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Day_mico",
+    "note": "2026-05, patch non indiqué (mai 2026)"
+  },
+  {
+    "id": "desperatenasus-mobafire-kayle",
+    "title": "Rank 1 Overall EUNE Top 5 KR Top 8 EUW I Season 16 Kayle Guide (Mobafire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/rank-1-overall-eune-top-5-kr-top-8-euw-i-season-16-kayle-guide-by-desperatenasus-multi-season-challenger-634705",
+    "kind": "guide",
+    "champions": [
+      "Zed"
+    ],
+    "author": "DesperateNasus",
+    "note": "2026-08, patch 26.15"
   },
   {
     "id": "doxamid-mobafire-akali",
@@ -824,6 +857,39 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolalytics-akali-vs-ahri",
+    "title": "Lolalytics : Akali vs Ahri (mid), Émeraude+",
+    "url": "https://lolalytics.com/lol/akali/vs/ahri/build/?lane=middle&vslane=middle",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-akali-vs-azir-26-24",
+    "title": "Lolalytics : Akali vs Azir mid (Émeraude+)",
+    "url": "https://lolalytics.com/it/lol/akali/vs/azir/build",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-akali-vs-leblanc",
+    "title": "Lolalytics : Akali vs LeBlanc (mid), Émeraude+",
+    "url": "https://lolalytics.com/lol/akali/vs/leblanc/build/?lane=middle&vslane=middle",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lolalytics-emerald-plus",
     "title": "Lolalytics : winrates par matchup",
     "url": "https://lolalytics.com/",
@@ -992,6 +1058,39 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "mobalytics-ezreal-vs-akali-mid-26-23",
+    "title": "Mobalytics : Ezreal vs Akali mid (Émeraude+)",
+    "url": "https://mobalytics.gg/lol/champions/ezreal/counters/mid/vs-akali",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.23"
+  },
+  {
+    "id": "mobalytics-gragas-mid-counters",
+    "title": "Mobalytics : Gragas mid counters et conseils pour jouer contre lui",
+    "url": "https://mobalytics.gg/lol/champions/gragas/counters/mid",
+    "kind": "guide",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.23"
+  },
+  {
+    "id": "mobalytics-gwen-vs-zed-mid",
+    "title": "Mobalytics : Gwen vs Zed mid (stats)",
+    "url": "https://mobalytics.gg/lol/champions/gwen/counters/mid/vs-zed",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "Mobalytics",
+    "note": "2025-12, patch 15.24"
+  },
+  {
     "id": "mobalytics-katarina-build-26-1",
     "title": "Mobalytics : Katarina mid builds",
     "url": "https://mobalytics.gg/lol/champions/katarina/build/mid",
@@ -1057,6 +1156,17 @@
     "note": "2026-01, patch 26.1"
   },
   {
+    "id": "mobalytics-zed-vs-sion",
+    "title": "Mobalytics : Zed vs Sion mid (Émeraude+)",
+    "url": "https://mobalytics.gg/lol/champions/zed/counters/mid/vs-sion",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "mobalytics-ziggs-vs-katarina-26-24",
     "title": "Mobalytics : Ziggs vs Katarina (mid), statistiques du matchup",
     "url": "https://mobalytics.gg/lol/champions/ziggs/counters/mid/vs-katarina",
@@ -1104,6 +1214,17 @@
     "id": "opgg-akali-mid-26-24",
     "title": "OP.GG : Akali mid, runes, objets et départs (Émeraude+)",
     "url": "https://op.gg/lol/champions/akali/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-ekko-mid-runes-26-24",
+    "title": "OP.GG : Ekko mid, runes (Émeraude+)",
+    "url": "https://op.gg/lol/champions/ekko/runes/mid",
     "kind": "stats",
     "champions": [
       "Akali"
@@ -1269,6 +1390,17 @@
     "note": "2026-06"
   },
   {
+    "id": "softheadpats-mobafire-hwei-26-24",
+    "title": "[26.24] Your True Colors : Complete Hwei Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-24-your-true-colors-complete-hwei-guide-631817",
+    "kind": "guide",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Soft Headpats",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "tacter-best-supports-samira",
     "title": "Best supports to pair with Samira (Tacter)",
     "url": "https://tacter.com/lol/guides/best-supports-to-pair-with-samira-in-league-of-legends-8fce93f1",
@@ -1422,6 +1554,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "wiki-cleanse",
+    "title": "Cleanse (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Cleanse",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-dark-seal",
     "title": "Dark Seal (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Dark_Seal",
@@ -1491,6 +1634,28 @@
     "note": "2026-12"
   },
   {
+    "id": "wiki-oracle-lens",
+    "title": "Oracle Lens (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Oracle_Lens",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-quicksilver-sash",
+    "title": "Quicksilver Sash (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Quicksilver_Sash",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-role-quests",
     "title": "Role Quests (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Role_Quests",
@@ -1506,6 +1671,28 @@
     "kind": "wiki",
     "champions": [
       "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-sylas-hijack",
+    "title": "Sylas, Hijack (League of Legends Wiki, ability data)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Sylas/Hijack",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-untargetability",
+    "title": "Untargetability (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Untargetability",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"

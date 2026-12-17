@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Annie",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (48 %) : sa portée te pique à chaque sbire, et son étourdissement ciblé t'attend à la sortie de ton R. Survis jusqu'au Cyclosabre voltaïque.",
+  "keys": [
+    "Lis ses charges de Pyromanie (P) avant chaque pas : à 4, ou à 3 avec Bouclier en fusion (E) prêt, tu restes hors de portée.",
+    "Étourdissement parti, sur un sbire ou sur toi : W à côté d'elle, E, Q tout de suite. Elle n'a aucun dash.",
+    "Au 6, Marque de la mort (R) seulement charges à zéro : étourdi à ton arrivée, tu ne rejoins plus ton ombre."
+  ],
+  "danger": "Pyromanie (P) chargée : son prochain sort t'étourdit, ciblé avec Désintégration (Q). Étourdi à la sortie de ta Marque de la mort, tu ne repars plus.",
+  "window": "Étourdissement dépensé : il lui faut 4 sorts pour le retrouver. Trade W, E, Q tout de suite. Au 6, R quand ses charges sont à zéro, Invocation : Tibbers (R) partie.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Sandales de Mercure à la place des Bottes de lucidité, comme le conseillent V222 et le guide : résistance magique, et ténacité contre son étourdissement."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle commence la partie avec Pyromanie (P) prête, et ses autos portent à 625. Last-hit au Shuriken-rasoir (Q) de loin et reste hors de portée de Désintégration (Q) tant qu'elle n'a pas étourdi.",
+      "Compte ses charges. À 3, Bouclier en fusion (E) lui donne la quatrième d'un clic : considère l'étourdissement comme prêt.",
+      "Étourdissement parti sur un sbire : W à côté d'elle, E, Q, puis recule avant qu'elle refasse ses charges. Sans dash, elle prend tes deux shurikens.",
+      "Ne cherche pas le kill avant le Cyclosabre voltaïque. Survis à son poke et garde tes PV : AikoPanda la juge presque toujours tuable une fois l'objet fini."
+    ],
+    "mid": [
+      "Niveau 6 : Invocation : Tibbers (R) frappe en zone et étourdit si Pyromanie est prête. Avec Saut éclair, elle te le lance de loin : à 4 charges, reste loin.",
+      "Ta Marque de la mort : charges à zéro, elle est gratuite. Étourdissement prêt et kill nécessaire : W d'abord, puis R, et appuie sur Q en boucle pour lancer le triple shuriken dès que tu peux agir.",
+      "Elle fuit au Saut éclair après ta marque : ne la poursuis pas sans W. La marque explose quand même, et ton prochain R reviendra avant son Saut éclair.",
+      "Elle n'a aucun dash pour suivre tes roams. Pousse quand elle vide ses sorts sur la vague, puis descends bot avec ton R."
+    ],
+    "late": [
+      "En teamfight, elle garde Tibbers et l'étourdissement pour le premier qui entre, souvent toi. Attends de voir l'ours ou l'étourdissement partir sur ton tank, puis entre par le flanc.",
+      "Charges à zéro et Tibbers en cooldown, c'est la cible la plus simple de leur équipe : aucun dash, R depuis le brouillard."
+    ]
+  },
+  "trading": [
+    "Trade seulement juste après l'étourdissement : W, E, Q et recule. Elle refait ses charges en quelques sorts.",
+    "Poke au Q seul quand elle vient last-hit : ton shuriken porte à 900, Désintégration à 625 et Incinération (W) à 600.",
+    "Bouclier en fusion blesse ceux qui le frappent et lui donne de la vitesse. Utilisé, 10 s de cooldown : ton combo passe en entier.",
+    "Ne lance pas ton W vers elle quand elle a 4 charges : tu restes à portée de Désintégration et elle t'étourdit avant ta taillade."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : charges à zéro, Bouclier en fusion utilisé, elle sous la moitié. W, E, Q, auto, Embrasement : sans dash, elle ne s'en sort qu'au Saut éclair.",
+    "Après le 6 : Tibbers en cooldown et charges à zéro. R, auto, E, Q, Embrasement, puis retour sur ton ombre de R.",
+    "Elle a brûlé son Saut éclair : elle ne peut plus te lancer Tibbers de loin ni fuir ta marque. Pendant son cooldown, joue l'all-in."
+  ],
+  "enemyPlan": "Annie veut te taper à l'auto à chaque last-hit, monter ses 4 charges de Pyromanie et garder l'étourdissement pour l'instant où tu approches : avec Désintégration, il est ciblé, jamais raté. Au 6, elle t'attend à la sortie de ta Marque de la mort, ou te lance Tibbers au Saut éclair. Étourdi, tu ne peux plus revenir sur ton ombre.",
+  "track": [
+    {
+      "key": "P",
+      "why": "À 4 charges, son prochain sort t'étourdit et bloque ton W et ton retour de R. Juste après, il lui faut 4 sorts : ta fenêtre."
+    },
+    {
+      "key": "R",
+      "why": "Étourdissement de zone si Pyromanie est prête, et l'ours brûle autour de lui. En cooldown, elle ne te tue plus d'un combo."
+    },
+    {
+      "key": "E",
+      "why": "Bouclier, vitesse et une charge gratuite : à 3 charges avec le E prêt, l'étourdissement est disponible."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort sans regarder ses charges : étourdi à ton arrivée, tu ne repars plus et tu prends tout son combo.",
+    "Avancer au corps à corps pour last-hit quand elle a 4 charges : Désintégration t'étourdit et ses autos suivent.",
+    "Garder les Bottes de lucidité alors qu'elle te domine : les Sandales de Mercure raccourcissent l'étourdissement qui te tue."
+  ],
+  "quiz": [
+    {
+      "q": "Annie a 3 charges de Pyromanie et son Bouclier en fusion prêt. Tu engages ?",
+      "a": "Non. Le bouclier lui donne la 4e charge d'un clic, et le sort suivant t'étourdit. Traite-la comme prête à étourdir."
+    },
+    {
+      "q": "Elle vient d'étourdir un sbire au niveau 4. Que fais-tu ?",
+      "a": "W à côté d'elle, E, Q tout de suite : il lui faut 4 sorts pour retrouver l'étourdissement. Si elle est déjà entamée, all-in avec Embrasement."
+    },
+    {
+      "q": "Pourquoi les Sandales de Mercure contre elle ?",
+      "a": "Ses sorts sont magiques et son étourdissement t'attend à la sortie de ton R : la ténacité le raccourcit. V222 et le guide les conseillent dans cette lane."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-annie"
+  ]
+}

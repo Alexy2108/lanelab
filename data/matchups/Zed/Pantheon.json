@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Pantheon",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup (49,4 %) : il est le plus fort avant ton 6. Joue sûr jusque-là, puis réponds à son saut par ta Marque de la mort.",
+  "keys": [
+    "Avant le 6, reste à plus de 600 de lui : Assaut martial (W) est ciblé et t'étourdit 1 s.",
+    "Il lève Égide impénétrable (E) : W derrière lui, échange, et ton Q le touche dans le dos.",
+    "Il s'envole avec Météore (R) ? Ping, puis pousse sa vague sous sa tour et prends ses plaques."
+  ],
+  "danger": "Assaut martial (W) : il saute sur toi depuis 600 et t'étourdit 1 s, puis Lance astrale (Q) et autos. Étourdi, tu ne peux pas réactiver ton ombre pour sortir.",
+  "window": "Assaut martial utilisé (13 s au rang 1) : plus de saut ni d'étourdissement. W, E, Q, recule. Pendant son Égide, frappe-le de dos ou attends 1,5 s.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Ardeur mortelle (P) est pleine au début de la partie et après chaque retour à la base : son premier sort est renforcé. Respecte ce premier échange.",
+      "Niveaux 1 à 5 : il gagne les échanges courts. Last-hit au Shuriken-rasoir (Q) de loin, et garde plus de 600 entre vous quand son W est prêt.",
+      "Lance astrale (Q) : un coup court, ou un jet de loin s'il la charge. Pendant la charge, il ralentit : écarte-toi de l'axe avant le jet.",
+      "Niveau 3 : trade W, E, Q seulement après son W. Son saut parti, il ne peut plus t'engager pendant 13 s au rang 1 : c'est ton tour."
+    ],
+    "mid": [
+      "Niveau 6 : garde ta Marque de la mort (R) pour son Assaut martial. Lance-la dès qu'il saute sur toi, ou juste après l'étourdissement, pour passer derrière lui et retourner le combat.",
+      "Météore (R) a 180 s de cooldown au rang 1 : il canalise, s'envole, puis s'abat et ralentit fort à l'atterrissage. S'il part vers une autre lane, ping et prends ses plaques.",
+      "Avant de descendre bot, regarde s'il a son ultime : il peut tomber sur ta cible et te ralentir en plein combo.",
+      "Avec le Cyclosabre voltaïque, la lane passe de ton côté. Avant, ne force rien : chaque échange qu'il gagne retarde ton objet."
+    ],
+    "late": [
+      "En sidelane, prends le duel seulement après son W : sans saut, il a du mal à te rattraper, et ton W, E, Q le descend de loin.",
+      "En teamfight, il lève son Égide devant son carry pour bloquer tes dégâts. Entre par le côté ou par derrière : elle ne protège que dans une direction."
+    ]
+  },
+  "trading": [
+    "Son W en cooldown : W à côté de lui, E, Q, recule. Il n'a plus que sa lance pour te répondre.",
+    "Il lève son Égide : ne tape pas de face, les dégâts qui viennent de face sont annulés pendant 1,5 s. Passe derrière avec ton W, ou recule hors du cône.",
+    "Il charge sa Lance astrale : écarte-toi de l'axe, puis punis le jet raté par un W, E, Q pendant qu'elle est en cooldown.",
+    "Ne trade jamais quand il revient de base : Ardeur mortelle est pleine, son premier sort renforcé gagne l'échange."
+  ],
+  "killWindow": [
+    "W et E en cooldown, lui sous 60 % de ses PV : W, réactive, E, Q, autos et Embrasement.",
+    "Niveau 6 : il saute sur toi et rate son combo. Marque de la mort après l'étourdissement, auto, E, Q, Embrasement : son W parti, il ne peut pas sauter sur toi quand tu repars.",
+    "Son ultime lancé sur une autre lane : 180 s au rang 1 sans renfort. Pousse, puis joue avec ton jungler s'il revient à pied."
+  ],
+  "enemyPlan": "Pantheon veut gagner la lane avant ton 6. Il te pique à la Lance astrale, attend que tu sois à 600 de lui pour sauter dessus avec Assaut martial, t'étourdit, puis te finit à la lance et aux autos. Quand tu ripostes, il lève Égide impénétrable face à toi. Au 6, il s'envole avec Météore sur une autre lane ou sur ton roam.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son saut ciblé et son étourdissement. En cooldown, 13 s au rang 1 sans engage : tu trades."
+    },
+    {
+      "key": "E",
+      "why": "Annule les dégâts venant de face pendant 1,5 s. Levé, passe derrière ou recule."
+    },
+    {
+      "key": "R",
+      "why": "Prêt, il peut tomber sur ton roam. Utilisé ailleurs, 180 s au rang 1 : prends ses plaques."
+    }
+  ],
+  "mistakes": [
+    "Farmer à moins de 600 de lui avant le 6 : il saute dessus, t'étourdit, et l'échange est perdu avant d'avoir commencé.",
+    "Taper dans son Égide de face : tes dégâts sont annulés et il frappe en retour.",
+    "Lancer ton combo juste après son retour de base : Ardeur mortelle est pleine et son sort renforcé gagne l'échange."
+  ],
+  "quiz": [
+    {
+      "q": "Il lève Égide impénétrable face à toi. Comment le toucher ?",
+      "a": "Par derrière : son bouclier ne bloque que ce qui vient de face. W derrière lui, échange, et ton Q le touche dans le dos. Sinon recule pendant les 1,5 s."
+    },
+    {
+      "q": "Pourquoi garder plus de 600 de distance avant le 6 ?",
+      "a": "Assaut martial est ciblé, porte à 600 et t'étourdit 1 s. Étourdi, tu ne peux pas réactiver ton ombre : il te finit à la lance et aux autos."
+    },
+    {
+      "q": "Il vient de revenir de base. Tu trades ?",
+      "a": "Non. Ardeur mortelle est pleine à chaque retour : son prochain sort est renforcé. Laisse-le le dépenser sur la vague, puis trade."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "lolalytics-emerald-plus",
+    "lol-wiki-pantheon"
+  ]
+}

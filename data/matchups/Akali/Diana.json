@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Diana",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup, gagnant aux stats (53,8 %) : tout se joue sur son Croissant lunaire et son ultime. Esquive le Q, et ne fight pas quand elle a son R et pas toi.",
+  "keys": [
+    "Esquive le Croissant lunaire (Q) : touchée, son Rush lunaire (E) est gratuit. Touchée quand même, W : elle ne peut plus te cibler.",
+    "Ne trade pas dans son bouclier de Corps célestes (W) : recule, laisse-le finir, puis reviens.",
+    "Après 6, pas de fight quand elle a Attraction lunaire (R) et pas toi : 100 s de cooldown au rang 1, contre 120 pour ton ultime."
+  ],
+  "danger": "Croissant lunaire (Q) puis Rush lunaire (E) gratuit, sphères et bouclier. Après 6, Attraction lunaire (R) t'attire même dans ton nuage, et la frappe tombe 1 s après.",
+  "window": "Croissant lunaire raté, ou Rush lunaire lancé sans marque : 22 s au rang 1 sans dash sûr pour elle. Après 6, entre quand son ultime est parti et que le tien est prêt.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son Croissant lunaire (Q) porte à 900, ta Vague de kunais (Q) à 550. Le projectile décrit toujours un arc dans le même sens : esquive par le côté, pas en reculant tout droit.",
+      "Niveau 2 : regarde son deuxième sort. Rush lunaire (E) : elle n'a pas de bouclier, tu peux trader avec elle. Corps célestes (W) : reste à distance et farme au Q, au contact elle gagne.",
+      "Q raté : c'est ton tour. Q, sors du cercle, auto renforcée, et tu ressors dès que son bouclier apparaît. Son Q revient en 8 s au rang 1.",
+      "Niveaux 3 à 5 : elle nettoie vite sa vague et peut te plonger après un Q touché. Garde tes PV hauts avec Plaque d'os et ton Anneau de Doran : ton all-in arrive avec ses cooldowns, pas avant."
+    ],
+    "mid": [
+      "Niveau 6 : Attraction lunaire (R) attire et ralentit tous les ennemis proches, toi compris dans le nuage, puis la frappe tombe 1 s plus tard. Sors de la zone pendant ce délai : E1 vers elle, le salto t'éloigne, ou R1.",
+      "Compte son ultime : 100 s au rang 1 contre 120 pour le tien. Quand elle l'a et pas toi, farme au Q à distance et n'accepte aucun fight.",
+      "Elle a plongé avec Q, E et ultime et tu as survécu : retourne-toi. Son ultime est parti, et sans nouveau Q touché, Rush lunaire ne revient pas gratuitement.",
+      "Elle nettoie vite et roam avec son ultime. Ping quand elle part et suis-la, mais n'entre dans l'escarmouche qu'après son Attraction lunaire."
+    ],
+    "late": [
+      "En teamfight, elle plonge avec Q, E et Attraction lunaire au milieu de ton équipe. Laisse-la entrer : son ultime parti, entre par le flanc sur leur carry.",
+      "Ne reste pas collée à tes alliés quand elle cherche l'angle : chaque champion attiré en plus augmente les dégâts de sa frappe.",
+      "Elle encaisse plus que leurs carries. Sauf si elle est déjà basse, ne la vise pas en premier : passe à côté et prends leur backline."
+    ]
+  },
+  "trading": [
+    "Trade seulement après un Croissant lunaire raté. Si elle lance quand même Rush lunaire sans marque, il part pour 22 s au rang 1 : punis chaque Q raté jusqu'à son retour.",
+    "Son Q te touche avant son E : W tout de suite et recule dans la fumée. Invisible, tu ne peux pas être ciblée par Rush lunaire, et elle doit avancer à découvert.",
+    "Corps célestes actif : les sphères explosent au contact et le bouclier dure jusqu'à 5 s. Recule avec la vitesse de ton W, laisse-le finir, puis reviens.",
+    "Pas d'échange aux autos : après chaque sort, sa vitesse d'attaque grimpe et son coup renforcé frappe en zone. Q, sors du cercle, auto renforcée, et tu ressors."
+  ],
+  "killWindow": [
+    "Avant 6 : Croissant lunaire raté, bouclier terminé, elle déjà entamée. All-in E1, E2, Q, auto, W, Q avec Embrasement.",
+    "Après 6 : son Q raté et Attraction lunaire en cooldown. Combo complet, R2 en dernier quand elle est basse.",
+    "Elle a tout lancé sur toi et tu es sortie de la zone : retourne-toi avec ton combo complet. Son ultime ne revient pas avant 100 s au rang 1."
+  ],
+  "enemyPlan": "Diana veut te toucher avec le Croissant lunaire, puis te sauter dessus au Rush lunaire sans cooldown et gagner l'échange avec le bouclier et les sphères de Corps célestes. Au 6, elle ajoute Attraction lunaire pour te tirer hors de ton nuage et te tuer en un combo. Au rang 1, son ultime revient avant le tien : elle cherche le fight dans ce créneau.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Touché, son Rush lunaire est gratuit et elle te saute dessus. Raté, elle n'a plus d'engage sûr : c'est ton moment de trade."
+    },
+    {
+      "key": "R",
+      "why": "T'attire même dans ton nuage, puis la frappe tombe. Au rang 1, il revient avant ton ultime : pas de fight quand elle l'a et pas toi."
+    },
+    {
+      "key": "W",
+      "why": "Bouclier et sphères : tant qu'ils tournent, tu perds l'échange au contact. Attends la fin pour entrer."
+    }
+  ],
+  "mistakes": [
+    "Rester au contact pendant Corps célestes : ses sphères et son bouclier gagnent l'échange à ta place.",
+    "Chercher le fight juste après ton ultime alors qu'elle a encore le sien : son R revient 20 s avant le tien au rang 1.",
+    "Reculer en ligne droite face au Croissant lunaire : l'arc te rattrape, et Rush lunaire suit."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 3, son Croissant lunaire te touche et elle n'a pas encore lancé son E. Que fais-tu ?",
+      "a": "W tout de suite et recule dans la fumée : Rush lunaire ne peut pas viser une cible invisible. Ne réponds pas au contact, elle a son bouclier et ses sphères."
+    },
+    {
+      "q": "Niveau 2 : comment savoir si tu peux trader avec elle ?",
+      "a": "Regarde son deuxième sort. Rush lunaire : pas de bouclier, tu peux trader. Corps célestes : reste à distance et farme au Q, au contact elle gagne."
+    },
+    {
+      "q": "Niveau 6, elle t'attire avec Attraction lunaire. Ta priorité ?",
+      "a": "Sortir de la zone avant la frappe, qui tombe 1 s plus tard : E1 vers elle pour reculer, ou R1. Ensuite son ultime est parti pour 100 s au rang 1 : retourne-toi."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lol-wiki-diana",
+    "wiki-akali-ability-data",
+    "lolalytics-emerald-plus"
+  ]
+}

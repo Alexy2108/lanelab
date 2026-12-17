@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Mel",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : elle te pique de loin et sa Réfutation (W) détruit tes shurikens. Mais elle n'a aucun dash : nova ou Piège solaire gaspillé, elle est à toi.",
+  "keys": [
+    "Pas d'échange d'ombre sur elle tant que le Piège solaire (E) est prêt : immobilisé, tu ne reviens plus.",
+    "Fais sortir Réfutation (W) avec un shuriken de loin : 30 s au rang 1, puis tous tes Q passent.",
+    "Après chaque trade, recule tout de suite : sa riposte au Barrage lumineux (Q) et aux autos arrive."
+  ],
+  "danger": "Piège solaire (E), 11 s au rang 1 : touché par le centre, tu es immobilisé et ne peux plus revenir sur ton ombre. Sa salve passe, et bas, son ultime global te finit.",
+  "window": "Piège solaire raté : 11 s au rang 1 sans contrôle. Réfutation (W) utilisée : 30 s où tes shurikens ne peuvent plus être détruits. Les deux partis, elle est à toi.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son Barrage lumineux (Q) tombe en salve sur une zone, puis son auto tire des projectiles bonus après chaque sort. Last-hit au Shuriken-rasoir (Q) et sors de la zone dès la première explosion.",
+      "Chaque coup t'ajoute de l'Accablement. Quand il y en a assez pour te tuer, son coup suivant t'exécute, et un repère s'affiche sur ta barre de vie. Recall avant d'y arriver.",
+      "Piège solaire (E) : touché par le centre, tu es immobilisé, et immobilisé tu ne peux plus échanger avec ton ombre. Reste hors de son axe et attends qu'il parte avant d'entrer.",
+      "Niveau 3 : W à côté d'elle, E, Q, puis recule aussitôt. Si elle dépense Réfutation (W) pour détruire tes shurikens, tu as gagné : 30 s au rang 1 sans nova, c'est là que tu la tues."
+    ],
+    "mid": [
+      "Niveau 6 : Éclipse dorée (R) frappe à n'importe quelle distance toute cible qui porte de l'Accablement, 120 s au rang 1. Bas et encore marqué, tu n'es en sécurité nulle part, même sous ta tour.",
+      "Ton all-in : Piège solaire raté, Marque de la mort (R), auto, E. Si elle lance Réfutation, retiens ton Q jusqu'à la fin de la nova : ta taillade et ta marque ne sont pas des projectiles.",
+      "Réfutation lui donne bouclier et vitesse pendant 2 s. Pour la rattraper, pose ton ombre devant elle et échange, au lieu de courir derrière.",
+      "Elle pousse fort et n'a aucun dash : après un Piège solaire lancé sur la vague, appelle ton jungler. Elle n'a plus que Flash et la vitesse de Réfutation pour fuir."
+    ],
+    "late": [
+      "En teamfight, elle reste derrière et garde Réfutation pour le premier burst qui arrive. Entre sur elle une fois la nova partie : sans dash ni nova, c'est un kill facile.",
+      "N'entre pas entamé et marqué : Éclipse dorée finit en même temps toutes les cibles qui portent de l'Accablement, où qu'elles soient."
+    ]
+  },
+  "trading": [
+    "Le trade se joue sur son Piège solaire (E). Prêt : poke au Shuriken-rasoir (Q) de loin, hors de son axe. Lancé : W à côté d'elle, E, Q, et recule aussitôt.",
+    "Après chaque sort, sa prochaine auto tire des projectiles en plus. Ne reste pas à sa portée après ton trade : recule dès que ton Q est parti.",
+    "Si elle dépense Réfutation (W) pour détruire un simple shuriken, tu as gagné l'échange : 30 s au rang 1 où tous tes Q passent.",
+    "Esquive le Barrage lumineux (Q) en sortant de la zone, pas dans l'axe : chaque salve qui te touche lui rend un peu de cooldown."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Piège solaire raté et Réfutation en cooldown, elle entamée. W, E, Q, auto, Embrasement : elle n'a aucun dash pour sortir du ralentissement de ton ombre.",
+    "Niveau 6 : Piège solaire raté. Marque de la mort, auto, E, Embrasement, Q après la nova si elle lance Réfutation, puis retour sur l'ombre du R.",
+    "Avec ton jungler : son E parti sur la vague, elle n'a rien pour échapper à un gank à part Flash et la vitesse de Réfutation."
+  ],
+  "enemyPlan": "Mel veut te piquer de loin au Barrage lumineux et aux autos chargées pour empiler l'Accablement, puis t'exécuter, au besoin avec son ultime global. Elle garde le Piège solaire pour l'arrivée de ton ombre, et Réfutation pour détruire tes shurikens au moment où tu trades. Elle pousse et ne s'approche jamais.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle, qui bloque ton ombre. Raté ou lancé sur la vague, plus rien ne t'empêche d'arriver sur elle."
+    },
+    {
+      "key": "W",
+      "why": "Nova qui détruit tes shurikens, avec bouclier et vitesse. 30 s au rang 1 : une fois partie, tes Q passent et elle meurt."
+    },
+    {
+      "key": "R",
+      "why": "Global, sur les cibles marquées par Accablement. Disponible, ne reste pas bas en lane, même loin d'elle."
+    }
+  ],
+  "mistakes": [
+    "Échanger avec ton ombre sur elle quand le Piège solaire (E) est prêt : immobilisé, tu ne peux plus revenir et tu prends toute sa salve.",
+    "Lancer ton Q dans sa Réfutation (W) pendant l'all-in : la nova détruit tes shurikens et te renvoie des tirs. Attends la fin de la nova.",
+    "Rester en lane bas et marqué : son Éclipse dorée (R) te finit, même sous ta tour."
+  ],
+  "quiz": [
+    {
+      "q": "Que fait Réfutation (W) à tes sorts ?",
+      "a": "La nova détruit tes shurikens, puis te renvoie des tirs. Ta taillade, tes autos et ta Marque de la mort ne sont pas des projectiles : elle ne les arrête pas. 30 s de cooldown au rang 1."
+    },
+    {
+      "q": "Elle vient de rater son Piège solaire (E) au niveau 6. Tu fais quoi ?",
+      "a": "All-in : Marque de la mort, auto, E, Q, Embrasement, retour sur l'ombre du R. Elle n'a aucun dash, et son Piège solaire ne revient que dans 11 s au rang 1."
+    },
+    {
+      "q": "Niveau 7, tu es bas sous ta tour après un échange. Es-tu en sécurité ?",
+      "a": "Pas tant que tu portes de l'Accablement : Éclipse dorée frappe à n'importe quelle distance. Les marques durent 5 s après son dernier coup : éloigne-toi de ses sorts, puis recall."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-mel"
+  ]
+}

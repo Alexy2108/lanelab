@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Malzahar",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (49 %) : après le 6, sa Poigne du Néant t'attrape à chaque all-in. Prends ton avance avant, son bouclier cassé, puis joue autour de son ultime.",
+  "keys": [
+    "Touche-le au Q dès que Plan du Néant (P) est revenu : bouclier cassé, il perd le trade. Chaque coup relance son compte à zéro.",
+    "Tue ses créatures de Nuée du Néant (W) à l'auto dès qu'elles sortent : une auto chacune, et ce sont ses vrais dégâts tôt.",
+    "Après le 6, pas d'all-in tant qu'il a Poigne du Néant (R) : attends qu'il la lance sur un allié, ou joue avec ton jungler."
+  ],
+  "danger": "Poigne du Néant (R) : suppression ciblée jusqu'à 2,5 s, que ni Purge ni la ténacité ne réduisent. Tu ne peux plus rien lancer, et son jungler finit le travail.",
+  "window": "Bouclier cassé et Appel du Néant (Q) parti (6 s) : trade. All-in au 3, puis après le 6 seulement quand sa Poigne est partie : plus de deux minutes au rang 1.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "gunblade",
+    "buildNote": "Voile de la banshee en 3e si sa Poigne du Néant décide tes fights : son bouclier bloque un sort à ta place."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il frappe de loin (500 de portée) derrière son bouclier passif, qui réduit les dégâts de 90 %. Q quand il s'avance pour un sbire : le premier coup casse le bouclier, et il ne revient qu'après 30 s sans dégâts en début de partie.",
+      "Appel du Néant (Q) ouvre deux portails autour du point visé et frappe 0,4 s plus tard tout ce qui est entre eux. Dès que tu les vois, sors de cet espace. Touché, tu es réduit au silence : plus de W ni d'E pour sortir.",
+      "Ses créatures de Nuée du Néant (W) font sa poussée et ses dégâts. Une auto de champion en tue une. Ne reste pas près d'un sbire infecté par Visions maléfiques (E) : à sa mort, elles sautent sur l'ennemi le plus proche.",
+      "Niveau 3 : bouclier cassé, Q lancé sur la vague, pas de créatures sur toi. All-in E1, E2, Q, auto, W, Q avec Embrasement : c'est ta meilleure fenêtre de kill de la lane."
+    ],
+    "mid": [
+      "Niveau 6 : il garde Poigne du Néant pour ton E2 ou ton R1. Supprimé, tu prends ses créatures, ses Visions et le gank qui suit. Sans savoir où est son jungler, ne t'approche pas à 700 de lui.",
+      "Ton nuage ne te protège pas longtemps : invisible, il ne peut pas te cibler, mais ta première attaque ou ton premier sort te révèle, et sa Poigne part à ce moment-là.",
+      "Il pousse chaque vague avec Visions maléfiques et ses créatures. Prends ta vague sous ta tour au Q en gardant tes PV : la Pistolame Hextech et son omnivampirisme te rendent ce qu'il te poke.",
+      "Il est lent et suit mal les roams. Vague nettoyée, descends bot ou va en rivière avec ton jungler. Une Poigne vue sur un allié, c'est ton signal pour l'all-in à ton retour."
+    ],
+    "late": [
+      "En teamfight, il attrape le premier qui plonge. Entre en deuxième : Poigne partie sur un allié, il canalise sans bouger et devient ta cible. Passe hors de la ligne de son Q.",
+      "Un étourdissement ou une projection de ton équipe sur lui coupe sa Poigne. Engage à côté d'un allié qui en a un, jamais seul contre lui."
+    ]
+  },
+  "trading": [
+    "Q sur lui quand il s'avance : le premier coup casse son bouclier et ne fait presque rien, le reste passe. Ne lance jamais un combo complet sur un bouclier plein.",
+    "Garde son bouclier cassé : chaque fois que tu le touches, son compte repart de zéro. Un Q ou une auto renforcée de temps en temps l'empêche de revenir.",
+    "Ses créatures sur toi avec Visions maléfiques : tu perds le trade. Tue-les à l'auto ou recule le temps qu'elles disparaissent.",
+    "Ne trade pas entre ses portails : réduit au silence, ton combo s'arrête et tu restes au milieu de ses créatures."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : bouclier cassé, Q lancé ou esquivé, pas de créatures sur toi. All-in avec Embrasement.",
+    "Après le 6 : Poigne du Néant utilisée, sur toi sous ta tour ou sur un allié. Tu as plus de deux minutes au rang 1 pour ton all-in de niveau 6.",
+    "Gank de ton jungler : s'il a un étourdissement ou une projection, sa Poigne peut être coupée. Engage avec lui, pas seul."
+  ],
+  "enemyPlan": "Malzahar veut passer les premiers niveaux derrière son bouclier passif et pousser chaque vague avec Visions maléfiques et ses créatures pour te coller sous ta tour. Au 6, il garde Poigne du Néant pour l'instant où tu sors du nuage ou lances ton E : supprimé, tu prends tout son combo et son jungler arrive. En teamfight, il attrape le premier qui plonge.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Suppression ciblée : tant qu'il l'a, aucun all-in seul. Partie, plus de deux minutes au rang 1 où il ne peut que te réduire au silence."
+    },
+    {
+      "key": "P",
+      "why": "Bouclier actif : 90 % de dégâts en moins, et il ignore les contrôles. Casse-le au Q avant tout trade."
+    },
+    {
+      "key": "Q",
+      "why": "Silence en ligne, 6 s de cooldown : il bloque ton E2 et ton W. Lancé sur la vague ou esquivé, tu peux entrer."
+    }
+  ],
+  "mistakes": [
+    "E2 ou R1 sur lui alors que sa Poigne du Néant est prête et que tu ne vois pas son jungler : supprimé, tu meurs.",
+    "Lancer ton combo sur un bouclier plein : ton premier coup ne fait presque rien et il gagne l'échange.",
+    "Compter sur le nuage contre sa Poigne : ta première attaque te révèle, et il la lance à ce moment-là."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi le toucher au Q régulièrement, même sans trade ?",
+      "a": "Son bouclier passif réduit les dégâts de 90 % et ne revient qu'après un temps sans dégâts, 30 s en début de partie. Chaque coup relance ce compte : bouclier cassé, ton prochain trade passe en entier."
+    },
+    {
+      "q": "Tu es supprimé par sa Poigne du Néant. Qu'est-ce qui peut te sauver ?",
+      "a": "Ni Purge ni la ténacité. Un étourdissement ou une projection d'un allié sur Malzahar coupe la canalisation. Avant qu'elle parte, le Voile de la banshee la bloque à ta place."
+    },
+    {
+      "q": "Niveau 7, il a son ultime et ton jungler est loin. Que fais-tu ?",
+      "a": "Tu farmes sans entrer à portée de sa Poigne. Pousse, puis pars roam : il suit mal. L'all-in attend qu'il ait lancé son ultime."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "doxamid-mobafire-akali",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-malzahar",
+    "wiki-akali-ability-data"
+  ]
+}

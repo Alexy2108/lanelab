@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Anivia",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : elle te tient à distance, sa Lance de glace bloque ta sortie et son œuf la sauve. Équilibré aux stats (50 %) : punis ses Lances ratées.",
+  "keys": [
+    "Esquive la Lance de glace (Q) sur le côté, pas en reculant dans l'axe : étourdi, tu ne peux plus échanger avec ton ombre.",
+    "Ne la passe pas en œuf sans les dégâts pour casser Renaissance (P) : sinon elle revient pleine vie et ton combo est parti.",
+    "Garde ton W quand Cristallisation (W) est prête : son mur te coupe la route, l'échange avec ton ombre le franchit."
+  ],
+  "danger": "Lance de glace (Q) : étourdi 1,1 s au rang 1, puis ralenti, et sa Gelure (E) frappe double. Avec le mur de Cristallisation derrière toi et sans W, tu ne sors plus.",
+  "window": "Lance ratée ou lancée sur la vague (11 s de cooldown au rang 1) : trade W, E, Q. All-in quand son œuf est en cooldown (4 minutes) ou que tu peux le casser.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle harcèle à l'auto et à la Gelure (E), ciblée, 4 s de cooldown. Sans Lance de glace avant, la Gelure fait peu de dégâts : last-hit au Q sans reculer de la vague.",
+      "La Lance de glace (Q) avance lentement, ralentit sur son passage, puis explose et étourdit autour d'elle. Elle peut la faire exploser en route : esquive sur le côté, jamais dans l'axe.",
+      "Niveau 3 : Lance ratée ou lancée sur la vague, W à côté d'elle, E, Q. Elle n'a aucun dash pour s'éloigner de ta taillade.",
+      "Cristallisation (W) pose un mur infranchissable 5 s, derrière toi pour couper ta sortie, ou sur toi pour te repousser. Ne poke pas au W quand elle l'a : ton ombre est ta seule sortie rapide."
+    ],
+    "mid": [
+      "Niveau 6 : elle pose la Tempête glaciale (R) sur chaque vague. À pleine taille, elle ralentit plus fort et rend la Gelure double sans la Lance. Ne farm pas dedans.",
+      "Avant ta Marque de la mort, regarde son œuf. Renaissance disponible : il te faut de quoi la tuer puis casser l'œuf. Sinon attends, ou prépare-le avec ton jungler.",
+      "Renaissance met 4 minutes à revenir. Note l'heure quand tu la passes en œuf : pendant ce temps, ta prochaine Marque de la mort la tue pour de bon.",
+      "Elle te pousse sous ta tour mais n'a aucune mobilité. Prends la vague au Q, puis descends bot : elle ne te suit pas à temps."
+    ],
+    "late": [
+      "Elle coupe les fights en deux avec son mur et pose sa tempête dans les passages étroits. Entre par un flanc large, après sa Lance de glace.",
+      "Œuf disponible : ce n'est pas ta première cible. Tue un carry qui meurt vraiment, puis elle quand Renaissance est partie.",
+      "Elle est immobile : sans Lance ni mur, Marque de la mort depuis le brouillard et retour sur ton ombre avant que son équipe réagisse."
+    ]
+  },
+  "trading": [
+    "Trade W, E, Q quand la Lance vient de partir : sa Gelure seule ne gagne pas l'échange.",
+    "Touché par la Lance : tu es ralenti 3 s et sa Gelure suivante fait double. Recule hors de portée, ne réponds pas.",
+    "Elle doit s'approcher pour l'auto et la Gelure, ton shuriken porte à 900. Chaque pas en avant sans Lance, punis-le au Q.",
+    "Elle fait exploser sa Lance tôt sur tes sbires pour pousser : même signal qu'une Lance ratée, c'est ton trade."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Lance ratée, elle sous la moitié de ses PV, toi au-dessus de la moitié. W, E, Q, autos, Embrasement, puis tape l'œuf s'il te reste des sorts.",
+    "Renaissance en cooldown : la prochaine Lance ratée suffit. C'est la fenêtre à préparer avec ton jungler.",
+    "Au 6 : Lance et mur partis, et œuf en cooldown ou elle assez basse pour que tu casses l'œuf. Marque de la mort, Embrasement, combo, puis retour sur ton ombre."
+  ],
+  "enemyPlan": "Anivia veut te tenir à distance avec ses autos et sa Gelure, t'étourdir avec la Lance de glace pour doubler ses dégâts, et compter sur son œuf pour survivre à ton premier all-in. Elle garde son mur pour le moment où ton W est parti : tu ne peux plus sortir. Au 6, elle pose la Tempête glaciale sur chaque vague pour te coincer sous ta tour.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Son étourdissement, et ce qui double sa Gelure. Ratée ou lancée sur la vague : son cooldown de 11 s au rang 1 te laisse trader."
+    },
+    {
+      "key": "P",
+      "why": "Œuf disponible : pas de kill sans les dégâts pour le casser. Utilisé : elle meurt vraiment pendant 4 minutes."
+    },
+    {
+      "key": "W",
+      "why": "Son mur te coupe la route ou te repousse. Lancé : plus de mur pendant son cooldown de 17 s, elle ne peut plus t'enfermer."
+    }
+  ],
+  "mistakes": [
+    "La passer en œuf sans les dégâts pour le casser : elle revient pleine vie, et toi sans W ni ultime.",
+    "Poker au W quand elle a son mur : elle t'enferme derrière Cristallisation et sa Lance arrive.",
+    "Reculer dans l'axe de la Lance de glace : elle la fait exploser sur toi au lieu de la rater."
+  ],
+  "quiz": [
+    {
+      "q": "Tu viens de passer Anivia en œuf, loin de sa tour. Que fais-tu ?",
+      "a": "S'il te reste Q et E, tu tapes l'œuf : il ne tient que quelques secondes. Sinon tu recules. Renaissance met 4 minutes à revenir : ton prochain all-in la tue pour de bon."
+    },
+    {
+      "q": "Son mur te coupe la route de ta tour. Comment passes-tu ?",
+      "a": "En échangeant avec ton ombre de W ou de R, de l'autre côté du mur. Sans ombre, il te reste Saut éclair. C'est pour ça qu'on ne gaspille pas le W quand son mur est prêt."
+    },
+    {
+      "q": "Quand lancer ta Marque de la mort sur Anivia ?",
+      "a": "Lance de glace et mur partis, et son œuf en cooldown ou elle assez basse pour que tu casses l'œuf. Sinon elle revient pleine vie pendant que ton ultime recharge."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-anivia",
+    "wiki-zed-living-shadow"
+  ]
+}

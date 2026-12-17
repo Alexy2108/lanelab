@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Fizz",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (49 %) : dès le niveau 3 son burst dépasse le tien, et Joueur/Filou (E) esquive tes shurikens et ta marque. Trade quand il a sauté, jamais avant.",
+  "keys": [
+    "Garde le W pour son engage : quand Frappe de l'oursin (Q) te traverse, W derrière toi, échange, puis Q et E.",
+    "Pas de Marque de la mort (R) tant que Joueur/Filou (E) est prêt : il saute pendant ta ruée et ta marque ne s'applique pas.",
+    "Niveaux 1 et 2 : il est au corps à corps sans combo. Poke au Q à chaque sbire qu'il vient chercher, avant son niveau 3."
+  ],
+  "danger": "Niveau 3 puis 6 : Frappe de l'oursin (Q), Trident marin (W), auto, puis Pêche au gros (R). Le requin te projette 2 s après l'accroche : en l'air, plus de W.",
+  "window": "Joueur/Filou (E) utilisé, pour pousser, esquiver ou fuir : près de 16 s au rang 1 sans saut. Trade W, E, Q tout de suite. Au 6, R quand le E et le poisson sont partis.",
+  "setup": {
+    "runes": "first-strike",
+    "runesNote": "Secondaire Volonté avec Plaque d'os à la place de Précision, comme V222 et AikoPanda : elle amortit son combo Q, W, auto du niveau 3.",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Hexterminateur tôt si son burst te tue en lane : son bouclier anti-magie se déclenche quand son combo te met bas, puis il devient la Gueule de Malmortius."
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 et 2 : il doit venir au corps à corps pour last-hit, ton Shuriken-rasoir (Q) porte à 900. Touche-le à chaque sbire qu'il vient chercher.",
+      "Niveau 3 : il a tout son trade. Frappe de l'oursin (Q) te traverse, son auto renforcée par Trident marin (W) te fait saigner, puis Joueur/Filou (E) le sort de ta riposte, inciblable.",
+      "Il te traverse au Q : W derrière toi tout de suite, échange, puis Q et E. Q avant E, sinon il sort de l'axe du shuriken pendant la taillade.",
+      "Fais-lui gaspiller son saut : il s'en sert souvent pour pousser la vague ou esquiver ton Q. Dès qu'il retombe, près de 16 s au rang 1 sans esquive : W, E, Q."
+    ],
+    "mid": [
+      "Niveau 6 : Pêche au gros (R) est un tir à 1300 qui s'accroche au champion touché. Le requin sort 2 s plus tard sous la cible et la projette : écarte-toi de sa ligne, ne reste pas aligné.",
+      "Poisson accroché sur toi : le requin sort là où tu es, il te suit. Recule vers ta tour au lieu de lancer ton combo, tu serais en l'air au milieu de son all-in.",
+      "Ton R sur lui seulement après son saut. S'il a encore le E, il saute pendant ta ruée et la marque ne s'applique pas, ou il esquive ta taillade et tes shurikens dans la marque.",
+      "À cooldowns égaux, ne force pas le duel. Pousse quand son E vient de partir, puis descends bot avec ton R : c'est là que ton ultime tue, pas face à son saut."
+    ],
+    "late": [
+      "En teamfight, il plonge un carry avec le requin puis ressort au saut. Entre après : sans E, c'est une cible fragile au corps à corps pour ta Marque de la mort.",
+      "Le requin projette aussi ceux qui entourent la cible. Si un allié porte le poisson, écarte-toi de lui avant d'entrer dans le fight."
+    ]
+  },
+  "trading": [
+    "Q seul de loin quand il vient last-hit : à 900, il doit dasher pour te toucher, et Frappe de l'oursin ne porte qu'à 550.",
+    "Pas de W, E, Q quand son saut est prêt : il saute au-dessus, inciblable, et retombe sur toi pendant que ton ombre est loin.",
+    "Trident marin fait saigner à chaque auto et renforce la suivante. Ne reste pas au corps à corps pour échanger des autos : frappe et recule.",
+    "Il pousse la vague avec la frappe au sol de Joueur/Filou : c'est un saut gâché. Punis-le tout de suite, avant qu'il revienne."
+  ],
+  "killWindow": [
+    "Avant le 6 : Joueur/Filou parti et lui entamé. W, E, Q, auto, Embrasement. Il peut encore fuir au Q sur un sbire : lance ton shuriken sur sa trajectoire.",
+    "Après le 6 : son E et son poisson partis. R, auto, E, Q, Embrasement, puis retour sur ton ombre de R.",
+    "Il rate le poisson : 120 s au rang 1 sans requin. Pendant ce cooldown, seul son saut peut encore faire rater ton R."
+  ],
+  "enemyPlan": "Fizz attend le niveau 3 pour te traverser au Q, te faire saigner au Trident marin et repartir en Joueur/Filou avant ta riposte. Il garde son saut pour ton shuriken ou pour ta Marque de la mort. Au 6, il t'accroche le poisson, et pendant que le requin te projette, tout son combo tombe : sans ton W, tu meurs.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Inciblable pendant le saut : il esquive tes shurikens et fait rater ta marque. Utilisé, près de 16 s au rang 1 de fenêtre."
+    },
+    {
+      "key": "R",
+      "why": "Poisson accroché : projection 2 s plus tard, plus de W. Raté ou utilisé, son all-in perd sa moitié pour un long cooldown."
+    },
+    {
+      "key": "Q",
+      "why": "Son engage et sa fuite par les sbires. Gardé, ton W doit l'être aussi. Utilisé, il ne peut plus te coller."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort avec son saut disponible : il le garde exactement pour ça.",
+    "Utiliser le W pour poker au niveau 3 : il entre au Q dès que ton ombre est partie, et tu n'as plus de sortie.",
+    "Échanger des autos avec lui : les siennes font saigner, et Combattant agile (P) réduit chacun de tes coups d'un montant fixe."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 4, Fizz te traverse avec Frappe de l'oursin. Que fais-tu ?",
+      "a": "W derrière toi tout de suite, échange, puis Q et E. Tu reprends ta distance, et l'ombre restée près de lui double ton shuriken. S'il a déjà sauté, il ne peut plus l'esquiver."
+    },
+    {
+      "q": "Pourquoi garder ta Marque de la mort tant que son E est prêt ?",
+      "a": "Il saute pendant ta ruée : inciblable à la fin de la ruée, il ne prend pas la marque. Sinon il esquive tes coups dans la marque. Attends qu'il l'ait utilisé."
+    },
+    {
+      "q": "Quelle rune changes-tu contre Fizz, et pourquoi ?",
+      "a": "Plaque d'os, en secondaire Volonté à la place de Précision : elle réduit les dégâts de son combo Q, W, auto. Tu tiens ses trades du niveau 3."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-fizz",
+    "wiki-zed-death-mark"
+  ]
+}

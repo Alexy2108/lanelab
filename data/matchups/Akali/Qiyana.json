@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Qiyana",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile aux niveaux 3 et 4 : elle te colle à l'Audace (E) et burst vite. Mais 52,4 % : survis à ses pics, la lane s'ouvre avec ton ultime.",
+  "keys": [
+    "Garde ton Q jusqu'à ce qu'elle s'engage : énergie vidée sur la vague, elle te saute dessus au niveau 3.",
+    "Elle te saute dessus avec Audace (E) : E1 tout de suite. Le salto t'éloigne de son combo et le shuriken la marque.",
+    "Au 6, reste au centre de la lane, loin des murs, de la rivière et des buissons : Tour de force suprême (R) y étourdit."
+  ],
+  "danger": "Tour de force suprême (R) : l'onde te repousse, et contre un mur, la rivière ou un buisson elle t'étourdit jusqu'à 1 s. Son élément roche frappe fort sous mi-vie.",
+  "window": "Audace (E) et Terraforce (W) partis : plus de dash, et 11 s au rang 1 avant la prochaine Audace. Avant le 6, riposte fort. Après, seulement si son ultime est parti.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade",
+    "buildNote": "Si elle te tue en lane : Coques en acier à la place des Chaussures de sorcier, et Protège-bras du savant tôt, qui deviendra ton Sablier de Zhonya."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : sans élément, son Q porte à 525, ta Vague de kunais (Q) à 550. Poke-la quand elle vient last-hit. Avec un élément sur son arme, son Q passe à 865 : recule d'un pas.",
+      "Regarde l'élément de son arme. Rivière : son Q t'immobilise 0,5 s, et elle prépare un all-in ou un gank. Herbe : elle devient invisible jusqu'à 3 s dans sa zone. Roche : 60 % de dégâts en plus sous la moitié de tes PV.",
+      "Niveaux 3 et 4 : son pic. Audace (E), Q, Terraforce (W), Q : le W relance son Q. Si tu as vidé ton énergie, elle te tue depuis 60 à 70 % de PV. Garde ton Q pour le moment où elle s'engage.",
+      "Elle saute sur toi à l'Audace : E1 tout de suite, le salto t'éloigne et le shuriken la marque. Quand elle a vidé ses sorts, E2, Q, auto : elle n'a plus de dash pour sortir."
+    ],
+    "mid": [
+      "Dès le niveau 5 et 6, la lane s'ouvre : avec ton ultime puis ta Pistolame Hextech, tu gagnes l'all-in dès que son Audace et sa Terraforce sont parties.",
+      "Tour de force suprême (R) a 120 s de cooldown. Reste au centre de la lane, de ton côté de la rivière. Entamé alors qu'elle l'a : rentre, elle te pousse contre un mur avec Saut éclair.",
+      "Élément herbe : elle disparaît dans sa zone tant qu'elle n'attaque pas. N'y entre pas à l'aveugle : recule et attends qu'elle en sorte pour frapper.",
+      "Elle pousse en deux sorts puis roam. Ping dès qu'elle disparaît. Ne la suis pas seul dans la jungle : tout y est mur, rivière ou buisson pour son ultime."
+    ],
+    "late": [
+      "En teamfight, elle cherche son ultime sur plusieurs cibles contre un mur. Reste hors de l'axe et entre après l'onde : dashs dépensés, ton R2 l'exécute.",
+      "Elle vise les cibles isolées dans la jungle et les couloirs. Ne te balade pas seul le long d'un mur quand elle n'est pas visible sur la carte."
+    ]
+  },
+  "trading": [
+    "Q quand elle vient last-hit sans élément, sors du cercle, auto renforcée, recule. Ne double pas le Q : à sec, elle avance et gagne l'échange aux autos.",
+    "Aux niveaux 3 et 4, n'ouvre pas le trade à cooldowns égaux. Laisse-la s'engager, encaisse avec Plaque d'os, puis E2 et Q quand elle n'a plus de dash.",
+    "Audace (E) est ciblée : dans ton nuage, elle ne peut pas te viser. Pose-le quand elle avance pour sauter, pas une fois qu'elle est sur toi.",
+    "Élément rivière ou roche sur son arme : recule ou garde tes PV hauts. Rivière, tu es immobilisé 0,5 s. Roche, elle tape 60 % plus fort sous la moitié de tes PV."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Audace (E) et Terraforce (W) parties, elle entamée. E2 si ta marque tient, Q, auto, W, Q, Embrasement : sans dash, elle ne fuit qu'au Saut éclair.",
+    "Niveau 6 : même condition et son ultime parti, elle vers 70 % de PV. Combo complet, R1 côté tour pour couper sa fuite, R2 en dernier.",
+    "Elle a lancé son ultime dans le vide ou sur un autre : 120 s sans étourdissement. C'est le moment de la chercher."
+  ],
+  "enemyPlan": "Qiyana veut te faire vider ton énergie, puis te sauter dessus avec Audace au niveau 3 et enchaîner Q, Terraforce, Q avant ta riposte. Elle t'use jusqu'à la moitié de tes PV, où son élément roche fait bien plus mal. Avec l'élément rivière, elle prépare un all-in ou un gank. Au 6, elle t'attend près d'un mur pour son ultime.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Repousse, et étourdit contre un mur, la rivière ou un buisson. 120 s : tant qu'elle l'a, reste au centre de la lane."
+    },
+    {
+      "key": "E",
+      "why": "Son dash ciblé pour te coller. Parti : 11 s au rang 1 sans engage. Invisible dans ton nuage, tu n'es plus une cible."
+    },
+    {
+      "key": "W",
+      "why": "Petit dash, nouvel élément, et il relance son Q. Prêt : son combo a un deuxième Q et une sortie."
+    }
+  ],
+  "mistakes": [
+    "Vider ton énergie au Q sur la vague aux niveaux 3 et 4 : elle attend ce moment pour t'all-in.",
+    "Rester collé à un mur ou dans la rivière après le 6 alors qu'elle a son ultime.",
+    "Gaspiller ton E pour poker : tu n'as plus de salto quand elle te saute dessus."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 3 : Qiyana avance avec l'élément rivière sur son arme. Que fais-tu ?",
+      "a": "Tu recules et tu gardes ton E : avec la rivière, son Q t'immobilise 0,5 s, et elle prépare un all-in ou un gank. Quand elle saute à l'Audace (E), E1 tout de suite."
+    },
+    {
+      "q": "Elle te saute dessus avec Audace (E). Ta réponse ?",
+      "a": "E1 : le salto t'éloigne de son combo et le shuriken la marque. Laisse-la vider Q et Terraforce (W), puis E2, Q, auto : elle n'a plus de dash pour sortir."
+    },
+    {
+      "q": "Niveau 7, tu es à mi-vie contre le mur de la rivière et elle a Tour de force suprême (R). Tu restes farmer ?",
+      "a": "Non. L'onde te repousse et t'étourdit contre le mur ou la rivière, puis son élément roche frappe 60 % plus fort sous la moitié de tes PV. Recule au centre ou rentre."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-qiyana",
+    "lol-wiki-akali"
+  ]
+}

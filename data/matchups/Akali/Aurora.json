@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Aurora",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (50 %) : elle domine avant le 6 avec sa portée, tu reprends la main ensuite. Survis sans tomber bas, puis joue autour de son W.",
+  "keys": [
+    "Avant le 6, ne descends jamais vers 40 % de PV : c'est son all-in. Rentre à temps, la Téléportation te ramène en lane.",
+    "Trade seulement quand Sortilège (E) vient de partir : 15 s au rang 1 sans ralentissement ni recul pour elle.",
+    "Attends son Derrière le voile (W) avant ton E1 : elle saute pour l'esquiver. W parti, elle n'a plus de sortie."
+  ],
+  "danger": "Maléfice (Q), Sortilège (E) et auto : au troisième coup, Abjuration spirituelle (P) frappe selon tes PV max et la soigne. Répété avant le 6, tu sors de la lane.",
+  "window": "Sortilège parti : trade court. All-in quand Derrière le voile (W) est aussi parti, 22 s au rang 1. Attention, il revient dès qu'elle participe à un kill.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "teleport"],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 à 5 : c'est sa lane. Un Maléfice (Q) qui touche compte deux fois, à l'aller et au rappel, et une auto de plus déclenche son passif. Sors de la ligne et last-hit au Q sans chercher l'échange.",
+      "Sortilège (E) ralentit de 80 % pendant 1 s et la fait reculer : elle le garde pour ton E2. Fais-le partir d'abord, sur la vague ou sur un faux engage.",
+      "Trade seulement son E parti : Q, sors du cercle, auto renforcée, recule. À égalité de trades, tu as déjà gagné : ton pic arrive au 6, pas le sien.",
+      "Elle pousse vite. Sous la moitié de tes PV, rentre, et reviens par Téléportation sans perdre de vague : c'est pour ça que tu l'as prise."
+    ],
+    "mid": [
+      "Niveau 6 : la lane s'équilibre. Elle n'a aucun contrôle dur, seulement des ralentissements. All-in quand son E et son W sont partis, R2 en dernier.",
+      "Entre les mondes (R) : elle bondit, l'onde de choc ralentit, puis une zone se forme. Elle se téléporte d'un bord à l'autre, impossible à cibler pendant le trajet : ne lance ni E2 ni R2 à ce moment.",
+      "Son ultime a 140 s de cooldown au rang 1, le tien 120. Après un échange d'ultimes, le tien revient en général avant : c'est ta fenêtre pour la reprendre.",
+      "Elle roam avec son W et sa vitesse. Quand elle disparaît, ping et pousse : avec Téléportation, tu peux rejoindre le fight qu'elle part chercher."
+    ],
+    "late": [
+      "En teamfight, elle pose sa zone sur ton équipe et joue sur les bords. Entre après, par l'extérieur, une fois son W parti : elle est fragile.",
+      "Son W revient à chaque kill auquel elle participe. Si ton équipe perd le début du fight, elle enchaîne les sauts : n'entre pas dans un fight déjà perdu."
+    ]
+  },
+  "trading": [
+    "Trade court seulement après son Sortilège : Q, sors du cercle, auto renforcée, W pour l'énergie, Q, recule.",
+    "Touché par le Sortilège, tu es très ralenti pendant 1 s : n'avance pas, elle enchaîne Maléfice et auto pour son troisième coup.",
+    "Maléfice et Sortilège partent en ligne droite : esquives-en au moins un. Si tu prends les deux, le trade est perdu.",
+    "Elle disparaît avec Derrière le voile près d'un buisson ou de la rivière : ne la suis pas, elle revient avec tout son combo."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Sortilège et Derrière le voile en cooldown, elle sous les deux tiers de ses PV. Combo de niveau 3 : elle n'a plus rien pour s'éloigner.",
+    "Après le 6 : W parti. All-in de niveau 6, R1 par-dessus elle côté tour, R2 en dernier.",
+    "Après un échange d'ultimes, son R revient après le tien : reprends-la en escarmouche pendant cet écart."
+  ],
+  "enemyPlan": "Aurora veut te harceler dès le niveau 1 avec sa portée : Maléfice, Sortilège, auto, trois coups qui déclenchent son passif et la soignent. Vers 40 % de tes PV, elle t'all-in. Elle garde le Sortilège pour ralentir ton E2 et reculer, et Derrière le voile pour esquiver ton E1. Elle doit prendre son avance avant ton 6.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa sortie : saut, invisibilité, vitesse. Tant qu'elle l'a, ton E1 part dans le vide. En cooldown, elle est à toi."
+    },
+    {
+      "key": "E",
+      "why": "Son ralentissement et son recul. Parti : elle ne peut plus te décrocher, c'est le moment du trade court."
+    },
+    {
+      "key": "R",
+      "why": "Sa zone la fait traverser hors de portée. Utilisée, ton ultime revient en général avant le sien."
+    }
+  ],
+  "mistakes": [
+    "Lancer ton E1 alors que son W est prêt : elle saute, devient invisible, et ton combo part dans le vide.",
+    "Rester en lane vers 40 % de PV avant le 6 pour une vague : c'est son kill, surtout avec Embrasement.",
+    "Lancer E2 ou R2 pendant qu'elle traverse sa zone d'un bord à l'autre : elle est impossible à cibler et ton sort part dans le vide."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi Téléportation contre Aurora ?",
+      "a": "Tu ne la tues pas avant le 6 et elle te pousse sous ta tour. Avec Téléportation, tu rentres dès que tu es bas sans perdre de vague, et tu arrives au 6 à égalité, quand la lane s'équilibre."
+    },
+    {
+      "q": "Tu engages et elle a encore son W. Que fais-tu de ton E1 ?",
+      "a": "Tu attends qu'elle saute : elle garde Derrière le voile pour esquiver ton E1. Lance-le après son saut, vers son point d'arrivée."
+    },
+    {
+      "q": "Vos deux ultimes viennent de partir. Lequel revient en premier ?",
+      "a": "En général le tien : 120 s au rang 1, contre 140 pour elle. Ces secondes d'écart sont ta fenêtre en escarmouche."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "auroraaddict-mobafire-aurora",
+    "skill-capped-akali-26-23",
+    "lolalytics-emerald-plus",
+    "lol-wiki-aurora"
+  ]
+}

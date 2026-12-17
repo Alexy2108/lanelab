@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Yone",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile, 53,9 % sur 4 300 parties : tu le poke au Q à distance et tu sautes hors de sa ruée. Il ne gagne que les longs échanges collés et ses projections au 6.",
+  "keys": [
+    "Q quand il avance pour toucher un sbire, sors du cercle, auto renforcée, recule. Ne reste jamais au corps à corps.",
+    "Compte ses effets : au 2e Acier mortel (Q) touché, le suivant est une ruée qui projette. Garde E1 pour sauter hors de la zone.",
+    "Fendoir spirituel (W) touché : pose Linceul nébuleux (W) et attends 1,5 s que son bouclier tombe avant ton burst."
+  ],
+  "danger": "Ruée d'Acier mortel (Q) à 2 effets puis Destin scellé (R) : deux projections d'affilée, et ses autos à coups critiques derrière. Au 6, ne reste pas aligné avec lui.",
+  "window": "Sa ruée vient de partir (il doit refaire 2 effets) ou il revient de Libération spirituelle (E), 22 s au rang 1 après le retour. Trade court et ressors avant ses autos.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : ta Vague de kunais (Q) porte à 550, son Acier mortel (Q) à 450. Q quand il s'avance pour toucher un sbire, sors du cercle, auto renforcée à portée doublée, et recule avant qu'il colle ses autos.",
+      "Chaque Acier mortel qui touche, sbire ou champion, lui donne un effet pendant 6 s. À 2 effets, le suivant est une ruée qui projette 0,75 s : sors de son axe à pied ou garde E1.",
+      "Niveau 2 : Fendoir spirituel (W) lui donne un bouclier de 1,5 s, deux fois plus gros s'il te touche. Touché, pose Linceul nébuleux (W) et attends qu'il tombe avant ton Q.",
+      "Niveau 3 : quand il lance sa ruée sur toi, E1. Le salto te sort de la zone et le shuriken le marque. E2 dès qu'il atterrit, Q, auto : il doit refaire 2 effets avant de te projeter."
+    ],
+    "mid": [
+      "Libération spirituelle (E) : il part en esprit 5 s puis revient de force sur son corps, qui ne peut pas être ciblé. Une partie des dégâts qu'il fait en esprit est répétée en dégâts bruts : recule pendant ces 5 s.",
+      "Niveau 6 : Destin scellé (R) a 0,75 s d'incantation, puis t'étourdit, t'attire et te projette. C'est une ligne : ton nuage ne t'en protège pas. Écarte-toi de l'axe dès qu'il le lance.",
+      "Avec la Pistolame Hextech, tu gagnes les trades courts et l'all-in jusqu'à ses 3 ou 4 objets. Jamais de long échange : ses coups critiques et sa 2e auto en dégâts magiques le gagnent."
+    ],
+    "late": [
+      "En teamfight, il plonge ta backline avec Libération spirituelle puis Destin scellé. Laisse-le entrer : son ultime parti sur tes alliés, il ne lui reste que la ruée pour te projeter.",
+      "En sidelane avec 3 ou 4 objets, il gagne le long duel. Trade court au Q et à l'E, ou attends ton équipe. Tu ne le combo que ruée et ultime partis."
+    ]
+  },
+  "trading": [
+    "Trade court : Q quand il lance Acier mortel (Q) sur un sbire, sors du cercle, auto renforcée, recule. Il ne gagne l'échange que si tu restes à portée de ses autos.",
+    "Fendoir spirituel (W) touché : Linceul nébuleux (W) tout de suite et attends dans le nuage que le bouclier tombe. Ton burst dans son bouclier est perdu.",
+    "Ne reste pas aligné avec ta vague : Acier mortel touche en ligne, il prend un effet sur tes sbires et sur toi d'un seul coup.",
+    "Sa ruée vient de partir, sur toi ou dans le vide : E1, E2, Q, auto. Il doit toucher deux Acier mortel avant de pouvoir te projeter de nouveau."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : il est entamé par tes Q, sa ruée vient de partir et Libération spirituelle (E) est en cooldown. E1, E2, Q, auto, W, Q, Embrasement.",
+    "Niveau 6 : ruée et Destin scellé (R) partis, lui vers 70 % de PV. Combo complet, R1 côté tour pour couper sa fuite, R2 en dernier quand il est bas.",
+    "Il a utilisé Libération spirituelle pour engager et en revient : 22 s au rang 1. Sans elle et sans ruée, il ne peut que marcher vers toi."
+  ],
+  "enemyPlan": "Yone veut monter ses 2 effets d'Acier mortel sur ta vague, te projeter avec la ruée puis rester collé à toi : c'est le long échange d'autos qu'il gagne. Il garde Fendoir spirituel pour absorber ton combo et Libération spirituelle pour engager sans risque. Au 6, il cherche Destin scellé derrière une projection.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "À 2 effets, le prochain Acier mortel est une ruée qui te projette. Juste après, il lui faut deux touches pour recommencer : c'est ton tour."
+    },
+    {
+      "key": "W",
+      "why": "Bouclier de 1,5 s, deux fois plus gros s'il te touche. Touché : nuage et attends. Parti : ton combo passe en entier."
+    },
+    {
+      "key": "R",
+      "why": "Étourdit, attire et projette en ligne après 0,75 s d'incantation. Tant qu'il l'a, pas d'all-in aligné avec lui."
+    }
+  ],
+  "mistakes": [
+    "Rester au corps à corps après ton combo : ses coups critiques et sa 2e auto en dégâts magiques gagnent le long échange.",
+    "Vider ton combo dans le bouclier de Fendoir spirituel au lieu d'attendre 1,5 s dans le nuage.",
+    "Lancer E2 sur lui quand il a 2 effets d'Acier mortel : tu atterris à portée de sa ruée et tu es projeté au milieu de son combo."
+  ],
+  "quiz": [
+    {
+      "q": "Yone a touché deux Acier mortel (Q) sur ta vague. Que change le suivant ?",
+      "a": "C'est une ruée avec une tornade qui projette 0,75 s. Sors de son axe ou garde E1 pour le salto. Juste après, il lui faut deux touches pour recommencer : c'est ton trade."
+    },
+    {
+      "q": "Il te touche avec Fendoir spirituel (W) et attend ton combo. Que fais-tu ?",
+      "a": "Linceul nébuleux (W) et tu attends : son bouclier ne dure que 1,5 s, doublé parce qu'il t'a touché. Ensuite E1, E2, Q, auto, sans bouclier pour l'absorber."
+    },
+    {
+      "q": "Il entre sur toi en Libération spirituelle (E). Que fais-tu ?",
+      "a": "Tu recules : 5 s plus tard il revient de force sur son corps, et une partie des dégâts qu'il t'a faits est répétée en dégâts bruts. Après son retour, 22 s au rang 1 sans ce sort."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-yone",
+    "lol-wiki-akali"
+  ]
+}

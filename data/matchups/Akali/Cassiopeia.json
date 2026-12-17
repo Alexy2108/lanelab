@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Cassiopeia",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup en lane, stats pour toi (56,7 %, peu de parties) : esquive Bombe nocive (Q) et elle est faible. N'entre jamais avec Miasmes (W) prêt.",
+  "keys": [
+    "Esquive Bombe nocive (Q), qui tombe après un court délai. Sans poison sur toi, Morsure fatale (E) fait peu et ne la soigne pas.",
+    "Dans Miasmes (W), plus aucune ruée : ni E1, ni E2, ni R. Pose ton nuage, sa Morsure ciblée ne te vise plus.",
+    "Regard de la Méduse (R) n'étourdit que si tu lui fais face : quand elle le lance, tourne-lui le dos."
+  ],
+  "danger": "Miasmes (W) puis Regard de la Méduse (R) : inerte et ralenti, puis étourdi 2 s si tu lui fais face. Morsure fatale (E) en boucle, et tu n'as plus de ruée.",
+  "window": "Miasmes (W) parti, long cooldown (24 s au rang 1), et Bombe nocive (Q) esquivée : trade ou all-in. Après le 6, attends aussi son ultime, ou entre dos à elle.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Bombe nocive (Q) tombe 0,4 s après le lancer dans un petit cercle. Bouge dès que tu le vois et last-hit à la Vague de kunais (Q). Chaque Bombe prise te coûte une grosse part de ta vie.",
+      "Empoisonné, recule hors de portée de Morsure fatale (E) pendant les 3 s du poison : c'est sur une cible empoisonnée qu'elle fait ses dégâts et qu'elle se soigne.",
+      "Si elle pousse et s'avance loin de sa tour, punis-la : E1, E2, Q, auto. Sans dash, elle ne fuit qu'à pied, mais garde ton W pour son Miasmes (W).",
+      "Ne compte pas sur son mana pour l'user : elle en manque rarement. Force le trade quand elle sort de position, pas quand tu crois qu'elle est à sec."
+    ],
+    "mid": [
+      "Niveau 6 : Regard de la Méduse (R) est un cône de 850 devant elle, avec 0,5 s d'incantation. Face à elle, tu es étourdi 2 s. Dos tourné, tu es seulement ralenti 2 s.",
+      "All-in seulement Miasmes parti : E1, E2, Q, auto, R1, W, Q, R2. Dans ton nuage, sa Morsure ne te vise plus, mais sa Bombe et son ultime te touchent toujours.",
+      "Elle n'a ni dash ni bottes. Pousse au Q et va jouer avec ton jungler : elle te suit mal, et ses Miasmes ne servent à rien si elle n'est pas là.",
+      "Embrasement réduit les soins de sa Morsure fatale, et l'actif de la Pistolame Hextech l'empêche de reprendre de la distance. Garde les deux pour la fin de l'all-in."
+    ],
+    "late": [
+      "Avec ses objets, elle te bat en duel. Ne la prends pas en première cible : attends que Miasmes et son ultime partent sur ta frontline, puis entre par le flanc.",
+      "Son ultime est un cône devant elle. Entre par le côté ou par derrière, jamais face à elle quand il est prêt."
+    ]
+  },
+  "trading": [
+    "Trade court quand elle rate sa Bombe : Q, sors du cercle, auto renforcée, recule. Il lui faut une Bombe qui touche pour que ses Morsures fassent mal.",
+    "Ne trade pas avec Miasmes (W) disponible près d'elle : inerte, tu ne peux ni E2 ni ressortir à l'E1, et tu prends Morsure sur Morsure.",
+    "Morsure fatale (E) est ciblée : dans ton nuage, elle ne peut plus te la lancer. Si elle te pose Miasmes, W tout de suite et sors du poison à pied.",
+    "Fais-lui gâcher Miasmes : avance comme pour engager, recule dès qu'elle le pose. Ensuite, long cooldown : c'est ton tour."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Miasmes (W) parti, Bombe ratée, elle entamée. E1, E2, Q, auto, W, Q, Embrasement : sans dash, elle ne fuit qu'à pied ou au Saut éclair.",
+    "Niveau 6 : Miasmes et Regard de la Méduse (R) partis. Combo complet, R1 côté tour pour couper sa fuite, R2 en dernier quand elle est basse.",
+    "Son ultime est parti sur un allié ou dans le vide : 120 s au rang 1. Tant qu'il ne revient pas, entre dès que Miasmes est parti."
+  ],
+  "enemyPlan": "Cassiopeia veut t'empoisonner avec Bombe nocive, puis enchaîner les Morsures fatales pour te descendre en se soignant. Elle garde Miasmes pour ton engage : inerte dans le nuage, tu ne peux ni entrer ni fuir. Au 6, elle attend que tu lui fasses face pour t'étourdir avec Regard de la Méduse. Elle pousse et scale.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Nuage de 5 s qui rend inerte : ni E2, ni R, ni salto. Prêt, tu n'entres pas. Parti : long cooldown, 24 s au rang 1."
+    },
+    {
+      "key": "R",
+      "why": "Cône qui étourdit 2 s si tu lui fais face, ralentit si tu lui tournes le dos. 120 s au rang 1 : parti, l'all-in s'ouvre."
+    },
+    {
+      "key": "Q",
+      "why": "Le poison qui active ses Morsures. Raté : jusqu'à la Bombe suivante, ses Morsures font peu et ne la soignent pas."
+    }
+  ],
+  "mistakes": [
+    "Lancer E2 ou R1 sur elle avec Miasmes prêt : elle le pose sous toi et tu ne peux plus ressortir.",
+    "Lui faire face quand elle lance son ultime : dos tourné, tu n'es que ralenti.",
+    "Rester immobile pour un last-hit : sa Bombe tombe après un court délai, et chaque poison active ses Morsures."
+  ],
+  "quiz": [
+    {
+      "q": "Cassiopeia pose Miasmes (W) sous toi. Que fais-tu ?",
+      "a": "Tu ne peux plus faire de ruée. Pose Linceul nébuleux (W) : sa Morsure fatale (E) est ciblée et ne te vise plus invisible. Sors du poison à pied avec la vitesse du W."
+    },
+    {
+      "q": "Niveau 6, elle lance Regard de la Méduse (R). Comment l'éviter ?",
+      "a": "Tourne-lui le dos pendant les 0,5 s d'incantation : face à elle, tu es étourdi 2 s, de dos seulement ralenti. Ou sors du cône de 850 devant elle."
+    },
+    {
+      "q": "Quand l'all-in est-il ouvert contre elle ?",
+      "a": "Miasmes parti et Bombe nocive (Q) esquivée. Après le 6, son ultime doit être parti aussi. Sans dash, elle ne fuit pas : E1, E2, Q, auto, R2 en dernier, Embrasement contre ses soins."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-cassiopeia",
+    "lol-wiki-akali"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Katarina",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Lane favorable : sans contrôle, elle ne coupe ni ton nuage ni tes ruées. Mais 51,3 % seulement : ses resets en teamfight équilibrent la partie.",
+  "keys": [
+    "Garde toujours ton W ou ton E disponible : elle attend que les deux soient partis pour Shunpo (E) sur toi.",
+    "Lotus mortel (R) lancé : sors des 550 de rayon à l'E1, au R2 ou à la vitesse du W. Il te touche même invisible.",
+    "All-in quand Shunpo (E) est parti sans dague au sol près d'elle : il ne lui reste que Préparation (W) et Saut éclair."
+  ],
+  "danger": "Lotus mortel (R) : jusqu'à 2,5 s de couteaux sur les 3 champions les plus proches, même dans ton nuage, et tes soins réduits. Rien pour le couper : sors de la zone.",
+  "window": "Shunpo (E) vient de partir et aucune dague n'est au sol près d'elle : 12 s au rang 1 sans ruée. Après le 6, garde ton R2 pour sortir de son Lotus mortel (R).",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : sa Lame rebondissante (Q) est ciblée et porte à 625, ta Vague de kunais (Q) à 550. Q quand elle avance pour un sbire, sors du cercle, auto. Un seul Q : deux au rang 1 te laissent sans énergie.",
+      "Sa Lame rebondit sur tes sbires et pousse la vague vers toi. Laisse-la venir et freeze près de ta tour : pour farmer, elle doit avancer loin de la sienne.",
+      "Niveaux 2 et 3 : elle Shunpo (E) sur toi, pose Linceul nébuleux (W). Elle ne peut plus te cibler, ni au Q ni au Shunpo. Écarte-toi des dagues au sol : ramassées, elles frappent en zone, nuage compris.",
+      "Dès le niveau 3, ne lance jamais ton W et ton E dans le même trade. Et E1 seulement s'il touche à coup sûr : elle saute par-dessus au Shunpo et ton E part en cooldown pour rien."
+    ],
+    "mid": [
+      "Niveau 6 : tu la tues en un combo. E1, E2, Q, auto, R1, W, Q, R2, mais seulement Shunpo parti : sinon elle s'échappe sur une dague, un sbire ou un allié.",
+      "Lotus mortel (R) ne vise pas : il touche les 3 champions les plus proches dans 550 de rayon, invisibles compris. Ton nuage ne sert à rien dedans. Sors-en à l'E1, au R2 ou à la vitesse du W.",
+      "Son ultime a 75 s de cooldown au rang 1, le tien 120. Quand vous les avez tous les deux utilisés, elle retrouve le sien bien avant toi : pas d'all-in pendant ce temps.",
+      "Elle part roam bot dès que sa vague est poussée. Ping tout de suite, pousse au Q et suis-la si ta vague le permet : avec un kill là-bas, elle reset et revient plus forte."
+    ],
+    "late": [
+      "En teamfight, elle attend un premier kill pour reset ses sorts. Reste hors de la mêlée : son Lotus la révèle et la garde immobile. Dès qu'un allié la contrôle, R1 sur elle, combo, R2.",
+      "Chaque élimination baisse ses cooldowns de 15 s. Tue-la avant son premier reset, ou attends qu'elle ait dépensé Shunpo pour entrer : sans lui, elle ne sort plus du fight."
+    ]
+  },
+  "trading": [
+    "Trade court au Q quand elle avance pour last-hit : sors du cercle, auto renforcée, recule. Un deuxième Q tout de suite te met à sec, et c'est là qu'elle Shunpo (E) sur toi.",
+    "Elle Shunpo sur toi : W tout de suite. Dans le nuage, ni sa Lame ni son Shunpo ne te ciblent. Éloigne-toi des dagues et réponds au Q si elle reste à côté.",
+    "Ne te place jamais sur une dague au sol : quand elle la ramasse, elle frappe tous les ennemis autour, et son Shunpo revient presque en entier.",
+    "Après son Shunpo sur un sbire ou une dague, regarde s'il reste une dague à ramasser. Aucune : ton E1 et ton E2 la rattrapent, elle n'a plus de ruée."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Shunpo (E) parti sans dague à portée et elle entamée par tes Q. E1, E2, Q, auto, W, Q, Embrasement : elle ne fuit plus qu'à la vitesse de Préparation (W).",
+    "Niveau 6 : même condition, elle vers 70 % de PV. Si elle lance son Lotus mortel (R) pendant ton combo, R2 à travers elle quand elle est basse : tu l'exécutes et tu sors de la zone.",
+    "Elle a gaspillé son Lotus mortel sur ta vague ou un roam raté : 75 s au rang 1 sans son burst de zone. All-in dès que Shunpo part."
+  ],
+  "enemyPlan": "Katarina pousse avec sa Lame rebondissante, puis attend que ton W et ton E soient partis pour Shunpo sur toi et ramasser ses dagues. Au 6, elle cherche un Lotus mortel sur toi quand tu es entamé, ou elle part roam bot avec. En teamfight, elle attend un premier kill pour enchaîner ses resets.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul dash, rechargé presque en entier par chaque dague ramassée. Parti sans dague près d'elle : all-in."
+    },
+    {
+      "key": "R",
+      "why": "Jusqu'à 2,5 s de couteaux à 550 de rayon, même dans ton nuage. Prêt : garde E1 ou R2 pour sortir de la zone."
+    },
+    {
+      "key": "Q",
+      "why": "Poke ciblé qui pose une dague près de toi, souvent avant son all-in. Touché : recule hors de la dague."
+    }
+  ],
+  "mistakes": [
+    "Lancer W et E dans le même trade avant le 6 : c'est la fenêtre qu'elle attend pour Shunpo sur toi.",
+    "Rester dans ton nuage pendant son Lotus mortel : il te touche quand même. Sors de la zone au lieu de te cacher.",
+    "All-in alors qu'une dague est au sol près d'elle : elle la ramasse, récupère presque tout son Shunpo et s'en va."
+  ],
+  "quiz": [
+    {
+      "q": "Katarina lance Lotus mortel (R) à côté de toi. Ton nuage te protège ?",
+      "a": "Non. Il touche les 3 champions les plus proches dans 550 de rayon, même invisibles, et réduit tes soins. Tu n'as aucun contrôle dur pour le couper : sors-en à l'E1, au R2 ou à la vitesse du W."
+    },
+    {
+      "q": "Niveau 4 : ton W vient de partir, ton E est prêt. Tu lances E1 sur elle ?",
+      "a": "Non. Sans W ni E, tu n'as plus rien contre son Shunpo (E) : c'est la fenêtre qu'elle attend. Trade au Q et garde l'E jusqu'au retour du W."
+    },
+    {
+      "q": "Quand peux-tu all-in Katarina ?",
+      "a": "Shunpo (E) parti et aucune dague près d'elle : sans dague à ramasser, il ne se recharge pas. Après le 6, garde R2 pour la fin : il l'exécute et te sort de son Lotus mortel."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-katarina",
+    "wiki-katarina-death-lotus",
+    "lol-wiki-akali"
+  ]
+}

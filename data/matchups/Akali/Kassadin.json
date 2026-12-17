@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Kassadin",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (51,1 %) : tu le domines avant le 6, mais son passif réduit ta magie et il te dépasse dès le 11. Prends ton avance tôt et transforme-la.",
+  "keys": [
+    "Ne trade pas dans le bouclier d'Orbe du Néant (Q) : il absorbe la magie 1,5 s. Attends qu'il tombe, puis entre.",
+    "Avant le 6, punis chaque Orbe lancé sur un sbire : 9 s au rang 1. E1, E2, Q, auto, il n'a aucun dash.",
+    "Après le 6, n'engage qu'avec ton ultime prêt : avec lui tu gagnes l'all-in, sans lui il te rattrape à la Fissure (R)."
+  ],
+  "danger": "Fissure (R) dès le 6 : blink toutes les 5 s au rang 1, puis Orbe du Néant (Q), auto de Lame éthérée (W) et Pulsation (E) qui ralentit. Sans ultime, tu ne le sèmes pas.",
+  "window": "Orbe du Néant (Q) parti et bouclier tombé : 9 s au rang 1. Après le 6, s'il a enchaîné Fissure (R) plusieurs fois et manque de mana, il ne peut plus fuir : all-in.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il est au corps à corps et last-hit à l'Orbe du Néant (Q) pour ne pas s'approcher. Vague de kunais (Q) dès qu'il vient sur un sbire, sors du cercle, auto renforcée.",
+      "Pierre du Néant (P) réduit de 10 % tes dégâts magiques, et l'Orbe lui donne 1,5 s de bouclier anti-magie. Ne lance pas ton combo dans ce bouclier : attends qu'il tombe.",
+      "Lame éthérée (W) renforce sa prochaine auto, avec un peu plus de portée, et lui rend beaucoup de mana sur un champion. Quand il l'active, recule d'un pas : 7 s de cooldown.",
+      "Niveaux 3 à 5 : ton meilleur moment. Orbe parti sur un sbire : E1, E2, Q, auto, W, Q. Sans dash ni soin avant le 6, il ne fuit qu'à pied ou au Saut éclair."
+    ],
+    "mid": [
+      "Niveau 6 : Fissure (R) le pose sur toi toutes les 5 s au rang 1. Chaque Fissure dans les 15 s double son coût en mana : tôt, deux ou trois suffisent à le vider.",
+      "S'il entre à la Fissure avec peu de mana, il ne pourra pas ressortir. Retourne-toi et all-in, ultime compris.",
+      "Pulsation (E) se recharge plus vite à chaque sort lancé près de lui, les tiens compris. Après un long échange, attends-toi au ralentissement et garde E2 ou R2 pour le rattraper.",
+      "Ta fenêtre se ferme au 11 : Fissure passe à 3,5 s, puis à 2 s au 16. Pousse, joue avec ton jungler et transforme chaque kill en plaques et en dragons."
+    ],
+    "late": [
+      "Au niveau 16, il plonge tes carries et ressort à la Fissure. Ne le poursuis pas : joue le fight sur les autres cibles et garde ton R2 pour lui quand il est bas.",
+      "Ne le laisse pas farmer seul en sidelane : avec ses objets, il gagne le duel. Va le chercher avec ton jungler, ou force l'objectif de l'autre côté de la carte."
+    ]
+  },
+  "trading": [
+    "Punis chaque last-hit : il vient au corps à corps, Q et auto renforcée. Il dépense l'Orbe sur un sbire, tu as 9 s au rang 1 pour ton trade.",
+    "Il te lance l'Orbe : pose ton nuage juste après. Ses autos et son prochain Orbe ne te ciblent plus, et son bouclier tombe pendant que tu attends.",
+    "Ne prolonge pas les échanges : chaque sort lancé près de lui recharge sa Pulsation (E), et sa Lame éthérée (W) lui rend du mana sur toi.",
+    "S'il joue Électrocution, Orbe, auto de Lame éthérée et Pulsation la déclenchent. Ne reste pas au contact après ton combo, ressors au W."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Orbe parti, bouclier tombé, lui entamé par tes Q. E1, E2, Q, auto, W, Q, Embrasement.",
+    "Niveau 6 : ton ultime prêt, lui vers 70 % de PV. Combo complet, R1 côté tour pour couper sa fuite, R2 en dernier quand il a déjà utilisé sa Fissure (R).",
+    "Il vient d'enchaîner deux ou trois Fissures pour te poursuivre : son mana ne suit plus. Retourne-toi et finis-le."
+  ],
+  "enemyPlan": "Kassadin veut traverser les cinq premiers niveaux sans mourir : il last-hit à l'Orbe du Néant, abandonne des sbires et garde son bouclier pour tes trades. Au 6, il te harcèle à la Fissure et à l'auto de Lame éthérée. Son vrai but est le niveau 11 puis 16, où Fissure revient presque sans arrêt et où il plonge tes carries.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Ciblé, avec 1,5 s de bouclier anti-magie. Lancé sur un sbire : 9 s au rang 1 pour ton trade, une fois le bouclier tombé."
+    },
+    {
+      "key": "R",
+      "why": "Blink à cooldown très court. Chaque Fissure dans les 15 s double son coût en mana : compte-les pour savoir s'il peut encore fuir."
+    },
+    {
+      "key": "E",
+      "why": "Cône qui ralentit, rechargé par chaque sort lancé près de lui. Prêt après un long trade : ne reste pas devant lui."
+    }
+  ],
+  "mistakes": [
+    "Lancer tout ton combo dans le bouclier d'Orbe du Néant : ta magie est absorbée et il trade gratuitement.",
+    "Laisser passer les niveaux 3 à 5 sans le punir : c'est là que tu prends l'avance qui doit finir la partie avant son 11.",
+    "Engager après le 6 sans ton ultime : il te rattrape à la Fissure, et tu n'as plus rien pour gagner l'all-in."
+  ],
+  "quiz": [
+    {
+      "q": "Kassadin vient de te lancer Orbe du Néant (Q). Tu réponds tout de suite avec ton combo ?",
+      "a": "Non : l'Orbe lui donne un bouclier qui absorbe la magie pendant 1,5 s. Attends qu'il tombe, puis E1, E2, Q, auto. Son Orbe est en cooldown 9 s au rang 1."
+    },
+    {
+      "q": "Niveau 7 : il vient d'enchaîner trois fois Fissure (R) pour te poursuivre. Que fais-tu ?",
+      "a": "Tu te retournes. Chaque Fissure dans les 15 s double son coût en mana : tôt, il n'a plus de quoi ressortir. Combo complet, R2 en dernier."
+    },
+    {
+      "q": "Pourquoi finir la partie tôt contre Kassadin ?",
+      "a": "Sa Fissure passe de 5 s à 3,5 s au niveau 11, puis à 2 s au 16 : il plonge et ressort quand il veut. Ton avance d'avant le 6 doit devenir plaques, dragons et Baron avant."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-kassadin",
+    "lol-wiki-akali"
+  ]
+}

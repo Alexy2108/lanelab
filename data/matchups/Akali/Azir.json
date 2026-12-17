@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Azir",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Lane favorable (54,1 %) : il pique avec ses soldats, mais sans soldat à côté de lui, il est à toi. Son ultime est le vrai problème, surtout en late.",
+  "keys": [
+    "Regarde ses soldats, pas Azir : le danger est autour de chaque soldat. Avance quand il n'en a plus à côté de lui.",
+    "Place-toi entre lui et ses soldats : Sables mouvants (E) s'arrête sur le premier champion touché, il ne fuit plus.",
+    "Au 6, all-in seulement quand Partition impériale (R) est partie : le mur te repousse et te bloque 5 s."
+  ],
+  "danger": "Partition impériale (R) : le mur de soldats te repousse à 650 unités devant lui, puis te barre la route 5 s. Près de sa tour, il t'envoie dessous.",
+  "window": "Soldats envoyés loin de lui avec Sables conquérants (Q) et Sables mouvants (E) en cooldown (22 s au rang 1). Après le 6, il faut aussi son ultime parti.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "teleport"],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il pose un soldat avec Dresse-toi ! (W) et te frappe dès que tu entres dans sa zone. Les coups du soldat traversent en ligne : pas derrière un sbire aligné avec lui. Last-hit à la Vague de kunais (Q).",
+      "Un soldat dure 10 s, et il en stocke deux au plus. Avance quand ils disparaissent, recule quand il en repose. Près de ta tour, ils s'effacent deux fois plus vite : farme là.",
+      "Niveau 3 : il envoie ses soldats sur toi avec Sables conquérants (Q) ? Ils quittent son côté : Lancer acrobatique (E) sur lui, E2, Q, auto, et ressors avant qu'il en repose un.",
+      "Sables mouvants (E) le fait foncer vers un soldat, mais s'arrête sur le premier champion touché. Tiens-toi entre lui et ses soldats : il ne peut plus fuir par là."
+    ],
+    "mid": [
+      "Niveau 6 : Partition impériale (R) a 120 s de cooldown au rang 1. Tant qu'il l'a, pas d'all-in près de sa tour : le mur t'envoie dessous et te coupe la sortie 5 s.",
+      "Il l'utilise sur une escarmouche ou pour te repousser : note l'heure. Pendant environ deux minutes, chaque Q mal placé de sa part devient un all-in complet.",
+      "Téléportation : recall dès que tu es basse et reviens en TP sans perdre de vague. Pistolame en poche, garde-la pour rejoindre un fight bot ou top par le flanc.",
+      "Plan par défaut : pousse au Q, puis joue sur la carte avec ton jungler. Il devient très fort avec les objets : prends ton avance ailleurs, pas sous sa tour."
+    ],
+    "late": [
+      "En teamfight, il garde son ultime pour renvoyer celui qui plonge sur lui ou sur son ADC. Attends de voir le mur sortir avant d'entrer, ou prends une cible loin de lui.",
+      "Ne reste pas dans la zone de ses soldats : il te frappe sans bouger et te ralentit au Q. Entre, tue, ressors au W ou au R2.",
+      "Il pèse de plus en plus avec les objets. Transforme vite ton avance en objectifs : plus la partie dure, plus ses soldats et son mur décident des fights."
+    ]
+  },
+  "trading": [
+    "Fenêtre : ses soldats partent sur toi au Q. Il n'en a plus à côté de lui : Vague de kunais, sors du cercle, auto renforcée, ressors.",
+    "Compte ses soldats : deux en réserve au maximum. Deux posés sur la vague, il ne peut plus en poser un à ses pieds quand tu arrives.",
+    "Sables mouvants disponible : il fuit vers un soldat avec un bouclier. Ne le poursuis pas au milieu de ses soldats, prends ton trade et recule.",
+    "Pas de trade aux autos près d'un soldat : chaque seconde dans sa zone te coûte plus que ce que tu lui fais."
+  ],
+  "killWindow": [
+    "Avant le 6 : soldats loin de lui, Sables mouvants en cooldown, lui entamé et loin de sa tour. E1, E2, Q, auto, W, Q.",
+    "Après le 6 : il faut aussi son ultime en cooldown. E1, E2, Q, auto, R1 côté tour, W, Q, R2. Avec le mur disponible, tu ne le tues pas seule.",
+    "Pendant le combo, reste entre lui et ses soldats : son E s'arrête sur toi et il ne sort pas de ta portée."
+  ],
+  "enemyPlan": "Azir pose un soldat près de la vague et te frappe à travers tes sbires chaque fois que tu viens last-hit. Il envoie ses soldats sur toi au Q pour te ralentir. Si tu sautes sur lui, il fuit vers un soldat avec Sables mouvants ou te renvoie avec son mur, sous sa tour si possible. Il veut farmer tranquille : il devient très fort avec les objets.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Prête, elle annule ton all-in et t'envoie sous sa tour. Partie (120 s au rang 1), il n'a plus que son dash pour t'échapper."
+    },
+    {
+      "key": "E",
+      "why": "Son bouclier et sa fuite vers un soldat. En cooldown, un Azir sans soldat à côté de lui ne peut plus partir."
+    },
+    {
+      "key": "Q",
+      "why": "Quand il l'utilise, ses soldats quittent sa position. C'est le signal pour ton E1."
+    }
+  ],
+  "mistakes": [
+    "All-in près de sa tour avec son ultime prêt : le mur t'envoie dessous et te bloque la sortie.",
+    "Engager depuis le côté de ses soldats : son E l'emmène vers eux, loin de ton combo. Coupe-lui la route.",
+    "Farmer dans la zone d'un soldat pour un sbire : ses coups traversent la ligne, et son Q te ralentit pour la suite."
+  ],
+  "quiz": [
+    {
+      "q": "Où te placer pendant ton all-in ?",
+      "a": "Entre lui et ses soldats. Sables mouvants le fait foncer vers un soldat mais s'arrête sur le premier champion touché : il ne peut plus fuir."
+    },
+    {
+      "q": "Niveau 6, il a son ultime et il est près de sa tour. Tu all-in ?",
+      "a": "Non. Partition impériale te repousse à 650 unités devant lui et forme un mur pendant 5 s : tu finis sous sa tour. Attends qu'il l'utilise, ou pousse et roam."
+    },
+    {
+      "q": "Pourquoi Téléportation plutôt qu'Embrasement contre lui ?",
+      "a": "Tu ne le tues pas facilement en lane et il te pousse sous ta tour. Le TP te ramène en lane sans perdre de vague, puis t'emmène sur un fight bot ou top."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "lolalytics-emerald-plus",
+    "lolalytics-akali-vs-azir-26-24",
+    "lol-wiki-azir",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

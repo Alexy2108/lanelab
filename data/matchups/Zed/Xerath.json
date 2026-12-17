@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Xerath",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane pénible et matchup perdant (47,4 % sur 1 800 parties) : il te pique de très loin. Survis jusqu'au 6 et au Cyclosabre, puis punis chaque E raté.",
+  "keys": [
+    "Électrocution et Bouclier de Doran : il te touche toujours en premier, Premier coup ne s'active pas.",
+    "Farme loin du centre de ta vague, derrière un sbire : Orbe d'électrocution (E) s'arrête sur le premier ennemi touché.",
+    "E raté ou bloqué : 13 s au rang 1. Avance, W, échange, E, Q, Embrasement. Sinon, ne marche pas vers lui."
+  ],
+  "danger": "Orbe d'électrocution (E) : étourdissement de 0,75 à 2,25 s, plus long s'il te touche de loin. Rayon arcanique (Q) et Œil de la destruction (W) suivent sur toi immobile.",
+  "window": "Son E parti : 13 s au rang 1 sans contrôle dur ni dash. Au 6, W vers lui, échange, puis Marque de la mort depuis l'ombre : tu l'atteins de beaucoup plus loin.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "lethality",
+    "buildNote": "Bottes tôt pour esquiver ses sorts, puis Manteau de la nuit en 2e objet : son bouclier bloque l'Orbe d'électrocution qui t'attend à l'entrée."
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 à 3 : Rayon arcanique (Q) se charge jusqu'à 1450 de portée, très au-delà de ton Shuriken-rasoir (Q) à 900. Last-hit au Q, et ne paie jamais un sbire avec tes PV.",
+      "Ne farme pas au milieu de ta vague : son Q et Œil de la destruction (W) te touchent en même temps que les sbires. Place-toi sur le côté, derrière un sbire, contre son E.",
+      "Il pousse, laisse-le faire. Le Bouclier de Doran et tes potions te gardent en lane jusqu'au 6, et chaque vague sous ta tour éloigne de toi son jungler.",
+      "Son E part sur un sbire ou dans le vide : avance, W, échange, E, Q, Embrasement dès le niveau 3. Sans dash, il n'a que Saut éclair et le ralentissement de son W pour sortir."
+    ],
+    "mid": [
+      "Niveau 6 : W vers lui, échange, puis Marque de la mort (R) depuis l'ombre : tu l'atteins de bien plus loin qu'à pied. Électrocution, E, Q, Embrasement, et retour sur ton ombre de R.",
+      "Appelle ton jungler : sans dash ni sort pour repousser, il sort mal d'un gank une fois son E parti : Saut éclair et le ralentissement de son W. Garde ta vague près de ta tour pour lui faciliter le chemin.",
+      "Rite arcanique (R) l'immobilise pendant qu'il tire au loin. S'il l'utilise sur une autre lane et que tu es à portée de W puis R, va sur lui. Sinon pousse et prends sa plaque.",
+      "Après le Cyclosabre voltaïque, tu farmes sans souci : son poke ne suffit plus à te sortir de lane, et chaque E raté devient une vraie menace de kill."
+    ],
+    "late": [
+      "En teamfight, il reste loin derrière son équipe et garde son E pour toi. Entre par le flanc depuis le brouillard, Manteau de la nuit chargé pour encaisser son E.",
+      "Hors de portée de sa frontline, c'est une cible sans dash : un W puis la Marque de la mort suffisent à l'atteindre. Ne t'arrête pas devant lui, sors dès la marque posée.",
+      "Prends une sidelane dès que tu peux : en duel, il ne compte que sur son E, alors il reste avec son équipe. Chaque fois qu'il s'écarte seul pour farmer, c'est un pick."
+    ]
+  },
+  "trading": [
+    "Pas de trade à pied : il te voit venir de très loin. Ton seul trade, c'est W, échange, E, Q juste après un E raté ou lancé sur un sbire.",
+    "Quand il charge Rayon arcanique, il ralentit (jusqu'à 40 %). Ne te mets pas dans l'axe, écarte-toi sur le côté : le rayon part 0,5 s après qu'il relâche.",
+    "Œil de la destruction ralentit beaucoup au centre de la zone. Dès que tu vois le cercle, sors du centre au lieu d'avancer.",
+    "Sous ta tour, laisse-le s'approcher pour pousser : à portée de W, son E raté devient un all-in avec la tour derrière toi."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : E parti, lui à portée de W et sous 60 % de ses PV : W, échange, E, Q, autos, Embrasement.",
+    "Niveau 6 : E en cooldown, W vers lui puis Marque de la mort depuis l'ombre. Électrocution et Embrasement suffisent sur un Xerath entamé.",
+    "Gank de ton jungler : son E n'étourdit qu'une cible. Même s'il l'a encore, il ne peut pas vous arrêter tous les deux : entre juste après ton jungler."
+  ],
+  "enemyPlan": "Xerath veut te tenir à mi-vie avec Rayon arcanique et Œil de la destruction pendant qu'il pousse, pour que tu ne puisses jamais avancer jusqu'à lui. Il garde Orbe d'électrocution pour ton W ou ta marche vers lui : étourdi de loin, tu prends tout son combo. Au 6, Rite arcanique termine un Zed bas en PV ou aide ses autres lanes à distance.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle dur et sa seule défense. Raté ou bloqué, 13 s au rang 1 : c'est ta fenêtre d'all-in."
+    },
+    {
+      "key": "R",
+      "why": "Il est immobile pendant son ultime. Utilisé ailleurs, il est une cible fixe. Prêt, ne reste pas bas en PV en lane."
+    },
+    {
+      "key": "W",
+      "why": "Ralentit fort au centre. Parti, tu esquives plus facilement son Q et son E pour t'approcher."
+    }
+  ],
+  "mistakes": [
+    "Prendre Premier coup : il te touche toujours en premier, la rune part en cooldown sans jamais s'activer.",
+    "Farmer au milieu de ta vague : son Q et son W touchent toi et tes sbires d'un seul coup, et tu es à mi-vie au 3.",
+    "Marcher vers lui alors que son E est prêt : étourdi de loin, tu prends tout son combo sans l'avoir touché."
+  ],
+  "quiz": [
+    {
+      "q": "Quelles runes et quel départ contre Xerath ?",
+      "a": "Électrocution et Bouclier de Doran. Il te touche toujours en premier, donc Premier coup ne s'active pas, et le bouclier te fait tenir son poke jusqu'au 6."
+    },
+    {
+      "q": "Son Orbe d'électrocution vient de toucher un sbire. Que fais-tu ?",
+      "a": "Tu avances : 13 s au rang 1 sans contrôle dur. À portée de W, échange, E, Q et Embrasement. Sans dash, il n'a que Saut éclair et le ralentissement de son W pour sortir."
+    },
+    {
+      "q": "Comment l'atteindre au niveau 6 alors qu'il reste très loin ?",
+      "a": "W vers lui, réactive pour échanger, puis Marque de la mort depuis l'ombre : tes deux portées s'additionnent. Fais-le quand son E est en cooldown."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-xerath",
+    "wiki-first-strike"
+  ]
+}

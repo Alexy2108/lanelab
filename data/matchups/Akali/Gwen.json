@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Gwen",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (54,6 %, sur peu de parties) : respecte son niveau 1, puis punis-la jusqu'à son premier objet. Jamais de combat long, jamais dans sa brume.",
+  "keys": [
+    "Niveau 1, garde tes distances : ses autos font très mal. Regarde quel sort elle a pris avant de trader.",
+    "Brume sacrée (W) active : de l'extérieur, elle est impossible à cibler. Recule et reviens quand la brume disparaît.",
+    "Trade en rafale, jamais long : chaque auto qu'elle place charge son Tchac, tchac ! (Q) et la soigne."
+  ],
+  "danger": "Combat long au corps à corps : ses autos chargent Tchac, tchac ! (Q), dégâts bruts au centre, et Mille coupures (P) la soigne. Avec un objet, elle gagne l'all-in.",
+  "window": "Brume sacrée en cooldown (22 s au rang 1), avant son premier objet. Poke au Q quand elle vient last-hit : elle n'a aucun poke à distance.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "runesNote": "Plaque d'os : bruiser de mêlée très forte au niveau 1, qui cherche l'échange long aux autos.",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle est très forte aux autos. Last-hit au Q de loin, ne reste pas à portée de ses autos, et regarde quel sort elle a pris avant de trader.",
+      "Niveaux 2 à 5 : c'est ton moment, au mid elle perd la plupart des échanges avant le 6. Q sur elle quand elle vient finir un sbire, sors du cercle, auto renforcée, recule.",
+      "Brume sacrée (W) : de l'extérieur, elle est impossible à cibler, et elle gagne armure et résistance magique. Si elle tente d'en sortir, la brume la suit. Recule et reviens quand elle disparaît.",
+      "Élan incisif (E) : une courte ruée qui lui donne vitesse d'attaque et portée. Elle s'en sert pour te recoller après ton trade : garde ton E1 pour sortir, ou recule avant qu'elle arrive."
+    ],
+    "mid": [
+      "Avant son premier objet, c'est toi qui menaces. All-in brume en cooldown, Embrasement dès le début pour réduire les soins de Mille coupures (P).",
+      "Niveau 6 : Piqûre (R) lance des aiguilles qui ralentissent, jusqu'à trois fois en 8 s. Ralenti, tu ne fuis plus à pied : garde ton E1 ou ton R2 pour sortir.",
+      "Ton R2 ne la touche pas tant que tu es hors de sa brume : lance-le brume en cooldown, ou une fois entré dedans avec ton R1.",
+      "Elle ne peut pas arrêter tes roams. Pousse au Q et descends bot : creuse l'écart sur la carte avant son premier objet."
+    ],
+    "late": [
+      "Après son premier objet, ne la prends plus en duel et ne la suis pas en sidelane : elle encaisse ton combo dans sa brume, puis te découpe.",
+      "En teamfight, attends sa brume comme un contrôle. Elle plonge ta backline avec : passe sur ses carries pendant ce temps."
+    ]
+  },
+  "trading": [
+    "Poke gratuit : Q quand elle vient finir un sbire. Elle doit s'approcher pour chaque last-hit, pas toi.",
+    "Compte ses autos sur toi : chacune ajoute un coup à son prochain Tchac, tchac !, jusqu'à quatre de plus. Ne lui en laisse pas plusieurs d'affilée.",
+    "Sors de l'axe central de son cône quand elle lance son Q : c'est le centre qui fait les dégâts bruts. 6,5 s de cooldown au rang 1 : trade juste après.",
+    "N'entre jamais dans la brume pour finir un trade : tu es à sa portée, elle a ses résistances, et tes sorts sont déjà partis."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : brume en cooldown ou pas encore apprise, elle sous les deux tiers de ses PV. Combo de niveau 3 avec Embrasement.",
+    "Niveau 6, avant son premier objet : brume partie. All-in de niveau 6, R2 en dernier.",
+    "Elle gaspille la brume pour farmer ou sur ton poke : une vingtaine de secondes où tout ton combo passe."
+  ],
+  "enemyPlan": "Gwen veut gagner le niveau 1 aux autos, survivre jusqu'au 6, puis t'imposer des combats longs : ruée avec Élan incisif, autos qui chargent ses ciseaux, puis Tchac, tchac ! centré sur toi, en se soignant à chaque coup. Elle active Brume sacrée dès que ton burst part. Après son premier objet, elle gagne l'all-in et plonge ta backline à l'abri de sa brume.",
+  "track": [
+    {
+      "key": "W",
+      "why": "De l'extérieur, elle est impossible à cibler et encaisse mieux. En cooldown : ton combo et ton R2 passent en entier."
+    },
+    {
+      "key": "Q",
+      "why": "Ses dégâts bruts. Juste après, elle n'a plus que ses autos pendant quelques secondes : c'est le moment du trade court."
+    },
+    {
+      "key": "E",
+      "why": "Sa ruée pour te recoller. Utilisée : tu ressors librement après ton trade, elle ne peut plus te suivre."
+    }
+  ],
+  "mistakes": [
+    "Lancer ton combo sur elle dans sa brume depuis l'extérieur : elle est impossible à cibler, tout part dans le vide.",
+    "Trader au niveau 1 aux autos : c'est son meilleur moment de la lane.",
+    "Rester au corps à corps après ton combo : ses autos chargent son Q et la soignent, l'échange long est pour elle."
+  ],
+  "quiz": [
+    {
+      "q": "Sa Brume sacrée apparaît au milieu de ton trade. Que fais-tu ?",
+      "a": "Tu recules : de l'extérieur, elle est impossible à cibler, et dedans elle a de l'armure et de la résistance magique en plus. Reviens après, son W a 22 s de cooldown au rang 1."
+    },
+    {
+      "q": "Quand tuer Gwen au mid ?",
+      "a": "Entre les niveaux 2 et 6, avant son premier objet, brume en cooldown. Ensuite elle gagne les all-in longs : creuse l'écart sur la carte."
+    },
+    {
+      "q": "Pourquoi ne pas la laisser placer plusieurs autos de suite ?",
+      "a": "Chaque auto ajoute un coup de ciseaux à son prochain Tchac, tchac !, et le centre du cône fait des dégâts bruts. Mille coupures la soigne en plus à chaque coup."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "licetepepe-mobafire-gwen-mid",
+    "lolalytics-emerald-plus",
+    "lol-wiki-gwen"
+  ]
+}

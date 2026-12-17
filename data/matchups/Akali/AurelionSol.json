@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "AurelionSol",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : la lane est à toi après le 6, mais 46,7 % sur la partie, car il grandit avec sa poussière d'étoile. Tue-le tôt et ferme vite.",
+  "keys": [
+    "Au niveau 2, s'il a Souffle de lumière (Q) et Vol astral (W), ne trade pas : il gagne cet échange et te poursuit.",
+    "All-in quand il a poussé loin dans ta lane et que son Vol astral est parti : il ne fuit plus qu'à pied ou au Saut éclair.",
+    "Après le 6, Étoile finale/Apocalypse (R) tombe 1,25 s après le lancer : sors du cercle à l'E1 ou au R1, puis reviens."
+  ],
+  "danger": "Vol astral (W) : il survole la lane et souffle sans cooldown pendant le vol. Trade trop profond vers sa tour, et il te poursuit au Souffle de lumière (Q) jusqu'à la mort.",
+  "window": "Vol astral parti (22 s au rang 1) et lui poussé dans ta lane : all-in. Après le 6, attends aussi son ultime, ou esquive-le : il étourdit 1 s.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il te harcèle au Souffle de lumière (Q), qui porte à 750, plus loin que ta Vague de kunais (550). Le rayon frappe le premier ennemi touché et ne fait que la moitié aux autres : reste derrière un sbire et last-hit au Q.",
+      "Pour canaliser, il doit rester immobile : bouger coupe son souffle. Chaque seconde pleine sur la même cible ajoute un pic de dégâts : sors du rayon au lieu d'encaisser.",
+      "Niveau 2 : s'il a son souffle et Vol astral (W), ne trade pas. Attends ton niveau 3 et ton combo complet.",
+      "Niveau 3 : il a poussé loin dans ta lane et son W est parti : all-in E1, E2, Q, auto, W, Q, Embrasement. S'il pose le Trou noir (E), il t'attire lentement vers le centre : sors-en par le bord."
+    ],
+    "mid": [
+      "Niveau 6 : son Étoile finale tombe 1,25 s après le lancer et étourdit 1 s dans la zone. Ton E1 ou ton R1 te sortent du cercle : esquive-la, puis reviens sur lui.",
+      "Ne le poursuis pas jusqu'à sa tour : il décolle avec Vol astral et souffle sans cooldown pendant le vol. Un kill dans les 3 s après t'avoir touché lui rend presque tout le cooldown du W.",
+      "Il nettoie les vagues de loin et roam avec Vol astral, qui porte très loin. Préviens ton équipe dès qu'il s'envole, et pousse ou suis-le vers la bot.",
+      "Ne le laisse pas farmer en paix : chaque sort qui touche un champion lui donne de la poussière d'étoile. Chaque mort avant le 6 retarde toute sa montée en puissance."
+    ],
+    "late": [
+      "Avec assez de poussière d'étoile, son ultime devient Apocalypse : une zone bien plus grande qui projette en l'air. N'attends pas ce stade : force les objectifs dès ta Flamme-ombre.",
+      "En teamfight, il canalise sans bouger depuis l'arrière. Laisse tomber son étoile, puis R1 sur lui par le flanc. À bas PV, ne reste pas au centre de son Trou noir : il exécute."
+    ]
+  },
+  "trading": [
+    "Trade quand il vient de finir un souffle : 3 s de cooldown, il n'a que ses autos. Q, sors du cercle, auto renforcée, recule.",
+    "S'il canalise sur toi, sors du rayon au lieu d'encaisser : derrière un sbire ou sur le côté. Il doit tourner son souffle pour te suivre.",
+    "Ne trade pas profond vers sa tour : il te suit en vol avec son souffle, et c'est lui qui gagne la poursuite.",
+    "Quand il s'arrête pour souffler sur la vague, E1 sur lui : pour l'esquiver, il doit bouger et couper son propre sort."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Vol astral en cooldown, lui poussé dans ta lane, toi à 70 % de PV ou plus. Combo de niveau 3 avec Embrasement.",
+    "Niveau 6 : Étoile finale esquivée ou lancée ailleurs. All-in de niveau 6, R2 en dernier.",
+    "Il décolle avec Vol astral pour avancer sur toi en soufflant : esquive sur le côté, puis E1 sur son point d'arrivée. Sans W, il ne fuit plus qu'au Saut éclair."
+  ],
+  "enemyPlan": "Aurelion Sol veut survivre à la lane en nettoyant les vagues de loin, amasser de la poussière d'étoile sur toi et partir roam avec Vol astral. Si tu trades trop profond, il te poursuit en vol en soufflant sans cooldown. Il garde le Trou noir et l'Étoile finale pour ton saut. Son vrai plan est le milieu de partie, où ses zones géantes gagnent les fights.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa fuite, sa poursuite et ses roams. En cooldown : il ne peut plus te chasser ni s'envoler pour fuir. S'il s'envole vers un côté, préviens."
+    },
+    {
+      "key": "R",
+      "why": "Son étourdissement de zone. Esquivé ou lancé ailleurs : il n'a plus de quoi te bloquer sous son souffle, tu all-in."
+    },
+    {
+      "key": "E",
+      "why": "Sa zone d'attraction, qui exécute au centre les cibles très basses. Posée sur la vague : rien ne te retient."
+    }
+  ],
+  "mistakes": [
+    "Trader au niveau 2 alors qu'il a son souffle et son vol : il gagne l'échange et te poursuit.",
+    "Poursuivre jusqu'à sa tour : il décolle et te brûle en vol, et un kill lui rend presque tout son W.",
+    "Rester dans le cercle de son Étoile finale pour finir ton combo : étourdi 1 s, tu prends le souffle et le Trou noir."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 2, il a son Souffle de lumière et son Vol astral. Tu trades ?",
+      "a": "Non, il gagne cet échange : il te souffle dessus et te suit en vol. Farme jusqu'au niveau 3 et attends que son W parte."
+    },
+    {
+      "q": "Comment esquiver son Étoile finale ?",
+      "a": "Elle tombe 1,25 s après le lancer : sors du cercle à l'E1 ou au R1, puis reviens sur lui. Étourdi 1 s au milieu, tu prends tout son combo."
+    },
+    {
+      "q": "Pourquoi le tuer tôt alors que tu gagnes la lane ?",
+      "a": "Chaque champion touché lui donne de la poussière d'étoile, et ses sorts grandissent avec. Ton winrate contre lui n'est que de 46,7 % : la partie se gagne avant ses zones géantes."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-aurelion-sol"
+  ]
+}

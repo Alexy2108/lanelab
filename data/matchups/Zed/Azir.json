@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Azir",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup (50,9 %) : laisse-lui la vague au début, puis frappe quand son E est parti. Son R décide tes all-in : jamais près de sa tour.",
+  "keys": [
+    "Niveaux 1 à 3 : laisse-le pousser. Farme au Shuriken-rasoir (Q) sans rester à portée de ses soldats.",
+    "Sables mouvants (E) utilisé : 22 s au rang 1 sans dash ni bouclier. W, E, Q, Embrasement.",
+    "Pose ton W en sortie avant ta Marque de la mort (R), et jamais de R près de sa tour."
+  ],
+  "danger": "Partition impériale (R) : il te repousse loin devant lui, vers son équipe ou sa tour, et son mur te bloque 5 s. Lancée à ta sortie de Marque de la mort, tu restes coincé.",
+  "window": "Sables mouvants parti (22 s au rang 1) et ses soldats loin de lui : W, E, Q, autos, Embrasement. Au 6, Marque de la mort avec ton W déjà posé, loin de sa tour.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 à 3 : laisse-lui la priorité. Ses soldats poussent vite et tapent à distance : farme au Shuriken-rasoir (Q), sans rester à portée d'un soldat pour un sbire.",
+      "Dresse-toi ! (W) : chaque soldat dure 10 s et attaque à sa place autour de lui. Il en stocke 2, rechargés en 12 s au rang 1. Ses deux soldats partis sur la vague, il ne lui reste que ses autos.",
+      "Sables mouvants (E) : il fonce vers un soldat avec un bouclier et s'arrête sur le premier champion touché. C'est son engage et sa fuite : tant qu'il l'a, ton all-in ne le tue pas.",
+      "Sables conquérants (Q) renvoie ses soldats en ligne et ralentit 1 s ceux qu'ils traversent. Sors de leur trajectoire avant de trader."
+    ],
+    "mid": [
+      "Niveau 6 : Partition impériale (R) te repousse et laisse un mur que tu ne traverses pas à pied pendant 5 s. Près de sa tour, il te renvoie dessous : ta Marque de la mort se joue loin d'elle.",
+      "Pose ton W du côté sûr avant ta Marque de la mort (R). S'il te repousse, l'échange avec l'ombre te sort de là dès que tu retombes, même derrière son mur.",
+      "Après le Cyclosabre voltaïque, cherche le kill chaque fois qu'il utilise son E pour farmer ou trader : sans dash, il n'a que le ralentissement de son Q et Saut éclair pour sortir de ta portée de W.",
+      "Héritage de Shurima (P) : il peut poser un Disque solaire sur les ruines d'une tour. Si ta tour du mid tombe, il récupère une tour à lui : défends-la avant de partir en roam."
+    ],
+    "late": [
+      "En teamfight, il garde son R pour toi : dès que tu arrives sur son carry, il te repousse au milieu de son équipe. Attends qu'il l'utilise sur ton engage.",
+      "Il reste derrière ses soldats et tape de loin. Arrive par le flanc avec ton W déjà posé en sortie, et frappe quand son E est parti.",
+      "Un Disque solaire tire comme une tour : ne te bats pas à sa portée, attire-le ailleurs."
+    ]
+  },
+  "trading": [
+    "Ses soldats sur la vague, loin de lui : W à côté de lui, E, Q, recule. Sans soldat à portée, il n'a presque rien pour te répondre.",
+    "Ne reste pas à portée de ses soldats : ses autos passent par eux, et son Q te les renvoie dessus avec un ralentissement.",
+    "Il fonce sur toi aux Sables mouvants pour trader : W derrière toi, échange, Q puis E. Son E est parti pour 22 s au rang 1, c'est ton tour.",
+    "Ne poursuis pas un Azir qui garde son E : il fonce vers un soldat posé derrière lui et tu te retrouves seul dans sa vague."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : E utilisé, lui sous 60 % de ses PV et loin de sa tour : W, réactive, E, Q, autos et Embrasement.",
+    "Niveau 6 : E en cooldown, et R en cooldown ou ton W posé en sortie : Marque de la mort, auto, E, Q, Embrasement, puis retour sur ton ombre.",
+    "Il a lancé son R sur ton jungler ou dans le vide : 120 s au rang 1 sans repoussement. Chaque all-in suivant est pour toi."
+  ],
+  "enemyPlan": "Azir veut pousser fort aux soldats tant qu'il est faible, rester à distance et te taper à travers eux. Quand tu entres, il fonce aux Sables mouvants avec son bouclier ou te repousse avec Partition impériale vers sa tour et son équipe, son mur te coupant la route du retour.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Repoussement et mur de 5 s. Prêt, pose ton W en sortie et reste loin de sa tour. Parti, 120 s au rang 1 pour tes all-in."
+    },
+    {
+      "key": "E",
+      "why": "Son dash, son bouclier et sa fuite. Utilisé, 22 s au rang 1 : c'est ta fenêtre."
+    },
+    {
+      "key": "W",
+      "why": "Ses soldats font tous ses dégâts. Les deux partis sur la vague, il est sans défense quelques secondes."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort près de sa tour : son R te repousse dessous, et ton ombre de retour est trop loin.",
+    "Lancer la Marque de la mort sans W posé en sortie : repoussé derrière son mur, tu n'as plus d'échappatoire.",
+    "Contester sa vague aux niveaux 1 à 3 : ses soldats poussent et tapent plus fort que toi à ce moment-là."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi poser ton W avant ta Marque de la mort contre Azir ?",
+      "a": "Son R te repousse loin et son mur te bloque 5 s. L'ombre du W posée du côté sûr te sort de là : l'échange te téléporte dès que tu retombes, même de l'autre côté du mur."
+    },
+    {
+      "q": "Où ne jamais lancer ta Marque de la mort contre lui ?",
+      "a": "Près de sa tour. Partition impériale te repousse loin devant lui : sous sa tour, tu meurs avant de pouvoir revenir sur ton ombre."
+    },
+    {
+      "q": "Quand trader au niveau 3 ?",
+      "a": "Quand ses soldats sont partis sur la vague, loin de lui, ou qu'il a utilisé Sables mouvants : plus de dash ni de bouclier, W, E, Q."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-azir"
+  ]
+}

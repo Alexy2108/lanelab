@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Leblanc",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Lane très dure : son burst et son retour de Distorsion (W) te refusent tout trade. Survis et farm : sur la partie entière, le winrate est pour toi (52 %).",
+  "keys": [
+    "Niveaux 1 à 5 : farm, garde tes PV et un sbire entre vous. Chaînes éthérées (E) s'accrochent au premier ennemi touché.",
+    "Elle saute sur toi avec Distorsion (W) : W derrière toi, échange, puis Q et E. Ne reste jamais sur place pour trader.",
+    "Garde ta Marque de la mort (R) pour son retour : marque-la, puis W et Q vers son point de départ, là où elle revient."
+  ],
+  "danger": "Chaînes éthérées (E) : 1,5 s de lien puis 1,5 s d'immobilisation, qui bloque l'échange avec ton ombre. Avec Sceau de malveillance (Q) et Distorsion (W), tu meurs.",
+  "window": "Distorsion (W) partie et retour fait : son cooldown, 15 s au rang 1, part dès le saut. Chaînes parties aussi, tu trades. Au 6, Imitation (R) doit être dépensée.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "teleport"
+    ],
+    "start": "doran-shield",
+    "build": "lethality",
+    "buildNote": "Hexterminateur tôt, comme le conseillent V222 et le guide : son bouclier anti-magie se déclenche pendant son burst, puis il devient la Gueule de Malmortius."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : ses autos portent à 525 et son Sceau de malveillance (Q) à 700. Last-hit au Shuriken-rasoir (Q), perds des sbires plutôt que des PV : cette lane se survit, elle ne se gagne pas.",
+      "Son trade : Sceau sur toi, Distorsion (W) pour faire exploser la marque, puis retour. Sceau reçu : recule hors des 600 de son saut, la marque disparaît après 3,5 s.",
+      "Elle saute sur toi : W derrière toi tout de suite, échange, puis Q et E. L'ombre restée près d'elle la ralentit et double ton shuriken pendant qu'elle repart.",
+      "Garde un sbire entre vous : les Chaînes éthérées (E) s'arrêtent sur le premier ennemi touché. Enchaîné, tu as 1,5 s pour casser le lien en t'éloignant, ton W compris."
+    ],
+    "mid": [
+      "Niveau 6 : Imitation (R) copie son dernier sort, 45 s de cooldown au rang 1. Deux Distorsion, deux Sceaux ou deux Chaînes : elle te tue de bien plus haut.",
+      "Ta Marque de la mort : laisse-la sauter sur toi, puis R juste avant son retour. Elle repart sur son point de départ : W vers elle, Q sur ce point. Sans Imitation, plus de dash.",
+      "Sous 40 % de PV, Image miroir (P) la rend invisible 1 s et crée un clone qui ne fait aucun dégât. Ne lance rien à l'aveugle : frappe celle qui te fait des dégâts.",
+      "Elle pousse et roam avec Distorsion. Ping dès qu'elle disparaît, puis pousse sous sa tour ou Téléportation sur le fight bot si un allié y a une balise ou un sbire."
+    ],
+    "late": [
+      "En teamfight, elle saute sur un carry puis revient à son point de départ. Entre quand Distorsion et Imitation sont parties : sans dash, elle meurt dans ta marque.",
+      "Après la lane, tu reprends la main. En sidelane, laisse-la attaquer la première, attends son retour de Distorsion, puis R : sans dash, elle ne t'échappe plus."
+    ]
+  },
+  "trading": [
+    "Pas de trade quand Distorsion est prête : tu avances, elle te burst et repart sur son point de départ avant ta taillade.",
+    "Juste après son retour, elle n'a plus de dash : c'est le seul moment pour W, E, Q, et seulement si les Chaînes sont parties aussi.",
+    "Le Sceau sur toi explose au prochain sort qu'elle te lance. Recule hors de sa portée pendant les 3,5 s de la marque.",
+    "Enchaîné : si ton ombre est posée loin d'elle, réactive le W tout de suite pour casser le lien. Immobilisé, l'échange ne marche plus."
+  ],
+  "killWindow": [
+    "Avant le 6 : Distorsion et Chaînes parties, elle sous la moitié de sa vie. W, E, Q, auto : il ne lui reste que ses pas et Saut éclair.",
+    "Après le 6 : Distorsion et Imitation dépensées. R, auto, E, Q, puis retour sur ton ombre de R : elle n'a plus de dash pour sortir de ton combo.",
+    "Elle saute sur toi avec Imitation en cooldown : R juste avant son retour, puis W et Q sur son point de départ. La marque explose sur une LeBlanc sans fuite."
+  ],
+  "enemyPlan": "LeBlanc veut te marquer au Sceau de malveillance, sauter sur toi avec Distorsion pour faire exploser la marque, puis revenir à son point de départ avant ta riposte. Elle répète jusqu'à te mettre à mi-vie, puis ajoute les Chaînes éthérées : immobilisé, tu n'as plus ton ombre pour fuir. Au 6, Imitation double son burst, et elle roam dès que tu recules.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son dash d'attaque et sa seule fuite. Utilisée et retour fait : plus de dash jusqu'à la fin du cooldown, tu peux entrer."
+    },
+    {
+      "key": "E",
+      "why": "Lien de 1,5 s puis immobilisation qui bloque ton W. Ratées ou parties sur un sbire, tu trades sans risque d'être bloqué."
+    },
+    {
+      "key": "R",
+      "why": "Copie son dernier sort : un second saut ou un second burst. 45 s au rang 1 : vérifie-le avant chaque Marque de la mort."
+    }
+  ],
+  "mistakes": [
+    "Trader quand Distorsion est prête : elle fait exploser le Sceau et repart avant ta taillade.",
+    "Lancer ta Marque de la mort avec Distorsion et Imitation prêtes : elle a deux sauts pour sortir de ton combo.",
+    "Avancer sans sbire devant toi : les Chaînes te touchent, et immobilisé, ton W ne te sort plus."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi Bouclier de Doran et Téléportation contre elle ?",
+      "a": "Elle gagne la lane : le bouclier encaisse son poke, et Téléportation te ramène vite en lane ou sur un fight bot. Tu survis à la lane, puis tu gagnes la partie (52 %)."
+    },
+    {
+      "q": "Elle saute sur toi avec Distorsion, Imitation en cooldown, et tu as ton R. Que fais-tu ?",
+      "a": "R juste avant son retour. Elle revient sur son point de départ : W vers elle, Q sur ce point. Elle n'a plus de dash, et la marque explose."
+    },
+    {
+      "q": "Les Chaînes éthérées t'accrochent. Que fais-tu ?",
+      "a": "Tu as 1,5 s : réactive ton W si l'ombre est loin d'elle, ou éloigne-toi pour casser le lien. Une fois immobilisé, tu ne peux plus échanger avec ton ombre."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-leblanc",
+    "wiki-zed-living-shadow",
+    "wiki-zed-death-mark"
+  ]
+}

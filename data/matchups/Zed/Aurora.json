@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Aurora",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (50 %) : elle te pique fort aux niveaux 1 et 2, puis tu gagnes le poke dès le 3. Aucun contrôle dur : elle ne peut que fuir, attends son saut.",
+  "keys": [
+    "Niveaux 1 et 2 : ne prends pas Maléfice (Q), Sortilège (E) et auto d'affilée. Le 3e coup déclenche son passif et la soigne.",
+    "Garde ton Shuriken-rasoir (Q) jusqu'à son Sortilège : elle recule d'un bond, puis vise son point d'arrivée.",
+    "Marque de la mort seulement quand Derrière le voile (W) est parti : invisible, elle n'est plus ciblable."
+  ],
+  "danger": "Maléfice, Sortilège et auto aux niveaux 1 à 3 : au 3e coup, Abjuration spirituelle (P) frappe et la soigne. Le Sortilège te ralentit de 80 % pour finir son combo.",
+  "window": "Sortilège parti, 15 s au rang 1 : plus de ralentissement ni de recul, trade W, E, Q. Derrière le voile en cooldown (22 s au rang 1) : Marque de la mort.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "teleport"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle est plus forte. Maléfice (Q) touche à l'aller, puis au rappel, plus fort sur une cible entamée. Sors de la ligne et farm au Q de loin.",
+      "Sortilège (E) te ralentit de 80 % pendant 1 s, puis elle recule de 250. Un shuriken lancé avant part dans le vide : attends son bond et vise son point d'arrivée.",
+      "Niveau 3 : ton trade W, E, Q passe dès que son E est parti. Deux trades gagnés et c'est elle qui doit reculer : à partir de là, ton poke est meilleur que le sien.",
+      "Téléportation, comme le prévoit le guide contre elle : si son poke des premiers niveaux te force à rentrer, tu reviens en lane sans perdre ta vague."
+    ],
+    "mid": [
+      "Niveau 6 : elle n'a aucun contrôle dur, rien ne bloque ton W ni ton retour de R. Elle ne peut que fuir : saut et invisibilité de Derrière le voile, ou sa zone.",
+      "Entre les mondes (R) : elle bondit, une onde ralentit, puis une zone se forme. Son bord ralentit ceux qui le touchent à pied, mais tes échanges avec l'ombre le traversent sans ralentissement.",
+      "Ta Marque de la mort est ciblée : elle la rattrape après son Sortilège ou son ultime, tant qu'elle n'est pas invisible. Lance-la juste après son saut.",
+      "Pousse, rentre, puis garde Téléportation pour rejoindre bot ou un fight de rivière : elle n'a aucun sort global pour suivre."
+    ],
+    "late": [
+      "En teamfight, elle pose sa zone sur ton équipe et joue sur les bords. Attends que son W parte, puis Marque de la mort : elle est fragile.",
+      "Son W se recharge si elle participe à un kill dans les 3 s. Si ton équipe perd le début du fight, elle enchaîne les sauts : n'entre pas dans un fight déjà perdu.",
+      "En sidelane, tu la bats en duel avec tes objets. Ne la poursuis pas quand elle disparaît près d'un buisson : elle revient avec tout son combo."
+    ]
+  },
+  "trading": [
+    "Trade W, E, Q seulement après son Sortilège : sans lui, elle n'a plus de ralentissement avant le 6, et seulement son W pour s'écarter.",
+    "Touché par le Sortilège, n'avance pas : tu es presque arrêté, et elle enchaîne Maléfice et auto pour son 3e coup.",
+    "Maléfice et Sortilège partent en ligne droite. Esquives-en au moins un, à pied ou en échangeant avec ton ombre sur le côté : si tu prends les deux, le trade est perdu.",
+    "Après deux de ses coups sur toi, recule : les marques de son passif durent 4 s. Le 3e coup fait des dégâts selon tes PV max et la soigne."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Sortilège et Derrière le voile en cooldown, elle sous la moitié de ses PV. W, E, Q, autos : elle ne peut plus s'éloigner que par Saut éclair.",
+    "Niveau 6 : son W est parti. Marque de la mort, combo complet, puis retour sur ton ombre. Son ultime la fait bondir, mais elle n'a aucun contrôle dur pour t'arrêter.",
+    "Elle saute sur toi au W pour te surprendre : encaisse, puis Marque de la mort. Elle n'a plus d'invisibilité pendant son cooldown de 22 s au rang 1."
+  ],
+  "enemyPlan": "Aurora veut te harceler aux niveaux 1 et 2 : Maléfice, Sortilège, auto, trois coups qui déclenchent son passif et la soignent. Elle garde le Sortilège pour te ralentir et reculer quand tu entres, et Derrière le voile pour disparaître de ta Marque de la mort. Elle doit prendre son avance tôt : passé le niveau 3, ton poke et ton duel sont meilleurs.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa sortie : saut, invisibilité, vitesse. Tant qu'elle l'a, ta Marque de la mort peut la perdre. En cooldown, elle est à toi."
+    },
+    {
+      "key": "E",
+      "why": "Son ralentissement et son recul. Parti : 15 s au rang 1 où ton trade W, E, Q la touche en entier."
+    },
+    {
+      "key": "R",
+      "why": "Sa zone ralentit à pied et lui permet de se téléporter d'un bord à l'autre. Utilisée, il ne lui reste que son W pour fuir."
+    }
+  ],
+  "mistakes": [
+    "Lancer le Q avant son Sortilège : elle recule d'un bond et ton shuriken part dans le vide.",
+    "Marque de la mort avec son W prêt : elle saute, disparaît, et ton combo ne la trouve plus.",
+    "Prendre ses trois coups aux niveaux 1 et 2 pour un sbire : son passif te retire une grosse part de PV et la soigne."
+  ],
+  "quiz": [
+    {
+      "q": "Aurora peut-elle bloquer ton W ou ton retour de R ?",
+      "a": "Non : elle n'a aucun contrôle dur, seulement des ralentissements. Tes échanges avec l'ombre traversent même le bord de sa zone sans ralentissement."
+    },
+    {
+      "q": "Pourquoi garder ton Q jusqu'à son Sortilège ?",
+      "a": "Le Sortilège la fait reculer de 250 : un Q lancé avant part dans le vide. Après, elle n'a plus de recul pendant 15 s au rang 1, et tu vises son point d'arrivée."
+    },
+    {
+      "q": "Quand lancer ta Marque de la mort sur Aurora ?",
+      "a": "Quand Derrière le voile est parti. Invisible, elle n'est plus ciblable et repart avec de la vitesse. Sans W, ta ruée ciblée la rattrape même après son Sortilège."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-aurora",
+    "wiki-zed-death-mark"
+  ]
+}

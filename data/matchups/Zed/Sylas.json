@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Sylas",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : sa chaîne t'étourdit et il gagne les échanges longs en se soignant. Équilibré aux stats (50,7 %) : survis jusqu'au Cyclosabre voltaïque.",
+  "keys": [
+    "Reste derrière tes sbires ou tout au fond : la chaîne d'Évasion / Enlèvement (E) s'arrête sur le premier ennemi touché.",
+    "Trades courts au Shuriken-rasoir (Q) de loin. Ne reste jamais au contact après ton combo : ses autos et son soin gagnent.",
+    "S'il te vole la Marque de la mort, garde ton W et ton Q pour l'endroit où il réapparaît, juste derrière toi."
+  ],
+  "danger": "Évasion / Enlèvement (E) : la chaîne t'étourdit 0,5 s, il arrive et te projette 0,5 s. Tu ne peux pas activer ton W pendant ce temps, et tout son combo passe.",
+  "window": "Chaîne ratée ou utilisée : un peu moins de 13 s au rang 1 sans étourdissement. Mieux si Régicide (W) est aussi parti, 12 s au rang 1 sans dash ni soin.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il est au corps à corps. Q sur lui quand il vient last-hit, sans avancer. Ne te colle pas aux sbires qu'il frappe : après chaque sort, Volée de pétricite (P) rend sa prochaine auto plus forte et elle frappe en zone.",
+      "Niveau 2 : pose ton ombre à côté de lui et double ton Q quand il s'avance. Ne réactive pas le W pour aller au contact : il gagne tout ce qui dure.",
+      "Niveau 3 : il a sa chaîne. Farm derrière tes sbires ou très en arrière, jamais à découvert sur le côté de la vague. Croix du forçat (Q) te ralentit : sors de la croix pour ne pas prendre l'explosion au centre.",
+      "Il rate sa chaîne ou la lance sur un sbire : c'est ton trade W, E, Q, puis tu recules avant qu'elle revienne."
+    ],
+    "mid": [
+      "Niveau 6 : Détournement (R) lui permet de voler ta Marque de la mort. Lancée sur toi, il devient impossible à cibler et réapparaît derrière toi : garde W et Q pour ce moment.",
+      "Ton all-in : chaîne partie, lui vers 60 %. Marque de la mort depuis un endroit sûr, Embrasement tôt pour réduire le soin de Régicide, puis retour sur ton ombre.",
+      "Il roam pour voler l'ultime de ton jungler ou de ton support. Ping dès qu'il disparaît et suis-le : en escarmouche, entre après sa chaîne.",
+      "Après le Cyclosabre voltaïque, poke à chaque vague : il doit traverser ta vague pour te chaîner, tu le touches de loin."
+    ],
+    "late": [
+      "En teamfight, il entre avec un ultime volé et garde sa chaîne pour le premier qui approche. Laisse-le plonger ta frontline, puis tue leur carry : il est alors derrière toi.",
+      "Il encaisse et se soigne, ce n'est pas ta cible. Ta Marque de la mort sur lui seulement s'il est déjà bas et sans chaîne.",
+      "En sidelane, il te bat si le combat dure. Pousse loin de lui et ne le prends que chaîne utilisée, avec ton W disponible."
+    ]
+  },
+  "trading": [
+    "Le trade de base : W à côté de lui, E, Q, puis tu recules à pied. Lance-le juste après sa chaîne ou son Régicide, jamais quand les deux sont prêts.",
+    "Compte ses sorts : chacun charge une auto renforcée. S'il vient d'en lancer deux sur la vague, reste à distance, ses autos font une grosse part de son combo.",
+    "S'il t'arrive dessus, riposte au W à l'envers : ombre derrière toi, échange dès que tu peux bouger, Q puis E. L'ombre reste à côté de lui et double ton shuriken.",
+    "Ne lance pas ton Q à travers sa vague pour l'atteindre : il perd des dégâts après la première cible. Vise-le quand il sort de ses sbires pour une chaîne ou un last-hit."
+  ],
+  "killWindow": [
+    "Avant le 6 : chaîne ratée et Régicide utilisé, lui sous la moitié de ses PV. W, E, Q, auto et Embrasement tout de suite : Régicide le soigne jusqu'à deux fois plus quand il est bas.",
+    "Au 6 : chaîne partie, lui vers 60 %. R, combo complet et Embrasement dans la marque, puis retour sur ton ombre avant qu'il ne relance une chaîne.",
+    "Il gaspille sa chaîne sur un sbire en voulant t'engager : un peu moins de 13 s au rang 1 sans étourdissement. S'il est déjà entamé, all-in tout de suite."
+  ],
+  "enemyPlan": "Sylas veut te chaîner dès qu'aucun sbire ne te couvre, puis enchaîner sorts et autos renforcées en se soignant avec Régicide. Il gagne tout échange qui dure. Au 6, il vole ta Marque de la mort pour te plonger dessus, ou garde un ultime plus fort de ton équipe pour les fights. Il roam pour voler l'ultime de ton jungler ou de ton support.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa chaîne t'étourdit et coupe ton W. Prête : reste derrière tes sbires. Partie : un peu moins de 13 s au rang 1 pour trader."
+    },
+    {
+      "key": "W",
+      "why": "Son dash ciblé et son soin, plus fort quand il est bas. En cooldown, il ne remonte plus ses PV et perd l'échange."
+    },
+    {
+      "key": "R",
+      "why": "Il peut voler ta Marque de la mort. Tant qu'il l'a, garde ton W et ton Q pour l'endroit où il réapparaît."
+    }
+  ],
+  "mistakes": [
+    "Farmer à découvert sur le côté de la vague au niveau 3 : la chaîne passe, tu es étourdi, et tu prends tout son combo sans pouvoir activer ton W.",
+    "Réactiver le W pour finir le trade au contact : ses autos renforcées et Régicide gagnent le combat qui dure.",
+    "Dépenser ton Q et ton W juste avant qu'il lance ta Marque de la mort volée : il réapparaît derrière toi et tu n'as plus rien pour répondre."
+  ],
+  "quiz": [
+    {
+      "q": "Sylas lance ta Marque de la mort volée sur toi. Que fais-tu ?",
+      "a": "Tu gardes W et Q pour son arrivée derrière toi : ombre à côté de lui et double shuriken. Ne reste pas au contact, la marque répète une part des dégâts qu'il t'inflige pendant 3 s."
+    },
+    {
+      "q": "Où te placer pour farmer dès son niveau 3 ?",
+      "a": "Derrière tes sbires, ou tout au fond hors de portée. Sa chaîne s'arrête sur le premier ennemi touché : un sbire entre vous, et elle ne t'atteint pas."
+    },
+    {
+      "q": "Pourquoi lancer l'Embrasement dès le début de l'all-in ?",
+      "a": "Régicide le soigne davantage quand il lui manque des PV, jusqu'au double. L'Embrasement réduit ce soin au moment où il est le plus fort."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-sylas",
+    "wiki-sylas-hijack",
+    "wiki-zed-death-mark"
+  ]
+}

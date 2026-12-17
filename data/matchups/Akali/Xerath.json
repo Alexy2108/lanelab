@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Xerath",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (53,1 %) : il pousse et te poke avant le 6, mais n'a que son Orbe d'électrocution pour t'arrêter. Orbe partie, il est à toi.",
+  "keys": [
+    "Farme sur le côté de tes sbires, jamais derrière celui qu'il finit : Rayon arcanique (Q) traverse toute la ligne.",
+    "Approche derrière un sbire : Orbe d'électrocution (E) s'arrête sur le premier ennemi touché. Ratée, 13 s au rang 1 : all-in.",
+    "Il pousse et reste sous sa tour : ne force pas avant le 6. Pistolame en poche, punis chaque pas en avant fait sans Orbe."
+  ],
+  "danger": "Orbe d'électrocution (E) : jusqu'à 2,25 s d'étourdissement quand elle vient de loin, puis Rayon arcanique et Œil de la destruction (W) sur une cible immobile.",
+  "window": "Orbe partie, sur la vague ou ratée : 13 s au rang 1 sans contrôle dur, E1, E2 et all-in. Il charge son Q : il est ralenti, c'est le moment de ton shuriken.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il te poke au Rayon arcanique (Q) à travers la vague. Farme sur le côté de tes sbires, last-hit à la Vague de kunais (Q), et laisse le Bouclier de Doran encaisser le reste.",
+      "Quand il charge son Q, il ralentit jusqu'à 40 %. Décale-toi d'un pas, puis avance pour un trade court : son Q ne revient qu'après 9 s au rang 1.",
+      "Niveau 3 : Orbe d'électrocution (E) prête, tu restes derrière un sbire. Elle part ? Lancer acrobatique (E), E2, Q, auto, W, Q avec Embrasement : il n'a ni dash ni contrôle dur.",
+      "Il pousse fort au Q et à l'Œil de la destruction (W). Prends ta vague sous ta tour sans paniquer et ne perds pas de vie à contester des sbires : ton jeu commence au 6."
+    ],
+    "mid": [
+      "Niveau 6 : Orbe partie et lui vers 70 % de PV ? All-in complet. Orbe prête : force-la d'abord, en t'approchant derrière un sbire.",
+      "Rite arcanique (R) : il s'immobilise jusqu'à 10 s pour tirer de très loin. Lancé à portée de ton R1 ou de ton E, saute-lui dessus : s'il bouge, son ultime s'arrête.",
+      "Il pousse puis se colle à sa tour : tu ne le laneras pas vraiment. Pistolame terminée, pousse au Q et joue sur la carte : sans dash, il ne répond à tes roams qu'avec son ultime, de loin.",
+      "Basse après un roam, rentre par le brouillard : il peut te finir depuis le mid avec Rite arcanique. Pose ton W et change de direction quand les tirs arrivent."
+    ],
+    "late": [
+      "En teamfight, il poke loin derrière son équipe. Entre de flanc par le brouillard : il ne te voit pas venir et doit lancer l'Orbe dans l'urgence.",
+      "Pendant Rite arcanique, il ne bouge pas : c'est le meilleur moment pour un R1 sur lui, si son Orbe est déjà partie."
+    ]
+  },
+  "trading": [
+    "Signal du trade : il charge Rayon arcanique. Esquive sur le côté, puis Vague de kunais, sors du cercle, auto renforcée. Son Q est en cooldown, il n'a plus de poke.",
+    "Jamais de trade sans sbire entre vous quand l'Orbe est prête : étourdie, tu prends Q et W sur une cible immobile.",
+    "Une fois au contact, tu gagnes. Son W ralentit plus fort au centre de la zone : sors du centre et reste sur lui au lieu de reculer.",
+    "Ton nuage ne bloque pas ses sorts de zone : il les vise à l'aveugle sur ta position. Bouge dans le W, change de direction."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Orbe ratée ou lancée sur la vague, lui entamé. E1, E2, Q, auto, W, Q avec Embrasement.",
+    "Niveau 6 : Orbe partie et lui vers 70 % de PV. E1, E2, Q, auto, R1 par-dessus lui côté tour, W, Q, R2 en dernier.",
+    "Il canalise son ultime à portée de ton R1 : il est immobile. Saute-lui dessus, il doit choisir entre annuler son ultime et mourir."
+  ],
+  "enemyPlan": "Xerath veut te tenir loin. Il tire Rayon arcanique à travers la vague dès que tu viens last-hit, te ralentit avec Œil de la destruction et garde l'Orbe pour ton E2 ou ton R1 : étourdie, tu prends tout. Il pousse sous ta tour pour te faire rater des sbires, puis finit les cibles basses de très loin avec Rite arcanique.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle dur. Prête, approche derrière un sbire. Partie, 13 s au rang 1 sans défense : all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke principal. Pendant la charge il est ralenti, et une fois tiré tu as plusieurs secondes pour trader sans rien prendre."
+    },
+    {
+      "key": "R",
+      "why": "Il s'immobilise pour tirer. En lane, une occasion de lui sauter dessus. Pendant ton roam, il peut finir ta cible ou toi de très loin."
+    }
+  ],
+  "mistakes": [
+    "E2 ou R1 avec son Orbe prête et sans sbire entre vous : étourdie jusqu'à 2,25 s, tu prends tout son combo.",
+    "Farmer derrière le sbire qu'il vise : Rayon arcanique traverse toute la ligne.",
+    "Plonger sous sa tour avant le 6 parce qu'il est bas : il a poussé exprès, et sa tour finit le travail."
+  ],
+  "quiz": [
+    {
+      "q": "Il charge son Rayon arcanique. Que fais-tu ?",
+      "a": "Tu te décales sur le côté : il est ralenti pendant la charge. Le rayon tiré, son Q est en cooldown (9 s au rang 1) : avance pour un trade court."
+    },
+    {
+      "q": "Niveau 6, son Orbe est prête. Comment l'all-in ?",
+      "a": "Pas tout de suite. Approche derrière un sbire pour la faire partir : elle s'arrête sur le premier ennemi touché. Ratée, tu as 13 s au rang 1 : E1, E2, combo et R."
+    },
+    {
+      "q": "Il lance Rite arcanique à portée de ton R1. Ta décision ?",
+      "a": "R1 sur lui si son Orbe est partie : il est immobile, et bouger annule son ultime. S'il a encore l'Orbe, il peut annuler pour t'étourdir : attends qu'elle sorte."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-xerath",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

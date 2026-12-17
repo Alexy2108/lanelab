@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Zed",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup que tu gagnes aux stats (53,6 %). Le premier qui gaspille sa protection perd : son Ombre vivante, ton Linceul nébuleux.",
+  "keys": [
+    "Farme derrière tes sbires : son Shuriken-rasoir (Q) perd 40 % de dégâts après le premier ennemi touché. Jamais en pleine face.",
+    "Trade et all-in quand Ombre vivante (W) est en cooldown : 20 s au rang 1. Avant le 6, sans ombre, il ne fuit qu'au Saut éclair.",
+    "Au 6, garde Linceul nébuleux (W) pour sa Marque de la mort (R) : lance-le quand il réapparaît dans ton dos, pas avant."
+  ],
+  "danger": "Marque de la mort (R) et Embrasement : il arrive dans ton dos sans pouvoir être ciblé, et la marque explose 3 s plus tard. Sans ton W à ce moment, tu meurs.",
+  "window": "Ombre vivante partie : 20 s au rang 1 à partir du lancement, 3 s de moins à chaque Taillade qui te touche. Après le 6, attends aussi sa Marque de la mort.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade",
+    "buildNote": "S'il prend de l'avance : Coques en acier et Protège-bras du savant tôt. Sa stase, juste avant que la marque explose, annule son ultime."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il lance le Shuriken-rasoir (Q, 6 s, 900 de portée) sur un sbire à finir pour te toucher en même temps. Ta Vague de kunais (Q) ne porte qu'à 550 : reste derrière tes sbires et ne cherche pas l'échange de poke.",
+      "Niveau 3 : il a Ombre vivante (W), Taillade des ombres (E) et deux shurikens. Quand l'ombre part vers toi, recule hors de sa taillade : c'est elle qui ralentit, et le ralentissement prépare les deux shurikens.",
+      "Juste après ce combo, il n'a plus d'ombre et presque plus d'énergie. C'est ton moment : E1 quand il est sorti de sa vague, E2, Q, sors du cercle, auto renforcée, W pour l'énergie, Q.",
+      "Ne lance jamais ton W pour farmer ici. Au rang 1, environ 25 s sans nuage : c'est exactement ce qu'il attend pour son combo de niveau 3."
+    ],
+    "mid": [
+      "Niveau 6 : pendant le lancement et la ruée de la Marque de la mort, il est impossible à cibler. Attends qu'il réapparaisse dans ton dos, puis W : il ne te voit plus, ses sorts partent à l'aveugle et la marque explose plus faible.",
+      "S'il réapparaît sans ombre du W posée, E1 sur lui et retourne-le pendant que la marque tourne. Avec une ombre posée, il échange sa place dès que ton shuriken part : garde ton E.",
+      "Ton ultime ne s'échange pas contre le sien : garde-le pour après sa marque. Une fois la Marque de la mort utilisée, il l'attend près de deux minutes, et c'est ton R qui décide les fights suivants.",
+      "Après le niveau 11, ton ultime passe à 90 s de cooldown, le sien à 110 s. Note l'heure de sa marque et force les fights pendant qu'il ne l'a pas."
+    ],
+    "late": [
+      "En teamfight, il saute sur ton carry ou sur toi avec la Marque de la mort. Sablier de Zhonya juste avant l'explosion : la marque ne te fait rien et il reste sans ultime au milieu de ton équipe. Sans Sablier, W dès qu'il réapparaît.",
+      "En sidelane, il cherche le 1v1. Sans W ni ultime, ne l'affronte pas seul : recule vers ton équipe et laisse-le venir dans un fight à plusieurs."
+    ]
+  },
+  "trading": [
+    "Trade court quand son shuriken vient de partir sur la vague : Q, sors du cercle, auto renforcée, recule. Son Q a 6 s de cooldown, tu as le temps.",
+    "Pas de trade quand son ombre du W est posée près de toi : il échange sa place, la taillade de l'ombre te ralentit et tu prends deux shurikens sans pouvoir répondre.",
+    "Sous la moitié de tes PV, ses autos ajoutent les dégâts magiques de Mépris des faibles (P). À mi-vie, ne reste plus au corps à corps : farme au Q de loin.",
+    "Chaque fois que sa Taillade des ombres te touche, son W revient 3 s plus tôt. Reste hors de portée de sa taillade et sa fenêtre sans ombre dure plus longtemps."
+  ],
+  "killWindow": [
+    "Avant le 6 : Ombre vivante utilisée et lui entamé. Combo de niveau 3 avec Embrasement : sans ombre, il n'a plus que Saut éclair pour fuir.",
+    "Après le 6 : Marque de la mort et Ombre vivante en cooldown toutes les deux. All-in de niveau 6, R2 en dernier pour l'exécuter.",
+    "Il rate sa marque (ton W au bon moment, shurikens dans le vide) et reste à côté de toi : E1, R1, Q, R2 avant qu'il ne revienne sur son ombre."
+  ],
+  "enemyPlan": "Zed veut te poker au Shuriken-rasoir à travers ta vague, depuis 900 de portée, sans jamais s'approcher sans son ombre. Il attend que tu lances ton W pour farmer ou trader : sans nuage, son combo de niveau 3, ou sa Marque de la mort avec Embrasement au 6, te tue. S'il n'y arrive pas, il pousse et part chercher un kill sur un côté.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa sortie et la moitié de ses dégâts. Ombre partie : il ne peut plus échanger sa place ni doubler ses shurikens, c'est ta fenêtre de trade et d'all-in."
+    },
+    {
+      "key": "R",
+      "why": "Tant qu'il l'a, ton W reste dans ta poche. Utilisée, tu menaces à ton tour pendant près de deux minutes."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke. Shuriken parti dans la vague ou esquivé : 6 s pour ton trade court au Q et à l'auto renforcée."
+    }
+  ],
+  "mistakes": [
+    "Lancer le W pour farmer ou pour un petit trade : il all-in dès que le nuage est fini, et tu n'as plus rien contre son combo.",
+    "Lancer le W avant qu'il ait lancé son ultime : il attend la fin du nuage, puis te marque quand tu n'as plus de protection.",
+    "E1 sur lui alors qu'une ombre est posée : il échange sa place, ton shuriken part dans le vide et ton combo n'a plus d'entrée."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6, Zed lance la Marque de la mort sur toi. Quand utilises-tu Linceul nébuleux ?",
+      "a": "Quand il réapparaît dans ton dos : pendant le lancement et la ruée il est impossible à cibler. Dans le nuage, il ne te voit plus, ses sorts partent à l'aveugle et la marque explose plus faible."
+    },
+    {
+      "q": "Niveau 4, Zed vient de lancer Ombre vivante pour pousser la vague. Que fais-tu ?",
+      "a": "Tu comptes : 20 s au rang 1 avant son retour. Il ne peut plus fuir qu'au Saut éclair, c'est ta fenêtre pour le combo E1, E2, Q, auto, W, Q, avec Embrasement s'il est entamé."
+    },
+    {
+      "q": "Zed a lancé sa Marque de la mort il y a 30 s sans te tuer. Que fais-tu ?",
+      "a": "Tu prends l'initiative : il n'a plus d'ultime pendant environ une minute et demie. Attends que son ombre du W soit partie, puis E1, E2, Q, auto, R1, W, Q et R2 en dernier."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "v222-mobafire-26-14",
+    "iwontdominatelol-mobafire-akali-26-18",
+    "lolalytics-emerald-plus",
+    "lol-wiki-zed",
+    "wiki-zed-death-mark",
+    "wiki-zed-living-shadow",
+    "wiki-akali-ability-data",
+    "lol-wiki-seekers-armguard"
+  ]
+}

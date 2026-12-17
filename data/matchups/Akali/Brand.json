@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Brand",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (53,3 %, peu de parties) : sans dash, il ne te tient qu'avec Brûlure, et seulement si tu brûles. Brûlure partie, tu le tues.",
+  "keys": [
+    "Tu brûles et Brûlure (Q) est prête : mets un sbire entre vous, elle s'arrête sur le premier ennemi touché.",
+    "Brûlure partie, sur la vague ou ratée : E1, E2 et all-in. Il n'a ni dash ni autre contrôle dur.",
+    "Bouge dans ton nuage : Colonne de flammes (W) et les rebonds de Pyrolyse (R) te touchent même invisible."
+  ],
+  "danger": "Brûlure (Q) sur toi en flammes : 1,75 s d'étourdissement, le temps de poser les trois charges de Flammes (P). L'explosion suit 2 s après et prend un % de tes PV max.",
+  "window": "Brûlure ratée ou lancée sur la vague : 8 s au rang 1 sans étourdissement. Tu ne brûles pas, ou il a gaspillé Conflagration (E) : all-in complet.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il te vise avec Colonne de flammes (W) quand tu viens last-hit, et elle éclate un peu plus d'une demi-seconde après. Pas de côté dès que le cercle apparaît, last-hit à la Vague de kunais (Q).",
+      "Flammes (P) dure 4 s, et chaque sort touché ajoute une charge. Une seule charge suffit pour que Brûlure (Q) t'étourdisse : recule derrière tes sbires et laisse-la s'éteindre.",
+      "Conflagration (E) est ciblée : dans ton Linceul nébuleux (W), il ne peut pas la lancer sur toi. Elle se propage quand même depuis un sbire en feu à côté de toi.",
+      "Niveau 3 : Brûlure partie ? Lancer acrobatique (E), E2, Q, auto, W, Q avec Embrasement. Il n'a ni dash ni autre contrôle dur pour te répondre."
+    ],
+    "mid": [
+      "Niveau 6 : même règle. Brûlure en cooldown, all-in complet : E1, E2, Q, auto, R1, W, Q, R2. Brûlure prête et toi en flammes, garde ton R.",
+      "Pyrolyse (R) rebondit entre toi, ses sbires et lui, et touche même une cible invisible. Collée à lui, tu prends plusieurs rebonds : tue-le vite, ou sors.",
+      "Il pousse vite avec sa colonne et ses flammes qui se propagent, mais il n'a aucun dash. Prends la vague sous ta tour, pousse à ton tour, puis roam : il arrive toujours après toi.",
+      "Son pic, c'est le Sceptre de Rylai : ses sorts ralentissent et il commence à gagner les fights. Prends ton avance avant."
+    ],
+    "late": [
+      "En teamfight, ses flammes frappent en % des PV max et Pyrolyse rebondit sur les groupes. N'entre pas au milieu de trois ennemis en feu : attends qu'il ait lancé son ultime.",
+      "Il reste derrière et lance tout sur le premier qui approche. Entre de flanc après sa Brûlure : immobile et fragile, c'est une très bonne première cible.",
+      "Trois charges sur toi : éloigne-toi de tes alliés, l'explosion de son passif touche tout ce qui est autour de toi."
+    ]
+  },
+  "trading": [
+    "Pas de trade moyen : soit un échange très court sur une Brûlure ratée, soit l'all-in complet. Rester à mi-distance en feu, c'est lui offrir ses trois charges.",
+    "Brûlure ratée : Vague de kunais, sors du cercle, auto renforcée. S'il descend sous la moitié de sa vie, enchaîne E1, E2 et finis-le avec Embrasement.",
+    "Tu brûles et sa Brûlure est prête : colle-toi derrière un sbire, sur le côté. Reculer en ligne droite à découvert, c'est prendre l'étourdissement dans le dos.",
+    "Quand tu poses ton W, il recule et garde sa Brûlure pour ta sortie du nuage. Ressors derrière un sbire, ou attends qu'il la lance ailleurs."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Brûlure en cooldown, toi au-dessus de la moitié de ta vie. E1, E2, Q, auto, W, Q, Embrasement. Ne ressors pas avant qu'il soit mort.",
+    "Niveau 6 : Brûlure partie. Combo complet, R2 en dernier : il n'a rien pour te repousser, et seulement Saut éclair pour fuir.",
+    "Il a vidé ses trois sorts sur la vague pour pousser : il ne lui reste que ses autos. C'est le kill le plus simple de la lane."
+  ],
+  "enemyPlan": "Brand veut te brûler de loin : colonne de flammes chaque fois que tu last-hit, Conflagration si tu approches, puis Brûlure pour t'étourdir dès que tu es en flammes. Trois sorts touchés, et son passif explose 2 s plus tard. Il recule dès que tu poses ton nuage et garde sa Brûlure pour ta sortie. Au 6, Pyrolyse finit le combat.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Son seul étourdissement, et seulement si tu brûles. Parti, tu as 8 s au rang 1 pour all-in sans risque d'être bloquée."
+    },
+    {
+      "key": "E",
+      "why": "Ciblée : elle t'enflamme à coup sûr et prépare l'étourdissement. En cooldown, il doit toucher sa colonne pour pouvoir t'étourdir."
+    },
+    {
+      "key": "R",
+      "why": "Ses rebonds te trouvent même dans le nuage et font très mal dans un combat qui dure. Utilisé, tu peux rester sur lui plus longtemps."
+    }
+  ],
+  "mistakes": [
+    "Rester immobile dans ton nuage : sa colonne et les rebonds de son ultime te touchent quand même.",
+    "Engager en flammes avec sa Brûlure prête : étourdie 1,75 s, tu prends ses trois charges et l'explosion.",
+    "Te battre collée à tes alliés avec trois charges sur toi : l'explosion de son passif les touche aussi."
+  ],
+  "quiz": [
+    {
+      "q": "Tu brûles et sa Brûlure est prête. Que fais-tu ?",
+      "a": "Tu mets un sbire entre vous, sur le côté : Brûlure s'arrête sur le premier ennemi touché. Tu attends que les flammes s'éteignent (4 s) ou qu'il la lance."
+    },
+    {
+      "q": "Ton nuage te protège-t-il de lui ?",
+      "a": "Seulement de Conflagration, qui est ciblée. Sa colonne frappe en zone, et Pyrolyse rebondit même sur une cible invisible. Bouge dans le nuage, ne t'y arrête pas."
+    },
+    {
+      "q": "Quand l'all-in passe-t-il ?",
+      "a": "Brûlure partie, sur la vague ou ratée : 8 s au rang 1 sans étourdissement. E1, E2, Q, auto, W, Q, et R dès le 6 : il n'a ni dash ni autre contrôle dur."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "burnvictim-mobafire-brand-mid-25-20",
+    "lolalytics-emerald-plus",
+    "lol-wiki-brand",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

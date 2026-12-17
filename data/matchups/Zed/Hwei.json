@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Hwei",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup (50 %) : ses trois contrôles du E t'attendent au bout de chaque engage, mais il n'a aucun dash. Tourment parti, ton combo passe.",
+  "keys": [
+    "N'entre qu'après un Tourment, peur, œil ou mâchoires : ils partagent le cooldown de son Sujet : Tourments (E), 12 s au rang 1.",
+    "Poke W, E, Q quand ses Désastres, les sorts de son Q, viennent de partir : sans dash, il n'esquive pas tes deux shurikens.",
+    "Touché par deux de ses sorts, sors tout de suite de la Signature du Visionnaire (P) qui apparaît sous toi."
+  ],
+  "danger": "Visage effroyable (EQ) : une peur en ligne, arrêtée par le premier ennemi touché. Effrayé, tu ne lances plus rien, ni W ni retour de R, et il enchaîne ses Désastres.",
+  "window": "Un Tourment parti, peur, œil ou mâchoires : 12 s au rang 1 sans contrôle. W, E, Q, ou R s'il est entamé : il n'a aucun dash. Ses Désastres partis aussi, c'est gratuit.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "cleanse"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Manteau de la nuit en 2e objet, comme le conseillent AikoPanda et le guide : son bouclier bloque le prochain sort, souvent la peur gardée pour ton engage."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Feu dévastateur (QQ) explose sur le premier ennemi touché et éclabousse autour. Ne te colle pas au sbire visé, last-hit au Shuriken-rasoir (Q) de loin.",
+      "Ses Désastres, les sorts de son Sujet : Désastres (Q), ont 10 s de cooldown au rang 1. Lancés sur la vague, il ne peut plus te punir : W à côté de lui, E, Q, et recule.",
+      "Signature du Visionnaire (P) : son deuxième sort qui te touche fait apparaître une signature sous toi, qui explose peu après. Sors-en au lieu de finir ton trade.",
+      "Niveau 3 : Tourment parti et lui entamé, all-in W, E, Q, auto. S'il te fait peur ou t'immobilise en plein combo, Purge enlève les deux : purge, puis finis."
+    ],
+    "mid": [
+      "Niveau 6 : Vision de désespoir (R) s'accroche au premier champion touché, le ralentit de plus en plus pendant 3 s, puis explose. Esquive le tir sur le côté.",
+      "Ta Marque de la mort seulement quand un Tourment est parti. Sinon tu apparais à côté de lui, il te fait peur à bout portant, et tu ne peux plus revenir sur ton ombre.",
+      "Œil des abysses (EW) : un œil posé au sol vise le champion le plus proche, puis tire une immobilisation. Immobilisé, ton W ne t'échange plus : reste loin de l'œil.",
+      "Il nettoie la vague de loin au Champ de lave (QE). Avec le Cyclosabre voltaïque, prends la vague et descends bot quand il a dépensé son Tourment : sans dash, il te suit mal."
+    ],
+    "late": [
+      "En teamfight, il arrose de loin derrière sa frontline et garde un Tourment pour celui qui plonge. Attends que la peur ou les mâchoires partent sur un allié, puis R depuis le flanc.",
+      "Les Mâchoires chatoyantes (EE) se referment après un court délai et attirent au centre. Si la zone apparaît sous toi, sors-en avant de lancer ton combo."
+    ]
+  },
+  "trading": [
+    "Poke W, E, Q quand ses Désastres viennent de partir : il n'a ni dash ni moyen d'esquiver tes deux shurikens.",
+    "Arrive de biais, un sbire dans l'axe : Visage effroyable s'arrête sur le premier ennemi touché.",
+    "Ne reste pas à mi-distance à encaisser Feu dévastateur et Éclair enflammé (QW). Sois hors de sa portée, ou sur lui quand le Tourment est parti.",
+    "Éclair enflammé tombe après un délai et fait plus mal à une cible isolée ou immobilisée. Bouge dès que tu vois la zone, surtout quand tu es entamé."
+  ],
+  "killWindow": [
+    "Avant le 6 : Tourment parti et lui sous la moitié. W, E, Q, auto : il lui reste l'Étang (WW), un bouclier de zone, et le Ruisseau (WQ) pour courir.",
+    "Après le 6 : Tourment parti. R, auto, E, Q, puis retour sur ton ombre de R. Avec Purge prête, tu peux forcer même s'il garde la peur : purge et termine.",
+    "Il rate Visage effroyable sur toi : 12 s au rang 1 sans contrôle. C'est ta meilleure fenêtre de la lane, ne la laisse pas passer."
+  ],
+  "enemyPlan": "Hwei veut te tenir à distance : poke au Feu dévastateur, vague poussée au Champ de lave, et un Tourment gardé pour le moment où tu engages. S'il te fait peur ou t'immobilise, il enchaîne Éclair enflammé et sa Signature. Au 6, il t'accroche Vision de désespoir pour te ralentir, et il attend ta Marque de la mort pour te faire peur à l'arrivée.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Peur, œil, mâchoires : un seul cooldown, 12 s au rang 1. Parti, tu peux R ou all-in : il n'a pas de dash."
+    },
+    {
+      "key": "Q",
+      "why": "Tout son poke. Parti sur la vague, 10 s au rang 1 pour ton W, E, Q sans riposte."
+    },
+    {
+      "key": "R",
+      "why": "Te ralentit puis explose sur toi. Tant qu'il l'a, un all-in raté ne se rattrape pas à pied."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort avec ses Tourments disponibles : peur à ton arrivée, et tu ne rejoins plus ton ombre.",
+    "Rester sur sa Signature pour finir ton trade : l'explosion sous tes pieds te fait perdre l'échange.",
+    "Avancer en ligne droite sans sbire devant toi : Visage effroyable te touche à coup sûr."
+  ],
+  "quiz": [
+    {
+      "q": "Hwei lance Visage effroyable sur ta vague. Que fais-tu ?",
+      "a": "Tu entres : peur, œil et mâchoires partagent un seul cooldown, 12 s au rang 1. W, E, Q, ou R s'il est entamé : il n'a aucun dash."
+    },
+    {
+      "q": "Pourquoi Purge plutôt qu'Embrasement contre Hwei ?",
+      "a": "Ses contrôles sont une peur et une immobilisation, et Purge enlève les deux. Tu peux forcer ton all-in même s'il garde un Tourment, comme le conseille V222."
+    },
+    {
+      "q": "Quel objet te rend cette lane plus simple ?",
+      "a": "Le Manteau de la nuit en 2e objet : son bouclier bloque le prochain sort, souvent la peur qu'il gardait pour ton engage."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-hwei",
+    "wiki-cleanse"
+  ]
+}

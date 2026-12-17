@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Naafiri",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup : tu la pokes de plus loin, elle veut t'all-in au 6 avec sa meute. Garde ton W pour sa ruée, ton ultime pour après son Appel de la meute.",
+  "keys": [
+    "Esquive la première de ses Dagues des Darkin (Q) : saigné, tu prends la seconde plus fort et elle se soigne.",
+    "Au 6, garde ton W pour Hallali (R) : à son arrivée, W derrière toi, échange, Q puis E. L'ombre reste sur elle.",
+    "Marque de la mort après son Appel de la meute (W) : impossible à cibler pendant 1 s, il esquive ta ruée."
+  ],
+  "danger": "Hallali (R) au 6 : elle te révèle et fonce sur toi avec sa meute depuis 900 de portée, puis Appel de la meute (W) renforce ses dégâts. Sans ton W, tu ne sors plus.",
+  "window": "Appel de la meute en cooldown, 26 s au rang 1 : plus d'esquive ni de bonus de dégâts. Encore mieux quand sa meute vient de mourir ou que son Éviscération (E) est partie.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Dagues des Darkin (Q) part en deux temps. La première fait saigner, la seconde frappe plus fort une cible qui saigne et la soigne. Sa meute saute sur ce qu'elle touche : esquive la première.",
+      "Ses chiens prennent le double de dégâts de tes autos. Quand ils te sautent dessus, tue-les à l'auto avant de taper Naafiri : chaque chien mort lui retire des dégâts.",
+      "Niveau 3 : Éviscération (E) est sa ruée, et elle rappelle et soigne toute sa meute. Juste après, elle n'a plus de ruée : trade W, E, Q.",
+      "Tu la pokes de plus loin : Q quand elle s'avance pour last-hit. Sa meute ne vient sur toi que si elle te touche."
+    ],
+    "mid": [
+      "Niveau 6 : Hallali canalise 0,75 s en te révélant, puis elle fonce sur toi. Garde ton W pour son arrivée : W derrière toi, échange, Q puis E, et la taillade de l'ombre la ralentit.",
+      "Elle garde Appel de la meute pour esquiver ton combo : impossible à cibler pendant 1 s. Ta Marque de la mort après, pas avant.",
+      "Elle n'a aucun contrôle dur : rien ne bloque ton W ni ton retour de R. Tant que tu gardes une ombre, son all-in ne te piège pas.",
+      "Hallali se relance après une élimination : en escarmouche, elle enchaîne les cibles. Ping quand elle quitte la lane, et suis-la."
+    ],
+    "late": [
+      "En teamfight, elle plonge un carry avec Hallali et active sa meute. Laisse-la dépenser son W, puis Marque de la mort sur elle ou sur leur backline.",
+      "Les tirs de tour tuent ses chiens d'un coup : sous ta tour, son all-in perd vite sa meute. Défends-toi là plutôt qu'en pleine rivière.",
+      "Elle est fragile comme toi : sans W, elle meurt à ton combo. Ne la duel pas au milieu de sa meute sans ton ombre pour ressortir."
+    ]
+  },
+  "trading": [
+    "Trade W, E, Q quand ses deux dagues sont parties, 9 s au rang 1 : sans dague, sa meute n'a pas de cible.",
+    "Chiens sur toi : autos dessus d'abord, ils prennent double dégâts. Ensuite seulement le trade sur elle.",
+    "Elle active Appel de la meute pendant l'échange : recule. Pendant 5 s, elle tape plus fort avec deux chiens en plus. Reviens après.",
+    "Ne tape pas un chien entamé si elle a son Éviscération : la ruée soigne toute sa meute, et tu as tapé pour rien."
+  ],
+  "killWindow": [
+    "Avant le 6 : Appel de la meute en cooldown et meute morte ou entamée, elle sous la moitié de ses PV. W, E, Q, autos et Embrasement.",
+    "Au 6 : elle a utilisé Hallali et Appel de la meute sur toi. Marque de la mort, Embrasement, combo, puis retour sur ton ombre : elle n'a plus d'esquive.",
+    "Elle avance sur toi à l'Éviscération : elle n'a plus de ruée pour fuir. Si son W est parti aussi, va au bout."
+  ],
+  "enemyPlan": "Naafiri veut te toucher avec ses dagues pour lancer sa meute sur toi, puis te finir avec Éviscération. Au 6, elle te désigne avec Hallali, arrive avec tous ses chiens et garde Appel de la meute pour esquiver ton combo ou ta Marque de la mort. Si la lane ne donne rien, elle pousse et part chercher un kill sur un côté.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son esquive et son bonus de dégâts. En cooldown, ta Marque de la mort et ton combo la touchent en entier."
+    },
+    {
+      "key": "R",
+      "why": "Son entrée de 900 de portée. Disponible : garde ton W. Utilisé : elle n'a plus d'entrée de loin pour te surprendre."
+    },
+    {
+      "key": "E",
+      "why": "Sa ruée, qui soigne toute la meute. Utilisée pour avancer, elle n'a plus de sortie et ses chiens restent bas."
+    }
+  ],
+  "mistakes": [
+    "Prendre ses deux dagues : saigné, la seconde frappe plus fort, la soigne et lance sa meute sur toi.",
+    "Lancer la Marque de la mort avec son W prêt : elle devient impossible à cibler et ta ruée ne marque rien.",
+    "Poker au W quand Hallali est prête : elle arrive sur toi et tu n'as plus d'ombre pour sortir."
+  ],
+  "quiz": [
+    {
+      "q": "Naafiri canalise Hallali sur toi. Que fais-tu ?",
+      "a": "Tu gardes ton W pour son arrivée : W derrière toi, échange, Q puis E. Elle n'a aucun contrôle dur pour t'empêcher d'échanger avec ton ombre."
+    },
+    {
+      "q": "Pourquoi attendre son Appel de la meute avant ta Marque de la mort ?",
+      "a": "Il la rend impossible à cibler pendant 1 s : lancé pendant ta ruée, ta marque ne s'applique pas. Après, elle n'a plus d'esquive pendant 26 s au rang 1."
+    },
+    {
+      "q": "Pourquoi taper ses chiens à l'auto avant elle ?",
+      "a": "Ils prennent double dégâts des autos de mêlée et font une grosse part de ses dégâts. Sans meute, son trade et son all-in perdent beaucoup."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-naafiri",
+    "wiki-zed-death-mark"
+  ]
+}

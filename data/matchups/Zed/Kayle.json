@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Kayle",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable avant le 6 : elle est au corps à corps, sans dash ni contrôle dur. Ensuite elle scale et garde son ultime pour ta marque : prends ton avance tôt.",
+  "keys": [
+    "Niveaux 1 à 5 : Q sur elle à chaque sbire qu'elle vient chercher, et W, E, Q dès qu'Incandescence (Q) est partie.",
+    "Au 6, garde ta Marque de la mort (R) pour après son Jugement divin (R) : invulnérable, elle annule ton combo.",
+    "Transforme ton avance avant son niveau 11 : roams bot, plaques, dragons. Plus la partie dure, plus elle est forte."
+  ],
+  "danger": "Jugement divin (R) : 2,5 s d'invulnérabilité sur elle ou sur la cible que tu marques. Ton combo ne fait rien, et les épées tombent autour de la cible à la fin.",
+  "window": "Avant le 6 : à chaque sbire qu'elle prend au contact, et quand Incandescence (Q) est partie, 10 s au rang 1. Après : Jugement divin (R) parti, long cooldown.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle est au corps à corps et last-hit de loin avec Lame de feu stellaire (E), une auto renforcée à 550. Shuriken-rasoir (Q) sur elle dès qu'elle avance pour un sbire.",
+      "Incandescence (Q) est un tir en ligne qui ralentit et réduit tes résistances. Esquive-la sur le côté : ratée, elle n'a plus rien pour te ralentir pendant 10 s au rang 1.",
+      "Niveau 3 : W à côté d'elle, E, Q, puis recule. N'échange pas d'autos : Ascension divine (P) lui donne de la vitesse d'attaque à chaque coup.",
+      "Elle veut garder ses PV jusqu'au 6, quitte à perdre des sbires. Prends-lui la vague : chaque niveau de retard repousse ses paliers 6, 11 et 16."
+    ],
+    "mid": [
+      "Niveau 6 : ses attaques passent à distance et elle a Jugement divin (R), 140 s de cooldown au rang 1. Le guide Kayle de DesperateNasus lui conseille de le garder contre ton ultime.",
+      "Marque-la après son ultime. Si elle le lance sur elle pendant ta marque, recule hors des épées : ton R revient avant le sien, 120 s contre 140 s au rang 1.",
+      "Bénédiction céleste (W) la soigne et la fait courir, 15 s de cooldown. Garde l'Embrasement pour ce moment : il réduit son soin.",
+      "Avant son niveau 11, sors de la lane : roam bot, plaques, dragons. À 11, ses attaques lancent des vagues de feu et elle devient bien plus dure à approcher."
+    ],
+    "late": [
+      "En teamfight, elle pose Jugement divin sur l'allié que tu marques. Entame ta cible avec W, E, Q et garde le R pour après son ultime, ou vise une cible loin d'elle.",
+      "Sans dash ni contrôle dur, elle est une bonne cible une fois son ultime parti. Arrive depuis le brouillard : de face, elle gagne les longs échanges à distance."
+    ]
+  },
+  "trading": [
+    "Trade à chaque last-hit au corps à corps : avant le 6, elle doit venir à ta portée, toi tu la touches à 900.",
+    "Esquive Incandescence avant d'engager : touché, tu es ralenti et tes résistances baissent pendant tout son trade.",
+    "Pas d'échange d'autos : elle gagne en vitesse d'attaque à chaque coup, et Lame de feu stellaire fait plus mal quand il te manque des PV.",
+    "Après son 6, elle te tape à distance pendant que tu farmes. Reste hors de sa portée, ou W, E, Q et recule : jamais à mi-distance."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : elle entamée, Incandescence partie. W, E, Q, auto, Embrasement : il réduit le soin de Bénédiction céleste, sa seule réponse.",
+    "Après le 6 : Jugement divin parti. R, auto, E, Q, Embrasement, puis retour sur ton ombre de R : elle n'a ni dash ni contrôle dur.",
+    "Elle se rend invulnérable pour survivre à ton trade : recule hors des épées, attends la fin des 2,5 s, puis reviens si tu as encore ton W."
+  ],
+  "enemyPlan": "Kayle veut traverser la lane sans donner de kill : last-hit à distance avec Lame de feu stellaire, soin de Bénédiction céleste, et patience jusqu'aux niveaux 6, 11 et 16. Au 6, elle garde Jugement divin pour annuler ta Marque de la mort. Plus tard, elle le pose sur l'allié que tu veux tuer et te bat à distance dans les longs échanges.",
+  "track": [
+    {
+      "key": "R",
+      "why": "2,5 s d'invulnérabilité sur elle ou un allié : ton combo ne fait rien. Parti, long cooldown sans défense."
+    },
+    {
+      "key": "Q",
+      "why": "Tir en ligne qui ralentit et réduit tes résistances. Raté, 10 s au rang 1 sans rien pour te décoller."
+    },
+    {
+      "key": "W",
+      "why": "Soin et vitesse, 15 s de cooldown. Dépensé pour tenir la lane, ton prochain all-in passe en entier."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort alors qu'elle a Jugement divin : invulnérable, ton combo ne fait rien, et ton R part pour 120 s.",
+    "La laisser farmer avant le 6 : c'est là que tu la domines, et elle gagne les parties longues.",
+    "Rester dans le cercle de Jugement divin pour finir : elle est invulnérable, toi non, et les épées tombent à la fin."
+  ],
+  "quiz": [
+    {
+      "q": "Tu la marques au niveau 7 et elle lance Jugement divin sur elle. Que fais-tu ?",
+      "a": "Recule hors du cercle : elle est invulnérable 2,5 s et les épées tombent à la fin. Ton R revient avant le sien, 120 s contre 140 s au rang 1 : la prochaine fois, elle n'aura plus de défense."
+    },
+    {
+      "q": "Pourquoi la lane est-elle à toi avant le 6 ?",
+      "a": "Elle est au corps à corps, sans dash ni contrôle dur. Chaque last-hit l'oblige à venir à portée de ton shuriken et de ton W, E, Q."
+    },
+    {
+      "q": "Pourquoi garder Embrasement contre elle ?",
+      "a": "Il réduit le soin de Bénédiction céleste, sa seule façon de survivre à ton all-in avant le 6."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "desperatenasus-mobafire-kayle",
+    "lolalytics-emerald-plus",
+    "lol-wiki-kayle"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Pantheon",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (46,6 %) : avant le 6, sa lance et son étourdissement ciblé gagnent les trades. Arrive au 6 avec ta vie : ensuite, c'est toi qui le dépasses.",
+  "keys": [
+    "Lance astrale (Q) lancée de loin repart sur tout son cooldown : avance et prends l'espace à ce moment-là.",
+    "Assaut martial (W) est ciblé : dans ton Linceul nébuleux (W), il ne peut pas sauter sur toi. Garde-le pour son engage.",
+    "Égide impénétrable (E) levée face à toi : ne tape plus de face. Attends 1,5 s, ou passe dans son dos au R1."
+  ],
+  "danger": "Assaut martial (W) : étourdissement ciblé d'une seconde, triple coup si Ardeur mortelle (P) est chargée, puis Lance astrale (Q), plus forte sous 20 % de tes PV.",
+  "window": "Assaut martial parti (13 s au rang 1) et Égide impénétrable (E) utilisée : il n'a plus ni contrôle dur ni protection. All-in, avec ton R dès le 6.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il commence avec Ardeur mortelle (P) chargée, son premier sort est renforcé. Sa Lance astrale (Q) lancée porte bien plus loin que ta Vague de kunais (Q) : last-hit de loin, laisse les sbires trop avancés.",
+      "Niveau 2 : il a Assaut martial (W), un saut ciblé qui étourdit 1 s. Pose Linceul nébuleux (W) dès qu'il s'avance pour sauter : il ne peut pas cibler une Akali invisible.",
+      "Niveaux 3 à 5 : ne trade que si son W vient de sortir. Q, sors du cercle, auto renforcée, recule. S'il lève l'Égide impénétrable (E) face à toi, arrête : rien de face ne passe pendant 1,5 s.",
+      "Ne reste jamais en lane sous 20 % de PV : sa lance fait bien plus mal sur une cible basse, et elle part de très loin."
+    ],
+    "mid": [
+      "Niveau 6 : ton all-in suit un ordre. Son W part, ton premier trade fait sortir l'Égide, puis E1, E2, Q, auto, R1 par-dessus lui, W, Q, R2 en dernier.",
+      "L'Égide ne bloque que ce qui vient de la direction où il regarde. R1 par-dessus lui te place dans son dos : tes dégâts suivants passent.",
+      "Météore (R) : il s'envole vers une autre lane et ne retombe qu'après plus de 4 s. Ping dès qu'il disparaît, pousse et prends ses plaques. Il en a pour 180 s au rang 1.",
+      "Survis jusqu'aux niveaux 6 et 7 sans être trop basse : ensuite ton burst dépasse le sien, et c'est toi qui forces les trades."
+    ],
+    "late": [
+      "En teamfight, il saute sur un carry avec son étourdissement ciblé. Entre après l'avoir vu partir sur quelqu'un d'autre : il n'a pas d'autre contrôle dur.",
+      "S'il lève l'Égide pour protéger sa backline, ne tape pas de face : change de cible ou passe derrière lui au R1.",
+      "Il pèse surtout en début de partie, toi plus tard. Ne lui offre pas de pick en sidelane avant tes deux objets."
+    ]
+  },
+  "trading": [
+    "Fenêtre : il jette sa lance de loin. Plein cooldown (11 s au rang 1) : avance, Vague de kunais, sors du cercle, auto renforcée, recule.",
+    "Lance tapée de près : 60 % de son cooldown remboursé. Ne reste pas au contact à échanger des autos : trade court et ressors.",
+    "Ne lance pas ton Q de face sur son Égide, il ne fait rien. Attends qu'elle tombe, ou lance ton combo depuis son dos.",
+    "Assaut martial disponible : reste hors de sa portée ou garde ton W prêt. Dès qu'il le lance sur un sbire ou dans le vide, c'est ton trade."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : W et Égide partis, toi au-dessus de la moitié de ta vie. E1, E2, Q, auto, W, Q avec Embrasement.",
+    "Niveau 6 : mêmes conditions. E1, E2, Q, auto, R1 par-dessus lui, W, Q, puis R2 quand il est bas.",
+    "Il plonge sous ta tour : son Égide ne bloque pas les tirs de la tour. Passe dans son dos et frappe pendant que la tour tape."
+  ],
+  "enemyPlan": "Pantheon veut te tuer avant le 6. Il t'use à la lance de loin, puis saute avec Assaut martial : étourdissement, triple coup du passif, Lance astrale, Embrasement. Si tu ripostes, il lève l'Égide face à toi et annule tes dégâts. Au 6, il pousse la vague et s'abat sur une autre lane avec Météore.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Étourdissement ciblé qui lance son all-in. En cooldown (13 s au rang 1), il ne peut plus engager ni t'arrêter."
+    },
+    {
+      "key": "E",
+      "why": "Bloque tout ce qui vient de face pendant 1,5 s. Utilisée, il encaisse ton combo complet."
+    },
+    {
+      "key": "R",
+      "why": "Roam de très loin, 180 s au rang 1. Il disparaît : ping tes lanes. Utilisé, c'est toi qui choisis les roams."
+    }
+  ],
+  "mistakes": [
+    "Lancer ton combo de face dans l'Égide : 1,5 s de dégâts perdus, et il te frappe en sortie.",
+    "Rester à portée de son W sans ton Linceul nébuleux disponible : étourdie, tu prends tout son combo.",
+    "Chercher le kill avant le 6 parce qu'il est entamé : sans ton ultime, il gagne le trade long."
+  ],
+  "quiz": [
+    {
+      "q": "Il s'avance pour sauter avec Assaut martial. Ta réponse ?",
+      "a": "Linceul nébuleux : invisible, tu ne peux plus être ciblée, et son saut ne part pas. Tu gardes ta vie pour le trade suivant."
+    },
+    {
+      "q": "Il lève son Égide face à toi pendant ton all-in. Que fais-tu ?",
+      "a": "Tu arrêtes de taper de face. R1 par-dessus lui pour passer dans son dos, ou recule et attends 1,5 s qu'elle tombe."
+    },
+    {
+      "q": "Il jette sa lance de très loin. Que fais-tu ?",
+      "a": "Tu avances : lancée de loin, elle repart sur tout son cooldown, 11 s au rang 1. Prends l'espace et trade court."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-pantheon",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Lissandra",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : tu la piques de loin avec ton ombre, mais Tombeau polaire (R) t'empêche presque toujours de la tuer seul. Farme, garde ta Purge, gagne ailleurs.",
+  "keys": [
+    "Trade de loin : ombre à côté d'elle, E, Q. Ne réactive pas le W tant que son Cercle de givre (W) est prêt.",
+    "Pas de Marque de la mort sur elle avec Tombeau polaire (R) disponible : elle se met dans la glace ou t'étourdit.",
+    "Purge pour son immobilisation ou son étourdissement, jamais pour un ralentissement de son Q."
+  ],
+  "danger": "Cercle de givre (W) puis Tombeau polaire (R) à ton arrivée au W ou au R : immobilisé, tu ne peux plus revenir sur ton ombre, puis étourdi pendant que son jungler arrive.",
+  "window": "Cercle de givre et Tombeau polaire en cooldown, 10 s et 120 s au rang 1 : là seulement tu entres. Avant, contente-toi du trade de loin avec ton ombre.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "cleanse"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Sandales de Mercure à la place des Bottes de lucidité : elles raccourcissent son immobilisation et son étourdissement, et réduisent ses dégâts magiques."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : last-hit au Shuriken-rasoir (Q), sur le côté de ta vague. Son Éclat de glace (Q) éclate sur le premier ennemi touché puis continue en s'élargissant : aligné derrière tes sbires, tu prends le poke et le ralentissement.",
+      "Son Cercle de givre (W) n'immobilise que ce qui est autour d'elle. Reste hors de cette zone : ton trade se fait avec l'ombre posée à côté d'elle, toi à distance.",
+      "Niveau 3 : W à côté d'elle, E, Q, sans réactiver le W. La taillade de l'ombre la ralentit et les deux shurikens touchent, pendant que toi tu restes hors de portée de son W.",
+      "Elle pousse vite et te garde sous ta tour. Ne perds pas de PV pour un sbire : à mi-vie, son Chemin glacial (E) et son jungler suffisent pour te tuer."
+    ],
+    "mid": [
+      "Niveau 6 : pas de Marque de la mort (R) sur elle avec ses sorts prêts. Si elle se met dans la glace avant la fin de ta ruée, la marque ne s'applique pas. Sinon, Cercle de givre et Tombeau polaire (R) t'attendent derrière elle.",
+      "Immobilisé par son W, tu ne peux plus échanger avec l'ombre du W. Purge retire l'immobilisation comme l'étourdissement : garde-la pour ce moment, puis ressors par une ombre.",
+      "Ton plan : pique-la au Q pendant qu'elle farme, prends ta vague, puis roam bot avec ton ultime. Seule, elle a toujours de quoi survivre à ton combo.",
+      "Avec son jungler, elle arrive au Chemin glacial (E) puis enchaîne W et R sur toi. Si leur jungler n'est pas visible, ne dépasse pas le milieu de la lane."
+    ],
+    "late": [
+      "En teamfight, elle engage au Chemin glacial puis pose Cercle de givre et Tombeau polaire sur ton équipe. Attends que son W et son R soient partis, puis entre sur leurs carries, pas sur elle.",
+      "Si elle garde Tombeau polaire, c'est pour toi à la sortie de ta marque : vise une cible hors de ses 550 de portée d'ultime, ou garde ta Purge pour l'étourdissement."
+    ]
+  },
+  "trading": [
+    "Ton trade : ombre à côté d'elle, E, Q, toi à distance. Son Cercle de givre (W) ne touche que ce qui l'entoure : il ne lui reste que l'Éclat de glace (Q) pour te répondre.",
+    "Esquive l'Éclat de glace par un pas de côté, pas en reculant derrière tes sbires : il éclate sur le premier touché et les éclats continuent derrière.",
+    "Cercle de givre lancé sur la vague : 10 s au rang 1. Tu peux allonger le trade avec une auto, mais recule avant son retour et garde ton W pour sortir."
+  ],
+  "killWindow": [
+    "Seul : Cercle de givre et Tombeau polaire en cooldown, Chemin glacial aussi pour qu'elle ne fuie pas. Sinon, poke et farme : tu n'as pas d'Embrasement pour finir.",
+    "Avec ton jungler : laisse-le prendre son W et son ultime, puis Marque de la mort, E, Q. Purge prête si le Tombeau polaire arrive sur toi."
+  ],
+  "enemyPlan": "Lissandra veut te piquer à l'Éclat de glace à travers tes sbires, pousser pour te garder sous ta tour, et attendre que tu arrives sur elle au W ou au R pour t'immobiliser au Cercle de givre et t'étourdir au Tombeau polaire. Avec son jungler, elle arrive au Chemin glacial. Seule face à ta marque, elle se met dans la glace.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Étourdissement à ta sortie de marque, ou glace qui annule ta marque. Disponible, pas de Marque de la mort sur elle."
+    },
+    {
+      "key": "W",
+      "why": "Immobilisation autour d'elle qui bloque ton échange d'ombre. Lancé sur la vague, 10 s au rang 1 pour allonger ton trade."
+    },
+    {
+      "key": "E",
+      "why": "Son déplacement, pour engager avec son jungler comme pour fuir. En cooldown, elle ne t'échappe pas et ne te saute pas dessus."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Marque de la mort sur elle avec son Tombeau polaire (R) prêt : elle se met dans la glace avant ta ruée et la marque ne s'applique pas, ou elle t'étourdit à l'arrivée.",
+    "Réactiver le W pour aller sur elle avec son Cercle de givre (W) prêt : immobilisé à ses pieds, tu ne peux plus revenir sur ton ombre.",
+    "Gaspiller la Purge sur le ralentissement de son Éclat de glace (Q) : elle sert pour l'immobilisation et l'étourdissement de sa chaîne."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi Purge et Sandales de Mercure contre Lissandra ?",
+      "a": "Sa chaîne Cercle de givre puis Tombeau polaire t'immobilise et t'étourdit à ton arrivée. Purge retire les deux et te rend ton ombre pour ressortir. Les Sandales raccourcissent ses contrôles."
+    },
+    {
+      "q": "Tu lances ta Marque de la mort et elle se met dans la glace avant la fin de ta ruée. Que se passe-t-il ?",
+      "a": "La marque ne s'applique pas : elle est impossible à cibler à la fin de ta ruée. Ton ultime est gaspillé. Attends qu'elle ait utilisé Tombeau polaire, ou joue ton ultime sur une autre lane."
+    },
+    {
+      "q": "Comment trader sans prendre son Cercle de givre ?",
+      "a": "Ombre posée à côté d'elle, taillade, shuriken, et tu ne réactives pas le W. Son W n'immobilise que ce qui l'entoure : toi, tu restes à distance."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-lissandra",
+    "lol-wiki-zed",
+    "wiki-cleanse"
+  ]
+}

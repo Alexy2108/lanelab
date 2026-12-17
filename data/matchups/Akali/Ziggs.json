@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Ziggs",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup : il pousse et te bombarde, tu ne le laneras pas vraiment. Charge explosive gaspillée, c'est un kill. 56 % aux stats, mais sur peu de parties.",
+  "keys": [
+    "Esquive Bombe rebondissante (Q) sur le côté, pas en reculant : elle rebondit jusqu'à deux fois dans l'axe.",
+    "Fais sortir Charge explosive (W) avant ton all-in : elle te repousse et coupe ton E2 ou tes ruées de R.",
+    "Il pousse sous ta tour : farme au Q sans paniquer, puis punis le Ziggs avancé dont la Charge est partie."
+  ],
+  "danger": "Charge explosive (W) te repousse jusqu'à 500 unités et coupe ton E2 ou tes ruées de Maîtrise absolue (R). Lui part à l'opposé, et tu repars sous ses bombes.",
+  "window": "Charge explosive lancée, sur la vague, ta tour ou toi : un peu moins de 20 s au rang 1. Ou sa mana sous 80 : il ne peut plus la lancer. E1, E2 et all-in.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il te bombarde à chaque sbire. Last-hit à la Vague de kunais (Q), derrière ta vague mais à l'écart des sbires, et laisse le Bouclier de Doran encaisser.",
+      "Bombe rebondissante (Q) rebondit jusqu'à deux fois dans l'axe du lancer et explose au contact : décale-toi sur le côté plutôt que de reculer.",
+      "Niveaux 3 à 5 : pas d'all-in tant qu'il a Charge explosive (W). Fais-la sortir en avançant au Q, sans gaspiller ton E : dès qu'elle part, E1, E2 et all-in.",
+      "Regarde sa mana : sa Charge coûte 80. Un Ziggs presque à sec n'a plus de défense, même si le sort est disponible."
+    ],
+    "mid": [
+      "Niveau 6 : Charge partie, il est à toi : E1, E2, Q, auto, R1, W, Q, R2. Charge prête, garde R1 : il te repousserait en pleine ruée.",
+      "Méga bombe infernale (R) met plus d'une seconde et demie à tomber près de lui, plus de 2,5 s au bout de sa portée. Sors du cercle tout de suite : elle finit les Akali basses.",
+      "Sa Charge exécute une tour basse et son passif tape fort sur les bâtiments. Avant de roam, pousse la vague loin et reviens vite : chaque minute d'absence lui offre des plaques.",
+      "Mines Hexplosives (E) : chaque mine te ralentit 1,5 s. Ne fuis pas à travers après un trade, contourne-les : ralentie, ses bombes te rattrapent."
+    ],
+    "late": [
+      "Avant les fights, il use ton équipe aux bombes et assiège les tours. Ne reste pas groupée sous son poke : prends un flanc, hors de vue, et attends l'engage.",
+      "Sa Charge part souvent sur ton tank ou ton engage. Dès qu'elle est sortie, R1 de flanc sur lui : immobile et fragile, c'est une très bonne première cible."
+    ]
+  },
+  "trading": [
+    "Fenêtre courte : sa bombe vient de partir (6 s au rang 1). Vague de kunais, sors du cercle, auto renforcée, recule avant la suivante.",
+    "Ne trade pas à mi-distance : bombes, mines et Mèche courte (P) font de cette zone la sienne. Sois sur lui, ou à l'abri derrière ta vague.",
+    "Il pose sa Charge à ses pieds quand tu arrives : tu es repoussée et lui part à l'opposé. Ne force pas, il vient de dépenser sa seule défense : reviens quand ton E est revenu.",
+    "Ton nuage ne te protège pas : bombes, mines et Charge frappent en zone. Bouge dans le W, ne reste pas au milieu."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Charge partie, toi au-dessus de la moitié de ta vie. E1, E2, Q, auto, W, Q avec Embrasement.",
+    "Niveau 6 : Charge en cooldown ou mana sous 80. E1, E2, Q, auto, R1 par-dessus lui côté tour, W, Q, R2 en dernier.",
+    "Il avance pour finir ta tour avec sa Charge : elle est partie sur la tour. E1 sur lui tout de suite."
+  ],
+  "enemyPlan": "Ziggs veut te bombarder à chaque sbire, pousser la vague sous ta tour et la raser tôt avec son passif et sa Charge explosive. Il garde la Charge pour ton E2 ou ton R1 : elle te repousse et le met hors de portée, puis il sème ses mines et recule en lançant des bombes. Il te finit de loin avec la Méga bombe infernale.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa seule défense et le seul sort qui coupe tes ruées. Partie, il est immobile et sans réponse : all-in."
+    },
+    {
+      "key": "R",
+      "why": "Sa finition de très loin. Utilisée sur une vague, il ne peut plus te finir sous ta tour ni peser sur ton roam."
+    },
+    {
+      "key": "E",
+      "why": "Les mines ralentissent ta sortie après un trade. Posées ailleurs, tu ressors à pied sans te faire rattraper."
+    }
+  ],
+  "mistakes": [
+    "E2 ou R1 sur lui avec sa Charge prête : repoussée en pleine ruée, tu atterris dans ses mines et sous ses bombes.",
+    "Rester immobile dans ton nuage : ses bombes et ses mines te touchent quand même.",
+    "Partir en roam sans pousser la vague : il rase ta tour pendant ce temps, son passif et sa Charge sont faits pour ça."
+  ],
+  "quiz": [
+    {
+      "q": "Comment esquiver Bombe rebondissante ?",
+      "a": "Sur le côté. Elle rebondit jusqu'à deux fois dans l'axe du lancer et va plus loin qu'on ne le croit : reculer ne suffit pas."
+    },
+    {
+      "q": "Niveau 6, sa Charge explosive est prête. Tu engages au R1 ?",
+      "a": "Non. Elle te repousse, coupe ta ruée, et lui part à l'opposé. Fais-la sortir avant, ou attends qu'il la lance sur la vague ou sur ta tour."
+    },
+    {
+      "q": "Sa barre de mana est presque vide. Pourquoi c'est ton moment ?",
+      "a": "Charge explosive coûte 80 de mana. Sous ce seuil, il n'a plus sa seule défense, même si le sort est disponible : all-in."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "daito-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "riot-patch-26-24",
+    "lol-wiki-ziggs",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

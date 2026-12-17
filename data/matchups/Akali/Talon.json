@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Talon",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (48 %) : avant le 6, son combo te tue au saignement. Esquive le retour de Ratissage et tiens : après le 6, c'est toi qui le tues quand il saute.",
+  "keys": [
+    "Sors de la ligne du retour de Ratissage (W) : deux Blessures, son saut, une auto, et tu saignes.",
+    "Il saute sur toi avec Diplomatie noxienne (Q) : Lancer acrobatique (E) tout de suite, collé à toi il ne l'esquive pas.",
+    "Deux Blessures sur toi : pose Linceul nébuleux (W). Dans le nuage, il ne peut pas lancer son Q sur toi."
+  ],
+  "danger": "Saignée fatale (P) : aller et retour de Ratissage (W), Diplomatie noxienne (Q), et son auto te fait saigner 2 s. Avec Embrasement, ça te tue avant le 6.",
+  "window": "Ratissage parti sur la vague (9 s au rang 1), aucune Blessure sur toi : trade. Au 6, dès qu'il saute sur toi : E1, R1 à travers lui, combo, E2 en dernier.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-ring",
+    "build": "gunblade",
+    "buildNote": "S'il te domine : Coques en acier à la place des Chaussures de sorcier, et Protège-bras du savant tôt, qui deviendra ton Sablier de Zhonya."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il te poke au Ratissage (W) à travers la vague. Les lames restent 0,7 s au bout, puis reviennent : sors de la ligne entre lui et elles, le retour fait plus mal et ralentit.",
+      "Niveau 2 : son premier all-in. Ratissage aller et retour, saut avec Diplomatie noxienne (Q), auto, Embrasement. Esquive le retour, même si tu dois lâcher la vague.",
+      "Les Blessures de Saignée fatale (P) durent 6 s. Avec deux sur toi, recule ou pose Linceul nébuleux (W) : dans le nuage, il ne peut pas lancer son Q sur toi.",
+      "Niveau 3 : il saute sur toi au Q ? Lancer acrobatique (E) : collé à toi, le shuriken touche. Q, auto, puis E2 seulement s'il est bas ou que la marque va expirer."
+    ],
+    "mid": [
+      "Niveau 6 : il saute sur toi, E1, puis R1 à travers lui, Q, auto, W, Q. Garde E2 jusqu'à ce qu'il soit bas ou que la marque expire, et R2 pour finir.",
+      "Assaut ténébreux (R) le rend invisible et rapide avant qu'il te saute dessus. Il disparaît en lane : recule vers ta tour, et pose ton W s'il arrive, il ne peut plus te cibler.",
+      "Il pousse au Ratissage puis saute un mur pour roam. Ping dès qu'il disparaît, pousse ta vague et prends ses plaques, ou suis-le si tu arrives en même temps.",
+      "Voie de l'assassin (E) ne repasse pas le même mur avant un long cooldown (160 s au rang 1). Repère le mur qu'il vient d'utiliser : il ne fuira pas par là."
+    ],
+    "late": [
+      "Il cherche comme toi le carry isolé. Reste près de ton ADC en début de fight : s'il plonge avec son ultime, E1 dès qu'il réapparaît, puis ton combo.",
+      "En sidelane, ne longe pas les murs sans vision : il arrive par-dessus avec tout son combo. Face à face, W et E prêts, c'est toi qui as l'avantage."
+    ]
+  },
+  "trading": [
+    "Fenêtre : Ratissage vient de partir sur la vague. Vague de kunais, sors du cercle, auto renforcée, recule : il n'a que son Q pour répondre.",
+    "Ratissage sur toi : esquive le retour plutôt que l'aller. Un seul passage encaissé, il lui manque une Blessure pour le saignement.",
+    "Il saute sur toi au Q : E1 gratuit, puis Q et auto renforcée. Garde E2 pour le rattraper s'il recule ou pour finir.",
+    "Même sans avance, ses dégâts restent énormes : trois Blessures et une auto, et ton trade gagné devient un trade perdu."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Ratissage raté ou lancé sur la vague, aucune Blessure sur toi. E1, E2, Q, auto, W, Q avec Embrasement.",
+    "Niveau 6 : il saute sur toi au Q. E1, R1 à travers lui, Q, auto, W, Q, puis E2 et R2 quand il est bas."
+  ],
+  "enemyPlan": "Talon veut te toucher deux fois avec Ratissage, sauter avec Diplomatie noxienne et déclencher son saignement d'une auto, Embrasement pour finir dès le niveau 2 ou 3. S'il ne te tue pas, il pousse la vague au Ratissage et disparaît par-dessus les murs vers une autre lane. Au 6, il approche invisible avec Assaut ténébreux pour te surprendre.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son poke et deux des trois Blessures. Lancé sur la vague, tu as quelques secondes pour trader sans risquer le saignement."
+    },
+    {
+      "key": "Q",
+      "why": "Son saut sur toi et la troisième Blessure. Quand il le lance sur toi, c'est ton E1 gratuit."
+    },
+    {
+      "key": "R",
+      "why": "Invisible puis sur toi. Disponible, garde ton W et ton E prêts. Utilisé pour roam, il revient en lane sans engage."
+    }
+  ],
+  "mistakes": [
+    "Prendre le retour de Ratissage pour garder la vague au niveau 2 : deux Blessures, et son saut finit le travail.",
+    "Lancer E1 de loin avant qu'il saute : il attend ton cooldown, puis engage. Garde-le pour le moment où il arrive sur toi.",
+    "Le poursuivre à travers les murs : il les saute, tu perds ta vague et tu tombes sur son jungler."
+  ],
+  "quiz": [
+    {
+      "q": "Il saute sur toi avec Diplomatie noxienne. Ta réponse ?",
+      "a": "E1 tout de suite : collé à toi, il ne peut pas esquiver le shuriken. Au 6, R1 à travers lui, Q, auto, puis E2 seulement quand il est bas ou que la marque va expirer."
+    },
+    {
+      "q": "Il a mis deux Blessures sur toi. Que fais-tu ?",
+      "a": "Tu ne lui laisses pas la troisième : recule hors de portée de son Q ou pose ton W, il ne peut pas te cibler dans le nuage. Elles tombent en 6 s."
+    },
+    {
+      "q": "Il saute un mur pour roam. Tu le suis ?",
+      "a": "Seulement si tu arrives en même temps. Sinon ping, pousse ta vague et prends ses plaques. Il ne repassera pas ce même mur avant un long moment."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-talon",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

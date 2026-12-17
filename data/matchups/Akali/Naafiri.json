@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Naafiri",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup (48,3 %, sur peu de parties) : survis au niveau 1 et à ses dagues, tue ses chiens, puis punis-la quand son Appel de la meute est parti.",
+  "keys": [
+    "Niveau 1, joue prudent : ses dagues et sa meute font un gros premier trade. Last-hit au Q de loin.",
+    "Esquive ses Dagues des Darkin (Q) : si la première touche, sors de la ligne de la seconde, elle frappe plus fort et la soigne.",
+    "Trade et all-in quand Appel de la meute (W) est parti : 26 s au rang 1 sans esquive ni chiens en plus."
+  ],
+  "danger": "Hallali (R) : ciblé à 900, elle arrive avec sa meute, puis Appel de la meute (W) la rend impossible à cibler 1 s et ajoute deux chiens. Avec ses dagues, tu fonds.",
+  "window": "Appel de la meute parti : 26 s au rang 1. Encore mieux quand ses chiens viennent de mourir : ils ne reviennent qu'au prochain cycle de son passif, 30 s au début.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade",
+    "buildNote": "Si elle te tue en lane : Coques en acier et Protège-bras du savant tôt. La stase annule son entrée avec Hallali."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Dagues des Darkin (Q) se lance deux fois. La première fait saigner 5 s, la seconde consomme le saignement, frappe plus fort et la soigne. Si la première te touche, sors de la ligne de la seconde.",
+      "Ses chiens te sautent dessus dès qu'une dague te touche. Tes autos leur font double dégâts : tue-les avant de trader sur elle, chaque chien mort lui retire des dégâts.",
+      "Éviscération (E) : sa ruée rappelle ses chiens et les soigne entièrement. Finis un chien entamé avant qu'elle l'utilise, sinon tu as tapé pour rien.",
+      "Niveau 3 : meute morte et W en cooldown, all-in. E1 quand elle est sortie de sa vague, E2, Q, auto, W, Q, Embrasement."
+    ],
+    "mid": [
+      "Niveau 6 : Hallali (R) est ciblé, à 900 de portée, et peut te révéler dans ton nuage : ne compte pas sur ton W pour l'éviter. Bas en vie et elle à portée, recule vers ta tour.",
+      "Quand elle fonce sur toi avec Hallali, lance ton E1 sur elle pendant sa ruée : tu gardes ton E2 pour la suivre ou pour sortir.",
+      "Garde ton R2 pour après son Appel de la meute : pendant sa première seconde, elle est impossible à cibler et ta ruée passe sans la toucher.",
+      "Elle pousse puis part chercher un kill sur un côté : Hallali se relance une fois après une élimination. Préviens dès qu'elle quitte la lane et suis-la par la rivière."
+    ],
+    "late": [
+      "En teamfight, elle plonge sur un carry avec Hallali. Laisse-la entrer et dépenser son W, puis passe sur leur backline : elle n'a aucun contrôle dur pour t'arrêter.",
+      "Garde le Sablier de Zhonya pour son entrée sur toi : sa meute et ses dagues frappent dans le vide pendant la stase."
+    ]
+  },
+  "trading": [
+    "D'abord la meute : autos sur les chiens, Q dans le paquet. Ses chiens peuvent prendre ton E1 à sa place : lance-le quand aucun chien n'est entre vous.",
+    "Trade court quand ses deux dagues sont parties : Q, sors du cercle, auto renforcée, recule. Une dague t'a touché : attends la fin du saignement.",
+    "Elle lance Appel de la meute pendant l'échange : recule. Pendant 5 s, elle a des chiens en plus. Reviens après, son W est parti.",
+    "Esquiver la première dague compte double : pas de saignement, donc pas de bonus ni de soin sur la seconde."
+  ],
+  "killWindow": [
+    "Avant le 6 : W en cooldown et meute morte ou entamée. Combo de niveau 3 avec Embrasement : elle n'a plus que sa ruée et Saut éclair pour fuir.",
+    "Elle utilise Éviscération pour avancer sur toi : elle n'a plus de ruée pour sortir. Si son W est parti aussi, va au bout.",
+    "Après le 6 : Hallali utilisé sur toi et W dépensé. All-in de niveau 6, R2 en dernier."
+  ],
+  "enemyPlan": "Naafiri veut te toucher avec ses deux dagues pour lancer sa meute sur toi, gagner le niveau 1 et te finir d'une ruée avec Éviscération. Au 6, elle te cible avec Hallali depuis 900 de portée, arrive avec tous ses chiens et active Appel de la meute pour esquiver ton burst. Si la lane ne donne rien, elle pousse et part chercher un kill sur un côté.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son esquive et ses chiens en plus. En cooldown : elle prend tout ton combo et ton R2. Disponible : tu attends."
+    },
+    {
+      "key": "R",
+      "why": "Son entrée ciblée de loin. Utilisé : elle ne peut plus te surprendre, et tu peux roam sans la craindre dans ton dos."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke et ce qui lance sa meute sur toi. Deux dagues parties : trade court avant qu'elles reviennent."
+    }
+  ],
+  "mistakes": [
+    "Trader au niveau 1 contre sa meute et ses deux dagues : tu perds une grosse partie de ta vie et la lane.",
+    "Lancer ton combo pendant son Appel de la meute : 1 s impossible à cibler, puis deux chiens de plus. Recule et reviens après.",
+    "Taper Naafiri plutôt que ses chiens : la meute fait une bonne partie de ses dégâts, et Éviscération les soigne si tu les laisses entamés."
+  ],
+  "quiz": [
+    {
+      "q": "Sa première dague t'a touché. Que fais-tu ?",
+      "a": "Tu sors de la ligne de la seconde : sur une cible qui saigne, elle consomme le saignement, frappe plus fort et la soigne. Attends la fin du saignement (5 s) avant de trader."
+    },
+    {
+      "q": "Elle lance Appel de la meute en plein trade. Que fais-tu ?",
+      "a": "Tu recules : 1 s impossible à cibler, puis deux chiens de plus. Reviens quand l'effet est fini : son W a 26 s de cooldown au rang 1."
+    },
+    {
+      "q": "Pourquoi tes autos sur ses chiens ?",
+      "a": "Les autos de mêlée leur font double dégâts, et chaque chien mort lui retire des dégâts. Ils ne reviennent qu'au cycle suivant de son passif, 30 s en début de partie."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "makilov-mobafire-naafiri",
+    "lolalytics-emerald-plus",
+    "lol-wiki-naafiri",
+    "lol-wiki-seekers-armguard"
+  ]
+}

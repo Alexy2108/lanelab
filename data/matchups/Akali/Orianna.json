@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Orianna",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Lane favorable : sans dash, elle peine à t'échapper une fois son Q et son ultime partis. Partie équilibrée (51,1 %) : elle gêne en late, prends ton avance tôt.",
+  "keys": [
+    "Place-toi du côté opposé à sa sphère : Ordre : Attaque (Q) met plus de temps à t'atteindre, tu as le temps de bouger.",
+    "Trade quand sa sphère part sur la vague loin d'elle : ta Vague de kunais, l'auto renforcée, puis recule.",
+    "Au 6, all-in seulement quand Ordre : Onde de choc (R) est partie : elle t'attire, t'étourdit et coupe tes ruées."
+  ],
+  "danger": "Ordre : Onde de choc (R) : 0,5 s après le lancer, elle t'attire vers la sphère et t'étourdit 0,75 s. Ton E2 ou ta ruée de Maîtrise absolue (R) s'arrête net.",
+  "window": "Sphère lancée loin d'elle (Q : 7 s au rang 1) et, après le 6, Onde de choc partie (110 s au rang 1) : all-in, il ne lui reste qu'un bouclier et un ralentissement.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Remontoir (P) renforce ses autos quand elle frappe la même cible deux fois de suite. Last-hit à la Vague de kunais (Q) et ne prends pas deux autos d'affilée.",
+      "Reste du côté opposé à sa sphère : Ordre : Attaque (Q) doit traverser la lane pour t'atteindre. Ne farme pas à côté de la sphère posée, Ordre : Dissonance (W) te blesse et te ralentit dessus.",
+      "Niveau 3 : son Q est parti loin d'elle ? Lancer acrobatique (E) dès qu'elle sort de ses sbires, E2, Q, auto, W pour l'énergie du dernier Q. Avant le 6, elle n'a aucun contrôle dur.",
+      "Son Q passe de 7 s au rang 1 à 3 s au rang 5. Tes fenêtres sont larges aux niveaux 2 à 5 et se referment ensuite : prends ton avance là."
+    ],
+    "mid": [
+      "Niveau 6 : Ordre : Onde de choc (R) attire et étourdit tout autour de la sphère. Tant qu'elle l'a, trade court sans R1. Dès qu'elle la lance sur un gank ou sur la vague, all-in.",
+      "Sous ta tour, ne farme pas groupée avec tes sbires près de la sphère : elle peut t'attirer avec la vague d'une seule Onde de choc.",
+      "Ne la laisse pas freeze devant sa tour, c'est sa zone sûre. Casse le freeze en poussant au Q, puis roam : elle n'a aucun dash pour te suivre.",
+      "Sphère posée sur elle avec Ordre : Protection (E) : ton E2 et ton auto arrivent dans sa Dissonance. Attends qu'elle relance la sphère ailleurs avant d'entrer."
+    ],
+    "late": [
+      "En teamfight, la sphère est souvent sur son engageur. L'Onde de choc partira de lui : n'entre pas près du porteur de la sphère tant qu'elle ne l'a pas lancée.",
+      "Onde de choc partie, elle devient ta meilleure cible : immobile et fragile. R1 de flanc, combo, puis R2 vers ton équipe pour ressortir.",
+      "Plus la partie dure, plus ses teamfights pèsent. Tue-la avant chaque fight quand son ultime est parti, et transforme chaque kill en objectif."
+    ]
+  },
+  "trading": [
+    "Trade court : sa sphère part sur tes sbires loin d'elle. Avance, Vague de kunais, sors du cercle, auto renforcée, recule du côté opposé à la sphère.",
+    "Sphère sur elle : ton E2 arrive dans sa Dissonance, qui te blesse et te ralentit. Ne trade que si son W vient de partir.",
+    "Elle ramène la sphère sur elle avec Ordre : Protection : la sphère blesse tout ce qu'elle traverse. Ne reste pas entre la sphère et elle.",
+    "Ton nuage ne te protège pas de la sphère : Dissonance et Onde de choc frappent en zone. Dans le W, éloigne-toi de la sphère."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : sphère loin d'elle, Q en cooldown, elle entamée. E1, E2, Q, auto, W, Q avec Embrasement.",
+    "Niveau 6 et après : même situation, et Onde de choc en cooldown. E1, E2, Q, auto, R1 côté tour, W, Q, R2 en dernier : rien ne coupe plus tes ruées.",
+    "Elle vient de lancer Onde de choc sur un gank ou sur la vague : tu as 110 s au rang 1 pour la tuer avec ton ultime."
+  ],
+  "enemyPlan": "Orianna te frappe à la sphère et à l'auto chaque fois que tu approches d'un sbire, pousse la vague et te garde basse en PV. Elle garde la sphère sur elle ou entre vous pour punir ton E2 : Dissonance pour te ralentir, puis, dès le 6, Onde de choc dès que tu arrives sur elle. Elle freeze devant sa tour pour te forcer à avancer.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Prête, elle coupe tes ruées et te tient 0,75 s. Utilisée, 110 s au rang 1 : c'est ton all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Sphère lancée loin d'elle : quelques secondes sans poke ni Dissonance sur elle. C'est ton trade."
+    },
+    {
+      "key": "E",
+      "why": "Son bouclier et le retour de la sphère sur elle. Utilisé, la sphère reste où elle est pendant ton trade."
+    }
+  ],
+  "mistakes": [
+    "E2 ou R1 sur elle avec la sphère sur elle et son ultime prêt : attirée, étourdie, tu perds tout ton combo.",
+    "Farmer à côté de la sphère posée : Dissonance te blesse et te ralentit, et la sphère suivante tombe sur toi.",
+    "Laisser arriver le late sans avance : ses teamfights pèsent de plus en plus. Prends tes kills entre les niveaux 3 et 9."
+  ],
+  "quiz": [
+    {
+      "q": "Où te placer en lane contre elle ?",
+      "a": "Du côté opposé à sa sphère. Son Q doit traverser plus de distance pour t'atteindre : tu as le temps de bouger, et tu restes hors de sa Dissonance."
+    },
+    {
+      "q": "Niveau 6, elle a son ultime et la sphère est sur elle. Tu engages ?",
+      "a": "Non. Onde de choc t'attire vers la sphère et t'étourdit 0,75 s, et ta ruée s'arrête. Attends qu'elle la lance, ou que la sphère parte loin d'elle."
+    },
+    {
+      "q": "Elle freeze la vague devant sa tour. Que fais-tu ?",
+      "a": "Tu pousses ta vague au Q pour casser le freeze, puis tu roam. Farmer devant sa tour, c'est prendre sa sphère gratuitement."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "lolalytics-emerald-plus",
+    "lol-wiki-orianna",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

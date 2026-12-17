@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Galio",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Un de tes bans (46,2 %) : anti-magie, provocation et projection bloquent ton combo. Ne cherche pas la lane : farme, joue quand son ultime est parti.",
+  "keys": [
+    "Jamais d'E2 ni de R1 sur lui avec Horion de la justice (E) prêt : il te projette en plein vol, puis provocation et tornade.",
+    "Ne poke pas : Bouclier de Durand (W) lui donne un bouclier qui n'absorbe que la magie, et ta Vague de kunais (Q) est magique.",
+    "Roam et fights quand Entrée héroïque (R) est en cooldown, 180 s au rang 1. Prête, elle tombe sur ton combat."
+  ],
+  "danger": "Horion de la justice (E) te projette 0,75 s et coupe ton E2 ou tes ruées de Maîtrise absolue (R). Puis Bouclier de Durand (W) te provoque jusqu'à 1,5 s.",
+  "window": "Horion (11 s au rang 1) et Bouclier de Durand (18 s au rang 1) tous les deux partis : trade court au Q et à l'auto renforcée, puis recule. Jamais d'all-in seule.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": ["flash", "ignite"],
+    "start": "doran-shield",
+    "build": "gunblade",
+    "buildNote": "Sablier de Zhonya en 3e : lance-le pendant qu'il charge Bouclier de Durand à côté de toi, avant la provocation, et tu sors de son combo."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : last-hit à la Vague de kunais (Q), sans poker. Son bouclier passif de Bouclier de Durand (W) n'absorbe que la magie et revient après 12 s sans dégâts en début de partie : ton Q y passe tout entier.",
+      "Frappe colossale (P) : son auto renforcée tape en zone autour de sa cible. Ne farme pas collée au sbire qu'il frappe, et sors vite de la tornade de Vents de guerre (Q), qui prend un % de tes PV max.",
+      "Niveau 3 : il fait un pas en arrière avant de charger au Horion de la justice (E). S'il recule, sors de sa ligne au lieu d'avancer : il esquive ton Q et te projette.",
+      "Son jungler disparaît de la carte : recule. Horion (0,75 s) puis provocation (jusqu'à 1,5 s) te tiennent sur place, assez pour un gank réussi."
+    ],
+    "mid": [
+      "Niveau 6 : Entrée héroïque (R) a 180 s de cooldown au rang 1, dès le lancer. Note l'heure : pendant ces trois minutes, ton roam et tes fights en rivière sont à toi.",
+      "S'il a son ultime, ton roam doit tuer vite : il canalise 2,75 s puis s'abat et projette autour de lui. Kill pas fait avant son arrivée ? W ou R2 et tu pars.",
+      "Il s'envole vers une autre lane : tu ne le suivras pas à temps. Ping, pousse ta vague sous sa tour et prends ses plaques.",
+      "Même avec deux kills d'avance, ne l'all-in pas seule : sa provocation te tient pendant que son bouclier mange ton burst. Tu le tues sur un gank, E et W partis."
+    ],
+    "late": [
+      "Il n'est jamais ta cible. Attends que sa provocation parte sur ton tank, puis entre de flanc, loin de lui, sur leur carry.",
+      "Après son Entrée héroïque, ses alliés dans la zone ont 5 s de bouclier anti-magie. Laisse-le tomber, puis lance ton burst ou change de cible.",
+      "Il charge Bouclier de Durand à côté de toi au milieu de son équipe : Sablier de Zhonya avant qu'il le relâche, puis ressors quand sa provocation est partie."
+    ]
+  },
+  "trading": [
+    "Seule fenêtre : il vient de rater Horion ET Bouclier de Durand. Q, sors du cercle, auto renforcée, recule avant le retour du Horion (11 s au rang 1).",
+    "S'il recule d'un pas, c'est le début du Horion : ne lance pas ton Q dans le vide et ne le poursuis pas. Il a gagné ce trade, garde ton énergie.",
+    "Pendant qu'il charge Bouclier de Durand, il est ralenti et encaisse moins. Sors de la zone au lieu de taper dedans : la provocation grandit avec la charge.",
+    "Ton nuage ne te protège pas : sa provocation et sa tornade frappent en zone, et le Horion révèle la cible qu'il projette."
+  ],
+  "killWindow": [
+    "Seule, tu ne le tues pas : il encaisse la magie et te contrôle. Kill possible sur un gank allié seulement, Horion et provocation partis, lui entamé.",
+    "Ton vrai kill est ailleurs : leur botlane ou leur jungler pendant que son ultime est en cooldown. C'est là que tu prends ton avance."
+  ],
+  "enemyPlan": "Galio pousse avec Vents de guerre et l'auto de son passif, puis attend ton E2 ou ton R1. Dès que tu arrives : Horion de la justice en plein vol, provocation, tornade, et son bouclier anti-magie efface ton burst. Au 6, il surveille la carte et tombe avec Entrée héroïque sur le fight où tu viens d'entrer.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Coupe ton E2 et tes ruées de R en plein vol. Parti, 11 s au rang 1 sans projection : ton seul moment pour un trade court."
+    },
+    {
+      "key": "W",
+      "why": "Provocation en zone, jusqu'à 1,5 s. Tant qu'il l'a, n'entre pas dans sa portée, même pour finir une cible."
+    },
+    {
+      "key": "R",
+      "why": "Prête, elle tombe sur ton roam ou ton fight. En cooldown (180 s au rang 1), la carte est à toi."
+    }
+  ],
+  "mistakes": [
+    "E2 ou R1 sur lui avec Horion disponible : projetée en plein vol, puis provocation et tornade, tu perds la moitié de ta vie.",
+    "Poker au Q pour rien : son bouclier anti-magie absorbe tout et revient seul. Tu vides ton énergie, il ne perd rien.",
+    "Roam sans vérifier son ultime : il atterrit sur ta cible et donne un bouclier anti-magie à tous ses alliés dans la zone."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi ne pas l'all-in seule, même avec deux kills d'avance ?",
+      "a": "Son bouclier passif n'absorbe que la magie, et ton Q, ton E et ton R2 sont magiques. Son Horion coupe tes ruées, sa provocation te tient : tu le tues sur un gank, E et W partis."
+    },
+    {
+      "q": "Il vient d'utiliser Entrée héroïque bot. Que fais-tu ?",
+      "a": "Tu pousses ta vague sous sa tour et tu prends ses plaques, ou tu vas tuer leur jungler. Il en a pour 180 s au rang 1 : c'est ton moment pour peser sur la carte."
+    },
+    {
+      "q": "Teamfight : il s'abat avec son ultime sur son équipe. Tu entres tout de suite ?",
+      "a": "Non. Ses alliés dans la zone ont 5 s de bouclier anti-magie. Laisse-le passer, attends que sa provocation parte, puis entre de flanc sur leur carry."
+    }
+  ],
+  "sources": [
+    "anguish-mobafire-akali-26-24",
+    "mobatrainer-akali",
+    "doxamid-mobafire-akali",
+    "lolalytics-emerald-plus",
+    "lolalytics-akali-build-26-24",
+    "lol-wiki-galio",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data"
+  ]
+}

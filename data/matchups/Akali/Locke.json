@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Locke",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Matchup favorable (56 %) : il n'a que des ralentissements et ton burst le tue dès que sa Traque cendrée est partie. Respecte ses clous et ne reste jamais basse.",
+  "keys": [
+    "Esquive les Clous rituels (Q) par le côté : à deux marques tu es ralentie de 60 % et il arrive avec Traque cendrée (E).",
+    "All-in quand Traque cendrée vient de partir, sur toi ou sur la vague : c'est son seul saut, et il n'a aucun contrôle dur.",
+    "Recall plutôt que rester basse : ses autos tapent plus fort sur une cible entamée, et Purgatoire (R) exécute."
+  ],
+  "danger": "Clous rituels (Q) puis Traque cendrée (E) : toutes les marques consommées d'un coup. Après 6, Purgatoire (R) te ralentit presque à l'arrêt et exécute les cibles basses.",
+  "window": "Traque cendrée utilisée : son seul saut est parti, 10 s qui ne démarrent qu'après sa ruée. Encore mieux si Brûlure d'âme (W) est aussi en cooldown : plus de soin.",
+  "setup": {
+    "runes": "electrocute-bone",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-ring",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il lance jusqu'à trois Clous rituels (Q) en 4 s, à 950 de portée contre 550 pour ta Vague de kunais (Q). Décale-toi après chaque clou : à deux marques, tu es ralentie de 60 % et son auto consomme tout.",
+      "Niveau 2, il prend souvent Traque cendrée (E) : clous, téléportation à côté de toi, puis ruée qui consomme les marques. Prends ton W au 2 comme d'habitude : la vitesse t'aide à sortir de l'axe des clous.",
+      "Niveau 3 : ton combo complet le bat dès que son E est parti. Brûlure d'âme (W) lui donne vitesse, vitesse d'attaque et un soin d'une partie des dégâts subis : Embrasement avant ton burst réduit ce soin.",
+      "Pieu argenté (P) grossit ses autos selon tes PV manquants. Garde tes PV hauts avant le 6 : à mi-vie, chaque trade court te coûte plus cher qu'à lui."
+    ],
+    "mid": [
+      "Niveau 6 : Traque cendrée en cooldown, all-in complet. E1, E2, Q, auto, R1, W, Q, R2. Il n'a aucun contrôle dur pour couper ton combo, seulement des ralentissements.",
+      "Purgatoire (R) : un totem lancé de loin qui tombe après un court délai, blesse, ralentit presque à l'arrêt et marque. Marquée sous 10 % de tes PV max au rang 1, tu es exécutée : sors de la zone au E1 ou au R1 avant l'impact.",
+      "Il nettoie sa vague en plantant ses clous dans les sbires puis en les traversant avec Traque cendrée. S'il le fait devant toi, il vient de dépenser son seul saut : entre.",
+      "Il pousse puis roam sur les cibles basses, comme toi. Ping quand il disparaît et suis-le : en escarmouche, attends sa Traque cendrée, puis tombe-lui dessus."
+    ],
+    "late": [
+      "En teamfight, Traque cendrée revient à chaque kill et Purgatoire exécute les cibles basses. Laisse-le entrer d'abord : son E parti, il est fragile et c'est ta cible.",
+      "Tout contrôle de ton équipe l'arrête net. Reste près de la cible qu'il vise et finis-le quand il plonge.",
+      "Purgatoire marque toute une zone : ne reste pas à bas PV dans un couloir de jungle près d'un objectif. Sors au W ou au R2 quand le totem arrive."
+    ]
+  },
+  "trading": [
+    "Trade juste après ses clous lancés sur la vague : 10 s au rang 1 s'il a lancé les trois, un peu moins s'il en a gardé, car les clous non lancés rendent du cooldown.",
+    "S'il se téléporte sur toi avec Traque cendrée, ne fuis pas en ligne droite : Q, sors du cercle, auto renforcée, W. Il est venu au contact sans saut pour repartir.",
+    "Brûlure d'âme active : il stocke une partie de tes dégâts et se soigne en la relançant. Attends la fin de l'effet, 5 s, ou mets l'Embrasement si tu vas au bout.",
+    "Deux marques sur toi : ne réponds pas, recule hors de portée de sa Traque cendrée. Les marques tombent au bout de 4 s, et son trade suivant n'a plus rien à consommer."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Traque cendrée utilisée et Brûlure d'âme en cooldown. All-in sans ultime avec Embrasement : il n'a plus ni saut ni soin, seulement le Saut éclair.",
+    "Niveau 6 : son E en cooldown suffit. Combo complet, R2 en dernier quand il est bas : ses ralentissements ne t'empêchent pas de finir.",
+    "Ne lance pas l'all-in à bas PV quand son ultime est prêt : marquée par Purgatoire en plein combo, tu meurs avant lui."
+  ],
+  "enemyPlan": "Locke veut te planter deux ou trois Clous rituels, se téléporter avec Traque cendrée et consommer les marques d'une seule ruée, souvent avec Électrocution. Il répète ce trade court jusqu'à te mettre basse, là où Pieu argenté grossit ses autos, puis te finit avec l'exécution de Purgatoire. Il fuit l'échange long contre ton combo complet.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son engage et son seul saut. Utilisée, il n'a plus que le Saut éclair pour sortir de ton combo : c'est ta fenêtre de kill."
+    },
+    {
+      "key": "W",
+      "why": "Vitesse et soin d'une partie des dégâts subis. En cooldown, il est fragile. Active, attends la fin avant ton burst."
+    },
+    {
+      "key": "R",
+      "why": "Ralentit presque à l'arrêt et exécute les champions marqués très bas. Tant qu'il l'a, ne reste ni en lane ni en fight à bas PV."
+    }
+  ],
+  "mistakes": [
+    "Reculer en ligne droite sous ses clous : le deuxième te ralentit de 60 % et il arrive avec Traque cendrée.",
+    "Vider ton combo pendant Brûlure d'âme sans Embrasement : il récupère une partie des dégâts à la fin de l'effet.",
+    "Rester en lane à bas PV pour une vague : ses autos font plus mal sur toi et, après 6, Purgatoire t'exécute."
+  ],
+  "quiz": [
+    {
+      "q": "Locke vient de traverser sa vague avec Traque cendrée pour la nettoyer. Que fais-tu ?",
+      "a": "Tu entres : son seul saut est parti, pour 10 s qui ne démarrent qu'après sa ruée. E1, E2, Q, auto, W, Q, et ton ultime si tu es niveau 6."
+    },
+    {
+      "q": "Pourquoi ne jamais reculer en ligne droite sous ses Clous rituels ?",
+      "a": "Il peut en lancer trois en 4 s. À deux marques, tu es ralentie de 60 % pendant 2 s, et son auto ou sa ruée consomme toutes les marques d'un coup. Décale-toi sur le côté après chaque clou."
+    },
+    {
+      "q": "Niveau 9, tu es à 15 % de PV et il a encore Purgatoire. Tu restes pour la vague ?",
+      "a": "Non, recall. Purgatoire exécute sous 10 % de tes PV max au rang 1 et ralentit presque à l'arrêt : une auto suffit à te faire passer sous le seuil."
+    }
+  ],
+  "sources": [
+    "lol-wiki-locke",
+    "skill-capped-locke-26-23",
+    "esportsgg-locke-kit",
+    "lolalytics-emerald-plus"
+  ]
+}

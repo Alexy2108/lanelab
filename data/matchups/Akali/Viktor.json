@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Akali",
+  "enemy": "Viktor",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane dure avant le 6 : il te poke à chaque sbire. Mais il n'a aucun dash et ton all-in du 6 le tue : survis, et le matchup est pour toi (53,8 %).",
+  "keys": [
+    "Farme au Q sans prendre d'autos gratuites : Siphonnage (Q) est ciblé et porte à 600, ta Vague de kunais (Q) à 550.",
+    "Champ gravitationnel (W) sous tes pieds : sors-en tout de suite avec ton W, ton E1 ou ton R1. Y rester t'étourdit.",
+    "Au 6, all-in quand son Champ gravitationnel est en cooldown : sans dash, il n'a que le Saut éclair pour fuir."
+  ],
+  "danger": "Champ gravitationnel (W) : rester dans la zone t'étourdit 1,5 s, puis Siphonnage, Rayon Hextech et la Tempête arcanique (R) passent. Ton nuage ne te protège pas.",
+  "window": "Champ gravitationnel utilisé : 17 s sans contrôle au rang 1. Si Siphonnage vient aussi de partir, il n'a plus ni bouclier ni auto renforcée : entre.",
+  "setup": {
+    "runes": "electrocute",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-shield",
+    "build": "gunblade"
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 à 3 : il est plus fort que toi. Siphonnage (Q) lui donne un bouclier et une auto renforcée, et il te le met dès que tu avances pour un sbire de mêlée. Last-hit au Q depuis l'arrière, laisse un sbire plutôt que de prendre le trade.",
+      "Il pousse au Rayon Hextech (E), une ligne qui blesse tous les ennemis sur son passage, sbires compris. Ne reste pas dans l'axe de sa vague, et accepte de farmer près de ta tour jusqu'au 6 avec ton Bouclier de Doran.",
+      "Ton seul trade avant le 6 : Siphonnage vient de partir sur un sbire. Q, sors du cercle, auto renforcée, et tu recules. Son Q revient en 9 s au rang 1 : un échange, pas deux.",
+      "Dès qu'il a le Champ gravitationnel (W), ne trade plus sans savoir où il est. Le champ s'active après un court délai : si tu le vois apparaître sous toi, tu coupes le trade et tu sors."
+    ],
+    "mid": [
+      "Niveau 6 : il n'a ni dash ni soin. Champ gravitationnel en cooldown et lui vers 70 % de PV : E1 quand il sort de sa vague, E2, Q, auto, R1 par-dessus lui côté tour, W, Q, R2 en dernier.",
+      "Tempête arcanique (R) : 120 s au rang 1. Si son premier impact te touche, la tempête te suit pendant quelques secondes. C'est une zone, ton nuage ne t'en protège pas : finis le kill vite ou sors au R2.",
+      "Chaque sbire et chaque kill lui donnent des fragments, et tous les 100 il améliore un sort. Une fois son W amélioré, ses autres sorts ralentissent : n'approche plus qu'avec son Champ gravitationnel déjà parti.",
+      "Pistolame terminée, pousse ta vague et va jouer avec ton jungler. Une lane calme lui laisse farmer ses améliorations sans risque."
+    ],
+    "late": [
+      "En teamfight, il pose le Champ gravitationnel sur l'engage et la Tempête arcanique sur le groupe. Attends de voir les deux au sol, puis entre par le côté : sans dash, il n'a que le Saut éclair face à ton R1.",
+      "Il joue loin derrière sa frontline. Arrive par le brouillard et passe par-dessus un ennemi de devant avec ton R1 pour atterrir près de lui."
+    ]
+  },
+  "trading": [
+    "Trade court juste après Siphonnage lancé sur un sbire : sans bouclier ni auto renforcée, ton Q et ton auto passent sans riposte. Recule avant que son Q revienne.",
+    "Ton nuage t'évite Siphonnage, qui est ciblé, mais pas le Rayon Hextech ni le Champ gravitationnel : ce sont des zones. Garde le W pour l'all-in, pas pour fuir un poke.",
+    "S'il pose le Champ gravitationnel pendant ton trade, abandonne le combo et sors de la zone. Finir ton Q dedans te coûte 1,5 s d'étourdissement et tout son burst.",
+    "Ne lance pas ton E1 à travers sa vague : le shuriken s'arrête sur le premier sbire et ton E2 te pose dans ses sbires, en plein Rayon Hextech."
+  ],
+  "killWindow": [
+    "Niveau 6 et plus : Champ gravitationnel en cooldown, lui vers 70 % de PV. Combo complet avec Embrasement avant le R2 : sans dash, il n'a que le Saut éclair pour fuir.",
+    "Avant le 6, seulement s'il a gaspillé son Champ gravitationnel et Siphonnage sur la vague et qu'il est déjà entamé : E1, E2, Q, auto, W, Q.",
+    "Tempête arcanique et Champ gravitationnel déjà utilisés dans un fight : il ne lui reste que Siphonnage et le Rayon Hextech. Reviens sur lui dès que ton E et ton W sont revenus."
+  ],
+  "enemyPlan": "Viktor veut te faire payer chaque sbire avec Siphonnage et son auto renforcée, pousser au Rayon Hextech pour te garder sous ta tour, et farmer ses fragments jusqu'à ses améliorations. Il garde le Champ gravitationnel pour le moment où tu sautes sur lui et enchaîne tout son burst pendant l'étourdissement. La Tempête arcanique te suit si tu restes au contact.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Disponible, ton E2 ou ton R1 sur lui te pose dans le champ : ralentie puis étourdie. En cooldown, tu as 17 s au rang 1 pour l'all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke, son bouclier et son auto renforcée. Juste après, il n'a plus que ses autos : c'est le moment du trade court."
+    },
+    {
+      "key": "R",
+      "why": "Une zone de dégâts qui te suit si son premier impact te touche. Utilisée, ton all-in sur lui devient bien plus sûr pendant 120 s au rang 1."
+    }
+  ],
+  "mistakes": [
+    "Prendre des autos et des Siphonnage gratuits pour les sbires de mêlée aux niveaux 1 à 3 : tu arrives au 6 trop basse pour l'all-in.",
+    "Rester dans le Champ gravitationnel pour finir ton combo, ou t'y cacher dans ton nuage : tu es étourdie au milieu de sa vague.",
+    "All-in au 6 alors que son W est disponible : ton E2 ou ton R1 te pose dans le champ et le fight est perdu."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6, Viktor a encore son Champ gravitationnel et il est à 60 % de PV. Tu all-in ?",
+      "a": "Non. Ton E2 ou ton R1 te pose dans le champ et tu es étourdie 1,5 s. Attends qu'il le lance sur la vague ou sur un trade court : tu as ensuite 17 s au rang 1."
+    },
+    {
+      "q": "Niveau 2, Siphonnage vient de partir sur un sbire. Que fais-tu ?",
+      "a": "Trade court : Q, sors du cercle, auto renforcée, puis tu recules. Sans son Q il n'a ni bouclier ni auto renforcée, et il revient en 9 s au rang 1."
+    },
+    {
+      "q": "Ton Linceul nébuleux te protège-t-il de Viktor ?",
+      "a": "En partie. Il ne peut plus te viser avec Siphonnage, qui est ciblé. Mais le Rayon Hextech, le Champ gravitationnel et la Tempête arcanique sont des zones : ils te touchent dans la fumée."
+    }
+  ],
+  "sources": [
+    "mobatrainer-akali",
+    "lol-wiki-viktor",
+    "lolalytics-emerald-plus"
+  ]
+}

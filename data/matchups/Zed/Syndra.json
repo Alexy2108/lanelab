@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Syndra",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup, et 52,8 % pour toi : elle te pique de loin mais n'a ni dash ni contrôle dur hors de son E. Son E parti, elle est à toi.",
+  "keys": [
+    "Bouge dès que la Sphère noire (Q) se forme sous toi, et last-hit au Q de loin : garde tes PV pour le niveau 6.",
+    "Ne réactive jamais ton W sur elle tant que Dispersion des faibles (E) est prête (17 s au rang 1).",
+    "Elle lance son R sur toi ? Marque de la mort (R) sur elle tout de suite : ses sphères en vol ne te touchent plus."
+  ],
+  "danger": "Dispersion des faibles (E) : elle te repousse, et une sphère poussée sur toi t'étourdit 1,25 s. Ensuite tout son combo, et au 6 Déchaînement de puissance (R) ciblé.",
+  "window": "Son E parti, sur toi ou sur la vague : 17 s au rang 1 sans contrôle dur. All-in W, E, Q et Embrasement, puis Marque de la mort dans la même fenêtre au 6.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Sphère noire (Q) toutes les 7 s, qui frappe 0,6 s après son lancement. Bouge dès qu'elle se forme. Ton Shuriken-rasoir (Q) porte à 900, sa sphère à 800 : last-hit de loin.",
+      "Dès qu'elle a Dispersion des faibles (E), ne te place jamais dans l'alignement elle, sphère, toi : la sphère part en ligne droite et t'étourdit 1,25 s.",
+      "Niveau 3 : trade W à côté d'elle, E, Q, en restant à ta portée maximale et sans réactiver l'ombre. Tu restes loin de son repoussement, seuls ses sorts à distance te répondent.",
+      "Elle pousse vite et te pique aux autos (550 de portée). Ne paie pas un sbire avec des PV : à mi-vie au niveau 6, tu ne peux plus entrer et son ultime te tue."
+    ],
+    "mid": [
+      "Niveau 6 : Déchaînement de puissance (R) est ciblé et ramasse les sphères posées autour d'elle. Plus il y en a au sol, plus il tape : n'entre pas à mi-vie au milieu de ses sphères.",
+      "Ta Marque de la mort (R) part après son E, jamais avant. Sinon, dès que tu réapparais derrière elle, elle te repousse, sa sphère t'étourdit, et tu ne reviens pas sur ton ombre à temps.",
+      "Elle lance son R sur toi et tu es à portée de ta Marque de la mort ? Réponds tout de suite : impossible à cibler, ses sphères en vol n'ont plus d'effet, et tu arrives sur elle sans son ultime.",
+      "Après le Cyclosabre voltaïque, ton W, E, Q la descend vite. Si elle recule sous sa tour, pousse et descends bot : sans dash, elle ne suit pas ton roam."
+    ],
+    "late": [
+      "En teamfight, elle garde son E pour celui qui plonge sur elle. Attends de le voir partir sur ton tank, puis Marque de la mort depuis le flanc : c'est une cible sans dash.",
+      "Garde un œil sur son ultime : s'il part sur un allié, elle n'a plus son burst ciblé pour toi. S'il est prêt, entre avec assez de PV et réponds-lui par ta Marque de la mort.",
+      "Plus tard, son passif améliore son E : il ralentit fortement tous ceux qu'il repousse. Sans W pour ressortir, tu n'en sors pas : garde-le jusqu'à ce que son E soit parti."
+    ]
+  },
+  "trading": [
+    "Trade W, E, Q juste après une sphère lancée sur la vague : son Q a 7 s de cooldown, il ne lui reste que Force de la volonté (W) pour te répondre.",
+    "Son E est prêt : ne réactive pas le W pour aller sur elle. Elle te repousse à l'arrivée, et avec une sphère derrière toi tu es étourdi au milieu de son combo.",
+    "Force de la volonté te ralentit 1,5 s : recule au lieu de forcer, sa sphère suivante devient presque sûre pendant ce temps.",
+    "Elle rate son étourdissement ou lance le E sur la vague : 17 s au rang 1 sans contrôle dur. W sur elle, réactive, E, Q, autos et Embrasement."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : E parti et elle sous 60 % de ses PV. W, réactive, E, Q, autos et Embrasement : sans dash, elle n'a que Saut éclair et le ralentissement de son W pour fuir.",
+    "Niveau 6 : E en cooldown, ou en réponse à son R. Marque de la mort, auto, E, Q, Embrasement, puis retour sur ton ombre pendant que la marque explose.",
+    "Elle a lancé son R ailleurs, sur ton jungler ou sur un roam : 120 s au rang 1 sans burst ciblé. C'est le moment de forcer, même un peu entamé."
+  ],
+  "enemyPlan": "Syndra veut te descendre à distance aux sphères et aux autos pour que tu n'aies jamais assez de PV pour entrer. Elle garde Dispersion des faibles pour le moment où tu réactives ton ombre ou réapparais derrière elle : repoussé, étourdi par une sphère, puis Déchaînement de puissance ciblé avec toutes les sphères au sol.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle dur et sa seule défense. Parti, elle est immobile pendant 17 s au rang 1 : tu entres."
+    },
+    {
+      "key": "R",
+      "why": "Burst ciblé qui ramasse ses sphères. Prêt, n'entre pas à mi-vie, et garde ta Marque de la mort pour l'esquiver."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke et les munitions de son étourdissement. Sphère lancée sur la vague : 7 s pour ton trade."
+    }
+  ],
+  "mistakes": [
+    "Réactiver ton W sur elle quand son E est prêt : tu arrives dans son repoussement et la sphère t'étourdit.",
+    "Prendre du poke gratuit aux niveaux 1 et 2 pour quelques sbires : à mi-vie au 6, tu n'as plus de fenêtre et son ultime te tue.",
+    "Garder ta Marque de la mort pendant qu'elle te lance son R à portée : tu meurs avec ton ultime en main au lieu de l'esquiver."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6, elle lance Déchaînement de puissance sur toi et tu es à portée de ton R. Que fais-tu ?",
+      "a": "Marque de la mort sur elle tout de suite. Impossible à cibler, ses sphères en vol n'ont plus d'effet, et tu réapparais derrière elle avec son ultime en cooldown (120 s au rang 1)."
+    },
+    {
+      "q": "Quel sort de Syndra décide de ton all-in, et quel est son cooldown ?",
+      "a": "Dispersion des faibles (E), 17 s au rang 1. Elle te repousse et t'étourdit avec une sphère. Une fois partie, elle n'a plus de contrôle dur ni de dash : Saut éclair et le ralentissement de son W."
+    },
+    {
+      "q": "Comment trader au niveau 3 sans risquer son étourdissement ?",
+      "a": "W à côté d'elle depuis ta portée maximale, E, Q, sans réactiver l'ombre. La taillade de l'ombre la ralentit, les deux shurikens touchent, et tu restes loin de son repoussement."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-syndra",
+    "wiki-zed-death-mark",
+    "wiki-untargetability"
+  ]
+}

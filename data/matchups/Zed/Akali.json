@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Akali",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : son nuage et ses ruées punissent chaque W gaspillé. Matchup équilibré aux stats (51 %) : survis à la lane, tu prends l'avantage au Cyclosabre.",
+  "keys": [
+    "Ne t'avance jamais sans Ombre vivante (W) prête : sans elle, son Lancer acrobatique (E) et son all-in arrivent sans sortie.",
+    "Farm et poke au Shuriken-rasoir (Q) depuis ta portée, derrière tes sbires. C'est elle qui doit venir à toi.",
+    "Prends le Brouilleur oraculaire avant le 6 : il montre sa silhouette dans le nuage, et tes Q et E l'y touchent."
+  ],
+  "danger": "Lancer acrobatique (E) quand ton W est en cooldown : elle te marque, revient sur toi et te finit. Au 6, la seconde ruée de Maîtrise absolue (R) exécute une cible basse.",
+  "window": "Nuage dissipé et shuriken lancé : environ 25 s sans Linceul nébuleux (W) au rang 1 et 16 s sans E. Trade W, E, Q, ou all-in si elle est déjà entamée.",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Brouilleur oraculaire à la place de la Balise camouflée avant le niveau 6 : dans le nuage, il te montre où elle est pour viser ton Q et ton E."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : farm au Q de loin. Sa Vague de kunais (Q) porte à 550, ton shuriken à 900 : ne te mets pas à sa portée pour un sbire. Son Q coûte 110 d'énergie au rang 1, deux de suite la laissent presque à sec.",
+      "Niveau 2 : elle prend souvent le W pour survivre à ton premier trade. Poke au Q quand elle s'avance, mais si elle pose le nuage, recule au lieu d'y entrer.",
+      "Niveau 3 : elle a son shuriken. Reste derrière tes sbires : il s'arrête sur le premier ennemi touché. Elle se cache aussi derrière les siens pour affaiblir ton Q : vise-la quand elle en sort.",
+      "Premier retour : Brouilleur oraculaire si tu ne l'as pas déjà. Ne force rien avant le Cyclosabre voltaïque : c'est lui qui rend ton poke dangereux pour elle."
+    ],
+    "mid": [
+      "Niveau 6 : son all-in devient mortel. Elle te marque au E, revient, puis R1 et R2 quand tu es bas. Entamé et sans W, recule sous ta tour : la seconde ruée frappe d'autant plus fort que tu as perdu de PV.",
+      "Ton all-in : W et E d'Akali partis, elle vers 60 % de ses PV. Marque de la mort (R) depuis un endroit sûr, Embrasement, et garde ton W pour après ton retour.",
+      "Elle attend ton retour sur l'ombre du R pour te lancer son E. Si son shuriken est prêt, reviens seulement avec ton W disponible, ou reste dehors.",
+      "Une fois le Cyclosabre voltaïque fini, poke-la à chaque vague : elle doit venir au contact pour te toucher, toi non. Pousse et roam quand son ultime est en cooldown."
+    ],
+    "late": [
+      "En teamfight, elle plonge ta backline au R1 puis pose son nuage. Tu ne peux pas la cibler dedans : ton ultime va sur leur carry, pas sur elle.",
+      "En sidelane, ne la duel pas quand son nuage est disponible. Garde le Brouilleur oraculaire : sa silhouette te dit où lancer tes shurikens.",
+      "Après son entrée, elle a souvent utilisé W et E. Si elle sort du nuage sans eux, il ne lui reste que son ultime et Saut éclair : c'est le moment de ta Marque de la mort."
+    ]
+  },
+  "trading": [
+    "Poke au Q quand elle sort de ses sbires pour last-hit. Le shuriken perd des dégâts après la première cible : à travers sa vague, il ne vaut rien.",
+    "W, E, Q quand son E vient de partir sur un sbire ou dans le vide : la taillade de l'ombre la ralentit, puis tu recules avant qu'elle te recolle.",
+    "Elle pose le nuage pour annuler ton trade : ne réactive pas le W pour la suivre dedans. Recule, puis reviens quand il se dissipe : son cooldown ne démarre qu'à la fin du nuage.",
+    "Ton Q et ta taillade la touchent même dans le nuage, elle est invisible mais pas intouchable. Avec le Brouilleur oraculaire, vise sa silhouette."
+  ],
+  "killWindow": [
+    "Avant le 6 : nuage et shuriken en cooldown, elle sous la moitié de ses PV, ton W prêt. W, E, Q, auto et Embrasement : il ne lui reste que Saut éclair pour fuir.",
+    "Au 6 : W et E d'Akali utilisés, elle vers 60 %. R depuis un endroit sûr, combo, Embrasement, puis retour sur ton ombre si elle survit : sans shuriken, elle ne t'y attend pas.",
+    "Elle rate son shuriken en voulant engager : c'est 16 s sans ruée au rang 1. Si son nuage est déjà parti, c'est le moment de l'all-in."
+  ],
+  "enemyPlan": "Akali reste derrière ses sbires pour affaiblir ton shuriken et attend que ton Ombre vivante parte. Sans W, elle te marque au Lancer acrobatique, revient sur toi et te finit aux kunais et aux autos. Son nuage annule ta riposte. Au 6, elle t'attend au retour de ta Marque de la mort avec son E, puis plonge avec son ultime dès que tu es bas.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Nuage prêt : elle annule ton trade et tu ne peux pas la cibler. Dissipé : environ 25 s au rang 1 où tes sorts la touchent à découvert."
+    },
+    {
+      "key": "E",
+      "why": "Son engage et sa punition quand ton W est parti. En cooldown, elle n'a plus que son ultime pour te recoller ou t'attendre au retour de ton R."
+    },
+    {
+      "key": "R",
+      "why": "Disponible, elle tue un Zed entamé et sans W. Utilisé, sa menace au 6 tombe : pousse et poke."
+    }
+  ],
+  "mistakes": [
+    "Avancer pour un sbire avec le W en cooldown : son shuriken et son all-in arrivent juste derrière, et tu n'as aucune sortie.",
+    "Réactiver le W pour la poursuivre dans son nuage : tu es au contact, sans sortie, et elle te frappe sans être vue.",
+    "Revenir sur l'ombre de ton R alors que son shuriken est prêt : elle te marque à l'arrivée et te finit."
+  ],
+  "quiz": [
+    {
+      "q": "Akali pose Linceul nébuleux en plein trade. Que peux-tu encore faire ?",
+      "a": "Reculer et attendre la fin du nuage. Dedans, elle est invisible et tu ne peux pas la cibler, mais ton Q et ta taillade la touchent si tu sais où elle est : c'est le rôle du Brouilleur oraculaire."
+    },
+    {
+      "q": "Elle vient d'utiliser son nuage au rang 1. Combien de temps avant le prochain ?",
+      "a": "Environ 25 s : le nuage dure 5 s, et ses 20 s de cooldown ne démarrent qu'à sa fin. C'est ta fenêtre de trade, surtout si son shuriken est aussi parti."
+    },
+    {
+      "q": "Tu as lancé ta Marque de la mort sur elle. Que vérifies-tu avant de revenir sur ton ombre ?",
+      "a": "Son Lancer acrobatique. S'il est prêt, elle te le lance à ton arrivée. Reviens avec ton W disponible pour repartir, ou attends que son shuriken parte."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "mobatrainer-akali",
+    "daito-mobafire-akali",
+    "lol-wiki-akali",
+    "wiki-akali-ability-data",
+    "wiki-zed-death-mark",
+    "wiki-oracle-lens"
+  ]
+}

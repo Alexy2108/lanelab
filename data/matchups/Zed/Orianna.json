@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Zed",
+  "enemy": "Orianna",
+  "role": "mid",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile pour deux guides haut elo, mais 54,6 % pour toi : survis à ses autos et à sa sphère jusqu'au Cyclosabre voltaïque, puis la lane bascule.",
+  "keys": [
+    "Fais-lui lancer Ordre : Attaque (Q) dans le vide : avance à ta portée max puis recule, ou fais mine de last-hit.",
+    "Trade quand la sphère est loin d'elle et Ordre : Protection (E) en cooldown (9 s) : W, E, Q, recule.",
+    "Avant ta Marque de la mort (R), regarde la sphère : sur elle ou sur ta cible, son ultime t'attend."
+  ],
+  "danger": "Ordre : Onde de choc (R) part de la sphère après 0,5 s : elle t'attire et t'étourdit 0,75 s. Étourdi en sortie de Marque de la mort, tu ne reviens pas sur ton ombre.",
+  "window": "Son Q lancé sur la vague et son E en cooldown (9 s) : W, E, Q. Au 6, Marque de la mort quand la sphère est loin d'elle, ou après son ultime (110 s au rang 1).",
+  "setup": {
+    "runes": "first-strike",
+    "summoners": [
+      "flash",
+      "ignite"
+    ],
+    "start": "doran-blade",
+    "build": "lethality",
+    "buildNote": "Bottes au premier retour : la vitesse t'aide à esquiver sa sphère et à sortir de portée de ses autos avant le Cyclosabre voltaïque."
+  },
+  "phases": {
+    "early": [
+      "Niveaux 1 et 2 : Remontoir (P) rend ses autos plus fortes quand elle frappe la même cible, et Ordre : Attaque (Q) revient en 7 s au rang 1, moins ensuite. Ne reste pas à portée d'auto (525) pour un sbire.",
+      "Fais-lui gaspiller son Q : avance à ta portée maximale puis recule, ou fais mine de last-hit. Sphère lancée dans le vide, tu as quelques secondes pour prendre tes sbires.",
+      "Niveau 3 : trade W à côté d'elle, E, Q quand la sphère est loin d'elle et que son E est en cooldown. Sinon, Ordre : Protection (E) lui donne bouclier et résistances, et ton trade est perdu.",
+      "Ordre : Dissonance (W) ralentit autour de la sphère pendant 3 s. Ne farme pas à côté de la sphère et ne t'engage pas quand elle est entre vous."
+    ],
+    "mid": [
+      "Niveau 6 : Ordre : Onde de choc (R) part de la sphère après 0,5 s, t'attire vers elle et t'étourdit 0,75 s. Étourdi, tu ne peux pas réactiver ton ombre ni revenir sur celle de ton R.",
+      "Marque de la mort quand la sphère est loin d'elle, ou après son ultime (110 s au rang 1). Si elle rappelle la sphère sur elle avec son E pendant ta marque, sors au W tout de suite.",
+      "Au Cyclosabre voltaïque, la lane bascule : ton W, E, Q la descend de loin, et tu peux la piquer ou la tuer régulièrement.",
+      "Elle pousse vite avec Q et W. Quand ta vague est chez elle, descends bot : elle est lente et ne te rattrape pas à temps pour sauver sa botlane."
+    ],
+    "late": [
+      "En teamfight, sa sphère est souvent sur son engage ou sur son ADC. Avant ta Marque de la mort, regarde où elle est : sur ta cible, son ultime t'attend à l'arrivée.",
+      "Elle-même est fragile et lente. Sphère loin d'elle et ultime parti, c'est ta première cible.",
+      "Son ultime t'attire depuis la sphère posée sur son tank. Entre par le flanc opposé à la sphère, jamais en passant à côté."
+    ]
+  },
+  "trading": [
+    "Son Q vient de partir sur la vague et la sphère est loin d'elle : W à côté d'elle, E, Q, puis recule avant qu'elle la ramène.",
+    "Ordre : Protection a 9 s de cooldown. Trade juste après qu'elle l'a utilisé pour se protéger ou pour te taper au retour de la sphère.",
+    "Ne reste pas aux autos avec elle : Remontoir monte ses dégâts sur la même cible. Trade court, puis hors de sa portée d'attaque.",
+    "Sphère posée à côté de toi : éloigne-toi de la sphère, pas d'elle. Dissonance et onde de choc partent de la sphère, pas d'Orianna."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Q et E en cooldown, elle sous 60 % de ses PV : W, réactive, E, Q, autos et Embrasement.",
+    "Niveau 6 : sphère loin d'elle ou ultime parti, E en cooldown. Marque de la mort, auto, E, Q, Embrasement, puis retour sur ton ombre.",
+    "Après le Cyclosabre voltaïque, chaque trade W, E, Q réussi la rapproche du kill : passe à l'all-in dès qu'elle est sous 60 % et sans son E."
+  ],
+  "enemyPlan": "Orianna veut te descendre aux autos et à la sphère jusqu'à ton premier objet, pour que tu n'aies jamais assez de PV pour entrer. Elle garde Ordre : Protection pour absorber ton combo, et laisse la sphère sur elle quand tu as ton ultime : tu arrives, Ordre : Onde de choc t'étourdit, et tu ne repars pas.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Prêt, n'arrive jamais à côté de la sphère. Parti, 110 s au rang 1 sans contrôle dur : ta Marque de la mort est libre."
+    },
+    {
+      "key": "E",
+      "why": "Bouclier et résistances qui absorbent ton combo. Utilisé, 9 s pour trader."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke et ce qui déplace la sphère. Lancé dans le vide, avance pour farmer et trader."
+    }
+  ],
+  "mistakes": [
+    "Rester à portée d'auto pour un sbire aux niveaux 1 à 3 : ses autos montent en dégâts sur toi et son Q suit.",
+    "Lancer la Marque de la mort avec la sphère sur elle et son ultime prêt : étourdi à l'arrivée, tu ne reviens pas sur ton ombre.",
+    "Trader alors que son E est prêt : le bouclier et les résistances de la sphère absorbent ton combo."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6, sa sphère est sur elle et son ultime est prêt. Tu lances la Marque de la mort ?",
+      "a": "Non. L'onde part de la sphère : elle t'attire et t'étourdit 0,75 s à ton arrivée, et tu ne peux pas revenir sur ton ombre. Attends que la sphère soit loin d'elle ou que son ultime parte."
+    },
+    {
+      "q": "Comment lui faire gaspiller son Ordre : Attaque ?",
+      "a": "Avance à ta portée maximale puis recule, ou fais mine de last-hit un sbire. Sphère lancée dans le vide, tu as quelques secondes pour farmer et trader."
+    },
+    {
+      "q": "Quand la lane bascule-t-elle en ta faveur ?",
+      "a": "Au Cyclosabre voltaïque. Avant, elle gagne les échanges aux autos et à la sphère : survis et farme. Après, ton W, E, Q la descend de loin et tu la tues régulièrement."
+    }
+  ],
+  "sources": [
+    "v222-mobafire-26-14",
+    "aikopanda-mobafire-26-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-orianna"
+  ]
+}
