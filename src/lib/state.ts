@@ -344,6 +344,14 @@ export function deleteReview(state: StoredState, id: string, now: number): Store
   return { ...state, reviews: { ...state.reviews, [id]: { ...review, deleted: true, updatedAt: now } } }
 }
 
+/** Annule la suppression d'un bilan (bouton « Annuler » du message). */
+export function restoreReview(state: StoredState, id: string, now: number): StoredState {
+  const review = state.reviews[id]
+  if (!review || !review.deleted) return state
+  const { deleted: _deleted, ...rest } = review
+  return { ...state, reviews: { ...state.reviews, [id]: { ...rest, updatedAt: now } } }
+}
+
 // ───────────────────────────── lectures ────────────────────────────────────
 
 export interface WinLoss {

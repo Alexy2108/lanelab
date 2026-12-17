@@ -7,6 +7,7 @@ import { EMPTY_INDEX, IMAGE_EXT } from '../data/app-types.ts'
 import type { AppIndex, ChampionBundle, ImageKind, LearnBundle, SheetRef } from '../data/app-types.ts'
 import { MY_CHAMPIONS } from '../data/constants.ts'
 import type { ChampionEntry, EnemyRole, Item, MyRole, Source, Summoner, SummonerKey } from '../data/schema.ts'
+import type { Route } from '../lib/routes.ts'
 import { FALLBACK_NAMES } from '../lib/summoners.ts'
 
 const indexModules = import.meta.glob<AppIndex>('../generated/index.json', { eager: true, import: 'default' })
@@ -74,6 +75,16 @@ export function imageUrl(kind: ImageKind, id: string | number | undefined): stri
   return `${import.meta.env.BASE_URL}img/${kind}/${id}${IMAGE_EXT}`
 }
 
+/**
+ * URL de l'icône d'un sort (`key` : P, Q, W, E ou R) si le kit dit qu'elle existe, sinon null.
+ * La version Data Dragon est dans l'adresse : après une synchro, le cache du service worker
+ * (premier arrivé, premier servi) prend la nouvelle icône au lieu de garder l'ancienne.
+ */
+export function spellIconUrl(kit: { id: string; icons?: string } | undefined, key: string): string | null {
+  if (!kit?.icons || key.length !== 1 || !kit.icons.includes(key)) return null
+  return `${import.meta.env.BASE_URL}img/spells/${kit.id}-${key}${IMAGE_EXT}${INDEX.ddragon ? `?v=${INDEX.ddragon}` : ''}`
+}
+
 // ───────────────────────────── lots chargés à la demande ───────────────────
 
 interface Resource<T> {
@@ -135,6 +146,23 @@ function bundleResource(id: string): Resource<ChampionBundle> {
 function learnResource(): Resource<LearnBundle> {
   const loader = Object.values(learnLoaders)[0]
   return resource('learn', () => (loader ? loader() : Promise.resolve(EMPTY_LEARN)))
+}
+
+/** Commence à charger le lot d'un de mes champions, pour que sa page s'affiche d'un coup. */
+export function preloadBundle(id: string): void {
+  if (isMine(id)) bundleResource(id)
+}
+/** Idem pour la section Apprendre (leçons, draft, après-game). */
+export function preloadLearn(): void {
+  learnResource()
+}
+
+/** Commence à charger ce qu'une page affichera, dès que le doigt se pose sur son lien. */
+export function preloadRoute(route: Route): void {
+  if (route.name === 'sheet' || route.name === 'bot') preloadBundle(route.me)
+  else if (route.name === 'game' && route.me) preloadBundle(route.me)
+  else if (route.name === 'champion') preloadBundle(route.id)
+  else if (route.name === 'learn' || route.name === 'lesson' || route.name === 'draft' || route.name === 'postgame') preloadLearn()
 }
 
 /** Lot d'un de mes champions (fiches, guide, stats, kits). */

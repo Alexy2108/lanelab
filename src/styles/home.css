@@ -33,15 +33,21 @@
   font-size: min(0.6875rem, 3.1vw);
   font-weight: 600;
   color: var(--text-3);
-  transition: background var(--fast), color var(--fast);
+  transition: scale var(--slower) var(--spring), background var(--fast), color var(--fast);
+}
+.mine__chip:active {
+  scale: 0.94;
+  transition-duration: 60ms;
 }
 /* L'icône rétrécit avec la tuile : six champions tiennent sur un écran de 320 px. */
 .mine__chip .champ {
   width: min(var(--s), 100% - 0.5rem);
   height: auto;
   aspect-ratio: 1;
-  opacity: 0.62;
-  transition: opacity var(--fast), box-shadow var(--fast);
+  opacity: 0.55;
+  /* L'anneau de sélection part du bord du portrait et s'écarte : il se « pose » autour. */
+  box-shadow: 0 0 0 0 var(--bg), 0 0 0 0 var(--accent);
+  transition: opacity var(--slow), box-shadow var(--slower) var(--spring);
 }
 .mine__chip span:last-child {
   max-width: 100%;
@@ -49,8 +55,10 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.mine__chip:hover .champ {
-  opacity: 0.85;
+@media (hover: hover) {
+  .mine__chip:hover .champ {
+    opacity: 0.85;
+  }
 }
 .mine__chip[aria-pressed='true'] {
   color: var(--text);
@@ -89,13 +97,17 @@
   border-radius: var(--r-m);
   background: var(--surface);
   text-align: center;
-  transition: background var(--fast), box-shadow var(--fast), transform var(--fast);
+  transition: scale var(--slower) var(--spring), background var(--fast), box-shadow var(--fast);
 }
-.tile:hover {
-  background: var(--surface-2);
+@media (hover: hover) {
+  .tile:hover {
+    background: var(--surface-2);
+  }
 }
 .tile:active {
-  transform: scale(0.98);
+  scale: 0.95;
+  background: var(--surface-2);
+  transition-duration: 60ms;
 }
 .tile__icon {
   position: relative;
@@ -168,7 +180,11 @@
   border-radius: var(--r-m);
   background: var(--surface);
   box-shadow: inset 0 0 0 1px var(--line);
-  transition: box-shadow var(--fast);
+  transition: box-shadow var(--fast), scale var(--slower) var(--spring);
+}
+.slot:active {
+  scale: 0.97;
+  transition-duration: 60ms;
 }
 .slot.is-active {
   box-shadow: inset 0 0 0 2px var(--accent);
@@ -216,6 +232,13 @@
   margin-top: 1rem;
   border-radius: var(--r-s);
   box-shadow: 0 0 0 6px var(--bg), var(--shadow);
+  animation: lanebar-in var(--slower) var(--spring) both;
+}
+@keyframes lanebar-in {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
 }
 .lanebar .btn {
   min-height: 3.25rem;

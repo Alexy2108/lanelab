@@ -1,16 +1,17 @@
 /** Quiz : paquets de cartes, sessions d'une dizaine de cartes, boîtes de Leitner. */
 import { useEffect, useMemo, useState } from 'react'
-import type { ReactNode } from 'react'
+import type { CSSProperties, ReactNode } from 'react'
 import { MINE, championName, useBundles, useLearn } from '../app/content.ts'
 import { useNow } from '../app/hooks.ts'
+import { buzz, HAPTIC, reducedMotion, useCountUp } from '../app/motion.ts'
 import { Link } from '../components/Link.tsx'
 import { navigate } from '../app/router.ts'
 import { act, useAppState } from '../app/stores.ts'
-import { ChampionIcon } from '../components/ChampionIcon.tsx'
+import { ChampionIcon, Versus } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import type { IconName } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
-import { Button, EmptyState, LoadError, Loading, SectionTitle } from '../components/ui.tsx'
+import { Button, EmptyState, List, LoadError, SectionTitle, Skeleton } from '../components/ui.tsx'
 import { cardsFromBundle, cardsFromLessons, deckCards, deckStats, grade, pickSession, SESSION_SIZE } from '../lib/quiz.ts'
 import type { Card, DeckContext, DeckStats } from '../lib/quiz.ts'
 import { favoriteKeys, liveGames, parseMatchupKey, recordsByMatchup, setCard } from '../lib/state.ts'
@@ -67,7 +68,7 @@ export function QuizPage() {
   if (!cards)
     return (
       <Page title="Quiz" home>
-        <Loading />
+        <Skeleton kind="list" />
       </Page>
     )
 
@@ -118,16 +119,16 @@ export function QuizPage() {
           {champions.length > 0 && (
             <>
               <SectionTitle>Par champion</SectionTitle>
-              <div className="list">
+              <List>
                 {champions.map((c) => (
                   <DeckRow key={c.id} deck={`champion:${c.id}`} stats={c.stats} icon={<ChampionIcon id={c.id} size={2.5} />} />
                 ))}
-              </div>
+              </List>
             </>
           )}
 
           <SectionTitle>Paquets</SectionTitle>
-          <div className="list">
+          <List>
             {special.map((s) => {
               const st = stats(s.deck)
               const icon = (
@@ -148,7 +149,7 @@ export function QuizPage() {
                 </div>
               )
             })}
-          </div>
+          </List>
         </>
       )}
     </Page>
@@ -170,7 +171,7 @@ function DeckRow({ deck, stats, icon }: { deck: string; stats: DeckStats; icon: 
           {percent} % maîtrisées
         </span>
         <span className="meter meter--deck" aria-hidden="true">
-          <i style={{ width: `${percent}%` }} />
+          <i style={{ '--p': percent / 100 } as CSSProperties} />
         </span>
       </span>
       <Icon name="chevronRight" size={1.125} />
@@ -186,7 +187,7 @@ function Boxes({ stats }: { stats: DeckStats }) {
       {stats.boxes.map((count, i) => (
         <div className="boxes__col" key={i}>
           <span className="boxes__bar">
-            <i style={{ height: `${Math.max(count > 0 ? 8 : 0, (count / max) * 100)}%` }} />
+            <i style={{ height: `${Math.max(count > 0 ? 8 : 0, (count / max) * 100)}%`, '--i': i } as CSSProperties} />
           </span>
           <span className="boxes__n num">{count}</span>
           <span className="boxes__label">Niv. {i + 1}</span>
@@ -205,8 +206,32 @@ export function QuizSessionPage({ deck }: { deck: string }) {
 
   return (
     <Page title={title} back={{ name: 'quiz' }}>
-      {error ? <LoadError /> : !cards ? <Loading /> : <QuizSession key={`${deck}:${round}`} deck={deck} cards={cards} onAgain={() => setRound(round + 1)} />}
+      {error ? <LoadError /> : !cards ? <Skeleton kind="article" /> : <QuizSession key={`${deck}:${round}`} deck={deck} cards={cards} onAgain={() => setRound(round + 1)} />}
     </Page>
+  )
+}
+
+/** Durée de la première moitié du retournement (la carte se met de profil), en ms. Voir `.flash__card.is-turning`. */
+const TURN_MS = 130
+/** Durée de la sortie d'une carte notée, en ms. Voir `.flash__ghost`. */
+const LEAVE_MS = 260
+/** Éclats autour de l'anneau pour un sans-faute : angle en tours. */
+const CONFETTI = [0.03, 0.11, 0.2, 0.28, 0.36, 0.45, 0.53, 0.61, 0.7, 0.78, 0.86, 0.95]
+
+/** D'où vient la carte, avec les portraits quand elle parle d'un champion ou d'un matchup. */
+function CardContext({ card }: { card: Card }) {
+  const matchup = card.matchup ? parseMatchupKey(card.matchup) : null
+  return (
+    <p className="flash__context">
+      {matchup ? (
+        <Versus me={matchup.me} enemies={[matchup.enemy]} size={1.5} />
+      ) : card.champion ? (
+        <ChampionIcon id={card.champion} size={1.5} />
+      ) : (
+        <Icon name="learn" size={1} />
+      )}
+      <span>{card.context}</span>
+    </p>
   )
 }
 
@@ -215,15 +240,38 @@ function QuizSession({ deck, cards, onAgain }: { deck: string; cards: Card[]; on
   // La session est tirée une seule fois, au montage : répondre ne doit pas rebattre les cartes.
   const [session] = useState(() => pickSession(deckCards(deck, cards, deckContext(state)), state.cards, Date.now()))
   const [index, setIndex] = useState(0)
-  const [revealed, setRevealed] = useState(false)
+  // Retournement en deux temps : la carte se met de profil (« turning »), puis revient avec la réponse.
+  const [face, setFace] = useState<'front' | 'turning' | 'back'>('front')
   const [known, setKnown] = useState(0)
+  const [streak, setStreak] = useState({ now: 0, best: 0 })
+  // La carte qu'on vient de noter s'en va par le côté pendant que la suivante est déjà là.
+  const [gone, setGone] = useState<{ card: Card; ok: boolean } | null>(null)
 
   const card = session[index]
+  const revealed = face === 'back'
+
+  const reveal = () => {
+    if (face !== 'front') return
+    if (reducedMotion()) {
+      setFace('back')
+      return
+    }
+    setFace('turning')
+    setTimeout(() => setFace((f) => (f === 'turning' ? 'back' : f)), TURN_MS)
+  }
   const answer = (ok: boolean) => {
-    if (!card) return
+    if (!card || !revealed) return
     act((s, now) => setCard(s, card.id, grade(s.cards[card.id], ok, now)))
-    if (ok) setKnown(known + 1)
-    setRevealed(false)
+    const last = index + 1 >= session.length
+    const total = known + (ok ? 1 : 0)
+    if (ok) setKnown(total)
+    const run = ok ? streak.now + 1 : 0
+    setStreak({ now: run, best: Math.max(streak.best, run) })
+    // La dernière carte fait vibrer selon le score ; les autres, un simple retour sous le doigt.
+    buzz(last && total === session.length ? HAPTIC.win : HAPTIC.tap)
+    setGone({ card, ok })
+    setTimeout(() => setGone((g) => (g?.card === card ? null : g)), LEAVE_MS)
+    setFace('front')
     setIndex(index + 1)
   }
 
@@ -231,9 +279,9 @@ function QuizSession({ deck, cards, onAgain }: { deck: string; cards: Card[]; on
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (!card || e.metaKey || e.ctrlKey || e.altKey) return
-      if (!revealed && (e.key === ' ' || e.key === 'Enter')) {
+      if (face === 'front' && (e.key === ' ' || e.key === 'Enter')) {
         e.preventDefault()
-        setRevealed(true)
+        reveal()
       } else if (revealed && (e.key === 'ArrowLeft' || e.key === '1')) answer(false)
       else if (revealed && (e.key === 'ArrowRight' || e.key === '2')) answer(true)
     }
@@ -241,66 +289,118 @@ function QuizSession({ deck, cards, onAgain }: { deck: string; cards: Card[]; on
     return () => window.removeEventListener('keydown', onKey)
   })
 
+  if (session.length === 0)
+    return (
+      <EmptyState title="Aucune carte dans ce paquet" icon="quiz">
+        <Link to={{ name: 'quiz' }} className="text-link">
+          Choisir un autre paquet
+        </Link>
+      </EmptyState>
+    )
+  if (!card) return <QuizDone known={known} total={session.length} best={streak.best} onAgain={onAgain} />
+
+  const left = session.length - index - 1
   return (
-    <>
-      {session.length === 0 ? (
-        <EmptyState title="Aucune carte dans ce paquet" icon="quiz">
-          <Link to={{ name: 'quiz' }} className="text-link">
-            Choisir un autre paquet
-          </Link>
-        </EmptyState>
-      ) : !card ? (
-        <div className="quizdone">
-          <p className="quizdone__score num">
-            {known} / {session.length}
-          </p>
-          <p className="lead">{known === session.length ? 'Sans faute.' : known >= session.length / 2 ? 'Bien joué.' : 'Ça va rentrer.'}</p>
-          <p className="muted">Les cartes à revoir reviendront plus vite, les autres dans quelques jours.</p>
-          <div className="stack quizdone__actions">
-            <Button variant="primary" block onClick={onAgain}>
-              Encore une session
-            </Button>
-            <Button variant="ghost" block onClick={() => navigate({ name: 'quiz' })}>
-              Retour aux paquets
-            </Button>
-          </div>
-        </div>
-      ) : (
-        <div className="flash">
-          <div className="wizard__progress">
-            <span className="num">
-              Carte {index + 1} / {session.length}
+    <div className="flash">
+      <div className="wizard__progress">
+        <span className="flash__status">
+          <span className="num">
+            Carte {index + 1} / {session.length}
+          </span>
+          {/* La série en cours : elle apparaît à deux bonnes réponses d'affilée et saute à chaque nouvelle. */}
+          {streak.now >= 2 && (
+            <span className="flash__streak num" key={streak.now}>
+              <Icon name="bolt" size={0.875} />
+              {streak.now} de suite
             </span>
-            <span className="meter" aria-hidden="true">
-              <i style={{ width: `${(index / session.length) * 100}%` }} />
-            </span>
-          </div>
-          <div className="flash__card">
-            <p className="flash__context">{card.context}</p>
-            <h2 className="flash__q">{typo(card.q)}</h2>
-            {revealed ? (
-              <p className="flash__a" aria-live="polite">
-                {typo(card.a)}
-              </p>
-            ) : (
-              <button type="button" className="flash__reveal" onClick={() => setRevealed(true)}>
-                <Icon name="eye" size={1.125} />
-                Voir la réponse
-              </button>
-            )}
-          </div>
-          {revealed && (
-            <div className="flash__grade">
-              <button type="button" className="result__btn result__btn--loss" onClick={() => answer(false)}>
-                À revoir
-              </button>
-              <button type="button" className="result__btn result__btn--win" onClick={() => answer(true)}>
-                Je savais
-              </button>
-            </div>
+          )}
+        </span>
+        <span className="meter" aria-hidden="true">
+          <i style={{ '--p': index / session.length } as CSSProperties} />
+        </span>
+      </div>
+      <div className="flash__stage">
+        <div className={`flash__card is-${face}`} key={card.id} data-left={Math.min(2, left)}>
+          <CardContext card={card} />
+          <h2 className="flash__q">{typo(card.q)}</h2>
+          {revealed ? (
+            <p className="flash__a" aria-live="polite">
+              {typo(card.a)}
+            </p>
+          ) : (
+            <button type="button" className="flash__reveal" onClick={reveal}>
+              <Icon name="eye" size={1.125} />
+              Voir la réponse
+            </button>
           )}
         </div>
+        {gone && (
+          <div className={`flash__card flash__ghost ${gone.ok ? 'is-ok' : 'is-ko'}`} key={`gone-${gone.card.id}`} aria-hidden="true">
+            <CardContext card={gone.card} />
+            <p className="flash__q">{typo(gone.card.q)}</p>
+            <p className="flash__a">{typo(gone.card.a)}</p>
+          </div>
+        )}
+      </div>
+      {revealed && (
+        <div className="flash__grade">
+          <button type="button" className="result__btn result__btn--loss" onClick={() => answer(false)}>
+            À revoir
+          </button>
+          <button type="button" className="result__btn result__btn--win" onClick={() => answer(true)}>
+            Je savais
+          </button>
+        </div>
       )}
-    </>
+    </div>
+  )
+}
+
+const RING_R = 52
+const RING_LENGTH = 2 * Math.PI * RING_R
+
+/** Fin de session : l'anneau du score se trace, le chiffre monte, un sans-faute est fêté. */
+function QuizDone({ known, total, best, onAgain }: { known: number; total: number; best: number; onAgain: () => void }) {
+  const shown = Math.round(useCountUp(known, { from: 0, duration: 700 }))
+  const ratio = total === 0 ? 0 : known / total
+  const perfect = known === total
+  return (
+    <div className="quizdone">
+      <div className={`quizdone__ring${perfect ? ' is-perfect' : ''}`}>
+        <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <circle className="quizdone__track" cx="60" cy="60" r={RING_R} />
+          <circle
+            className="quizdone__arc"
+            cx="60"
+            cy="60"
+            r={RING_R}
+            strokeDasharray={RING_LENGTH}
+            style={{ '--from': RING_LENGTH, '--to': RING_LENGTH * (1 - ratio) } as CSSProperties}
+          />
+        </svg>
+        <p className="quizdone__score num" aria-label={`${known} bonnes réponses sur ${total}`}>
+          <strong>{shown}</strong>
+          <span>sur {total}</span>
+        </p>
+        {perfect && (
+          <span className="quizdone__confetti" aria-hidden="true">
+            {CONFETTI.map((turn, i) => (
+              <i key={i} style={{ '--a': `${turn}turn` } as CSSProperties} />
+            ))}
+          </span>
+        )}
+      </div>
+      <p className="lead quizdone__verdict">{perfect ? 'Sans faute.' : known >= total / 2 ? 'Bien joué.' : 'Ça va rentrer.'}</p>
+      {best >= 3 && !perfect && <p className="quizdone__best num">Meilleure série : {best} de suite</p>}
+      <p className="muted">Les cartes à revoir reviendront plus vite, les autres dans quelques jours.</p>
+      <div className="stack quizdone__actions">
+        <Button variant="primary" block onClick={onAgain}>
+          Encore une session
+        </Button>
+        <Button variant="ghost" block onClick={() => navigate({ name: 'quiz' })}>
+          Retour aux paquets
+        </Button>
+      </div>
+    </div>
   )
 }

@@ -1,5 +1,6 @@
 /** L'essentiel d'une fiche : ce qui doit se lire en 20 secondes. */
 import { useState } from 'react'
+import { useReveal } from '../../app/motion.ts'
 import { ItemLabel, SummonerLabel } from '../../components/ChampionIcon.tsx'
 import { Icon } from '../../components/Icon.tsx'
 import { Dialog } from '../../components/ui.tsx'
@@ -26,17 +27,20 @@ export function Keys({ keys }: { keys: readonly string[] }) {
   )
 }
 
+/** « Danger » et « Ta fenêtre » : à leur arrivée à l'écran, le trait de couleur se trace et l'icône réagit. */
 export function Callouts({ sheet }: { sheet: Matchup }) {
+  const danger = useReveal<HTMLDivElement>()
+  const go = useReveal<HTMLDivElement>()
   return (
     <div className="callouts">
-      <div className="callout callout--danger">
+      <div className="callout callout--danger" ref={danger}>
         <p className="callout__label">
           <Icon name="alert" size={1} />
           Danger
         </p>
         <p>{typo(sheet.danger)}</p>
       </div>
-      <div className="callout callout--go">
+      <div className="callout callout--go" ref={go}>
         <p className="callout__label">
           <Icon name="target" size={1} />
           Ta fenêtre

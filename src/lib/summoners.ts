@@ -157,6 +157,13 @@ export const remainingSec = (timer: RunningTimer, now: number): number => Math.m
 
 export const isDone = (timer: RunningTimer, now: number): boolean => timer.endsAt <= now
 
+/** Un sort est « bientôt de retour » dans ses 30 dernières secondes (ou son dernier quart, s'il est plus court). */
+export const SOON_SEC = 30
+export function isSoon(timer: RunningTimer, now: number): boolean {
+  const left = (timer.endsAt - now) / 1000
+  return left > 0 && left <= Math.min(SOON_SEC, timer.total / 4)
+}
+
 /** Part écoulée, entre 0 et 1. */
 export function progress(timer: RunningTimer, now: number): number {
   const span = timer.endsAt - timer.startedAt

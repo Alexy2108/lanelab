@@ -1,6 +1,6 @@
 /** Habillage commun : barre du haut de chaque page, navigation, messages. */
 import { useEffect } from 'react'
-import type { ReactNode } from 'react'
+import type { CSSProperties, ReactNode } from 'react'
 import { reloadForUpdate, useNeedRefresh } from '../app/pwa.ts'
 import { Link } from './Link.tsx'
 import { goBack } from '../app/router.ts'
@@ -18,22 +18,40 @@ interface PageProps {
   back?: Route
   /** Boutons à droite du titre. */
   actions?: ReactNode
+  /**
+   * Sur mobile, quand la page a défilé au-delà de son en-tête : ce résumé remplace le titre dans la
+   * barre du haut (purement visuel, le <h1> ne change pas) et `compactActions` rejoint les boutons.
+   */
+  compact?: { active: boolean; title: ReactNode; actions?: ReactNode }
   /** Page de premier niveau : logo à la place du titre sur mobile, et roue des réglages. */
   home?: boolean
   wide?: boolean
   children: ReactNode
 }
 
-export function Page({ title, back, actions, home = false, wide = false, children }: PageProps) {
+export function Page({ title, back, actions, compact, home = false, wide = false, children }: PageProps) {
   useEffect(() => {
     document.title = home && title === 'Matchups' ? 'Lanelab' : `${title} · Lanelab`
   }, [title, home])
   return (
     <>
-      <header className={`topbar${wide ? ' topbar--wide' : ''}`}>
+      <header className={`topbar${wide ? ' topbar--wide' : ''}${compact?.active ? ' is-compact' : ''}`}>
         {back && <IconButton icon="back" label="Retour" onClick={() => goBack(back)} />}
-        <h1 className="topbar__title">{title}</h1>
+        <div className="topbar__titles">
+          <h1 className="topbar__title">{title}</h1>
+          {compact && (
+            <div className="topbar__compact" aria-hidden="true">
+              {compact.title}
+            </div>
+          )}
+        </div>
         <div className="topbar__actions">
+          {/* Hors de l'en-tête compact, le raccourci est masqué : ni focus, ni lecteur d'écran (le bouton de la page suffit). */}
+          {compact?.actions && (
+            <div className="topbar__extra" inert={!compact.active} aria-hidden={!compact.active || undefined}>
+              {compact.actions}
+            </div>
+          )}
           {actions}
           {!back && (
             <Link to={{ name: 'settings' }} className="icon-btn only-mobile" aria-label="Réglages" title="Réglages">
@@ -60,13 +78,16 @@ const TABS: { id: TabId; label: string; icon: IconName; to: Route }[] = [
 /** Barre d'onglets en bas sur mobile, colonne latérale à partir de 900 px. */
 export function Nav({ route }: { route: Route }) {
   const active = tabOf(route)
+  const index = TABS.findIndex((tab) => tab.id === active)
   return (
     <nav className="nav" aria-label="Navigation principale">
       <Link to={{ name: 'home' }} className="nav__brand wordmark" aria-label="Lanelab, accueil">
         <Logo />
         Lanelab
       </Link>
-      <ul className="nav__list">
+      <ul className="nav__list" style={{ '--tab': Math.max(0, index) } as CSSProperties}>
+        {/* Le trait qui glisse sous l'onglet actif (mobile). Décoratif : l'onglet actif porte aria-current. */}
+        <li className={`nav__indicator${index < 0 ? ' is-off' : ''}`} role="presentation" aria-hidden="true" />
         {TABS.map((tab) => (
           <li key={tab.id}>
             <Link to={tab.to} className="nav__item" aria-current={active === tab.id ? 'page' : undefined}>
@@ -99,14 +120,15 @@ export function Toasts() {
           </button>
         </div>
       )}
-      <div aria-live="polite">
+      <div aria-live="polite" className="toasts__live">
         {toasts.map((t) => (
-          <div className={`toast${t.action ? '' : ' toast--plain'}`} key={t.id}>
+          <div className={`toast${t.action ? '' : ' toast--plain'}${t.leaving ? ' is-leaving' : ''}`} key={t.id}>
             <span>{t.text}</span>
             {t.action && (
               <button
                 type="button"
                 className="toast__action"
+                disabled={t.leaving}
                 onClick={() => {
                   t.action!.run()
                   dismiss(t.id)
@@ -114,6 +136,10 @@ export function Toasts() {
               >
                 {t.action.label}
               </button>
+            )}
+            {/* Le temps qu'il reste pour agir (« Annuler »), en trait qui se vide. */}
+            {t.action && t.duration > 0 && !t.leaving && (
+              <span className="toast__time" style={{ animationDuration: `${t.duration}ms` }} aria-hidden="true" />
             )}
           </div>
         ))}

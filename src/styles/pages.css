@@ -35,12 +35,16 @@
   background: var(--surface-2);
   overflow: hidden;
 }
+/* La part remplie est donnée par `--p` (0 à 1) : elle grandit depuis la gauche, par transform seulement. */
 .meter i {
   display: block;
   height: 100%;
   border-radius: 2px;
   background: var(--accent);
-  transition: width var(--slow) var(--ease);
+  transform: scaleX(var(--p, 0));
+  transform-origin: left;
+  transition: transform var(--slower) var(--ease);
+  animation: grow-x 500ms var(--ease) 120ms both;
 }
 .meter--deck,
 .meter--wr {
@@ -65,7 +69,7 @@
   line-height: 1.15;
   white-space: nowrap;
 }
-.figures span {
+.figures > div > span {
   font-size: 0.75rem;
   color: var(--text-3);
 }
@@ -370,6 +374,9 @@
   font-weight: 600;
   line-height: 1.4;
 }
+.qa__q:active {
+  opacity: 0.6;
+}
 .qa__q svg {
   flex: none;
   color: var(--text-3);
@@ -378,10 +385,34 @@
 .qa__q svg.is-flipped {
   transform: rotate(180deg);
 }
+/* La réponse se déplie comme une section (voir `.fold__body`). */
+.qa__body {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition: grid-template-rows var(--slow) var(--ease), visibility 0s var(--slow);
+}
+.qa__item.is-open .qa__body {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition-delay: 0s;
+}
 .qa__a {
-  padding: 0 0 0.875rem;
+  min-height: 0;
+  overflow: hidden;
   color: var(--text-2);
   line-height: 1.5;
+  opacity: 0;
+  transition: opacity var(--fast);
+}
+.qa__a::after {
+  content: '';
+  display: block;
+  height: 0.875rem;
+}
+.qa__item.is-open .qa__a {
+  opacity: 1;
+  transition: opacity var(--slow) 60ms;
 }
 
 /* ── Aide à la draft ── */
@@ -392,21 +423,60 @@
   border: 1px solid var(--line);
   border-radius: var(--r-m);
   background: var(--surface);
+  container-type: inline-size;
 }
+/* Portrait, nom, marques (vis-à-vis, support), retrait : sur une ligne tant que le nom a sa place. */
 .pick {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  grid-template-areas: 'face name marks close';
   align-items: center;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  padding: 0.5rem 0.25rem 0.5rem 0.75rem;
+  column-gap: 0.5rem;
+  padding: 0.5rem 0.125rem 0.5rem 0.75rem;
+  /* Un pick ajouté se pose dans la liste. */
+  animation: rise-in 220ms var(--ease) both;
 }
 .pick + .pick {
   border-top: 1px solid var(--line);
 }
+.pick > .champ {
+  grid-area: face;
+}
 .pick__name {
-  flex: 1;
-  min-width: 4.5rem;
+  grid-area: name;
+  overflow: hidden;
   font-weight: 650;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.pick__marks {
+  grid-area: marks;
+  display: flex;
+  gap: 0.375rem;
+}
+.pick > .icon-btn {
+  grid-area: close;
+}
+/* Écran étroit : les marques passent sous le nom, le bouton de retrait reste à droite. */
+@container (max-width: 22rem) {
+  .pick--two {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: 'face name close' 'face marks close';
+    row-gap: 0.25rem;
+  }
+  .pick--two .pick__marks {
+    justify-self: start;
+  }
+}
+@container (max-width: 19rem) {
+  .pick {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: 'face name close' 'face marks close';
+    row-gap: 0.25rem;
+  }
+  .pick .pick__marks {
+    justify-self: start;
+  }
 }
 .picks__hint {
   margin-top: 0.625rem;
@@ -428,10 +498,17 @@
   box-shadow: inset 0 0 0 1px var(--line);
   font-size: 0.875rem;
   font-weight: 600;
-  transition: background var(--fast);
+  transition: background var(--fast), scale var(--slower) var(--spring);
 }
-.suggest__item:hover {
+.suggest__item:active {
+  scale: 0.94;
   background: var(--surface-2);
+  transition-duration: 60ms;
+}
+@media (hover: hover) {
+  .suggest__item:hover {
+    background: var(--surface-2);
+  }
 }
 .ranking {
   display: flex;
@@ -451,8 +528,19 @@
 .rank--bad {
   --tone: var(--danger);
 }
+.rank--none,
+.rank--taken {
+  --tone: var(--text-3);
+}
+.rank--taken .rank__head .champ {
+  opacity: 0.5;
+}
 .rank.is-first {
   border-color: var(--accent);
+  transition: border-color var(--slow);
+}
+.ranking__hint {
+  margin-bottom: 0.625rem;
 }
 .rank__head {
   display: flex;
@@ -490,7 +578,9 @@
   display: block;
   height: 100%;
   background: var(--tone);
-  transition: width var(--slow) var(--ease);
+  transform: scaleX(var(--p, 0));
+  transform-origin: left;
+  transition: transform var(--slower) var(--ease);
 }
 .rank__reasons {
   display: flex;
@@ -506,6 +596,9 @@
   gap: 0.625rem;
   color: var(--text-2);
 }
+.rank__reasons li + li {
+  margin-top: 0.25rem;
+}
 .rank__delta {
   flex: none;
   width: 2rem;
@@ -517,6 +610,63 @@
 }
 .rank__reasons .is-minus .rank__delta {
   color: var(--danger);
+}
+.rank__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+/* Le trait en cause et ceux qui le portent, puis la phrase du guide. */
+.rank__trait {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5rem;
+  color: var(--text);
+}
+.rank__trait strong,
+.rank__traitbtn {
+  font-weight: 650;
+}
+.rank__traitbtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  /* Cible de 44 px sans pousser les lignes voisines. */
+  margin: -0.75rem 0;
+  padding: 0.75rem 0;
+  text-align: left;
+  text-decoration: underline dotted var(--text-3);
+  text-underline-offset: 0.2em;
+  transition: color var(--fast);
+}
+.rank__traitbtn svg {
+  color: var(--text-3);
+  transition: color var(--fast), rotate var(--slow) var(--ease);
+}
+.rank__traitbtn[aria-expanded='true'],
+.rank__traitbtn[aria-expanded='true'] svg {
+  color: var(--accent);
+}
+@media (hover: hover) {
+  .rank__traitbtn:hover {
+    color: var(--accent);
+  }
+}
+.rank__who {
+  font-size: 0.875rem;
+  color: var(--text-3);
+}
+.rank__desc {
+  margin: 0.375rem 0 0.25rem;
+  padding: 0.375rem 0 0.375rem 0.625rem;
+  border-left: 2px solid var(--accent);
+  font-size: 0.875rem;
+  color: var(--text-3);
+  animation: rise-in 200ms var(--ease) both;
+}
+.rank__desc[hidden] {
+  display: none;
 }
 .rank__link {
   display: inline-block;
@@ -541,6 +691,28 @@
   font-size: 1.375rem;
   line-height: 1.3;
 }
+/* Chaque question arrive du côté où l'on va : la suivante de la droite, la précédente de la gauche. */
+.wizard__step {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  animation: step-in-next 240ms var(--ease) both;
+}
+.wizard__step--prev {
+  animation-name: step-in-prev;
+}
+@keyframes step-in-next {
+  from {
+    opacity: 0;
+    transform: translateX(1.5rem);
+  }
+}
+@keyframes step-in-prev {
+  from {
+    opacity: 0;
+    transform: translateX(-1.5rem);
+  }
+}
 .wizard__answers {
   display: flex;
   flex-direction: column;
@@ -557,10 +729,17 @@
   font-size: 1rem;
   font-weight: 550;
   line-height: 1.4;
-  transition: background var(--fast), box-shadow var(--fast);
+  transition: background var(--fast), box-shadow var(--fast), scale var(--slower) var(--spring);
 }
-.answer:hover {
+.answer:active {
+  scale: 0.98;
   background: var(--surface-2);
+  transition-duration: 60ms;
+}
+@media (hover: hover) {
+  .answer:hover {
+    background: var(--surface-2);
+  }
 }
 .answer.is-chosen {
   box-shadow: inset 0 0 0 2px var(--accent);
@@ -572,6 +751,9 @@
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+}
+.diagnosis[data-stagger] > li {
+  animation-duration: 300ms;
 }
 .diagnosis li {
   padding: 0.875rem 1rem;
@@ -623,6 +805,9 @@
   width: 100%;
   background: var(--accent);
   border-radius: 6px 6px 0 0;
+  transform-origin: bottom;
+  animation: grow-y 420ms var(--ease) both;
+  animation-delay: calc(var(--i, 0) * 50ms + 120ms);
 }
 .boxes__n {
   font-size: 0.875rem;
@@ -637,7 +822,33 @@
   flex-direction: column;
   gap: 1rem;
 }
+.flash__status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 1.5rem;
+}
+/* La série de bonnes réponses : elle saute à chaque nouvelle. */
+.flash__streak {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  height: 1.5rem;
+  padding: 0 0.5rem 0 0.375rem;
+  border-radius: var(--r-full);
+  background: var(--go-soft);
+  color: var(--go);
+  font-weight: 700;
+  animation: pop 340ms var(--spring) both;
+}
+/* La scène donne la perspective du retournement et porte la carte qui s'en va. */
+.flash__stage {
+  position: relative;
+  perspective: 70rem;
+}
 .flash__card {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -646,17 +857,105 @@
   border-radius: var(--r-l);
   background: var(--surface);
   border: 1px solid var(--line);
+  /* Chaque nouvelle carte monte du paquet. */
+  animation: card-in var(--slower) var(--ease) both;
+}
+/* Le reste du paquet : une ou deux cartes dépassent sous celle du dessus. */
+.flash__card[data-left]::before,
+.flash__card[data-left]::after {
+  content: '';
+  position: absolute;
+  top: calc(100% + 1px);
+  left: 0.75rem;
+  right: 0.75rem;
+  height: 0.4375rem;
+  border-radius: 0 0 0.75rem 0.75rem;
+  border: 1px solid var(--line);
+  border-top: 0;
+  background: var(--surface);
+  opacity: 0.7;
+}
+.flash__card[data-left]::after {
+  top: calc(100% + 0.4375rem + 2px);
+  left: 1.5rem;
+  right: 1.5rem;
+  opacity: 0.4;
+}
+.flash__card[data-left='0']::before,
+.flash__card[data-left='0']::after,
+.flash__card[data-left='1']::after {
+  display: none;
+}
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem) scale(0.97);
+  }
+}
+/* Retournement : la carte se met de profil, puis revient avec la réponse. */
+.flash__card.is-turning {
+  animation: card-turn-out 130ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+.flash__card.is-back {
+  animation: card-turn-in 220ms var(--ease) both;
+}
+@keyframes card-turn-out {
+  to {
+    transform: rotateY(88deg);
+  }
+}
+@keyframes card-turn-in {
+  from {
+    transform: rotateY(-88deg);
+  }
+}
+/* La carte notée part du côté de sa note : à gauche « à revoir », à droite « je savais ». */
+.flash__ghost {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  animation: card-out-right 260ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+.flash__ghost.is-ok {
+  border-color: var(--go);
+}
+.flash__ghost.is-ko {
+  border-color: var(--danger);
+  animation-name: card-out-left;
+}
+@keyframes card-out-right {
+  to {
+    opacity: 0;
+    transform: translateX(45%) rotate(7deg);
+  }
+}
+@keyframes card-out-left {
+  to {
+    opacity: 0;
+    transform: translateX(-45%) rotate(-7deg);
+  }
 }
 .flash__context {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 1.5rem;
   font-size: 0.75rem;
   font-weight: 650;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--text-3);
 }
+.flash__context .versus .champ + .champ {
+  box-shadow: 0 0 0 2px var(--surface);
+}
 .flash__q {
   font-size: 1.3125rem;
+  font-weight: 650;
   line-height: 1.35;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
 }
 .flash__a {
   margin-top: auto;
@@ -664,7 +963,6 @@
   border-top: 1px solid var(--line);
   font-size: 1.0625rem;
   line-height: 1.5;
-  animation: fold-in var(--slow) var(--ease);
 }
 .flash__reveal {
   display: flex;
@@ -678,27 +976,127 @@
   color: var(--accent);
   font-size: 1rem;
   font-weight: 700;
+  transition: scale var(--slower) var(--spring);
+}
+.flash__reveal:active {
+  scale: 0.96;
+  transition-duration: 60ms;
 }
 .flash__grade {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0.5rem;
-  animation: fold-in var(--slow) var(--ease);
+  animation: rise-in var(--slow) var(--ease) both;
 }
+
+/* ── Fin de session ── */
 .quizdone {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 0.5rem;
-  padding: 2rem 0;
+  padding: 1.5rem 0 2rem;
   text-align: center;
 }
+.quizdone__ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 10rem;
+  height: 10rem;
+  margin-bottom: 1.25rem;
+}
+.quizdone__ring svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.quizdone__track,
+.quizdone__arc {
+  fill: none;
+  stroke-width: 7;
+}
+.quizdone__track {
+  stroke: var(--surface-2);
+}
+/* L'anneau du score se trace en partant du haut. */
+.quizdone__arc {
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-dashoffset: var(--to);
+  animation: ring-draw 800ms var(--ease) 120ms both;
+}
+.quizdone__ring.is-perfect .quizdone__arc {
+  stroke: var(--go);
+}
+@keyframes ring-draw {
+  from {
+    stroke-dashoffset: var(--from);
+  }
+}
 .quizdone__score {
-  font-size: 3.5rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 650;
+  color: var(--text-3);
+  line-height: 1;
+}
+.quizdone__score strong {
+  font-size: 3.25rem;
   font-weight: 800;
   letter-spacing: -0.03em;
-  line-height: 1;
-  color: var(--accent);
+  color: var(--text);
+}
+/* Sans-faute : une couronne d'éclats part de l'anneau, une seule fois. */
+.quizdone__confetti i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin: -0.25rem;
+  border-radius: 50%;
+  background: var(--go);
+  animation: confetti 900ms cubic-bezier(0.15, 0.7, 0.3, 1) 760ms both;
+}
+.quizdone__confetti i:nth-child(3n) {
+  background: var(--accent);
+  width: 0.375rem;
+  height: 0.375rem;
+  margin: -0.1875rem;
+}
+.quizdone__confetti i:nth-child(3n + 1) {
+  background: var(--d3);
+  animation-delay: 800ms;
+}
+@keyframes confetti {
+  from {
+    opacity: 0;
+    transform: rotate(var(--a)) translateY(-4.5rem) scale(0.4);
+  }
+  20%,
+  65% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: rotate(var(--a)) translateY(-6.9rem) scale(1);
+  }
+}
+.quizdone__verdict {
+  font-weight: 650;
+  animation: rise-in var(--slower) var(--ease) 500ms both;
+}
+.quizdone__best {
+  font-size: 0.875rem;
+  font-weight: 650;
+  color: var(--go);
 }
 .quizdone__actions {
   width: 100%;
@@ -711,6 +1109,66 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem;
+}
+/* Les pastilles arrivent une à une, de la plus ancienne à la plus récente. */
+.streak[data-stagger] > li {
+  animation: streak-in 260ms var(--spring) both;
+  animation-delay: calc(var(--i, 0) * 18ms + 80ms);
+}
+@keyframes streak-in {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+/* Une partie : mon champion en grand, le résultat écrit, puis l'adversaire en petit. */
+.gamerow {
+  gap: 0.5rem;
+  padding-right: 0.5rem;
+}
+.gamerow__link {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  min-width: 0;
+}
+.gamerow__top {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 0.5rem;
+}
+.gamerow__top strong {
+  font-weight: 650;
+}
+.gamerow__vs {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  margin-top: 0.1875rem;
+  font-size: 0.9375rem;
+  line-height: 1.3;
+}
+.gamerow__vs abbr {
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--text-3);
+}
+.gamerow__faces {
+  display: inline-flex;
+  flex: none;
+}
+.gamerow__faces .champ + .champ {
+  margin-left: -0.25rem;
+  box-shadow: 0 0 0 2px var(--surface);
+}
+.gamerow__names {
+  min-width: 0;
+  font-weight: 550;
+  color: var(--text-2);
 }
 .bestworst {
   display: grid;
@@ -752,6 +1210,16 @@
 .table thead th[aria-sort='ascending'] button,
 .table thead th[aria-sort='descending'] button {
   color: var(--accent);
+}
+/* Colonnes de chiffres serrées : la place va au matchup, dont le sous-titre tient alors sur une ligne. */
+.table td.is-num {
+  padding-left: 0.25rem;
+}
+.table thead th.is-num button {
+  padding-left: 0.25rem;
+}
+.table__sub span {
+  white-space: nowrap;
 }
 .table tbody tr + tr {
   border-top: 1px solid var(--line);
@@ -842,6 +1310,13 @@
 .theme__hint {
   font-size: 0.75rem;
   color: var(--text-3);
+}
+.setting {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line);
 }
 .about {
   display: flex;

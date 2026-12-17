@@ -36,9 +36,13 @@ export interface Prefs {
   me: string | null
   sort: SortMode
   difficulties: DifficultyLevel[]
+  /** « auto » suit le réglage du système (prefers-reduced-motion) ; « reduced » coupe les animations. */
+  motion: 'auto' | 'reduced'
+  /** Vibrations sur les actions clés (Android ; iOS les ignore). */
+  vibrations: boolean
 }
 
-const DEFAULT_PREFS: Prefs = { theme: 'sombre', textSize: 'normal', me: null, sort: 'popular', difficulties: [] }
+const DEFAULT_PREFS: Prefs = { theme: 'sombre', textSize: 'normal', me: null, sort: 'popular', difficulties: [], motion: 'auto', vibrations: true }
 
 function revivePrefs(raw: unknown): Prefs {
   const prefs = { ...DEFAULT_PREFS }
@@ -49,6 +53,8 @@ function revivePrefs(raw: unknown): Prefs {
   if (typeof r.me === 'string') prefs.me = r.me
   if (r.sort === 'popular' || r.sort === 'difficulty' || r.sort === 'alpha' || r.sort === 'worst') prefs.sort = r.sort
   if (Array.isArray(r.difficulties)) prefs.difficulties = r.difficulties.filter((d): d is DifficultyLevel => [1, 2, 3, 4, 5].includes(d as number))
+  if (r.motion === 'reduced') prefs.motion = 'reduced'
+  if (r.vibrations === false) prefs.vibrations = false
   return prefs
 }
 
@@ -56,12 +62,14 @@ export const prefs = createStore<Prefs>({ key: 'lanelab:prefs', storage, revive:
 export const usePrefs = (): Prefs => useStore(prefs)
 export const setPrefs = (patch: Partial<Prefs>): void => prefs.update((p) => ({ ...p, ...patch }))
 
-/** Applique thème et taille de texte au document (et à la barre du navigateur). */
+/** Applique thème, taille de texte et mouvement au document (et à la barre du navigateur). */
 export function applyPrefs(p: Prefs): void {
   const root = document.documentElement
   root.dataset.theme = p.theme
   if (p.textSize === 'large') root.dataset.text = 'large'
   else delete root.dataset.text
+  if (p.motion === 'reduced') root.dataset.motion = 'reduced'
+  else delete root.dataset.motion
   const color = THEMES.find((t) => t.id === p.theme)?.color ?? THEMES[0].color
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', color)
 }

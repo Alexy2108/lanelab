@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { GuideRef, SheetRef } from '../data/app-types.ts'
 import type { Draft } from '../data/schema.ts'
-import { banSuggestions, scoreDraft } from './draft.ts'
+import { banSuggestions, joinNames, scoreDraft, sentence } from './draft.ts'
 import type { DraftInput } from './draft.ts'
 
 const sheet = (me: string, enemy: string, difficulty: SheetRef['difficulty'], role: SheetRef['role'] = 'mid'): SheetRef => ({
@@ -55,26 +55,49 @@ describe('scoreDraft', () => {
     }))
     expect(results.map((r) => [r.champion, r.score])).toEqual([['Zed', 70], ['Akali', 60], ['Katarina', 40]])
     expect(results.map((r) => r.verdict)).toEqual(['good', 'good', 'bad'])
-    expect(results[0]!.reasons[0]).toEqual({ kind: 'lane', delta: 20, text: 'Contre Ahri en lane : facile' })
+    expect(results[0]!.reasons[0]).toEqual({ kind: 'lane', delta: 20, text: 'Matchup facile contre Ahri, d’après la fiche.' })
   })
 
   it('signale une fiche manquante sans changer le score', () => {
     const r = byChampion(scoreDraft(input({ enemies: ['Ahri'], laneOpponent: 'Ahri', sheets: [sheet('Zed', 'Ahri', 2)] })))
     expect(r.Katarina!.score).toBe(50)
-    expect(r.Katarina!.reasons).toEqual([{ kind: 'info', delta: 0, text: 'Pas encore de fiche contre Ahri en lane' }])
+    expect(r.Katarina!.reasons).toEqual([{ kind: 'info', delta: 0, text: 'Pas encore de fiche contre Ahri.' }])
   })
 
   it('applique les traits de composition, plafonnés à deux ennemis par trait', () => {
     const r = byChampion(scoreDraft(input({ enemies: ['Lissandra', 'Malzahar', 'Leona', 'Jinx'], draft })))
-    // Katarina : +5 (Jinx fragile) − 12 (trois contrôles ciblés, plafonnés à deux)
-    expect(r.Katarina!.score).toBe(43)
+    // Katarina : +6 (Jinx fragile) − 12 (trois contrôles ciblés, plafonnés à deux)
+    expect(r.Katarina!.score).toBe(44)
     expect(r.Katarina!.reasons[0]).toEqual({
-      kind: 'trait', delta: -12, text: 'Contrôles ciblés (Lissandra, Malzahar, Leona) : ton ultime est annulé',
+      kind: 'trait', delta: -12, text: 'Ton ultime est annulé.',
+      trait: { name: 'Contrôles ciblés', description: 'Étourdissements et suppressions à la demande.', enemies: ['Lissandra', 'Malzahar', 'Leona'] },
     })
-    // Zed : +5 (Jinx) − 6 (Leona tank)
-    expect(r.Zed!.score).toBe(49)
+    // Zed : +6 (Jinx) − 6 (Leona tank)
+    expect(r.Zed!.score).toBe(50)
     // Akali n'a pas d'entrée dans draft.json : neutre
     expect(r.Akali!.score).toBe(50)
+  })
+
+  it('compte un ennemi une seule fois de chaque côté', () => {
+    const both: Draft = {
+      ...draft,
+      mine: { Zed: { goodInto: [{ trait: 'fragile', why: 'a' }, { trait: 'poke', why: 'b' }], badInto: [{ trait: 'cc-cible', why: 'c' }, { trait: 'tank', why: 'd' }] } },
+    }
+    const r = byChampion(scoreDraft(input({ enemies: ['Leona', 'Lux'], draft: both })))
+    // Lux est fragile et poke : +6 une fois. Leona, contrôle ciblé et tank : −6 une fois.
+    expect(r.Zed!.reasons.map((x) => [x.trait?.name, x.delta])).toEqual([['Cibles fragiles', 6], ['Contrôles ciblés', -6]])
+    expect(r.Zed!.score).toBe(50)
+  })
+
+  it('dit « Bon pick » aussi pour un ADC quand la composition lui sourit', () => {
+    const adc: Draft = {
+      ...draft,
+      mine: { Twitch: { goodInto: [{ trait: 'fragile', why: 'a' }, { trait: 'tank', why: 'b' }], badInto: [{ trait: 'cc-cible', why: 'c' }] } },
+    }
+    const r = byChampion(scoreDraft(input({ role: 'adc', candidates: ['Twitch'], enemies: ['Jinx', 'Lux', 'Ornn', 'Malzahar'], draft: adc })))
+    // +12 (deux fragiles) + 6 (Ornn) − 6 (Malzahar)
+    expect(r.Twitch!.score).toBe(62)
+    expect(r.Twitch!.verdict).toBe('good')
   })
 
   it('ajoute mon bilan à partir de deux parties', () => {
@@ -85,7 +108,7 @@ describe('scoreDraft', () => {
     ])
     const r = byChampion(scoreDraft(input({ enemies: ['Ahri'], laneOpponent: 'Ahri', records, sheets: [sheet('Katarina', 'Ahri', 3)] })))
     expect(r.Katarina!.score).toBe(58)
-    expect(r.Katarina!.reasons.find((x) => x.kind === 'record')).toEqual({ kind: 'record', delta: 8, text: 'Ton bilan contre Ahri : 4V 0D' })
+    expect(r.Katarina!.reasons.find((x) => x.kind === 'record')).toEqual({ kind: 'record', delta: 8, text: 'Ton bilan contre Ahri : 4V 0D.' })
     expect(r.Akali!.score).toBe(42)
     expect(r.Zed!.reasons.some((x) => x.kind === 'record')).toBe(false)
   })
@@ -99,7 +122,7 @@ describe('scoreDraft', () => {
     expect(r.Twitch!.score).toBe(50 - 10 - 12)
     expect(r.Jinx!.score).toBe(50 - 6)
     expect(results[0]!.champion).toBe('Jinx')
-    expect(r.Twitch!.reasons.map((x) => x.text)).toContain('Contre Leona en support : très dur')
+    expect(r.Twitch!.reasons.map((x) => x.text)).toContain('Matchup très dur contre Leona en support, d’après la fiche.')
   })
 
   it('ignore le support adverse pour un champion mid', () => {
@@ -107,10 +130,11 @@ describe('scoreDraft', () => {
     expect(r.Katarina!.score).toBe(50)
   })
 
-  it('place en dernier un champion déjà pris en face', () => {
-    const results = scoreDraft(input({ enemies: ['Katarina'], laneOpponent: 'Katarina' }))
+  it('place en dernier un champion déjà pris en face, sans autre raison', () => {
+    const results = scoreDraft(input({ enemies: ['Ahri', 'Katarina'], laneOpponent: 'Ahri', sheets: [sheet('Katarina', 'Ahri', 1)] }))
     expect(results.map((r) => r.champion)).toEqual(['Akali', 'Zed', 'Katarina'])
-    expect(results[2]!.reasons.map((x) => x.text)).toEqual(['Déjà pris par l’équipe adverse'])
+    expect(results[2]!.reasons.map((x) => x.text)).toEqual(['Déjà pris par l’équipe adverse.'])
+    expect(results.map((r) => r.taken)).toEqual([undefined, undefined, true])
   })
 
   it('borne le score entre 0 et 100', () => {
@@ -120,6 +144,20 @@ describe('scoreDraft', () => {
       sheets: [sheet('Katarina', 'Lux', 5)], records: new Map([['Katarina/mid/Lux', { wins: 0, losses: 9 }]]),
     })))
     expect(r.Katarina!.score).toBe(0)
+  })
+})
+
+describe('phrases', () => {
+  it('relie les noms à la française', () => {
+    expect(joinNames([])).toBe('')
+    expect(joinNames(['Ahri'])).toBe('Ahri')
+    expect(joinNames(['Ahri', 'Lux'])).toBe('Ahri et Lux')
+    expect(joinNames(['Ahri', 'Lux', 'Zed'])).toBe('Ahri, Lux et Zed')
+  })
+  it('fait une phrase d’un fragment', () => {
+    expect(sentence('tu les tues en un combo')).toBe('Tu les tues en un combo.')
+    expect(sentence('Déjà une phrase.')).toBe('Déjà une phrase.')
+    expect(sentence('élan !')).toBe('Élan !')
   })
 })
 

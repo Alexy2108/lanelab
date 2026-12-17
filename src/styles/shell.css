@@ -36,23 +36,75 @@
   backdrop-filter: saturate(1.4) blur(14px);
   border-bottom: 1px solid var(--line);
 }
-.topbar__title {
+/* Le titre et son résumé compact occupent la même case : l'un s'efface quand l'autre arrive. */
+.topbar__titles {
   flex: 1;
   min-width: 0;
+  display: grid;
+  align-items: center;
+}
+.topbar__titles > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.topbar__title {
   padding: 0 0.5rem;
   font-size: 1.0625rem;
   font-weight: 650;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  transition: opacity var(--fast), transform var(--slow) var(--ease);
 }
-.topbar__title:first-child {
+.topbar__titles:first-child .topbar__title {
   padding-left: 0.625rem;
+}
+.topbar__compact {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 0.5rem;
+  font-size: 1.0625rem;
+  font-weight: 650;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(0.5rem);
+  pointer-events: none;
+  transition: opacity var(--fast), transform var(--slow) var(--ease);
+}
+.topbar__compact > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.topbar.is-compact .topbar__title {
+  opacity: 0;
+  transform: translateY(-0.5rem);
+}
+.topbar.is-compact .topbar__compact {
+  opacity: 1;
+  transform: none;
 }
 .topbar__actions {
   display: flex;
   align-items: center;
   gap: 0.125rem;
+}
+/* Action qui n'existe qu'en mode compact (ex. « Mode en game » quand son bouton a défilé hors de l'écran). */
+.topbar__extra {
+  display: flex;
+  opacity: 0;
+  scale: 0.6;
+  visibility: hidden;
+  transition: opacity var(--fast), scale var(--slow) var(--spring), visibility 0s var(--slow);
+}
+.topbar.is-compact .topbar__extra {
+  opacity: 1;
+  scale: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+.topbar__extra .icon-btn {
+  color: var(--accent);
 }
 
 .wordmark {
@@ -75,6 +127,9 @@
   max-width: var(--column);
   margin: 0 auto;
   padding: 1rem calc(1rem + var(--safe-r)) calc(var(--tabbar-h) + var(--safe-b) + 2rem) calc(1rem + var(--safe-l));
+}
+/* Sans transitions de vue (navigateur ancien), la page entre par un simple fondu. */
+html:not(.vt) .main {
   animation: page-in var(--slow) var(--ease);
 }
 .main--wide {
@@ -109,12 +164,41 @@
   display: none;
 }
 .nav__list {
+  position: relative;
   display: flex;
   flex: 1;
 }
 .nav__list li {
   flex: 1;
   min-width: 0;
+}
+/* Trait d'accent au-dessus de l'onglet actif : il glisse d'un onglet à l'autre. */
+.nav__list .nav__indicator {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 20%;
+  height: 2px;
+  flex: none;
+  transform: translateX(calc(var(--tab, 0) * 100%));
+  transition: transform var(--slower) var(--spring), opacity var(--fast);
+  pointer-events: none;
+}
+.nav__indicator::before {
+  content: '';
+  display: block;
+  width: 1.75rem;
+  height: 100%;
+  margin: 0 auto;
+  border-radius: 0 0 2px 2px;
+  background: var(--accent);
+}
+.nav__indicator.is-off {
+  opacity: 0;
+}
+/* Avec les transitions de vue, c'est la transition qui déplace le trait. */
+html.vt .nav__list .nav__indicator {
+  transition: none;
 }
 .nav__item {
   display: flex;
@@ -131,9 +215,23 @@
 .nav__item svg {
   width: 1.375rem;
   height: 1.375rem;
+  transition: scale var(--slower) var(--spring);
+}
+.nav__item:active svg {
+  scale: 0.84;
+  transition-duration: 60ms;
 }
 .nav__item[aria-current='page'] {
   color: var(--accent);
+}
+/* L'icône de l'onglet qu'on vient d'ouvrir réagit. */
+.nav__item[aria-current='page'] svg {
+  animation: tab-pop var(--slower) var(--spring);
+}
+@keyframes tab-pop {
+  from {
+    transform: translateY(2px) scale(0.86);
+  }
 }
 .nav__item span {
   max-width: 100%;
@@ -163,7 +261,11 @@
 .app--bare .toasts {
   bottom: calc(var(--safe-b) + 1rem);
 }
+.toasts__live {
+  display: contents;
+}
 .toast {
+  position: relative;
   pointer-events: auto;
   display: flex;
   align-items: center;
@@ -177,7 +279,11 @@
   font-size: 0.875rem;
   font-weight: 550;
   box-shadow: var(--shadow);
-  animation: toast-in var(--slow) var(--ease);
+  overflow: hidden;
+  animation: toast-in var(--slower) var(--spring) both;
+}
+.toast.is-leaving {
+  animation: toast-out 160ms cubic-bezier(0.4, 0, 1, 1) both;
 }
 .toast__action {
   min-height: 2.25rem;
@@ -186,15 +292,51 @@
   color: inherit;
   font-weight: 700;
   background: color-mix(in srgb, var(--bg) 14%, transparent);
+  transition: scale var(--slower) var(--spring);
+}
+.toast__action:active {
+  scale: 0.94;
+  transition-duration: 60ms;
 }
 .toast--plain {
   padding-right: 1rem;
 }
+/* Temps restant pour agir : un trait qui se vide de droite à gauche. */
+.toast__time {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: color-mix(in srgb, var(--bg) 45%, transparent);
+  transform-origin: left;
+  animation: toast-time linear both;
+}
 @keyframes toast-in {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(0.75rem) scale(0.96);
   }
+}
+@keyframes toast-out {
+  to {
+    opacity: 0;
+    transform: translateY(0.375rem) scale(0.97);
+  }
+}
+@keyframes toast-time {
+  to {
+    transform: scaleX(0);
+  }
+}
+/* En mouvement réduit le trait n'aurait pas de sens (il sauterait à vide) : on le retire. */
+@media (prefers-reduced-motion: reduce) {
+  .toast__time {
+    display: none;
+  }
+}
+:root[data-motion='reduced'] .toast__time {
+  display: none;
 }
 
 /* ── À partir de 900 px : navigation latérale ── */
@@ -240,9 +382,11 @@
     font-size: 0.9375rem;
     color: var(--text-2);
   }
-  .nav__item:hover {
-    background: var(--surface);
-    color: var(--text);
+  @media (hover: hover) {
+    .nav__item:hover {
+      background: var(--surface);
+      color: var(--text);
+    }
   }
   .nav__item[aria-current='page'] {
     background: var(--accent-soft);
@@ -268,14 +412,24 @@
   .topbar--wide {
     max-width: 68rem;
   }
-  .topbar__title {
+  .topbar__title,
+  .topbar__titles:first-child .topbar__title {
     font-size: 1.625rem;
     font-weight: 700;
     letter-spacing: -0.02em;
     padding-left: 0;
   }
-  .topbar__title:first-child {
-    padding-left: 0;
+  /* Grand écran : l'en-tête de la page reste visible, pas de mode compact. */
+  .topbar.is-compact .topbar__title {
+    opacity: 1;
+    transform: none;
+  }
+  .topbar__compact,
+  .topbar__extra {
+    display: none;
+  }
+  .nav__list .nav__indicator {
+    display: none;
   }
   .topbar .only-mobile {
     display: none;

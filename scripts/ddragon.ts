@@ -19,6 +19,9 @@ export const urls = {
   championImage: (v: string, id: string) => `${DDRAGON}/cdn/${v}/img/champion/${id}.png`,
   summonerImage: (v: string, id: string) => `${DDRAGON}/cdn/${v}/img/spell/${id}.png`,
   itemImage: (v: string, id: number) => `${DDRAGON}/cdn/${v}/img/item/${id}.png`,
+  /** Icônes des sorts et du passif d'un champion : nom de fichier donné par le détail du champion. */
+  spellImage: (v: string, file: string) => `${DDRAGON}/cdn/${v}/img/spell/${file}`,
+  passiveImage: (v: string, file: string) => `${DDRAGON}/cdn/${v}/img/passive/${file}`,
   /** Les icônes de runes ne sont pas versionnées. */
   runeImage: (iconPath: string) => `${DDRAGON}/cdn/img/${iconPath}`,
 }
@@ -34,9 +37,13 @@ export interface DdChampionSummary {
   partype?: string
   stats?: { attackrange?: number; movespeed?: number }
 }
+export interface DdImage {
+  full?: string
+}
 export interface DdSpell {
   id: string
   name: string
+  image?: DdImage
   description?: string
   cooldownBurn?: string
   costBurn?: string
@@ -44,7 +51,7 @@ export interface DdSpell {
   maxrank?: number
 }
 export interface DdChampionDetail extends DdChampionSummary {
-  passive?: { name?: string; description?: string }
+  passive?: { name?: string; description?: string; image?: DdImage }
   spells?: DdSpell[]
 }
 export interface DdChampionFile<T> {
@@ -210,6 +217,21 @@ export function toRuneList(version: string, trees: DdRuneTree[], shards: string[
     })),
     shards,
   }
+}
+
+/**
+ * Icônes des sorts d'un champion, servies sous `img/spells/<Champion>-<touche>.webp`
+ * (`Ahri-P`, `Ahri-Q`… `Ahri-R`). Un sort sans nom d'image n'a simplement pas d'icône.
+ */
+export function spellIcons(version: string, detail: DdChampionDetail): { id: string; url: string }[] {
+  const out: { id: string; url: string }[] = []
+  const passive = detail.passive?.image?.full
+  if (passive) out.push({ id: `${detail.id}-P`, url: urls.passiveImage(version, passive) })
+  ;(detail.spells ?? []).slice(0, SPELL_KEYS.length).forEach((spell, i) => {
+    const file = spell.image?.full
+    if (file) out.push({ id: `${detail.id}-${SPELL_KEYS[i]!}`, url: urls.spellImage(version, file) })
+  })
+  return out
 }
 
 /** Icônes à télécharger : arbres et runes, par id. */

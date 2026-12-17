@@ -85,7 +85,7 @@ Publiés sous `https://alexy2108.github.io/lanelab/data/`. Les types exacts sont
 | Fichier | Contenu |
 |---|---|
 | `index.json` | `patch`, `ddragon`, `mine` (mes 6 champions et leur rôle), `champions` (id Data Dragon, nom français, classes), `pools` (champions joués par rôle), `sheets` (une entrée par fiche : `me`, `enemy`, `role`, `difficulty`, `verdict`, `patch`), `guides`, `lessons`, `summoners`, `items`, `runes`, `sources`, `images` (icônes présentes dans le build, servies sous `img/<type>/<id>.webp`) |
-| `champions/<Id>.json` | Tout sur un de mes champions : `guide` complet, `sheets` (fiches complètes), `stats` (winrates relevés), `kits` (sorts, cooldowns et descriptions de mon champion et de chaque adversaire qui a une fiche) |
+| `champions/<Id>.json` | Tout sur un de mes champions : `guide` complet, `sheets` (fiches complètes), `stats` (winrates relevés), `kits` (sorts, cooldowns et descriptions de mon champion et de chaque adversaire qui a une fiche ; `icons` liste les touches dont l'icône existe, servie sous `img/spells/<Id>-<touche>.webp`) |
 | `learn.json` | `lessons` complètes, `draft` (aide à la draft), `postgame` (checklist d'après-game) |
 | `game.json` | Données de jeu complètes : `champions`, `kits` de tous les champions, `items`, `runes`, `summoners`, `pools` |
 
@@ -124,9 +124,15 @@ Les icônes sont précachées par le service worker, donc téléchargées dès l
 convertit chaque PNG de Riot en WebP, à la taille utile pour l'app (128 px pour les portraits, 64 px pour
 les objets, runes et sorts d'invocateur, voir [`scripts/images.ts`](scripts/images.ts)), soit environ
 1 Mo en tout. Elle supprime aussi de `public/img/` les fichiers qui ne correspondent plus à
-rien (ancien format, objet retiré du jeu). Après un changement de taille ou de qualité, relancer
+rien (ancien format, objet retiré du jeu). `public/img/versions.json` retient la version Data Dragon de
+chaque type d'icônes : quand elle change, la synchro retélécharge tout le type (une icône de champion peut
+changer d'un patch à l'autre). Après un changement de taille ou de qualité, relancer
 `npm run sync -- --icons-only --force` ; `npm run sync -- --convert` convertit sans réseau des PNG
 déposés à la main dans `public/img/`.
+
+Exception : les icônes des sorts et passifs des champions (`public/img/spells/`, 865 fichiers de 64 px)
+ne sont pas précachées. Le service worker les garde à la première lecture (cache-first) ; tant qu'une
+icône manque, l'app affiche la touche du sort (Q, W, E, R, P).
 
 ## Mentions
 

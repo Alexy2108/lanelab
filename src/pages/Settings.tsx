@@ -2,11 +2,13 @@
 import { useRef, useState } from 'react'
 import { INDEX } from '../app/content.ts'
 import { useOfflineReady } from '../app/pwa.ts'
+import { buzz, HAPTIC, viewTransition } from '../app/motion.ts'
 import { appState, setPrefs, THEMES, useAppState, usePrefs } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
 import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
-import { Button, Dialog, SectionTitle, Segmented } from '../components/ui.tsx'
+import { typo } from '../lib/format.ts'
+import { Button, Dialog, SectionTitle, Segmented, Switch } from '../components/ui.tsx'
 import { countNew, emptyState, liveGames, liveReviews, mergeStates, parseImport, toExportFile } from '../lib/state.ts'
 
 const RIOT_NOTICE =
@@ -95,7 +97,10 @@ export function SettingsPage() {
             aria-checked={prefs.theme === theme.id}
             className="theme"
             data-theme={theme.id}
-            onClick={() => setPrefs({ theme: theme.id })}
+            onClick={() => {
+              // Fondu d'un thème à l'autre plutôt qu'une coupure nette.
+              if (prefs.theme !== theme.id) viewTransition('theme', () => setPrefs({ theme: theme.id }))
+            }}
           >
             <span className="theme__preview" aria-hidden="true">
               <span className="theme__line theme__line--title" />
@@ -124,6 +129,36 @@ export function SettingsPage() {
           { value: 'large', label: 'Grande' },
         ]}
       />
+
+      <SectionTitle>Mouvement</SectionTitle>
+      <div className="card stack">
+        <div className="setting">
+          <div className="switch__text">
+            <span className="switch__label" id="motion-label">
+              Animations
+            </span>
+            <span className="switch__hint">{typo('« Automatiques » suit le réglage de ton téléphone. « Réduites » coupe les transitions et les effets.')}</span>
+          </div>
+          <Segmented
+            label="Animations"
+            value={prefs.motion}
+            onChange={(motion) => setPrefs({ motion })}
+            options={[
+              { value: 'auto', label: 'Automatiques' },
+              { value: 'reduced', label: 'Réduites' },
+            ]}
+          />
+        </div>
+        <Switch
+          label="Vibrations"
+          hint="Un retour sous le doigt quand tu lances un chrono, qu'il se termine ou que tu enregistres un résultat (Android)."
+          checked={prefs.vibrations}
+          onChange={(vibrations) => {
+            setPrefs({ vibrations })
+            if (vibrations) buzz(HAPTIC.start)
+          }}
+        />
+      </div>
 
       <SectionTitle>Mes données</SectionTitle>
       <div className="card stack">

@@ -1,12 +1,14 @@
 /** Suivi : bilan global, par champion et par matchup, parties récentes. */
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
+import type { CSSProperties, ReactNode } from 'react'
 import { MINE, championName } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
 import { act, useAppState } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
+import { useCountUp, useFlip, useStagger } from '../app/motion.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Page } from '../components/Shell.tsx'
-import { Button, EmptyState, IconButton, SectionTitle } from '../components/ui.tsx'
+import { Button, EmptyState, IconButton, List, SectionTitle } from '../components/ui.tsx'
 import { formatDay, formatRate, formatRecord } from '../lib/format.ts'
 import { sheetRoute } from '../lib/lane.ts'
 import { deleteGame, liveGames, parseMatchupKey, played, recordsByChampion, recordsByMatchup, restoreGame, tally, winrate } from '../lib/state.ts'
@@ -33,6 +35,9 @@ export function StatsPage() {
   const games = useMemo(() => liveGames(state), [state])
   const [sort, setSort] = useState<{ key: SortKey; desc: boolean }>({ key: 'games', desc: true })
   const [shown, setShown] = useState(RECENT_PAGE)
+  const tableBody = useFlip<HTMLTableSectionElement>()
+  const recent = useFlip<HTMLUListElement>()
+  useStagger(recent)
 
   const rows = useMemo<MatchupRow[]>(() => {
     const out: MatchupRow[] = []
@@ -86,31 +91,31 @@ export function StatsPage() {
     <Page title="Suivi" home>
       <div className="figures figures--big">
         <div>
-          <strong className="num">{formatRate(winrate(overall))}</strong>
+          <Figure value={formatRate(winrate(overall))}>
+            <Count value={winrate(overall) ?? 0} format={formatRate} />
+          </Figure>
           <span>de victoires</span>
         </div>
         <div>
-          <strong className="num">{formatRecord(overall)}</strong>
+          <Figure value={formatRecord(overall)}>
+            <Count value={overall.wins} />V&nbsp;
+            <Count value={overall.losses} />D
+          </Figure>
           <span>bilan</span>
         </div>
         <div>
-          <strong className="num">{games.length}</strong>
+          <Figure value={String(games.length)}>
+            <Count value={games.length} />
+          </Figure>
           <span>partie{games.length > 1 ? 's' : ''}</span>
         </div>
       </div>
 
       <SectionTitle aside={<small>la plus récente à droite</small>}>{last20.length} dernières parties</SectionTitle>
-      <ol className="streak" aria-label="Résultats récents">
-        {last20.map((g) => (
-          <li key={g.id} className={`wl ${g.win ? 'wl--w' : 'wl--l'}`} title={`${gameLabel(g)}, ${formatDay(g.ts)}`}>
-            {g.win ? 'V' : 'D'}
-            <span className="sr-only">{g.win ? 'ictoire' : 'éfaite'}</span>
-          </li>
-        ))}
-      </ol>
+      <Streak games={last20} />
 
       <SectionTitle>Par champion</SectionTitle>
-      <ul className="list">
+      <List as="ul">
         {MINE.filter((c) => byChampion.has(c.id)).map((c) => {
           const record = byChampion.get(c.id)!
           const rate = winrate(record) ?? 0
@@ -120,7 +125,7 @@ export function StatsPage() {
               <span className="grow">
                 <span className="list__title">{championName(c.id)}</span>
                 <span className="meter meter--wr" aria-hidden="true">
-                  <i style={{ width: `${rate * 100}%` }} />
+                  <i style={{ '--p': rate } as CSSProperties} />
                 </span>
               </span>
               <span className="statcell num">
@@ -130,7 +135,7 @@ export function StatsPage() {
             </li>
           )
         })}
-      </ul>
+      </List>
 
       {eligible.length > 0 && (
         <div className="bestworst">
@@ -155,16 +160,17 @@ export function StatsPage() {
               {header('rate', 'Victoires', true)}
             </tr>
           </thead>
-          <tbody>
+          <tbody ref={tableBody}>
             {sorted.map((r) => (
-              <tr key={r.key}>
+              <tr key={r.key} data-flip={r.key}>
                 <th scope="row">
                   <Link to={sheetRoute(r.me, { [r.role]: r.enemy })} className="table__matchup">
-                    <ChampionIcon id={r.enemy} size={1.75} />
+                    <ChampionIcon id={r.enemy} size={1.75} hero />
                     <span>
                       {championName(r.enemy)}
                       <span className="table__sub">
-                        {ROLE_HINT[r.role] && `${ROLE_HINT[r.role]} · `}avec {championName(r.me)}
+                        {ROLE_HINT[r.role] && `${ROLE_HINT[r.role]} · `}
+                        <span>avec {championName(r.me)}</span>
                       </span>
                     </span>
                   </Link>
@@ -178,18 +184,35 @@ export function StatsPage() {
       </div>
 
       <SectionTitle aside={<small className="num">{games.length}</small>}>Parties récentes</SectionTitle>
-      <ul className="list">
-        {games.slice(0, shown).map((g) => (
-          <li key={g.id} className="list__row">
-            <span className={`wl ${g.win ? 'wl--w' : 'wl--l'}`}>{g.win ? 'V' : 'D'}</span>
-            <Link to={sheetRoute(g.me, g.enemies)} className="grow">
-              <span className="list__title">{gameLabel(g)}</span>
-              <br />
-              <span className="list__sub">{formatDay(g.ts)}</span>
-            </Link>
-            <IconButton icon="trash" label={`Supprimer la partie ${gameLabel(g)}`} onClick={() => remove(g)} />
-          </li>
-        ))}
+      <ul className="list" ref={recent}>
+        {games.slice(0, shown).map((g) => {
+          const enemies = enemyIds(g)
+          return (
+            <li key={g.id} data-flip={g.id} className="list__row gamerow">
+              <Link to={sheetRoute(g.me, g.enemies)} className="gamerow__link grow">
+                <ChampionIcon id={g.me} size={2.5} label={championName(g.me)} />
+                <span className="grow">
+                  <span className="gamerow__top">
+                    <strong className={g.win ? 'c-go' : 'c-danger'}>{g.win ? 'Victoire' : 'Défaite'}</strong>
+                    <span className="list__sub">{formatDay(g.ts)}</span>
+                  </span>
+                  {enemies.length > 0 && (
+                    <span className="gamerow__vs">
+                      <abbr title="contre">vs</abbr>
+                      <span className="gamerow__faces" aria-hidden="true">
+                        {enemies.map((id) => (
+                          <ChampionIcon key={id} id={id} size={1.25} />
+                        ))}
+                      </span>
+                      <span className="gamerow__names">{enemies.map(championName).join(' + ')}</span>
+                    </span>
+                  )}
+                </span>
+              </Link>
+              <IconButton icon="trash" label={`Supprimer la partie ${gameLabel(g)}`} onClick={() => remove(g)} />
+            </li>
+          )
+        })}
       </ul>
       {games.length > shown && (
         <p className="more">
@@ -202,18 +225,52 @@ export function StatsPage() {
   )
 }
 
+const enemyIds = (game: GameRecord): string[] => (['mid', 'adc', 'support'] as const).flatMap((role) => game.enemies[role] ?? [])
+
 function gameLabel(game: GameRecord): string {
-  const enemies = (['mid', 'adc', 'support'] as const).flatMap((role) => (game.enemies[role] ? [championName(game.enemies[role])] : []))
+  const enemies = enemyIds(game).map(championName)
   return `${championName(game.me)}${enemies.length ? ` contre ${enemies.join(' + ')}` : ''}`
+}
+
+/** Grand chiffre : la valeur qui roule pour les yeux, la valeur finale pour les lecteurs d'écran. */
+function Figure({ value, children }: { value: string; children: ReactNode }) {
+  return (
+    <strong className="num">
+      <span aria-hidden="true">{children}</span>
+      <span className="sr-only">{value}</span>
+    </strong>
+  )
+}
+
+/** Chiffre qui monte de zéro à l'ouverture de la page, puis suit les changements. */
+function Count({ value, format }: { value: number; format?: (n: number) => string }) {
+  const shown = useCountUp(value, { from: 0, duration: 600 })
+  return <>{format ? format(shown) : Math.round(shown)}</>
+}
+
+/** Les dernières parties en pastilles V / D, qui arrivent une à une. */
+function Streak({ games }: { games: GameRecord[] }) {
+  const ref = useRef<HTMLOListElement>(null)
+  useStagger(ref)
+  return (
+    <ol className="streak" aria-label="Résultats récents" ref={ref}>
+      {games.map((g, i) => (
+        <li key={g.id} className={`wl ${g.win ? 'wl--w' : 'wl--l'}`} title={`${gameLabel(g)}, ${formatDay(g.ts)}`} style={{ '--i': i } as CSSProperties}>
+          {g.win ? 'V' : 'D'}
+          <span className="sr-only">{g.win ? 'ictoire' : 'éfaite'}</span>
+        </li>
+      ))}
+    </ol>
+  )
 }
 
 function MatchupList({ rows, tone }: { rows: MatchupRow[]; tone: 'go' | 'danger' }) {
   return (
-    <ul className="list">
+    <List as="ul">
       {rows.map((r) => (
         <li key={r.key}>
           <Link to={sheetRoute(r.me, { [r.role]: r.enemy })} className="list__row">
-            <ChampionIcon id={r.enemy} size={2.25} />
+            <ChampionIcon id={r.enemy} size={2.25} hero />
             <span className="grow">
               <span className="list__title">{championName(r.enemy)}</span>
               <br />
@@ -226,6 +283,6 @@ function MatchupList({ rows, tone }: { rows: MatchupRow[]; tone: 'go' | 'danger'
           </Link>
         </li>
       ))}
-    </ul>
+    </List>
   )
 }

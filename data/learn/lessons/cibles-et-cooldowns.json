@@ -4,6 +4,7 @@
   "title": "Choisir ta cible, suivre leurs sorts",
   "category": "combat",
   "forRole": "all",
+  "order": 10,
   "patch": "26.24",
   "summary": "Un combat se gagne souvent avant de commencer : tu sais qui n'a plus son Saut éclair, quel ultime est parti, et qui tu peux tuer.",
   "tldr": [

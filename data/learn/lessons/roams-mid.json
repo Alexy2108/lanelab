@@ -4,6 +4,7 @@
   "title": "Roam depuis la mid",
   "category": "lane",
   "forRole": "mid",
+  "order": 70,
   "patch": "26.24",
   "summary": "Un roam se décide en dix secondes : vague poussée, cible attrapable, chemin sûr. S'il manque une condition, tu restes.",
   "tldr": [

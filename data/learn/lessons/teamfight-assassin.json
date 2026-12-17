@@ -4,6 +4,7 @@
   "title": "Teamfight en assassin : entrer, tuer, ressortir",
   "category": "combat",
   "forRole": "mid",
+  "order": 20,
   "patch": "26.24",
   "summary": "Tu n'ouvres pas le combat, tu le termines : entre quand leurs contrôles sont partis, et décide de ta sortie avant d'entrer.",
   "tldr": [

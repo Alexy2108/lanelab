@@ -3,7 +3,8 @@ import { useState } from 'react'
 import { findSource } from '../../app/content.ts'
 import { Link } from '../../components/Link.tsx'
 import { Icon } from '../../components/Icon.tsx'
-import { Bullets, Collapsible, KeyCap } from '../../components/ui.tsx'
+import { SpellKey } from '../../components/ChampionIcon.tsx'
+import { Bullets, Collapsible } from '../../components/ui.tsx'
 import type { SlimKit } from '../../data/app-types.ts'
 import type { Matchup } from '../../data/schema.ts'
 import { formatCooldown, typo } from '../../lib/format.ts'
@@ -20,7 +21,7 @@ export function TrackedSpell({ spellKey, why, kit, compact = false }: { spellKey
   const cooldown = formatCooldown(spell?.cooldown)
   return (
     <li className="spell">
-      <KeyCap>{spellKey}</KeyCap>
+      <SpellKey kit={kit} spellKey={spellKey} size={2} />
       <div className="grow">
         <p className="spell__head">
           {description && !compact ? (

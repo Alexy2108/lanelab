@@ -191,8 +191,9 @@ for (const viewport of VIEWPORTS) {
         },
         [seedState(), prefs],
       )
+      // Page blanche entre les deux : l'app déjà ouverte réécrirait son état en mémoire par-dessus celui qu'on vient de semer.
+      await page.goto('about:blank')
       await page.goto(`${URL}${shot.hash}`)
-      await page.reload()
       await page.waitForSelector('#root > *')
       await page.waitForTimeout(350)
       if (shot.run) await shot.run(page)

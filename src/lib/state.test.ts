@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import {
   addGame, countNew, deleteGame, emptyState, favoriteKeys, gameMatchupKeys, gamesForLane, gamesForMatchup,
   isFavorite, liveGames, matchupKey, mergeStates, migrate, parseImport, parseMatchupKey, recentKeys,
-  recordsByChampion, recordsByMatchup, restoreGame, saveReview, deleteReview, liveReviews, setCard, tally,
+  recordsByChampion, recordsByMatchup, restoreGame, saveReview, deleteReview, restoreReview, liveReviews, setCard, tally,
   toExportFile, toggleFavorite, touchRecent, winrate,
 } from './state.ts'
 import type { StoredState } from './state.ts'
@@ -68,6 +68,9 @@ describe('actions', () => {
     s = deleteReview(s, 'r1', 20)
     expect(liveReviews(s)).toEqual([])
     expect(s.reviews.r1?.deleted).toBe(true)
+    s = restoreReview(s, 'r1', 30)
+    expect(liveReviews(s)).toEqual([{ id: 'r1', ts: 10, answers: { vague: 1 }, gameId: 'g1', updatedAt: 30 }])
+    expect(restoreReview(s, 'r1', 40)).toBe(s)
   })
 })
 

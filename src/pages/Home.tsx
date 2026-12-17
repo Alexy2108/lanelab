@@ -1,6 +1,8 @@
 /** Accueil : « Je joue », recherche, puis la grille des adversaires (ou les deux sélecteurs de botlane). */
-import { useMemo, useState } from 'react'
-import { INDEX, MINE, championName } from '../app/content.ts'
+import { useEffect, useMemo, useState } from 'react'
+import type { CSSProperties } from 'react'
+import { INDEX, MINE, championName, preloadBundle } from '../app/content.ts'
+import { useFlip, useStagger } from '../app/motion.ts'
 import { Link } from '../components/Link.tsx'
 import { navigate } from '../app/router.ts'
 import { setPrefs, useAppState, usePrefs } from '../app/stores.ts'
@@ -38,6 +40,9 @@ export function HomePage() {
   const records = useMemo(() => recordsByMatchup(liveGames(state)), [state])
   const favorites = useMemo(() => new Set(favoriteKeys(state)), [state])
   const recents = useMemo(() => recentKeys(state, 40), [state])
+
+  // Les fiches du champion choisi se chargent en avance : la fiche s'ouvre d'un coup, portrait compris.
+  useEffect(() => preloadBundle(me.id), [me.id])
 
   return (
     <Page title="Matchups" home>
@@ -160,15 +165,7 @@ function OpponentSections({ me, role, query, records, favorites, recents, tile }
   const all = useMemo(() => listOpponents(INDEX, me, role, records), [me, role, records])
   const q = normalize(query)
 
-  const render = (list: readonly Opponent[]) => (
-    <ul className="tiles">
-      {list.map((o) => (
-        <li key={o.id}>
-          <OpponentTile o={o} favorite={favorites.has(o.key)} action={tile(o)} />
-        </li>
-      ))}
-    </ul>
-  )
+  const render = (list: readonly Opponent[]) => <TileGrid list={list} favorites={favorites} tile={tile} />
 
   if (q.length > 0) {
     // La recherche couvre tous les champions : ceux sans fiche apparaissent en « Bientôt ».
@@ -249,12 +246,30 @@ function OpponentSections({ me, role, query, records, favorites, recents, tile }
   )
 }
 
+/**
+ * Grille de tuiles : entrée en cascade au premier affichage, puis glissement des tuiles
+ * quand le tri, un filtre ou la recherche change leur ordre.
+ */
+function TileGrid({ list, favorites, tile }: { list: readonly Opponent[]; favorites: ReadonlySet<string>; tile: (o: Opponent) => TileAction }) {
+  const ref = useFlip<HTMLUListElement>()
+  useStagger(ref)
+  return (
+    <ul className="tiles" ref={ref}>
+      {list.map((o, i) => (
+        <li key={o.id} data-flip={o.id} style={{ '--i': i } as CSSProperties}>
+          <OpponentTile o={o} favorite={favorites.has(o.key)} action={tile(o)} />
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 function OpponentTile({ o, favorite, action }: { o: Opponent; favorite: boolean; action: TileAction }) {
   const games = o.record && played(o.record) > 0 ? o.record : null
   const body = (
     <>
       <span className="tile__icon">
-        <ChampionIcon id={o.id} size={3.25} />
+        <ChampionIcon id={o.id} size={3.25} hero={'to' in action} />
         {favorite && (
           <span className="tile__fav">
             <Icon name="star" size={0.75} filled />

@@ -1,14 +1,15 @@
 /** Fiche de matchup (mid) et vue de lane (botlane : ADC adverse, support adverse, ou les deux). */
-import { useEffect } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { championName, findSource, isMine, knownChampion, useBundle } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
 import { useWide } from '../app/hooks.ts'
+import { buzz, HAPTIC, useScrolledPast, useStagger } from '../app/motion.ts'
 import { act, useAppState } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
-import { DifficultyPill, DraftBadge, EmptyState, IconButton, LoadError, Loading } from '../components/ui.tsx'
+import { DifficultyMark, DifficultyPill, DraftBadge, EmptyState, IconButton, LoadError, SheetSkeleton } from '../components/ui.tsx'
 import type { ChampionBundle, SlimKit } from '../data/app-types.ts'
 import type { EnemyRole, Guide, Matchup } from '../data/schema.ts'
 import { formatInt, formatPercent } from '../lib/format.ts'
@@ -26,6 +27,8 @@ const ROLE_LABEL: Record<EnemyRole, string> = { mid: 'Mid adverse', adc: 'ADC ad
 export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
   const { data: bundle, error } = useBundle(me)
   const wide = useWide()
+  // Mobile : quand l'en-tête de la fiche a défilé, la barre du haut le résume.
+  const [headRef, scrolled] = useScrolledPast<HTMLDivElement>()
   const valid = isMine(me) && lane.length > 0 && lane.every((l) => knownChampion(l.enemy))
   const laneKey = lane.map((l) => `${l.role}/${l.enemy}`).join('+')
 
@@ -55,6 +58,7 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
   // En botlane, le setup n'est affiché qu'une fois, après l'essentiel des deux fiches.
   const sheets = bundle ? lane.flatMap((entry) => findSheet(bundle, entry) ?? []) : []
   const sharedSetup = sheets.length > 1
+  const gameTo = gameRoute(me, enemies)
 
   return (
     <Page
@@ -62,29 +66,46 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
       back={{ name: 'home' }}
       wide
       actions={<IconButton icon="link" label="Copier le lien" onClick={() => void copyLink()} />}
+      compact={{
+        active: scrolled && !wide,
+        title: (
+          <>
+            {lane.map((entry) => (
+              <ChampionIcon key={entry.role} id={entry.enemy} size={1.75} />
+            ))}
+            <span>{enemyNames}</span>
+            {sheets.length === 1 && <DifficultyMark level={sheets[0]!.difficulty as 1 | 2 | 3 | 4 | 5} />}
+          </>
+        ),
+        actions: (
+          <Link to={gameTo} className="icon-btn" aria-label="Mode en game" title="Mode en game">
+            <Icon name="bolt" />
+          </Link>
+        ),
+      }}
     >
       {error ? (
         <LoadError />
       ) : !bundle ? (
-        <Loading />
+        <SheetSkeleton />
       ) : (
         <div className={`sheet${lane.length > 1 ? ' sheet--duo' : ''}`}>
           <div className="sheet__main">
-            <div className="sheet__vs">
-              <ChampionIcon id={me} size={2.25} />
+            <div className="sheet__vs" ref={headRef}>
+              <ChampionIcon id={me} size={2.5} />
               <span className="grow">
                 <span className="muted small">Tu joues</span>
                 <br />
                 <strong>{meName}</strong>
               </span>
-              <Link to={gameRoute(me, enemies)} className="btn btn--primary">
+              <Link to={gameTo} className="btn btn--primary">
                 <Icon name="bolt" size={1.125} />
                 Mode en game
               </Link>
             </div>
 
-            {lane.map((entry) => (
-              <EssentialsBlock key={entry.role} me={me} entry={entry} sheet={findSheet(bundle, entry)} guide={bundle.guide} setup={!sharedSetup} />
+            {lane.map((entry, i) => (
+              <EssentialsBlock key={entry.role} me={me} entry={entry} sheet={findSheet(bundle, entry)} guide={bundle.guide} setup={!sharedSetup} main={i === 0} />
             ))}
             {sharedSetup && <LaneSetup sheets={sheets} guide={bundle.guide} />}
 
@@ -128,22 +149,28 @@ interface EssentialsBlockProps {
   guide: Guide | null
   /** Faux en botlane à deux fiches : le setup est alors affiché une seule fois, plus bas. */
   setup: boolean
+  /** Premier adversaire de la page : son portrait est la destination du portrait qui voyage. */
+  main: boolean
 }
 
-function EssentialsBlock({ me, entry, sheet, guide, setup }: EssentialsBlockProps) {
+function EssentialsBlock({ me, entry, sheet, guide, setup, main }: EssentialsBlockProps) {
   const state = useAppState()
   const key = matchupKey(me, entry.role, entry.enemy)
   const favorite = isFavorite(state, key)
   const name = championName(entry.enemy)
+  // L'étoile ne « saute » que lorsqu'on vient de la toucher, pas à l'ouverture d'une fiche déjà favorite.
+  const [starred, setStarred] = useState(false)
+  const ref = useRef<HTMLElement>(null)
+  useStagger(ref)
   return (
-    <section className="essentials" aria-label={`L'essentiel contre ${name}`}>
+    <section className="essentials" aria-label={`L'essentiel contre ${name}`} ref={ref}>
       <header className="essentials__head">
-        <ChampionIcon id={entry.enemy} size={3.5} />
+        <ChampionIcon id={entry.enemy} size={4} hero={main ? 'main' : true} />
         <div className="grow">
           <p className="essentials__role">{ROLE_LABEL[entry.role]}</p>
           <h2 className="essentials__name">{name}</h2>
           <p className="essentials__meta">
-            {sheet ? <DifficultyPill level={sheet.difficulty as 1 | 2 | 3 | 4 | 5} /> : <span className="badge">Bientôt</span>}
+            {sheet ? <DifficultyPill level={sheet.difficulty as 1 | 2 | 3 | 4 | 5} fill /> : <span className="badge">Bientôt</span>}
             {sheet && <span className="muted small num">Patch {sheet.patch}</span>}
             {sheet?.draft && <DraftBadge />}
           </p>
@@ -152,9 +179,14 @@ function EssentialsBlock({ me, entry, sheet, guide, setup }: EssentialsBlockProp
           icon="star"
           filled={favorite}
           active={favorite}
+          className={`fav${starred && favorite ? ' fav--pop' : ''}`}
           label={favorite ? `Retirer ${name} des favoris` : `Ajouter ${name} aux favoris`}
           aria-pressed={favorite}
-          onClick={() => act((s, now) => toggleFavorite(s, key, now))}
+          onClick={() => {
+            setStarred(!favorite)
+            buzz(HAPTIC.tap)
+            act((s, now) => toggleFavorite(s, key, now))
+          }}
         />
       </header>
       {sheet ? (

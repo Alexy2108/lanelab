@@ -96,7 +96,8 @@ await step('botlane : choisir ADC et support, ouvrir la lane, un toucher compte 
 })
 
 await step('mode en game : chrono lancé, −10 s, conservé après rechargement, remis à zéro', async () => {
-  await page.getByRole('link', { name: /Mode en game/ }).click()
+  // Le bouton de la page : une fois la fiche défilée, la barre du haut en montre aussi un raccourci.
+  await page.locator('main').getByRole('link', { name: /Mode en game/ }).click()
   await page.waitForSelector('.timers')
   expect((await page.locator('.nav').count()) === 0, 'la barre d’onglets doit disparaître en game')
   const slot = page.locator('.tslot').first()
@@ -137,7 +138,9 @@ let exported = null
 await step('réglages : thème appliqué, export puis import sans doublon', async () => {
   await page.goto(`${URL_BASE}#/settings`)
   await page.getByRole('button', { name: /Hextech/ }).or(page.getByRole('radio', { name: /Hextech/ })).click()
-  expect((await page.evaluate(() => document.documentElement.dataset.theme)) === 'hextech', 'le thème ne s’applique pas')
+  // Le thème change dans une transition de vue (fondu) : il s'applique à l'image suivante, pas dans le clic.
+  const applied = await page.waitForFunction(() => document.documentElement.dataset.theme === 'hextech', null, { timeout: 2000 }).then(() => true, () => false)
+  expect(applied, 'le thème ne s’applique pas')
   expect((await page.evaluate(() => document.querySelector('meta[name="theme-color"]').content)) === '#06101a', 'theme-color ne suit pas le thème')
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Exporter' }).click()])
   exported = JSON.parse(readFileSync(await download.path(), 'utf8'))

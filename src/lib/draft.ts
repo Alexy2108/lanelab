@@ -18,13 +18,20 @@ export const BASE_SCORE = 50
 export const LANE_POINTS: Record<number, number> = { 1: 20, 2: 10, 3: 0, 4: -10, 5: -20 }
 /** Le support adverse pèse moins que l'ADC adverse. */
 export const SUPPORT_WEIGHT = 0.6
-export const GOOD_TRAIT_POINTS = 5
+/**
+ * Un trait favorable vaut autant qu'un trait défavorable : avant, un défavorable pesait plus, et les
+ * ADC (quatre traits défavorables pour deux favorables) n'obtenaient presque jamais « Bon pick ».
+ */
+export const GOOD_TRAIT_POINTS = 6
 export const BAD_TRAIT_POINTS = -6
 /** Au-delà de deux ennemis partageant un trait, on ne compte plus. */
 export const MAX_ENEMIES_PER_TRAIT = 2
 /** Mon bilan : au plus ±8 points, à partir de 2 parties. */
 export const RECORD_MAX_POINTS = 8
 export const RECORD_MIN_GAMES = 2
+/** Seuils du verdict. */
+export const GOOD_PICK = 58
+export const BAD_PICK = 42
 
 export interface DraftInput {
   role: MyRole
@@ -47,7 +54,10 @@ export interface DraftReason {
   kind: 'lane' | 'trait' | 'record' | 'info'
   /** Points ajoutés (positif) ou retirés (négatif). 0 pour une simple information. */
   delta: number
+  /** Une phrase complète, à afficher telle quelle. */
   text: string
+  /** Trait de composition en cause (raisons `trait`), avec les ennemis qui le portent. */
+  trait?: { name: string; description: string; enemies: string[] }
 }
 
 export interface DraftResult {
@@ -56,6 +66,8 @@ export interface DraftResult {
   score: number
   verdict: 'good' | 'ok' | 'bad'
   reasons: DraftReason[]
+  /** Déjà pris par l'équipe adverse : classé en dernier, plus jouable. */
+  taken?: true
 }
 
 export const VERDICT_LABELS: Record<DraftResult['verdict'], string> = { good: 'Bon pick', ok: 'Jouable', bad: 'Risqué' }
@@ -64,37 +76,59 @@ const clamp = (n: number, min: number, max: number) => Math.min(max, Math.max(mi
 
 function laneReasons(me: string, enemy: string, role: EnemyRole, weight: number, input: DraftInput): DraftReason[] {
   const name = input.nameOf(enemy)
-  const where = role === 'support' ? `${name} en support` : `${name} en lane`
+  const against = role === 'support' ? `contre ${name} en support` : `contre ${name}`
   const reasons: DraftReason[] = []
   const sheet = input.sheets.find((s) => s.me === me && s.role === role && s.enemy === enemy)
   if (sheet) {
     const delta = Math.round((LANE_POINTS[sheet.difficulty] ?? 0) * weight)
-    reasons.push({ kind: 'lane', delta, text: `Contre ${where} : ${DIFFICULTY_LABELS[sheet.difficulty].toLowerCase()}` })
+    reasons.push({ kind: 'lane', delta, text: `Matchup ${DIFFICULTY_LABELS[sheet.difficulty].toLowerCase()} ${against}, d’après la fiche.` })
   } else {
-    reasons.push({ kind: 'info', delta: 0, text: `Pas encore de fiche contre ${where}` })
+    reasons.push({ kind: 'info', delta: 0, text: `Pas encore de fiche ${against}.` })
   }
   const record = input.records.get(matchupKey(me, role, enemy))
   if (record && played(record) >= RECORD_MIN_GAMES) {
     const rate = record.wins / played(record)
     const delta = Math.round((rate - 0.5) * 2 * RECORD_MAX_POINTS * weight)
-    reasons.push({ kind: 'record', delta, text: `Ton bilan contre ${name} : ${formatRecord(record)}` })
+    reasons.push({ kind: 'record', delta, text: `Ton bilan contre ${name} : ${formatRecord(record)}.` })
   }
   return reasons
+}
+
+/** « Ahri », « Ahri et Lux », « Ahri, Lux et Zed ». */
+export function joinNames(names: readonly string[]): string {
+  if (names.length < 2) return names[0] ?? ''
+  return `${names.slice(0, -1).join(', ')} et ${names.at(-1)}`
+}
+
+/** Fragment écrit en minuscule, sans point (`draft.json`) → phrase : majuscule et point final. */
+export function sentence(fragment: string): string {
+  const s = fragment.trim()
+  if (!s) return s
+  return `${s[0]!.toLocaleUpperCase('fr')}${s.slice(1)}${/[.!?…]$/.test(s) ? '' : '.'}`
 }
 
 function traitReasons(me: string, input: DraftInput): DraftReason[] {
   const { draft } = input
   const mine = draft?.mine[me]
   if (!draft || !mine) return []
-  const traitName = new Map(draft.traits.map((t) => [t.id, t.name]))
+  const traits = new Map(draft.traits.map((t) => [t.id, t]))
   const reasons: DraftReason[] = []
   const add = (entries: { trait: string; why: string }[], points: number) => {
+    // Un ennemi ne compte qu'une fois de chaque côté : Leona (contrôle ciblé, engage, tank) n'est pas
+    // trois raisons de ne pas prendre Twitch. Les traits sont lus dans l'ordre où le guide les donne.
+    const seen = new Set<string>()
     for (const entry of entries) {
-      const holders = input.enemies.filter((e) => draft.champions[e]?.includes(entry.trait))
+      const holders = input.enemies.filter((e) => !seen.has(e) && draft.champions[e]?.includes(entry.trait))
       if (holders.length === 0) continue
+      for (const h of holders) seen.add(h)
       const counted = Math.min(holders.length, MAX_ENEMIES_PER_TRAIT)
-      const names = holders.map(input.nameOf).join(', ')
-      reasons.push({ kind: 'trait', delta: points * counted, text: `${traitName.get(entry.trait) ?? entry.trait} (${names}) : ${entry.why}` })
+      const trait = traits.get(entry.trait)
+      reasons.push({
+        kind: 'trait',
+        delta: points * counted,
+        text: sentence(entry.why),
+        trait: { name: trait?.name ?? entry.trait, description: trait?.description ?? '', enemies: holders.map(input.nameOf) },
+      })
     }
   }
   add(mine.goodInto, GOOD_TRAIT_POINTS)
@@ -107,20 +141,24 @@ export function scoreDraft(input: DraftInput): DraftResult[] {
   const laneRole: EnemyRole = input.role === 'mid' ? 'mid' : 'adc'
   return input.candidates
     .map((champion, order) => {
+      // Déjà pris en face : plus jouable, les autres raisons ne comptent plus.
+      if (input.enemies.includes(champion)) {
+        const reasons: DraftReason[] = [{ kind: 'info', delta: 0, text: 'Déjà pris par l’équipe adverse.' }]
+        return { champion, score: BASE_SCORE, verdict: 'ok' as const, reasons, order, taken: true }
+      }
       const reasons: DraftReason[] = []
       if (input.laneOpponent && input.laneOpponent !== champion) reasons.push(...laneReasons(champion, input.laneOpponent, laneRole, 1, input))
       if (input.role === 'adc' && input.enemySupport && input.enemySupport !== champion)
         reasons.push(...laneReasons(champion, input.enemySupport, 'support', SUPPORT_WEIGHT, input))
       reasons.push(...traitReasons(champion, input))
-      if (input.enemies.includes(champion)) reasons.push({ kind: 'info', delta: 0, text: 'Déjà pris par l’équipe adverse' })
       const score = clamp(BASE_SCORE + reasons.reduce((sum, r) => sum + r.delta, 0), 0, 100)
       // Les raisons qui pèsent le plus d'abord, les simples informations à la fin.
       reasons.sort((a, b) => Math.abs(b.delta) - Math.abs(a.delta))
-      const verdict: DraftResult['verdict'] = score >= 60 ? 'good' : score <= 40 ? 'bad' : 'ok'
-      return { champion, score, verdict, reasons, order, taken: input.enemies.includes(champion) }
+      const verdict: DraftResult['verdict'] = score >= GOOD_PICK ? 'good' : score <= BAD_PICK ? 'bad' : 'ok'
+      return { champion, score, verdict, reasons, order, taken: false }
     })
     .sort((a, b) => Number(a.taken) - Number(b.taken) || b.score - a.score || a.order - b.order)
-    .map(({ champion, score, verdict, reasons }) => ({ champion, score, verdict, reasons }))
+    .map(({ champion, score, verdict, reasons, taken }) => ({ champion, score, verdict, reasons, ...(taken && { taken: true as const }) }))
 }
 
 export interface BanSuggestion {

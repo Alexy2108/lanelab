@@ -51,6 +51,8 @@ export interface BuildOptions {
   /** Inclure les contenus `draft: true`. */
   drafts: boolean
   images?: ImageManifest
+  /** Icônes de sorts présentes : id du champion → touches ("PQWER"). Voir `scanSpellIcons`. */
+  spellIcons?: ReadonlyMap<string, string>
 }
 
 export interface BuildOutput {
@@ -84,13 +86,14 @@ const ENEMY_ROLE_ORDER = { mid: 0, adc: 1, support: 2 } as const
 const CATEGORY_ORDER = { lane: 0, combat: 1, macro: 2, mental: 3 } as const
 
 /** Réduit un kit à ce que l'app affiche (noms, cooldowns, descriptions). */
-export function slimKit(kit: S.Kit): SlimKit {
+export function slimKit(kit: S.Kit, icons?: string): SlimKit {
   const slim: SlimKit = {
     id: kit.id,
     passive: { name: kit.passive.name, description: kit.passive.description },
     spells: kit.spells.map((s) => ({ key: s.key, name: s.name, cooldown: s.cooldown, description: s.description })),
   }
   if (kit.attackRange !== undefined) slim.attackRange = kit.attackRange
+  if (icons) slim.icons = icons
   return slim
 }
 
@@ -177,8 +180,12 @@ export function build(raw: Content, options: BuildOptions): BuildOutput {
   const kitById = new Map(content.kits.map((k) => [k.id, k]))
   const guideById = new Map(content.guides.map((g) => [g.id, g]))
   const statsById = new Map(content.stats.map((s) => [s.me, s]))
+  // Par catégorie, puis dans l'ordre d'apprentissage (`order`), puis par titre.
   const lessons = [...content.lessons].sort(
-    (a, b) => CATEGORY_ORDER[a.category] - CATEGORY_ORDER[b.category] || a.title.localeCompare(b.title, 'fr'),
+    (a, b) =>
+      CATEGORY_ORDER[a.category] - CATEGORY_ORDER[b.category] ||
+      (a.order ?? Infinity) - (b.order ?? Infinity) ||
+      a.title.localeCompare(b.title, 'fr'),
   )
 
   const bundles: ChampionBundle[] = MY_CHAMPIONS.map(({ id, role }) => {
@@ -186,7 +193,7 @@ export function build(raw: Content, options: BuildOptions): BuildOutput {
     const kits: Record<string, SlimKit> = {}
     for (const champ of [id, ...sheets.map((s) => s.enemy)]) {
       const kit = kitById.get(champ)
-      if (kit && !kits[champ]) kits[champ] = slimKit(kit)
+      if (kit && !kits[champ]) kits[champ] = slimKit(kit, options.spellIcons?.get(champ))
     }
     return { schema: 1, id, role, guide: guideById.get(id) ?? null, sheets, stats: statsById.get(id) ?? null, kits }
   })
@@ -317,6 +324,29 @@ export function scanImages(imgDir: string): ImageManifest {
   return { champions: names('champions'), items: ids('items'), runes: ids('runes'), summoners: names('summoners') }
 }
 
+const SPELL_ICON = /^(.+)-([PQWER])$/
+
+/**
+ * Icônes de sorts présentes dans `public/img/spells` (`Ahri-Q.webp`…), par champion : "PQWER" s'il
+ * a les cinq. Elles ne vont pas dans l'index (865 noms) : chaque kit embarqué dit les siennes.
+ */
+export function scanSpellIcons(imgDir: string): Map<string, string> {
+  const out = new Map<string, string>()
+  let files: string[]
+  try {
+    files = readdirSync(join(imgDir, 'spells'))
+  } catch {
+    return out
+  }
+  for (const f of files.sort()) {
+    if (!f.endsWith(IMAGE_EXT) || statSync(join(imgDir, 'spells', f)).size === 0) continue
+    const m = SPELL_ICON.exec(f.slice(0, -IMAGE_EXT.length))
+    if (m) out.set(m[1]!, (out.get(m[1]!) ?? '') + m[2]!)
+  }
+  for (const [id, keys] of out) out.set(id, [...'PQWER'].filter((k) => keys.includes(k)).join(''))
+  return out
+}
+
 // ───────────────────────────── écriture ────────────────────────────────────
 
 /** Écrit un JSON seulement s'il a changé (évite des rechargements inutiles en dev). */
@@ -365,7 +395,8 @@ export function run(options: RunOptions): { output: BuildOutput; skipped: ReadRe
   const drafts = options.drafts ?? (!options.prod || process.env.LANELAB_DRAFTS === '1')
   const dataDir = options.dataDir ?? (process.env.LANELAB_DATA ? resolve(process.env.LANELAB_DATA) : join(root, 'data'))
   const { content, skipped } = readContent(dataDir)
-  const output = build(content, { drafts, images: scanImages(join(root, 'public', 'img')) })
+  const img = join(root, 'public', 'img')
+  const output = build(content, { drafts, images: scanImages(img), spellIcons: scanSpellIcons(img) })
 
   let written = 0
   for (const base of [join(root, 'src', 'generated'), join(root, 'public', 'data')]) {

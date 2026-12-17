@@ -19,6 +19,9 @@
   background: var(--bg);
   border-bottom: 1px solid var(--line);
 }
+.game__bar .versus {
+  margin: 0 0.5rem 0 0.125rem;
+}
 .game__title {
   flex: 1;
   min-width: 0;
@@ -39,6 +42,11 @@
   font-weight: 650;
   color: var(--text-2);
   box-shadow: inset 0 0 0 1px var(--line-2);
+  transition: scale var(--slower) var(--spring), color var(--fast), box-shadow var(--fast);
+}
+.game__clock:active {
+  scale: 0.94;
+  transition-duration: 60ms;
 }
 .game__clock.is-set {
   color: var(--accent);
@@ -232,7 +240,13 @@
   font-weight: 650;
   color: var(--accent);
 }
+/*
+ * Une touche de chrono. Quatre états qui se lisent d'un coup d'œil, sans compter sur le mouvement :
+ * au repos (nom du sort), en cours (compte à rebours sur un fond qui se vide), bientôt de retour
+ * (ambre, le temps bat doucement), de retour (plein vert, « Dispo »).
+ */
 .tslot {
+  --tone: var(--accent);
   position: relative;
   display: flex;
   flex-direction: column;
@@ -246,11 +260,14 @@
   background: var(--surface);
   box-shadow: inset 0 0 0 1px var(--line-2);
   overflow: hidden;
+  isolation: isolate;
   -webkit-touch-callout: none;
-  transition: background var(--fast), box-shadow var(--fast), transform var(--fast);
+  transition: scale var(--slower) var(--spring), background var(--fast), box-shadow var(--fast);
 }
+/* Sous le doigt, impossible à manquer : la touche s'enfonce nettement. */
 .tslot:active {
-  transform: scale(0.97);
+  scale: 0.93;
+  transition-duration: 50ms;
 }
 .tslot__name {
   display: block;
@@ -286,28 +303,74 @@
   letter-spacing: -0.02em;
 }
 .tslot.is-running {
-  background: var(--accent-soft);
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tone) 55%, transparent);
 }
 .tslot.is-running .tslot__time {
-  color: var(--accent);
+  color: var(--tone);
+  /* Le compte à rebours arrive d'un coup à la place du nom du sort. */
+  animation: pop var(--slower) var(--spring) both;
 }
 .tslot.is-running .tslot__sub {
   color: var(--text-2);
 }
 .tslot.is-selected {
-  box-shadow: inset 0 0 0 2px var(--accent);
+  box-shadow: inset 0 0 0 2px var(--tone);
 }
-.tslot__bar {
+/* Le temps qui reste : un fond teinté qui se vide vers la gauche, souligné d'un trait plein. */
+.tslot__fill {
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 3px;
-  background: var(--accent);
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--tone) 17%, transparent);
+  border-bottom: 3px solid var(--tone);
   transform-origin: left;
   transition: transform 250ms linear;
 }
+/* Éclair au lancement : la touche s'illumine puis retombe. */
+.tslot__flash {
+  position: absolute;
+  inset: 0;
+  background: var(--tone);
+  pointer-events: none;
+  animation: timer-start 480ms var(--ease) both;
+}
+@keyframes timer-start {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 0;
+  }
+}
+/* Appui long (annuler) : un trait se remplit en haut de la touche le temps de l'appui. */
+.tslot.is-running::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 3px;
+  background: var(--text);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.tslot.is-running:active::after {
+  transform: scaleX(1);
+  transition: transform 550ms linear;
+}
+/* Bientôt de retour : la touche passe à l'ambre et le temps bat, une fois par seconde. */
+.tslot.is-soon {
+  --tone: var(--d3);
+}
+.tslot.is-soon .tslot__time {
+  animation: timer-soon 1s ease-in-out infinite;
+}
+@keyframes timer-soon {
+  50% {
+    opacity: 0.45;
+  }
+}
+/* De retour : plein vert, quatre battements pour attirer l'œil, puis fixe. */
 .tslot.is-done {
   background: var(--go);
   box-shadow: none;
@@ -317,15 +380,23 @@
 .tslot.is-done .tslot__sub {
   color: var(--on-accent);
 }
+.tslot.is-done .tslot__time {
+  animation: pop 420ms var(--spring) both;
+}
 @keyframes timer-flash {
   50% {
-    background: color-mix(in srgb, var(--go) 35%, var(--bg));
+    opacity: 0.5;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .tslot.is-done {
+  .tslot.is-done,
+  .tslot.is-soon .tslot__time {
     animation: none;
   }
+}
+:root[data-motion='reduced'] .tslot.is-done,
+:root[data-motion='reduced'] .tslot.is-soon .tslot__time {
+  animation: none;
 }
 .tmenu {
   display: flex;

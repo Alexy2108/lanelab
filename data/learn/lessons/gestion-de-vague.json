@@ -4,6 +4,7 @@
   "title": "Gérer ta vague",
   "category": "lane",
   "forRole": "all",
+  "order": 10,
   "patch": "26.24",
   "summary": "L'endroit où les sbires se rencontrent décide de qui peut trade, qui peut bouger et qui se fait gank.",
   "tldr": [

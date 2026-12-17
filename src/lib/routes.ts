@@ -116,3 +116,21 @@ export function tabOf(route: Route): TabId | null {
     default: return null
   }
 }
+
+export type TransitionKind = 'tab-next' | 'tab-prev' | 'forward' | 'back' | 'rise' | 'sink'
+
+const TOP_LEVEL: readonly Route['name'][] = ['home', 'champions', 'learn', 'quiz', 'stats']
+const TAB_ORDER: readonly (TabId | null)[] = ['matchups', 'champions', 'learn', 'quiz', 'stats']
+
+/**
+ * Type de transition entre deux routes : le mouvement dit où l'on va.
+ * Onglets : léger glissement dans le sens de la barre. Détail : la page arrive de la droite et repart
+ * par là au retour. Mode en game : il monte par-dessus l'app, puis redescend.
+ */
+export function transitionKind(from: Route, to: Route, forward: boolean): TransitionKind {
+  if (to.name === 'game' && from.name !== 'game') return 'rise'
+  if (from.name === 'game' && to.name !== 'game') return 'sink'
+  const toTop = TOP_LEVEL.includes(to.name) && (forward || TOP_LEVEL.includes(from.name))
+  if (toTop) return TAB_ORDER.indexOf(tabOf(to)) < TAB_ORDER.indexOf(tabOf(from)) ? 'tab-prev' : 'tab-next'
+  return forward ? 'forward' : 'back'
+}

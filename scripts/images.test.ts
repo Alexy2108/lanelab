@@ -1,6 +1,6 @@
 import sharp from 'sharp'
 import { describe, expect, it } from 'vitest'
-import { IMAGE_SPECS, imageFileName, staleImages, toWebp } from './images.ts'
+import { IMAGE_SPECS, iconsToFetch, imageFileName, staleImages, toWebp } from './images.ts'
 
 /** Petite image PNG générée en mémoire (pas de fichier de test à versionner). */
 const png = (width: number, height: number, alpha = 1): Promise<Buffer> =>
@@ -40,5 +40,23 @@ describe('staleImages', () => {
     const files = ['3157.webp', '3157.png', '1001.webp', '9999.webp', '1001.webp.123.tmp']
     expect(staleImages(files, [1001, 3157])).toEqual(['1001.webp.123.tmp', '3157.png', '9999.webp'])
     expect(staleImages(['Ahri.webp', 'Ahri.png'], ['Ahri'])).toEqual(['Ahri.png'])
+  })
+})
+
+describe('iconsToFetch', () => {
+  const jobs = [{ id: 'Ahri' }, { id: 'Zed' }, { id: 1001 }]
+  const present = (id: string | number) => id !== 'Zed'
+
+  it('ne télécharge que les icônes manquantes quand la version est la même', () => {
+    expect(iconsToFetch(jobs, { present, stored: '16.24.1', version: '16.24.1' })).toEqual({ todo: [{ id: 'Zed' }], refresh: false })
+  })
+
+  it('retélécharge tout quand la version Data Dragon change', () => {
+    expect(iconsToFetch(jobs, { present, stored: '16.24.1', version: '16.25.1' })).toEqual({ todo: jobs, refresh: true })
+  })
+
+  it('retélécharge tout sans version connue (première synchro avec ce repère) ou avec --force', () => {
+    expect(iconsToFetch(jobs, { present, stored: undefined, version: '16.24.1' }).todo).toEqual(jobs)
+    expect(iconsToFetch(jobs, { present, stored: '16.24.1', version: '16.24.1', force: true }).todo).toEqual(jobs)
   })
 })

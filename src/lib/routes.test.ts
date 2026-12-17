@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { href, parseRoute, tabOf, toPath } from './routes.ts'
+import { href, parseRoute, tabOf, toPath, transitionKind } from './routes.ts'
 import type { Route } from './routes.ts'
 
 describe('routes', () => {
@@ -51,5 +51,34 @@ describe('routes', () => {
     expect(tabOf({ name: 'lesson', id: 'x' })).toBe('learn')
     expect(tabOf({ name: 'settings' })).toBeNull()
     expect(tabOf({ name: 'game' })).toBeNull()
+  })
+})
+
+describe('transitionKind', () => {
+  const home: Route = { name: 'home' }
+  const sheet: Route = { name: 'sheet', me: 'Katarina', enemy: 'Ahri' }
+  const game: Route = { name: 'game', me: 'Katarina', mid: 'Ahri' }
+
+  it('glisse dans le sens de la barre entre deux onglets', () => {
+    expect(transitionKind(home, { name: 'quiz' }, true)).toBe('tab-next')
+    expect(transitionKind({ name: 'stats' }, { name: 'learn' }, true)).toBe('tab-prev')
+    // Retour du navigateur d'un onglet à l'autre : même mouvement qu'un toucher sur l'onglet.
+    expect(transitionKind({ name: 'quiz' }, home, false)).toBe('tab-prev')
+  })
+  it('entre dans un détail par la droite et en ressort au retour', () => {
+    expect(transitionKind(home, sheet, true)).toBe('forward')
+    expect(transitionKind(sheet, home, false)).toBe('back')
+    expect(transitionKind({ name: 'learn' }, { name: 'lesson', id: 'gestion-de-vague' }, true)).toBe('forward')
+    expect(transitionKind(home, { name: 'settings' }, true)).toBe('forward')
+    expect(transitionKind({ name: 'settings' }, home, false)).toBe('back')
+  })
+  it('toucher un onglet depuis un détail est un changement d’onglet', () => {
+    expect(transitionKind(sheet, { name: 'stats' }, true)).toBe('tab-next')
+    expect(transitionKind({ name: 'quizSession', deck: 'all' }, home, true)).toBe('tab-prev')
+  })
+  it('le mode en game monte puis redescend', () => {
+    expect(transitionKind(sheet, game, true)).toBe('rise')
+    expect(transitionKind(game, sheet, false)).toBe('sink')
+    expect(transitionKind(game, home, false)).toBe('sink')
   })
 })

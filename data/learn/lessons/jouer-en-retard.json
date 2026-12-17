@@ -4,6 +4,7 @@
   "title": "Jouer en retard sans donner la game",
   "category": "macro",
   "forRole": "all",
+  "order": 40,
   "patch": "26.24",
   "summary": "En retard, tu ne gagnes plus la partie tout seul, mais tu peux encore la perdre tout seul : arrête de mourir, puis attends leur erreur.",
   "tldr": [

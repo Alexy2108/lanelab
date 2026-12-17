@@ -22,9 +22,20 @@ page.on('request', (r) => {
   const url = r.url()
   if (!url.startsWith(origin) && !url.startsWith('data:') && !url.startsWith('blob:')) external.add(url)
 })
-page.on('console', (m) => m.type() === 'error' && problems.push(`console : ${m.text()}`))
+// Les icônes de sorts ne sont pas précachées (mises en cache à la première lecture) : hors ligne,
+// une icône jamais vue manque et l'app affiche la touche à la place. Ce n'est pas une panne.
+const SPELL_ICON = /\/img\/spells\//
+let spellMisses = 0
+page.on('console', (m) => {
+  if (m.type() !== 'error') return
+  if (SPELL_ICON.test(m.location()?.url ?? '') || SPELL_ICON.test(m.text())) spellMisses++
+  else problems.push(`console : ${m.text()}`)
+})
 page.on('pageerror', (e) => problems.push(`erreur : ${e.message}`))
-page.on('requestfailed', (r) => problems.push(`requête échouée : ${r.url()} (${r.failure()?.errorText ?? '?'})`))
+page.on('requestfailed', (r) => {
+  if (SPELL_ICON.test(r.url())) spellMisses++
+  else problems.push(`requête échouée : ${r.url()} (${r.failure()?.errorText ?? '?'})`)
+})
 
 // 1. Une seule visite, en ligne.
 await page.goto(URL_BASE)
@@ -78,6 +89,7 @@ await browser.close()
 
 if (external.size) problems.push(`requêtes externes : ${[...external].join(', ')}`)
 console.log(`service worker actif : ${registered ? 'oui' : 'non'} · ${cached} entrées en cache · ${visits.length} pages visitées hors ligne`)
+if (spellMisses) console.log(`icônes de sorts jamais vues en ligne, remplacées par la touche : ${spellMisses}`)
 if (problems.length) {
   console.error(`${problems.length} problème(s) :`)
   for (const p of [...new Set(problems)]) console.error('  ' + p)

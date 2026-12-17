@@ -24,6 +24,7 @@
           document.querySelector('meta[name="theme-color"]').setAttribute('content', colors[p.theme])
         }
         if (p.textSize === 'large') document.documentElement.dataset.text = 'large'
+        if (p.motion === 'reduced') document.documentElement.dataset.motion = 'reduced'
       } catch (e) {}
     </script>
   </head>

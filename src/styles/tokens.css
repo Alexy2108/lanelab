@@ -36,9 +36,12 @@
   --safe-l: env(safe-area-inset-left, 0px);
   --safe-r: env(safe-area-inset-right, 0px);
 
+  /* Mouvement : court et sobre. `--ease` décélère, `--spring` dépasse un peu puis se pose. */
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --spring: cubic-bezier(0.3, 1.5, 0.5, 1);
   --fast: 120ms;
   --slow: 220ms;
+  --slower: 300ms;
 }
 
 /* ── Sombre minimal (par défaut) : presque noir, un accent pervenche ── */
@@ -70,6 +73,7 @@
   --avatar-ink-l: 84%;
   --shadow: 0 12px 40px rgb(0 0 0 / 0.5);
   --scrim: rgb(0 0 0 / 0.6);
+  --portrait-ring: rgb(255 255 255 / 0.1);
 }
 
 /* ── Hextech : bleu nuit profond et or ── */
@@ -100,6 +104,7 @@
   --avatar-ink-l: 84%;
   --shadow: 0 12px 40px rgb(0 0 0 / 0.55);
   --scrim: rgb(2 8 14 / 0.7);
+  --portrait-ring: rgb(240 230 210 / 0.12);
 }
 
 /* ── Clair ── */
@@ -130,6 +135,7 @@
   --avatar-ink-l: 28%;
   --shadow: 0 12px 40px rgb(20 22 30 / 0.16);
   --scrim: rgb(20 22 30 / 0.4);
+  --portrait-ring: rgb(20 22 30 / 0.12);
 }
 
 /* ── Aurore : nuit prune et rose ── */
@@ -160,6 +166,7 @@
   --avatar-ink-l: 86%;
   --shadow: 0 12px 40px rgb(0 0 0 / 0.5);
   --scrim: rgb(8 5 14 / 0.65);
+  --portrait-ring: rgb(245 239 252 / 0.11);
 }
 
 /* Taille du texte : tout est en rem, donc une seule règle suffit. */

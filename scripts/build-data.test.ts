@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterEach, describe, expect, it } from 'vitest'
 import { makeGuide, makeKit, makeLesson, makeMatchup } from '../src/test/fixtures.ts'
-import { build, EMPTY_CONTENT, filterDrafts, latestPatch, normaliseMatchups, readContent, run, slimKit } from './build-data.ts'
+import { build, EMPTY_CONTENT, filterDrafts, latestPatch, normaliseMatchups, readContent, run, scanSpellIcons, slimKit } from './build-data.ts'
 import type { Content } from './build-data.ts'
 
 const content = (over: Partial<Content> = {}): Content => ({ ...EMPTY_CONTENT, ...over })
@@ -22,6 +22,20 @@ describe('slimKit', () => {
         { key: 'R', name: 'Assaut spirituel', cooldown: '140/120/100', description: 'Trois dashs.' },
       ],
     })
+  })
+})
+
+describe('icônes de sorts', () => {
+  it('signale les touches qui ont une icône, dans chaque kit embarqué', () => {
+    const icons = new Map([['Ahri', 'PQWER'], ['Katarina', 'QE']])
+    expect(slimKit(makeKit('Ahri'), 'PQWER').icons).toBe('PQWER')
+    expect(slimKit(makeKit('Ahri')).icons).toBeUndefined()
+    const { bundles, index } = build(content({ kits: [makeKit('Ahri'), makeKit('Katarina')], matchups: [makeMatchup()] }), { drafts: true, spellIcons: icons })
+    const kata = bundles.find((b) => b.id === 'Katarina')!
+    expect(kata.kits.Ahri!.icons).toBe('PQWER')
+    expect(kata.kits.Katarina!.icons).toBe('QE')
+    // Rien dans l'index chargé au démarrage.
+    expect(JSON.stringify(index)).not.toContain('PQWER')
   })
 })
 
@@ -106,6 +120,18 @@ describe('build', () => {
     expect(learn.lessons).toHaveLength(2)
   })
 
+  it("range les leçons par catégorie, puis dans l'ordre d'apprentissage, puis par titre", () => {
+    const lessons = [
+      makeLesson({ id: 'sans-ordre', title: 'A sans ordre' }),
+      makeLesson({ id: 'deuxieme', title: 'Z deuxième', order: 20 }),
+      makeLesson({ id: 'macro', title: 'A macro', category: 'macro', order: 1 }),
+      makeLesson({ id: 'premiere', title: 'Y première', order: 10 }),
+    ]
+    const { index, learn } = build(content({ lessons }), { drafts: true })
+    expect(index.lessons.map((l) => l.id)).toEqual(['premiere', 'deuxieme', 'sans-ordre', 'macro'])
+    expect(learn.lessons.map((l) => l.id)).toEqual(['premiere', 'deuxieme', 'sans-ordre', 'macro'])
+  })
+
   it('exclut les brouillons en production', () => {
     const { index, bundles } = build(full, { drafts: false })
     expect(index.drafts).toBe(false)
@@ -132,6 +158,13 @@ describe('readContent et run', () => {
   }
   afterEach(() => {
     for (const d of dirs.splice(0)) rmSync(d, { recursive: true, force: true })
+  })
+
+  it('liste les icônes de sorts présentes, par champion et dans l’ordre des touches', () => {
+    const img = join(tmp(), 'img')
+    for (const f of ['Ahri-R.webp', 'Ahri-P.webp', 'Ahri-Q.webp', 'Kaisa-E.webp', 'Kaisa-E.png', 'Vide-Q.webp', 'sans-touche.webp']) write(join(img, 'spells', f), f.startsWith('Vide') ? '' : 'webp')
+    expect([...scanSpellIcons(img)]).toEqual([['Ahri', 'PQR'], ['Kaisa', 'E']])
+    expect(scanSpellIcons(join(tmp(), 'rien')).size).toBe(0)
   })
 
   it('ne plante pas sur un dossier vide', () => {

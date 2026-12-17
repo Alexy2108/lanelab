@@ -4,6 +4,7 @@
   "title": "Objectifs et quêtes de rôle en 26.24",
   "category": "macro",
   "forRole": "all",
+  "order": 10,
   "patch": "26.24",
   "summary": "Quatre horaires à connaître et une quête à finir tôt : ce qui existe vraiment sur la Faille en 26.24, et ce que tu en fais.",
   "tldr": [
