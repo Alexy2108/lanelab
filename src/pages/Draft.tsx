@@ -1,16 +1,18 @@
 /** Aide à la draft : quel champion prendre face aux picks adverses déjà visibles. */
-import { useMemo, useState } from 'react'
+import { useId, useMemo, useState } from 'react'
 import type { CSSProperties } from 'react'
 import { INDEX, MINE, championName, findSheetRef, roleOf, useLearn } from '../app/content.ts'
+import { useCountUp, useFlip } from '../app/motion.ts'
 import { Link } from '../components/Link.tsx'
 import { useAppState, usePrefs } from '../app/stores.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
-import { Bullets, IconButton, Loading, SectionTitle, Segmented } from '../components/ui.tsx'
+import { Bullets, IconButton, SectionTitle, Segmented, Skeleton } from '../components/ui.tsx'
 import type { MyRole } from '../data/schema.ts'
-import { banSuggestions, scoreDraft, VERDICT_LABELS } from '../lib/draft.ts'
-import type { DraftResult } from '../lib/draft.ts'
+import { banSuggestions, joinNames, scoreDraft, VERDICT_LABELS } from '../lib/draft.ts'
+import type { DraftReason, DraftResult } from '../lib/draft.ts'
+import { typo } from '../lib/format.ts'
 import { sheetRoute } from '../lib/lane.ts'
 import { normalize, searchChampions } from '../lib/search.ts'
 import { liveGames, recordsByMatchup } from '../lib/state.ts'
@@ -26,6 +28,7 @@ export function DraftPage() {
   const [lane, setLane] = useState<string | undefined>()
   const [support, setSupport] = useState<string | undefined>()
   const [query, setQuery] = useState('')
+  const ranking = useFlip<HTMLOListElement>()
 
   const records = useMemo(() => recordsByMatchup(liveGames(state)), [state])
   const candidates = MINE.filter((c) => c.role === role).map((c) => c.id)
@@ -69,7 +72,7 @@ export function DraftPage() {
     .filter((id) => !enemies.includes(id))
     .slice(0, 8)
   const full = enemies.length >= MAX_ENEMIES
-  const laneLabel = role === 'mid' ? 'Mon vis-à-vis' : 'ADC adverse'
+  const laneLabel = role === 'mid' ? 'Mon vis-à-vis' : 'ADC'
 
   return (
     <Page title="Aide à la draft" back={{ name: 'learn' }}>
@@ -93,17 +96,19 @@ export function DraftPage() {
           {enemies.length > 0 && (
             <ul className="picks">
               {enemies.map((id) => (
-                <li key={id} className="pick">
+                <li key={id} className={`pick${role === 'adc' ? ' pick--two' : ''}`}>
                   <ChampionIcon id={id} size={2.25} />
                   <span className="pick__name">{championName(id)}</span>
-                  <button type="button" className="chip" aria-pressed={lane === id} onClick={() => mark(id, 'lane')}>
-                    {laneLabel}
-                  </button>
-                  {role === 'adc' && (
-                    <button type="button" className="chip" aria-pressed={support === id} onClick={() => mark(id, 'support')}>
-                      Support
+                  <span className="pick__marks">
+                    <button type="button" className="chip" aria-pressed={lane === id} onClick={() => mark(id, 'lane')}>
+                      {laneLabel}
                     </button>
-                  )}
+                    {role === 'adc' && (
+                      <button type="button" className="chip" aria-pressed={support === id} onClick={() => mark(id, 'support')}>
+                        Support
+                      </button>
+                    )}
+                  </span>
                   <IconButton icon="close" label={`Retirer ${championName(id)}`} onClick={() => remove(id)} />
                 </li>
               ))}
@@ -143,10 +148,11 @@ export function DraftPage() {
 
         <section aria-labelledby="draft-ranking">
           <SectionTitle id="draft-ranking">Mes champions</SectionTitle>
+          {enemies.length === 0 && !loading && <p className="muted small ranking__hint">Ajoute les picks adverses : le classement se fait au fur et à mesure.</p>}
           {loading ? (
-            <Loading />
+            <Skeleton kind="list" label="Chargement de l'aide à la draft…" />
           ) : (
-            <ol className="ranking">
+            <ol className="ranking" ref={ranking}>
               {results.map((result, i) => (
                 <RankingRow key={result.champion} result={result} first={i === 0 && enemies.length > 0} lane={lane} support={role === 'adc' ? support : undefined} role={role} />
               ))}
@@ -204,16 +210,21 @@ function RankingRow({ result, first, lane, support, role }: RankingRowProps) {
   const hasSheet =
     (lane !== undefined && findSheetRef(result.champion, role === 'mid' ? 'mid' : 'adc', lane) !== undefined) ||
     (support !== undefined && findSheetRef(result.champion, 'support', support) !== undefined)
+  // Sans aucune raison qui compte, le score de 50 ne dit rien : pas de verdict.
+  const judged = result.reasons.some((r) => r.delta !== 0)
+  const score = Math.round(useCountUp(result.score))
   return (
-    <li className={`rank rank--${result.verdict}${first ? ' is-first' : ''}`}>
+    <li className={`rank rank--${judged ? result.verdict : 'none'}${first && judged ? ' is-first' : ''}`} data-flip={result.champion}>
       <div className="rank__head">
         <ChampionIcon id={result.champion} size={2.75} />
         <div className="grow">
           <p className="rank__name">{championName(result.champion)}</p>
-          <p className="rank__verdict">{VERDICT_LABELS[result.verdict]}</p>
+          <p className="rank__verdict">{judged ? VERDICT_LABELS[result.verdict] : 'Pas encore d’avis'}</p>
         </div>
-        <div className="rank__score" aria-label={`Score ${result.score} sur 100`}>
-          <span className="num">{result.score}</span>
+        <div className="rank__score" role="img" aria-label={`Score ${result.score} sur 100`}>
+          <span className="num" aria-hidden="true">
+            {score}
+          </span>
           <span className="rank__bar" aria-hidden="true">
             <i style={{ '--p': result.score / 100 } as CSSProperties} />
           </span>
@@ -221,11 +232,8 @@ function RankingRow({ result, first, lane, support, role }: RankingRowProps) {
       </div>
       {result.reasons.length > 0 && (
         <ul className="rank__reasons">
-          {result.reasons.map((reason, i) => (
-            <li key={i} className={reason.delta > 0 ? 'is-plus' : reason.delta < 0 ? 'is-minus' : undefined}>
-              <span className="rank__delta num">{reason.delta > 0 ? `+${reason.delta}` : reason.delta < 0 ? `−${Math.abs(reason.delta)}` : '·'}</span>
-              <span>{reason.text}</span>
-            </li>
+          {result.reasons.map((reason) => (
+            <Reason key={reason.trait ? `${reason.trait.name}:${Math.sign(reason.delta)}` : `${reason.kind}:${reason.text}`} reason={reason} />
           ))}
         </ul>
       )}
@@ -234,6 +242,44 @@ function RankingRow({ result, first, lane, support, role }: RankingRowProps) {
           Ouvrir la fiche
         </Link>
       )}
+    </li>
+  )
+}
+
+/**
+ * Une raison du score. Pour un trait de composition : le trait et les ennemis qui le portent, puis
+ * la phrase du guide ; toucher le nom du trait montre ce qu'il veut dire.
+ */
+function Reason({ reason }: { reason: DraftReason }) {
+  const [open, setOpen] = useState(false)
+  const id = useId()
+  const { delta, trait } = reason
+  return (
+    <li className={delta > 0 ? 'is-plus' : delta < 0 ? 'is-minus' : undefined}>
+      <span className="rank__delta num" aria-label={delta === 0 ? undefined : `${delta > 0 ? 'plus' : 'moins'} ${Math.abs(delta)}`}>
+        {delta > 0 ? `+${delta}` : delta < 0 ? `−${Math.abs(delta)}` : '·'}
+      </span>
+      <span className="rank__text">
+        {trait && (
+          <span className="rank__trait">
+            {trait.description ? (
+              <button type="button" className="rank__traitbtn" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}>
+                {trait.name}
+                <Icon name="info" size={0.875} />
+              </button>
+            ) : (
+              <strong>{trait.name}</strong>
+            )}
+            <span className="rank__who">{joinNames(trait.enemies)}</span>
+          </span>
+        )}
+        {trait?.description && (
+          <span id={id} className="rank__desc" hidden={!open}>
+            {typo(trait.description)}
+          </span>
+        )}
+        <span>{typo(reason.text)}</span>
+      </span>
     </li>
   )
 }

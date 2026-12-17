@@ -1,11 +1,11 @@
 /** Apprendre : fondamentaux, aide à la draft, checklist d'après-game. */
-import { useState } from 'react'
+import { useId, useState } from 'react'
 import { INDEX, findSource, useLearn } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
 import { Icon } from '../components/Icon.tsx'
 import type { IconName } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
-import { Bullets, DraftBadge, EmptyState, LoadError, Loading, SectionTitle } from '../components/ui.tsx'
+import { Bullets, DraftBadge, EmptyState, List, LoadError, SectionTitle, Skeleton } from '../components/ui.tsx'
 import type { LessonRef } from '../data/app-types.ts'
 import type { Lesson, LessonBlock, QA } from '../data/schema.ts'
 import type { Route } from '../lib/routes.ts'
@@ -29,7 +29,7 @@ export function LearnPage() {
   return (
     <Page title="Apprendre" home>
       <SectionTitle>Outils</SectionTitle>
-      <div className="list">
+      <List>
         {TOOLS.map((tool) => (
           <Link key={tool.title} to={tool.to} className="list__row">
             <span className="list__icon">
@@ -43,7 +43,7 @@ export function LearnPage() {
             <Icon name="chevronRight" size={1.125} />
           </Link>
         ))}
-      </div>
+      </List>
 
       <SectionTitle aside={INDEX.lessons.length > 0 ? <small className="num">{INDEX.lessons.length}</small> : undefined}>Fondamentaux</SectionTitle>
       {INDEX.lessons.length === 0 ? (
@@ -57,11 +57,11 @@ export function LearnPage() {
           return (
             <section key={category.id} className="lessons" aria-label={category.label}>
               <h3 className="lessons__cat">{category.label}</h3>
-              <div className="list">
+              <List>
                 {lessons.map((lesson) => (
                   <LessonRow key={lesson.id} lesson={lesson} />
                 ))}
-              </div>
+              </List>
             </section>
           )
         })
@@ -95,7 +95,7 @@ export function LessonPage({ id }: { id: string }) {
       {error ? (
         <LoadError />
       ) : !lesson ? (
-        <Loading />
+        <Skeleton kind="article" label="Chargement de la leçon…" />
       ) : (
         <article className="lesson">
           <p className="lesson__meta">
@@ -177,16 +177,19 @@ function Block({ block }: { block: LessonBlock }) {
   )
 }
 
-/** Question dont la réponse s'affiche au toucher. */
+/** Question dont la réponse se déplie au toucher. */
 function Question({ qa }: { qa: QA }) {
   const [open, setOpen] = useState(false)
+  const id = useId()
   return (
-    <li className="qa__item">
-      <button type="button" className="qa__q" aria-expanded={open} onClick={() => setOpen(!open)}>
-        <span>{qa.q}</span>
+    <li className={`qa__item${open ? ' is-open' : ''}`}>
+      <button type="button" className="qa__q" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}>
+        <span>{typo(qa.q)}</span>
         <Icon name="chevronDown" size={1.125} className={open ? 'is-flipped' : undefined} />
       </button>
-      {open && <p className="qa__a">{qa.a}</p>}
+      <div id={id} className="qa__body">
+        <p className="qa__a">{typo(qa.a)}</p>
+      </div>
     </li>
   )
 }
