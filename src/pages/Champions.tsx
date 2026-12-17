@@ -7,7 +7,7 @@ import { setPrefs } from '../app/stores.ts'
 import { ChampionIcon, ItemLabel, SummonerLabel } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
-import { Bullets, Button, ComboKeys, DraftBadge, EmptyState, KeyCap, LoadError, Loading, SectionTitle } from '../components/ui.tsx'
+import { Bullets, Button, ComboKeys, DraftBadge, EmptyState, KeyCap, List, LoadError, SectionTitle, Skeleton } from '../components/ui.tsx'
 import type { SlimKit } from '../data/app-types.ts'
 import type { Guide, MyRole } from '../data/schema.ts'
 import { NotFoundPage } from './NotFound.tsx'
@@ -21,13 +21,13 @@ export function ChampionsPage() {
       {(['mid', 'adc'] as const).map((role) => (
         <section key={role} aria-label={ROLE_NAME[role]}>
           <SectionTitle>{ROLE_NAME[role]}</SectionTitle>
-          <div className="list">
+          <List>
             {MINE.filter((c) => c.role === role).map((c) => {
               const guide = INDEX.guides.find((g) => g.id === c.id)
               const sheets = INDEX.sheets.filter((s) => s.me === c.id).length
               return (
                 <Link key={c.id} to={{ name: 'champion', id: c.id }} className="list__row">
-                  <ChampionIcon id={c.id} size={3} />
+                  <ChampionIcon id={c.id} size={3} hero />
                   <span className="grow">
                     <span className="list__title">
                       {championName(c.id)} {guide?.draft && <DraftBadge />}
@@ -43,7 +43,7 @@ export function ChampionsPage() {
                 </Link>
               )
             })}
-          </div>
+          </List>
         </section>
       ))}
     </Page>
@@ -63,11 +63,11 @@ export function ChampionGuidePage({ id }: { id: string }) {
       {error ? (
         <LoadError />
       ) : !bundle ? (
-        <Loading />
+        <Skeleton kind="article" />
       ) : (
         <article className="guide">
           <header className="guide__hero">
-            <ChampionIcon id={id} size={4} />
+            <ChampionIcon id={id} size={4} hero="main" />
             <div className="grow">
               <p className="guide__meta">
                 {ROLE_NAME[bundle.role]}

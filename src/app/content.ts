@@ -7,6 +7,7 @@ import { EMPTY_INDEX, IMAGE_EXT } from '../data/app-types.ts'
 import type { AppIndex, ChampionBundle, ImageKind, LearnBundle, SheetRef } from '../data/app-types.ts'
 import { MY_CHAMPIONS } from '../data/constants.ts'
 import type { ChampionEntry, EnemyRole, Item, MyRole, Source, Summoner, SummonerKey } from '../data/schema.ts'
+import type { Route } from '../lib/routes.ts'
 import { FALLBACK_NAMES } from '../lib/summoners.ts'
 
 const indexModules = import.meta.glob<AppIndex>('../generated/index.json', { eager: true, import: 'default' })
@@ -144,6 +145,14 @@ export function preloadBundle(id: string): void {
 /** Idem pour la section Apprendre (leçons, draft, après-game). */
 export function preloadLearn(): void {
   learnResource()
+}
+
+/** Commence à charger ce qu'une page affichera, dès que le doigt se pose sur son lien. */
+export function preloadRoute(route: Route): void {
+  if (route.name === 'sheet' || route.name === 'bot') preloadBundle(route.me)
+  else if (route.name === 'game' && route.me) preloadBundle(route.me)
+  else if (route.name === 'champion') preloadBundle(route.id)
+  else if (route.name === 'learn' || route.name === 'lesson' || route.name === 'draft' || route.name === 'postgame') preloadLearn()
 }
 
 /** Lot d'un de mes champions (fiches, guide, stats, kits). */
