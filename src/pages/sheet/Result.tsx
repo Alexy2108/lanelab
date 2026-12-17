@@ -77,12 +77,12 @@ export function ResultPanel({ me, enemies }: { me: string; enemies: Enemies }) {
       </div>
       <div className="result__buttons">
         <button type="button" className="result__btn result__btn--win" onClick={() => log(true)}>
-          <span className={feedback?.win ? 'result__icon is-pop' : 'result__icon'} key={feedback?.win ? feedback.n : 0}>
+          <span className={feedback?.win ? 'result__icon is-pop' : 'result__icon'} key={`icon-${feedback?.win ? feedback.n : 0}`}>
             <Icon name="check" />
           </span>
           Victoire
           {feedback?.win && (
-            <span className="result__fx" key={feedback.n} aria-hidden="true">
+            <span className="result__fx" key={`fx-${feedback.n}`} aria-hidden="true">
               {SPARKS.map(([turn, reach], i) => (
                 <i key={i} style={{ '--a': `${turn}turn`, '--d': `${reach}rem` } as CSSProperties} />
               ))}
@@ -90,11 +90,11 @@ export function ResultPanel({ me, enemies }: { me: string; enemies: Enemies }) {
           )}
         </button>
         <button type="button" className="result__btn result__btn--loss" onClick={() => log(false)}>
-          <span className={feedback && !feedback.win ? 'result__icon is-pop' : 'result__icon'} key={feedback && !feedback.win ? feedback.n : 0}>
+          <span className={feedback && !feedback.win ? 'result__icon is-pop' : 'result__icon'} key={`icon-${feedback && !feedback.win ? feedback.n : 0}`}>
             <Icon name="cross" />
           </span>
           Défaite
-          {feedback && !feedback.win && <span className="result__fx" key={feedback.n} aria-hidden="true" />}
+          {feedback && !feedback.win && <span className="result__fx" key={`fx-${feedback.n}`} aria-hidden="true" />}
         </button>
       </div>
       {games.length === 0 ? (
