@@ -4,6 +4,7 @@
   "title": "Organiser tes sessions et ton climb",
   "category": "mental",
   "forRole": "all",
+  "order": 20,
   "patch": "26.24",
   "summary": "On monte avec peu de champions, un thème de travail par session et une review par jour, pas avec plus de parties.",
   "tldr": [

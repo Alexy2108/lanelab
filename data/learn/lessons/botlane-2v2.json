@@ -4,6 +4,7 @@
   "title": "Le 2v2 en botlane",
   "category": "lane",
   "forRole": "adc",
+  "order": 60,
   "patch": "26.24",
   "summary": "En botlane, tu joues contre deux portées d'engage, pas contre un champion : le niveau 2, la vague et ton support décident de tout.",
   "tldr": [

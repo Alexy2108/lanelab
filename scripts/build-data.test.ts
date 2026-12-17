@@ -106,6 +106,18 @@ describe('build', () => {
     expect(learn.lessons).toHaveLength(2)
   })
 
+  it("range les leçons par catégorie, puis dans l'ordre d'apprentissage, puis par titre", () => {
+    const lessons = [
+      makeLesson({ id: 'sans-ordre', title: 'A sans ordre' }),
+      makeLesson({ id: 'deuxieme', title: 'Z deuxième', order: 20 }),
+      makeLesson({ id: 'macro', title: 'A macro', category: 'macro', order: 1 }),
+      makeLesson({ id: 'premiere', title: 'Y première', order: 10 }),
+    ]
+    const { index, learn } = build(content({ lessons }), { drafts: true })
+    expect(index.lessons.map((l) => l.id)).toEqual(['premiere', 'deuxieme', 'sans-ordre', 'macro'])
+    expect(learn.lessons.map((l) => l.id)).toEqual(['premiere', 'deuxieme', 'sans-ordre', 'macro'])
+  })
+
   it('exclut les brouillons en production', () => {
     const { index, bundles } = build(full, { drafts: false })
     expect(index.drafts).toBe(false)

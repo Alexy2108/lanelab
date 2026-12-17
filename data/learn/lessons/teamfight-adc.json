@@ -4,6 +4,7 @@
   "title": "Teamfight en ADC : rester en vie et taper",
   "category": "combat",
   "forRole": "adc",
+  "order": 30,
   "patch": "26.24",
   "summary": "Tes dégâts ne comptent que si tu restes en vie : tape la cible la plus proche que tu peux toucher sans entrer dans la portée de ce qui te tue.",
   "tldr": [

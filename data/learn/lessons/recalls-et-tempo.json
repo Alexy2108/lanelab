@@ -4,6 +4,7 @@
   "title": "Retours en base et tempo",
   "category": "lane",
   "forRole": "all",
+  "order": 50,
   "patch": "26.24",
   "summary": "Un bon retour en base ne te coûte presque aucun sbire et te ramène en lane avec plus d'objets que ton adversaire.",
   "tldr": [

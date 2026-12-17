@@ -4,6 +4,7 @@
   "title": "Gagner tes trades",
   "category": "lane",
   "forRole": "all",
+  "order": 20,
   "patch": "26.24",
   "summary": "Un trade se gagne avant de taper : son sort clé en cooldown, plus de sbires que lui, un niveau au moins égal.",
   "tldr": [

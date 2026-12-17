@@ -177,8 +177,12 @@ export function build(raw: Content, options: BuildOptions): BuildOutput {
   const kitById = new Map(content.kits.map((k) => [k.id, k]))
   const guideById = new Map(content.guides.map((g) => [g.id, g]))
   const statsById = new Map(content.stats.map((s) => [s.me, s]))
+  // Par catégorie, puis dans l'ordre d'apprentissage (`order`), puis par titre.
   const lessons = [...content.lessons].sort(
-    (a, b) => CATEGORY_ORDER[a.category] - CATEGORY_ORDER[b.category] || a.title.localeCompare(b.title, 'fr'),
+    (a, b) =>
+      CATEGORY_ORDER[a.category] - CATEGORY_ORDER[b.category] ||
+      (a.order ?? Infinity) - (b.order ?? Infinity) ||
+      a.title.localeCompare(b.title, 'fr'),
   )
 
   const bundles: ChampionBundle[] = MY_CHAMPIONS.map(({ id, role }) => {

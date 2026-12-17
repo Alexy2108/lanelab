@@ -4,6 +4,7 @@
   "title": "Finir la game avant qu'elle traîne",
   "category": "macro",
   "forRole": "all",
+  "order": 30,
   "patch": "26.24",
   "summary": "Une avance qui ne tue pas de tours finit par s'égaliser : chaque kill doit acheter un objectif, chaque objectif doit ouvrir leur base.",
   "tldr": [

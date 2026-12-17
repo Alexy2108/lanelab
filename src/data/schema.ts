@@ -332,6 +332,11 @@ export const Lesson = z.strictObject({
   category: z.enum(['lane', 'macro', 'combat', 'mental']),
   /** À qui s'adresse la leçon. */
   forRole: z.enum(['all', 'mid', 'adc']),
+  /**
+   * Place dans l'ordre d'apprentissage de sa catégorie (les plus petits d'abord, de 10 en 10 pour
+   * pouvoir en glisser une entre deux). Sans ordre, la leçon vient après, par titre.
+   */
+  order: z.number().int().min(0).max(999).optional(),
   patch: Patch,
   draft: z.boolean().optional(),
   /** L'idée en une phrase. */

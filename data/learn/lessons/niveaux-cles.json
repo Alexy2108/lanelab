@@ -4,6 +4,7 @@
   "title": "Les niveaux 2, 3 et 6",
   "category": "lane",
   "forRole": "all",
+  "order": 30,
   "patch": "26.24",
   "summary": "Celui qui prend le niveau 2, 3 ou 6 en premier gagne le combat pendant quelques secondes : sache quand c'est toi.",
   "tldr": [

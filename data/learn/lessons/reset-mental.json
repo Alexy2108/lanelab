@@ -4,6 +4,7 @@
   "title": "Tilt : tes règles d'arrêt",
   "category": "mental",
   "forRole": "all",
+  "order": 10,
   "patch": "26.24",
   "summary": "Le tilt ne se combat pas en pleine partie, il se prévient par des règles décidées à froid : quand tu t'arrêtes, et ce que tu fais après une mort.",
   "tldr": [

@@ -4,6 +4,7 @@
   "title": "Garder ton impact après la lane",
   "category": "macro",
   "forRole": "all",
+  "order": 20,
   "patch": "26.24",
   "summary": "Après la lane, ton avance ne vaut que si tu continues à prendre de l'or seul et à forcer quelqu'un à venir te voir.",
   "tldr": [

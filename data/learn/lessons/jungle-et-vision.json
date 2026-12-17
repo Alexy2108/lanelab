@@ -4,6 +4,7 @@
   "title": "Savoir où est leur jungler",
   "category": "lane",
   "forRole": "all",
+  "order": 40,
   "patch": "26.24",
   "summary": "La plupart de tes morts en lane viennent d'un jungler que tu pouvais situer : apprends à le placer sur la carte sans le voir.",
   "tldr": [
