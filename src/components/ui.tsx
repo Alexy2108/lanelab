@@ -284,7 +284,7 @@ export function Switch({ label, hint, checked, onChange }: SwitchProps) {
     <button type="button" role="switch" className="switch" aria-checked={checked} onClick={() => onChange(!checked)}>
       <span className="switch__text">
         <span className="switch__label">{label}</span>
-        {hint && <span className="switch__hint">{hint}</span>}
+        {hint && <span className="switch__hint">{typo(hint)}</span>}
       </span>
       <span className="switch__track" aria-hidden="true" />
     </button>

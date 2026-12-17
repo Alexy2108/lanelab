@@ -7,6 +7,7 @@ import { appState, setPrefs, THEMES, useAppState, usePrefs } from '../app/stores
 import { toast } from '../app/toast.ts'
 import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
+import { typo } from '../lib/format.ts'
 import { Button, Dialog, SectionTitle, Segmented, Switch } from '../components/ui.tsx'
 import { countNew, emptyState, liveGames, liveReviews, mergeStates, parseImport, toExportFile } from '../lib/state.ts'
 
@@ -136,7 +137,7 @@ export function SettingsPage() {
             <span className="switch__label" id="motion-label">
               Animations
             </span>
-            <span className="switch__hint">« Automatiques » suit le réglage de ton téléphone. « Réduites » coupe les transitions et les effets.</span>
+            <span className="switch__hint">{typo('« Automatiques » suit le réglage de ton téléphone. « Réduites » coupe les transitions et les effets.')}</span>
           </div>
           <Segmented
             label="Animations"
