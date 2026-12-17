@@ -66,6 +66,8 @@ export interface DraftResult {
   score: number
   verdict: 'good' | 'ok' | 'bad'
   reasons: DraftReason[]
+  /** Déjà pris par l'équipe adverse : classé en dernier, plus jouable. */
+  taken?: true
 }
 
 export const VERDICT_LABELS: Record<DraftResult['verdict'], string> = { good: 'Bon pick', ok: 'Jouable', bad: 'Risqué' }
@@ -139,20 +141,24 @@ export function scoreDraft(input: DraftInput): DraftResult[] {
   const laneRole: EnemyRole = input.role === 'mid' ? 'mid' : 'adc'
   return input.candidates
     .map((champion, order) => {
+      // Déjà pris en face : plus jouable, les autres raisons ne comptent plus.
+      if (input.enemies.includes(champion)) {
+        const reasons: DraftReason[] = [{ kind: 'info', delta: 0, text: 'Déjà pris par l’équipe adverse.' }]
+        return { champion, score: BASE_SCORE, verdict: 'ok' as const, reasons, order, taken: true }
+      }
       const reasons: DraftReason[] = []
       if (input.laneOpponent && input.laneOpponent !== champion) reasons.push(...laneReasons(champion, input.laneOpponent, laneRole, 1, input))
       if (input.role === 'adc' && input.enemySupport && input.enemySupport !== champion)
         reasons.push(...laneReasons(champion, input.enemySupport, 'support', SUPPORT_WEIGHT, input))
       reasons.push(...traitReasons(champion, input))
-      if (input.enemies.includes(champion)) reasons.push({ kind: 'info', delta: 0, text: 'Déjà pris par l’équipe adverse.' })
       const score = clamp(BASE_SCORE + reasons.reduce((sum, r) => sum + r.delta, 0), 0, 100)
       // Les raisons qui pèsent le plus d'abord, les simples informations à la fin.
       reasons.sort((a, b) => Math.abs(b.delta) - Math.abs(a.delta))
       const verdict: DraftResult['verdict'] = score >= GOOD_PICK ? 'good' : score <= BAD_PICK ? 'bad' : 'ok'
-      return { champion, score, verdict, reasons, order, taken: input.enemies.includes(champion) }
+      return { champion, score, verdict, reasons, order, taken: false }
     })
     .sort((a, b) => Number(a.taken) - Number(b.taken) || b.score - a.score || a.order - b.order)
-    .map(({ champion, score, verdict, reasons }) => ({ champion, score, verdict, reasons }))
+    .map(({ champion, score, verdict, reasons, taken }) => ({ champion, score, verdict, reasons, ...(taken && { taken: true as const }) }))
 }
 
 export interface BanSuggestion {

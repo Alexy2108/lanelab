@@ -528,8 +528,12 @@
 .rank--bad {
   --tone: var(--danger);
 }
-.rank--none {
+.rank--none,
+.rank--taken {
   --tone: var(--text-3);
+}
+.rank--taken .rank__head .champ {
+  opacity: 0.5;
 }
 .rank.is-first {
   border-color: var(--accent);

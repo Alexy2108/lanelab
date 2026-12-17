@@ -130,10 +130,11 @@ describe('scoreDraft', () => {
     expect(r.Katarina!.score).toBe(50)
   })
 
-  it('place en dernier un champion déjà pris en face', () => {
-    const results = scoreDraft(input({ enemies: ['Katarina'], laneOpponent: 'Katarina' }))
+  it('place en dernier un champion déjà pris en face, sans autre raison', () => {
+    const results = scoreDraft(input({ enemies: ['Ahri', 'Katarina'], laneOpponent: 'Ahri', sheets: [sheet('Katarina', 'Ahri', 1)] }))
     expect(results.map((r) => r.champion)).toEqual(['Akali', 'Zed', 'Katarina'])
     expect(results[2]!.reasons.map((x) => x.text)).toEqual(['Déjà pris par l’équipe adverse.'])
+    expect(results.map((r) => r.taken)).toEqual([undefined, undefined, true])
   })
 
   it('borne le score entre 0 et 100', () => {

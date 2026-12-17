@@ -211,24 +211,29 @@ function RankingRow({ result, first, lane, support, role }: RankingRowProps) {
     (lane !== undefined && findSheetRef(result.champion, role === 'mid' ? 'mid' : 'adc', lane) !== undefined) ||
     (support !== undefined && findSheetRef(result.champion, 'support', support) !== undefined)
   // Sans aucune raison qui compte, le score de 50 ne dit rien : pas de verdict.
-  const judged = result.reasons.some((r) => r.delta !== 0)
+  // Un champion déjà pris en face n'est plus jouable : pas de score ni de verdict.
+  const judged = !result.taken && result.reasons.some((r) => r.delta !== 0)
   const score = Math.round(useCountUp(result.score))
+  const tone = result.taken ? 'taken' : judged ? result.verdict : 'none'
+  const verdict = result.taken ? 'Indisponible' : judged ? VERDICT_LABELS[result.verdict] : 'Pas encore d’avis'
   return (
-    <li className={`rank rank--${judged ? result.verdict : 'none'}${first && judged ? ' is-first' : ''}`} data-flip={result.champion}>
+    <li className={`rank rank--${tone}${first && judged ? ' is-first' : ''}`} data-flip={result.champion}>
       <div className="rank__head">
         <ChampionIcon id={result.champion} size={2.75} />
         <div className="grow">
           <p className="rank__name">{championName(result.champion)}</p>
-          <p className="rank__verdict">{judged ? VERDICT_LABELS[result.verdict] : 'Pas encore d’avis'}</p>
+          <p className="rank__verdict">{verdict}</p>
         </div>
-        <div className="rank__score" role="img" aria-label={`Score ${result.score} sur 100`}>
-          <span className="num" aria-hidden="true">
-            {score}
-          </span>
-          <span className="rank__bar" aria-hidden="true">
-            <i style={{ '--p': result.score / 100 } as CSSProperties} />
-          </span>
-        </div>
+        {!result.taken && (
+          <div className="rank__score" role="img" aria-label={`Score ${result.score} sur 100`}>
+            <span className="num" aria-hidden="true">
+              {score}
+            </span>
+            <span className="rank__bar" aria-hidden="true">
+              <i style={{ '--p': result.score / 100 } as CSSProperties} />
+            </span>
+          </div>
+        )}
       </div>
       {result.reasons.length > 0 && (
         <ul className="rank__reasons">
