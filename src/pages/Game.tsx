@@ -12,6 +12,7 @@ import { timers as timersStore, useTimers } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
 import { ChampionIcon, GameIcon, SpellKey, Versus } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
+import { GoalBar } from '../components/Goal.tsx'
 import { Button, Dialog, IconButton, Skeleton } from '../components/ui.tsx'
 import type { LaneRoleId, SlimKit } from '../data/app-types.ts'
 import type { Matchup, SummonerKey } from '../data/schema.ts'
@@ -60,6 +61,7 @@ export function GamePage({ me, lane }: { me?: string | undefined; lane: LaneEntr
         <ClockButton />
       </header>
       <main id="main" className="game__main" tabIndex={-1}>
+        <GoalBar me={hasLane ? me : undefined} enemies={hasLane ? enemiesOf(lane) : undefined} tone="game" />
         {hasLane && <GameEssentials me={me} lane={lane} />}
         <SummonerTimers />
         {hasLane && <GameEnd me={me} lane={lane} />}

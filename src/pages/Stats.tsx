@@ -11,9 +11,10 @@ import { DebriefDialog } from '../components/Debrief.tsx'
 import { Page } from '../components/Shell.tsx'
 import { ErrorList } from '../components/Errors.tsx'
 import { findGoal, isErrorTag, tagLabel } from '../data/coaching.ts'
-import { debriefCount, topErrors } from '../lib/coach.ts'
+import { debriefCount, goalStats, topErrors } from '../lib/coach.ts'
+import { GoalBar } from '../components/Goal.tsx'
 import { Button, EmptyState, IconButton, List, SectionTitle } from '../components/ui.tsx'
-import { formatDay, formatRate, formatRecord } from '../lib/format.ts'
+import { formatDay, formatRate, formatRecord, typo } from '../lib/format.ts'
 import { sheetRoute } from '../lib/lane.ts'
 import { deleteGame, liveGames, parseMatchupKey, played, recordsByChampion, recordsByMatchup, restoreGame, tally, winrate } from '../lib/state.ts'
 import type { GameRecord, WinLoss } from '../lib/state.ts'
@@ -119,6 +120,7 @@ export function StatsPage() {
       <SectionTitle aside={<small>la plus récente à droite</small>}>{last20.length} dernières parties</SectionTitle>
       <Streak games={last20} />
 
+      <StatsGoals games={games} />
       <StatsErrors games={games} />
 
       <SectionTitle>Par champion</SectionTitle>
@@ -232,6 +234,47 @@ export function StatsPage() {
       )}
       <DebriefDialog gameId={editing} onClose={() => setEditing(null)} />
     </Page>
+  )
+}
+
+/** L'objectif en cours et la part des objectifs tenus. */
+function StatsGoals({ games }: { games: readonly GameRecord[] }) {
+  const stats = goalStats(games)
+  const rate = stats.answered > 0 ? stats.kept / stats.answered : 0
+  return (
+    <section aria-labelledby="stats-goals">
+      <SectionTitle id="stats-goals">Tes objectifs</SectionTitle>
+      <div className="stack">
+        <GoalBar />
+        {stats.answered > 0 ? (
+          <div className="card goalstats">
+            <p className="goalstats__head">
+              <strong className="num">{formatRate(rate)}</strong>
+              <span className="muted num">
+                tenus · {stats.kept} sur {stats.answered} partie{stats.answered > 1 ? 's' : ''}
+              </span>
+            </p>
+            <ul className="goalstats__list">
+              {stats.byGoal.slice(0, 4).map((g) => (
+                <li key={g.goal}>
+                  <span className="grow">
+                    {typo(findGoal(g.goal)?.text ?? 'Ancien objectif')}
+                    <span className="meter" aria-hidden="true">
+                      <i style={{ '--p': g.kept / g.answered } as CSSProperties} />
+                    </span>
+                  </span>
+                  <span className="goalstats__n num">
+                    {g.kept} / {g.answered}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : (
+          <p className="muted small">Après chaque partie, le débrief te demande si tu as tenu ton objectif : ta réussite s'affichera ici.</p>
+        )}
+      </div>
+    </section>
   )
 }
 

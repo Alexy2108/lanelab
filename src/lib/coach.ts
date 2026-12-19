@@ -309,3 +309,26 @@ export function rollingWinrate(games: readonly GameRecord[], window = ROLLING_WI
   })
   return points
 }
+
+export interface GoalSuggestion {
+  goal: string
+  /** L'erreur récurrente d'où vient la suggestion. */
+  tag: string
+  count: number
+  of: number
+}
+
+/**
+ * Objectifs suggérés par les erreurs récurrentes, du périmètre le plus précis au plus large
+ * (ce matchup, puis ce champion, puis tout), sans doublon.
+ */
+export function suggestGoals(scopes: readonly TopErrors[], goalOf: (tag: string) => string | undefined, limit = 3): GoalSuggestion[] {
+  const out: GoalSuggestion[] = []
+  for (const scope of scopes)
+    for (const e of scope.errors) {
+      const goal = goalOf(e.tag)
+      if (!goal || out.some((s) => s.goal === goal)) continue
+      out.push({ goal, tag: e.tag, count: e.count, of: scope.of })
+    }
+  return out.slice(0, limit)
+}

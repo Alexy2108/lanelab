@@ -3,7 +3,7 @@ import type { SheetRef } from '../data/app-types.ts'
 import { goalForTag, isErrorTag, DEBRIEF_TAGS, GOALS, errorTagsFor } from '../data/coaching.ts'
 import {
   currentSession, dayStart, debriefCount, goalStats, isOlderPatch, isTrap, personalBans, rollingWinrate, sincePatch,
-  tiltGuard, topErrors, trapAlert,
+  suggestGoals, tiltGuard, topErrors, trapAlert,
 } from './coach.ts'
 import { addGame, emptyState, liveGames, matchupKey, recordsByMatchup, setDebrief } from './state.ts'
 import type { GameRecord, StoredState } from './state.ts'
@@ -104,6 +104,21 @@ describe('objectifs', () => {
         { goal: 'recall', answered: 1, kept: 1 },
       ],
     })
+  })
+})
+
+describe('objectifs suggérés', () => {
+  it('suivent les erreurs du matchup, puis du champion, sans doublon', () => {
+    const lane = { errors: [{ tag: 'avant-controle', count: 2 }], of: 3 }
+    const champion = { errors: [{ tag: 'gank-sans-ward', count: 5 }, { tag: 'avant-controle', count: 4 }, { tag: 'recall', count: 3 }], of: 12 }
+    const goalOf = (tag: string) => goalForTag(tag)?.id
+    expect(suggestGoals([lane, champion], goalOf)).toEqual([
+      { goal: 'attendre-controle', tag: 'avant-controle', count: 2, of: 3 },
+      { goal: 'balise', tag: 'gank-sans-ward', count: 5, of: 12 },
+      { goal: 'recall', tag: 'recall', count: 3, of: 12 },
+    ])
+    expect(suggestGoals([lane, champion], goalOf, 1)).toHaveLength(1)
+    expect(suggestGoals([], goalOf)).toEqual([])
   })
 })
 

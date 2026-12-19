@@ -1445,3 +1445,61 @@
 .chip--champ {
   padding-left: 0.375rem;
 }
+.errlist__goal {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3125rem;
+  min-height: var(--tap);
+  margin: -0.25rem 0 -0.625rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--accent);
+  transition: opacity var(--fast);
+}
+.errlist__goal:active {
+  opacity: 0.6;
+}
+.errlist__goal.is-current {
+  color: var(--text-3);
+}
+
+/* ── Objectifs tenus ── */
+.goalstats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+.goalstats__head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.goalstats__head strong {
+  font-size: 1.75rem;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  color: var(--go);
+}
+.goalstats__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+.goalstats__list li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+.goalstats__list .meter {
+  margin-top: 0.3125rem;
+  max-width: 14rem;
+}
+.goalstats__list .meter i {
+  background: var(--go);
+}
+.goalstats__n {
+  flex: none;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  color: var(--text-2);
+}

@@ -851,3 +851,13 @@ button.spell__name svg {
 .sheeterrors .section-title {
   margin: 0;
 }
+
+/* ── Avant la game ── */
+.pregame {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.pregame .sheet__h {
+  margin: 0;
+}

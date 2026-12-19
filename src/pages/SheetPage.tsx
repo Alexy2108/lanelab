@@ -8,6 +8,7 @@ import { act, useAppState } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
+import { GoalBar } from '../components/Goal.tsx'
 import { Page } from '../components/Shell.tsx'
 import { DifficultyMark, DifficultyPill, DraftBadge, EmptyState, IconButton, LoadError, SheetSkeleton } from '../components/ui.tsx'
 import type { ChampionBundle, SlimKit } from '../data/app-types.ts'
@@ -110,6 +111,13 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
               <EssentialsBlock key={entry.role} me={me} entry={entry} sheet={findSheet(bundle, entry)} guide={bundle.guide} setup={!sharedSetup} main={i === 0} />
             ))}
             {sharedSetup && <LaneSetup sheets={sheets} guide={bundle.guide} />}
+
+            <section className="pregame" aria-labelledby="pregame-title">
+              <h2 className="sheet__h" id="pregame-title">
+                Avant la game
+              </h2>
+              <GoalBar me={me} enemies={enemies} />
+            </section>
 
             <ResultPanel me={me} enemies={enemies} />
             <SheetErrors me={me} enemies={enemies} />
