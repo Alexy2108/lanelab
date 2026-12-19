@@ -85,6 +85,8 @@ const paths = {
   sort: <path d="M7 5v14M4 16l3 3 3-3M14 6h6M14 12h4M14 18h2" />,
   edit: <path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4" />,
   cross: <path d="M7 7l10 10M17 7L7 17" />,
+  play: <path d="M8 5.5v13l10.5-6.5z" />,
+  pause: <path d="M8.5 5.5v13M15.5 5.5v13" />,
   eye: (
     <>
       <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" />
