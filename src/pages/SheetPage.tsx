@@ -1,5 +1,5 @@
 /** Fiche de matchup (mid) et vue de lane (botlane : ADC adverse, support adverse, ou les deux). */
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { championName, findSource, isMine, knownChampion, useBundle } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
 import { useWide } from '../app/hooks.ts'
@@ -11,13 +11,15 @@ import { Icon } from '../components/Icon.tsx'
 import { GoalBar } from '../components/Goal.tsx'
 import { GuardBanner } from '../components/Guard.tsx'
 import { Page } from '../components/Shell.tsx'
+import { TrapNote } from '../components/Trap.tsx'
+import { findTrap } from '../app/personal.ts'
 import { DifficultyMark, DifficultyPill, DraftBadge, EmptyState, IconButton, LoadError, SheetSkeleton } from '../components/ui.tsx'
 import type { ChampionBundle, SlimKit } from '../data/app-types.ts'
 import type { EnemyRole, Guide, Matchup } from '../data/schema.ts'
 import { formatInt, formatPercent } from '../lib/format.ts'
 import { enemiesOf, findSheet, gameRoute } from '../lib/lane.ts'
 import type { LaneEntry } from '../lib/lane.ts'
-import { isFavorite, matchupKey, toggleFavorite, touchRecent } from '../lib/state.ts'
+import { isFavorite, liveGames, matchupKey, recordsByMatchup, toggleFavorite, touchRecent } from '../lib/state.ts'
 import { NotFoundPage } from './NotFound.tsx'
 import { Detail } from './sheet/Detail.tsx'
 import { Callouts, Keys, SetupStrip, Verdict } from './sheet/Essentials.tsx'
@@ -171,6 +173,7 @@ function EssentialsBlock({ me, entry, sheet, guide, setup, main }: EssentialsBlo
   const state = useAppState()
   const key = matchupKey(me, entry.role, entry.enemy)
   const favorite = isFavorite(state, key)
+  const trap = useMemo(() => findTrap(me, entry.role, entry.enemy, recordsByMatchup(liveGames(state))), [state, me, entry.role, entry.enemy])
   const name = championName(entry.enemy)
   // L'étoile ne « saute » que lorsqu'on vient de la toucher, pas à l'ouverture d'une fiche déjà favorite.
   const [starred, setStarred] = useState(false)
@@ -203,6 +206,7 @@ function EssentialsBlock({ me, entry, sheet, guide, setup, main }: EssentialsBlo
           }}
         />
       </header>
+      {trap && <TrapNote alert={trap} role={entry.role} enemy={entry.enemy} named={false} />}
       {sheet ? (
         <>
           <Verdict sheet={sheet} />

@@ -1503,3 +1503,6 @@
   font-weight: 650;
   color: var(--text-2);
 }
+.rank > .trap {
+  margin-top: 0.75rem;
+}

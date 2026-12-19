@@ -9,13 +9,16 @@ import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
 import { Bullets, IconButton, SectionTitle, Segmented, Skeleton } from '../components/ui.tsx'
-import type { MyRole } from '../data/schema.ts'
+import type { EnemyRole, MyRole } from '../data/schema.ts'
 import { banSuggestions, joinNames, scoreDraft, VERDICT_LABELS } from '../lib/draft.ts'
 import type { DraftReason, DraftResult } from '../lib/draft.ts'
 import { typo } from '../lib/format.ts'
 import { sheetRoute } from '../lib/lane.ts'
 import { normalize, searchChampions } from '../lib/search.ts'
 import { liveGames, recordsByMatchup } from '../lib/state.ts'
+import type { WinLoss } from '../lib/state.ts'
+import { findTrap } from '../app/personal.ts'
+import { TrapNote } from '../components/Trap.tsx'
 
 const MAX_ENEMIES = 5
 
@@ -154,7 +157,15 @@ export function DraftPage() {
           ) : (
             <ol className="ranking" ref={ranking}>
               {results.map((result, i) => (
-                <RankingRow key={result.champion} result={result} first={i === 0 && enemies.length > 0} lane={lane} support={role === 'adc' ? support : undefined} role={role} />
+                <RankingRow
+                  key={result.champion}
+                  result={result}
+                  first={i === 0 && enemies.length > 0}
+                  lane={lane}
+                  support={role === 'adc' ? support : undefined}
+                  role={role}
+                  records={records}
+                />
               ))}
             </ol>
           )}
@@ -203,9 +214,20 @@ interface RankingRowProps {
   lane: string | undefined
   support: string | undefined
   role: MyRole
+  records: ReadonlyMap<string, WinLoss>
 }
 
-function RankingRow({ result, first, lane, support, role }: RankingRowProps) {
+function RankingRow({ result, first, lane, support, role, records }: RankingRowProps) {
+  // Mon bilan contre l'adversaire direct (ou le support adverse) est mauvais : on le dit.
+  const traps = result.taken
+    ? []
+    : [
+        ...(lane ? [{ enemy: lane, role: (role === 'mid' ? 'mid' : 'adc') as EnemyRole }] : []),
+        ...(support ? [{ enemy: support, role: 'support' as const }] : []),
+      ].flatMap((t) => {
+        const alert = findTrap(result.champion, t.role, t.enemy, records)
+        return alert ? [{ ...t, alert }] : []
+      })
   const enemies = role === 'mid' ? { ...(lane && { mid: lane }) } : { ...(lane && { adc: lane }), ...(support && { support }) }
   const hasSheet =
     (lane !== undefined && findSheetRef(result.champion, role === 'mid' ? 'mid' : 'adc', lane) !== undefined) ||
@@ -235,6 +257,9 @@ function RankingRow({ result, first, lane, support, role }: RankingRowProps) {
           </div>
         )}
       </div>
+      {traps.map((t) => (
+        <TrapNote key={t.enemy} alert={t.alert} role={t.role} enemy={t.enemy} links={false} named />
+      ))}
       {result.reasons.length > 0 && (
         <ul className="rank__reasons">
           {result.reasons.map((reason) => (
