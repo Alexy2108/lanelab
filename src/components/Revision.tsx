@@ -2,7 +2,7 @@
  * Révision express : trois cartes du matchup, pendant l'écran de chargement. Même moteur que le
  * quiz (boîtes de Leitner, progression partagée), même carte qui se retourne.
  */
-import { lazy, Suspense, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { championName } from '../app/content.ts'
 import { useNow } from '../app/hooks.ts'
 import { useAppState } from '../app/stores.ts'
@@ -11,10 +11,9 @@ import { cardsFromBundle, deckStats } from '../lib/quiz.ts'
 import type { LaneEntry } from '../lib/lane.ts'
 import { matchupKey } from '../lib/state.ts'
 import { Icon } from './Icon.tsx'
-import { Dialog, Skeleton } from './ui.tsx'
+import { QuizSession } from '../pages/Quiz.tsx'
+import { Dialog } from './ui.tsx'
 
-/** La session de quiz vient avec la page Quiz : chargée au premier toucher, déjà en cache hors ligne. */
-const QuizSession = lazy(() => import('../pages/Quiz.tsx').then((m) => ({ default: m.QuizSession })))
 
 const REVISION_SIZE = 3
 
@@ -45,11 +44,7 @@ export function RevisionButton({ bundle, me, lane, tone = 'sheet' }: { bundle: C
         <Icon name="chevronRight" size={1.125} />
       </button>
       <Dialog open={open} onClose={() => setOpen(false)} title="Révision express">
-        {open && (
-          <Suspense fallback={<Skeleton kind="lines" />}>
-            <QuizSession key={round} deck="all" cards={cards} size={REVISION_SIZE} onAgain={() => setRound(round + 1)} onClose={() => setOpen(false)} />
-          </Suspense>
-        )}
+        {open && <QuizSession key={round} deck="all" cards={cards} size={REVISION_SIZE} onAgain={() => setRound(round + 1)} onClose={() => setOpen(false)} />}
       </Dialog>
     </>
   )

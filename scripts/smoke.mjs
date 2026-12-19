@@ -1,6 +1,7 @@
 /**
  * Parcours de bout en bout sur un build servi par `vite preview` : les gestes de tous les jours
- * (choisir un matchup, enregistrer un résultat, lancer un chrono, réviser, exporter, importer).
+ * (choisir un matchup, noter, fixer un objectif, réviser, enregistrer et débriefer un résultat,
+ * lancer un chrono, exporter, importer, garde-fou, matchup piège, combo, « Je viens de mourir »).
  *
  *   LANELAB_DRAFTS=1 npm run build && npx vite preview --port 4173 &
  *   node scripts/smoke.mjs [--url=http://localhost:4173/lanelab/]
@@ -56,16 +57,56 @@ await step('ouvrir la fiche Katarina contre Ahri', async () => {
   expect((await page.locator('.keys li').count()) === 3, 'les trois clés ne sont pas affichées')
 })
 
-await step('enregistrer une victoire, annuler, puis une défaite', async () => {
+await step('carnet : une note sur Ahri, gardée sur la fiche', async () => {
+  await page.getByRole('button', { name: /Écrire une note sur Ahri/ }).click()
+  await page.getByRole('textbox', { name: 'Nouvelle note' }).fill('Garder E pour la dague du Q après son Charme')
+  await page.getByRole('button', { name: 'Ajouter', exact: true }).click()
+  await page.locator('.noteitem', { hasText: 'Garder E pour la dague' }).waitFor({ timeout: 2000 })
+  const notes = Object.values((await state()).notes ?? {}).filter((n) => !n.deleted)
+  expect(notes.length === 1 && notes[0].key === 'Katarina/mid/Ahri', 'la note n’est pas enregistrée sur le matchup')
+})
+
+await step('objectif de la game : choisi avant la partie', async () => {
+  await page.getByRole('button', { name: "Choisir l'objectif de la game" }).first().click()
+  const dialog = page.getByRole('dialog', { name: 'Objectif de la game' })
+  await dialog.getByRole('button', { name: /70 sbires à 10 minutes/ }).click()
+  await page.getByRole('button', { name: /Objectif de la game : 70 sbires/ }).first().waitFor({ timeout: 2000 })
+  expect((await state()).goal?.id === 'cs', 'l’objectif n’est pas enregistré')
+})
+
+await step('révision express : 3 cartes du matchup depuis la fiche', async () => {
+  await page.getByRole('button', { name: /Réviser \(3 cartes\)/ }).click()
+  const dialog = page.getByRole('dialog', { name: 'Révision express' })
+  await dialog.locator('.flash').waitFor({ timeout: 4000 })
+  for (let i = 0; i < 3; i++) {
+    await dialog.locator('.flash__reveal').click()
+    await dialog.getByRole('button', { name: 'Je savais' }).click()
+  }
+  await dialog.getByRole('button', { name: 'Terminé' }).click()
+  const cards = Object.keys((await state()).cards ?? {})
+  expect(cards.length === 3, `3 cartes attendues dans la progression, ${cards.length} trouvée(s)`)
+})
+
+await step('enregistrer une victoire, l’annuler depuis le débrief, puis une défaite débriefée', async () => {
   await page.getByRole('button', { name: 'Victoire', exact: true }).click()
   expect((await liveGames()).length === 1, 'la victoire n’est pas enregistrée')
-  await page.getByRole('button', { name: 'Annuler' }).click()
+  const debrief = page.getByRole('dialog', { name: 'Débrief express' })
+  await debrief.getByRole('button', { name: 'Annuler la partie' }).click()
   expect((await liveGames()).length === 0, 'l’annulation n’a pas retiré la partie')
   const all = Object.values((await state()).games)
   expect(all.length === 1 && all[0].deleted === true, 'la suppression doit laisser une pierre tombale')
   await page.getByRole('button', { name: 'Défaite', exact: true }).click()
+  await debrief.getByRole('button', { name: 'Non', exact: true }).click()
+  await debrief.getByRole('button', { name: 'Engagé avant son contrôle' }).click()
+  await debrief.getByRole('button', { name: 'Mort sur un gank sans ward' }).click()
+  await debrief.getByPlaceholder('Une ligne pour toi (facultatif)').fill('Charme pris au niveau 3')
+  await debrief.getByRole('button', { name: 'Enregistrer', exact: true }).click()
   const games = await liveGames()
-  expect(games.length === 1 && games[0].win === false && games[0].enemies.mid === 'Ahri', 'défaite mal enregistrée')
+  const g = games[0]
+  expect(games.length === 1 && g.win === false && g.enemies.mid === 'Ahri', 'défaite mal enregistrée')
+  expect(g.tags?.length === 2 && g.tags.includes('avant-controle') && g.tags.includes('gank-sans-ward'), `erreurs du débrief : ${JSON.stringify(g.tags)}`)
+  expect(g.note === 'Charme pris au niveau 3' && g.goal === 'cs' && g.goalKept === false, 'note ou objectif du débrief manquant')
+  expect(/^\d+\.\d+$/.test(g.patch ?? ''), 'la partie doit garder le patch du contenu')
   await page.getByText('Faire le bilan de cette défaite').waitFor({ timeout: 2000 })
 })
 
@@ -91,6 +132,8 @@ await step('botlane : choisir ADC et support, ouvrir la lane, un toucher compte 
   expect(page.url().includes('#/bot/Twitch?adc=Caitlyn&sup=Leona'), `URL inattendue : ${page.url()}`)
   expect((await page.locator('.essentials').count()) >= 2, 'les deux fiches ne sont pas affichées')
   await page.getByRole('button', { name: 'Victoire', exact: true }).click()
+  // Le débrief s'ouvre après chaque partie : « Passer » le referme, la partie reste.
+  await page.getByRole('dialog', { name: 'Débrief express' }).getByRole('button', { name: 'Passer' }).click()
   const bot = (await liveGames()).find((g) => g.me === 'Twitch')
   expect(bot && bot.enemies.adc === 'Caitlyn' && bot.enemies.support === 'Leona', 'la partie doit compter contre l’ADC et le support')
 })
@@ -166,6 +209,55 @@ await step('suivi : le bilan reflète les parties', async () => {
   await page.waitForSelector('.figures--big')
   const text = await page.locator('.figures--big').innerText()
   expect(text.includes('50') && /1V\s1D/.test(text), `bilan inattendu : ${text.replace(/\n/g, ' ')}`)
+  // La courbe arrive dans son propre fichier : elle doit se charger depuis le build.
+  await page.getByRole('heading', { name: 'Ta progression' }).waitFor({ timeout: 3000 })
+})
+
+await step('guide : un combo se rejoue en plein écran', async () => {
+  await page.goto(`${URL_BASE}#/champions/Katarina`)
+  await page.locator('.combocard__play').first().click()
+  const player = page.getByRole('dialog', { name: /Trade court|Combo/ })
+  await player.getByText('Combo de Katarina').waitFor({ timeout: 3000 })
+  await player.getByRole('button', { name: 'Étape suivante' }).click()
+  await player.locator('.comboplay__count', { hasText: '2 /' }).waitFor({ timeout: 2000 })
+  await player.getByRole('button', { name: 'Fermer' }).click()
+  expect((await page.locator('dialog.comboplay').count()) === 0, 'le lecteur de combo ne se ferme pas')
+})
+
+await step('garde-fou et matchup piège : deux défaites de suite, puis 0V 3D contre Ahri', async () => {
+  // Historique posé à la main : Katarina perd trois fois contre Ahri (dont deux dans l'heure), Zed la bat deux fois.
+  await page.evaluate(() => {
+    const now = Date.now()
+    const s = JSON.parse(localStorage.getItem('lanelab:state') ?? '{}')
+    const game = (id, ago, me, win) => ({ id, ts: now - ago, me, enemies: { mid: 'Ahri' }, win, updatedAt: now - ago })
+    const MIN = 60_000
+    const DAY = 24 * 60 * MIN
+    s.games = Object.fromEntries(
+      [game('t1', 20 * MIN, 'Katarina', false), game('t2', 70 * MIN, 'Katarina', false), game('t3', 3 * DAY, 'Katarina', false), game('t4', 5 * DAY, 'Zed', true), game('t5', 6 * DAY, 'Zed', true)].map((g) => [g.id, g]),
+    )
+    localStorage.setItem('lanelab:state', JSON.stringify(s))
+  })
+  await page.goto(URL_BASE)
+  await page.reload()
+  const guard = page.getByRole('complementary', { name: 'Garde-fou anti-tilt' })
+  await guard.getByText('Deux défaites de suite').waitFor({ timeout: 3000 })
+  await guard.getByRole('button', { name: 'Fermer ce message' }).click()
+  await guard.waitFor({ state: 'detached', timeout: 2000 })
+  const prefs = await page.evaluate(() => JSON.parse(localStorage.getItem('lanelab:prefs') ?? '{}'))
+  expect(prefs.guardDismissed === 'pause:t1', 'le message écarté doit être retenu')
+  await page.goto(`${URL_BASE}#/m/Katarina/Ahri`)
+  const trap = page.locator('.trap')
+  await trap.waitFor({ timeout: 3000 })
+  const text = await trap.innerText()
+  expect(/0V\s*3D/.test(text) && text.includes('Zed'), `alerte inattendue : ${text.replace(/\n/g, ' ')}`)
+})
+
+await step('mode en game : « Je viens de mourir » propose trente secondes de calme', async () => {
+  await page.goto(`${URL_BASE}#/game/m/Katarina/Ahri`)
+  await page.getByRole('button', { name: 'Je viens de mourir' }).click()
+  const reset = page.getByRole('dialog', { name: 'Trente secondes pour toi' })
+  await reset.getByRole('button', { name: 'Je repars' }).click()
+  await reset.waitFor({ state: 'hidden', timeout: 2000 })
 })
 
 await step('route inconnue : page « introuvable », sans plantage', async () => {
