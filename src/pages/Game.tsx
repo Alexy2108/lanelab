@@ -25,6 +25,7 @@ import {
   setHaste, setSpell, startTimer, SUMMONER_KEYS, timerId,
 } from '../lib/summoners.ts'
 import type { Slot, TimerId, TimersState } from '../lib/summoners.ts'
+import { DeathButton } from './game/Reset.tsx'
 import { GameNotes } from './sheet/Notes.tsx'
 import { useGameLogger } from './sheet/useGameLogger.tsx'
 
@@ -65,6 +66,7 @@ export function GamePage({ me, lane }: { me?: string | undefined; lane: LaneEntr
         {hasLane && <GameEssentials me={me} lane={lane} />}
         <SummonerTimers />
         {hasLane && <GameEnd me={me} lane={lane} />}
+        <DeathButton />
       </main>
     </div>
   )

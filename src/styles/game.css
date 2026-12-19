@@ -570,3 +570,84 @@
   text-transform: uppercase;
   color: var(--text-3);
 }
+
+/* ── « Je viens de mourir » : toujours à portée de pouce, en bas de l'écran ── */
+.gdeath {
+  position: sticky;
+  bottom: calc(0.75rem + var(--safe-b));
+  z-index: 15;
+  display: flex;
+  justify-content: center;
+  margin-top: 0.5rem;
+  pointer-events: none;
+}
+.gdeath__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  padding: 0 1.25rem;
+  border-radius: var(--r-full);
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--line-2), var(--shadow);
+  color: var(--text);
+  font-weight: 650;
+  pointer-events: auto;
+  transition: scale var(--slower) var(--spring), background var(--fast);
+}
+.gdeath__btn:active {
+  scale: 0.94;
+  transition-duration: 60ms;
+}
+.gdeath__btn svg {
+  color: var(--accent);
+}
+.reset {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding-top: 0.5rem;
+  text-align: center;
+}
+/* Un cercle qui respire lentement : quatre secondes pour inspirer, quatre pour expirer. */
+.reset__breath {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-soft) 0 55%, transparent 56%);
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--accent) 55%, transparent);
+  animation: breathe 8s ease-in-out infinite;
+}
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(0.72);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.reset__line {
+  max-width: 22rem;
+  font-size: 1.25rem;
+  font-weight: 650;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.reset__goal {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: var(--r-m);
+  background: var(--accent-soft);
+}
+.reset__goal .goalbar__label {
+  color: var(--accent);
+}
+.reset__goal p {
+  margin-top: 0.125rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
