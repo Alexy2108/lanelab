@@ -13,6 +13,7 @@ import { toast } from '../app/toast.ts'
 import { ChampionIcon, GameIcon, SpellKey, Versus } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { GoalBar } from '../components/Goal.tsx'
+import { RevisionButton } from '../components/Revision.tsx'
 import { Button, Dialog, IconButton, Skeleton } from '../components/ui.tsx'
 import type { LaneRoleId, SlimKit } from '../data/app-types.ts'
 import type { Matchup, SummonerKey } from '../data/schema.ts'
@@ -76,10 +77,14 @@ export function GamePage({ me, lane }: { me?: string | undefined; lane: LaneEntr
 
 function GameEssentials({ me, lane }: { me: string; lane: LaneEntry[] }) {
   const { data: bundle, error } = useBundle(me)
+  const timers = useTimers()
+  // Avant que la partie ne commence (horloge non réglée, aucun chrono) : l'écran de chargement.
+  const loading = timers.clock === null && Object.keys(timers.timers).length === 0
   if (error) return null
   if (!bundle) return <Skeleton kind="lines" label="Chargement de la fiche…" />
   return (
     <>
+      {loading && <RevisionButton bundle={bundle} me={me} lane={lane} tone="game" />}
       {lane.map((entry) => {
         const sheet = findSheet(bundle, entry)
         return (

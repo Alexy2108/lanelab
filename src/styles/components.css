@@ -1516,3 +1516,54 @@ a.trap__champ {
   font-weight: 550;
   color: var(--text-3);
 }
+
+/* ── Révision express ── */
+.revise {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: var(--r-m);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+  text-align: left;
+  transition: scale var(--slower) var(--spring), background var(--fast);
+}
+.revise:active {
+  scale: 0.98;
+  background: var(--surface-2);
+  transition-duration: 60ms;
+}
+@media (hover: hover) {
+  .revise:hover {
+    background: var(--surface-2);
+  }
+}
+.revise > svg:last-child {
+  color: var(--text-3);
+}
+.revise__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--accent);
+}
+.revise__title {
+  display: block;
+  font-weight: 650;
+}
+.revise__sub {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-3);
+}
+/* Dans une feuille, la carte de quiz garde sa hauteur sans pousser la feuille hors de l'écran. */
+.dialog .flash__card {
+  min-height: 15rem;
+}

@@ -9,6 +9,7 @@ import { toast } from '../app/toast.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { GoalBar } from '../components/Goal.tsx'
+import { RevisionButton } from '../components/Revision.tsx'
 import { GuardBanner } from '../components/Guard.tsx'
 import { Page } from '../components/Shell.tsx'
 import { TrapNote } from '../components/Trap.tsx'
@@ -121,6 +122,7 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
                 Avant la game
               </h2>
               <GoalBar me={me} enemies={enemies} />
+              <RevisionButton bundle={bundle} me={me} lane={lane} />
             </section>
 
             <ResultPanel me={me} enemies={enemies} />
