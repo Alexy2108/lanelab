@@ -1333,6 +1333,11 @@
   padding-bottom: 0.75rem;
   border-bottom: 1px solid var(--line);
 }
+/* Deux interrupteurs qui se suivent dans une carte : un filet entre eux */
+.card > .switch + .switch {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
 .about {
   display: flex;
   flex-direction: column;

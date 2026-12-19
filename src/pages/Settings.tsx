@@ -1,6 +1,7 @@
 /** Réglages : apparence, données personnelles, à propos. */
 import { useRef, useState } from 'react'
 import { INDEX } from '../app/content.ts'
+import { beep } from '../app/beep.ts'
 import { useOfflineReady } from '../app/pwa.ts'
 import { buzz, HAPTIC, viewTransition } from '../app/motion.ts'
 import { appState, setPrefs, THEMES, useAppState, usePrefs } from '../app/stores.ts'
@@ -159,6 +160,15 @@ export function SettingsPage() {
           onChange={(vibrations) => {
             setPrefs({ vibrations })
             if (vibrations) buzz(HAPTIC.start)
+          }}
+        />
+        <Switch
+          label="Bip de fin de chrono"
+          hint="Un son court quand un chrono de sort d'invocateur revient. Utile sur iPhone, qui ne fait pas vibrer une web app. Le mode silencieux coupe le son."
+          checked={prefs.beep}
+          onChange={(on) => {
+            setPrefs({ beep: on })
+            if (on) beep(true)
           }}
         />
       </div>

@@ -40,6 +40,8 @@ export interface Prefs {
   motion: 'auto' | 'reduced'
   /** Vibrations sur les actions clés (Android ; iOS les ignore). */
   vibrations: boolean
+  /** Bip court quand un chrono de sort d'invocateur revient (désactivé par défaut). */
+  beep: boolean
   /** Garde-fou anti-tilt : propose une pause après une série de défaites ou une longue session. */
   guard: boolean
   /** Dernier message du garde-fou écarté (sa clé) : il ne revient pas, le suivant si. */
@@ -48,7 +50,7 @@ export interface Prefs {
 
 const DEFAULT_PREFS: Prefs = {
   theme: 'sombre', textSize: 'normal', me: null, sort: 'popular', difficulties: [], motion: 'auto', vibrations: true,
-  guard: true, guardDismissed: null,
+  beep: false, guard: true, guardDismissed: null,
 }
 
 function revivePrefs(raw: unknown): Prefs {
@@ -62,6 +64,7 @@ function revivePrefs(raw: unknown): Prefs {
   if (Array.isArray(r.difficulties)) prefs.difficulties = r.difficulties.filter((d): d is DifficultyLevel => [1, 2, 3, 4, 5].includes(d as number))
   if (r.motion === 'reduced') prefs.motion = 'reduced'
   if (r.vibrations === false) prefs.vibrations = false
+  if (r.beep === true) prefs.beep = true
   if (r.guard === false) prefs.guard = false
   if (typeof r.guardDismissed === 'string') prefs.guardDismissed = r.guardDismissed
   return prefs

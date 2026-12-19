@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import { INDEX, championName, isMine, summonerName, useBundle } from '../app/content.ts'
 import { useNow } from '../app/hooks.ts'
+import { beep, primeBeep } from '../app/beep.ts'
 import { buzz, HAPTIC } from '../app/motion.ts'
 import { goBack } from '../app/router.ts'
 import { timers as timersStore, useTimers } from '../app/stores.ts'
@@ -280,7 +281,7 @@ function SummonerTimers() {
   const [editing, setEditing] = useState<LaneRoleId | null>(null)
   const signaled = useRef(new Set<string>())
 
-  // Fin d'un chrono : vibration (le flash est en CSS), puis nettoyage après quelques secondes.
+  // Fin d'un chrono : vibration et bip s'ils sont activés (le flash est en CSS), puis nettoyage après quelques secondes.
   useEffect(() => {
     let finished = false
     for (const [id, timer] of Object.entries(state.timers)) {
@@ -291,7 +292,10 @@ function SummonerTimers() {
         if (now - timer.endsAt < 2000) finished = true
       }
     }
-    if (finished) buzz(HAPTIC.done)
+    if (finished) {
+      buzz(HAPTIC.done)
+      beep()
+    }
     const pruned = pruneFinished(state, now)
     if (pruned !== state) timersStore.set(pruned)
   }, [now, state])
@@ -445,6 +449,7 @@ function TimerSlot({ role, slot, state, now, selected, onSelect }: TimerSlotProp
     if (!timer) {
       timersStore.update((s) => startTimer(s, role, slot, base, Date.now()))
       buzz(HAPTIC.start)
+      primeBeep()
       return
     }
     if (isDone(timer, now)) {
