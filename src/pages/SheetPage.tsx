@@ -20,6 +20,7 @@ import { NotFoundPage } from './NotFound.tsx'
 import { Detail } from './sheet/Detail.tsx'
 import { Callouts, Keys, SetupStrip, Verdict } from './sheet/Essentials.tsx'
 import type { SetupNote } from './sheet/Essentials.tsx'
+import { NotesPanel } from './sheet/Notes.tsx'
 import { ResultPanel } from './sheet/Result.tsx'
 
 const ROLE_LABEL: Record<EnemyRole, string> = { mid: 'Mid adverse', adc: 'ADC adverse', support: 'Support adverse' }
@@ -110,6 +111,7 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
             {sharedSetup && <LaneSetup sheets={sheets} guide={bundle.guide} />}
 
             <ResultPanel me={me} enemies={enemies} />
+            <NotesPanel me={me} lane={lane} />
             {lane.map((entry) => (
               <GlobalStat key={entry.role} bundle={bundle} entry={entry} showName={lane.length > 1} />
             ))}

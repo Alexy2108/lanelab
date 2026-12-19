@@ -1044,3 +1044,28 @@ button.list__row:active {
 .c-accent {
   color: var(--accent);
 }
+
+/* ── Zone de texte ── */
+.textarea {
+  display: block;
+  width: 100%;
+  min-height: 4.5rem;
+  padding: 0.6875rem 0.875rem;
+  border: 0;
+  border-radius: var(--r-s);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.45;
+  resize: none;
+  transition: box-shadow var(--fast);
+}
+.textarea::placeholder {
+  color: var(--text-3);
+  opacity: 1;
+}
+.textarea:focus {
+  box-shadow: inset 0 0 0 2px var(--accent);
+  outline: none;
+}

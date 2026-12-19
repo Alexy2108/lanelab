@@ -261,3 +261,22 @@
     overflow: visible;
   }
 }
+
+/* Point discret : tu as des notes sur ce matchup. */
+.tile__noted {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  width: 0.4375rem;
+  height: 0.4375rem;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.85;
+}
+/* Recherche dans les notes : le texte sur deux lignes au plus. */
+.noteresult {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

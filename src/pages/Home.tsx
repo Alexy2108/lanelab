@@ -9,17 +9,18 @@ import { setPrefs, useAppState, usePrefs } from '../app/stores.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
-import { Button, DifficultyMark, EmptyState, SectionTitle } from '../components/ui.tsx'
+import { Button, DifficultyMark, EmptyState, List, SectionTitle } from '../components/ui.tsx'
 import type { DifficultyLevel } from '../data/app-types.ts'
 import { DIFFICULTY_LABELS } from '../data/constants.ts'
 import type { EnemyRole, MyRole } from '../data/schema.ts'
-import { formatRecord } from '../lib/format.ts'
+import { formatRecord, typo } from '../lib/format.ts'
+import { sheetRoute } from '../lib/lane.ts'
 import { filterByDifficulty, listOpponents, SORT_LABELS, sortOpponents } from '../lib/opponents.ts'
 import type { Opponent, SortMode } from '../lib/opponents.ts'
 import type { Route } from '../lib/routes.ts'
 import { matchScore, normalize, searchChampions } from '../lib/search.ts'
-import { favoriteKeys, liveGames, matchupKey, played, recentKeys, recordsByMatchup } from '../lib/state.ts'
-import type { WinLoss } from '../lib/state.ts'
+import { favoriteKeys, liveGames, liveNotes, matchupKey, notedKeys, parseMatchupKey, played, recentKeys, recordsByMatchup } from '../lib/state.ts'
+import type { Note, WinLoss } from '../lib/state.ts'
 
 const ROLE_GROUPS: { role: MyRole; label: string }[] = [
   { role: 'mid', label: 'Mid' },
@@ -165,7 +166,9 @@ function OpponentSections({ me, role, query, records, favorites, recents, tile }
   const all = useMemo(() => listOpponents(INDEX, me, role, records), [me, role, records])
   const q = normalize(query)
 
-  const render = (list: readonly Opponent[]) => <TileGrid list={list} favorites={favorites} tile={tile} />
+  const state = useAppState()
+  const noted = useMemo(() => notedKeys(state), [state])
+  const render = (list: readonly Opponent[]) => <TileGrid list={list} favorites={favorites} noted={noted} tile={tile} />
 
   if (q.length > 0) {
     // La recherche couvre tous les champions : ceux sans fiche apparaissent en « Bientôt ».
@@ -177,17 +180,23 @@ function OpponentSections({ me, role, query, records, favorites, recents, tile }
       (a, b) => matchScore(q, b) - matchScore(q, a) || Number(b.sheet !== null) - Number(a.sheet !== null),
     )
     const results = searchChampions(query, withSheetFirst).slice(0, 24)
-    if (results.length === 0)
+    const inNotes = q.length >= 3 ? liveNotes(state).filter((n) => n.key.startsWith(`${me}/`) && normalize(n.text).includes(q)) : []
+    if (results.length === 0 && inNotes.length === 0)
       return (
         <EmptyState title="Aucun champion trouvé" icon="search">
-          Vérifie l'orthographe : « {query.trim()} » ne correspond à aucun champion.
+          Vérifie l'orthographe : « {query.trim()} » ne correspond à aucun champion ni à tes notes.
         </EmptyState>
       )
     return (
-      <section aria-label="Résultats de la recherche">
-        <SectionTitle aside={<small className="num">{results.length}</small>}>Résultats</SectionTitle>
-        {render(results)}
-      </section>
+      <>
+        {results.length > 0 && (
+          <section aria-label="Résultats de la recherche">
+            <SectionTitle aside={<small className="num">{results.length}</small>}>Résultats</SectionTitle>
+            {render(results)}
+          </section>
+        )}
+        {inNotes.length > 0 && <NoteResults notes={inNotes} />}
+      </>
     )
   }
 
@@ -246,28 +255,60 @@ function OpponentSections({ me, role, query, records, favorites, recents, tile }
   )
 }
 
+/** Notes du joueur qui contiennent la recherche : un toucher ouvre la fiche. */
+function NoteResults({ notes }: { notes: readonly Note[] }) {
+  return (
+    <section aria-label="Dans tes notes">
+      <SectionTitle aside={<small className="num">{notes.length}</small>}>Dans tes notes</SectionTitle>
+      <List as="ul">
+        {notes.slice(0, 12).map((note) => {
+          const m = parseMatchupKey(note.key)
+          if (!m) return null
+          return (
+            <li key={note.id}>
+              <Link to={sheetRoute(m.me, { [m.role]: m.enemy })} className="list__row">
+                <ChampionIcon id={m.enemy} size={2.25} hero />
+                <span className="grow">
+                  <span className="list__title">{championName(m.enemy)}</span>
+                  <span className="list__sub noteresult">{typo(note.text)}</span>
+                </span>
+                <Icon name="chevronRight" size={1.125} />
+              </Link>
+            </li>
+          )
+        })}
+      </List>
+    </section>
+  )
+}
+
 /**
  * Grille de tuiles : entrée en cascade au premier affichage, puis glissement des tuiles
  * quand le tri, un filtre ou la recherche change leur ordre.
  */
-function TileGrid({ list, favorites, tile }: { list: readonly Opponent[]; favorites: ReadonlySet<string>; tile: (o: Opponent) => TileAction }) {
+function TileGrid({ list, favorites, noted, tile }: { list: readonly Opponent[]; favorites: ReadonlySet<string>; noted: ReadonlySet<string>; tile: (o: Opponent) => TileAction }) {
   const ref = useFlip<HTMLUListElement>()
   useStagger(ref)
   return (
     <ul className="tiles" ref={ref}>
       {list.map((o, i) => (
         <li key={o.id} data-flip={o.id} style={{ '--i': i } as CSSProperties}>
-          <OpponentTile o={o} favorite={favorites.has(o.key)} action={tile(o)} />
+          <OpponentTile o={o} favorite={favorites.has(o.key)} noted={noted.has(o.key)} action={tile(o)} />
         </li>
       ))}
     </ul>
   )
 }
 
-function OpponentTile({ o, favorite, action }: { o: Opponent; favorite: boolean; action: TileAction }) {
+function OpponentTile({ o, favorite, noted, action }: { o: Opponent; favorite: boolean; noted: boolean; action: TileAction }) {
   const games = o.record && played(o.record) > 0 ? o.record : null
   const body = (
     <>
+      {noted && (
+        <span className="tile__noted">
+          <span className="sr-only">Tu as des notes sur ce matchup</span>
+        </span>
+      )}
       <span className="tile__icon">
         <ChampionIcon id={o.id} size={3.25} hero={'to' in action} />
         {favorite && (

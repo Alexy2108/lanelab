@@ -506,3 +506,50 @@
     grid-column: 1;
   }
 }
+
+/* ── Mes notes, repliées ── */
+.gnotes {
+  border-radius: var(--r-s);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.gnotes__btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: var(--tap);
+  padding: 0 0.75rem 0 0.875rem;
+  font-size: 0.9375rem;
+  font-weight: 650;
+  color: var(--text-2);
+  text-align: left;
+}
+.gnotes__count {
+  font-size: 0.8125rem;
+  color: var(--text-3);
+}
+.gnotes__chevron {
+  color: var(--text-3);
+  transition: transform var(--slow) var(--ease);
+}
+.gnotes.is-open .gnotes__chevron {
+  transform: rotate(180deg);
+}
+.gnotes__body {
+  padding: 0 0.875rem 0.875rem;
+  animation: rise-in var(--slow) var(--ease) both;
+}
+.gnotes__body ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.gnotes__body li {
+  line-height: 1.45;
+  white-space: pre-line;
+}
+.gnotes__body li + li {
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+}
