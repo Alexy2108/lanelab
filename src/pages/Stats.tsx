@@ -9,7 +9,9 @@ import { useCountUp, useFlip, useStagger } from '../app/motion.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { DebriefDialog } from '../components/Debrief.tsx'
 import { Page } from '../components/Shell.tsx'
-import { findGoal, tagLabel } from '../data/coaching.ts'
+import { ErrorList } from '../components/Errors.tsx'
+import { findGoal, isErrorTag, tagLabel } from '../data/coaching.ts'
+import { debriefCount, topErrors } from '../lib/coach.ts'
 import { Button, EmptyState, IconButton, List, SectionTitle } from '../components/ui.tsx'
 import { formatDay, formatRate, formatRecord } from '../lib/format.ts'
 import { sheetRoute } from '../lib/lane.ts'
@@ -116,6 +118,8 @@ export function StatsPage() {
 
       <SectionTitle aside={<small>la plus récente à droite</small>}>{last20.length} dernières parties</SectionTitle>
       <Streak games={last20} />
+
+      <StatsErrors games={games} />
 
       <SectionTitle>Par champion</SectionTitle>
       <List as="ul">
@@ -228,6 +232,45 @@ export function StatsPage() {
       )}
       <DebriefDialog gameId={editing} onClose={() => setEditing(null)} />
     </Page>
+  )
+}
+
+/** Erreurs récurrentes de toutes les parties, ou d'un champion. */
+function StatsErrors({ games }: { games: readonly GameRecord[] }) {
+  const [champion, setChampion] = useState<string | null>(null)
+  const champions = MINE.map((c) => c.id).filter((id) => games.some((g) => g.me === id && g.tags !== undefined))
+  const scoped = champion ? games.filter((g) => g.me === champion) : games
+  const top = topErrors(scoped, isErrorTag)
+  const debriefs = debriefCount(games)
+  if (debriefs === 0) return null
+  return (
+    <section aria-labelledby="stats-errors">
+      <SectionTitle id="stats-errors" aside={<small className="num">{debriefs} débrief{debriefs > 1 ? 's' : ''}</small>}>
+        Tes erreurs récurrentes
+      </SectionTitle>
+      {champions.length > 1 && (
+        <div className="chips statchips" role="group" aria-label="Champion">
+          <button type="button" className="chip" aria-pressed={champion === null} onClick={() => setChampion(null)}>
+            Tous
+          </button>
+          {champions.map((id) => (
+            <button type="button" key={id} className="chip chip--champ" aria-pressed={champion === id} onClick={() => setChampion(id)}>
+              <ChampionIcon id={id} size={1.25} />
+              {championName(id)}
+            </button>
+          ))}
+        </div>
+      )}
+      <div className="card">
+        {top.errors.length > 0 ? (
+          <ErrorList key={champion ?? 'all'} top={top} />
+        ) : (
+          <p className="muted small">
+            Pas encore d'erreur qui revient{champion ? ` avec ${championName(champion)}` : ''}. Une erreur apparaît ici dès qu'elle revient dans deux débriefs.
+          </p>
+        )}
+      </div>
+    </section>
   )
 }
 

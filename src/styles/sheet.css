@@ -841,3 +841,13 @@ button.spell__name svg {
   color: var(--text-3);
   line-height: 1.35;
 }
+
+/* ── Erreurs récurrentes ── */
+.sheeterrors {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+.sheeterrors .section-title {
+  margin: 0;
+}

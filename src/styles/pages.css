@@ -1397,3 +1397,51 @@
   font-weight: 450;
   color: var(--text-3);
 }
+
+/* ── Erreurs récurrentes ── */
+.errlist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+.errlist__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+.errlist__n {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-size: 0.75rem;
+  font-weight: 750;
+}
+.errlist__label {
+  display: block;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.errlist__sub {
+  display: block;
+  margin-top: 0.125rem;
+  font-size: 0.75rem;
+  color: var(--text-3);
+}
+.meter--err {
+  margin-top: 0.375rem;
+  max-width: 14rem;
+}
+.meter--err i {
+  background: var(--danger);
+}
+.statchips {
+  margin-bottom: 0.625rem;
+}
+.chip--champ {
+  padding-left: 0.375rem;
+}
