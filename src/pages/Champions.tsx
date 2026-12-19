@@ -6,6 +6,7 @@ import { navigate } from '../app/router.ts'
 import { setPrefs } from '../app/stores.ts'
 import { ChampionIcon, ItemLabel, SpellKey, SummonerLabel } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
+import { PatchLabel } from '../components/Patch.tsx'
 import { Page } from '../components/Shell.tsx'
 import { Bullets, Button, ComboKeys, DraftBadge, EmptyState, List, LoadError, SectionTitle, Skeleton } from '../components/ui.tsx'
 import type { SlimKit } from '../data/app-types.ts'
@@ -71,7 +72,7 @@ export function ChampionGuidePage({ id }: { id: string }) {
             <div className="grow">
               <p className="guide__meta">
                 {ROLE_NAME[bundle.role]}
-                {bundle.guide && <span className="num"> · Patch {bundle.guide.patch}</span>} {bundle.guide?.draft && <DraftBadge />}
+                {bundle.guide && <PatchLabel patch={bundle.guide.patch} lead=" · " />} {bundle.guide?.draft && <DraftBadge />}
               </p>
               <p className="guide__tagline">{bundle.guide?.tagline ?? `Le guide de ${name} arrive bientôt.`}</p>
             </div>

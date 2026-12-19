@@ -10,6 +10,7 @@ import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { GoalBar } from '../components/Goal.tsx'
 import { RevisionButton } from '../components/Revision.tsx'
+import { PatchLabel } from '../components/Patch.tsx'
 import { GuardBanner } from '../components/Guard.tsx'
 import { Page } from '../components/Shell.tsx'
 import { TrapNote } from '../components/Trap.tsx'
@@ -190,7 +191,11 @@ function EssentialsBlock({ me, entry, sheet, guide, setup, main }: EssentialsBlo
           <h2 className="essentials__name">{name}</h2>
           <p className="essentials__meta">
             {sheet ? <DifficultyPill level={sheet.difficulty as 1 | 2 | 3 | 4 | 5} fill /> : <span className="badge">Bientôt</span>}
-            {sheet && <span className="muted small num">Patch {sheet.patch}</span>}
+            {sheet && (
+              <span className="muted small">
+                <PatchLabel patch={sheet.patch} />
+              </span>
+            )}
             {sheet?.draft && <DraftBadge />}
           </p>
         </div>

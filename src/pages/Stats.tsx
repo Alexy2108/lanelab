@@ -1,7 +1,7 @@
 /** Suivi : bilan global, par champion et par matchup, parties récentes. */
 import { useMemo, useRef, useState } from 'react'
 import type { CSSProperties, ReactNode } from 'react'
-import { MINE, championName } from '../app/content.ts'
+import { INDEX, MINE, championName } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
 import { act, useAppState } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
@@ -11,10 +11,10 @@ import { DebriefDialog } from '../components/Debrief.tsx'
 import { Page } from '../components/Shell.tsx'
 import { ErrorList } from '../components/Errors.tsx'
 import { findGoal, isErrorTag, tagLabel } from '../data/coaching.ts'
-import { debriefCount, goalStats, topErrors } from '../lib/coach.ts'
+import { debriefCount, goalStats, sincePatch, topErrors } from '../lib/coach.ts'
 import { GoalBar } from '../components/Goal.tsx'
 import { GuardBanner } from '../components/Guard.tsx'
-import { Button, EmptyState, IconButton, List, SectionTitle } from '../components/ui.tsx'
+import { Button, EmptyState, IconButton, List, SectionTitle, Segmented } from '../components/ui.tsx'
 import { formatDay, formatRate, formatRecord, typo } from '../lib/format.ts'
 import { sheetRoute } from '../lib/lane.ts'
 import { deleteGame, liveGames, parseMatchupKey, played, recordsByChampion, recordsByMatchup, restoreGame, tally, winrate } from '../lib/state.ts'
@@ -35,10 +35,17 @@ interface MatchupRow {
 }
 
 const ROLE_HINT = { mid: '', adc: 'ADC', support: 'Support' } as const
+type Scope = 'all' | 'patch'
 
 export function StatsPage() {
   const state = useAppState()
-  const games = useMemo(() => liveGames(state), [state])
+  const allGames = useMemo(() => liveGames(state), [state])
+  const [scope, setScope] = useState<Scope>('all')
+  // « Depuis ce patch » n'a de sens que s'il y a des parties des deux côtés.
+  const current = INDEX.patch
+  const onPatch = useMemo(() => (current ? sincePatch(allGames, current) : []), [allGames, current])
+  const canFilter = onPatch.length > 0 && onPatch.length < allGames.length
+  const games = canFilter && scope === 'patch' ? onPatch : allGames
   const [sort, setSort] = useState<{ key: SortKey; desc: boolean }>({ key: 'games', desc: true })
   const [shown, setShown] = useState(RECENT_PAGE)
   const [editing, setEditing] = useState<string | null>(null)
@@ -97,6 +104,24 @@ export function StatsPage() {
   return (
     <Page title="Suivi" home>
       <GuardBanner />
+      {canFilter && (
+        <div className="statscope">
+          <Segmented<Scope>
+            label="Parties comptées"
+            value={scope}
+            options={[
+              { value: 'all', label: 'Toutes' },
+              { value: 'patch', label: `Depuis le patch ${current}` },
+            ]}
+            onChange={setScope}
+          />
+          {scope === 'patch' && (
+            <p className="muted small num">
+              {allGames.length - onPatch.length} partie{allGames.length - onPatch.length > 1 ? 's' : ''} d'avant ce patch mise{allGames.length - onPatch.length > 1 ? 's' : ''} de côté
+            </p>
+          )}
+        </div>
+      )}
       <div className="figures figures--big">
         <div>
           <Figure value={formatRate(winrate(overall))}>

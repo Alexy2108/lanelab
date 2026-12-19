@@ -1559,3 +1559,13 @@
 .bans--mine .bans__why.is-open {
   display: block;
 }
+
+/* Suivi : toutes les parties ou depuis le patch du contenu */
+.statscope {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.statscope > p {
+  text-align: center;
+}
