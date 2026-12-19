@@ -1,6 +1,7 @@
 /** Réglages : apparence, données personnelles, à propos. */
 import { useRef, useState } from 'react'
 import { INDEX } from '../app/content.ts'
+import { beep } from '../app/beep.ts'
 import { useOfflineReady } from '../app/pwa.ts'
 import { buzz, HAPTIC, viewTransition } from '../app/motion.ts'
 import { appState, setPrefs, THEMES, useAppState, usePrefs } from '../app/stores.ts'
@@ -9,7 +10,7 @@ import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
 import { typo } from '../lib/format.ts'
 import { Button, Dialog, SectionTitle, Segmented, Switch } from '../components/ui.tsx'
-import { countNew, emptyState, liveGames, liveReviews, mergeStates, parseImport, toExportFile } from '../lib/state.ts'
+import { countNew, emptyState, liveGames, liveNotes, liveReviews, mergeStates, parseImport, toExportFile } from '../lib/state.ts'
 
 const RIOT_NOTICE =
   "Lanelab n'est pas approuvé par Riot Games et ne reflète pas les opinions de Riot Games ni de quiconque impliqué officiellement dans la production ou la gestion des propriétés de Riot Games. Riot Games et toutes les propriétés associées sont des marques commerciales ou des marques déposées de Riot Games, Inc."
@@ -34,6 +35,7 @@ export function SettingsPage() {
   const favorites = Object.values(state.favorites).filter((f) => f.on).length
   const cards = Object.keys(state.cards).length
   const reviews = liveReviews(state).length
+  const notes = liveNotes(state).length
 
   const makeFile = (): File => {
     const now = new Date()
@@ -81,6 +83,8 @@ export function SettingsPage() {
       fresh.favorites && `${fresh.favorites} favori${fresh.favorites > 1 ? 's' : ''}`,
       fresh.cards && `${fresh.cards} carte${fresh.cards > 1 ? 's' : ''} de quiz`,
       fresh.reviews && `${fresh.reviews} bilan${fresh.reviews > 1 ? 's' : ''}`,
+      fresh.notes && `${fresh.notes} note${fresh.notes > 1 ? 's' : ''}`,
+      fresh.ranks && `${fresh.ranks} rang${fresh.ranks > 1 ? 's' : ''} noté${fresh.ranks > 1 ? 's' : ''}`,
     ].filter(Boolean)
     toast(parts.length ? `Import fusionné : ${parts.join(', ')}` : 'Rien de nouveau dans ce fichier')
   }
@@ -158,13 +162,32 @@ export function SettingsPage() {
             if (vibrations) buzz(HAPTIC.start)
           }}
         />
+        <Switch
+          label="Bip de fin de chrono"
+          hint="Un son court quand un chrono de sort d'invocateur revient. Utile sur iPhone, qui ne fait pas vibrer une web app. Le mode silencieux coupe le son."
+          checked={prefs.beep}
+          onChange={(on) => {
+            setPrefs({ beep: on })
+            if (on) beep(true)
+          }}
+        />
+      </div>
+
+      <SectionTitle>Sessions</SectionTitle>
+      <div className="card stack">
+        <Switch
+          label="Garde-fou anti-tilt"
+          hint="Après deux défaites de suite, trois défaites dans la journée ou 2 h 30 de jeu, un message te propose une pause. Il se ferme d'un toucher et n'apparaît jamais en mode en game."
+          checked={prefs.guard}
+          onChange={(guard) => setPrefs({ guard })}
+        />
       </div>
 
       <SectionTitle>Mes données</SectionTitle>
       <div className="card stack">
         <p className="num">
           {games} partie{games > 1 ? 's' : ''} · {favorites} favori{favorites > 1 ? 's' : ''} · {cards} carte{cards > 1 ? 's' : ''} de quiz vue
-          {cards > 1 ? 's' : ''} · {reviews} bilan{reviews > 1 ? 's' : ''}
+          {cards > 1 ? 's' : ''} · {reviews} bilan{reviews > 1 ? 's' : ''} · {notes} note{notes > 1 ? 's' : ''}
         </p>
         <p className="muted small">
           Tout est enregistré sur cet appareil. Exporte un fichier pour le sauvegarder ou le transférer : l'import fusionne sans créer de doublon.
@@ -205,7 +228,7 @@ export function SettingsPage() {
       </div>
       <Dialog open={confirmReset} onClose={() => setConfirmReset(false)} title="Tout effacer ?">
         <div className="stack">
-          <p>Tes parties, favoris, bilans et ta progression au quiz seront supprimés de cet appareil. Pense à exporter avant.</p>
+          <p>Tes parties et leurs débriefs, tes favoris, notes, rangs, bilans et ta progression au quiz seront supprimés de cet appareil. Pense à exporter avant.</p>
           <div className="row">
             <Button
               variant="danger"

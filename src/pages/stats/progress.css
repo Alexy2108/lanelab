@@ -1,0 +1,185 @@
+/* Suivi : courbe de progression (chargée avec le graphique) */
+.progress__card {
+  display: grid;
+  gap: 0.75rem;
+}
+.progress__chips {
+  margin: -0.25rem -1rem 0;
+}
+.progress__head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.625rem;
+}
+.progress__value {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+.progress__value--rank {
+  font-size: 1.375rem;
+}
+.progress__what {
+  display: grid;
+  gap: 0.125rem;
+  flex: 1 1 10rem;
+  font-size: 0.8125rem;
+  color: var(--text-2);
+}
+.progress__delta {
+  font-weight: 650;
+  color: var(--text-3);
+}
+.progress__delta.is-up {
+  color: var(--go);
+}
+.progress__delta.is-down {
+  color: var(--danger);
+}
+.progress__actions {
+  display: flex;
+}
+
+.chart {
+  position: relative;
+  min-width: 0;
+}
+.chart__frame {
+  position: relative;
+  border-radius: var(--r-s);
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+}
+.chart__frame:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.chart svg {
+  display: block;
+  overflow: visible;
+  cursor: crosshair;
+}
+.chart__grid {
+  stroke: var(--line);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+.chart__ref {
+  stroke: var(--text-3);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 4;
+  opacity: 0.7;
+}
+.chart__tick {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  fill: var(--text-3);
+}
+.chart__line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: chart-draw 700ms var(--ease) forwards;
+}
+.chart__area {
+  fill: color-mix(in srgb, var(--accent) 10%, transparent);
+  animation: chart-fade 500ms var(--ease) 300ms both;
+}
+.chart__dot {
+  fill: var(--accent);
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+.chart__dot--small,
+.chart__dot--end {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pop 320ms var(--spring) both;
+}
+.chart__dot--end {
+  animation-delay: 600ms;
+}
+.chart__dot--on {
+  stroke-width: 2.5;
+}
+.chart__cross {
+  stroke: var(--line-2);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+.chart__tip {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  min-width: 6.5rem;
+  padding: 0.375rem 0.625rem;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-s);
+  background: var(--surface-2);
+  box-shadow: var(--shadow);
+  translate: -50% 0;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.chart__tip strong {
+  font-size: 0.9375rem;
+  color: var(--text);
+}
+.chart__tip span {
+  font-size: 0.75rem;
+  color: var(--text-3);
+}
+.chart__axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.375rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--text-3);
+}
+
+.chart__table > summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  margin: -0.5rem 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+}
+.chart__table[open] > summary {
+  margin-bottom: 0.25rem;
+}
+.chart__scroll {
+  max-height: 15rem;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--r-s);
+}
+.chart__scroll .table {
+  width: 100%;
+}
+.chart__act {
+  width: var(--tap);
+  padding-block: 0 !important;
+}
+
+@keyframes chart-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes chart-fade {
+  from {
+    opacity: 0;
+  }
+}

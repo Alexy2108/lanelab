@@ -1,5 +1,5 @@
 /** Fiche de matchup (mid) et vue de lane (botlane : ADC adverse, support adverse, ou les deux). */
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { championName, findSource, isMine, knownChampion, useBundle } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
 import { useWide } from '../app/hooks.ts'
@@ -8,19 +8,27 @@ import { act, useAppState } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
+import { GoalBar } from '../components/Goal.tsx'
+import { RevisionButton } from '../components/Revision.tsx'
+import { PatchLabel } from '../components/Patch.tsx'
+import { GuardBanner } from '../components/Guard.tsx'
 import { Page } from '../components/Shell.tsx'
+import { TrapNote } from '../components/Trap.tsx'
+import { findTrap } from '../app/personal.ts'
 import { DifficultyMark, DifficultyPill, DraftBadge, EmptyState, IconButton, LoadError, SheetSkeleton } from '../components/ui.tsx'
 import type { ChampionBundle, SlimKit } from '../data/app-types.ts'
 import type { EnemyRole, Guide, Matchup } from '../data/schema.ts'
 import { formatInt, formatPercent } from '../lib/format.ts'
 import { enemiesOf, findSheet, gameRoute } from '../lib/lane.ts'
 import type { LaneEntry } from '../lib/lane.ts'
-import { isFavorite, matchupKey, toggleFavorite, touchRecent } from '../lib/state.ts'
+import { isFavorite, liveGames, matchupKey, recordsByMatchup, toggleFavorite, touchRecent } from '../lib/state.ts'
 import { NotFoundPage } from './NotFound.tsx'
 import { Detail } from './sheet/Detail.tsx'
 import { Callouts, Keys, SetupStrip, Verdict } from './sheet/Essentials.tsx'
 import type { SetupNote } from './sheet/Essentials.tsx'
+import { NotesPanel } from './sheet/Notes.tsx'
 import { ResultPanel } from './sheet/Result.tsx'
+import { SheetErrors } from './sheet/SheetErrors.tsx'
 
 const ROLE_LABEL: Record<EnemyRole, string> = { mid: 'Mid adverse', adc: 'ADC adverse', support: 'Support adverse' }
 
@@ -91,6 +99,7 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
       ) : (
         <div className={`sheet${lane.length > 1 ? ' sheet--duo' : ''}`}>
           <div className="sheet__main">
+            <GuardBanner compact />
             <div className="sheet__vs" ref={headRef}>
               <ChampionIcon id={me} size={2.5} />
               <span className="grow">
@@ -109,7 +118,17 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
             ))}
             {sharedSetup && <LaneSetup sheets={sheets} guide={bundle.guide} />}
 
+            <section className="pregame" aria-labelledby="pregame-title">
+              <h2 className="sheet__h" id="pregame-title">
+                Avant la game
+              </h2>
+              <GoalBar me={me} enemies={enemies} />
+              <RevisionButton bundle={bundle} me={me} lane={lane} />
+            </section>
+
             <ResultPanel me={me} enemies={enemies} />
+            <SheetErrors me={me} enemies={enemies} />
+            <NotesPanel me={me} lane={lane} />
             {lane.map((entry) => (
               <GlobalStat key={entry.role} bundle={bundle} entry={entry} showName={lane.length > 1} />
             ))}
@@ -157,6 +176,7 @@ function EssentialsBlock({ me, entry, sheet, guide, setup, main }: EssentialsBlo
   const state = useAppState()
   const key = matchupKey(me, entry.role, entry.enemy)
   const favorite = isFavorite(state, key)
+  const trap = useMemo(() => findTrap(me, entry.role, entry.enemy, recordsByMatchup(liveGames(state))), [state, me, entry.role, entry.enemy])
   const name = championName(entry.enemy)
   // L'étoile ne « saute » que lorsqu'on vient de la toucher, pas à l'ouverture d'une fiche déjà favorite.
   const [starred, setStarred] = useState(false)
@@ -171,7 +191,11 @@ function EssentialsBlock({ me, entry, sheet, guide, setup, main }: EssentialsBlo
           <h2 className="essentials__name">{name}</h2>
           <p className="essentials__meta">
             {sheet ? <DifficultyPill level={sheet.difficulty as 1 | 2 | 3 | 4 | 5} fill /> : <span className="badge">Bientôt</span>}
-            {sheet && <span className="muted small num">Patch {sheet.patch}</span>}
+            {sheet && (
+              <span className="muted small">
+                <PatchLabel patch={sheet.patch} />
+              </span>
+            )}
             {sheet?.draft && <DraftBadge />}
           </p>
         </div>
@@ -189,6 +213,7 @@ function EssentialsBlock({ me, entry, sheet, guide, setup, main }: EssentialsBlo
           }}
         />
       </header>
+      {trap && <TrapNote alert={trap} role={entry.role} enemy={entry.enemy} named={false} />}
       {sheet ? (
         <>
           <Verdict sheet={sheet} />

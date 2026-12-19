@@ -1,4 +1,5 @@
 /** Mes champions et leurs guides. */
+import { lazy, Suspense, useState } from 'react'
 import type { ReactNode } from 'react'
 import { INDEX, MINE, championName, findSource, hasGuide, isMine, useBundle } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
@@ -6,6 +7,7 @@ import { navigate } from '../app/router.ts'
 import { setPrefs } from '../app/stores.ts'
 import { ChampionIcon, ItemLabel, SpellKey, SummonerLabel } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
+import { PatchLabel } from '../components/Patch.tsx'
 import { Page } from '../components/Shell.tsx'
 import { Bullets, Button, ComboKeys, DraftBadge, EmptyState, List, LoadError, SectionTitle, Skeleton } from '../components/ui.tsx'
 import type { SlimKit } from '../data/app-types.ts'
@@ -71,7 +73,7 @@ export function ChampionGuidePage({ id }: { id: string }) {
             <div className="grow">
               <p className="guide__meta">
                 {ROLE_NAME[bundle.role]}
-                {bundle.guide && <span className="num"> · Patch {bundle.guide.patch}</span>} {bundle.guide?.draft && <DraftBadge />}
+                {bundle.guide && <PatchLabel patch={bundle.guide.patch} lead=" · " />} {bundle.guide?.draft && <DraftBadge />}
               </p>
               <p className="guide__tagline">{bundle.guide?.tagline ?? `Le guide de ${name} arrive bientôt.`}</p>
             </div>
@@ -107,8 +109,13 @@ function Block({ title, children }: { title: string; children: ReactNode }) {
   )
 }
 
+/** Le lecteur de combo plein écran : chargé au premier combo ouvert. */
+const ComboPlayer = lazy(() => import('./guide/ComboPlayer.tsx'))
+
 function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
   const sources = guide.sources.map((id) => ({ id, source: findSource(id) }))
+  const [playing, setPlaying] = useState<number | null>(null)
+  const combo = playing !== null ? guide.combos[playing] : undefined
   return (
     <>
       <Block title="Identité">
@@ -180,8 +187,16 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
       <Block title="Combos">
         <div className="stack">
           {guide.combos.map((combo, i) => (
-            <div className="card" key={i}>
-              <p className="card__title">{combo.name}</p>
+            <div className="card combocard" key={i}>
+              <div className="combocard__head">
+                <p className="card__title">{combo.name}</p>
+                <button type="button" className="combocard__play" onClick={() => setPlaying(i)} aria-haspopup="dialog">
+                  <Icon name="play" size={1} />
+                  <span>
+                    Voir<span className="sr-only"> le combo {combo.name} pas à pas</span>
+                  </span>
+                </button>
+              </div>
               <p className="combo-line" aria-label={combo.keys.replace(/→/g, 'puis')}>
                 <ComboKeys keys={combo.keys} renderKey={(key) => <SpellKey kit={kit} spellKey={key} />} />
               </p>
@@ -190,6 +205,11 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
             </div>
           ))}
         </div>
+        {combo && (
+          <Suspense fallback={null}>
+            <ComboPlayer combo={combo} kit={kit} champion={guide.id} onClose={() => setPlaying(null)} />
+          </Suspense>
+        )}
       </Block>
 
       <Block title="Runes">

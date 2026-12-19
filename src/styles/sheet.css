@@ -729,3 +729,135 @@ button.spell__name svg {
   margin-top: -0.75rem;
   border-top: 0;
 }
+
+/* ── Mes notes ── */
+.notes .section-title {
+  margin-top: 0;
+}
+.notes__list {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.5rem;
+}
+.noteitem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.25rem;
+  padding: 0.625rem 0;
+  border-bottom: 1px solid var(--line);
+  animation: rise-in var(--slower) var(--ease) both;
+}
+.noteitem:first-child {
+  padding-top: 0.125rem;
+}
+.noteitem .icon-btn {
+  margin-top: -0.375rem;
+  color: var(--text-3);
+}
+.noteitem .icon-btn:last-child {
+  margin-right: -0.625rem;
+}
+.noteitem.is-editing {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
+}
+.noteitem__text {
+  line-height: 1.5;
+  white-space: pre-line;
+  text-wrap: pretty;
+}
+.noteitem__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.625rem;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--text-3);
+}
+.noteitem__who {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3125rem;
+  font-weight: 600;
+  color: var(--text-2);
+}
+.noteitem__old {
+  color: var(--d3);
+}
+.noteitem__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+.notes__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  animation: rise-in var(--slow) var(--ease) both;
+}
+.notes__target {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.notes__target .chip {
+  min-height: var(--tap);
+  padding-left: 0.4375rem;
+}
+.notes__add {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: var(--tap);
+  padding: 0 0.875rem;
+  border-radius: var(--r-s);
+  color: var(--text-2);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px var(--line-2);
+  border: 0;
+  background: none;
+  transition: scale var(--slower) var(--spring), background var(--fast), color var(--fast);
+}
+.notes__add:active {
+  scale: 0.97;
+  background: var(--surface);
+  transition-duration: 60ms;
+}
+@media (hover: hover) {
+  .notes__add:hover {
+    color: var(--text);
+    background: var(--surface);
+  }
+}
+.notes__hint {
+  margin-top: 0.5rem;
+}
+.result__tags {
+  display: block;
+  margin: -0.125rem 0 0.375rem;
+  font-size: 0.75rem;
+  color: var(--text-3);
+  line-height: 1.35;
+}
+
+/* ── Erreurs récurrentes ── */
+.sheeterrors {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+.sheeterrors .section-title {
+  margin: 0;
+}
+
+/* ── Avant la game ── */
+.pregame {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.pregame .sheet__h {
+  margin: 0;
+}

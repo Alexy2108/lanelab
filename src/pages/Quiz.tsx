@@ -235,10 +235,20 @@ function CardContext({ card }: { card: Card }) {
   )
 }
 
-function QuizSession({ deck, cards, onAgain }: { deck: string; cards: Card[]; onAgain: () => void }) {
+interface QuizSessionProps {
+  deck: string
+  cards: Card[]
+  onAgain: () => void
+  /** Nombre de cartes de la session (10 par défaut). */
+  size?: number
+  /** Session ouverte par-dessus une page (révision express) : la fin propose de la refermer. */
+  onClose?: () => void
+}
+
+export function QuizSession({ deck, cards, onAgain, size = SESSION_SIZE, onClose }: QuizSessionProps) {
   const state = useAppState()
   // La session est tirée une seule fois, au montage : répondre ne doit pas rebattre les cartes.
-  const [session] = useState(() => pickSession(deckCards(deck, cards, deckContext(state)), state.cards, Date.now()))
+  const [session] = useState(() => pickSession(deckCards(deck, cards, deckContext(state)), state.cards, Date.now(), size))
   const [index, setIndex] = useState(0)
   // Retournement en deux temps : la carte se met de profil (« turning »), puis revient avec la réponse.
   const [face, setFace] = useState<'front' | 'turning' | 'back'>('front')
@@ -297,7 +307,7 @@ function QuizSession({ deck, cards, onAgain }: { deck: string; cards: Card[]; on
         </Link>
       </EmptyState>
     )
-  if (!card) return <QuizDone known={known} total={session.length} best={streak.best} onAgain={onAgain} />
+  if (!card) return <QuizDone known={known} total={session.length} best={streak.best} onAgain={onAgain} onClose={onClose} />
 
   const left = session.length - index - 1
   return (
@@ -360,7 +370,7 @@ const RING_R = 52
 const RING_LENGTH = 2 * Math.PI * RING_R
 
 /** Fin de session : l'anneau du score se trace, le chiffre monte, un sans-faute est fêté. */
-function QuizDone({ known, total, best, onAgain }: { known: number; total: number; best: number; onAgain: () => void }) {
+function QuizDone({ known, total, best, onAgain, onClose }: { known: number; total: number; best: number; onAgain: () => void; onClose?: (() => void) | undefined }) {
   const shown = Math.round(useCountUp(known, { from: 0, duration: 700 }))
   const ratio = total === 0 ? 0 : known / total
   const perfect = known === total
@@ -393,14 +403,25 @@ function QuizDone({ known, total, best, onAgain }: { known: number; total: numbe
       <p className="lead quizdone__verdict">{perfect ? 'Sans faute.' : known >= total / 2 ? 'Bien joué.' : 'Ça va rentrer.'}</p>
       {best >= 3 && !perfect && <p className="quizdone__best num">Meilleure série : {best} de suite</p>}
       <p className="muted">Les cartes à revoir reviendront plus vite, les autres dans quelques jours.</p>
-      <div className="stack quizdone__actions">
-        <Button variant="primary" block onClick={onAgain}>
-          Encore une session
-        </Button>
-        <Button variant="ghost" block onClick={() => navigate({ name: 'quiz' })}>
-          Retour aux paquets
-        </Button>
-      </div>
+      {onClose ? (
+        <div className="stack quizdone__actions">
+          <Button variant="primary" block onClick={onClose}>
+            Terminé
+          </Button>
+          <Button variant="ghost" block onClick={onAgain}>
+            Encore {total} carte{total > 1 ? 's' : ''}
+          </Button>
+        </div>
+      ) : (
+        <div className="stack quizdone__actions">
+          <Button variant="primary" block onClick={onAgain}>
+            Encore une session
+          </Button>
+          <Button variant="ghost" block onClick={() => navigate({ name: 'quiz' })}>
+            Retour aux paquets
+          </Button>
+        </div>
+      )}
     </div>
   )
 }

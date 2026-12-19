@@ -1044,3 +1044,541 @@ button.list__row:active {
 .c-accent {
   color: var(--accent);
 }
+
+/* ── Zone de texte ── */
+.textarea {
+  display: block;
+  width: 100%;
+  min-height: 4.5rem;
+  padding: 0.6875rem 0.875rem;
+  border: 0;
+  border-radius: var(--r-s);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.45;
+  resize: none;
+  transition: box-shadow var(--fast);
+}
+.textarea::placeholder {
+  color: var(--text-3);
+  opacity: 1;
+}
+.textarea:focus {
+  box-shadow: inset 0 0 0 2px var(--accent);
+  outline: none;
+}
+
+/* ── Champ d'une ligne ── */
+.input {
+  display: block;
+  width: 100%;
+  min-height: var(--tap);
+  padding: 0 0.875rem;
+  border: 0;
+  border-radius: var(--r-s);
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+  color: var(--text);
+  font-size: 1rem;
+  transition: box-shadow var(--fast);
+}
+.input::placeholder {
+  color: var(--text-3);
+  opacity: 1;
+}
+.input:focus {
+  box-shadow: inset 0 0 0 2px var(--accent);
+  outline: none;
+}
+
+/* ── Saisie d'un rang ── */
+.rankinput {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.rankinput__tier select {
+  min-height: var(--tap);
+  padding: 0 2rem 0 0.875rem;
+  font-size: 0.9375rem;
+}
+.rankinput__lp {
+  display: flex;
+  align-items: center;
+  border-radius: var(--r-full);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+}
+.rankinput__lp input {
+  width: 3.25rem;
+  height: var(--tap);
+  border: 0;
+  background: none;
+  color: var(--text);
+  font-size: 1.0625rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.rankinput__lp input:focus {
+  outline: none;
+}
+.rankinput__lp:focus-within {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.rankinput__unit {
+  margin: 0 0.25rem 0 0.25rem;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  color: var(--text-3);
+}
+
+/* ── Débrief express ── */
+.debrief {
+  display: flex;
+  flex-direction: column;
+  gap: 1.125rem;
+}
+.debrief fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.debrief__game {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-weight: 600;
+}
+.debrief__block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.debrief__label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  padding: 0;
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.debrief__count {
+  letter-spacing: 0;
+}
+.debrief__goal {
+  margin: -0.125rem 0 0.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.debrief__yesno {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+.debrief__chips {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+.debrief__chips--plus {
+  margin-top: 0.5rem;
+}
+/* Grosses puces : une erreur, un toucher. Le texte peut passer sur deux lignes. */
+.dchip {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.4375rem;
+  min-height: 3rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--r-s);
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--line);
+  color: var(--text-2);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: left;
+  text-wrap: balance;
+  transition: scale var(--slower) var(--spring), background var(--fast), color var(--fast), box-shadow var(--fast), opacity var(--fast);
+}
+.dchip:active:not(:disabled) {
+  scale: 0.95;
+  transition-duration: 60ms;
+}
+.dchip[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--text);
+  box-shadow: inset 0 0 0 2px var(--accent);
+  animation: dchip-on 260ms var(--spring);
+}
+.dchip:disabled {
+  opacity: 0.4;
+}
+.dchip--plus,
+.dchip--yes,
+.dchip--no {
+  justify-content: center;
+}
+.dchip--plus {
+  grid-column: 1 / -1;
+}
+.dchip--plus[aria-pressed='true'],
+.dchip--yes[aria-pressed='true'] {
+  background: var(--go-soft);
+  color: var(--go);
+  box-shadow: inset 0 0 0 2px var(--go);
+}
+.dchip--no[aria-pressed='true'] {
+  background: var(--danger-soft);
+  color: var(--danger);
+  box-shadow: inset 0 0 0 2px var(--danger);
+}
+@keyframes dchip-on {
+  40% {
+    scale: 1.04;
+  }
+}
+@media (hover: hover) {
+  .dchip:hover:not(:disabled) {
+    color: var(--text);
+  }
+}
+.debrief__lp {
+  align-self: flex-start;
+  min-height: var(--tap);
+}
+.debrief__actions {
+  position: sticky;
+  bottom: calc(-1.5rem - var(--safe-b));
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 -1.25rem calc(-1.5rem - var(--safe-b));
+  padding: 0.75rem 1.25rem calc(0.75rem + var(--safe-b));
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
+
+/* ── Objectif de la game ── */
+.goalbar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: var(--r-m);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+  text-align: left;
+  transition: scale var(--slower) var(--spring), background var(--fast), box-shadow var(--fast);
+}
+.goalbar:active {
+  scale: 0.98;
+  background: var(--surface-2);
+  transition-duration: 60ms;
+}
+@media (hover: hover) {
+  .goalbar:hover {
+    background: var(--surface-2);
+  }
+}
+.goalbar.is-set {
+  background: var(--accent-soft);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+.goalbar__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--text-3);
+}
+.goalbar.is-set .goalbar__icon {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.goalbar__label {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.goalbar.is-set .goalbar__label {
+  color: var(--accent);
+}
+.goalbar__text {
+  display: block;
+  margin-top: 0.0625rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-2);
+  animation: rise-in var(--slow) var(--ease) both;
+}
+.goalbar.is-set .goalbar__text {
+  color: var(--text);
+}
+.goalbar__action {
+  flex: none;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  color: var(--accent);
+}
+.goalbar--game {
+  min-height: 4rem;
+}
+.goalbar--game .goalbar__text {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+.goalpick__h {
+  margin-bottom: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.goalpick__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+.goalopt {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: var(--tap);
+  padding: 0.625rem 0.875rem;
+  border-radius: var(--r-s);
+  background: var(--surface-2);
+  text-align: left;
+  transition: scale var(--slower) var(--spring), background var(--fast), box-shadow var(--fast);
+}
+.goalopt:active {
+  scale: 0.97;
+  transition-duration: 60ms;
+}
+.goalopt[aria-pressed='true'] {
+  background: var(--accent-soft);
+  box-shadow: inset 0 0 0 2px var(--accent);
+  color: var(--accent);
+}
+.goalopt__text {
+  display: block;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text);
+}
+.goalopt__sub {
+  display: block;
+  margin-top: 0.125rem;
+  font-size: 0.75rem;
+  color: var(--text-3);
+}
+
+/* ── Garde-fou anti-tilt ── */
+.guard {
+  --c: var(--accent);
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding: 0.75rem 0.5rem 0.5rem 0.875rem;
+  border-radius: var(--r-m);
+  background: color-mix(in srgb, var(--c) 10%, var(--surface));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 35%, transparent);
+  animation: rise-in var(--slower) var(--ease) both;
+}
+.guard--stop {
+  --c: var(--d3);
+}
+.guard__head {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin: -0.25rem 0 -0.25rem;
+}
+.guard__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--c) 18%, transparent);
+  color: var(--c);
+}
+.guard__title {
+  font-weight: 700;
+  line-height: 1.3;
+}
+.guard__head .icon-btn {
+  color: var(--text-3);
+}
+.guard__body {
+  padding-right: 0.375rem;
+  color: var(--text-2);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.guard__count {
+  display: flex;
+  align-items: center;
+  gap: 0.4375rem;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--c);
+}
+.guard__ok {
+  align-self: flex-start;
+  min-height: var(--tap);
+  color: var(--c);
+}
+.main > .guard {
+  margin-bottom: 1.25rem;
+}
+.guard--compact {
+  gap: 0.125rem;
+  padding-bottom: 0.625rem;
+}
+.guard--compact .guard__count {
+  padding-left: 2.625rem;
+  font-size: 0.9375rem;
+}
+.guard--compact .guard__count svg {
+  display: none;
+}
+
+/* ── Matchup piège ── */
+.trap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: var(--r-s);
+  background: var(--danger-soft);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--danger) 30%, transparent);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.trap__title {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4375rem;
+  font-weight: 600;
+}
+.trap__title svg {
+  flex: none;
+  margin-top: 0.0625rem;
+  color: var(--danger);
+}
+.trap__title strong {
+  color: var(--danger);
+}
+.trap__alt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.375rem;
+  padding-left: 1.4375rem;
+}
+.trap__champ {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3125rem;
+  min-height: 2rem;
+  font-weight: 650;
+}
+a.trap__champ {
+  min-height: var(--tap);
+  margin: -0.375rem 0;
+}
+a.trap__champ {
+  color: var(--accent);
+}
+.trap__why {
+  font-size: 0.75rem;
+  font-weight: 550;
+  color: var(--text-3);
+}
+
+/* ── Révision express ── */
+.revise {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: var(--r-m);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+  text-align: left;
+  transition: scale var(--slower) var(--spring), background var(--fast);
+}
+.revise:active {
+  scale: 0.98;
+  background: var(--surface-2);
+  transition-duration: 60ms;
+}
+@media (hover: hover) {
+  .revise:hover {
+    background: var(--surface-2);
+  }
+}
+.revise > svg:last-child {
+  color: var(--text-3);
+}
+.revise__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--accent);
+}
+.revise__title {
+  display: block;
+  font-weight: 650;
+}
+.revise__sub {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-3);
+}
+/* Dans une feuille, la carte de quiz garde sa hauteur sans pousser la feuille hors de l'écran. */
+.dialog .flash__card {
+  min-height: 15rem;
+}
+
+/* Contenu écrit à un patch plus ancien que le jeu */
+.patchold {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0.375rem;
+  padding: 0.0625rem 0.4375rem;
+  border: 1px solid color-mix(in srgb, var(--d3) 45%, transparent);
+  border-radius: var(--r-full);
+  color: var(--d3);
+  font-size: 0.75rem;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: help;
+}

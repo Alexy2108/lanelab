@@ -9,13 +9,17 @@ import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
 import { Bullets, IconButton, SectionTitle, Segmented, Skeleton } from '../components/ui.tsx'
-import type { MyRole } from '../data/schema.ts'
-import { banSuggestions, joinNames, scoreDraft, VERDICT_LABELS } from '../lib/draft.ts'
+import type { EnemyRole, MyRole } from '../data/schema.ts'
+import { joinNames, scoreDraft, VERDICT_LABELS } from '../lib/draft.ts'
 import type { DraftReason, DraftResult } from '../lib/draft.ts'
-import { typo } from '../lib/format.ts'
+import { formatRecord, typo } from '../lib/format.ts'
 import { sheetRoute } from '../lib/lane.ts'
 import { normalize, searchChampions } from '../lib/search.ts'
 import { liveGames, recordsByMatchup } from '../lib/state.ts'
+import type { WinLoss } from '../lib/state.ts'
+import type { PersonalBan } from '../lib/coach.ts'
+import { bansFor, findTrap } from '../app/personal.ts'
+import { TrapNote } from '../components/Trap.tsx'
 
 const MAX_ENEMIES = 5
 
@@ -36,7 +40,10 @@ export function DraftPage() {
     role, candidates, enemies, laneOpponent: lane, enemySupport: role === 'adc' ? support : undefined,
     sheets: INDEX.sheets, draft: learn?.draft ?? null, records, nameOf: championName,
   })
-  const bans = banSuggestions(INDEX.guides, role, enemies)
+  // Bans : pour le champion que je compte jouer (le dernier choisi s'il est de ce rôle).
+  const [banFor, setBanFor] = useState<string | undefined>()
+  const banChampion = banFor && candidates.includes(banFor) ? banFor : candidates.includes(prefs.me ?? '') ? prefs.me! : candidates[0]
+  const bans = banChampion ? bansFor(banChampion, records, enemies) : []
 
   const add = (id: string) => {
     if (enemies.includes(id) || enemies.length >= MAX_ENEMIES) return
@@ -88,6 +95,29 @@ export function DraftPage() {
             ]}
           />
         </section>
+
+        {banChampion && (
+          <section aria-labelledby="draft-bans">
+            <SectionTitle id="draft-bans">Ton ban</SectionTitle>
+            <div className="chips banfor" role="group" aria-label="Bans pour">
+              {candidates.map((id) => (
+                <button type="button" key={id} className="chip chip--champ" aria-pressed={id === banChampion} onClick={() => setBanFor(id)}>
+                  <ChampionIcon id={id} size={1.25} />
+                  {championName(id)}
+                </button>
+              ))}
+            </div>
+            {bans.length > 0 ? (
+              <ol className="bans bans--mine">
+                {bans.map((ban) => (
+                  <BanRow key={ban.champion} ban={ban} />
+                ))}
+              </ol>
+            ) : (
+              <p className="muted small">Pas encore de ban conseillé pour {championName(banChampion)}.</p>
+            )}
+          </section>
+        )}
 
         <section aria-labelledby="draft-enemies">
           <SectionTitle id="draft-enemies" aside={<small className="num">{enemies.length} / {MAX_ENEMIES}</small>}>
@@ -154,7 +184,15 @@ export function DraftPage() {
           ) : (
             <ol className="ranking" ref={ranking}>
               {results.map((result, i) => (
-                <RankingRow key={result.champion} result={result} first={i === 0 && enemies.length > 0} lane={lane} support={role === 'adc' ? support : undefined} role={role} />
+                <RankingRow
+                  key={result.champion}
+                  result={result}
+                  first={i === 0 && enemies.length > 0}
+                  lane={lane}
+                  support={role === 'adc' ? support : undefined}
+                  role={role}
+                  records={records}
+                />
               ))}
             </ol>
           )}
@@ -162,28 +200,6 @@ export function DraftPage() {
             <p className="muted small">Les traits de composition ne sont pas encore disponibles : le classement s'appuie sur les fiches et sur ton bilan.</p>
           )}
         </section>
-
-        {bans.length > 0 && (
-          <section aria-labelledby="draft-bans">
-            <SectionTitle id="draft-bans">Bans conseillés</SectionTitle>
-            <ul className="bans">
-              {bans.slice(0, 6).map((ban) => (
-                <li key={ban.champion}>
-                  <ChampionIcon id={ban.champion} size={2.25} />
-                  <span>
-                    <strong>{championName(ban.champion)}</strong>
-                    {ban.reasons.map((r) => (
-                      <span className="bans__why" key={r.from}>
-                        <span className="muted">Pour {championName(r.from)} : </span>
-                        {r.why}
-                      </span>
-                    ))}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
 
         {learn?.draft && (
           <section aria-labelledby="draft-principles">
@@ -197,15 +213,52 @@ export function DraftPage() {
   )
 }
 
+/** Un ban conseillé : d'où il vient en quelques mots, la raison du guide en deux lignes (un toucher pour tout lire). */
+function BanRow({ ban }: { ban: PersonalBan }) {
+  const [open, setOpen] = useState(false)
+  const why = ban.sources.find((source) => source.kind === 'guide')?.why
+  return (
+    <li>
+      <ChampionIcon id={ban.champion} size={2.25} />
+      <span className="grow">
+        <strong>{championName(ban.champion)}</strong>
+        <span className="bans__from">
+          {ban.sources.map((source, i) => (
+            <span key={i} className={`bans__tag bans__tag--${source.kind}`}>
+              {source.kind === 'guide' ? 'Guide' : source.kind === 'sheet' ? 'Fiche : très dur' : `Ton bilan : ${formatRecord(source.record!)}`}
+            </span>
+          ))}
+        </span>
+        {why && (
+          <button type="button" className={`bans__why${open ? ' is-open' : ''}`} aria-expanded={open} onClick={() => setOpen(!open)}>
+            {typo(why)}
+          </button>
+        )}
+      </span>
+    </li>
+  )
+}
+
 interface RankingRowProps {
   result: DraftResult
   first: boolean
   lane: string | undefined
   support: string | undefined
   role: MyRole
+  records: ReadonlyMap<string, WinLoss>
 }
 
-function RankingRow({ result, first, lane, support, role }: RankingRowProps) {
+function RankingRow({ result, first, lane, support, role, records }: RankingRowProps) {
+  // Mon bilan contre l'adversaire direct (ou le support adverse) est mauvais : on le dit.
+  const traps = result.taken
+    ? []
+    : [
+        ...(lane ? [{ enemy: lane, role: (role === 'mid' ? 'mid' : 'adc') as EnemyRole }] : []),
+        ...(support ? [{ enemy: support, role: 'support' as const }] : []),
+      ].flatMap((t) => {
+        const alert = findTrap(result.champion, t.role, t.enemy, records)
+        return alert ? [{ ...t, alert }] : []
+      })
   const enemies = role === 'mid' ? { ...(lane && { mid: lane }) } : { ...(lane && { adc: lane }), ...(support && { support }) }
   const hasSheet =
     (lane !== undefined && findSheetRef(result.champion, role === 'mid' ? 'mid' : 'adc', lane) !== undefined) ||
@@ -235,6 +288,9 @@ function RankingRow({ result, first, lane, support, role }: RankingRowProps) {
           </div>
         )}
       </div>
+      {traps.map((t) => (
+        <TrapNote key={t.enemy} alert={t.alert} role={t.role} enemy={t.enemy} links={false} named />
+      ))}
       {result.reasons.length > 0 && (
         <ul className="rank__reasons">
           {result.reasons.map((reason) => (

@@ -1,0 +1,285 @@
+/* Combo en plein écran (chargé avec le lecteur) */
+.comboplay {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+.comboplay::backdrop {
+  background: var(--bg);
+}
+.comboplay[open] {
+  animation: comboplay-in var(--slower) var(--ease) both;
+}
+.comboplay__panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 34rem;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: calc(0.75rem + var(--safe-t)) calc(1.25rem + var(--safe-r)) calc(1.25rem + var(--safe-b)) calc(1.25rem + var(--safe-l));
+}
+.comboplay__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-right: -0.5rem;
+}
+.comboplay__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.comboplay__head h2 {
+  margin-top: 0.125rem;
+  font-size: 1.375rem;
+  line-height: 1.2;
+}
+.comboplay__when {
+  padding: 0.75rem 0.875rem;
+  border-radius: var(--r-m);
+  background: var(--accent-soft);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+.comboplay__label {
+  display: block;
+  margin-bottom: 0.125rem;
+  font-size: 0.6875rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.comboplay__when p {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+/* Scène : l'étape en cours, en grand */
+.comboplay__stage {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 15rem;
+  text-align: center;
+}
+.comboplay__big {
+  animation: comboplay-step 380ms var(--spring) both;
+}
+.comboplay__big.is-waiting {
+  opacity: 0.35;
+  animation: none;
+}
+.comboplay__count {
+  font-size: 0.8125rem;
+  font-weight: 650;
+  color: var(--text-3);
+}
+.comboplay__name {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.comboplay__stepnote {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+/* Fil des étapes : ce qui est fait, ce qui est en cours, ce qui vient */
+.comboplay__trail {
+  display: flex;
+  justify-content: safe center;
+  margin: 0 -1.25rem;
+  padding: 0.25rem 1rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  list-style: none;
+}
+.comboplay__trail::-webkit-scrollbar {
+  display: none;
+}
+.comboplay__trail button {
+  display: grid;
+  place-items: center;
+  min-width: var(--tap);
+  min-height: var(--tap);
+  border-radius: var(--r-s);
+  opacity: 0.4;
+  transition: opacity var(--slow) var(--ease), scale var(--slower) var(--spring);
+}
+.comboplay__trail .is-done button {
+  opacity: 0.85;
+}
+.comboplay__trail .is-now button {
+  opacity: 1;
+  scale: 1.08;
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.comboplay__trail button:active {
+  scale: 0.92;
+}
+
+.comboplay__note {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--text-3);
+}
+
+.comboplay__controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding-top: 0.25rem;
+}
+.comboplay__play {
+  min-width: 9.5rem;
+  min-height: 3.25rem;
+  font-size: 1.0625rem;
+}
+.comboplay__nav {
+  width: 3.25rem;
+  height: 3.25rem;
+  background: var(--surface-2);
+  color: var(--text);
+}
+.comboplay__nav:disabled {
+  opacity: 0.35;
+}
+.flip-x {
+  scale: -1 1;
+}
+
+/* Mouvement réduit : la suite numérotée, fixe */
+.comboplay__list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.comboplay__list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--r-m);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.comboplay__n {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: none;
+  border-radius: var(--r-full);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.8125rem;
+  font-weight: 750;
+}
+.comboplay__lname {
+  display: block;
+  font-weight: 650;
+}
+.comboplay__lnote {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--text-2);
+}
+
+/* Les glyphes d'étape, à toutes les tailles */
+.cglyph {
+  --s: 2rem;
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: var(--s);
+  height: var(--s);
+  flex: none;
+  border-radius: 22%;
+  color: var(--text);
+}
+.cglyph--spell .skey {
+  margin: 0;
+  border-radius: 22%;
+}
+.cglyph--spell .skey__key {
+  font-size: max(0.625rem, calc(var(--s) * 0.18));
+  min-width: calc(var(--s) * 0.3);
+}
+.cglyph--spell .keycap {
+  display: grid;
+  place-items: center;
+  width: var(--s);
+  height: var(--s);
+  font-size: calc(var(--s) * 0.42);
+}
+.cglyph__recast {
+  position: absolute;
+  top: calc(var(--s) * -0.1);
+  left: calc(var(--s) * -0.1);
+  display: grid;
+  place-items: center;
+  min-width: max(1rem, calc(var(--s) * 0.32));
+  height: max(1rem, calc(var(--s) * 0.32));
+  padding: 0 0.1875rem;
+  border-radius: var(--r-full);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: max(0.625rem, calc(var(--s) * 0.19));
+  font-weight: 800;
+}
+.cglyph--img {
+  overflow: hidden;
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+}
+.cglyph--img .gicon {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cglyph--auto,
+.cglyph--move {
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+}
+.cglyph--move {
+  background: none;
+  box-shadow: inset 0 0 0 1.5px var(--line-2);
+  color: var(--text-2);
+}
+.cglyph > svg {
+  width: 58%;
+  height: 58%;
+}
+
+@keyframes comboplay-in {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+}
+@keyframes comboplay-step {
+  from {
+    opacity: 0;
+    transform: translateX(1.5rem) scale(0.8);
+  }
+}

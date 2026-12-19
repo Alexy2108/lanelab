@@ -6,12 +6,15 @@ import { useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import { INDEX, championName, isMine, summonerName, useBundle } from '../app/content.ts'
 import { useNow } from '../app/hooks.ts'
+import { beep, primeBeep } from '../app/beep.ts'
 import { buzz, HAPTIC } from '../app/motion.ts'
 import { goBack } from '../app/router.ts'
 import { timers as timersStore, useTimers } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
 import { ChampionIcon, GameIcon, SpellKey, Versus } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
+import { GoalBar } from '../components/Goal.tsx'
+import { RevisionButton } from '../components/Revision.tsx'
 import { Button, Dialog, IconButton, Skeleton } from '../components/ui.tsx'
 import type { LaneRoleId, SlimKit } from '../data/app-types.ts'
 import type { Matchup, SummonerKey } from '../data/schema.ts'
@@ -24,6 +27,9 @@ import {
   setHaste, setSpell, startTimer, SUMMONER_KEYS, timerId,
 } from '../lib/summoners.ts'
 import type { Slot, TimerId, TimersState } from '../lib/summoners.ts'
+import { DeathButton } from './game/Reset.tsx'
+import { GameNotes } from './sheet/Notes.tsx'
+import { useGameLogger } from './sheet/useGameLogger.tsx'
 
 const LONG_PRESS_MS = 550
 /** Un chrono lancé depuis moins longtemps que ça vient d'être touché : on le montre (éclair sur la touche). */
@@ -58,8 +64,11 @@ export function GamePage({ me, lane }: { me?: string | undefined; lane: LaneEntr
         <ClockButton />
       </header>
       <main id="main" className="game__main" tabIndex={-1}>
+        <GoalBar me={hasLane ? me : undefined} enemies={hasLane ? enemiesOf(lane) : undefined} tone="game" />
         {hasLane && <GameEssentials me={me} lane={lane} />}
         <SummonerTimers />
+        {hasLane && <GameEnd me={me} lane={lane} />}
+        <DeathButton />
       </main>
     </div>
   )
@@ -69,10 +78,14 @@ export function GamePage({ me, lane }: { me?: string | undefined; lane: LaneEntr
 
 function GameEssentials({ me, lane }: { me: string; lane: LaneEntry[] }) {
   const { data: bundle, error } = useBundle(me)
+  const timers = useTimers()
+  // Avant que la partie ne commence (horloge non réglée, aucun chrono) : l'écran de chargement.
+  const loading = timers.clock === null && Object.keys(timers.timers).length === 0
   if (error) return null
   if (!bundle) return <Skeleton kind="lines" label="Chargement de la fiche…" />
   return (
     <>
+      {loading && <RevisionButton bundle={bundle} me={me} lane={lane} tone="game" />}
       {lane.map((entry) => {
         const sheet = findSheet(bundle, entry)
         return (
@@ -87,6 +100,7 @@ function GameEssentials({ me, lane }: { me: string; lane: LaneEntry[] }) {
           </section>
         )
       })}
+      <GameNotes me={me} lane={lane} />
     </>
   )
 }
@@ -137,6 +151,40 @@ function GameSheet({ sheet, kit }: { sheet: Matchup; kit: SlimKit | undefined })
         })}
       </ul>
     </>
+  )
+}
+
+// ───────────────────────────── fin de la game ──────────────────────────────
+
+/** Le résultat en un toucher, puis le débrief express, sans quitter le mode en game. */
+function GameEnd({ me, lane }: { me: string; lane: LaneEntry[] }) {
+  const logger = useGameLogger(me, enemiesOf(lane))
+  const [last, setLast] = useState<{ n: number; win: boolean } | null>(null)
+  const log = (win: boolean) => {
+    logger.log(win)
+    setLast({ n: (last?.n ?? 0) + 1, win })
+  }
+  return (
+    <section className="gend" aria-labelledby="gend-title">
+      <h2 id="gend-title" className="gend__title">
+        Fin de la game
+      </h2>
+      <div className="result__buttons">
+        <button type="button" className="result__btn result__btn--win" onClick={() => log(true)}>
+          <span className={last?.win ? 'result__icon is-pop' : 'result__icon'} key={`w${last?.win ? last.n : 0}`}>
+            <Icon name="check" />
+          </span>
+          Victoire
+        </button>
+        <button type="button" className="result__btn result__btn--loss" onClick={() => log(false)}>
+          <span className={last && !last.win ? 'result__icon is-pop' : 'result__icon'} key={`l${last && !last.win ? last.n : 0}`}>
+            <Icon name="cross" />
+          </span>
+          Défaite
+        </button>
+      </div>
+      {logger.dialog}
+    </section>
   )
 }
 
@@ -233,7 +281,7 @@ function SummonerTimers() {
   const [editing, setEditing] = useState<LaneRoleId | null>(null)
   const signaled = useRef(new Set<string>())
 
-  // Fin d'un chrono : vibration (le flash est en CSS), puis nettoyage après quelques secondes.
+  // Fin d'un chrono : vibration et bip s'ils sont activés (le flash est en CSS), puis nettoyage après quelques secondes.
   useEffect(() => {
     let finished = false
     for (const [id, timer] of Object.entries(state.timers)) {
@@ -244,7 +292,10 @@ function SummonerTimers() {
         if (now - timer.endsAt < 2000) finished = true
       }
     }
-    if (finished) buzz(HAPTIC.done)
+    if (finished) {
+      buzz(HAPTIC.done)
+      beep()
+    }
     const pruned = pruneFinished(state, now)
     if (pruned !== state) timersStore.set(pruned)
   }, [now, state])
@@ -398,6 +449,7 @@ function TimerSlot({ role, slot, state, now, selected, onSelect }: TimerSlotProp
     if (!timer) {
       timersStore.update((s) => startTimer(s, role, slot, base, Date.now()))
       buzz(HAPTIC.start)
+      primeBeep()
       return
     }
     if (isDone(timer, now)) {

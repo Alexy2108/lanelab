@@ -2,15 +2,17 @@
 import { useMemo, useState } from 'react'
 import type { CSSProperties } from 'react'
 import { championName } from '../../app/content.ts'
-import { buzz, HAPTIC, useCountUp } from '../../app/motion.ts'
+import { useCountUp } from '../../app/motion.ts'
 import { Link } from '../../components/Link.tsx'
 import { act, useAppState } from '../../app/stores.ts'
 import { toast } from '../../app/toast.ts'
 import { Icon } from '../../components/Icon.tsx'
 import { IconButton } from '../../components/ui.tsx'
+import { tagLabel } from '../../data/coaching.ts'
 import { formatDay, formatRate } from '../../lib/format.ts'
-import { addGame, deleteGame, gamesForLane, liveGames, newId, restoreGame, tally, winrate } from '../../lib/state.ts'
+import { deleteGame, gamesForLane, liveGames, restoreGame, tally, winrate } from '../../lib/state.ts'
 import type { Enemies } from '../../lib/state.ts'
+import { useGameLogger } from './useGameLogger.tsx'
 
 const SHOWN = 5
 /** Éclats autour du bouton « Victoire » : angle (en tours) et distance (en rem) de chacun. */
@@ -41,15 +43,11 @@ export function ResultPanel({ me, enemies }: { me: string; enemies: Enemies }) {
   // Le bilan ne « tique » qu'après un geste, pas à l'ouverture de la page.
   const [touched, setTouched] = useState(false)
 
+  const logger = useGameLogger(me, enemies)
   const log = (win: boolean) => {
-    const id = newId()
-    act((s, now) => addGame(s, { me, enemies, win }, now, id))
-    buzz(win ? HAPTIC.win : HAPTIC.loss)
+    logger.log(win)
     setTouched(true)
     setFeedback({ n: (feedback?.n ?? 0) + 1, win })
-    toast(win ? 'Victoire enregistrée' : 'Défaite enregistrée', {
-      action: { label: 'Annuler', run: () => act((s, now) => deleteGame(s, id, now)) },
-    })
   }
   const remove = (id: string) => {
     setTouched(true)
@@ -108,6 +106,7 @@ export function ResultPanel({ me, enemies }: { me: string; enemies: Enemies }) {
                 <span className="grow">
                   {g.win ? 'Victoire' : 'Défaite'}
                   <span className="muted small"> · {formatDay(g.ts)}</span>
+                  {g.tags && g.tags.length > 0 && <span className="result__tags">{g.tags.map(tagLabel).join(' · ')}</span>}
                 </span>
                 <IconButton icon="trash" label="Supprimer cette partie" onClick={() => remove(g.id)} />
               </li>
@@ -122,6 +121,7 @@ export function ResultPanel({ me, enemies }: { me: string; enemies: Enemies }) {
           )}
         </>
       )}
+      {logger.dialog}
     </section>
   )
 }
