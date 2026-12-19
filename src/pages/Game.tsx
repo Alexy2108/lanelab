@@ -25,7 +25,7 @@ import {
 } from '../lib/summoners.ts'
 import type { Slot, TimerId, TimersState } from '../lib/summoners.ts'
 import { GameNotes } from './sheet/Notes.tsx'
-import { useGameLogger } from './sheet/Result.tsx'
+import { useGameLogger } from './sheet/useGameLogger.tsx'
 
 const LONG_PRESS_MS = 550
 /** Un chrono lancé depuis moins longtemps que ça vient d'être touché : on le montre (éclair sur la touche). */
