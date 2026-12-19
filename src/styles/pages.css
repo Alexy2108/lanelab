@@ -1506,3 +1506,56 @@
 .rank > .trap {
   margin-top: 0.75rem;
 }
+.banfor {
+  margin-bottom: 0.875rem;
+}
+.bans--mine li {
+  padding: 0.75rem 0.875rem;
+  border-radius: var(--r-m);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.bans--mine {
+  gap: 0.5rem;
+}
+.bans__from {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3125rem;
+  margin: 0.25rem 0 0.125rem;
+}
+.bans__tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.375rem;
+  padding: 0 0.4375rem;
+  border-radius: var(--r-xs);
+  font-size: 0.75rem;
+  font-weight: 650;
+  background: var(--surface-2);
+  color: var(--text-2);
+}
+.bans__tag--sheet {
+  color: var(--d5);
+  background: color-mix(in srgb, var(--d5) 12%, transparent);
+}
+.bans__tag--record {
+  color: var(--danger);
+  background: var(--danger-soft);
+}
+.bans--mine .bans__why {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 0.125rem;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--text-3);
+  text-align: left;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.bans--mine .bans__why.is-open {
+  display: block;
+}
