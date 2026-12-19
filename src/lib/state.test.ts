@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
-  addGame, addNote, deleteNote, deleteRank, editNote, liveNotes, liveRanks, notedKeys, notesFor, rankForGame, rankValue,
+  addGame, addNote, deleteNote, deleteRank, editNote, liveNotes, liveRanks, notedKeys, notesFor, rankAt, rankForGame, rankValue,
   restoreNote, restoreRank, setDebrief, setGoal, setRank, STATE_VERSION, countNew, deleteGame, emptyState, favoriteKeys, gameMatchupKeys, gamesForLane, gamesForMatchup,
   isFavorite, liveGames, matchupKey, mergeStates, migrate, parseImport, parseMatchupKey, recentKeys,
   recordsByChampion, recordsByMatchup, restoreGame, saveReview, deleteReview, restoreReview, liveReviews, setCard, tally,
@@ -266,6 +266,11 @@ describe('version 2 : débrief, notes, rangs, objectif', () => {
     expect(rankValue({ tier: 'gold', div: 1, lp: 100 })).toBe(1600)
     expect(rankValue({ tier: 'master', div: 1, lp: 120 })).toBe(2920)
     expect(rankValue({ tier: 'challenger', div: 1, lp: 900 })).toBe(3700)
+    expect(rankAt(0)).toEqual({ tier: 'iron', div: 4, lp: 0 })
+    expect(rankAt(1261)).toEqual({ tier: 'gold', div: 4, lp: 61 })
+    expect(rankAt(1500)).toEqual({ tier: 'gold', div: 1, lp: 0 })
+    expect(rankAt(2920)).toEqual({ tier: 'master', div: 1, lp: 120 })
+    for (const r of [{ tier: 'silver', div: 2, lp: 40 }, { tier: 'emerald', div: 1, lp: 99 }] as const) expect(rankValue(rankAt(rankValue(r)))).toBe(rankValue(r))
     s = deleteRank(s, 'k2', 400)
     expect(liveRanks(s)).toHaveLength(1)
     expect(restoreRank(s, 'k2', 500).ranks.k2?.deleted).toBeUndefined()

@@ -1569,3 +1569,7 @@
 .statscope > p {
   text-align: center;
 }
+/* Place gardée pour la courbe pendant son chargement */
+.progress-wait {
+  min-height: 22rem;
+}

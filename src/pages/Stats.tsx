@@ -1,5 +1,5 @@
 /** Suivi : bilan global, par champion et par matchup, parties récentes. */
-import { useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useMemo, useRef, useState } from 'react'
 import type { CSSProperties, ReactNode } from 'react'
 import { INDEX, MINE, championName } from '../app/content.ts'
 import { Link } from '../components/Link.tsx'
@@ -36,6 +36,9 @@ interface MatchupRow {
 
 const ROLE_HINT = { mid: '', adc: 'ADC', support: 'Support' } as const
 type Scope = 'all' | 'patch'
+
+/** La courbe (SVG, survol, saisie des LP) vient à part : le reste du Suivi n'attend pas. */
+const Progress = lazy(() => import('./stats/Progress.tsx'))
 
 export function StatsPage() {
   const state = useAppState()
@@ -147,6 +150,9 @@ export function StatsPage() {
       <SectionTitle aside={<small>la plus récente à droite</small>}>{last20.length} dernières parties</SectionTitle>
       <Streak games={last20} />
 
+      <Suspense fallback={<div className="progress-wait" aria-hidden="true" />}>
+        <Progress games={games} />
+      </Suspense>
       <StatsGoals games={games} />
       <StatsErrors games={games} />
 

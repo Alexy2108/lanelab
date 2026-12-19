@@ -696,3 +696,13 @@ export function rankValue(rank: Pick<RankEntry, 'tier' | 'div' | 'lp'>): number 
   if (!hasDivisions(rank.tier)) return TIERS.indexOf('master') * 400 + rank.lp
   return tier * 400 + (4 - rank.div) * 100 + Math.min(100, rank.lp)
 }
+
+/** Inverse de rankValue pour un repère d'axe : le palier et la division où tombe une valeur. */
+export function rankAt(value: number): { tier: Tier; div: Division; lp: number } {
+  const master = TIERS.indexOf('master') * 400
+  if (value >= master) return { tier: 'master', div: 1, lp: Math.round(value - master) }
+  const v = Math.max(0, value)
+  const tier = TIERS[Math.floor(v / 400)]!
+  const step = Math.floor((v % 400) / 100)
+  return { tier, div: (4 - step) as Division, lp: Math.round(v % 100) }
+}
