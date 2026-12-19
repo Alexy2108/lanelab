@@ -7,7 +7,9 @@ import { act, useAppState } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
 import { useCountUp, useFlip, useStagger } from '../app/motion.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
+import { DebriefDialog } from '../components/Debrief.tsx'
 import { Page } from '../components/Shell.tsx'
+import { findGoal, tagLabel } from '../data/coaching.ts'
 import { Button, EmptyState, IconButton, List, SectionTitle } from '../components/ui.tsx'
 import { formatDay, formatRate, formatRecord } from '../lib/format.ts'
 import { sheetRoute } from '../lib/lane.ts'
@@ -35,6 +37,7 @@ export function StatsPage() {
   const games = useMemo(() => liveGames(state), [state])
   const [sort, setSort] = useState<{ key: SortKey; desc: boolean }>({ key: 'games', desc: true })
   const [shown, setShown] = useState(RECENT_PAGE)
+  const [editing, setEditing] = useState<string | null>(null)
   const tableBody = useFlip<HTMLTableSectionElement>()
   const recent = useFlip<HTMLUListElement>()
   useStagger(recent)
@@ -207,8 +210,10 @@ export function StatsPage() {
                       <span className="gamerow__names">{enemies.map(championName).join(' + ')}</span>
                     </span>
                   )}
+                  <DebriefLine game={g} />
                 </span>
               </Link>
+              <IconButton icon="edit" label={`${g.tags ? 'Modifier le' : 'Faire le'} débrief : ${gameLabel(g)}`} onClick={() => setEditing(g.id)} />
               <IconButton icon="trash" label={`Supprimer la partie ${gameLabel(g)}`} onClick={() => remove(g)} />
             </li>
           )
@@ -221,7 +226,24 @@ export function StatsPage() {
           </Button>
         </p>
       )}
+      <DebriefDialog gameId={editing} onClose={() => setEditing(null)} />
     </Page>
+  )
+}
+
+/** Ce que dit le débrief d'une partie : erreurs, point positif, objectif, note. */
+function DebriefLine({ game }: { game: GameRecord }) {
+  const goal = findGoal(game.goal)
+  const parts = [
+    ...(game.tags ?? []).map(tagLabel),
+    ...(goal && game.goalKept !== undefined ? [`objectif ${game.goalKept ? 'tenu' : 'manqué'}`] : []),
+  ]
+  if (parts.length === 0 && !game.note) return null
+  return (
+    <span className="gamerow__debrief">
+      {parts.join(' · ')}
+      {game.note && <span className="gamerow__note">« {game.note} »</span>}
+    </span>
   )
 }
 

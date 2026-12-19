@@ -1170,6 +1170,21 @@
   font-weight: 550;
   color: var(--text-2);
 }
+.gamerow__debrief {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  color: var(--text-3);
+}
+.gamerow__note {
+  display: block;
+  font-style: italic;
+  color: var(--text-2);
+}
+.gamerow .icon-btn {
+  color: var(--text-3);
+}
 .bestworst {
   display: grid;
   gap: 0 1.5rem;

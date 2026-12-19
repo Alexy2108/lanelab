@@ -25,6 +25,7 @@ import {
 } from '../lib/summoners.ts'
 import type { Slot, TimerId, TimersState } from '../lib/summoners.ts'
 import { GameNotes } from './sheet/Notes.tsx'
+import { useGameLogger } from './sheet/Result.tsx'
 
 const LONG_PRESS_MS = 550
 /** Un chrono lancé depuis moins longtemps que ça vient d'être touché : on le montre (éclair sur la touche). */
@@ -61,6 +62,7 @@ export function GamePage({ me, lane }: { me?: string | undefined; lane: LaneEntr
       <main id="main" className="game__main" tabIndex={-1}>
         {hasLane && <GameEssentials me={me} lane={lane} />}
         <SummonerTimers />
+        {hasLane && <GameEnd me={me} lane={lane} />}
       </main>
     </div>
   )
@@ -139,6 +141,40 @@ function GameSheet({ sheet, kit }: { sheet: Matchup; kit: SlimKit | undefined })
         })}
       </ul>
     </>
+  )
+}
+
+// ───────────────────────────── fin de la game ──────────────────────────────
+
+/** Le résultat en un toucher, puis le débrief express, sans quitter le mode en game. */
+function GameEnd({ me, lane }: { me: string; lane: LaneEntry[] }) {
+  const logger = useGameLogger(me, enemiesOf(lane))
+  const [last, setLast] = useState<{ n: number; win: boolean } | null>(null)
+  const log = (win: boolean) => {
+    logger.log(win)
+    setLast({ n: (last?.n ?? 0) + 1, win })
+  }
+  return (
+    <section className="gend" aria-labelledby="gend-title">
+      <h2 id="gend-title" className="gend__title">
+        Fin de la game
+      </h2>
+      <div className="result__buttons">
+        <button type="button" className="result__btn result__btn--win" onClick={() => log(true)}>
+          <span className={last?.win ? 'result__icon is-pop' : 'result__icon'} key={`w${last?.win ? last.n : 0}`}>
+            <Icon name="check" />
+          </span>
+          Victoire
+        </button>
+        <button type="button" className="result__btn result__btn--loss" onClick={() => log(false)}>
+          <span className={last && !last.win ? 'result__icon is-pop' : 'result__icon'} key={`l${last && !last.win ? last.n : 0}`}>
+            <Icon name="cross" />
+          </span>
+          Défaite
+        </button>
+      </div>
+      {logger.dialog}
+    </section>
   )
 }
 

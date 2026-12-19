@@ -77,3 +77,18 @@ export function typo(text: string): string {
       `${before}‑${t ? 't‑' : ''}${pronoun}`,
     )
 }
+
+const TIER_NAMES: Record<string, string> = {
+  iron: 'Fer', bronze: 'Bronze', silver: 'Argent', gold: 'Or', platinum: 'Platine', emerald: 'Émeraude',
+  diamond: 'Diamant', master: 'Maître', grandmaster: 'Grand Maître', challenger: 'Challenger',
+}
+const DIVISIONS = ['', 'I', 'II', 'III', 'IV']
+
+/** "gold", 4 → "Or IV" ; à partir de Maître, sans division. */
+export function formatTier(tier: string, div: number): string {
+  const name = TIER_NAMES[tier] ?? tier
+  return ['master', 'grandmaster', 'challenger'].includes(tier) ? name : `${name} ${DIVISIONS[div] ?? ''}`.trim()
+}
+
+/** "Or IV · 57 LP". */
+export const formatRank = (rank: { tier: string; div: number; lp: number }): string => `${formatTier(rank.tier, rank.div)} · ${rank.lp}${NBSP}LP`

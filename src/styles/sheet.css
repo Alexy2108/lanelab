@@ -834,3 +834,10 @@ button.spell__name svg {
 .notes__hint {
   margin-top: 0.5rem;
 }
+.result__tags {
+  display: block;
+  margin: -0.125rem 0 0.375rem;
+  font-size: 0.75rem;
+  color: var(--text-3);
+  line-height: 1.35;
+}

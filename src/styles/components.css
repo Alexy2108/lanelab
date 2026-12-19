@@ -1069,3 +1069,201 @@ button.list__row:active {
   box-shadow: inset 0 0 0 2px var(--accent);
   outline: none;
 }
+
+/* ── Champ d'une ligne ── */
+.input {
+  display: block;
+  width: 100%;
+  min-height: var(--tap);
+  padding: 0 0.875rem;
+  border: 0;
+  border-radius: var(--r-s);
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+  color: var(--text);
+  font-size: 1rem;
+  transition: box-shadow var(--fast);
+}
+.input::placeholder {
+  color: var(--text-3);
+  opacity: 1;
+}
+.input:focus {
+  box-shadow: inset 0 0 0 2px var(--accent);
+  outline: none;
+}
+
+/* ── Saisie d'un rang ── */
+.rankinput {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.rankinput__tier select {
+  min-height: var(--tap);
+  padding: 0 2rem 0 0.875rem;
+  font-size: 0.9375rem;
+}
+.rankinput__lp {
+  display: flex;
+  align-items: center;
+  border-radius: var(--r-full);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+}
+.rankinput__lp input {
+  width: 3.25rem;
+  height: var(--tap);
+  border: 0;
+  background: none;
+  color: var(--text);
+  font-size: 1.0625rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.rankinput__lp input:focus {
+  outline: none;
+}
+.rankinput__lp:focus-within {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.rankinput__unit {
+  margin: 0 0.25rem 0 0.25rem;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  color: var(--text-3);
+}
+
+/* ── Débrief express ── */
+.debrief {
+  display: flex;
+  flex-direction: column;
+  gap: 1.125rem;
+}
+.debrief fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.debrief__game {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-weight: 600;
+}
+.debrief__block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.debrief__label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  padding: 0;
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.debrief__count {
+  letter-spacing: 0;
+}
+.debrief__goal {
+  margin: -0.125rem 0 0.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.debrief__yesno {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+.debrief__chips {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+.debrief__chips--plus {
+  margin-top: 0.5rem;
+}
+/* Grosses puces : une erreur, un toucher. Le texte peut passer sur deux lignes. */
+.dchip {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.4375rem;
+  min-height: 3rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--r-s);
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--line);
+  color: var(--text-2);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: left;
+  text-wrap: balance;
+  transition: scale var(--slower) var(--spring), background var(--fast), color var(--fast), box-shadow var(--fast), opacity var(--fast);
+}
+.dchip:active:not(:disabled) {
+  scale: 0.95;
+  transition-duration: 60ms;
+}
+.dchip[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--text);
+  box-shadow: inset 0 0 0 2px var(--accent);
+  animation: dchip-on 260ms var(--spring);
+}
+.dchip:disabled {
+  opacity: 0.4;
+}
+.dchip--plus,
+.dchip--yes,
+.dchip--no {
+  justify-content: center;
+}
+.dchip--plus {
+  grid-column: 1 / -1;
+}
+.dchip--plus[aria-pressed='true'],
+.dchip--yes[aria-pressed='true'] {
+  background: var(--go-soft);
+  color: var(--go);
+  box-shadow: inset 0 0 0 2px var(--go);
+}
+.dchip--no[aria-pressed='true'] {
+  background: var(--danger-soft);
+  color: var(--danger);
+  box-shadow: inset 0 0 0 2px var(--danger);
+}
+@keyframes dchip-on {
+  40% {
+    scale: 1.04;
+  }
+}
+@media (hover: hover) {
+  .dchip:hover:not(:disabled) {
+    color: var(--text);
+  }
+}
+.debrief__lp {
+  align-self: flex-start;
+  min-height: var(--tap);
+}
+.debrief__actions {
+  position: sticky;
+  bottom: calc(-1.5rem - var(--safe-b));
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 -1.25rem calc(-1.5rem - var(--safe-b));
+  padding: 0.75rem 1.25rem calc(0.75rem + var(--safe-b));
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
