@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import {
-  addGame, countNew, deleteGame, emptyState, favoriteKeys, gameMatchupKeys, gamesForLane, gamesForMatchup,
+  addGame, addNote, deleteNote, deleteRank, editNote, liveNotes, liveRanks, notedKeys, notesFor, rankForGame, rankValue,
+  restoreNote, restoreRank, setDebrief, setGoal, setRank, STATE_VERSION, countNew, deleteGame, emptyState, favoriteKeys, gameMatchupKeys, gamesForLane, gamesForMatchup,
   isFavorite, liveGames, matchupKey, mergeStates, migrate, parseImport, parseMatchupKey, recentKeys,
   recordsByChampion, recordsByMatchup, restoreGame, saveReview, deleteReview, restoreReview, liveReviews, setCard, tally,
   toExportFile, toggleFavorite, touchRecent, winrate,
@@ -140,8 +141,8 @@ describe('mergeStates', () => {
     const twice = mergeStates(once, parseImport(file)!)
     expect(twice).toEqual(once)
     expect(liveGames(twice)).toHaveLength(3)
-    expect(countNew(once, parseImport(file)!)).toEqual({ games: 0, favorites: 0, cards: 0, reviews: 0 })
-    expect(countNew(emptyState(), parseImport(file)!)).toEqual({ games: 3, favorites: 1, cards: 0, reviews: 0 })
+    expect(countNew(once, parseImport(file)!)).toEqual({ games: 0, favorites: 0, cards: 0, reviews: 0, notes: 0, ranks: 0 })
+    expect(countNew(emptyState(), parseImport(file)!)).toEqual({ games: 3, favorites: 1, cards: 0, reviews: 0, notes: 0, ranks: 0 })
   })
 })
 
@@ -170,7 +171,7 @@ describe('migrate', () => {
       favorites: [KA],
     }
     const s = migrate(v0, 777)
-    expect(s.version).toBe(1)
+    expect(s.version).toBe(2)
     expect(s.games.a).toEqual({ id: 'a', ts: 5, me: 'Zed', enemies: { mid: 'Ahri' }, win: false, updatedAt: 5 })
     expect(s.favorites[KA]).toEqual({ on: true, updatedAt: 777 })
   })
@@ -188,5 +189,138 @@ describe('parseImport', () => {
     expect(parseImport('pas du json')).toBeNull()
     expect(parseImport('{"foo": 1}')).toBeNull()
     expect(parseImport('[1,2]')).toBeNull()
+  })
+})
+
+describe('version 2 : débrief, notes, rangs, objectif', () => {
+  /** Un état tel qu'il est sur le téléphone du joueur avant cette version (format 1). */
+  const PHONE_V1 = {
+    version: 1,
+    games: {
+      g1: { id: 'g1', ts: 1000, me: 'Katarina', enemies: { mid: 'Ahri' }, win: true, updatedAt: 1000 },
+      g2: { id: 'g2', ts: 2000, me: 'Twitch', enemies: { adc: 'Caitlyn', support: 'Leona' }, win: false, updatedAt: 2000 },
+      g3: { id: 'g3', ts: 2500, me: 'Zed', enemies: { mid: 'Yasuo' }, win: false, updatedAt: 2600, deleted: true },
+    },
+    favorites: { [KA]: { on: true, updatedAt: 1500 }, 'Zed/mid/Yasuo': { on: false, updatedAt: 1700 } },
+    recents: { [KA]: { ts: 1600, updatedAt: 1600 } },
+    cards: { 'x:danger:Katarina/mid/Ahri': { box: 3, due: 9000, seen: 4, known: 3, updatedAt: 3000 } },
+    reviews: { r1: { id: 'r1', ts: 2100, gameId: 'g2', answers: { 'fin-de-lane': 1 }, updatedAt: 2100 } },
+  }
+
+  it('migre un état du téléphone (format 1) sans rien perdre', () => {
+    const s = migrate(JSON.parse(JSON.stringify(PHONE_V1)))
+    expect(s.version).toBe(STATE_VERSION)
+    expect(STATE_VERSION).toBe(2)
+    const { version: _v, ...rest } = PHONE_V1
+    expect({ ...s, version: 1 }).toEqual({ ...rest, version: 1, notes: {}, ranks: {}, goal: { id: null, updatedAt: 0 } })
+    // Et la migration est stable : relire l'état migré ne change rien.
+    expect(migrate(JSON.parse(JSON.stringify(s)))).toEqual(s)
+  })
+
+  it('enregistre le patch et l’objectif avec la partie, puis le débrief', () => {
+    let s = setGoal(emptyState(), 'balise', 10)
+    s = addGame(s, { me: 'Katarina', enemies: { mid: 'Ahri' }, win: false, patch: '26.24', goal: s.goal.id }, 20, 'g')
+    expect(s.games.g).toMatchObject({ patch: '26.24', goal: 'balise' })
+    expect(s.games.g?.tags).toBeUndefined()
+    s = setDebrief(s, 'g', { tags: ['gank-sans-ward', 'recall', 'recall'], note: '  Pas de balise à 3:10  ', goalKept: false }, 30)
+    expect(s.games.g).toMatchObject({ tags: ['gank-sans-ward', 'recall'], note: 'Pas de balise à 3:10', goalKept: false, updatedAt: 30 })
+    // Corriger le débrief : la note vide disparaît, la réponse à l'objectif aussi si elle est retirée.
+    s = setDebrief(s, 'g', { tags: [], note: ' ' }, 40)
+    expect(s.games.g).toEqual({ id: 'g', ts: 20, me: 'Katarina', enemies: { mid: 'Ahri' }, win: false, patch: '26.24', goal: 'balise', tags: [], updatedAt: 40 })
+    // Sans objectif, « tenu » n'est pas gardé.
+    const t = setDebrief(addGame(emptyState(), { me: 'Zed', enemies: {}, win: true }, 1, 'z'), 'z', { tags: [], goalKept: true }, 2)
+    expect(t.games.z?.goalKept).toBeUndefined()
+    expect(setDebrief(s, 'inconnue', { tags: [] }, 50)).toBe(s)
+  })
+
+  it('écrit, corrige, supprime et restaure une note', () => {
+    let s = addNote(emptyState(), { key: KA, text: '  Elle garde le Charme pour mon E.  ', patch: '26.24' }, 100, 'n1')
+    expect(s.notes.n1).toEqual({ id: 'n1', key: KA, text: 'Elle garde le Charme pour mon E.', ts: 100, patch: '26.24', updatedAt: 100 })
+    expect(addNote(s, { key: KA, text: '   ' }, 110)).toBe(s)
+    s = editNote(s, 'n1', 'Elle garde le Charme pour mon Shunpo.', 200)
+    expect(s.notes.n1).toMatchObject({ ts: 100, updatedAt: 200, text: 'Elle garde le Charme pour mon Shunpo.' })
+    expect(editNote(s, 'n1', 'Elle garde le Charme pour mon Shunpo.', 300)).toBe(s)
+    s = addNote(s, { key: 'Zed/mid/Yasuo', text: 'Mur de vent sur mon Q.' }, 150, 'n2')
+    expect(liveNotes(s).map((n) => n.id)).toEqual(['n2', 'n1'])
+    expect(notesFor(s, [KA]).map((n) => n.id)).toEqual(['n1'])
+    expect([...notedKeys(s)].sort()).toEqual([KA, 'Zed/mid/Yasuo'])
+    s = deleteNote(s, 'n1', 400)
+    expect(notesFor(s, [KA])).toEqual([])
+    expect(notedKeys(s).has(KA)).toBe(false)
+    s = restoreNote(s, 'n1', 500)
+    expect(notesFor(s, [KA])[0]).toMatchObject({ id: 'n1', updatedAt: 500 })
+    // Vider le texte d'une note la supprime.
+    expect(editNote(s, 'n2', '', 600).notes.n2?.deleted).toBe(true)
+  })
+
+  it('note un rang, le remplace pour la même partie et calcule sa valeur', () => {
+    let s = setRank(emptyState(), { tier: 'gold', div: 4, lp: 40, gameId: 'g1' }, 100, 'k1')
+    s = setRank(s, { tier: 'gold', div: 4, lp: 61, gameId: 'g1' }, 200, 'autre')
+    expect(Object.keys(s.ranks)).toEqual(['k1'])
+    expect(rankForGame(s, 'g1')).toMatchObject({ lp: 61, ts: 100, updatedAt: 200 })
+    s = setRank(s, { tier: 'master', div: 3, lp: 120 }, 300, 'k2')
+    expect(s.ranks.k2).toMatchObject({ tier: 'master', div: 1, lp: 120 })
+    expect(liveRanks(s).map((r) => r.id)).toEqual(['k1', 'k2'])
+    expect(rankValue({ tier: 'iron', div: 4, lp: 0 })).toBe(0)
+    expect(rankValue({ tier: 'gold', div: 4, lp: 61 })).toBe(1261)
+    expect(rankValue({ tier: 'gold', div: 1, lp: 100 })).toBe(1600)
+    expect(rankValue({ tier: 'master', div: 1, lp: 120 })).toBe(2920)
+    expect(rankValue({ tier: 'challenger', div: 1, lp: 900 })).toBe(3700)
+    s = deleteRank(s, 'k2', 400)
+    expect(liveRanks(s)).toHaveLength(1)
+    expect(restoreRank(s, 'k2', 500).ranks.k2?.deleted).toBeUndefined()
+  })
+
+  it('l’objectif est un registre : la dernière écriture gagne', () => {
+    const a = setGoal(emptyState(), 'balise', 100)
+    const b = setGoal(emptyState(), 'recall', 200)
+    expect(mergeStates(a, b).goal).toEqual({ id: 'recall', updatedAt: 200 })
+    expect(mergeStates(b, a).goal).toEqual({ id: 'recall', updatedAt: 200 })
+    expect(setGoal(a, 'balise', 300)).toBe(a)
+    expect(setGoal(a, null, 300).goal).toEqual({ id: null, updatedAt: 300 })
+  })
+
+  it('fusion pure, commutative et idempotente avec toutes les nouveautés', () => {
+    let a = migrate(JSON.parse(JSON.stringify(PHONE_V1)))
+    a = addNote(a, { key: KA, text: 'Note du téléphone' }, 5000, 'n1')
+    a = setDebrief(a, 'g1', { tags: ['recall'] }, 5100)
+    a = setRank(a, { tier: 'gold', div: 4, lp: 10 }, 5200, 'k1')
+    let b = migrate(JSON.parse(JSON.stringify(PHONE_V1)))
+    b = editNote(addNote(b, { key: KA, text: 'Note du PC' }, 5000, 'n2'), 'n2', 'Note du PC, corrigée', 6000)
+    b = setDebrief(b, 'g1', { tags: ['ulti-vide'], note: 'Ultime trop tôt' }, 5300)
+    b = setGoal(b, 'ulti', 5400)
+    const frozenA = JSON.stringify(a)
+    const m = mergeStates(a, b)
+    expect(JSON.stringify(a)).toBe(frozenA)
+    expect(m).toEqual(mergeStates(b, a))
+    expect(mergeStates(m, a)).toEqual(m)
+    expect(mergeStates(m, m)).toEqual(m)
+    expect(m.games.g1).toMatchObject({ tags: ['ulti-vide'], note: 'Ultime trop tôt' })
+    expect(Object.keys(m.notes).sort()).toEqual(['n1', 'n2'])
+    expect(m.ranks.k1?.lp).toBe(10)
+    expect(m.goal.id).toBe('ulti')
+  })
+
+  it('l’export et l’import portent tout, et le nettoyage jette ce qui est cassé', () => {
+    let s = sample()
+    s = addNote(s, { key: KA, text: 'Ma note', patch: '26.24' }, 100, 'n1')
+    s = setDebrief(s, 'g1', { tags: ['recall'], note: 'court' }, 200)
+    s = setRank(s, { tier: 'gold', div: 3, lp: 5, gameId: 'g1' }, 300, 'k1')
+    s = setGoal(s, 'balise', 400)
+    const back = parseImport(JSON.stringify(toExportFile(s, 1)))!
+    expect(back).toEqual(s)
+    expect(countNew(emptyState(), back)).toEqual({ games: 3, favorites: 1, cards: 0, reviews: 0, notes: 1, ranks: 1 })
+    expect(parseImport(JSON.stringify({ notes: {} }))).toEqual(emptyState())
+    const dirty = migrate({
+      ...JSON.parse(JSON.stringify(s)),
+      games: { x: { id: 'x', ts: 1, me: 'Zed', enemies: {}, win: true, patch: 'v26', tags: 'recall', note: 42, goal: '', goalKept: 'oui' } },
+      notes: { a: { id: 'a', key: 'pas une clé', text: 'x', ts: 1 }, b: { id: 'b', key: KA, text: '   ', ts: 1 }, c: { id: 'c', key: KA, text: 'ok', ts: 1 } },
+      ranks: { r: { id: 'r', ts: 1, tier: 'bois', div: 4, lp: 1 }, q: { id: 'q', ts: 1, tier: 'gold', div: 9, lp: 140 } },
+      goal: { id: 42, updatedAt: 'hier' },
+    })
+    expect(dirty.games.x).toEqual({ id: 'x', ts: 1, me: 'Zed', enemies: {}, win: true, updatedAt: 1 })
+    expect(Object.keys(dirty.notes)).toEqual(['c'])
+    expect(dirty.ranks).toEqual({ q: { id: 'q', ts: 1, tier: 'gold', div: 1, lp: 100, updatedAt: 1 } })
+    expect(dirty.goal).toEqual({ id: null, updatedAt: 0 })
   })
 })

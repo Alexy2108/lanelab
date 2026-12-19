@@ -9,7 +9,7 @@ import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
 import { typo } from '../lib/format.ts'
 import { Button, Dialog, SectionTitle, Segmented, Switch } from '../components/ui.tsx'
-import { countNew, emptyState, liveGames, liveReviews, mergeStates, parseImport, toExportFile } from '../lib/state.ts'
+import { countNew, emptyState, liveGames, liveNotes, liveReviews, mergeStates, parseImport, toExportFile } from '../lib/state.ts'
 
 const RIOT_NOTICE =
   "Lanelab n'est pas approuvé par Riot Games et ne reflète pas les opinions de Riot Games ni de quiconque impliqué officiellement dans la production ou la gestion des propriétés de Riot Games. Riot Games et toutes les propriétés associées sont des marques commerciales ou des marques déposées de Riot Games, Inc."
@@ -34,6 +34,7 @@ export function SettingsPage() {
   const favorites = Object.values(state.favorites).filter((f) => f.on).length
   const cards = Object.keys(state.cards).length
   const reviews = liveReviews(state).length
+  const notes = liveNotes(state).length
 
   const makeFile = (): File => {
     const now = new Date()
@@ -81,6 +82,8 @@ export function SettingsPage() {
       fresh.favorites && `${fresh.favorites} favori${fresh.favorites > 1 ? 's' : ''}`,
       fresh.cards && `${fresh.cards} carte${fresh.cards > 1 ? 's' : ''} de quiz`,
       fresh.reviews && `${fresh.reviews} bilan${fresh.reviews > 1 ? 's' : ''}`,
+      fresh.notes && `${fresh.notes} note${fresh.notes > 1 ? 's' : ''}`,
+      fresh.ranks && `${fresh.ranks} rang${fresh.ranks > 1 ? 's' : ''} noté${fresh.ranks > 1 ? 's' : ''}`,
     ].filter(Boolean)
     toast(parts.length ? `Import fusionné : ${parts.join(', ')}` : 'Rien de nouveau dans ce fichier')
   }
@@ -164,7 +167,7 @@ export function SettingsPage() {
       <div className="card stack">
         <p className="num">
           {games} partie{games > 1 ? 's' : ''} · {favorites} favori{favorites > 1 ? 's' : ''} · {cards} carte{cards > 1 ? 's' : ''} de quiz vue
-          {cards > 1 ? 's' : ''} · {reviews} bilan{reviews > 1 ? 's' : ''}
+          {cards > 1 ? 's' : ''} · {reviews} bilan{reviews > 1 ? 's' : ''} · {notes} note{notes > 1 ? 's' : ''}
         </p>
         <p className="muted small">
           Tout est enregistré sur cet appareil. Exporte un fichier pour le sauvegarder ou le transférer : l'import fusionne sans créer de doublon.
@@ -205,7 +208,7 @@ export function SettingsPage() {
       </div>
       <Dialog open={confirmReset} onClose={() => setConfirmReset(false)} title="Tout effacer ?">
         <div className="stack">
-          <p>Tes parties, favoris, bilans et ta progression au quiz seront supprimés de cet appareil. Pense à exporter avant.</p>
+          <p>Tes parties et leurs débriefs, tes favoris, notes, rangs, bilans et ta progression au quiz seront supprimés de cet appareil. Pense à exporter avant.</p>
           <div className="row">
             <Button
               variant="danger"
