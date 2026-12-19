@@ -44,6 +44,17 @@
     "note": "2026-12, patch 26.17"
   },
   {
+    "id": "avarice-mobafire-jinx-26-24",
+    "title": "Jinx No1 West 2 Season Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/jinx-no1-west-2-season-guide-654209",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Avarice Gr",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "brokenmeta-twitch-26-24",
     "title": "Twitch ADC Build & Guide (brokenmeta.gg)",
     "url": "https://brokenmeta.gg/en/league/guide/twitch/",
@@ -140,6 +151,17 @@
     ],
     "author": "Emiru",
     "note": "2021-02, patch S11, Diamond 2 peak, top-100 Jinx Aug 2019"
+  },
+  {
+    "id": "eneshan-mobafire-samira-s16",
+    "title": "S16 Samira rank 1 guide by eneshan (Mobafire 636912)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s16-samira-rank-1-guide-by-eneshan-636912",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "klanter (guide attribué à eneshan)",
+    "note": "2026-08, patch unknown (Season 16, mis à jour le 27 août 2026)"
   },
   {
     "id": "esportsgg-locke-kit",
@@ -450,6 +472,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lol-wiki-jinx",
+    "title": "League of Legends Wiki : Jinx",
+    "url": "https://wiki.leagueoflegends.com/en-us/Jinx",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.21"
+  },
+  {
     "id": "lol-wiki-kassadin",
     "title": "Kassadin (League of Legends Wiki) : compétences",
     "url": "https://wiki.leagueoflegends.com/en-us/Kassadin",
@@ -659,6 +692,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lol-wiki-samira",
+    "title": "Samira (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Samira",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lol-wiki-seekers-armguard",
     "title": "League of Legends Wiki : Seeker's Armguard",
     "url": "https://wiki.leagueoflegends.com/en-us/Seeker%27s_Armguard",
@@ -769,6 +813,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lol-wiki-twitch",
+    "title": "Twitch (League of Legends Wiki) : compétences et historique",
+    "url": "https://wiki.leagueoflegends.com/en-us/Twitch",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lol-wiki-veigar",
     "title": "Veigar (League of Legends Wiki) : compétences",
     "url": "https://wiki.leagueoflegends.com/en-us/Veigar",
@@ -819,6 +874,17 @@
     "kind": "wiki",
     "champions": [
       "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-xayah",
+    "title": "Xayah (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Xayah",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -993,6 +1059,116 @@
     "note": "Patch 26.24, Émeraude+, relevé le 16 décembre 2026"
   },
   {
+    "id": "lolalytics-jinx-build-26-24",
+    "title": "Lolalytics : Jinx bottom build (Émeraude+)",
+    "url": "https://lolalytics.com/lol/jinx/build/",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-jinx-vs-blitzcrank-26-24",
+    "title": "Lolalytics : Jinx contre Blitzcrank (support)",
+    "url": "https://lolalytics.com/lol/jinx/vs/blitzcrank/build/?lane=bottom&vslane=support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-jinx-vs-draven-26-24",
+    "title": "Lolalytics : Jinx contre Draven",
+    "url": "https://lolalytics.com/lol/jinx/vs/draven/build/?lane=bottom&vslane=bottom",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-jinx-vs-leona-26-24",
+    "title": "Lolalytics : Jinx contre Leona (support)",
+    "url": "https://lolalytics.com/lol/jinx/vs/leona/build/?lane=bottom&vslane=support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-jinx-vs-lux-26-24",
+    "title": "Lolalytics : Jinx contre Lux (support)",
+    "url": "https://lolalytics.com/lol/jinx/vs/lux/build/?lane=bottom&vslane=support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-jinx-vs-nami-26-24",
+    "title": "Lolalytics : Jinx contre Nami (support)",
+    "url": "https://lolalytics.com/lol/jinx/vs/nami/build/?lane=bottom&vslane=support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-jinx-vs-nautilus-26-24",
+    "title": "Lolalytics : Jinx contre Nautilus (support)",
+    "url": "https://lolalytics.com/lol/jinx/vs/nautilus/build/?lane=bottom&vslane=support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-jinx-vs-rell-26-24",
+    "title": "Lolalytics : Jinx contre Rell (support)",
+    "url": "https://lolalytics.com/lol/jinx/vs/rell/build/?lane=bottom&vslane=support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-jinx-vs-velkoz-26-24",
+    "title": "Lolalytics : Jinx contre Vel'Koz (support)",
+    "url": "https://lolalytics.com/lol/jinx/vs/velkoz/build/?lane=bottom&vslane=support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-jinx-vs-xerath-26-24",
+    "title": "Lolalytics : Jinx contre Xerath (support)",
+    "url": "https://lolalytics.com/lol/jinx/vs/xerath/build/?lane=bottom&vslane=support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lolalytics-katarina-vs-cassiopeia",
     "title": "Lolalytics : Katarina vs Cassiopeia (mid), Émeraude+",
     "url": "https://lolalytics.com/lol/katarina/vs/cassiopeia/build/",
@@ -1026,6 +1202,39 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolalytics-samira-build-26-24",
+    "title": "Lolalytics : Samira bottom build (Émeraude+), et pages vs Lulu et vs Xerath support",
+    "url": "https://lolalytics.com/lol/samira/build/",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolstats-jinx-synergies-26-24",
+    "title": "lolstats.gg : synergies de Jinx (Platine+)",
+    "url": "https://lolstats.gg/champions/jinx/synergies",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "lolstats.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolstats-samira-patch-notes",
+    "title": "Samira patch notes history (lolstats.gg)",
+    "url": "https://lolstats.gg/champions/samira/patch-notes",
+    "kind": "official",
+    "champions": [
+      "Samira"
+    ],
+    "author": "lolstats.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "makilov-mobafire-naafiri",
     "title": "[26.22] Naafiri Mid/Jungle Guide",
     "url": "https://www.mobafire.com/league-of-legends/build/26-08-naafiri-mid-guide-651889",
@@ -1056,6 +1265,50 @@
       "Akali"
     ],
     "author": "Metabot",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "metabot-jinx-synergies-26-24",
+    "title": "metabot.gg : synergies de Jinx (tous rangs)",
+    "url": "https://metabot.gg/en/league/champion/Jinx/synergies?build=3",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "metabot.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "metabot-samira-runes-26-22",
+    "title": "Metabot : Samira bot, pages de runes complètes",
+    "url": "https://metabot.gg/en/league/champion/Samira/runes?build=3",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Metabot",
+    "note": "2026-11, patch 26.22"
+  },
+  {
+    "id": "metasrc-samira-adc-26-24",
+    "title": "METAsrc : Samira ADC build et synergies (tous rangs)",
+    "url": "https://www.metasrc.com/lol/build/samira/adc",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "METAsrc",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "metasrc-samira-runes-26-24",
+    "title": "METAsrc : Samira, combinaisons de runes (tous rangs)",
+    "url": "https://www.metasrc.com/lol/champions/samira/runes",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "METAsrc",
     "note": "2026-12, patch 26.24"
   },
   {
@@ -1179,6 +1432,17 @@
     "note": "2025-12, patch 15.24"
   },
   {
+    "id": "mobalytics-jinx-build-26-23",
+    "title": "Mobalytics : Jinx ADC build",
+    "url": "https://mobalytics.gg/lol/champions/jinx/build",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.23"
+  },
+  {
     "id": "mobalytics-katarina-build-26-1",
     "title": "Mobalytics : Katarina mid builds",
     "url": "https://mobalytics.gg/lol/champions/katarina/build/mid",
@@ -1217,6 +1481,17 @@
     "kind": "stats",
     "champions": [
       "Katarina"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "mobalytics-samira-build-26-24",
+    "title": "Mobalytics : Samira build (Émeraude+)",
+    "url": "https://mobalytics.gg/lol/champions/samira/build",
+    "kind": "stats",
+    "champions": [
+      "Samira"
     ],
     "author": "Mobalytics",
     "note": "2026-12, patch 26.24"
@@ -1321,12 +1596,122 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "opgg-jinx-adc-26-24",
+    "title": "OP.GG : Jinx ADC, runes, objets et ordre des sorts (Émeraude+)",
+    "url": "https://www.op.gg/champions/jinx/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-jinx-items-26-24",
+    "title": "OP.GG : Jinx ADC, objets (Émeraude+)",
+    "url": "https://op.gg/da/lol/champions/Jinx/items/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-jinx-synergies-26-24",
+    "title": "OP.GG : synergies de Jinx ADC avec les supports (Émeraude+)",
+    "url": "https://www.op.gg/champions/jinx/synergies/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-jinx-vs-draven-26-24",
+    "title": "OP.GG : Jinx contre Draven",
+    "url": "https://op.gg/lol/champions/jinx/build/adc?target_champion=draven",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-jinx-vs-kogmaw-26-24",
+    "title": "OP.GG : Jinx contre Kog'Maw",
+    "url": "https://op.gg/lol/champions/jinx/build/adc?target_champion=kogmaw",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-jinx-vs-twitch-26-24",
+    "title": "OP.GG : Jinx contre Twitch",
+    "url": "https://op.gg/lol/champions/jinx/build/adc?target_champion=twitch",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "opgg-katarina-mid-26-24",
     "title": "OP.GG : Katarina mid, runes et objets (Émeraude+)",
     "url": "https://op.gg/lol/champions/katarina/build/mid",
     "kind": "stats",
     "champions": [
       "Katarina"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-samira-adc-26-24",
+    "title": "OP.GG : Samira bottom, runes, sorts, départs, bottes et objets (Émeraude+)",
+    "url": "https://www.op.gg/champions/samira/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-samira-runes-26-24",
+    "title": "OP.GG : Samira bottom, pages de runes par arbre secondaire",
+    "url": "https://op.gg/lol/champions/samira/runes/adc",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-twitch-adc-26-24",
+    "title": "OP.GG : Twitch ADC, runes, objets et ordre des sorts (Émeraude+)",
+    "url": "https://www.op.gg/champions/twitch/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-twitch-synergies-26-24",
+    "title": "OP.GG : Twitch ADC, synergies avec les supports alliés",
+    "url": "https://www.op.gg/champions/twitch/synergies/adc",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
     ],
     "author": "OP.GG",
     "note": "2026-12, patch 26.24"
@@ -1352,6 +1737,17 @@
     ],
     "author": "PrincipeQ",
     "note": "2026-08-11, patch 26.15"
+  },
+  {
+    "id": "progameguides-samira-ult-interactions",
+    "title": "All Samira's Ultimate interactions in League of Legends",
+    "url": "https://progameguides.com/lol/all-samiras-ultimate-interactions-in-league-of-legends/",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Pro Game Guides",
+    "note": "2021-10, patch 11.20"
   },
   {
     "id": "riot-dev-s1-2027",
@@ -1401,6 +1797,17 @@
     "note": "2022-02-12 (last update stated 12/02/2022), patch Season 12 (2022), very old, unknown (sheet gives none)"
   },
   {
+    "id": "rowzkit-mobafire-twitch-26-24",
+    "title": "26.24 Best AP & AD Twitch Build and Guide (Mobafire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-24-best-ap-amp-ad-twitch-build-and-guide-updated-for-every-new-patch-649594",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "rowzkit",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "sephyrixx-mobafire-locke",
     "title": "Only Locke guide you ll ever need (Mobafire)",
     "url": "https://www.mobafire.com/league-of-legends/build/only-locke-guide-youll-ever-need-lt-3-652592",
@@ -1421,6 +1828,17 @@
     ],
     "author": "Skill-Capped (écrit par des joueurs Challenger, non nommés)",
     "note": "2026-12, patch 26.23"
+  },
+  {
+    "id": "skill-capped-jinx-26-24",
+    "title": "Skill Capped : Jinx ADC build 26.24",
+    "url": "https://www.skill-capped.com/lol/guides/builds/jinx/adc",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "skill-capped-katarina-26-23",
@@ -1543,6 +1961,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "ugg-jinx-adc-26-24",
+    "title": "U.GG : Jinx ADC build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/jinx/build",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-katarina-mid-26-24",
     "title": "U.GG : Katarina mid build, variantes AD et On Hit",
     "url": "https://u.gg/lol/champions/katarina/build/mid",
@@ -1587,6 +2016,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "ugg-samira-adc-26-24",
+    "title": "U.GG : Samira ADC build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/samira/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-sion-mid-26-21",
     "title": "U.GG : Sion mid build (Émeraude+)",
     "url": "https://u.gg/lol/champions/Sion/build/mid",
@@ -1596,6 +2036,17 @@
     ],
     "author": "U.GG",
     "note": "2026-10, patch 26.21"
+  },
+  {
+    "id": "ugg-twitch-adc-26-24",
+    "title": "U.GG : Twitch build (ADC), patch 26.24",
+    "url": "https://u.gg/lol/champions/twitch/build",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "ugg-zed-mid-26-24",
@@ -1609,6 +2060,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "v1gorous1-mobafire-samira-s16",
+    "title": "Challenger Samira OTP guide, Season 16 (Mobafire 613701)",
+    "url": "https://www.mobafire.com/league-of-legends/build/challenger-samira-otp-guide-season-16-updated-613701",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "V1gorous1 (Challenger, OTP Samira)",
+    "note": "2026-09, patch unknown (Season 16, mis à jour le 7 septembre 2026)"
+  },
+  {
     "id": "v222-mobafire-26-14",
     "title": "[ALL MATCHUPS] [26.13] ZED Guide 2000LP+ EUW Challenger",
     "url": "https://www.mobafire.com/league-of-legends/build/all-matchups-26-13-zed-guide-2000lp-euw-challenger-652354",
@@ -1618,6 +2080,17 @@
     ],
     "author": "V222",
     "note": "2026-07 (updated 2026-07-17), patch 26.14, Challenger EUW (claimed, 2000 LP peak)"
+  },
+  {
+    "id": "vapora-mobafire-jinx",
+    "title": "The Comprehensive Guide To Jinx",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-comprehensive-guide-to-jinx-492531",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Vapora Dark",
+    "note": "2025-03, patch 25.06"
   },
   {
     "id": "wiki-airborne",
@@ -1664,6 +2137,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "wiki-cash-back",
+    "title": "League of Legends Wiki : Cash Back",
+    "url": "https://wiki.leagueoflegends.com/en-us/Cash_Back",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-cleanse",
     "title": "Cleanse (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Cleanse",
@@ -1681,6 +2165,29 @@
     "kind": "wiki",
     "champions": [
       "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-doran-blade",
+    "title": "League of Legends Wiki : Doran's Blade",
+    "url": "https://wiki.leagueoflegends.com/en-us/Doran%27s_Blade",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-doran-bow",
+    "title": "Doran's Bow (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Doran%27s_Bow",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -1704,12 +2211,35 @@
     "note": "2026-12"
   },
   {
+    "id": "wiki-fiendhunter-bolts",
+    "title": "Fiendhunter Bolts (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Fiendhunter_Bolts",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-first-strike",
     "title": "First Strike (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/First_Strike",
     "kind": "wiki",
     "champions": [
       "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-hexoptics-c44",
+    "title": "Hexoptics C44 (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Hexoptics_C44",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -1726,12 +2256,45 @@
     "note": "2026-07, patch 26.24"
   },
   {
+    "id": "wiki-immortal-shieldbow",
+    "title": "Immortal Shieldbow (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Immortal_Shieldbow",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-invulnerability",
     "title": "Invulnerability (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Invulnerability",
     "kind": "wiki",
     "champions": [
       "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-jinx-get-excited",
+    "title": "League of Legends Wiki : données d'Enthousiasme !",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Jinx/Get_Excited!",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-jinx-switcheroo",
+    "title": "League of Legends Wiki : données de Flip flap !",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Jinx/Switcheroo!",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -1744,6 +2307,17 @@
     "champions": [],
     "author": "League of Legends Wiki",
     "note": "2026-12"
+  },
+  {
+    "id": "wiki-lethal-tempo",
+    "title": "League of Legends Wiki : Lethal Tempo",
+    "url": "https://wiki.leagueoflegends.com/en-us/Lethal_Tempo",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "wiki-minion",
@@ -1761,6 +2335,17 @@
     "kind": "wiki",
     "champions": [
       "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-projectile",
+    "title": "Projectile (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Projectile",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -1786,12 +2371,89 @@
     "note": "2026-12"
   },
   {
+    "id": "wiki-runaans-hurricane",
+    "title": "Runaan's Hurricane (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Runaan%27s_Hurricane",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-samira-blade-whirl",
+    "title": "Template:Data Samira/Blade Whirl (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Samira/Blade_Whirl",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-samira-daredevil-impulse",
+    "title": "Template:Data Samira/Daredevil Impulse (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Samira/Daredevil_Impulse",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-samira-inferno-trigger",
+    "title": "Template:Data Samira/Inferno Trigger (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Samira/Inferno_Trigger",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-samira-wild-rush",
+    "title": "Template:Data Samira/Wild Rush (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Samira/Wild_Rush",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-shadowflame",
     "title": "Shadowflame (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Shadowflame",
     "kind": "wiki",
     "champions": [
       "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-stealth",
+    "title": "Stealth (League of Legends Wiki) : camouflage et détection",
+    "url": "https://wiki.leagueoflegends.com/en-us/Stealth",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-sudden-impact",
+    "title": "Sudden Impact (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Sudden_Impact",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -1808,12 +2470,57 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "wiki-the-collector",
+    "title": "The Collector (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/The_Collector",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-triple-tonic",
+    "title": "League of Legends Wiki : Triple Tonic",
+    "url": "https://wiki.leagueoflegends.com/en-us/Triple_Tonic",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-twitch-ability-data",
+    "title": "Template:Data Twitch (Ambush, Spray and Pray) : League of Legends Wiki",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Twitch/Ambush",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-untargetability",
     "title": "Untargetability (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Untargetability",
     "kind": "wiki",
     "champions": [
       "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-yun-tal-wildarrows",
+    "title": "League of Legends Wiki : Yun Tal Wildarrows",
+    "url": "https://wiki.leagueoflegends.com/en-us/Yun_Tal_Wildarrows",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -1838,6 +2545,28 @@
       "Zed"
     ],
     "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wunonn-mobafire-twitch-26-06",
+    "title": "Wunonn's Rank 1 Twitch Bible ADC Guide, Patch 26.06 (Mobafire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/wunonns-rank-1-twitch-bible-adc-guide-patch-26-06-645460",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Wunonn",
+    "note": "2026-03, patch 26.06"
+  },
+  {
+    "id": "yunfang-mobafire-jinx-26-24",
+    "title": "[S2026.24] Easy-to-read simple 1v9 live AMA full guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/s2026-24-easy-to-read-simple-1v9-live-ama-full-guide-updated-650672",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Yunfang",
     "note": "2026-12, patch 26.24"
   }
 ]

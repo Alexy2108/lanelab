@@ -161,7 +161,7 @@ export const RunePage = z.strictObject({
   primary: z.array(text(50)).length(3),
   secondaryTree: text(30),
   secondary: z.array(text(50)).length(2),
-  shards: z.array(text(60)).length(3),
+  shards: z.array(text(60, 2)).length(3),
 })
 
 export const StartOption = z.strictObject({

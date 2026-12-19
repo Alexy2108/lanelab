@@ -1,0 +1,427 @@
+{
+  "schema": 1,
+  "id": "Jinx",
+  "role": "adc",
+  "patch": "26.24",
+  "tagline": "Hypercarry à resets : passe la lane sans donner de kill, finis Lunettes et Runaan, et chaque élimination te relance.",
+  "identity": [
+    "Enthousiasme ! (P) : un champion, monstre épique, tour ou inhibiteur éliminé moins de 3 s après tes dégâts te donne 175 % de vitesse de déplacement sur 6 s et 25 % de vitesse d'attaque totale par cumul, au-delà du plafond, jusqu'à 5.",
+    "Flip flap ! (Q) change d'arme. Bang-Bang, le minigun, gagne de la vitesse d'attaque à chaque tir, jusqu'à 3 cumuls. Poiscaille, le lance-roquettes, gagne 100 à 200 de portée selon le rang et touche en zone, pour 20 de mana par tir.",
+    "Zap ! (W) ralentit et révèle la première cible touchée, de très loin. Pyromâcheurs ! (E) lance trois pièges : chaque champion qui marche dessus est enraciné 1,5 s. C'est ton meilleur outil contre un engage.",
+    "Super roquette de la mort ! (R) traverse la carte. Pleine puissance après 1 500 unités de vol, plus 25 à 35 % des PV manquants de la cible : elle achève, de loin.",
+    "Aucun dash ni saut. Tu ne fuis pas, tu te places : toute ta partie se joue sur la distance entre toi et leur premier contrôle."
+  ],
+  "winConditions": [
+    "Sortir de la lane sans avoir donné de kill et avec tes sbires. Jinx n'a pas besoin de gagner la lane, elle a besoin de ses deux premiers objets.",
+    "Arriver au premier gros fight avec les Lunettes Hextech C44 et l'Ouragan de Runaan : tes roquettes touchent tout leur groupe, et chaque mort relance Enthousiasme.",
+    "Jouer chaque teamfight derrière ta frontline. Tu tapes le plus proche, ton équipe fait les kills, ton passif te donne la vitesse pour finir le reste.",
+    "Transformer chaque fight gagné en tours et inhibiteurs : Enthousiasme se déclenche aussi sur les bâtiments, tu enchaînes sans rentrer à la base."
+  ],
+  "strengths": [
+    "Resets : chaque élimination donne vitesse de déplacement et vitesse d'attaque au-delà du plafond, jusqu'à 5 cumuls",
+    "Roquettes à longue portée qui touchent en zone, et chaque carreau de l'Ouragan de Runaan porte cette éclaboussure",
+    "Super roquette de la mort globale qui achève selon les PV manquants",
+    "Pyromâcheurs : enracinement qui suit l'engage de ton support et bloque les plongeurs",
+    "Enthousiasme se déclenche sur les tours : tu rases une base vite après un fight gagné"
+  ],
+  "weaknesses": [
+    "Aucune mobilité : un contrôle qui te touche sans Saut éclair, c'est souvent ta mort",
+    "Mana limité en début de partie : chaque roquette en coûte 20",
+    "Lane moyenne : sans objets, tu ne gagnes pas un all-in contre un ADC de lane ou un engage",
+    "Pyromâcheurs à long cooldown en début de partie : une fois lancés, tu n'as plus rien contre un engage",
+    "Minigun à 525 de portée : contre un ADC à longue portée, tu dois tirer aux roquettes, qui coûtent du mana"
+  ],
+  "powerSpikes": [
+    {
+      "when": "Niveaux 2 et 3",
+      "what": "Zap ! et les Pyromâcheurs arrivent. Avec un support d'engage, contrôle, E, W et autos peuvent tuer leur ADC dès le niveau 3. Sans engage, farm et poke aux roquettes."
+    },
+    {
+      "when": "Niveau 6",
+      "what": "Tu débloques ta Super roquette : 85 s de cooldown au rang 1. Elle finit un ADC qui recule à bas PV ou aide une autre lane. Sur un all-in de ton support, c'est souvent le kill."
+    },
+    {
+      "when": "Lunettes Hextech C44",
+      "what": "55 AD et 25 % de critique, jusqu'à 10 % de dégâts en plus selon la distance, et 100 de portée en plus pendant 8 s après une élimination de champion. Ton poke fait enfin mal."
+    },
+    {
+      "when": "Ouragan de Runaan (2 objets)",
+      "what": "Ton vrai pic. En roquettes, chaque carreau de l'Ouragan éclabousse aussi : tu touches tout le groupe, donc chaque mort relance Enthousiasme. Force les dragons et le Héraut avec ton équipe."
+    },
+    {
+      "when": "Lame d'infini et quête bot",
+      "what": "Troisième objet : tes critiques font vraiment mal. La quête bot finie (vers 16 min au plus tard) donne 300 PO et libère un emplacement pour les bottes : six objets plus les bottes en fin de partie."
+    },
+    {
+      "when": "Niveaux 11 et 16",
+      "what": "La Super roquette passe à 65 puis 45 s de cooldown : tu l'as pour chaque fight. Q est déjà max au niveau 9 : roquettes à 200 de portée en plus."
+    }
+  ],
+  "skillOrder": {
+    "first": [
+      "Q",
+      "W",
+      "E"
+    ],
+    "max": [
+      "Q",
+      "W",
+      "E"
+    ],
+    "note": "Niveau 2 : W par défaut, pour poke et ralentir. Prends E au niveau 2 contre une botlane qui all-in tôt (Leona, Nautilus, Rell, Draven) ou pour suivre l'engage de ton support. Max Q (portée des roquettes, vitesse du minigun), puis W, puis E."
+  },
+  "combos": [
+    {
+      "name": "Poke aux roquettes en lane",
+      "keys": "Q (roquettes) → auto sur l'ADC → Q (minigun) → last-hit",
+      "when": "L'ADC adverse avance pour last-hit et il est à portée de tes roquettes, toi hors de la sienne. Une roquette sur un sbire collé à lui le touche aussi par l'éclaboussure.",
+      "note": "Chaque roquette coûte 20 de mana. Farm au minigun, ne sors les roquettes que pour toucher un champion ou plusieurs sbires bas en PV."
+    },
+    {
+      "name": "Roquette rapide après le minigun",
+      "keys": "3 autos au minigun sur la vague → Q → auto (roquette) sur le champion",
+      "when": "Pour un poke qui part vite : la première roquette après le changement d'arme garde la vitesse d'attaque gagnée au minigun.",
+      "note": "Les cumuls du minigun durent 2,5 s et tombent un par un : change d'arme juste après tes autos."
+    },
+    {
+      "name": "Suivre le contrôle de ton support",
+      "keys": "Contrôle du support → E sur la cible → W → autos",
+      "when": "Ton support immobilise leur ADC (Leona, Nautilus, Thresh, Morgana, Blitzcrank). Les Pyromâcheurs tombent en 0,4 s puis s'arment en 0,5 s : la cible encore contrôlée est enracinée 1,5 s de plus.",
+      "note": "Un champion n'est pris que par un seul Pyromâcheur : vise la cible contrôlée, pas le groupe."
+    },
+    {
+      "name": "Bloquer un engage",
+      "keys": "E sur son chemin → recule → W → autos en reculant",
+      "when": "Un plongeur arrive sur toi (Leona, Nautilus, Rell, Samira, un assassin). Lance les Pyromâcheurs là où il va arriver, pas sur lui : il leur faut près d'une seconde pour s'armer.",
+      "note": "Le Mur de vent de Yasuo et l'Incassable de Braum arrêtent les Pyromâcheurs. Contre eux, garde le Saut éclair."
+    },
+    {
+      "name": "Exécution à la Super roquette",
+      "keys": "W → R",
+      "when": "Une cible à bas PV s'enfuit loin de toi. Zap ! la ralentit et la révèle, la roquette suit. Plus elle vole loin (jusqu'à 1 500 unités) et plus la cible a perdu de PV, plus elle frappe fort.",
+      "note": "Tirée de près, elle ne fait que 10 % de ses dégâts de base, plus les PV manquants : à courte portée, tes autos font mieux. Tire depuis le brouillard : la cible la voit moins venir."
+    },
+    {
+      "name": "Chaîne de resets en teamfight",
+      "keys": "Roquettes sur le groupe → élimination → Q (minigun) → autos sur le plus proche",
+      "when": "Touche un maximum d'ennemis aux roquettes et au W : toute mort dans les 3 s après tes dégâts lance Enthousiasme, même sur le kill d'un allié. Passe ensuite au minigun avec la vitesse gagnée.",
+      "note": "Jusqu'à 5 cumuls de 25 % de vitesse d'attaque, mais seules les éliminations de champions ajoutent des cumuls après le premier."
+    },
+    {
+      "name": "Piège sur le chemin de fuite",
+      "keys": "W → E devant la cible → autos",
+      "when": "Une cible ralentie recule vers sa tour ou son équipe. Lance les Pyromâcheurs devant elle, sur son chemin : elle marche dedans, reste enracinée, et tu finis aux autos ou à la Super roquette."
+    }
+  ],
+  "runePages": [
+    {
+      "id": "tempo-inspiration",
+      "name": "Tempo mortel, Inspiration",
+      "when": "Par défaut. ADC de lane ou à longue portée (Caitlyn, Draven, Lucian, Varus, Ashe), engage (Leona, Nautilus, Rell, Blitzcrank, Thresh, Pyke), poke (Lux, Xerath, Brand, Zyra, Vel'Koz), Nami, Lulu.",
+      "primaryTree": "Précision",
+      "keystone": "Tempo mortel",
+      "primary": [
+        "Présence d'esprit",
+        "Légende : sangsue",
+        "Abattage"
+      ],
+      "secondaryTree": "Inspiration",
+      "secondary": [
+        "Remise immédiate",
+        "Triple tonique"
+      ],
+      "shards": [
+        "Vitesse d'attaque",
+        "Force adaptative",
+        "PV"
+      ]
+    },
+    {
+      "id": "tempo-sorcery",
+      "name": "Tempo mortel, Sorcellerie",
+      "when": "Lanes calmes où tu restes au-dessus de 70 % de PV : ADC hypercarry qui farme (Kog'Maw, Aphelios, Smolder, Vayne, Zeri, Kai'Sa) ou enchanteur passif (Janna, Milio, Soraka, Sona, Yuumi).",
+      "primaryTree": "Précision",
+      "keystone": "Tempo mortel",
+      "primary": [
+        "Présence d'esprit",
+        "Légende : sangsue",
+        "Coup de grâce"
+      ],
+      "secondaryTree": "Sorcellerie",
+      "secondary": [
+        "Concentration absolue",
+        "Tempête menaçante"
+      ],
+      "shards": [
+        "Vitesse d'attaque",
+        "Force adaptative",
+        "PV"
+      ]
+    }
+  ],
+  "starts": [
+    {
+      "id": "doran-bow",
+      "name": "Arc de Doran",
+      "items": [
+        "Arc de Doran",
+        "Potion de soin",
+        "Potion de soin"
+      ],
+      "when": "Par défaut : tous les ADC, les enchanteurs, Blitzcrank, Thresh, Rell, Pyke et Alistar. La vitesse d'attaque monte Tempo mortel plus vite, la 2e potion tient contre le poke aux autos."
+    },
+    {
+      "id": "doran-blade",
+      "name": "Lame de Doran",
+      "items": [
+        "Lame de Doran",
+        "Potion de soin"
+      ],
+      "when": "Contre Leona et Nautilus, dont l'engage finit par toucher, et contre les mages de poke (Lux, Xerath, Vel'Koz, Brand, Zyra) : 80 PV et 2,5 % d'omnivampirisme. Mieux classée sur lolalytics 26.24."
+    }
+  ],
+  "builds": [
+    {
+      "id": "hexoptics",
+      "name": "Lunettes C44, Runaan, Lame d'infini",
+      "when": "Toutes les fiches. Les Lunettes donnent portée et dégâts à distance, l'Ouragan de Runaan porte l'éclaboussure des roquettes sur chaque carreau. Le build le plus joué du patch (près de 38 % des Jinx sur op.gg).",
+      "boots": "Jambières du berzerker",
+      "core": [
+        "Lunettes Hextech C44",
+        "Ouragan de Runaan",
+        "Lame d'infini"
+      ],
+      "next": [
+        "Salutations de Dominik",
+        "Ange gardien",
+        "Soif-de-sang"
+      ],
+      "situational": [
+        {
+          "item": "Lame d'infini",
+          "when": "En 2e, avant l'Ouragan, si tu as gagné la lane ou si leur équipe se regroupe peu : plus de dégâts sur une seule cible."
+        },
+        {
+          "item": "Danseur fantôme",
+          "when": "En 2e ou 3e si leur équipe n'a pas de frontline, ou si tu dois kiter des plongeurs : vitesse et vitesse d'attaque."
+        },
+        {
+          "item": "Rappel mortel",
+          "when": "À la place des Salutations de Dominik contre des soins lourds (Soraka, Yuumi, Nami, Vladimir, Aatrox) si personne d'autre n'a d'anti-soin."
+        },
+        {
+          "item": "Ange gardien",
+          "when": "Dernier objet standard. Plus tôt si un assassin ou un plongeur te vise à chaque fight."
+        },
+        {
+          "item": "Soif-de-sang",
+          "when": "Contre beaucoup de poke : le vol de vie te rend les PV perdus entre deux fights."
+        },
+        {
+          "item": "Cimeterre mercuriel",
+          "when": "Contre un contrôle ciblé qui te tue sans réponse : Malzahar, Lissandra, Skarner."
+        },
+        {
+          "item": "Gueule de Malmortius",
+          "when": "Contre un burst magique qui te tue avant que tu tapes (Syndra, LeBlanc, Brand)."
+        },
+        {
+          "item": "Jambières gloutonnes",
+          "when": "À la place des Jambières du berzerker contre une botlane ou une équipe de poke : l'omnivampirisme te rend les PV perdus."
+        }
+      ]
+    },
+    {
+      "id": "yuntal",
+      "name": "Yun Tal, Runaan, Lame d'infini",
+      "when": "Choix de draft plus que de lane : deux tanks ou plus en face et une lane où tu tapes sans risque. En fiche, garde hexoptics et cite ce build en buildNote contre Braum, Tahm Kench ou Maokai.",
+      "boots": "Jambières du berzerker",
+      "core": [
+        "Flèches des Yun Tal",
+        "Ouragan de Runaan",
+        "Lame d'infini"
+      ],
+      "next": [
+        "Salutations de Dominik",
+        "Ange gardien",
+        "Soif-de-sang"
+      ],
+      "situational": [
+        {
+          "item": "Rappel mortel",
+          "when": "À la place des Salutations de Dominik contre des soins lourds si personne d'autre n'a d'anti-soin."
+        },
+        {
+          "item": "Cimeterre mercuriel",
+          "when": "Contre un contrôle ciblé qui te tue sans réponse : Malzahar, Lissandra, Skarner."
+        },
+        {
+          "item": "Jambières gloutonnes",
+          "when": "À la place des Jambières du berzerker contre une équipe de poke."
+        }
+      ]
+    }
+  ],
+  "summoners": {
+    "default": [
+      "flash",
+      "barrier"
+    ],
+    "note": "Saut éclair et Barrière dans près de 80 % des parties. Purge contre deux contrôles durs ou plus dans leur botlane. Fatigue contre un ADC qui te saute dessus (Draven, Samira, Kalista). Fantôme pour kiter Leona, Nautilus ou Rell."
+  },
+  "gameplan": {
+    "early": [
+      "Niveau 1 : roquettes sur l'ADC adverse quand il vient last-hit, minigun pour farmer. Pousse pour prendre le niveau 2 en premier, mais garde de quoi lancer W et E : à court de mana, tu n'as plus de sortie.",
+      "Contre un grappin (Blitzcrank, Thresh, Nautilus, Pyke), reste derrière tes sbires et jamais en ligne avec ton support. Sans dash, un grappin qui touche est un kill.",
+      "Tu n'as pas à gagner la lane. Contre un ADC de lane, laisse la vague venir à ta tour, last-hit au minigun et attends ton jungler. Perdre quelques sbires coûte moins que donner le premier sang.",
+      "Reste en lane pour ta quête : 3 points par sbire, 15 par élimination. Finie (vers 16 min en restant en lane, plus tôt avec tes sbires), elle donne 300 PO, 40 PO de plus par élimination et un emplacement à part pour tes bottes.",
+      "Premier retour quand la vague est poussée dans leur tour, avec de quoi acheter une Pioche ou un Carquois zénithien, plus une Balise de contrôle pour le buisson de rivière bot."
+    ],
+    "mid": [
+      "Avec ton premier objet, joue les escarmouches du dragon avec ton support : tu touches de loin, et la première élimination te donne Enthousiasme pour finir le combat.",
+      "Quand une tour bot tombe, passe mid avec ton support. Tes roquettes nettoient la vague du milieu vite et tu restes à portée des deux objectifs.",
+      "Farm les vagues de côté jusqu'à la rivière, pas plus loin sans vision. Si on t'attrape, ton équipe joue le prochain fight à quatre contre cinq.",
+      "Regarde la carte en permanence pour ta Super roquette : un ennemi à bas PV qui recule sur une autre lane est un kill possible, de n'importe où.",
+      "Deux objets (Lunettes et Runaan) : c'est le moment de forcer dragons et Héraut avec ton équipe, avant que leurs carries finissent leurs objets."
+    ],
+    "late": [
+      "Sur Akali ou Zed, une partie longue te faisait perdre. Sur Jinx, c'est l'inverse : quête bot finie, tu portes six objets plus les bottes. Ne force rien, laisse l'autre équipe venir à toi.",
+      "Garde Saut éclair et Barrière pour les fights d'objectif. Dépensés pour un kill en sidelane, ils te manquent au Baron suivant, et tu n'as rien d'autre pour survivre à un engage.",
+      "Après un fight gagné, ne rentre pas tout de suite : Enthousiasme se déclenche aussi sur les tours et les inhibiteurs. Enchaîne tour puis inhibiteur avec ton équipe, et rentre avant que leurs morts reviennent.",
+      "Baron et Elder : ta frontline et ton support entrent dans la rivière en premier, tu suis et tapes le monstre aux roquettes derrière eux. La Super roquette peut voler l'objectif, PV manquants plafonnés à 1 200 contre les monstres.",
+      "Sur Akali ou Zed, tu tuais un carry puis tu mourais. Sur Jinx, rester en vie compte plus qu'un kill : tant que tu tapes, ton équipe gagne le fight. Ne fais pas un pas de trop pour finir une cible, laisse la Super roquette ou tes alliés le faire."
+    ]
+  },
+  "teamfight": [
+    "Sur Samira ou Katarina, tu entres en deuxième. Sur Jinx, tu restes derrière et le reset vient à toi : chaque ennemi touché dans les 3 s avant sa mort lance Enthousiasme, même si c'est un allié qui le tue.",
+    "Tape la cible la plus proche que tu atteins sans avancer, même un tank. En roquettes, l'éclaboussure et les carreaux de l'Ouragan de Runaan touchent aussi ceux qui sont derrière lui.",
+    "Garde les Pyromâcheurs pour le plongeur qui vient sur toi : lance-les sur son chemin, recule, puis Zap ! sur lui. Sans eux, il ne te reste que le Saut éclair et la Barrière.",
+    "Minigun quand ta cible est à 525 de portée et que rien ne te menace, roquettes sinon. Après un reset, ta vitesse d'attaque dépasse le plafond : passe au minigun et vide la cible suivante.",
+    "Ouvre à la Super roquette sur un groupe déjà touché par vos sorts : elle frappe selon les PV manquants, et les ennemis autour de la cible prennent 80 % des dégâts. Sinon, garde-la pour ceux qui fuient."
+  ],
+  "mistakes": [
+    "Suivre ton reset jusque dans leur équipe comme sur Samira. La vitesse d'Enthousiasme retombe en 6 s, et tu restes au milieu d'eux sans dash.",
+    "Lancer les Pyromâcheurs pour poke en lane, puis subir l'engage de Leona ou Nautilus sans rien pour le bloquer : au rang 1, ils ont 24 s de cooldown.",
+    "Pousser aux roquettes jusqu'à vider ta mana. À 20 de mana par tir, il ne te reste ni W ni E quand le jungler adverse arrive.",
+    "Tirer la Super roquette de près sur une cible pleine vie : à courte portée, elle ne fait que 10 % de ses dégâts de base. Elle sert à finir, de loin.",
+    "Farmer une sidelane sans vision après 20 minutes. Si on t'attrape, ton équipe joue le Baron ou le dragon à quatre.",
+    "Viser leur ADC derrière leur frontline au lieu de taper le plus proche : tu avances dans leur portée et tu meurs avant d'avoir tiré."
+  ],
+  "draft_advice": {
+    "pickWhen": [
+      "Ton support est Braum, Thresh ou Blitzcrank : meilleures synergies de Jinx en 26.24 (Braum 53,9 % sur op.gg, 55,6 % sur lolstats). Leona, Janna et Soraka marchent bien aussi.",
+      "Ton équipe a une frontline et un engage : ils commencent le fight, tu tapes derrière eux.",
+      "Leur ADC est Kai'Sa, Ezreal, Caitlyn, Samira ou Kalista : tes meilleurs winrates parmi les ADC courants, autour de 54 %.",
+      "Leur équipe manque de dive : peu d'assassins ou de plongeurs capables d'atteindre ta position."
+    ],
+    "avoidWhen": [
+      "Ton support est Yuumi (41 % sur environ 1 000 parties chez metabot) ou Karma (48,9 % sur op.gg) : tes pires synergies en 26.24. Yuumi ne bloque aucun engage.",
+      "Leur botlane est Twitch, Yasuo ou un mage (Viktor, Hwei, Swain, Lux) : tes winrates les plus bas en botlane, entre 46 et 48 %.",
+      "Leur équipe a plusieurs assassins ou plongeurs et la tienne rien pour te protéger : sans dash, tu meurs avant de taper.",
+      "Ton équipe n'a ni frontline ni engage : personne ne te laisse le temps de jouer à distance."
+    ],
+    "bans": [
+      {
+        "champion": "Twitch",
+        "why": "Le plus joué de tes matchups perdants : 47,7 % sur 4 363 parties. Il arrive invisible là où tu ne le vois pas, et son ultime lui donne plus de portée que toi en teamfight."
+      },
+      {
+        "champion": "Velkoz",
+        "why": "Ton pire support courant : 48,6 % sur 2 124 parties. Il poke de plus loin que tes roquettes et une partie de ses dégâts est brute."
+      },
+      {
+        "champion": "Yasuo",
+        "why": "47,6 % sur 1 183 parties. Son Mur de vent bloque tes attaques, Zap ! et la Super roquette, et arrête les Pyromâcheurs."
+      },
+      {
+        "champion": "Viktor",
+        "why": "46,6 % sur 682 parties, et op.gg comme u.gg le classent parmi tes pires. Il te poke de plus loin que tes roquettes, et sa zone ralentit puis étourdit si tu y restes."
+      },
+      {
+        "champion": "Ziggs",
+        "why": "49,8 % sur 1 077 parties, et u.gg le classe parmi tes pires. Il pousse ta vague sous ta tour et poke au-delà de ta portée."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Qu'est-ce qui déclenche Enthousiasme ?",
+      "a": "L'élimination (kill ou assist) d'un champion, d'un monstre épique, d'une tour ou d'un inhibiteur que tu as touché dans les 3 s avant. Seuls les champions donnent des cumuls après le premier, jusqu'à 5."
+    },
+    {
+      "q": "Pourquoi toucher un maximum d'ennemis au début d'un teamfight ?",
+      "a": "La mort de n'importe quel ennemi touché dans les 3 s lance ton passif, même si c'est un allié qui le tue. L'éclaboussure des roquettes et Zap ! marquent plusieurs cibles."
+    },
+    {
+      "q": "Minigun ou roquettes : comment choisir ?",
+      "a": "Roquettes pour toucher de loin, plusieurs cibles ou pousser une vague. Minigun pour last-hit sans dépenser de mana et pour vider une cible à 525 de portée quand rien ne te menace."
+    },
+    {
+      "q": "Leona engage sur toi. Où lances-tu les Pyromâcheurs ?",
+      "a": "Sur son chemin ou à tes pieds, pas sur elle : ils tombent en 0,4 s et s'arment 0,5 s plus tard. Puis recule et Zap ! pour la ralentir."
+    },
+    {
+      "q": "Quand la Super roquette fait-elle le plus de dégâts ?",
+      "a": "Après 1 500 unités de vol, sur une cible qui a perdu beaucoup de PV : 25 à 35 % des PV manquants s'ajoutent. De près, seulement 10 % des dégâts de base."
+    },
+    {
+      "q": "Niveau 2 : W ou E ?",
+      "a": "W par défaut. E contre une botlane qui all-in tôt (Leona, Nautilus, Rell, Draven) ou pour suivre l'engage de ton support."
+    },
+    {
+      "q": "Quel départ contre Leona, Nautilus ou un mage de poke ?",
+      "a": "Lame de Doran et une potion : 80 PV et de l'omnivampirisme. Contre les autres, Arc de Doran et deux potions."
+    },
+    {
+      "q": "Pourquoi l'Ouragan de Runaan en 2e objet ?",
+      "a": "En roquettes, chaque carreau de l'Ouragan éclabousse aussi : tu touches tout un groupe, et chaque mort relance Enthousiasme."
+    },
+    {
+      "q": "Que donne la quête de botlane une fois finie ?",
+      "a": "300 PO, 2 PO de plus par sbire, 40 PO de plus par élimination, et tes bottes passent dans un emplacement à part. Même sans sbires ni kills, elle finit à 16:05."
+    },
+    {
+      "q": "Tu viens de prendre un reset en teamfight. Que fais-tu ?",
+      "a": "Tu te replaces à portée maximale avec la vitesse gagnée et tu tapes la cible la plus proche au minigun. Tu ne plonges pas sur leur backline."
+    }
+  ],
+  "sources": [
+    "opgg-jinx-adc-26-24",
+    "opgg-jinx-items-26-24",
+    "opgg-jinx-vs-draven-26-24",
+    "opgg-jinx-vs-twitch-26-24",
+    "opgg-jinx-vs-kogmaw-26-24",
+    "ugg-jinx-adc-26-24",
+    "lolalytics-emerald-plus",
+    "lolalytics-jinx-build-26-24",
+    "lolalytics-jinx-vs-leona-26-24",
+    "lolalytics-jinx-vs-nautilus-26-24",
+    "lolalytics-jinx-vs-xerath-26-24",
+    "lolalytics-jinx-vs-lux-26-24",
+    "lolalytics-jinx-vs-velkoz-26-24",
+    "lolalytics-jinx-vs-rell-26-24",
+    "lolalytics-jinx-vs-blitzcrank-26-24",
+    "lolalytics-jinx-vs-nami-26-24",
+    "lolalytics-jinx-vs-draven-26-24",
+    "mobalytics-jinx-build-26-23",
+    "skill-capped-jinx-26-24",
+    "yunfang-mobafire-jinx-26-24",
+    "avarice-mobafire-jinx-26-24",
+    "vapora-mobafire-jinx",
+    "lolstats-jinx-synergies-26-24",
+    "opgg-jinx-synergies-26-24",
+    "metabot-jinx-synergies-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "lol-wiki-jinx",
+    "wiki-jinx-get-excited",
+    "wiki-jinx-switcheroo",
+    "wiki-hexoptics-c44",
+    "wiki-yun-tal-wildarrows",
+    "wiki-lethal-tempo",
+    "wiki-doran-bow",
+    "wiki-doran-blade",
+    "wiki-triple-tonic",
+    "wiki-cash-back",
+    "wiki-role-quests"
+  ]
+}

@@ -3,113 +3,280 @@
   "id": "Twitch",
   "role": "adc",
   "patch": "26.24",
-  "draft": true,
-  "tagline": "Hypercarry invisible : tu choisis quand le fight commence, et tu arroses toute leur équipe.",
+  "tagline": "Rat à resets : laisse le fight démarrer, sors du camouflage sur un flanc, et chaque ennemi empoisonné qui meurt te rend ton Embuscade.",
   "identity": [
-    "Embuscade (Q) te rend invisible : tu arrives par un angle que personne ne surveille.",
-    "Ton ultime transperce toute la ligne adverse : bien placé, tu touches les cinq.",
-    "Tu es fragile et sans dash : une fois visible et attrapé, tu meurs."
+    "Venin mortel (P) : tes attaques empoisonnent, jusqu'à 6 cumuls de dégâts bruts qui durent 6 secondes. Contamination (E) les fait exploser jusqu'à 1200 unités, même sur une cible dans le brouillard.",
+    "Embuscade (Q) : camouflage après 1 seconde, pendant 10 à 14 secondes, puis 40 à 60 % de vitesse d'attaque pendant 6 secondes à la sortie. Un ennemi empoisonné qui meurt, peu importe qui le tue, te la rend aussitôt.",
+    "Panique (R) : pendant 6 secondes, +300 de portée, de l'AD bonus et des tirs qui transpercent tous les ennemis sur leur ligne. 90 secondes de cooldown : c'est le sort qui gagne tes teamfights.",
+    "Aucun dash ni contrôle dur, seulement le ralentissement de Dose de venin (W). Ta défense, c'est que personne ne te voie : tout se joue sur le moment et l'angle où tu sors du camouflage."
   ],
   "winConditions": [
-    "Survivre à la lane sans donner de kills, puis arriver à trois objets.",
-    "Ouvrir les fights depuis un flanc, en furtif, sur des cibles déjà occupées.",
-    "Roam mid en furtif après un retour à la base pour créer un avantage ailleurs."
+    "Survivre à la lane sans donner de kill et rester proche de l'ADC adverse au farm. Twitch ne gagne pas sa lane (Wunonn) : ses pics arrivent au niveau 6, puis à trois objets.",
+    "Jouer les escarmouches 2v2 et les fights de rivière dès le niveau 6 : Embuscade depuis un buisson, Panique, et ta cible meurt avant de pouvoir te rendre les coups.",
+    "En teamfight, entrer en deuxième : laisser les contrôles partir, sortir du camouflage sur un flanc, empoisonner un maximum d'ennemis pour enchaîner les resets d'Embuscade.",
+    "Finir la partie après un fight gagné : Baron ou dragon tout de suite, puis les tours sous Panique, qui te fait tirer de juste hors de portée d'une tour."
   ],
   "strengths": [
-    "Furtivité et effet de surprise",
-    "Dégâts de zone énormes en teamfight avec l'ultime",
-    "Très fort en fin de partie"
+    "Reset : chaque ennemi empoisonné qui meurt te rend Embuscade, même s'il meurt sous les coups d'un allié",
+    "Panique : 850 de portée et tirs perçants, tu touches leur arrière-ligne à travers leur frontline",
+    "Camouflage : tu choisis l'angle et le moment d'entrée, et tu traverses la map sans que personne te voie",
+    "Contamination touche à 1200 unités sans vision : une cible empoisonnée qui fuit dans le brouillard n'est pas à l'abri",
+    "Très fort en fin de partie, avec trois ou quatre objets et Panique"
   ],
   "weaknesses": [
-    "Portée courte hors ultime",
-    "Aucun dash",
-    "Lane faible contre les duos agressifs à longue portée"
+    "Aucun dash : sans Saut éclair, un contrôle qui te touche suffit à te tuer",
+    "Lane faible avant le niveau 6 contre les ADC agressifs et les supports d'engage",
+    "Balises de contrôle, tours et ennemis proches avec ligne de vue te révèlent",
+    "Peu de dégâts avant trois objets : une lane perdue retarde tout ton plan",
+    "Sans frontline ni engage dans ton équipe, tu dois te montrer en premier, et tu meurs"
   ],
   "powerSpikes": [
-    { "when": "Niveau 6", "what": "L'ultime te donne la portée et les dégâts pour gagner un 2v2 préparé en furtif." },
-    { "when": "Deux objets", "what": "Tu tues une cible fragile avant qu'elle réagisse à ta sortie de furtif." }
+    {
+      "when": "Niveaux 1 et 2",
+      "what": "Embuscade donne 40 % de vitesse d'attaque pendant 6 s à la sortie : au niveau 1, elle gagne plus de trades que Contamination (Skill-Capped). Pousse pour être niveau 2 avant eux, puis trade avec E."
+    },
+    {
+      "when": "Niveau 6",
+      "what": "Panique : +300 de portée et de l'AD bonus pendant 6 s. Embuscade, approche, Panique, et tu tires à 850 de portée : ton premier vrai kill en 2v2, surtout après le contrôle de leur support."
+    },
+    {
+      "when": "Percepteur (1er objet)",
+      "what": "Tout dégât qui laisse un champion sous 5 % de ses PV max le tue, et chaque kill rapporte 25 or de plus. Joue l'escarmouche qui suit l'achat : tu finis les cibles basses plus tôt."
+    },
+    {
+      "when": "Chasseur de monstres (2e objet)",
+      "what": "30 d'accélération d'ultime. Après Panique, tes 3 attaques suivantes (8 s) gagnent 50 % de vitesse d'attaque et frappent en critique, 45 s de cooldown : ton burst d'ouverture de teamfight."
+    },
+    {
+      "when": "Lame d'infini (3 objets)",
+      "what": "Tu joues les teamfights à 3 ou 4 objets (Wunonn). Avant, cherche les escarmouches à 2 ou 3 et évite les fights à 5 de face."
+    },
+    {
+      "when": "Quête de botlane terminée",
+      "what": "300 or, puis 2 or de plus par sbire et 40 or de plus par participation à un kill. Tes bottes passent dans l'emplacement de quête : six emplacements restent pour tes objets."
+    }
   ],
   "skillOrder": {
-    "first": ["E", "Q", "W"],
+    "first": ["Q", "E", "W"],
     "max": ["E", "Q", "W"],
-    "note": "Brouillon : ordre à confirmer avec les stats du patch."
+    "note": "Q au niveau 1 : ses 40 % de vitesse d'attaque gagnent plus de trades que Contamination (Skill-Capped). E au 2, W au 3. Max E pour ses dégâts et son cooldown, puis Q pour un camouflage plus long et plus de vitesse d'attaque. W en dernier. Panique aux niveaux 6, 11 et 16."
   },
   "combos": [
-    { "name": "Embuscade", "keys": "Q → placement → auto → W → autos → E", "when": "Engage depuis le furtif : le bonus de vitesse d'attaque dure quelques secondes après la sortie." },
-    { "name": "Teamfight", "keys": "Q (flanc) → R → autos alignées", "when": "Place-toi pour que tes tirs traversent plusieurs ennemis en ligne." }
+    {
+      "name": "Trade sous Embuscade (niveaux 1 à 5)",
+      "keys": "Q → approche hors de vue → autos → E → recule",
+      "when": "Leur support a utilisé son contrôle ou se tient loin. Sors du camouflage au contact de l'ADC, profite des 6 s de vitesse d'attaque, Contamination à 4 ou 5 cumuls, puis recule avant leur riposte.",
+      "note": "Embuscade ne repart en cooldown qu'à la fin du camouflage. Avec la page Domination, Ruée offensive ajoute des dégâts bruts à ta première attaque après la sortie."
+    },
+    {
+      "name": "All-in au niveau 6",
+      "keys": "Q → flanc → R → autos → W (sur sa fuite) → E",
+      "when": "2v2 où leur sort d'engage ou de fuite est parti. Panique juste avant ta première auto : tu tires à 850 de portée, avec la vitesse d'attaque d'Embuscade en plus.",
+      "note": "Dose de venin sur leur chemin de fuite : ralentissement et poison leur coupent la sortie. Avec le Chasseur de monstres, tes 3 autos après Panique frappent en critique."
+    },
+    {
+      "name": "Chaîne de resets en teamfight",
+      "keys": "R → autos → W (au centre) → E → kill → Q → nouvel angle → autos",
+      "when": "Une cible empoisonnée meurt, peu importe qui la tue : Embuscade revient. Recache-toi aussitôt, change d'angle et ressors sur la suivante avec la vitesse d'attaque.",
+      "note": "Plus tu empoisonnes d'ennemis (Dose de venin, tirs perçants de Panique, carreaux de l'Ouragan de Runaan), plus le reset arrive vite."
+    },
+    {
+      "name": "Rappel camouflé",
+      "keys": "Q → Rappel (avant la fin de la 1re seconde)",
+      "when": "Ils sont à côté de toi ou veulent te couper la route. Le rappel lancé pendant le délai d'Embuscade se canalise sous camouflage (wiki)."
+    },
+    {
+      "name": "Relancer Embuscade plus tôt",
+      "keys": "Q → pas d'angle → W au sol",
+      "when": "Le fight ne vient pas. Dose de venin te fait sortir du camouflage et lance le cooldown d'Embuscade, qui sinon ne démarre qu'à la fin de l'effet (Skill-Capped)."
+    },
+    {
+      "name": "Achever à distance",
+      "keys": "auto ou W → E",
+      "when": "Une cible empoisonnée fuit, même dans le brouillard : Contamination la touche jusqu'à 1200 unités sans vision. Lance-la avant que le poison retombe, 6 s après ta dernière auto."
+    },
+    {
+      "name": "Siège sous Panique",
+      "keys": "R → autos sur la tour",
+      "when": "Après un fight gagné, leur équipe trop loin pour défendre : sous Panique, tu frappes la tour de juste hors de sa portée (wiki), et tes tirs traversent les sbires."
+    }
   ],
   "runePages": [
     {
       "id": "lethal-tempo",
-      "name": "Tempo mortel",
-      "when": "Page par défaut.",
+      "name": "Tempo mortel (Sorcellerie)",
+      "when": "Par défaut (la plus jouée). Hypercarries (Jinx, Kog'Maw, Aphelios, Zeri, Vayne, Smolder), supports d'engage (Leona, Nautilus, Rell, Blitzcrank, Thresh) et enchanteurs (Nami, Lulu, Milio, Janna).",
+      "primaryTree": "Précision",
+      "keystone": "Tempo mortel",
+      "primary": ["Triomphe", "Légende : alacrité", "Abattage"],
+      "secondaryTree": "Sorcellerie",
+      "secondary": ["Arcaniste axiomatique", "Tempête menaçante"],
+      "shards": ["Vitesse d'attaque", "Force adaptative", "PV"]
+    },
+    {
+      "id": "lethal-tempo-domination",
+      "name": "Tempo mortel (Domination)",
+      "when": "Contre un support mage fragile : Lux, Xerath, Brand, Zyra, Vel'Koz, Seraphine. Ruée offensive ajoute des dégâts bruts à chaque sortie de camouflage, Chasseur de trésors paie ta lane gagnée.",
       "primaryTree": "Précision",
       "keystone": "Tempo mortel",
       "primary": ["Triomphe", "Légende : alacrité", "Coup de grâce"],
       "secondaryTree": "Domination",
-      "secondary": ["Goût du sang", "Chasseur de trésors"],
-      "shards": ["Vitesse d'attaque", "Force adaptative", "PV progressifs"]
+      "secondary": ["Ruée offensive", "Chasseur de trésors"],
+      "shards": ["Vitesse d'attaque", "Force adaptative", "PV"]
+    },
+    {
+      "id": "press-the-attack",
+      "name": "Attaque soutenue",
+      "when": "Trades courts contre un ADC qui domine la lane : Lucian, Caitlyn, Corki, Tristana, Samira, Nilah, Kalista, Miss Fortune, ou un mage côté ADC (Ziggs, Mel, Hwei). Contre Draven : Tempo mortel.",
+      "primaryTree": "Précision",
+      "keystone": "Attaque soutenue",
+      "primary": ["Triomphe", "Légende : alacrité", "Abattage"],
+      "secondaryTree": "Sorcellerie",
+      "secondary": ["Arcaniste axiomatique", "Tempête menaçante"],
+      "shards": ["Vitesse d'attaque", "Force adaptative", "PV"]
     }
   ],
   "starts": [
-    { "id": "doran-blade", "name": "Lame de Doran", "items": ["Lame de Doran", "Potion de soin"], "when": "Départ standard." }
+    {
+      "id": "doran-bow",
+      "name": "Arc de Doran",
+      "items": ["Arc de Doran", "Potion de soin", "Potion de soin"],
+      "when": "Par défaut (74 % des Twitch) : hypercarries, enchanteurs, mages en botlane, toute lane sans all-in avant le niveau 3. Sa vitesse d'attaque renforce tes trades sous Embuscade."
+    },
+    {
+      "id": "doran-blade",
+      "name": "Lame de Doran",
+      "items": ["Lame de Doran", "Potion de soin"],
+      "when": "Lanes d'all-in ou de gros poke : supports d'engage (Leona, Nautilus, Rell, Blitzcrank, Thresh, Alistar, Pyke), ADC agressifs (Draven, Lucian, Caitlyn, Corki, Samira, Nilah, Tristana). 80 PV de plus."
+    }
   ],
   "builds": [
     {
-      "id": "on-hit-crit",
-      "name": "À l'impact puis critique",
-      "when": "Build par défaut.",
+      "id": "crit-collector",
+      "name": "Critique (Percepteur)",
+      "when": "Par défaut, le core le plus joué (37 % des Twitch). Contre une équipe avec au plus une frontline. Le Chasseur de monstres renforce tes 3 autos après Panique et réduit son cooldown.",
       "boots": "Jambières du berzerker",
-      "core": ["Lame du roi déchu", "Ouragan de Runaan", "Lame d'infini"],
-      "next": [],
-      "situational": []
+      "core": ["Percepteur", "Chasseur de monstres", "Lame d'infini"],
+      "next": ["Salutations de Dominik", "Soif-de-sang", "Ange gardien"],
+      "situational": [
+        { "item": "Rappel mortel", "when": "À la place des Salutations de Dominik contre les soins : Soraka, Yuumi, Nami, Milio, ou un bruiser qui se soigne." },
+        { "item": "Lunettes Hextech C44", "when": "Contre une équipe fragile, en 5e objet ou à la place du Percepteur : chaque participation à un kill donne 100 de portée pendant 8 s pour enchaîner." },
+        { "item": "Ouragan de Runaan", "when": "À la place du Chasseur de monstres contre deux frontlines ou des fights à 5 groupés : ses carreaux empoisonnent deux cibles de plus et multiplient tes resets." },
+        { "item": "Ange gardien", "when": "Avant la Soif-de-sang contre des assassins ou des plongeurs qui te visent (Skill-Capped)." },
+        { "item": "Cimeterre mercuriel", "when": "Contre un ultime de contrôle qui te tue s'il te touche, comme celui de Malzahar ou de Lissandra : son actif te libère." },
+        { "item": "Lame du roi déchu", "when": "Contre deux tanks ou plus, en 4e ou 5e objet : ses dégâts dépendent des PV actuels de la cible." },
+        { "item": "Au bout du rouleau", "when": "Contre une équipe surtout AP (Wunonn) : résistance magique et dégâts magiques à chaque attaque." },
+        { "item": "Gueule de Malmortius", "when": "Contre un burst magique qui te tue avant ta riposte (Wunonn) : son bouclier anti-magie se déclenche à bas PV." }
+      ]
+    },
+    {
+      "id": "yuntal-runaan",
+      "name": "Yun Tal et Ouragan",
+      "when": "Contre deux frontlines ou plus en face, ou quand ton support immobilise les cibles (Leona, Nautilus) : tu tapes longtemps. L'Ouragan de Runaan empoisonne deux cibles de plus par auto.",
+      "boots": "Jambières du berzerker",
+      "core": ["Flèches des Yun Tal", "Ouragan de Runaan", "Lame d'infini"],
+      "next": ["Salutations de Dominik", "Soif-de-sang", "Ange gardien"],
+      "situational": [
+        { "item": "Lame du roi déchu", "when": "À la place de la Soif-de-sang contre deux tanks ou plus." },
+        { "item": "Rappel mortel", "when": "À la place des Salutations de Dominik contre les soins : Soraka, Yuumi, Nami, Milio, ou un bruiser qui se soigne." },
+        { "item": "Cimeterre mercuriel", "when": "Contre un ultime de contrôle qui te tue s'il te touche, comme celui de Malzahar ou de Lissandra : son actif te libère." },
+        { "item": "Ange gardien", "when": "Avant la Soif-de-sang contre des assassins ou des plongeurs qui te visent." }
+      ]
     }
   ],
   "summoners": {
     "default": ["flash", "barrier"],
-    "note": "Brouillon : à confirmer avec les stats du patch."
+    "note": "Barrière dans 75 % des parties : elle encaisse le burst qui te tuerait avant ton premier reset. Fatigue (13 %) contre un ADC qui plonge sur toi (Tristana, Samira, Nilah). Purge si leur équipe enchaîne étourdissements et entraves (Leona, Morgana)."
   },
   "gameplan": {
     "early": [
-      "Farme en sécurité et empile le poison seulement quand ton support peut suivre.",
-      "Après un retour à la base, pense à passer par le mid en furtif."
+      "Niveau 1 : Embuscade. Farme et ne trade que sous camouflage, quand leur support a utilisé son contrôle ou se tient loin. Ton but : suivre l'ADC adverse au farm, pas gagner la lane (Wunonn).",
+      "Pousse la première vague avec ton support pour être niveau 2 avant eux, puis trade avec Contamination à 4 ou 5 cumuls. S'ils arrivent niveau 2 avant toi, recule derrière tes sbires.",
+      "Sans dash, tu ne sors d'un engage qu'à pied ou avec Saut éclair, et Embuscade n'est pas une fuite : 1 s de délai, puis un ennemi à moins de 500 unités te voit encore. Reste hors de portée de leur engage tant qu'il est disponible.",
+      "Après le 6, roam court si ta vague est poussée : Embuscade par la rivière vers le mid, puis retour. La quête de botlane t'accorde 1 minute hors lane pour 2 minutes en lane, 60 s au maximum. Dose de venin (W) et deux autos tuent les casters.",
+      "Pour rentrer, Embuscade puis rappel dans la seconde : le rappel se canalise sous camouflage. Premier retour : bottes, Dague dentelée ou Pioche vers le Percepteur."
     ],
     "mid": [
-      "Reste avec ton équipe et cherche les angles de flanc avant chaque objectif.",
-      "Ne te montre pas avant le début du fight."
+      "Avant chaque dragon ou les larves du Néant, pousse ta vague puis arrive par la rivière sous Embuscade. Ne lance pas l'objectif toi-même : attends dans le brouillard que leur équipe se montre, puis entre quand leur engage est parti.",
+      "Embuscade sert aussi à voyager : un ennemi ne te voit qu'à moins de 500 unités avec ligne de vue, ou dans la zone d'une balise de contrôle ou d'une tour. Contourne leurs balises et longe les murs, qui coupent la ligne de vue.",
+      "Farme les vagues de côté avec Dose de venin et deux autos, mais ne dépasse pas la rivière sans vision : un seul contrôle et tu meurs. Reviens vers ton équipe bien avant l'objectif suivant.",
+      "Picks avec ton jungler ou ton support à côté : sous Embuscade, attends une cible isolée dans leur jungle. Le kill te rend Embuscade : repars sous camouflage avant que leurs renforts arrivent.",
+      "Après la quête, chaque participation à un kill rapporte 40 or de plus : une escarmouche à 2 ou 3 gagnée vaut plus qu'une vague de côté jouée sans vision."
     ],
     "late": [
-      "Un seul bon fight suffit : attends que les contrôles soient utilisés.",
-      "Tire sur la cible la plus proche tant que tu es en sécurité."
+      "Pas de split push : sans dash, une sidelane sans allié te tue. Tu fais chaque objectif avec ton équipe, une balise de contrôle dans le buisson de ton flanc.",
+      "Garde Saut éclair pour les fights d'objectif (Wunonn). S'il est en cooldown, demande à ton équipe d'attendre ou joue en retrait.",
+      "Après un fight gagné, Baron ou dragon tout de suite, puis les tours sous Panique : tu tires de juste hors de portée de la tour, et tes tirs traversent les sbires.",
+      "Avec une prime sur la tête, plus aucun pick sans allié : ta prime est leur meilleure chance de revenir. Ange gardien plus tôt si tu meurs dès que tu te montres."
     ]
   },
   "teamfight": [
-    "Arrive en furtif par le côté, jamais de face.",
-    "Lance l'ultime quand plusieurs ennemis sont alignés."
+    "Laisse ton équipe engager. Lance Embuscade sur le flanc quelques secondes avant le fight, assez près pour arriver sous camouflage : face à des champions à moins de 1000 unités qui ne te voient pas, tu gagnes 30 % de vitesse au lieu de 10 %.",
+    "Entre en deuxième : attends que leurs contrôles et leurs dashs partent sur ta frontline, puis Panique depuis le camouflage, à 850 de portée, sur une ligne qui traverse plusieurs ennemis.",
+    "Tire sur ce qui est à portée sans avancer. Tes tirs perçants traversent leur frontline et touchent l'arrière-ligne : un tank à portée vaut mieux qu'un ADC que tu dois aller chercher.",
+    "Chaque ennemi empoisonné qui meurt te rend Embuscade : recache-toi, change d'angle et reviens. Empoisonne tout le monde (Dose de venin au centre, tirs perçants, Ouragan de Runaan) pour que le reset arrive vite.",
+    "Si ton équipe perd le fight avant ton entrée, n'entre pas. Garde Embuscade pour partir et défendre la vague suivante, plutôt que de donner ta prime."
   ],
   "mistakes": [
-    "Sortir du furtif trop tôt, à portée de tous leurs contrôles.",
-    "Lancer l'ultime sans angle pour traverser plusieurs cibles.",
-    "Oublier d'activer Contaminer (E) avant qu'une cible sorte de portée."
+    "Sortir du camouflage en premier, sur leur frontline, avant que leurs contrôles partent : tu prends tout et tu meurs avant le premier reset.",
+    "Lancer Embuscade trop tôt : le camouflage s'arrête avant le fight, et les 16 s de cooldown ne démarrent qu'à sa fin. Lance-la quand le fight est à quelques secondes.",
+    "Passer à moins de 500 unités d'un ennemi avec ligne de vue, ou dans la zone d'une balise de contrôle : il te voit, et un point d'exclamation apparaît au-dessus de ta barre de vie.",
+    "Lancer Panique de face, sans ligne qui traverse plusieurs ennemis, à portée de leur engage : 90 s de cooldown gâchées pour une seule cible.",
+    "Attendre 6 cumuls pour Contamination pendant que la cible sort de portée ou garde sa Barrière. Dès 5 cumuls avec le kill en vue, lance-la (Wunonn).",
+    "Rester hors lane plus de 60 s, ou roamer quand ta vague va s'écraser sous ta tour : tu perds des points de quête et ton support se retrouve à 1 contre 2."
   ],
   "draft_advice": {
     "pickWhen": [
-      "L'équipe adverse a peu de plongeurs.",
-      "Ton support peut te protéger ou engager pour toi."
+      "Ton support engage ou te protège : Milio (53,1 % en duo, le meilleur des duos courants), Leona (52,5 %), Nami, Blitzcrank, Lulu (le duo le plus joué). Wunonn ajoute Braum, Rakan et Thresh.",
+      "Leur support est un mage fragile : Lux (58,3 %), Xerath (57,5 %), Morgana, Karma, Zyra, Brand. Parmi tes meilleurs winrates : tu le tues en sortie d'Embuscade.",
+      "Leur ADC fait partie de tes meilleurs matchups : Varus (57,2 %), Jinx (55,7 %), puis Sivir, Ashe, Ezreal et Aphelios, tous autour de 55 %.",
+      "Ton équipe a une frontline et un engage : quelqu'un commence le fight, et tu entres en deuxième."
     ],
     "avoidWhen": [
-      "Plusieurs assassins ou plongeurs en face.",
-      "Lane adverse à très longue portée avec un support qui engage."
+      "Leur support protège son ADC ou punit ton entrée : Taric (44,3 %, peu de parties), Braum (46,5 %), Rakan (48,1 %), Alistar (48,3 %), Renata (48,5 %), Rell (48,7 %).",
+      "Leur ADC est Nilah (45,2 %), Corki ou Draven (49,2 % chacun) : ils te dominent en lane et gagnent les duels.",
+      "Ton équipe n'a ni engage ni frontline : personne ne commence le fight, et sortir du camouflage en premier te fait mourir.",
+      "Ton support serait un mage à poke (Lux, Xerath, Brand, Zyra, Vel'Koz) : ni protection ni engage. Wunonn et LewisTheRat le déconseillent."
     ],
     "bans": [
-      { "champion": "Draven", "why": "Te tue en lane avant que tu aies le moindre objet." },
-      { "champion": "Nautilus", "why": "Un grappin touché et tu n'as aucun moyen de sortir." }
+      { "champion": "Braum", "why": "46,5 % sur plus de 2000 parties, ton pire support courant, extrême pour Wunonn. Incassable intercepte tes attaques et ses Coups étourdissants t'étourdissent vite." },
+      { "champion": "Alistar", "why": "48,3 % sur plus de 2000 parties, et l'un des supports les plus joués. Coup de tête est ciblé : il te charge et te projette sans skillshot à esquiver, et tu n'as aucun dash." },
+      { "champion": "Rakan", "why": "48,1 % sur près de 1500 parties. Entrée triomphale le fait foncer de loin sur toi, Danse ultime charme, et son bouclier protège son ADC de ton entrée." },
+      { "champion": "Corki", "why": "49,2 % sur 3000 parties, ton ADC courant le plus dur selon Skill-Capped (47,4 %) et Wunonn. Son poke gagne la lane et Valkyrie le sort de ton all-in." },
+      { "champion": "Nilah", "why": "45,2 %, ton pire ADC dans les stats, extrême pour Wunonn. Voile de liesse esquive tes attaques de base pendant son all-in. Rare : à bannir si tu la crains." }
     ]
   },
   "quiz": [
-    { "q": "D'où Twitch doit-il arriver en teamfight ?", "a": "D'un flanc, en furtif, jamais de face." },
-    { "q": "Quand lancer l'ultime de Twitch ?", "a": "Quand plusieurs ennemis sont alignés devant toi." },
-    { "q": "Quelle est la plus grosse faiblesse de Twitch ?", "a": "Aucun dash : attrapé hors furtif, il meurt." }
+    { "q": "Qu'est-ce qui remet Embuscade (Q) à zéro ?", "a": "La mort d'un champion ennemi empoisonné par Venin mortel, peu importe qui le tue. Empoisonne tout le monde pour multiplier les resets." },
+    { "q": "Quand démarre le cooldown d'Embuscade ?", "a": "À la fin du camouflage, pas au lancement. Si le fight ne vient pas, Dose de venin au sol te fait sortir et lance les 16 s plus tôt." },
+    { "q": "Pendant Embuscade, qu'est-ce qui te rend visible ?", "a": "Un champion ennemi à moins de 500 unités avec ligne de vue, une balise de contrôle ou une tour. Les dégâts subis ne te révèlent pas, ils te font seulement scintiller." },
+    { "q": "Que te donne Panique (R) pendant 6 secondes ?", "a": "+300 de portée, de l'AD bonus et des tirs qui transpercent tous les ennemis sur leur ligne. 90 s de cooldown : garde-la pour une ligne qui traverse plusieurs ennemis." },
+    { "q": "Une cible empoisonnée fuit dans le brouillard. Peux-tu encore la toucher ?", "a": "Oui : Contamination (E) touche les ennemis empoisonnés jusqu'à 1200 unités, sans besoin de les voir. Lance-la avant que le poison retombe." },
+    { "q": "Quel ordre de sorts sur Twitch ?", "a": "Q, E, W sur les trois premiers niveaux, puis max E, Q, W. Panique aux niveaux 6, 11 et 16." },
+    { "q": "Quel départ contre Leona ou Nautilus ?", "a": "Lame de Doran et une Potion de soin : 80 PV de plus pour survivre au premier engage. L'Arc de Doran, c'est contre les lanes sans all-in." },
+    { "q": "Comment rentrer à la base sans qu'on te voie ?", "a": "Embuscade, puis le rappel pendant la seconde qui précède le camouflage : le rappel se canalise sous camouflage." },
+    { "q": "Le teamfight commence. Que fais-tu ?", "a": "Tu restes sous camouflage sur un flanc, tu attends que leurs contrôles partent sur ta frontline, puis Panique depuis le camouflage sur une ligne qui traverse plusieurs ennemis." },
+    { "q": "Quand prendre le build Yun Tal et Ouragan ?", "a": "Contre deux frontlines ou plus, ou quand ton support verrouille les cibles. L'Ouragan de Runaan empoisonne deux cibles de plus à chaque auto. Sinon, Percepteur et Chasseur de monstres." }
   ],
-  "sources": []
+  "sources": [
+    "opgg-twitch-adc-26-24",
+    "opgg-twitch-synergies-26-24",
+    "ugg-twitch-adc-26-24",
+    "lolalytics-emerald-plus",
+    "skill-capped-twitch-26-23",
+    "brokenmeta-twitch-26-24",
+    "wunonn-mobafire-twitch-26-06",
+    "rowzkit-mobafire-twitch-26-24",
+    "mobafire-twitch-lewistherat-13-24",
+    "lol-wiki-twitch",
+    "wiki-twitch-ability-data",
+    "wiki-stealth",
+    "wiki-fiendhunter-bolts",
+    "wiki-the-collector",
+    "wiki-hexoptics-c44",
+    "wiki-runaans-hurricane",
+    "wiki-sudden-impact",
+    "wiki-doran-bow",
+    "wiki-role-quests"
+  ]
 }

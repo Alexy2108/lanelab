@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "id": "Samira",
+  "role": "adc",
+  "patch": "26.24",
+  "tagline": "ADC à resets : monte ton rang S, laisse le fight démarrer, entre en deuxième et enchaîne les kills avec la Gâchette infernale.",
+  "identity": [
+    "Élan téméraire (P) : chaque coup sur un champion d'un autre type que le précédent ajoute un rang de style, de E à S. Alterne auto, Panache (Q), Tourbillon de lame (W) et Charge sauvage (E). Chaque rang dure 6 s et donne de la vitesse.",
+    "Gâchette infernale (R) : se débloque au rang S (6 rangs). Environ 2 secondes de tirs sur les ennemis autour de toi, jusqu'à 10 par cible, qui critiquent et volent de la vie. Un contrôle dur ou un désarmement l'arrête.",
+    "Charge sauvage (E) se recharge après un kill ou une assistance sur un champion que tu as touché dans les 3 dernières secondes. C'est ta chaîne de resets, comme sur Katarina, avec une Gâchette qui n'a que 5 secondes de cooldown.",
+    "Ton passif transforme les contrôles de ton équipe en kills : une auto sur une cible immobilisée te fait sauter dessus et tire 6 balles, et une cible projetée reste en l'air un instant de plus. Une fois toutes les 10 secondes par cible.",
+    "Tourbillon de lame (W) détruit les projectiles ennemis pendant 0,75 seconde : grappins, la plupart des ultimes d'ADC et des autos à distance. Portée d'attaque de 500 et dash qui vise un ennemi : ta lane se joue avec ton support."
+  ],
+  "winConditions": [
+    "Gagner le 2v2 au niveau 2 ou au niveau 6 avec un support d'engage : ton passif te colle sur chaque cible qu'il immobilise. Un kill en lane, c'est un Percepteur plus tôt.",
+    "Arriver à chaque fight d'objectif au rang S, Charge sauvage et Tourbillon de lame encore disponibles, puis entrer en deuxième quand leurs contrôles sont partis.",
+    "Prendre le premier reset du teamfight : le kill recharge Charge sauvage, tu fonces sur la cible suivante et tu relances la Gâchette dès que le S est remonté.",
+    "Fermer la partie juste après une chaîne de resets : Baron, tour ou inhibiteur tout de suite, groupé, avant que leurs carries reviennent de la base."
+  ],
+  "strengths": [
+    "Resets : chaque kill ou assistance recharge Charge sauvage, et la Gâchette n'a que 5 secondes de cooldown",
+    "Synergie énorme avec les supports d'engage : ton passif saute sur chaque cible immobilisée",
+    "Gâchette infernale : dégâts de zone et vol de vie, tu gagnes les mêlées groupées",
+    "Tourbillon de lame annule un grappin, un ultime d'ADC ou un engage à projectile",
+    "Panache tire à 950 de portée : tu montes ton style à distance avant d'entrer"
+  ],
+  "weaknesses": [
+    "Portée d'attaque de 500 : Caitlyn (650), Ashe (600) et les mages te pokent de loin",
+    "Gâchette coupée par les étourdissements, projections, attractions, silences et le désarmement",
+    "Charge sauvage vise un ennemi : sans cible du bon côté, tu n'as aucune fuite",
+    "Pas d'ultime sans rang S : il te faut 6 coups variés sur des champions avant chaque Gâchette",
+    "Dépend de ton support : avec un enchanteur, personne n'engage pour toi"
+  ],
+  "powerSpikes": [
+    {
+      "when": "Niveau 2",
+      "what": "Charge sauvage et Panache : avec un support d'engage, c'est ta première fenêtre de kill. Son contrôle touche, auto (ton passif te fait sauter sur la cible), E, Q, auto. Sans contrôle allié, tu farmes."
+    },
+    {
+      "when": "Niveau 6",
+      "what": "Gâchette infernale. Monte le rang S pendant le trade, puis force le 2v2 dès que leur support a utilisé son contrôle principal. Avant le 6, ne cherche que les kills préparés par le contrôle de ton support."
+    },
+    {
+      "when": "Percepteur",
+      "what": "Premier objet : létalité, critique, et exécution des champions sous 5 % de PV. L'exécution compte comme ton kill : elle recharge Charge sauvage. Cherche un fight dès l'achat."
+    },
+    {
+      "when": "Percepteur et Lame d'infini",
+      "what": "Tes tirs de Gâchette et ton Panache critiquent fort : c'est ton pic de teamfight. Groupe-toi pour chaque dragon et le Baron, c'est là que la chaîne de resets devient réelle."
+    },
+    {
+      "when": "Troisième objet",
+      "what": "Salutations de Dominik contre la frontline, Arc-bouclier immortel contre le burst. Tu survis assez longtemps pour remonter un deuxième rang S dans le même fight."
+    },
+    {
+      "when": "Quête de botlane terminée",
+      "what": "300 PO en plus, et tes bottes passent dans l'emplacement de quête : un emplacement d'objet libéré. Ne la retarde pas en quittant ta lane trop tôt."
+    }
+  ],
+  "skillOrder": {
+    "first": ["Q", "E", "W"],
+    "max": ["Q", "E", "W"],
+    "note": "Q au niveau 1, Charge sauvage au 2 pour l'all-in avec ton support, Tourbillon de lame au 3 contre les grappins et le poke. Max Q (cooldown de 6 à 2 s), puis E (de 20 à 12 s), W en dernier. Gâchette aux niveaux 6, 11 et 16."
+  },
+  "combos": [
+    {
+      "name": "Rang S rapide",
+      "keys": "Auto → E → Q → auto → W → auto → R",
+      "when": "Ton all-in standard dès le niveau 6, sur une cible à portée de Charge sauvage (600). Six coups qui changent à chaque fois : tu as le rang S et la Gâchette part tout de suite.",
+      "note": "Le Q lancé pendant la ruée frappe tous les ennemis sur ton chemin à l'arrivée. Pendant le Tourbillon, tu ne peux ni auto ni Q : attends sa fin pour la dernière auto. Si un coup rate, ajoute un coup différent avant le R."
+    },
+    {
+      "name": "Suivre le contrôle du support",
+      "keys": "Contrôle allié → auto → E → Q → auto → W → auto → R",
+      "when": "Ta fenêtre de kill en lane. L'auto sur la cible immobilisée te fait sauter dessus et tire 6 balles : la cible projetée reste en l'air un instant de plus, et tu enchaînes avant qu'elle bouge.",
+      "note": "Une fois toutes les 10 secondes par cible. Au niveau 2, tu n'as que Q et E : auto, E, Q, auto, puis tu continues aux autos tant que la cible est contrôlée."
+    },
+    {
+      "name": "Monter le S à distance",
+      "keys": "Q → auto → Q → auto → Q → auto",
+      "when": "Avant un teamfight ou un objectif, sur le tank ou le support le plus proche. Tu arrives au fight au rang S sans avoir utilisé Charge sauvage ni Tourbillon de lame.",
+      "note": "Il faut Panache à bas cooldown (2 s au rang 5). Chaque coup rafraîchit tous tes rangs pour 6 secondes : tape toutes les quelques secondes pour garder le S en attendant ton entrée."
+    },
+    {
+      "name": "Entrée en deuxième",
+      "keys": "W (avant d'entrer) → E sur la backline → R pendant la ruée",
+      "when": "Teamfight, rang S déjà monté, gros contrôles adverses utilisés. La Gâchette se lance pendant la ruée : tu arrives en tirant sur l'ADC et tout ce qui l'entoure.",
+      "note": "La Gâchette coupe un Tourbillon en cours, et tu ne peux pas lancer le Tourbillon pendant la Gâchette. Utilise le W avant d'entrer, sur le grappin ou l'ultime qui t'attend."
+    },
+    {
+      "name": "Chaîne de resets",
+      "keys": "R → kill → E (cible suivante) → auto → Q → auto → W → auto → Q → R",
+      "when": "Une cible meurt pendant ta Gâchette : Charge sauvage est rechargée. Ruée sur la suivante, remonte six coups variés et relance la Gâchette, qui n'a que 5 s de cooldown. Il faut Panache à bas cooldown.",
+      "note": "Tu peux lancer Charge sauvage pendant la Gâchette : la zone de tir te suit. Tes rangs sont consommés à la fin de la Gâchette : compte six coups variés après elle (auto, Q, auto, W, auto, Q) avant de la relancer."
+    },
+    {
+      "name": "Gâchette et Saut éclair",
+      "keys": "R → Saut éclair",
+      "when": "Tu es au rang S mais la cible fuit, ou leur backline est juste hors de portée. La zone de tir est centrée sur toi : le Saut éclair la déplace avec toi.",
+      "note": "Les sorts d'invocateur restent utilisables pendant la Gâchette. Garde ce Saut éclair pour finir un reset, pas pour entrer en premier."
+    },
+    {
+      "name": "Bloquer et sortir",
+      "keys": "W (à l'impact) → E sur un sbire adverse",
+      "when": "Un grappin, l'ancre de Nautilus ou l'ultime de Jinx, Ashe ou Caitlyn arrive sur toi. Le Tourbillon détruit le projectile, puis Charge sauvage à travers un sbire te sort de là.",
+      "note": "Le Tourbillon dure 0,75 s : lancé trop tôt, le projectile passe après. La ruée traverse sa cible : vise un sbire du côté de ta fuite. Pas de blocage contre les tirs de tour, le rayon de Xerath ou l'Éclat final de Lux."
+    }
+  ],
+  "runePages": [
+    {
+      "id": "conqueror",
+      "name": "Conquérant",
+      "when": "Par défaut (67 % des Samira). Tous les tireurs : lane bullies, longue portée, hypercarries. Supports d'engage et tanks : Leona, Nautilus, Rell, Blitzcrank, Thresh, Alistar, Pyke.",
+      "primaryTree": "Précision",
+      "keystone": "Conquérant",
+      "primary": ["Triomphe", "Légende : sangsue", "Baroud d'honneur"],
+      "secondaryTree": "Domination",
+      "secondary": ["Goût du sang", "Chasseur de trésors"],
+      "shards": ["Vitesse d'attaque", "Force adaptative", "PV"]
+    },
+    {
+      "id": "conqueror-resolve",
+      "name": "Conquérant Volonté",
+      "when": "Burst magique avant ton engage : supports mages (Lux, Xerath, Brand, Zyra, Vel'Koz, Swain, Morgana, Seraphine) et mages joués ADC (Veigar, Viktor, Karthus, Hwei, Mel, Swain).",
+      "primaryTree": "Précision",
+      "keystone": "Conquérant",
+      "primary": ["Triomphe", "Légende : sangsue", "Baroud d'honneur"],
+      "secondaryTree": "Volonté",
+      "secondary": ["Plaque d'os", "Revitalisation"],
+      "shards": ["Vitesse d'attaque", "Force adaptative", "PV"]
+    },
+    {
+      "id": "conqueror-inspiration",
+      "name": "Conquérant Inspiration",
+      "when": "Enchanteurs (Nami, Lulu, Milio, Janna, Sona, Soraka, Yuumi, Karma) : lane de farm sans all-in avant le 6. Biscuits pour tenir sous le poke, Remise immédiate pour l'or.",
+      "primaryTree": "Précision",
+      "keystone": "Conquérant",
+      "primary": ["Triomphe", "Légende : sangsue", "Baroud d'honneur"],
+      "secondaryTree": "Inspiration",
+      "secondary": ["Remise immédiate", "Livraison de biscuits"],
+      "shards": ["Vitesse d'attaque", "Force adaptative", "PV"]
+    }
+  ],
+  "starts": [
+    {
+      "id": "doran-blade",
+      "name": "Lame de Doran",
+      "items": ["Lame de Doran", "Potion de soin"],
+      "when": "Toutes les lanes (92 % des Samira, l'Arc de Doran ne fait pas mieux). Premier retour : Dague dentelée, Pioche ou Cape d'agilité, les composants du Percepteur."
+    }
+  ],
+  "builds": [
+    {
+      "id": "crit-dominik",
+      "name": "Percepteur, Lame d'infini, Dominik",
+      "when": "Par défaut (52 % des Samira) : ADC longue portée, lane bullies, hypercarries, supports d'engage et enchanteurs, et dès que leur équipe a une frontline. Arc-bouclier en 4e.",
+      "boots": "Jambières gloutonnes",
+      "core": ["Percepteur", "Lame d'infini", "Salutations de Dominik"],
+      "next": ["Arc-bouclier immortel", "Soif-de-sang", "Ange gardien"],
+      "situational": [
+        { "item": "Coques en acier", "when": "À la place des Jambières gloutonnes contre une botlane qui tape aux autos (Draven, Lucian, Caitlyn, Kalista) ou deux carries AD en face." },
+        { "item": "Sandales de Mercure", "when": "À la place des Jambières gloutonnes contre beaucoup de contrôles ou de dégâts magiques : Leona ou Nautilus avec un mid à contrôle, mage en botlane." },
+        { "item": "Rappel mortel", "when": "En 3e ou 4e contre les gros soins : Soraka, Yuumi, Aatrox, Vladimir. C'est ton anti-soin physique." },
+        { "item": "Cimeterre mercuriel", "when": "En 4e ou 5e contre une suppression ou un contrôle qui te tue à coup sûr (Malzahar, Warwick, Skarner) : son actif te libère." },
+        { "item": "Gueule de Malmortius", "when": "Contre un burst magique : à la place de l'Arc-bouclier immortel, pas en plus. Les deux boucliers de survie ne se portent pas ensemble." },
+        { "item": "Ange gardien", "when": "En 5e quand tu portes la prime de ton équipe et que le prochain fight décide la partie." },
+        { "item": "Faim insatiable", "when": "5e ou 6e objet alternatif, parmi les plus gagnants sur op.gg et lolalytics : de l'omnivampirisme pour tenir pendant la Gâchette." }
+      ]
+    },
+    {
+      "id": "crit-shieldbow",
+      "name": "Percepteur, Lame d'infini, Arc-bouclier",
+      "when": "Contre le burst : supports mages (Brand, Zyra, Lux, Xerath, Vel'Koz), mages en ADC (Veigar, Viktor, Swain), Draven, ou équipe d'assassins. 20 % des Samira, 58,6 % de victoires.",
+      "boots": "Jambières gloutonnes",
+      "core": ["Percepteur", "Lame d'infini", "Arc-bouclier immortel"],
+      "next": ["Salutations de Dominik", "Ange gardien", "Soif-de-sang"],
+      "situational": [
+        { "item": "Coques en acier", "when": "À la place des Jambières gloutonnes contre Draven, Lucian, Kalista ou une équipe qui tape surtout aux autos." },
+        { "item": "Sandales de Mercure", "when": "À la place des Jambières gloutonnes contre un mage en botlane ou une équipe pleine de contrôles." },
+        { "item": "Gueule de Malmortius", "when": "Contre un burst surtout magique (Veigar, Brand, Syndra) : à la place de l'Arc-bouclier immortel. Leurs boucliers de survie ne se cumulent pas." },
+        { "item": "Rappel mortel", "when": "En 4e contre les gros soins : Soraka, Yuumi, Aatrox, Vladimir." },
+        { "item": "Cimeterre mercuriel", "when": "En 4e ou 5e contre une suppression ou un contrôle qui te tue à coup sûr (Malzahar, Warwick, Skarner)." },
+        { "item": "Ange gardien", "when": "En 5e quand tu portes la prime de ton équipe et que le prochain fight décide la partie." }
+      ]
+    }
+  ],
+  "summoners": {
+    "default": ["flash", "barrier"],
+    "note": "Barrière par défaut (74 %) : elle te garde en vie pendant ta Gâchette. Fatigue (17 %) contre un all-in que tu perds (Draven, Nilah, Pyke). Purge contre étourdissements, racines et charmes (Leona, Morgana, Lux, Zyra), pas contre projections ni suppressions."
+  },
+  "gameplan": {
+    "early": [
+      "Niveau 1 : farm au Panache (Q) et aux autos. Ta portée est de 500 : contre Caitlyn (650), Ashe (600) ou Jhin (550), perds des sbires plutôt que des PV avant le niveau 2.",
+      "Niveau 2 : prends Charge sauvage. Avec un support d'engage, c'est ta première fenêtre : son contrôle touche, tu suis aussitôt. Sans contrôle allié, n'entre pas, l'ADC adverse gagne le trade à distance.",
+      "Garde Tourbillon de lame pour le projectile qui décide la lane : grappin de Blitzcrank ou de Thresh, ancre de Nautilus, Lame du zénith de Leona, entraves de Morgana et Lux. Gâché pour farmer, il manque 30 secondes au rang 1.",
+      "Niveau 6 : monte le rang S pendant le trade (auto, Q, auto, E…) puis lance la Gâchette quand leur support a utilisé son contrôle. Au rang S sans cible à portée, ne force pas.",
+      "Premier retour : Dague dentelée, Pioche ou Cape d'agilité vers le Percepteur, plus une Balise de contrôle pour le buisson de ta lane."
+    ],
+    "mid": [
+      "Après la lane, reste avec ton support et ton jungler autour des dragons. Ton rôle : suivre leur engage. Tu n'ouvres pas le fight, tu le finis.",
+      "Sur une vague de côté, garde un sbire adverse entre toi et le danger : Charge sauvage vise un ennemi (sbire ou champion) et te fait passer à travers, c'est ta seule fuite. Sans vision ni sbire, recule.",
+      "Avant chaque objectif, monte ton rang S sur le premier champion à portée avec Panache et tes autos, puis garde-le en tapant toutes les quelques secondes.",
+      "Après un kill, regarde tes cooldowns : sans Charge sauvage ni Tourbillon, ne poursuis pas dans le brouillard. Repousse la vague et reviens.",
+      "Dive sous tour seulement si ton support prend l'aggro de la tour et que la cible n'a plus de Saut éclair. Après le kill, Charge sauvage est rechargée : sors à travers un sbire du côté de ta fuite."
+    ],
+    "late": [
+      "Ne pars pas en premier sur le fight. Place-toi derrière ta frontline, tape la leur à distance pour garder le S, et attends que leurs gros contrôles soient utilisés.",
+      "Entre sur l'ADC ou le mid par le côté, Gâchette pendant la ruée. Une cible presque morte à portée passe avant tout : c'est le premier reset qui ouvre les suivants.",
+      "Après une chaîne de resets, pas de chasse en solo : Baron, Elder ou inhibiteur tout de suite, avec ton équipe. Un Baron pris après ton fight vaut plus que le dernier kill dans le brouillard.",
+      "Avec une prime sur la tête, ne fais plus de facecheck. Tu marches avec ton équipe et tu laisses l'autre équipe commencer."
+    ]
+  },
+  "teamfight": [
+    "Entrer en deuxième, c'est déjà ton réflexe : garde-le. Ajoute une routine : monte ton S sur leur frontline à distance avant ton entrée, sans utiliser E ni W.",
+    "Compte leurs contrôles qui coupent la Gâchette : étourdissements, projections, attractions, silences, peurs, charmes, provocations, désarmement. Une racine ne la coupe pas, mais t'empêche d'utiliser Charge sauvage.",
+    "Utilise Tourbillon de lame avant d'entrer, sur le grappin ou l'ultime qui t'attend : une fois la Gâchette lancée, tu ne peux plus le lancer, et la Gâchette coupe un Tourbillon en cours.",
+    "Chaîne : la cible meurt, Charge sauvage est rechargée. Fonce sur la suivante, remonte six coups différents et relance la Gâchette, qui n'a que 5 secondes de cooldown.",
+    "Si ton équipe a perdu le fight avant ton entrée, n'entre pas. En vie, tu défends la vague suivante. Si tu meurs, tu offres ta prime en plus du fight perdu."
+  ],
+  "mistakes": [
+    "Entrer en premier avec Charge sauvage : tu prends tous les contrôles, ta Gâchette est coupée et tu n'as plus de dash pour sortir.",
+    "Lancer Tourbillon de lame pour les dégâts ou le farm, puis manger le grappin ou l'ultime de Jinx quelques secondes plus tard.",
+    "Lancer la Gâchette dès que tu as le rang S, sur une seule cible encore pleine de PV ou à portée d'un contrôle disponible.",
+    "Monter ton style sur les sbires : seuls les coups sur des champions comptent, et deux coups du même type à la suite ne comptent qu'une fois.",
+    "Farmer sans allié sur une vague de côté, sans sbire adverse entre toi et eux : sans cible pour Charge sauvage, tu n'as aucune fuite.",
+    "Poursuivre après la chaîne de resets sans E, sans S et sans Tourbillon : tu rends ta prime au premier contrôle."
+  ],
+  "draft_advice": {
+    "pickWhen": [
+      "Ton support est un engage : Leona, Nautilus, Rell. Samira gagne 3 à 4 points de winrate avec eux en Or (Turbosmurfs, 26.20), et ils sont en tête de ses duos sur 26.24 (METAsrc).",
+      "Ton équipe a des contrôles de zone qui préparent tes entrées (Sion, Malphite, Malzahar, Amumu) : ton passif saute sur chaque cible immobilisée.",
+      "L'ADC adverse fait partie de tes meilleurs winrates : Caitlyn, Vayne, Lucian, Ezreal, Aphelios, Kai'Sa, entre 54 et 55 % en Émeraude+.",
+      "Leur équipe a peu de contrôles qui coupent ta Gâchette et peu de désengage : tu restes debout pendant tes 2 secondes de tirs."
+    ],
+    "avoidWhen": [
+      "Ton support est un enchanteur ou un support de dégâts : Pyke et Pantheon sont tes pires partenaires à tous les rangs, et un enchanteur n'engage pas pour toi.",
+      "Leur support coupe tes entrées : Galio (42 %), Taric (45 %), Alistar (47 %), Janna (48 %).",
+      "Le bot adverse est un mage : Veigar, Viktor, Karthus, Hwei, Mel, Swain. Il te tient à distance et te tue avant ton engage (39 à 47 %).",
+      "Xayah est déjà choisie en face : ton matchup ADC difficile le plus fréquent (46,6 %)."
+    ],
+    "bans": [
+      { "champion": "Xayah", "why": "Ton pire matchup ADC courant (46,6 % sur 2 229 parties). Son ultime la rend intouchable 1,5 s pendant ta Gâchette, et trois plumes rappelées t'empêchent de dasher." },
+      { "champion": "Alistar", "why": "Le support le plus joué parmi tes mauvais matchups : 47,1 % sur 2 392 parties. Coup de tête et Atomisation coupent ta Gâchette." },
+      { "champion": "Janna", "why": "47,9 % sur 1 393 parties. Vent hurlant et Mousson te projettent et arrêtent ta Gâchette, et ses boucliers sauvent la cible que tu allais tuer." },
+      { "champion": "Veigar", "why": "Ton pire contre sur op.gg, u.gg et Mobalytics (35 à 41 %). Sa cage t'étourdit si tu en traverses le bord, et son burst magique te tue avant le rang S." }
+    ]
+  },
+  "quiz": [
+    { "q": "Comment débloques-tu la Gâchette infernale (R) ?", "a": "Avec le rang S : 6 coups sur des champions, chacun différent du précédent (auto, Q, W, E). Chaque rang dure 6 secondes et chaque nouveau coup les rafraîchit." },
+    { "q": "Qu'est-ce qui recharge Charge sauvage (E) ?", "a": "Un kill ou une assistance sur un champion que tu as touché dans les 3 dernières secondes. C'est le cœur de tes resets." },
+    { "q": "Qu'est-ce qui arrête ta Gâchette infernale ?", "a": "Les contrôles qui interrompent une canalisation (étourdissement, projection, attraction, silence, peur, charme, provocation) et le désarmement. Une racine ou un ralentissement ne l'arrête pas." },
+    { "q": "Ton support immobilise l'ADC adverse. Que fait ta prochaine auto ?", "a": "Ton passif te fait sauter à portée et tire 6 balles. Si la cible est projetée, elle reste en l'air un instant de plus. Une fois toutes les 10 secondes par cible." },
+    { "q": "Le grappin de Blitzcrank arrive. Quel sort l'arrête ?", "a": "Tourbillon de lame (W) : il détruit les projectiles ennemis pendant 0,75 seconde. Il bloque aussi les ultimes de Jinx, Ashe et Caitlyn, mais pas les tirs de tour ni l'Éclat final de Lux." },
+    { "q": "Que peux-tu faire pendant la Gâchette infernale ?", "a": "Bouger, utiliser Charge sauvage et Saut éclair. Pas d'auto, de Panache ni de Tourbillon. Et lancer la Gâchette coupe un Tourbillon en cours." },
+    { "q": "Comment arriver au teamfight avec le rang S sans utiliser E ni W ?", "a": "Panache et autos en alternance sur le premier champion à portée, souvent leur tank. Puis tape toutes les quelques secondes pour garder les rangs jusqu'à ton entrée." },
+    { "q": "Quel build par défaut, et quand le changer ?", "a": "Percepteur, Lame d'infini, Salutations de Dominik. Arc-bouclier immortel en 3e contre le burst : supports mages, mages en ADC, Draven ou assassins." },
+    { "q": "Quels supports alliés font marcher Samira ?", "a": "Les engages : Leona, Nautilus et Rell en tête, Alistar en Émeraude+. Pyke et Pantheon sont tes pires duos à tous les rangs." }
+  ],
+  "sources": [
+    "opgg-samira-adc-26-24",
+    "opgg-samira-runes-26-24",
+    "ugg-samira-adc-26-24",
+    "lolalytics-samira-build-26-24",
+    "lolalytics-emerald-plus",
+    "metasrc-samira-adc-26-24",
+    "metasrc-samira-runes-26-24",
+    "metabot-samira-runes-26-22",
+    "mobalytics-samira-build-26-24",
+    "v1gorous1-mobafire-samira-s16",
+    "eneshan-mobafire-samira-s16",
+    "turbosmurfs-best-support-samira",
+    "lol-wiki-samira",
+    "wiki-samira-daredevil-impulse",
+    "wiki-samira-blade-whirl",
+    "wiki-samira-wild-rush",
+    "wiki-samira-inferno-trigger",
+    "wiki-projectile",
+    "wiki-the-collector",
+    "wiki-immortal-shieldbow",
+    "wiki-cleanse",
+    "lol-wiki-xayah",
+    "lol-wiki-veigar",
+    "lolstats-samira-patch-notes",
+    "progameguides-samira-ult-interactions"
+  ]
+}
