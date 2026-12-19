@@ -11,7 +11,7 @@
     "Il fait un pas en arrière ? C'est Horion de la justice (E) : W derrière toi, échange, puis Q et E sur lui.",
     "Il s'envole avec Entrée héroïque (R) ? Pousse ta vague sous sa tour et prends ses plaques."
   ],
-  "danger": "Horion de la justice (E) te projette, puis Bouclier de Durand (W) te provoque jusqu'à 1,5 s. Provoqué ou en l'air, tu ne peux pas réactiver ton ombre pour sortir.",
+  "danger": "Horion de la justice (E) te projette, puis Bouclier de Durand (W) te provoque jusqu'à 1,5 s. Sous provocation ou en l'air, tu ne peux pas réactiver ton ombre pour sortir.",
   "window": "Horion (11 s au rang 1) parti, ou Bouclier de Durand (18 s au rang 1) lancé dans le vide : W, E, Q et autos. Les deux partis, all-in avec Embrasement.",
   "setup": {
     "runes": "first-strike",
@@ -38,7 +38,7 @@
     ],
     "late": [
       "En sidelane, tu gagnes le duel une fois à niveau. Pousse ta vague vers le prochain objectif : s'il vient te défendre, son ultime n'est plus avec son équipe.",
-      "En teamfight, sa provocation est une zone courte autour de lui. Pas de Marque de la mort sur un carry collé à lui tant que Bouclier de Durand est prêt : provoqué, tu ne reviens pas sur ton ombre.",
+      "En teamfight, sa provocation est une zone courte autour de lui. Pas de Marque de la mort sur un carry collé à lui tant que Bouclier de Durand est prêt : sous provocation, tu ne reviens pas sur ton ombre.",
       "Son ultime tombe sur l'allié que tu attaques. Garde le W ou le retour du R pour sortir de la zone d'atterrissage, puis reviens sur ta cible."
     ]
   },

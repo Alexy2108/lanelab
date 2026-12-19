@@ -7,11 +7,11 @@
   "difficulty": 4,
   "verdict": "Lane difficile : elle te tient à distance, sa Lance de glace bloque ta sortie et son œuf la sauve. Équilibré aux stats (50 %) : punis ses Lances ratées.",
   "keys": [
-    "Esquive la Lance de glace (Q) sur le côté, pas en reculant dans l'axe : étourdi, tu ne peux plus échanger avec ton ombre.",
+    "Esquive la Lance de glace (Q) sur le côté, pas en reculant dans l'axe : sous étourdissement, plus d'échange avec ton ombre.",
     "Ne la passe pas en œuf sans les dégâts pour casser Renaissance (P) : sinon elle revient pleine vie et ton combo est parti.",
     "Garde ton W quand Cristallisation (W) est prête : son mur te coupe la route, l'échange avec ton ombre le franchit."
   ],
-  "danger": "Lance de glace (Q) : étourdi 1,1 s au rang 1, puis ralenti, et sa Gelure (E) frappe double. Avec le mur de Cristallisation derrière toi et sans W, tu ne sors plus.",
+  "danger": "Lance de glace (Q) : 1,1 s d'étourdissement au rang 1, et sa Gelure (E) frappe double. Avec le mur de Cristallisation derrière toi et sans W, tu ne sors plus.",
   "window": "Lance ratée ou lancée sur la vague (11 s de cooldown au rang 1) : trade W, E, Q. All-in quand son œuf est en cooldown (4 minutes) ou que tu peux le casser.",
   "setup": {
     "runes": "first-strike",
@@ -43,7 +43,7 @@
   },
   "trading": [
     "Trade W, E, Q quand la Lance vient de partir : sa Gelure seule ne gagne pas l'échange.",
-    "Touché par la Lance : tu es ralenti 3 s et sa Gelure suivante fait double. Recule hors de portée, ne réponds pas.",
+    "Si la Lance te touche : 3 s de ralentissement, et sa Gelure suivante fait double. Recule hors de portée, ne réponds pas.",
     "Elle doit s'approcher pour l'auto et la Gelure, ton shuriken porte à 900. Chaque pas en avant sans Lance, punis-le au Q.",
     "Elle fait exploser sa Lance tôt sur tes sbires pour pousser : même signal qu'une Lance ratée, c'est ton trade."
   ],

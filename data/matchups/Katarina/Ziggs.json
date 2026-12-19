@@ -34,14 +34,14 @@
       "Ses mines ralentissent mais ne t'arrêtent pas. Ne marche pas dedans : Shunpo par-dessus, sur lui, une dague ou un sbire."
     ],
     "late": [
-      "Avant les fights, il use ton équipe aux bombes et assiège les tours. Ne reste pas groupé sous son poke : mets-toi sur un flanc, hors de vue, et attends l'engage.",
+      "Avant les fights, il use ton équipe aux bombes et assiège les tours. Ne reste pas en groupe sous son poke : mets-toi sur un flanc, hors de vue, et attends l'engage.",
       "Entre sur lui en deux temps si sa Charge est prête : un premier Shunpo pour la faire partir, puis reviens par la dague du W. S'il l'a déjà utilisée sur un allié, vas-y directement.",
       "Sans sa Charge, c'est une des meilleures premières cibles : immobile, fragile, sans contrôle pour couper ton Lotus mortel."
     ]
   },
   "trading": [
     "Fenêtre courte : il vient de lancer sa bombe (6 s de cooldown au rang 1). Q sur un sbire devant lui, Shunpo sur la dague, auto, Préparation (W), recule avant la bombe suivante.",
-    "S'il pose sa Charge à ses pieds quand tu arrives, tu es repoussé et lui part à l'opposé. Ne force pas : il vient de dépenser sa seule défense, reviens au Shunpo suivant.",
+    "S'il pose sa Charge à ses pieds quand tu arrives, elle te repousse et lui part à l'opposé. Ne force pas : il vient de dépenser sa seule défense, reviens au Shunpo suivant.",
     "Ne trade pas à mi-distance. Entre les bombes, les mines et son auto renforcée, c'est sa zone. Tu es sur lui, ou hors de portée derrière ta vague.",
     "Ses bombes s'esquivent sur le côté, pas en reculant : elles rebondissent dans l'axe du lancer et vont plus loin que tu ne le crois."
   ],
@@ -57,9 +57,9 @@
     { "key": "R", "why": "Sa finition à très longue portée. Utilisée sur une vague, il ne peut plus te finir sous ta tour ni peser sur ton roam." }
   ],
   "mistakes": [
-    "Lancer l'all-in ou le Lotus mortel alors que sa Charge est disponible : repoussé, ultime coupé, et tu rentres sous les bombes.",
+    "Lancer l'all-in ou le Lotus mortel alors que sa Charge est disponible : elle te repousse, ultime coupé, et tu rentres sous les bombes.",
     "Partir roam longtemps avec une tour mid entamée : il l'achève avec l'exécution de sa Charge.",
-    "Farmer collé à tes sbires de mêlée : chaque bombe sur la vague te touche aussi."
+    "Farmer au contact de tes sbires de mêlée : chaque bombe sur la vague te touche aussi."
   ],
   "quiz": [
     {

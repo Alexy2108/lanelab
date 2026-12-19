@@ -25,7 +25,7 @@
           "Tu forces un all-in au niveau 1 ou 2 « pour reprendre la main ».",
           "Tu te dis que la partie est perdue avant 10 minutes."
         ] },
-        { "tip": "Un seul de ces signes suffit. Tu n'as pas besoin d'être énervé pour être en tilt." }
+        { "tip": "Un seul de ces signes suffit. Pas besoin de colère pour être en tilt." }
       ]
     },
     {
@@ -38,7 +38,7 @@
           "Une partie où tu as insulté, abandonné ou arrêté de jouer : fin de session, quelle que soit la série.",
           "Un nombre maximum de parties par session, fixé à l'avance. Avec 35 parties par semaine, cinq par jour suffisent."
         ] },
-        { "warn": "« Une dernière pour finir sur une victoire » est la partie la plus chère de ta semaine. Tu la joues fatigué et pressé, et elle en appelle une autre." }
+        { "warn": "« Une dernière pour finir sur une victoire » est la partie la plus chère de ta semaine. Tu la joues dans la fatigue et la précipitation, et elle en appelle une autre." }
       ]
     },
     {

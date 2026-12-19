@@ -28,7 +28,7 @@
       "Niveau 1 : ses autos portent à 525 et son Sceau de malveillance (Q) à 700. Last-hit au Shuriken-rasoir (Q), perds des sbires plutôt que des PV : cette lane se survit, elle ne se gagne pas.",
       "Son trade : Sceau sur toi, Distorsion (W) pour faire exploser la marque, puis retour. Sceau reçu : recule hors des 600 de son saut, la marque disparaît après 3,5 s.",
       "Elle saute sur toi : W derrière toi tout de suite, échange, puis Q et E. L'ombre restée près d'elle la ralentit et double ton shuriken pendant qu'elle repart.",
-      "Garde un sbire entre vous : les Chaînes éthérées (E) s'arrêtent sur le premier ennemi touché. Enchaîné, tu as 1,5 s pour casser le lien en t'éloignant, ton W compris."
+      "Garde un sbire entre vous : les Chaînes éthérées (E) s'arrêtent sur le premier ennemi touché. Sous la chaîne, tu as 1,5 s pour casser le lien en t'éloignant, ton W compris."
     ],
     "mid": [
       "Niveau 6 : Imitation (R) copie son dernier sort, 45 s de cooldown au rang 1. Deux Distorsion, deux Sceaux ou deux Chaînes : elle te tue de bien plus haut.",
@@ -45,18 +45,18 @@
     "Pas de trade quand Distorsion est prête : tu avances, elle te burst et repart sur son point de départ avant ta taillade.",
     "Juste après son retour, elle n'a plus de dash : c'est le seul moment pour W, E, Q, et seulement si les Chaînes sont parties aussi.",
     "Le Sceau sur toi explose au prochain sort qu'elle te lance. Recule hors de sa portée pendant les 3,5 s de la marque.",
-    "Enchaîné : si ton ombre est posée loin d'elle, réactive le W tout de suite pour casser le lien. Immobilisé, l'échange ne marche plus."
+    "Chaîne sur toi : si ton ombre est posée loin d'elle, réactive le W tout de suite pour casser le lien. Une fois l'immobilisation tombée, l'échange ne marche plus."
   ],
   "killWindow": [
     "Avant le 6 : Distorsion et Chaînes parties, elle sous la moitié de sa vie. W, E, Q, auto : il ne lui reste que ses pas et Saut éclair.",
     "Après le 6 : Distorsion et Imitation dépensées. R, auto, E, Q, puis retour sur ton ombre de R : elle n'a plus de dash pour sortir de ton combo.",
     "Elle saute sur toi avec Imitation en cooldown : R juste avant son retour, puis W et Q sur son point de départ. La marque explose sur une LeBlanc sans fuite."
   ],
-  "enemyPlan": "LeBlanc veut te marquer au Sceau de malveillance, sauter sur toi avec Distorsion pour faire exploser la marque, puis revenir à son point de départ avant ta riposte. Elle répète jusqu'à te mettre à mi-vie, puis ajoute les Chaînes éthérées : immobilisé, tu n'as plus ton ombre pour fuir. Au 6, Imitation double son burst, et elle roam dès que tu recules.",
+  "enemyPlan": "LeBlanc veut te marquer au Sceau de malveillance, sauter sur toi avec Distorsion pour faire exploser la marque, puis revenir à son point de départ avant ta riposte. Elle répète jusqu'à te mettre à mi-vie, puis ajoute les Chaînes éthérées : immobilisation, et plus d'ombre pour fuir. Au 6, Imitation double son burst, et elle roam dès que tu recules.",
   "track": [
     {
       "key": "W",
-      "why": "Son dash d'attaque et sa seule fuite. Utilisée et retour fait : plus de dash jusqu'à la fin du cooldown, tu peux entrer."
+      "why": "Son dash d'attaque et sa fuite. Utilisée, retour fait et Imitation (R) partie : plus de dash jusqu'à la fin du cooldown, tu peux entrer."
     },
     {
       "key": "E",
@@ -70,7 +70,7 @@
   "mistakes": [
     "Trader quand Distorsion est prête : elle fait exploser le Sceau et repart avant ta taillade.",
     "Lancer ta Marque de la mort avec Distorsion et Imitation prêtes : elle a deux sauts pour sortir de ton combo.",
-    "Avancer sans sbire devant toi : les Chaînes te touchent, et immobilisé, ton W ne te sort plus."
+    "Avancer sans sbire devant toi : les Chaînes te touchent, et sous l'immobilisation, ton W ne te sort plus."
   ],
   "quiz": [
     {
@@ -83,7 +83,7 @@
     },
     {
       "q": "Les Chaînes éthérées t'accrochent. Que fais-tu ?",
-      "a": "Tu as 1,5 s : réactive ton W si l'ombre est loin d'elle, ou éloigne-toi pour casser le lien. Une fois immobilisé, tu ne peux plus échanger avec ton ombre."
+      "a": "Tu as 1,5 s : réactive ton W si l'ombre est loin d'elle, ou éloigne-toi pour casser le lien. Une fois l'immobilisation tombée, tu ne peux plus échanger avec ton ombre."
     }
   ],
   "sources": [

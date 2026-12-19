@@ -9,9 +9,9 @@
   "keys": [
     "Lis ses charges de Pyromanie (P) avant chaque pas : à 4, ou à 3 avec Bouclier en fusion (E) prêt, tu restes hors de portée.",
     "Étourdissement parti, sur un sbire ou sur toi : W à côté d'elle, E, Q tout de suite. Elle n'a aucun dash.",
-    "Au 6, Marque de la mort (R) seulement charges à zéro : étourdi à ton arrivée, tu ne rejoins plus ton ombre."
+    "Au 6, Marque de la mort (R) seulement charges à zéro : sous étourdissement à ton arrivée, tu ne rejoins plus ton ombre."
   ],
-  "danger": "Pyromanie (P) chargée : son prochain sort t'étourdit, ciblé avec Désintégration (Q). Étourdi à la sortie de ta Marque de la mort, tu ne repars plus.",
+  "danger": "Pyromanie (P) chargée : son prochain sort t'étourdit, ciblé avec Désintégration (Q). Sous étourdissement à la sortie de ta Marque de la mort, tu ne repars plus.",
   "window": "Étourdissement dépensé : il lui faut 4 sorts pour le retrouver. Trade W, E, Q tout de suite. Au 6, R quand ses charges sont à zéro, Invocation : Tibbers (R) partie.",
   "setup": {
     "runes": "first-strike",
@@ -32,7 +32,7 @@
     ],
     "mid": [
       "Niveau 6 : Invocation : Tibbers (R) frappe en zone et étourdit si Pyromanie est prête. Avec Saut éclair, elle te le lance de loin : à 4 charges, reste loin.",
-      "Ta Marque de la mort : charges à zéro, elle est gratuite. Étourdissement prêt et kill nécessaire : W d'abord, puis R, et appuie sur Q en boucle pour lancer le triple shuriken dès que tu peux agir.",
+      "Ta Marque de la mort : charges à zéro, elle est gratuite. Étourdissement prêt : attends qu'il parte sur un allié ou un sbire, sinon elle te l'envoie à ton arrivée.",
       "Elle fuit au Saut éclair après ta marque : ne la poursuis pas sans W. La marque explose quand même, et ton prochain R reviendra avant son Saut éclair.",
       "Elle n'a aucun dash pour suivre tes roams. Pousse quand elle vide ses sorts sur la vague, puis descends bot avec ton R."
     ],
@@ -52,7 +52,7 @@
     "Après le 6 : Tibbers en cooldown et charges à zéro. R, auto, E, Q, Embrasement, puis retour sur ton ombre de R.",
     "Elle a brûlé son Saut éclair : elle ne peut plus te lancer Tibbers de loin ni fuir ta marque. Pendant son cooldown, joue l'all-in."
   ],
-  "enemyPlan": "Annie veut te taper à l'auto à chaque last-hit, monter ses 4 charges de Pyromanie et garder l'étourdissement pour l'instant où tu approches : avec Désintégration, il est ciblé, jamais raté. Au 6, elle t'attend à la sortie de ta Marque de la mort, ou te lance Tibbers au Saut éclair. Étourdi, tu ne peux plus revenir sur ton ombre.",
+  "enemyPlan": "Annie veut te taper à l'auto à chaque last-hit, monter ses 4 charges de Pyromanie et garder l'étourdissement pour l'instant où tu approches : avec Désintégration, il est ciblé, jamais raté. Au 6, elle t'attend à la sortie de ta Marque de la mort, ou te lance Tibbers au Saut éclair. Sous étourdissement, tu ne peux plus revenir sur ton ombre.",
   "track": [
     {
       "key": "P",
@@ -68,7 +68,7 @@
     }
   ],
   "mistakes": [
-    "Lancer la Marque de la mort sans regarder ses charges : étourdi à ton arrivée, tu ne repars plus et tu prends tout son combo.",
+    "Lancer la Marque de la mort sans regarder ses charges : étourdissement à ton arrivée, tu ne repars plus et tu prends tout son combo.",
     "Avancer au corps à corps pour last-hit quand elle a 4 charges : Désintégration t'étourdit et ses autos suivent.",
     "Garder les Bottes de lucidité alors qu'elle te domine : les Sandales de Mercure raccourcissent l'étourdissement qui te tue."
   ],

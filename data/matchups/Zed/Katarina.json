@@ -51,7 +51,7 @@
     "Après le 6 : Lotus mortel et Shunpo partis, stase utilisée ou absente. R, auto, E, Q, Embrasement, puis retour sur ton ombre de R.",
     "Elle canalise le Lotus sur toi alors que tu as R et W : marque-la, W hors de sa zone, Q. Ultime gâché (75 s au rang 1), elle est à toi dès ton prochain W."
   ],
-  "enemyPlan": "Katarina veut que tu gâches ton W pour poker ou farmer, puis Shunpo sur toi, ramasser ses dagues et te finir au Lotus mortel dès le 6. Elle esquive tes shurikens en sautant sur ses sbires et ses dagues, roam tôt quand tu ne peux pas la suivre, et dans les fights elle attend que tu sois entamé pour entrer et enchaîner les resets.",
+  "enemyPlan": "Katarina veut que tu gâches ton W pour poker ou farmer, puis Shunpo sur toi, ramasser ses dagues et te finir au Lotus mortel dès le 6. Elle esquive tes shurikens en sautant sur ses sbires et ses dagues, roam tôt quand tu ne peux pas la suivre, et dans les fights elle attend que tes PV soient bas pour entrer et enchaîner les resets.",
   "track": [
     {
       "key": "E",

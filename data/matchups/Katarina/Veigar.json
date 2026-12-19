@@ -36,13 +36,13 @@
     "late": [
       "Avec le temps, il tue n'importe qui en un combo. Force les objectifs dès tes deux premiers objets et ne laisse pas la partie traîner.",
       "En teamfight, attends que la cage soit posée, puis entre au Shunpo par-dessus le bord sur une cible loin de la paroi. Il est au fond, immobile : cage partie, c'est ton premier reset.",
-      "N'entre pas déjà entamé : son ultime ciblé t'achève avant ton premier kill."
+      "N'entre pas avec des PV entamés : son ultime ciblé t'achève avant ton premier kill."
     ]
   },
   "trading": [
     "Signal du trade : Coup malin lancé sur un sbire. Q sur un sbire devant lui, Shunpo sur la dague, auto, W. S'il n'a pas encore sa cage ou qu'elle est en cooldown, reste sur lui.",
     "Dans la cage, tu te bats normalement : reste loin du bord, esquive Matière noire en bougeant, et s'il sort à pied, Shunpo sur lui ou sur un sbire dehors.",
-    "Ne Shunpo pas sur une cible collée à la paroi : tu arrives sur le bord et tu es étourdi quand même.",
+    "Ne Shunpo pas sur une cible collée à la paroi : tu arrives sur le bord et la cage t'étourdit quand même.",
     "Ne lui donne pas de charges gratuites : chaque Coup malin qui te traverse le rend plus fort pour le reste de la partie."
   ],
   "killWindow": [
@@ -50,7 +50,7 @@
     "Niveau 6 : cage en cooldown. All-in complet, ramasse tes deux dagues puis Lotus mortel. Il n'a rien d'autre pour t'interrompre.",
     "Il pose la cage trop tôt ou à côté : elle dure 3 secondes, puis il n'a plus aucune défense pendant le reste du cooldown."
   ],
-  "enemyPlan": "Veigar veut farmer ses charges au Coup malin sans mourir, et te toucher au passage pour gagner de la puissance. Il garde Profanation pour ton Shunpo : étourdi sur le bord, tu prends Matière noire, Coup malin et, après le 6, Explosion primordiale qui achève les cibles entamées. Plus la partie dure, plus il tue en un combo : il joue la montre.",
+  "enemyPlan": "Veigar veut farmer ses charges au Coup malin sans mourir, et te toucher au passage pour gagner de la puissance. Il garde Profanation pour ton Shunpo : le bord t'étourdit, puis tu prends Matière noire, Coup malin et, après le 6, Explosion primordiale qui achève les cibles entamées. Plus la partie dure, plus il tue en un combo : il joue la montre.",
   "track": [
     { "key": "E", "why": "Son seul contrôle et sa seule défense. En cooldown : tu peux canaliser ton Lotus mortel sans risque et il ne peut pas fuir." },
     { "key": "R", "why": "Ciblé, plus fort sur une cible entamée. Tant qu'il l'a, ne te bats pas à bas PV près de lui." },
@@ -63,7 +63,7 @@
   ],
   "quiz": [
     {
-      "q": "Tu es enfermé dans la cage de Veigar avec lui. Que fais-tu ?",
+      "q": "Veigar t'enferme avec lui dans sa cage. Que fais-tu ?",
       "a": "Tu restes au centre et tu continues le combat : seul le bord étourdit. Bouge pour esquiver Matière noire, et si tu dois sortir, Shunpo sur une cible loin de la paroi."
     },
     {

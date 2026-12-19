@@ -24,13 +24,13 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle est au corps à corps et last-hit de loin avec Lame de feu stellaire (E), une auto renforcée à 550. Shuriken-rasoir (Q) sur elle dès qu'elle avance pour un sbire.",
-      "Incandescence (Q) est un tir en ligne qui ralentit et réduit tes résistances. Esquive-la sur le côté : ratée, elle n'a plus rien pour te ralentir pendant 10 s au rang 1.",
+      "Niveau 1 : elle est au corps à corps et last-hit de loin avec Lame de feu stellaire (E), une auto renforcée qui part à distance. Shuriken-rasoir (Q) sur elle dès qu'elle avance pour un sbire.",
+      "Incandescence (Q) est un tir en ligne qui ralentit et réduit tes résistances. Esquive-la sur le côté : ratée, elle n'a plus rien pour te ralentir pendant un peu moins de 10 s au rang 1.",
       "Niveau 3 : W à côté d'elle, E, Q, puis recule. N'échange pas d'autos : Ascension divine (P) lui donne de la vitesse d'attaque à chaque coup.",
       "Elle veut garder ses PV jusqu'au 6, quitte à perdre des sbires. Prends-lui la vague : chaque niveau de retard repousse ses paliers 6, 11 et 16."
     ],
     "mid": [
-      "Niveau 6 : ses attaques passent à distance et elle a Jugement divin (R), 140 s de cooldown au rang 1. Le guide Kayle de DesperateNasus lui conseille de le garder contre ton ultime.",
+      "Niveau 6 : ses attaques passent à distance et elle a Jugement divin (R), 140 s de cooldown au rang 1. Le guide Kayle de DesperateNasus lui conseille de le garder pour ton burst.",
       "Marque-la après son ultime. Si elle le lance sur elle pendant ta marque, recule hors des épées : ton R revient avant le sien, 120 s contre 140 s au rang 1.",
       "Bénédiction céleste (W) la soigne et la fait courir, 15 s de cooldown. Garde l'Embrasement pour ce moment : il réduit son soin.",
       "Avant son niveau 11, sors de la lane : roam bot, plaques, dragons. À 11, ses attaques lancent des vagues de feu et elle devient bien plus dure à approcher."
@@ -42,12 +42,12 @@
   },
   "trading": [
     "Trade à chaque last-hit au corps à corps : avant le 6, elle doit venir à ta portée, toi tu la touches à 900.",
-    "Esquive Incandescence avant d'engager : touché, tu es ralenti et tes résistances baissent pendant tout son trade.",
+    "Esquive Incandescence avant d'engager : si elle te touche, tu perds de la vitesse 2 s et des résistances 4 s, toute la durée de son trade.",
     "Pas d'échange d'autos : elle gagne en vitesse d'attaque à chaque coup, et Lame de feu stellaire fait plus mal quand il te manque des PV.",
     "Après son 6, elle te tape à distance pendant que tu farmes. Reste hors de sa portée, ou W, E, Q et recule : jamais à mi-distance."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : elle entamée, Incandescence partie. W, E, Q, auto, Embrasement : il réduit le soin de Bénédiction céleste, sa seule réponse.",
+    "Niveaux 3 à 5 : elle entamée, Incandescence partie. W, E, Q, auto, Embrasement : il réduit le soin de Bénédiction céleste, qui la soigne et la fait fuir.",
     "Après le 6 : Jugement divin parti. R, auto, E, Q, Embrasement, puis retour sur ton ombre de R : elle n'a ni dash ni contrôle dur.",
     "Elle se rend invulnérable pour survivre à ton trade : recule hors des épées, attends la fin des 2,5 s, puis reviens si tu as encore ton W."
   ],
@@ -59,7 +59,7 @@
     },
     {
       "key": "Q",
-      "why": "Tir en ligne qui ralentit et réduit tes résistances. Raté, 10 s au rang 1 sans rien pour te décoller."
+      "why": "Tir en ligne qui ralentit et réduit tes résistances. Raté, un peu moins de 10 s au rang 1 sans rien pour te ralentir."
     },
     {
       "key": "W",
@@ -82,7 +82,7 @@
     },
     {
       "q": "Pourquoi garder Embrasement contre elle ?",
-      "a": "Il réduit le soin de Bénédiction céleste, sa seule façon de survivre à ton all-in avant le 6."
+      "a": "Il réduit le soin de Bénédiction céleste, qui la soigne et la fait fuir pendant ton all-in avant le 6."
     }
   ],
   "sources": [

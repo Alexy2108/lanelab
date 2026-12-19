@@ -4,15 +4,15 @@
   "enemy": "Riven",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 3,
-  "verdict": "Équilibré avant 6, plus dur ensuite (48,2 % sur peu de parties) : ton Q la poke de loin, son all-in te tue au contact. Entre quand ses Q et son E sont partis.",
+  "difficulty": 4,
+  "verdict": "Lane difficile (48,2 %, peu de parties) : ton Q la poke de loin, mais son all-in te tue au contact. Entre quand ses Q et son E sont partis.",
   "keys": [
     "Poke à ta Vague de kunais (Q) quand elle vient farmer : elle n'a rien à distance et doit dépenser un dash pour répondre.",
-    "All-in seulement quand ses trois Ailes brisées (Q) et Bravoure (E) sont parties : elle ne peut plus te rattraper ni fuir.",
+    "All-in seulement quand ses trois Ailes brisées (Q) et Bravoure (E) sont parties : plus de dash pour te rattraper ou fuir.",
     "Lame de l'exilée (R) activée : recule. 15 s de dégâts et de portée en plus, et Taillade du vent achève les cibles basses."
   ],
   "danger": "Bravoure (E) pour arriver, Décharge de ki (W) qui t'étourdit 0,75 s, puis trois Ailes brisées (Q) et ses autos renforcées. Ton nuage n'arrête ni son W ni ses Q.",
-  "window": "Ses trois Ailes brisées et Bravoure dépensées sur la vague ou dans le vide : 13 s pour ses Q et 10 s pour son E au rang 1. Si Décharge de ki est partie aussi, entre.",
+  "window": "Ses trois Ailes brisées et Bravoure dépensées sur la vague : jusqu'à 13 s pour ses Q, 10 s pour son E au rang 1. Si Décharge de ki est partie aussi, entre.",
   "setup": {
     "runes": "electrocute-bone",
     "summoners": [
@@ -27,18 +27,18 @@
     "early": [
       "Niveau 1 : farme à ta Vague de kunais (Q) depuis l'arrière. Elle n'a aucun sort à distance : quand elle avance pour un sbire, un Q sur elle est gratuit tant que tu restes hors de portée de ses dashs.",
       "Niveau 2 : elle veut l'atteindre avant toi pour te sauter dessus. Prends ton W au 2 comme d'habitude et recule derrière tes sbires quand sa deuxième vague arrive.",
-      "Son combo : Bravoure (E) pour arriver avec un bouclier de 1,5 s, Décharge de ki (W) pour t'étourdir, puis Ailes brisées (Q) trois fois, une auto renforcée après chaque sort. Le troisième Q te repousse.",
+      "Son combo : Bravoure (E) pour arriver avec un bouclier de 1,5 s, Décharge de ki (W) pour t'étourdir, puis Ailes brisées (Q) trois fois, une auto renforcée après chaque sort. Le troisième Q te projette en l'air.",
       "Si elle dépense ses trois Q pour avancer ou farmer, c'est ton tour : Q, sors du cercle, auto renforcée, et tu ressors avant le retour de ses dashs."
     ],
     "mid": [
-      "Niveau 6 : Lame de l'exilée (R) lui donne de l'attaque et de la portée pendant 15 s, puis Taillade du vent, un tir à distance qui fait plus mal sur une cible basse. Ne reste pas en lane entamée.",
+      "Niveau 6 : Lame de l'exilée (R) lui donne de l'attaque et de la portée pendant 15 s, et pendant ce temps Taillade du vent, un tir en cône qui fait plus mal selon tes PV manquants. Ne reste pas en lane, PV entamés.",
       "Quand elle active son ultime, refuse le combat et recule. Une fois l'effet fini et Taillade du vent lancée, son ultime a un long cooldown : c'est ton moment.",
       "Ton all-in du 6 : ses Q et son E partis, E1, E2, Q, auto, R1, W, Q, R2. Garde ton R2 pour finir, ou pour sortir de son rayon si elle a gardé Décharge de ki.",
       "Elle veut le 1v1, toi les escarmouches. Prends ta vague quand elle est à la base ou qu'elle vient de dépenser ses dashs, puis roam avec ton ultime."
     ],
     "late": [
       "En teamfight, elle plonge sur ta backline avec ses dashs et garde Décharge de ki pour le premier qui la touche. Entre après son étourdissement, sur leurs carries.",
-      "Après deux objets chacune, elle gagne le 1v1 sur la durée. En sidelane, prends la vague au Q de loin et rejoins ton équipe au lieu de la dueller."
+      "À deux objets de part et d'autre, elle gagne le 1v1 sur la durée. En sidelane, prends la vague au Q de loin et rejoins ton équipe au lieu de la dueller."
     ]
   },
   "trading": [
@@ -50,13 +50,13 @@
   "killWindow": [
     "Niveaux 3 à 5 : ses trois Q et Bravoure partis, elle entamée par tes Q. All-in E1, E2, Q, auto, W, Q avec Embrasement : elle ne peut plus te rattraper.",
     "Après 6 : son ultime terminé, ses Q et son E en cooldown. Combo complet et R2 en dernier.",
-    "Si elle te plonge sous ta tour avec tout son kit et que tu survis à l'étourdissement, retourne-toi : elle n'a plus rien pendant plusieurs secondes."
+    "Si elle te plonge sous ta tour avec tout son kit et que tu survis à l'étourdissement, retourne-toi : plus de dash ni d'étourdissement pendant plusieurs secondes."
   ],
   "enemyPlan": "Riven veut le niveau 2 avant toi pour te sauter dessus, puis répéter des échanges courts : Bravoure pour encaisser ta riposte, Décharge de ki pour t'étourdir, ses Q et ses autos renforcées. Au 6, elle cherche le kill avec son ultime et Taillade du vent sur une cible basse. Plus la partie avance, plus elle gagne le 1v1.",
   "track": [
     {
       "key": "Q",
-      "why": "Trois dashs, le troisième repousse. Une fois les trois partis, elle ne peut plus te rattraper ni fuir : c'est ta fenêtre."
+      "why": "Trois dashs, le troisième projette en l'air. Une fois les trois partis, elle n'a plus que Bravoure (E) pour te rattraper ou fuir."
     },
     {
       "key": "W",
@@ -69,7 +69,7 @@
   ],
   "mistakes": [
     "Lancer ton E2 sur elle avec ses trois Q et son W prêts : tu arrives au contact et elle déroule tout son combo sur toi.",
-    "Rester en lane entamée quand elle a son ultime : Taillade du vent achève de loin, nuage ou pas.",
+    "Rester en lane, PV entamés, quand elle a son ultime : Taillade du vent achève de loin, nuage ou pas.",
     "La dueller en sidelane après deux objets : elle te bat sur la durée, et tu donnes un kill sans objectif."
   ],
   "quiz": [
@@ -89,6 +89,7 @@
   "sources": [
     "mobatrainer-akali",
     "lol-wiki-riven",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "anguish-mobafire-akali-26-24"
   ]
 }

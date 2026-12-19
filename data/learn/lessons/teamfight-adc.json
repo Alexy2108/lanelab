@@ -57,7 +57,7 @@
           "Leurs deux menaces sont mortes, ou elles ont utilisé leur saut et leur ultime : avance d'un cran et tape librement.",
           "Leur première ligne recule : suis à ta portée maximale, sans dépasser ton propre tank.",
           "Combat gagné : la tour ou l'objectif, pas la poursuite dans leur jungle.",
-          "Combat perdu : pars tôt. Un ADC vivant défend la base, un ADC mort offre le Nashor."
+          "Combat perdu : pars tôt. Ta survie défend la base, ta mort offre le Nashor."
         ] }
       ]
     },
@@ -66,8 +66,8 @@
       "body": [
         { "list": [
           "Twitch : tu choisis ton angle. Embuscade (Q), contourne, et attends que leurs contrôles partent sur ton équipe. Tu ouvres le feu de côté, puis Panique (R) quand ils sont alignés.",
-          "Twitch : une fois visible, redeviens un ADC normal. Tu recules vers ton équipe en tapant, tu ne restes pas seul sur ton flanc.",
-          "Samira : tu te joues comme un assassin. Tu attends le contrôle d'un allié, tu entres avec Charge sauvage (E), et tu gardes Tourbillon de lame (W) pour leur projectile le plus dangereux.",
+          "Twitch : une fois visible, reprends un jeu d'ADC classique. Tu recules vers ton équipe en tapant, tu ne restes pas sur ton flanc sans allié.",
+          "Samira : elle se joue comme un assassin. Tu attends le contrôle d'un allié, tu entres avec Charge sauvage (E), et tu gardes Tourbillon de lame (W) pour leur projectile le plus dangereux.",
           "Samira : sans contrôle allié et face à des contrôles non utilisés, reste à distance avec Panache (Q). Entrer quand même, c'est mourir pendant Gâchette infernale (R)."
         ] }
       ]

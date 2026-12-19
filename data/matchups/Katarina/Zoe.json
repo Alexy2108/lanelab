@@ -11,7 +11,7 @@
     "Bulle lancée sur la vague ou ratée : Shunpo sur elle tout de suite, c'est son seul contrôle.",
     "Colle-la : son Q fait très mal de loin et bien moins de près. Une fois sur elle, reste sur elle."
   ],
-  "danger": "Bulle soporifique (E), 18 s au rang 1 : somnolent 1,4 s, puis endormi. Les dégâts qui te réveillent sont doublés. Elle traverse un mur et reste 5 s au sol si elle rate.",
+  "danger": "Bulle soporifique (E), 18 s au rang 1 : somnolence 1,4 s, puis sommeil. Les dégâts qui te réveillent sont doublés. Elle traverse un mur et reste 5 s au sol si elle rate.",
   "window": "Bulle en cooldown : elle n'a plus de contrôle et aucune vraie fuite, Bond dimensionnel (R) la ramène toujours à son point de départ. All-in complet.",
   "setup": {
     "runes": "electrocute",
@@ -29,7 +29,7 @@
     ],
     "mid": [
       "Niveau 6 : Bond dimensionnel la téléporte environ 1 seconde puis la ramène à son point de départ. Ne la poursuis pas là où elle apparaît : pose ta dague ou ton Shunpo là où elle va revenir.",
-      "Ton Lotus mortel (R) se joue bulle partie. Somnolent, tu canalises encore 1,4 s, puis le sommeil coupe l'ultime et elle te finit.",
+      "Ton Lotus mortel (R) se joue bulle partie. Pendant la somnolence, tu canalises encore 1,4 s, puis le sommeil coupe l'ultime et elle te finit.",
       "Avec son ultime, elle lance le Q en arrière puis le redirige pour un tir très long. Dès que tu la vois reculer pour viser, mets un sbire sur la trajectoire.",
       "Quand elle quitte la lane, méfie-toi des murs : la bulle en traverse un et gagne de la portée. Dans la rivière et la jungle, ne longe pas les murs sans vision."
     ],
@@ -41,7 +41,7 @@
   },
   "trading": [
     "Fenêtre : bulle ratée ou lancée sur la vague. Q sur un sbire devant elle, Shunpo sur la dague, auto, Préparation (W). Entamée, tu enchaînes l'all-in.",
-    "Si la bulle te touche, tu as 1,4 s avant de dormir. Ne tape pas : Shunpo derrière tes sbires ou hors de portée, pour qu'elle n'ait pas de tir long sur toi endormi.",
+    "Si la bulle te touche, tu as 1,4 s avant de dormir. Ne tape pas : Shunpo derrière tes sbires ou hors de portée, pour qu'elle n'ait pas de tir long pendant ton sommeil.",
     "Garde Embrasement pour finir. Voleuse de sorts (W) lui permet de ramasser l'éclat de ton sort d'invocateur et de le retourner contre toi, avec trois projectiles en plus.",
     "Ne trade pas à mi-distance : c'est là que son Q et ses autos renforcées après chaque sort font le plus mal. Tu es sur elle ou à l'abri derrière la vague."
   ],

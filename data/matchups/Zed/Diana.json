@@ -12,7 +12,7 @@
     "Pas de Marque de la mort tant qu'Attraction lunaire (R) est prête : garde ton R pour l'esquiver."
   ],
   "danger": "Croissant lunaire (Q) touché : Rush lunaire (E) sans cooldown, puis bouclier et sphères au contact. Après 6, Attraction lunaire (R) t'attire au milieu de sa frappe.",
-  "window": "Croissant lunaire raté, ou Rush lunaire lancé sans marque : 22 s au rang 1 sans dash sûr. Attends aussi la fin du bouclier de Corps célestes (W), puis trade.",
+  "window": "Croissant lunaire (Q) raté : 8 s au rang 1 sans engage gratuit. Rush lunaire (E) lancé sans marque : 22 s sans dash. Attends aussi que son bouclier de W tombe.",
   "setup": {
     "runes": "first-strike",
     "summoners": [
@@ -25,19 +25,19 @@
   "phases": {
     "early": [
       "Niveau 1 : son Croissant lunaire (Q) porte à 900 et explose au point visé. Last-hit au Shuriken-rasoir (Q), décale-toi dès qu'elle lance, et ne recule pas en ligne droite.",
-      "Niveaux 2 à 5 : Q touché, Rush lunaire (E) gratuit, Corps célestes (W), autos. Tu ne gagnes pas cet échange avant le Cyclosabre voltaïque : touché par le Q, recule vers ta tour.",
+      "Niveaux 2 à 5 : Q touché, Rush lunaire (E) gratuit, Corps célestes (W), autos. Tu ne gagnes pas cet échange avant le Cyclosabre voltaïque : si son Q te touche, recule vers ta tour.",
       "Elle te saute dessus : W derrière toi, échange, Q, E. Tu ressors hors de son contact, l'ombre reste à côté d'elle, la ralentit et double ton shuriken.",
       "Son bouclier dure jusqu'à 5 s et se renforce si les trois sphères explosent sur toi : ne trade pas dedans, recule et reviens quand il a disparu."
     ],
     "mid": [
-      "Niveau 6 : Attraction lunaire (R) t'attire, te ralentit, puis sa frappe tombe 1 s après le lancement. Pose ton W vers ta sortie avant d'entrer : attiré, réactive-le pour quitter la zone avant la frappe.",
-      "Mieux : lance ta Marque de la mort (R) au moment où elle lance son ultime. Impossible à cibler pendant le lancement, tu l'évites, puis tu repars sur l'ombre du W.",
+      "Niveau 6 : Attraction lunaire (R) t'attire, te ralentit, puis sa frappe tombe 1 s plus tard. Pose ton W vers ta sortie avant d'entrer : si elle t'attire, réactive-le pour quitter la zone avant la frappe.",
+      "Mieux : Marque de la mort (R) dès qu'elle lance son ultime, ou dès que tu retombes. Près d'1 s impossible à cibler, tu évites l'attraction ou la frappe, puis tu repars sur l'ombre du W.",
       "Ne lance pas ta marque en premier quand son ultime est prêt : elle t'attend à ta sortie derrière elle, t'attire et te frappe. Son R a 100 s de cooldown au rang 1 : ta fenêtre s'ouvre juste après.",
       "Elle nettoie vite et part en escarmouche avec son jungler. Ping, pousse ta vague, et ne la suis pas dans sa jungle sans avoir vu son ultime partir."
     ],
     "late": [
-      "En teamfight, elle plonge avec Q, E puis Attraction lunaire sur ton équipe. Attends que son ultime parte, puis entre sur leurs carries : elle a tout dépensé et n'a plus rien pour toi.",
-      "Ne reste pas collé à tes alliés quand elle cherche l'angle : son ultime fait plus de dégâts pour chaque champion attiré en plus.",
+      "En teamfight, elle plonge avec Q, E puis Attraction lunaire sur ton équipe. Attends que son ultime parte, puis entre sur leurs carries : elle ne peut plus t'attirer.",
+      "Ne reste pas au contact de tes alliés quand elle cherche l'angle : son ultime fait plus de dégâts pour chaque champion attiré en plus.",
       "Après le Cyclosabre voltaïque, pique-la de loin avant chaque objectif : W à côté d'elle, E, Q. Elle arrive entamée au fight."
     ]
   },
@@ -79,7 +79,7 @@
     },
     {
       "q": "Elle lance Attraction lunaire (R) sur toi. Comment t'en sortir ?",
-      "a": "Ta Marque de la mort au bon moment : impossible à cibler pendant le lancement. Sinon, avec ton W posé vers ta sortie, réactive-le dès que tu retombes : la frappe tombe 1 s après son lancement."
+      "a": "Ta Marque de la mort dès qu'elle lance ou dès que tu retombes : près d'1 s impossible à cibler, la frappe ne te touche pas. Sinon, réactive ton W posé vers ta sortie dès que tu retombes : la frappe tombe 1 s plus tard."
     },
     {
       "q": "Pourquoi ne pas trader pendant Corps célestes (W) ?",

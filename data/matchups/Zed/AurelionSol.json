@@ -11,7 +11,7 @@
     "Garde ta Marque de la mort pour après Vol astral (W) : sans son vol, ta ruée ciblée le rattrape et il ne fuit plus.",
     "Cercle de son ultime (R), Étoile finale, sous toi : sors au W, ou Marque de la mort sur lui pour l'esquiver."
   ],
-  "danger": "Étoile finale, son ultime (R), dès le 6 : elle tombe après un court délai et t'étourdit. Puis rester bas en PV au centre de son Trou noir (E), qui exécute.",
+  "danger": "Étoile finale, son ultime (R), dès le 6 : elle tombe après un court délai et t'étourdit. Puis son Trou noir (E) t'attire vers son centre, qui exécute à bas PV.",
   "window": "Entre deux souffles, 3 s de cooldown : W, E, Q. Vol astral en cooldown, 22 s au rang 1 : il n'a plus de fuite, all-in et Marque de la mort.",
   "setup": {
     "runes": "first-strike",
@@ -38,7 +38,7 @@
     "late": [
       "Avec assez de poussière d'étoile, son ultime devient Apocalypse : zone immense qui projette en l'air. N'attends pas ce stade : objectifs dès tes deux objets.",
       "En teamfight, il souffle sans bouger depuis l'arrière. Laisse tomber son étoile sur ton équipe, puis Marque de la mort sur lui par le flanc.",
-      "Son Trou noir grandit et exécute de plus en plus haut. Ne te bats jamais bas en PV dans sa zone."
+      "Son Trou noir grandit et exécute de plus en plus haut. Ne te bats jamais à bas PV dans sa zone."
     ]
   },
   "trading": [
@@ -49,14 +49,14 @@
   ],
   "killWindow": [
     "Niveaux 2 à 5 : Vol astral utilisé, lui sous les deux tiers de sa vie. W, E, Q, autos et Embrasement : à pied, il ne t'échappe pas.",
-    "Niveau 6 : son étoile est tombée à côté ou ailleurs. Marque de la mort, combo complet, puis retour sur ton ombre : il n'a plus de contrôle.",
+    "Niveau 6 : son étoile est tombée à côté ou ailleurs. Marque de la mort, combo complet, puis retour sur ton ombre : il n'a plus de contrôle dur.",
     "Il vole sur toi pour engager : esquive son souffle, puis Marque de la mort à l'atterrissage. Son vol est parti, il n'a plus que Saut éclair pour fuir."
   ],
-  "enemyPlan": "Aurelion Sol veut survivre à la lane en nettoyant les vagues de loin, amasser de la poussière d'étoile sur toi et partir roam avec Vol astral. Il garde le Trou noir et l'Étoile finale pour ton entrée : attiré, étourdi, puis brûlé au souffle. Son vrai plan est d'atteindre le milieu de partie, où ses zones immenses gagnent les fights.",
+  "enemyPlan": "Aurelion Sol veut survivre à la lane en nettoyant les vagues de loin, amasser de la poussière d'étoile sur toi et partir roam avec Vol astral. Il garde le Trou noir et l'Étoile finale pour ton entrée : attraction, étourdissement, puis souffle. Son vrai plan est d'atteindre le milieu de partie, où ses zones immenses gagnent les fights.",
   "track": [
     {
       "key": "R",
-      "why": "Son seul étourdissement. Tombé ailleurs : plus rien pour t'arrêter pendant près de deux minutes au rang 1."
+      "why": "Son seul étourdissement. Tombé ailleurs : plus d'étourdissement pendant près de deux minutes au rang 1."
     },
     {
       "key": "W",

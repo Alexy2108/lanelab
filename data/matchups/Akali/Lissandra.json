@@ -8,10 +8,10 @@
   "verdict": "Lane jouable si tu trades de loin, hors de son Cercle de givre. Mais 47,5 % : son W et Tombeau polaire punissent chaque entrée. Joue avec ton jungler.",
   "keys": [
     "Trade au Q à portée max puis auto renforcée : Cercle de givre (W) ne touche qu'autour d'elle. Pas d'E2 sur elle s'il est prêt.",
-    "Immobilisée par le Cercle de givre : W tout de suite. Dans ton nuage, Tombeau polaire (R) ne peut plus te cibler.",
+    "Son Cercle de givre t'immobilise : W tout de suite. Invisible dans ton nuage, elle ne peut plus te viser avec Tombeau polaire (R).",
     "Elle se met dans Tombeau polaire : 2,5 s de glace. Attends la fin pour ton R2, il se relance jusqu'à 10 s après le R1."
   ],
-  "danger": "Cercle de givre (W), instantané autour d'elle : après ton E2 ou ton R1 sur elle, tu es immobilisée 1,25 s au rang 1, puis Tombeau polaire (R) t'étourdit 1,5 s.",
+  "danger": "Cercle de givre (W), instantané autour d'elle : après ton E2 ou ton R1 sur elle, 1,25 s d'immobilisation au rang 1, puis Tombeau polaire (R) t'étourdit 1,5 s.",
   "window": "Cercle de givre parti sur la vague ou sur ton jungler : 10 s au rang 1 pour ton trade. Au 6, l'all-in demande aussi Tombeau polaire en cooldown.",
   "setup": {
     "runes": "electrocute",
@@ -38,30 +38,30 @@
     ],
     "late": [
       "En teamfight, c'est souvent elle qui engage : Chemin glacial dans ton équipe, Cercle de givre, Tombeau polaire. Attends que son ultime parte sur un allié, puis entre par le flanc.",
-      "Si elle garde Tombeau polaire, c'est pour toi. Entre sur une cible loin d'elle, avec ton W prêt : dans le nuage, elle ne peut plus te viser.",
+      "Si elle garde Tombeau polaire, c'est pour toi. Entre sur une cible loin d'elle, avec ton W prêt : invisible dans le nuage, elle ne peut plus te viser.",
       "Si un allié meurt près d'elle, son corps devient un Serviteur de glace qui poursuit, ralentit puis explose : éloigne-toi au lieu de rester sur place."
     ]
   },
   "trading": [
     "Trade de loin : Q à portée max, sors du cercle, auto renforcée, recule. Tu ne lui laisses jamais l'occasion de lancer son Cercle de givre sur toi.",
     "Cercle de givre lancé sur la vague : 10 s au rang 1. E1, E2, Q, auto, W, Q, puis recule avant son retour.",
-    "Immobilisée dans le cercle, tu ne peux plus faire d'E2 ni de R1, mais tu peux lancer Q et W. W tout de suite : invisible, tu ne prends pas Tombeau polaire.",
+    "Dans le cercle, tu ne peux plus faire de ruée (E ni R1), mais tu peux lancer Q et W. W tout de suite : invisible, elle ne peut plus te viser avec Tombeau polaire.",
     "Elle lance Chemin glacial (E) vers toi : elle peut se téléporter sur la griffe et arriver avec le W prêt. Recule hors de sa trajectoire au lieu de l'attendre."
   ],
   "killWindow": [
     "Avant 6 : Cercle de givre parti sur la vague et elle entamée par ton Q. All-in E1, E2, Q, auto, W, Q avec Embrasement.",
-    "Après 6, seule : son W ET Tombeau polaire en cooldown, 120 s au rang 1. Avec seulement son W parti, joue avec ton jungler : il prend son ultime, tu finis.",
+    "Après 6, sans ton jungler : son W ET Tombeau polaire en cooldown, 120 s au rang 1. Avec seulement son W parti, joue avec ton jungler : il prend son ultime, tu finis.",
     "Chemin glacial en cooldown, vague près de ta tour : son seul déplacement est parti, il ne lui reste que le Saut éclair et sa glace. C'est le meilleur moment pour un gank à deux."
   ],
   "enemyPlan": "Lissandra veut te poke à l'Éclat de glace à travers tes sbires et attendre que tu viennes au contact. Ton E2 ou ton R1 sur elle, c'est ce qu'elle attend : Cercle de givre, puis Tombeau polaire sur toi, ou sur elle si son burst ne suffit pas. Après 6, elle appelle son jungler et engage avec Chemin glacial.",
   "track": [
     {
       "key": "W",
-      "why": "Instantané autour d'elle. Prêt, ton E2 ou ton R1 sur elle te laisse immobilisée. Parti, tu as 10 s au rang 1 pour ton trade."
+      "why": "Instantané autour d'elle. Prêt, ton E2 ou ton R1 sur elle finit en immobilisation. Parti, tu as 10 s au rang 1 pour ton trade."
     },
     {
       "key": "R",
-      "why": "Étourdissement ciblé sur toi ou stase sur elle. Tant qu'il est prêt, pas d'all-in seule : garde ton W pour te rendre inciblable."
+      "why": "Étourdissement ciblé sur toi ou stase sur elle. Tant qu'il est prêt, pas d'all-in sans ton jungler : garde ton W, invisible elle ne peut plus te viser."
     },
     {
       "key": "E",
@@ -69,18 +69,18 @@
     }
   ],
   "mistakes": [
-    "Relancer E2 sur elle avec son Cercle de givre prêt : immobilisée à ses pieds, tu prends tout son combo.",
+    "Relancer E2 sur elle avec son Cercle de givre prêt : immobilisation à ses pieds, et tu prends tout son combo.",
     "Taper dans le Tombeau polaire qu'elle s'est mis : elle est inciblable et insensible aux dégâts, et tu attends dans sa zone de ralentissement.",
     "La poursuivre sous sa tour après son Chemin glacial : son W et son ultime te bloquent sous les tirs."
   ],
   "quiz": [
     {
       "q": "Niveau 4, son Cercle de givre est prêt et elle est à 60 % de PV. Comment trades-tu ?",
-      "a": "De loin : Q à portée max, sors du cercle, auto renforcée. Pas d'E2 sur elle : tu atterrirais dans son W, immobilisée 1,25 s au rang 1."
+      "a": "De loin : Q à portée max, sors du cercle, auto renforcée. Pas d'E2 sur elle : tu atterrirais dans son W, 1,25 s d'immobilisation au rang 1."
     },
     {
-      "q": "Niveau 6, tu es immobilisée par son Cercle de givre. Que fais-tu ?",
-      "a": "W tout de suite. Tu ne peux plus faire de ruée, mais dans le nuage Tombeau polaire ne peut plus te cibler. Ressors quand l'immobilisation est finie."
+      "q": "Niveau 6, son Cercle de givre t'immobilise. Que fais-tu ?",
+      "a": "W tout de suite. Tu ne peux plus faire de ruée, mais invisible dans le nuage, Tombeau polaire ne peut plus te viser. Ressors quand l'immobilisation est finie."
     },
     {
       "q": "Pendant ton combo, elle se met dans son Tombeau polaire. Que fais-tu de ton R2 ?",
@@ -90,6 +90,7 @@
   "sources": [
     "mobatrainer-akali",
     "lol-wiki-lissandra",
+    "anguish-mobafire-akali-26-24",
     "wiki-akali-ability-data",
     "lolalytics-emerald-plus"
   ]

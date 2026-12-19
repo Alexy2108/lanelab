@@ -11,7 +11,7 @@
     "Garde le W pour sa ruée d'Acier mortel (Q) ou son esprit : W derrière toi, échange, puis Q et E de loin.",
     "Marque de la mort (R) juste après son E, quand son esprit est revenu sur son corps. Pendant, il y repart d'une réactivation."
   ],
-  "danger": "La ruée d'Acier mortel (Q) à 2 effets, puis Destin scellé (R) au 6 : projeté, tu ne peux plus rejoindre ton ombre. Il reste collé et ses autos gagnent l'échange.",
+  "danger": "La ruée d'Acier mortel (Q) à 2 effets, puis Destin scellé (R) au 6 : dans les airs, tu ne peux plus rejoindre ton ombre. Il reste collé et ses autos gagnent l'échange.",
   "window": "Sa ruée vient de partir (il doit retoucher 2 fois) et Libération spirituelle (E) est en cooldown : plus rien pour te coller. Trade, ou all-in s'il est entamé.",
   "setup": {
     "runes": "first-strike",
@@ -26,7 +26,7 @@
     "early": [
       "Niveau 1 : ses autos font plus mal que les tiennes, une sur deux en magique avec Voie du chasseur (P). Last-hit au Shuriken-rasoir (Q) de loin et ne va pas au contact.",
       "Chaque Acier mortel (Q) qui touche, sbire ou toi, lui donne un effet. Au deuxième, le suivant est une ruée qui projette : ne te place plus en ligne avec lui.",
-      "Niveaux 2 et 3 : W, Q dès qu'il avance pour toucher la vague. Les deux shurikens le touchent, et son Acier mortel ne porte qu'à 450 contre 900 pour ton Q.",
+      "Niveaux 2 et 3 : W, Q dès qu'il avance pour toucher la vague. Les deux shurikens le touchent : ses deux premiers Acier mortel portent à 450, ton Q à 900. Seule la ruée va plus loin.",
       "Avant le 6, il ne te colle qu'avec la ruée d'Acier mortel et Libération spirituelle (E). Les deux partis et lui entamé : all-in W, E, Q, Embrasement."
     ],
     "mid": [
@@ -44,12 +44,12 @@
     "Trade W, Q de loin quand il avance sur la vague. Tu restes à distance et tu recules avant qu'il recharge ses 2 effets.",
     "Il plonge avec la ruée ou son esprit : W derrière toi, échange, puis Q et E. Tu reprends ta distance et il doit repartir vers son corps ou recharger sa ruée.",
     "Ne reste jamais pour une deuxième auto : ses chances de critique sont augmentées et une attaque sur deux frappe en magique. Il gagne chaque échange long.",
-    "Fendoir spirituel (W) vient de partir sur les sbires : il n'a plus de bouclier pour absorber ton combo pendant un moment. C'est le meilleur moment pour W, E, Q."
+    "Fendoir spirituel (W) lancé sur les sbires : son bouclier ne dure qu'un instant, puis il n'a plus rien pour absorber ton combo pendant un moment. C'est le meilleur moment pour W, E, Q."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : ruée utilisée, Libération spirituelle en cooldown et lui sous la moitié de sa vie. W, E, Q, auto, Embrasement : il n'a plus rien pour te coller.",
     "Après le 6 : ruée, E et Destin scellé partis. R depuis un endroit sûr, auto, E, Q, Embrasement, puis ressors par ton ombre de R.",
-    "Il rate Destin scellé : il est seul, sans projection pendant son cooldown, et doit retoucher 2 fois pour sa ruée. Ton R passe tout de suite."
+    "Il rate Destin scellé : plus d'ultime pour un long cooldown. Si sa ruée n'est pas chargée et que son E est parti, ton R passe tout de suite."
   ],
   "enemyPlan": "Yone veut monter ses 2 effets d'Acier mortel sur ta vague, plonger avec la ruée ou Libération spirituelle, puis rester collé à toi : au corps à corps, ses autos gagnent. Au 6, il attend que tu t'alignes avec tes sbires ou que tu lances ta Marque de la mort pour te projeter avec Destin scellé, et son jungler finit le travail.",
   "track": [
@@ -82,7 +82,7 @@
     },
     {
       "q": "Pourquoi ton poke au Q marche-t-il si bien contre lui ?",
-      "a": "Il n'a aucun mur de vent pour bloquer tes shurikens, et son Acier mortel ne porte qu'à 450. Ton Q à 900 le touche sans que tu entres dans sa portée."
+      "a": "Il n'a aucun mur de vent pour bloquer tes shurikens, et ses deux premiers Acier mortel ne portent qu'à 450. Ton Q à 900 le touche hors de sa portée. Seule la ruée à 2 effets va plus loin : sors de sa ligne."
     }
   ],
   "sources": [

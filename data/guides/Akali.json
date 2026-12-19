@@ -39,7 +39,7 @@
     },
     {
       "when": "Niveau 6",
-      "what": "Maîtrise absolue : tu all-in la plupart des mids, les plus solides après un poke qui les met vers 70 % de PV. Ensuite 120 secondes de cooldown au rang 1 : tant qu'il n'est pas revenu, joue prudent."
+      "what": "Maîtrise absolue : tu all-in la plupart des mids, les plus solides après un poke qui les met vers 70 % de PV. Ensuite 120 secondes de cooldown au rang 1 : tant qu'il n'est pas revenu, joue la prudence."
     },
     {
       "when": "Pistolame Hextech",
@@ -204,12 +204,12 @@
     "mid": [
       "Pistolame terminée : pousse le mid à chaque vague, puis joue avec ton jungler autour des larves, du Héraut et des dragons. Tu pèses par ce que tu fais hors de ta lane, pas par ton farm.",
       "En sidelane, garde W et E pour te défendre : pousse aux Q et aux autos. Sans vision sur leur jungler et leur mid, ne passe pas la rivière.",
-      "Chasse le carry qui farme seul une vague de côté : arrive par le brouillard, E1 depuis le buisson ou R1, tue-le et repars par où tu es venu. Ne reste pas pour la vague.",
+      "Chasse le carry qui farme seul une vague de côté : arrive par le brouillard, E1 depuis le buisson ou R1, tue-le et repars par le même chemin. Ne reste pas pour la vague.",
       "Un kill doit devenir un objectif : tour, plaques (elles restent jusqu'à la chute de la tour), dragon ou Héraut. Retourner farmer la jungle après un pick, c'est ce qui fait durer tes parties gagnées.",
       "Avant chaque objectif, sois sur place 30 secondes avant, vague poussée, sur le flanc et avec une Balise de contrôle. Tu n'engages pas : tu attends que leurs contrôles partent."
     ],
     "late": [
-      "Dès le Baron (20:00), fini le split seul sans vision : une Akali attrapée seule, c'est un Baron gratuit pour eux. Reste à portée de R1 et d'E de ton équipe.",
+      "Dès le Baron (20:00), fini le split en solo sans vision : une Akali attrapée seule, c'est un Baron gratuit pour eux. Reste à portée de R1 et d'E de ton équipe.",
       "Pour finir : un pick sur leur carry, puis Baron ou tour d'inhibiteur tout de suite, à cinq. Ne cherche pas un deuxième kill quand l'objectif est libre.",
       "Avec une prime sur la tête, plus aucun pick en solo : joue chaque fight avec ton équipe. Une grosse prime rendue suffit à renverser une partie gagnée.",
       "Contre une équipe de tanks, ne cherche pas le duel avec la frontline : Bâton du vide, et tu attends que leur carry passe à portée de R1.",
@@ -221,7 +221,7 @@
     "Entre après leurs gros contrôles (Tombeau polaire, Poigne du Néant, provocation de Galio, étourdissement d'Annie), par le côté. R1 par-dessus un ennemi de la frontline : tu atterris derrière elle, près de leur backline.",
     "Cible le carry à portée, jamais le tank. Combo, puis R2 quand il est bas : la même touche l'exécute et te sort. Vise vers ton équipe.",
     "Akali n'a pas de reset : un kill ne te rend aucun sort. Après le kill, W tout de suite et recule vers ton équipe. Reviens quand E et W sont revenus, sur une cible déjà entamée.",
-    "Si ton équipe perd le fight avant ton entrée, n'entre pas. Vivant, tu défends la vague suivante. Mort, tu donnes une prime en plus."
+    "Si ton équipe perd le fight avant ton entrée, n'entre pas. En vie, tu défends la vague suivante. Si tu meurs, tu donnes une prime en plus."
   ],
   "mistakes": [
     "Entrer avec R1, E et W sur la première cible : après le kill tu n'as plus rien pour sortir, et c'est là que tu meurs. Garde W ou R2.",
@@ -241,7 +241,7 @@
     ],
     "avoidWhen": [
       "Le mid adverse est déjà Galio, Vex, Taliyah, Twisted Fate ou Lissandra : tes pires winrates parmi les mids courants (44 à 47,5 %).",
-      "Trois contrôles ciblés ou plus en face (Lissandra, Malzahar, Annie, Twisted Fate, Leona, Nautilus) : tu sors du nuage et tu meurs bloqué.",
+      "Trois contrôles ciblés ou plus en face (Lissandra, Malzahar, Annie, Twisted Fate, Leona, Nautilus) : tu sors du nuage et tu meurs sous contrôle.",
       "Ton équipe n'a ni engage ni frontline : personne ne commence le fight, et ton entrée prend tous les contrôles.",
       "Deux tanks ou plus et un hypercarry en face : la partie va durer et ton burst ne suffira plus. Si tu la joues quand même, pars Conquérant et Fléau de liche."
     ],

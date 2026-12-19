@@ -9,7 +9,7 @@
   "keys": [
     "Avant 6, lâche des sbires et garde tes PV : pas de trade court, le bouclier de Fourberie (P) l'absorbe.",
     "Attends qu'Envolée héroïque (E) soit utilisée, 18 s au rang 1, puis all-in au niveau 6 avec Embrasement.",
-    "Bas en PV, mets un sbire ou ta tour entre lui et toi : les balles de son ultime s'arrêtent dessus."
+    "À bas PV, mets un sbire ou ta tour entre lui et toi : les balles de son ultime s'arrêtent dessus."
   ],
   "danger": "Ses autos doubles à distance et le bouclier de Fourberie (P) tous les trois coups : avant 6, chaque trade court te coûte plus qu'à lui. Bas, son ultime te finit de loin.",
   "window": "Envolée héroïque (E) utilisée : 18 s au rang 1 sans mobilité, et il n'a aucun contrôle. Au niveau 6, c'est ton all-in avec Embrasement.",
@@ -50,16 +50,16 @@
     "Avant 6, seulement s'il gaspille sa corde pour t'agresser et se retrouve près de ta vague : all-in du niveau 3 avec Embrasement, pas de trade à moitié.",
     "Sa corde revient presque tout de suite s'il participe à un kill pendant qu'il se balance : en escarmouche, ne compte pas son E comme parti si un allié vient de mourir."
   ],
-  "enemyPlan": "Akshan veut te harceler aux autos doubles dès le niveau 1, te priver de sbires et te garder trop bas pour un all-in. Il attend ton Shunpo pour s'éloigner avec Envolée héroïque en te tirant dessus, puis te finir de loin avec son ultime. Dès qu'il a la priorité, il se camoufle et roam sur tes sidelanes.",
+  "enemyPlan": "Akshan veut te harceler aux autos doubles dès le niveau 1, te priver de sbires et garder tes PV trop bas pour un all-in. Il attend ton Shunpo pour s'éloigner avec Envolée héroïque en te tirant dessus, puis te finir de loin avec son ultime. Dès qu'il a la priorité, il se camoufle et roam sur tes sidelanes.",
   "track": [
     { "key": "E", "why": "Sa seule mobilité, long cooldown. Utilisée, il ne peut plus sortir de ton all-in ni de ton Lotus mortel." },
-    { "key": "R", "why": "Te finit de loin quand tu es bas. Les balles s'arrêtent sur le premier sbire ou bâtiment touché : cache-toi derrière." },
+    { "key": "R", "why": "Te finit de loin quand tes PV sont bas. Les balles s'arrêtent sur le premier sbire ou bâtiment touché : cache-toi derrière." },
     { "key": "P", "why": "Tous les trois coups, dégâts bonus et bouclier. C'est ce qui te fait perdre les trades courts avant le niveau 6." }
   ],
   "mistakes": [
     "Forcer des trades courts avant 6 : son bouclier absorbe ta dague et ses autos te suivent quand tu recules.",
     "Lancer l'all-in alors qu'Envolée héroïque est disponible : il sort de ton Lotus mortel en te tirant dessus.",
-    "Fuir bas en ligne droite, sans sbire ni tour entre vous : son ultime fait plus mal quand il te manque des PV."
+    "Fuir à bas PV en ligne droite, sans sbire ni tour entre vous : son ultime fait plus mal quand il te manque des PV."
   ],
   "quiz": [
     {
@@ -67,7 +67,7 @@
       "a": "All-in complet avec Embrasement : Envolée héroïque a 18 s de cooldown au rang 1, c'était sa seule mobilité et il n'a aucun contrôle pour couper ton Lotus mortel."
     },
     {
-      "q": "Il te verrouille avec son ultime et tu es bas. Où vas-tu ?",
+      "q": "Il te verrouille avec son ultime et tes PV sont bas. Où vas-tu ?",
       "a": "Derrière un sbire, un allié ou ta tour : les balles s'arrêtent sur le premier champion, sbire ou bâtiment touché. Shunpo sur un sbire pour te mettre à l'abri."
     },
     {

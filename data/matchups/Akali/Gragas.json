@@ -4,59 +4,60 @@
   "enemy": "Gragas",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 4,
-  "verdict": "Lane difficile et sans kill : il encaisse, se soigne et t'étourdit au Coup de bidon. Joue Conquérant, punis ses E ratés et gagne la partie par tes roams.",
+  "difficulty": 3,
+  "verdict": "Lane pénible mais jouable, et 41 % sur peu de parties : il encaisse, se soigne et t'étourdit au Coup de bidon. Punis ses E ratés et gagne par tes roams.",
   "keys": [
-    "Reste derrière un sbire, sans t'y coller : Coup de bidon (E) s'arrête sur le premier ennemi touché mais blesse autour.",
+    "Reste derrière un sbire, sans t'y coller : Coup de bidon (E) s'arrête sur le premier ennemi touché mais étourdit tout autour.",
     "Il vient de boire avec Rage d'ivrogne (W) : recule. Il subit moins de dégâts et sa prochaine auto tape en zone.",
-    "Coup de bidon raté dans le vide : 14 s au rang 1 sans étourdissement. C'est le moment de ton trade."
+    "Coup de bidon raté dans le vide : un peu moins de 14 s au rang 1 sans étourdissement. C'est le moment de ton trade."
   ],
   "danger": "Coup de bidon (E) : il charge, te percute et t'étourdit 1 s, puis auto renforcée et Fût roulant (Q). Après 6, Fût explosif (R) te projette vers lui ou vers son jungler.",
-  "window": "Coup de bidon raté dans le vide : 14 s au rang 1. S'il touche quoi que ce soit, même un sbire, son cooldown baisse de 40 % : ta fenêtre est bien plus courte.",
+  "window": "Coup de bidon raté dans le vide : un peu moins de 14 s au rang 1. S'il touche quoi que ce soit, même un sbire, son cooldown baisse de 40 % : fenêtre bien plus courte.",
   "setup": {
     "runes": "conqueror",
+    "runesNote": "La plupart des Akali gardent Électrocution et la Pistolame ici (Lolalytics 26.24) et perdent souvent : le guide joue la durée contre ce tank.",
     "summoners": [
       "flash",
       "ignite"
     ],
     "start": "doran-ring",
     "build": "lich-bane",
-    "buildNote": "Sandales de Mercure à la place des Chaussures de sorcier : ses dégâts sont magiques et Coup de bidon t'étourdit."
+    "buildNote": "Sandales de Mercure à la place des Chaussures de sorcier : ses sorts font des dégâts magiques et Coup de bidon t'étourdit."
   },
   "phases": {
     "early": [
       "Niveau 1 : farme à ta Vague de kunais (Q) et sors de la zone du Fût roulant (Q). Plus il le laisse fermenter au sol, jusqu'à 2 s, plus il fait mal et ralentit.",
-      "Niveaux 2 à 5 : il boit avec Rage d'ivrogne (W), charge avec Coup de bidon (E), t'étourdit et frappe. Reste derrière un sbire mais pas collée : l'impact blesse et repousse tout autour.",
+      "Niveaux 2 à 5 : il boit avec Rage d'ivrogne (W), charge avec Coup de bidon (E), t'étourdit et frappe. Reste derrière un sbire, à distance de lui : l'impact blesse, repousse et étourdit tout autour.",
       "Tournée (P) le soigne après un sort, toutes les 12 s au niveau 1. Un poke léger ne sert à rien : trade quand tu peux aller au bout, sinon farme.",
       "S'il rate Coup de bidon dans le vide, punis : Q, sors du cercle, auto renforcée, E1, E2, et Embrasement pour couper ses soins s'il est entamé."
     ],
     "mid": [
       "Niveau 6 : Fût explosif (R) projette loin du centre de l'explosion, 100 s au rang 1. Il s'en sert pour te renvoyer vers lui ou vers son jungler, ou pour te sortir de ton combo.",
-      "Tu ne le tues pas seule en lane. Prends tes vagues au Q, puis roam : tes kills sont en rivière et en botlane.",
+      "En lane, tu ne le tues pas sans ton jungler. Prends tes vagues au Q, puis roam : tes kills sont en rivière et en botlane.",
       "Fléau de liche terminé, tes trades longs aux autos et aux sorts montent Conquérant. Commence-les quand Coup de bidon est parti et que sa réduction de dégâts est finie.",
       "Pose une Balise de contrôle sur le côté de la lane après 6 : Coup de bidon puis Fût explosif te livrent à son jungler."
     ],
     "late": [
-      "En teamfight, son Fût explosif sert à isoler un carry ou à disperser ton équipe. Attends-le avant d'entrer par le flanc, et ne reste pas groupée avec tes alliés.",
+      "En teamfight, son Fût explosif sert à isoler un carry ou à disperser ton équipe. Attends-le avant d'entrer par le flanc, et ne te place pas au milieu de tes alliés.",
       "Il garde Coup de bidon pour le premier qui plonge, et il encaisse : ne le prends pas pour cible, va sur leurs carries."
     ]
   },
   "trading": [
-    "Pas d'échange au contact tant que Coup de bidon est prêt : étourdie, tu prends l'auto renforcée et le fût sans pouvoir ressortir.",
+    "Pas d'échange au contact tant que Coup de bidon est prêt : s'il t'étourdit, tu prends l'auto renforcée et le fût sans pouvoir ressortir.",
     "Rage d'ivrogne réduit ses dégâts subis pendant 2,5 s après qu'il a bu : recule et laisse passer l'effet avant ton combo.",
-    "Fût roulant au sol : sors de la zone tout de suite. Ralentie dedans, tu n'esquives plus sa charge.",
+    "Fût roulant au sol : sors de la zone tout de suite. Sous son ralentissement, tu n'esquives plus sa charge.",
     "Garde ton W pour après son étourdissement : la vitesse et la fumée t'aident à sortir de sa zone quand il enchaîne fût et auto renforcée."
   ],
   "killWindow": [
-    "Seule en lane, rarement : Coup de bidon raté, Fût explosif en cooldown, lui déjà bas, et Embrasement pour réduire ses soins.",
-    "Avec ton jungler : juste après un Coup de bidon raté, il n'a plus de dash pour fuir, seulement le Saut éclair.",
-    "En escarmouche, une fois ses deux contrôles utilisés sur tes alliés, entre : il n'a plus rien pour arrêter ton combo."
+    "Sans ton jungler, rarement : Coup de bidon raté, Fût explosif en cooldown, lui déjà bas, et Embrasement pour réduire ses soins.",
+    "Avec ton jungler : juste après un Coup de bidon raté, il n'a plus de dash pour fuir : le Saut éclair, ou son Fût explosif pour vous repousser.",
+    "En escarmouche, une fois ses deux contrôles utilisés sur tes alliés, entre : il n'a plus de contrôle dur pour arrêter ton combo."
   ],
   "enemyPlan": "Gragas veut te poke au Fût roulant, puis te sauter dessus dès qu'aucun sbire ne te couvre : Rage d'ivrogne, Coup de bidon pour t'étourdir, auto renforcée, fût. Il encaisse ta riposte et se soigne avec son passif. Au 6, il te projette avec Fût explosif vers lui ou vers son jungler.",
   "track": [
     {
       "key": "E",
-      "why": "Charge qui étourdit et lance son combo. Ratée dans le vide, tu as une vraie fenêtre. Touchée, elle revient bien plus vite."
+      "why": "Charge qui étourdit et lance son combo. Ratée dans le vide, tu as une vraie fenêtre. Si elle touche, même un sbire : 40 % de cooldown en moins."
     },
     {
       "key": "R",
@@ -68,14 +69,14 @@
     }
   ],
   "mistakes": [
-    "Te coller à un sbire pour bloquer sa charge : l'impact blesse et repousse tout ce qui est autour du premier ennemi touché.",
+    "Te coller à un sbire pour bloquer sa charge : l'impact blesse, repousse et étourdit tout ce qui est autour du premier ennemi touché.",
     "Vider ton combo juste après qu'il a bu : sa réduction de dégâts et son soin effacent ton trade.",
-    "Chercher le kill seule en lane : ton burst ne le tue pas, et il te garde pour son jungler."
+    "Chercher le kill en lane sans ton jungler : ton burst ne le tue pas, et il te garde pour son jungler."
   ],
   "quiz": [
     {
       "q": "Qu'est-ce qui arrête son Coup de bidon ?",
-      "a": "Le premier ennemi touché, sbire compris. L'impact blesse et repousse tout autour, mais seule la cible percutée est étourdie : garde un sbire entre vous, sans y coller."
+      "a": "Le premier ennemi touché, sbire compris. Mais l'impact blesse, repousse et étourdit tout ce qui est autour : garde un sbire entre vous, à bonne distance de lui."
     },
     {
       "q": "Gragas vient de boire et avance sur toi. Tu trades ?",
@@ -89,6 +90,7 @@
   "sources": [
     "lol-wiki-gragas",
     "mobalytics-gragas-mid-counters",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "anguish-mobafire-akali-26-24"
   ]
 }

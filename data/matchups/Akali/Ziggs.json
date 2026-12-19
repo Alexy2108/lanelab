@@ -24,23 +24,23 @@
       "Niveau 1 : il te bombarde à chaque sbire. Last-hit à la Vague de kunais (Q), derrière ta vague mais à l'écart des sbires, et laisse le Bouclier de Doran encaisser.",
       "Bombe rebondissante (Q) rebondit jusqu'à deux fois dans l'axe du lancer et explose au contact : décale-toi sur le côté plutôt que de reculer.",
       "Niveaux 3 à 5 : pas d'all-in tant qu'il a Charge explosive (W). Fais-la sortir en avançant au Q, sans gaspiller ton E : dès qu'elle part, E1, E2 et all-in.",
-      "Regarde sa mana : sa Charge coûte 80. Un Ziggs presque à sec n'a plus de défense, même si le sort est disponible."
+      "Regarde sa mana : sa Charge coûte 80. Un Ziggs presque à sec ne peut plus la lancer, même si le sort est disponible."
     ],
     "mid": [
       "Niveau 6 : Charge partie, il est à toi : E1, E2, Q, auto, R1, W, Q, R2. Charge prête, garde R1 : il te repousserait en pleine ruée.",
       "Méga bombe infernale (R) met plus d'une seconde et demie à tomber près de lui, plus de 2,5 s au bout de sa portée. Sors du cercle tout de suite : elle finit les Akali basses.",
       "Sa Charge exécute une tour basse et son passif tape fort sur les bâtiments. Avant de roam, pousse la vague loin et reviens vite : chaque minute d'absence lui offre des plaques.",
-      "Mines Hexplosives (E) : chaque mine te ralentit 1,5 s. Ne fuis pas à travers après un trade, contourne-les : ralentie, ses bombes te rattrapent."
+      "Mines Hexplosives (E) : chaque mine te ralentit 1,5 s. Ne fuis pas à travers après un trade, contourne-les : sous ralentissement, ses bombes te rattrapent."
     ],
     "late": [
-      "Avant les fights, il use ton équipe aux bombes et assiège les tours. Ne reste pas groupée sous son poke : prends un flanc, hors de vue, et attends l'engage.",
+      "Avant les fights, il use ton équipe aux bombes et assiège les tours. Ne reste pas en paquet avec ton équipe sous son poke : prends un flanc, hors de vue, et attends l'engage.",
       "Sa Charge part souvent sur ton tank ou ton engage. Dès qu'elle est sortie, R1 de flanc sur lui : immobile et fragile, c'est une très bonne première cible."
     ]
   },
   "trading": [
     "Fenêtre courte : sa bombe vient de partir (6 s au rang 1). Vague de kunais, sors du cercle, auto renforcée, recule avant la suivante.",
     "Ne trade pas à mi-distance : bombes, mines et Mèche courte (P) font de cette zone la sienne. Sois sur lui, ou à l'abri derrière ta vague.",
-    "Il pose sa Charge à ses pieds quand tu arrives : tu es repoussée et lui part à l'opposé. Ne force pas, il vient de dépenser sa seule défense : reviens quand ton E est revenu.",
+    "Il pose sa Charge à ses pieds quand tu arrives : elle te repousse et lui part à l'opposé. Ne force pas, il vient de dépenser sa seule fuite : reviens quand ton E est revenu.",
     "Ton nuage ne te protège pas : bombes, mines et Charge frappent en zone. Bouge dans le W, ne reste pas au milieu."
   ],
   "killWindow": [
@@ -52,7 +52,7 @@
   "track": [
     {
       "key": "W",
-      "why": "Sa seule défense et le seul sort qui coupe tes ruées. Partie, il est immobile et sans réponse : all-in."
+      "why": "Sa seule fuite et le seul sort qui coupe tes ruées. Partie, il n'a plus ni saut ni repoussement : all-in."
     },
     {
       "key": "R",
@@ -64,7 +64,7 @@
     }
   ],
   "mistakes": [
-    "E2 ou R1 sur lui avec sa Charge prête : repoussée en pleine ruée, tu atterris dans ses mines et sous ses bombes.",
+    "E2 ou R1 sur lui avec sa Charge prête : elle te repousse en pleine ruée, et tu atterris dans ses mines et sous ses bombes.",
     "Rester immobile dans ton nuage : ses bombes et ses mines te touchent quand même.",
     "Partir en roam sans pousser la vague : il rase ta tour pendant ce temps, son passif et sa Charge sont faits pour ça."
   ],
@@ -79,7 +79,7 @@
     },
     {
       "q": "Sa barre de mana est presque vide. Pourquoi c'est ton moment ?",
-      "a": "Charge explosive coûte 80 de mana. Sous ce seuil, il n'a plus sa seule défense, même si le sort est disponible : all-in."
+      "a": "Charge explosive coûte 80 de mana. Sous ce seuil, il ne peut plus la lancer, même si le sort est disponible : ni fuite ni repoussement, all-in."
     }
   ],
   "sources": [

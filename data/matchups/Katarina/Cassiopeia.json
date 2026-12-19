@@ -8,7 +8,7 @@
   "verdict": "Très dur en lane : dans Miasmes (W), plus de Shunpo (E), et son ultime t'étourdit. La partie reste jouable (50 %) : farme, roam, gagne ailleurs.",
   "keys": [
     "Jamais de Shunpo sur elle si Miasmes (W) est disponible : dans le nuage tu es inerte, plus aucun Shunpo.",
-    "Esquive Bombe nocive (Q) et sors de sa portée dès que tu es empoisonné : sans poison, Morsure fatale (E) fait peu.",
+    "Esquive Bombe nocive (Q) et sors de sa portée dès que son poison te touche : sans poison, Morsure fatale (E) fait peu.",
     "Abandonne des sbires, farme au Q près de ta tour, puis roam bot aux niveaux 4 et 6."
   ],
   "danger": "Miasmes (W) : 5 s de nuage qui ralentit et rend inerte. Plus de Shunpo, ni pour entrer ni pour fuir, et elle te tue à la Morsure fatale (E). 24 s de cooldown au rang 1.",
@@ -24,30 +24,30 @@
   "phases": {
     "early": [
       "Niveau 1 : last-hit à la Lame rebondissante (Q), rien d'autre. Bombe nocive (Q) tombe après un court délai dans un petit cercle : bouge dès que tu le vois, ne reste pas immobile pour un sbire.",
-      "Empoisonné : recule hors de portée de Morsure fatale (E) pendant les 3 s du poison. C'est sur une cible empoisonnée qu'elle fait ses dégâts et qu'elle se soigne.",
+      "Sous poison : recule hors de portée de Morsure fatale (E) pendant les 3 s du poison. C'est sur une cible empoisonnée qu'elle fait ses dégâts et qu'elle se soigne.",
       "Elle pousse et t'installe sous ta tour. Laisse faire : prends ce que tu peux au Q et accepte de perdre des sbires. Rentre tôt plutôt que de rester à mi-vie sous sa poussée.",
       "Niveaux 3 et 4 : si Miasmes (W) est parti sur la vague et que sa Bombe te rate, un trade court passe. Sinon pousse ce que tu peux et descends bot dès le niveau 4."
     ],
     "mid": [
-      "Niveau 6 : Regard de la Méduse (R) étourdit 2 s ceux qui la regardent et ralentit seulement ceux qui lui tournent le dos. Étourdi, ton Lotus mortel (R) est coupé et tu meurs.",
+      "Niveau 6 : Regard de la Méduse (R) étourdit 2 s ceux qui la regardent et ralentit seulement ceux qui lui tournent le dos. S'il t'étourdit, ton Lotus mortel (R) est coupé et tu meurs.",
       "Si tu dois quand même all-in, attends Miasmes ET son ultime partis, elle très basse. Pendant le Lotus mortel, tu ne peux pas te retourner sans le couper.",
       "Ton niveau 6 se joue bot : pousse ou sacrifie la vague, descends avec ton ultime. Elle n'a aucun dash pour te suivre : ping pour ton équipe si elle quitte la lane.",
-      "Si elle te suit dans la rivière, bats-toi avec tes alliés, jamais seul. C'est là qu'elle devient tuable : prise entre plusieurs champions, Miasmes dépensé."
+      "Si elle te suit dans la rivière, bats-toi avec tes alliés, jamais sans eux. C'est là qu'elle devient tuable : prise entre plusieurs champions, Miasmes dépensé."
     ],
     "late": [
       "En teamfight, elle garde Miasmes et son ultime pour ceux qui plongent : toi. Reste sur le flanc et attends de voir les deux partir. Miasmes a un long cooldown : c'est ta fenêtre.",
       "Ne la prends pas en première cible : elle te bat en duel même en retard. Prends tes resets sur l'ADC et le support, loin de sa portée, puis finis-la sans nuage.",
-      "Ton Lotus mortel applique Hémorragie et réduit les soins de sa Morsure fatale. Utile seulement si tu peux canaliser sans être étourdi."
+      "Ton Lotus mortel applique Hémorragie et réduit les soins de sa Morsure fatale. Utile seulement si tu peux canaliser sans te faire étourdir."
     ]
   },
   "trading": [
-    "Pas de trade tant que Miasmes est disponible. Elle le pose sous ses propres pieds quand tu arrives : ralenti, sans Shunpo (E), tu prends Morsure sur Morsure.",
+    "Pas de trade tant que Miasmes est disponible. Elle le pose sous ses propres pieds quand tu arrives : il te ralentit et bloque ton Shunpo (E), tu prends Morsure sur Morsure.",
     "Poke au Q à portée maximale quand elle vient last-hit, puis recule. Sa Bombe porte plus loin que ton Q : ne reste pas sur place après ton lancer.",
     "Miasmes parti et Bombe esquivée : Q, Shunpo sur la dague, auto, Préparation (W), et ressors tout de suite. Si la Bombe suivante te touche, tu as perdu le trade.",
-    "Ne va pas chercher une dague tombée près d'elle si tu es empoisonné : Morsure fatale revient en moins d'une seconde et chaque coup la soigne."
+    "Ne va pas chercher une dague tombée près d'elle si tu es sous poison : Morsure fatale revient en moins d'une seconde et chaque coup la soigne."
   ],
   "killWindow": [
-    "En lane, presque jamais seul. Il faut Miasmes en cooldown, son ultime parti, et elle déjà basse. Sur un gank, entre après le contrôle de ton jungler.",
+    "En lane, presque jamais sans aide. Il faut Miasmes en cooldown, son ultime parti, et elle déjà basse. Sur un gank, entre après le contrôle de ton jungler.",
     "En roam ou en escarmouche : elle a dépensé Miasmes et Regard de la Méduse sur tes alliés. Là seulement, Shunpo sur elle et Lotus mortel."
   ],
   "enemyPlan": "Cassiopeia veut t'empoisonner avec Bombe nocive, puis enchaîner les Morsures fatales pour te sortir de la lane en se soignant. Elle garde Miasmes pour le moment où tu Shunpo : dans le nuage, tu ne peux plus ni entrer ni fuir. Au niveau 6, elle attend ton all-in pour t'étourdir avec Regard de la Méduse. Elle pousse sans arrêt, te prive de sbires et scale.",
@@ -62,8 +62,8 @@
     "Lancer le Lotus mortel face à elle alors que son ultime est prêt : 2 s d'étourdissement, canalisation coupée."
   ],
   "quiz": [
-    { "q": "Que t'arrive-t-il si tu Shunpo sur Cassiopeia alors qu'elle a Miasmes ?", "a": "Elle pose le nuage sous ses pieds pour 5 s. Dedans, tu es ralenti et inerte : plus de Shunpo pour sortir, même avec une dague. Elle te tue à la Morsure fatale." },
-    { "q": "Comment son ultime agit-il selon ta position ?", "a": "Si tu la regardes, tu es étourdi 2 s et ton Lotus mortel est coupé. Si tu lui tournes le dos, tu es seulement ralenti. Quand tu recules avec son ultime prêt, ne te retourne pas vers elle." },
+    { "q": "Que t'arrive-t-il si tu Shunpo sur Cassiopeia alors qu'elle a Miasmes ?", "a": "Elle pose le nuage sous ses pieds pour 5 s. Dedans, il te ralentit et te rend inerte : plus de Shunpo pour sortir, même avec une dague. Elle te tue à la Morsure fatale." },
+    { "q": "Comment son ultime agit-il selon ta position ?", "a": "Si tu la regardes, elle t'étourdit 2 s et coupe ton Lotus mortel. Si tu lui tournes le dos, elle te ralentit seulement. Quand tu recules avec son ultime prêt, ne te retourne pas vers elle." },
     { "q": "Quel est ton plan de lane contre Cassiopeia ?", "a": "Survivre : last-hit au Q, perdre des sbires plutôt que des PV, esquiver la Bombe. Puis roam bot aux niveaux 4 et 6 et prendre tes kills ailleurs." }
   ],
   "sources": ["kazuki-mobafire-26-23", "sko585-mobafire-katablade", "ronges1-katarina-sheet-s12", "mooostache-mobafire-2019", "lolalytics-emerald-plus", "lol-wiki-cassiopeia", "lol-wiki-katarina"]

@@ -33,7 +33,7 @@
       "Niveau 6 : elle n'a aucun contrôle dur, rien ne bloque ton W ni ton retour de R. Elle ne peut que fuir : saut et invisibilité de Derrière le voile, ou sa zone.",
       "Entre les mondes (R) : elle bondit, une onde ralentit, puis une zone se forme. Son bord ralentit ceux qui le touchent à pied, mais tes échanges avec l'ombre le traversent sans ralentissement.",
       "Ta Marque de la mort est ciblée : elle la rattrape après son Sortilège ou son ultime, tant qu'elle n'est pas invisible. Lance-la juste après son saut.",
-      "Pousse, rentre, puis garde Téléportation pour rejoindre bot ou un fight de rivière : elle n'a aucun sort global pour suivre."
+      "Pousse, rentre, puis garde Téléportation pour rejoindre bot ou un fight de rivière : sans Téléportation de son côté, elle ne peut pas suivre."
     ],
     "late": [
       "En teamfight, elle pose sa zone sur ton équipe et joue sur les bords. Attends que son W parte, puis Marque de la mort : elle est fragile.",
@@ -43,7 +43,7 @@
   },
   "trading": [
     "Trade W, E, Q seulement après son Sortilège : sans lui, elle n'a plus de ralentissement avant le 6, et seulement son W pour s'écarter.",
-    "Touché par le Sortilège, n'avance pas : tu es presque arrêté, et elle enchaîne Maléfice et auto pour son 3e coup.",
+    "Si le Sortilège te touche, n'avance pas : à 80 % de ralentissement tu ne bouges presque plus, et elle enchaîne Maléfice et auto pour son 3e coup.",
     "Maléfice et Sortilège partent en ligne droite. Esquives-en au moins un, à pied ou en échangeant avec ton ombre sur le côté : si tu prends les deux, le trade est perdu.",
     "Après deux de ses coups sur toi, recule : les marques de son passif durent 4 s. Le 3e coup fait des dégâts selon tes PV max et la soigne."
   ],

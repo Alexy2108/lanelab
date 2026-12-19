@@ -4,8 +4,8 @@
   "enemy": "Yone",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 1,
-  "verdict": "Facile, 53,9 % sur 4 300 parties : tu le poke au Q à distance et tu sautes hors de sa ruée. Il ne gagne que les longs échanges collés et ses projections au 6.",
+  "difficulty": 2,
+  "verdict": "Favorable, 53,9 % sur 4 300 parties : tu le poke au Q et tu sautes hors de sa ruée. Il ne gagne que les longs échanges collés et ses projections au 6.",
   "keys": [
     "Q quand il avance pour toucher un sbire, sors du cercle, auto renforcée, recule. Ne reste jamais au corps à corps.",
     "Compte ses effets : au 2e Acier mortel (Q) touché, le suivant est une ruée qui projette. Garde E1 pour sauter hors de la zone.",
@@ -26,8 +26,8 @@
     "early": [
       "Niveau 1 : ta Vague de kunais (Q) porte à 550, son Acier mortel (Q) à 450. Q quand il s'avance pour toucher un sbire, sors du cercle, auto renforcée à portée doublée, et recule avant qu'il colle ses autos.",
       "Chaque Acier mortel qui touche, sbire ou champion, lui donne un effet pendant 6 s. À 2 effets, le suivant est une ruée qui projette 0,75 s : sors de son axe à pied ou garde E1.",
-      "Niveau 2 : Fendoir spirituel (W) lui donne un bouclier de 1,5 s, deux fois plus gros s'il te touche. Touché, pose Linceul nébuleux (W) et attends qu'il tombe avant ton Q.",
-      "Niveau 3 : quand il lance sa ruée sur toi, E1. Le salto te sort de la zone et le shuriken le marque. E2 dès qu'il atterrit, Q, auto : il doit refaire 2 effets avant de te projeter."
+      "Niveau 2 : Fendoir spirituel (W) lui donne un bouclier de 1,5 s, deux fois plus gros s'il te touche. S'il t'a touché, pose Linceul nébuleux (W) et attends qu'il tombe avant ton Q.",
+      "Niveau 3 : quand il lance sa ruée sur toi, E1. Bien chronométré, le salto te sort de sa ruée et le shuriken le marque. E2 dès qu'il atterrit, Q, auto : il doit refaire 2 effets avant de te projeter."
     ],
     "mid": [
       "Libération spirituelle (E) : il part en esprit 5 s puis revient de force sur son corps, qui ne peut pas être ciblé. Une partie des dégâts qu'il fait en esprit est répétée en dégâts bruts : recule pendant ces 5 s.",
@@ -58,7 +58,7 @@
     },
     {
       "key": "W",
-      "why": "Bouclier de 1,5 s, deux fois plus gros s'il te touche. Touché : nuage et attends. Parti : ton combo passe en entier."
+      "why": "Bouclier de 1,5 s, deux fois plus gros s'il te touche. Il t'a touché : nuage et attends. Parti : ton combo passe en entier."
     },
     {
       "key": "R",
@@ -68,7 +68,7 @@
   "mistakes": [
     "Rester au corps à corps après ton combo : ses coups critiques et sa 2e auto en dégâts magiques gagnent le long échange.",
     "Vider ton combo dans le bouclier de Fendoir spirituel au lieu d'attendre 1,5 s dans le nuage.",
-    "Lancer E2 sur lui quand il a 2 effets d'Acier mortel : tu atterris à portée de sa ruée et tu es projeté au milieu de son combo."
+    "Lancer E2 sur lui quand il a 2 effets d'Acier mortel : tu atterris à portée de sa ruée, qui te projette au milieu de son combo."
   ],
   "quiz": [
     {

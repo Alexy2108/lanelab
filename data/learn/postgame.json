@@ -46,7 +46,7 @@
         {
           "label": "Un plongeon sous ma tour",
           "flag": true,
-          "diagnosis": "Une grosse vague qui arrive sous ta tour quand tu es bas en PV, c'est un plongeon annoncé. Rentre en base avant qu'elle arrive, même si tu perds quelques sbires.",
+          "diagnosis": "Une grosse vague qui arrive sous ta tour quand tes PV sont bas, c'est un plongeon annoncé. Rentre en base avant qu'elle arrive, même si tu perds quelques sbires.",
           "lessons": ["recalls-et-tempo", "jouer-en-retard"]
         },
         {
@@ -62,7 +62,7 @@
           "lessons": ["botlane-2v2"]
         },
         {
-          "label": "Je ne suis pas mort en lane, ou une seule fois sans conséquence",
+          "label": "Aucune mort en lane, ou une seule sans conséquence",
           "flag": false,
           "lessons": []
         }
@@ -74,19 +74,19 @@
       "help": "Pense aux deux ou trois combats qui ont compté, autour d'un dragon, du Héraut ou du Baron Nashor.",
       "answers": [
         {
-          "label": "Seul sur une lane de côté, trop loin pour rejoindre",
+          "label": "En solo sur une lane de côté, trop loin pour rejoindre",
           "flag": true,
           "diagnosis": "Tu poussais du mauvais côté de la carte, ou au mauvais moment. Joue la lane de côté du prochain objectif, et quitte-la une minute avant son apparition.",
           "lessons": ["apres-la-lane", "objectifs-et-quetes"]
         },
         {
-          "label": "En route : je suis parti quand le combat a commencé",
+          "label": "En route : j'ai quitté ma lane quand le combat a commencé",
           "flag": true,
           "diagnosis": "Partir quand le combat commence, c'est arriver quand il est fini. Regarde l'heure du prochain objectif, pousse ta vague une minute trente avant et sois sur place trente secondes avant.",
           "lessons": ["objectifs-et-quetes"]
         },
         {
-          "label": "Mort ou en base : je me suis fait attraper juste avant",
+          "label": "Au chrono de mort ou en base : je me suis fait attraper juste avant",
           "flag": true,
           "diagnosis": "Tu as avancé sans vision alors que plusieurs ennemis manquaient sur la carte. Compte ceux que tu vois avant de dépasser la rivière, et fais ton retour en base avant l'objectif, pas pendant.",
           "lessons": ["apres-la-lane", "recalls-et-tempo"]
@@ -127,9 +127,9 @@
           "lessons": ["jouer-en-retard"]
         },
         {
-          "label": "J'avais une prime et je suis mort seul",
+          "label": "J'avais une prime et je me suis fait tuer en solo",
           "flag": true,
-          "diagnosis": "Ta mort a rendu d'un coup l'or que tu avais pris. En avance, tu ne plonges plus seul et tu ne pousses plus une lane sans voir au moins trois ennemis ailleurs sur la carte.",
+          "diagnosis": "Ta mort a rendu d'un coup l'or que tu avais pris. En avance, tu ne plonges plus en solo et tu ne pousses plus une lane sans voir au moins trois ennemis ailleurs sur la carte.",
           "lessons": ["fermer-la-game", "apres-la-lane"]
         },
         {
@@ -145,19 +145,19 @@
       "help": "Réponds pour le champion que tu jouais sur cette partie.",
       "answers": [
         {
-          "label": "Assassin : je suis entré trop tôt et j'ai pris leurs contrôles",
+          "label": "Assassin : j'ai plongé trop tôt et j'ai pris leurs contrôles",
           "flag": true,
-          "diagnosis": "Tu es entré avant que les sorts capables de t'arrêter soient partis. Nomme-les avant le combat, attends sur un flanc hors de vue, et entre quand tu les as vus tomber sur quelqu'un d'autre.",
+          "diagnosis": "Ton entrée est venue avant que les sorts capables de t'arrêter soient partis. Nomme-les avant le combat, attends sur un flanc hors de vue, et entre quand tu les as vus tomber sur quelqu'un d'autre.",
           "lessons": ["teamfight-assassin"]
         },
         {
-          "label": "Assassin : j'ai tué un carry, puis je suis mort",
+          "label": "Assassin : j'ai tué un carry, puis je me suis fait tuer",
           "flag": true,
-          "diagnosis": "Tu as dépensé ta sortie pour entrer, ou tu es resté chercher un deuxième kill. Décide par où tu ressors avant d'entrer et pars dès que ta cible est morte : tu reviendras avec tes sorts.",
+          "diagnosis": "Tu as dépensé ta sortie pour entrer, ou tu as traîné pour chercher un deuxième kill. Décide par où tu ressors avant d'entrer et pars dès que ta cible est morte : tu reviendras avec tes sorts.",
           "lessons": ["teamfight-assassin", "cibles-et-cooldowns"]
         },
         {
-          "label": "ADC : un plongeur ou un assassin m'a tué avant que je tape",
+          "label": "ADC : je me suis fait tuer par un plongeur ou un assassin avant de taper",
           "flag": true,
           "diagnosis": "Tu étais à portée de leur menace avant qu'elle ait utilisé son saut. Repère avant le combat les deux champions qui peuvent t'atteindre, reste près de ton support et tape la cible la plus proche.",
           "lessons": ["teamfight-adc"]
@@ -187,13 +187,13 @@
           "lessons": ["reset-mental"]
         },
         {
-          "label": "C'était la partie de trop : fatigué, ou déjà en série de défaites",
+          "label": "C'était la partie de trop : fatigue, ou déjà en série de défaites",
           "flag": true,
           "diagnosis": "Tu as relancé alors que ta règle d'arrêt disait stop. Deux défaites de suite, c'est quinze minutes de pause, et à trois la session de classées est finie pour aujourd'hui.",
           "lessons": ["reset-mental", "session-et-climb"]
         },
         {
-          "label": "Le chat ou un allié m'a sorti de ma partie",
+          "label": "Le chat ou un allié m'a fait décrocher de ma partie",
           "flag": true,
           "diagnosis": "Tu as donné ton attention au chat au lieu de la donner à la carte. Coupe-le à la première remarque et reviens à ce que tu contrôles : tes sbires, tes morts, ta vision.",
           "lessons": ["reset-mental"]
@@ -205,7 +205,7 @@
           "lessons": ["jouer-en-retard", "reset-mental"]
         },
         {
-          "label": "Concentré et calme jusqu'au bout",
+          "label": "Concentration et calme jusqu'au bout",
           "flag": false,
           "lessons": []
         }

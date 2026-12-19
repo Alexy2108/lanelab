@@ -15,14 +15,14 @@
   "window": "Joueur/Filou (E) utilisé, pour pousser, esquiver ou fuir : près de 16 s au rang 1 sans saut. Trade W, E, Q tout de suite. Au 6, R quand le E et le poisson sont partis.",
   "setup": {
     "runes": "first-strike",
-    "runesNote": "Secondaire Volonté avec Plaque d'os à la place de Précision, comme V222 et AikoPanda : elle amortit son combo Q, W, auto du niveau 3.",
+    "runesNote": "Volonté en secondaire : Plaque d'os, comme AikoPanda et V222, contre son combo du niveau 3, et une rune d'une autre ligne (Surcroissance par exemple).",
     "summoners": [
       "flash",
       "ignite"
     ],
     "start": "doran-blade",
     "build": "lethality",
-    "buildNote": "Hexterminateur tôt si son burst te tue en lane : son bouclier anti-magie se déclenche quand son combo te met bas, puis il devient la Gueule de Malmortius."
+    "buildNote": "Hexterminateur tôt si son burst te tue en lane : son bouclier anti-magie se déclenche quand son combo te fait tomber à bas PV, puis il devient la Gueule de Malmortius."
   },
   "phases": {
     "early": [
@@ -51,7 +51,7 @@
   "killWindow": [
     "Avant le 6 : Joueur/Filou parti et lui entamé. W, E, Q, auto, Embrasement. Il peut encore fuir au Q sur un sbire : lance ton shuriken sur sa trajectoire.",
     "Après le 6 : son E et son poisson partis. R, auto, E, Q, Embrasement, puis retour sur ton ombre de R.",
-    "Il rate le poisson : 120 s au rang 1 sans requin. Pendant ce cooldown, seul son saut peut encore faire rater ton R."
+    "Il rate le poisson : 120 s au rang 1 sans requin. Pendant ce cooldown, seuls son saut et une stase (Sablier de Zhonya) peuvent encore faire rater ton R."
   ],
   "enemyPlan": "Fizz attend le niveau 3 pour te traverser au Q, te faire saigner au Trident marin et repartir en Joueur/Filou avant ta riposte. Il garde son saut pour ton shuriken ou pour ta Marque de la mort. Au 6, il t'accroche le poisson, et pendant que le requin te projette, tout son combo tombe : sans ton W, tu meurs.",
   "track": [
@@ -84,7 +84,7 @@
     },
     {
       "q": "Quelle rune changes-tu contre Fizz, et pourquoi ?",
-      "a": "Plaque d'os, en secondaire Volonté à la place de Précision : elle réduit les dégâts de son combo Q, W, auto. Tu tiens ses trades du niveau 3."
+      "a": "Plaque d'os, en secondaire Volonté à la place de Précision, avec une rune d'une autre ligne : elle réduit les dégâts de son combo Q, W, auto. Tu tiens ses trades du niveau 3."
     }
   ],
   "sources": [

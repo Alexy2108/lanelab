@@ -329,6 +329,17 @@
     "note": "2026-12"
   },
   {
+    "id": "lol-wiki-dash",
+    "title": "League of Legends Wiki : Dash (ruées et terrain)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Dash",
+    "kind": "wiki",
+    "champions": [
+      "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lol-wiki-diana",
     "title": "Diana (League of Legends Wiki) : compétences",
     "url": "https://wiki.leagueoflegends.com/en-us/Diana",
@@ -393,6 +404,17 @@
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.09"
+  },
+  {
+    "id": "lol-wiki-ground",
+    "title": "League of Legends Wiki : Ground (inerte), effets et sorts bloqués",
+    "url": "https://wiki.leagueoflegends.com/en-us/Ground",
+    "kind": "wiki",
+    "champions": [
+      "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "lol-wiki-gwen",
@@ -549,6 +571,17 @@
     "note": "2026-12, patch 26.23"
   },
   {
+    "id": "lol-wiki-movement-block",
+    "title": "League of Legends Wiki : Movement block",
+    "url": "https://wiki.leagueoflegends.com/en-us/Movement_block",
+    "kind": "wiki",
+    "champions": [
+      "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lol-wiki-naafiri",
     "title": "Naafiri (League of Legends Wiki) : compétences",
     "url": "https://wiki.leagueoflegends.com/en-us/Naafiri",
@@ -635,6 +668,17 @@
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 14.1"
+  },
+  {
+    "id": "lol-wiki-sight",
+    "title": "League of Legends Wiki : Sight (vision standard et vision pure)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Sight",
+    "kind": "wiki",
+    "champions": [
+      "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "lol-wiki-sion",
@@ -879,9 +923,53 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolalytics-akali-vs-gragas",
+    "title": "Lolalytics : Akali vs Gragas (mid), Émeraude+",
+    "url": "https://lolalytics.com/lol/akali/vs/gragas/build/?lane=middle&vslane=middle",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lolalytics-akali-vs-leblanc",
     "title": "Lolalytics : Akali vs LeBlanc (mid), Émeraude+",
     "url": "https://lolalytics.com/lol/akali/vs/leblanc/build/?lane=middle&vslane=middle",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-akali-vs-malphite",
+    "title": "Lolalytics : Akali vs Malphite (mid), Émeraude+",
+    "url": "https://lolalytics.com/lol/akali/vs/malphite/build/?lane=middle&vslane=middle",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-akali-vs-sion",
+    "title": "Lolalytics : Akali vs Sion (mid), Émeraude+",
+    "url": "https://lolalytics.com/lol/akali/vs/sion/build/?lane=middle&vslane=middle",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-akali-vs-vladimir",
+    "title": "Lolalytics : Akali vs Vladimir (mid), Émeraude+",
+    "url": "https://lolalytics.com/lol/akali/vs/vladimir/build/?lane=middle&vslane=middle",
     "kind": "stats",
     "champions": [
       "Akali"
@@ -1532,6 +1620,17 @@
     "note": "2026-07 (updated 2026-07-17), patch 26.14, Challenger EUW (claimed, 2000 LP peak)"
   },
   {
+    "id": "wiki-airborne",
+    "title": "Airborne",
+    "url": "https://wiki.leagueoflegends.com/en-us/Airborne",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-akali-ability-data",
     "title": "Akali ability data (League of Legends Wiki) : Twilight Shroud, Shuriken Flip, Perfect Execution",
     "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Akali/Twilight_Shroud",
@@ -1546,6 +1645,17 @@
     "id": "wiki-bastionbreaker",
     "title": "Bastionbreaker (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Bastionbreaker",
+    "kind": "wiki",
+    "champions": [
+      "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-blink",
+    "title": "Blink",
+    "url": "https://wiki.leagueoflegends.com/en-us/Blink",
     "kind": "wiki",
     "champions": [
       "Zed"
@@ -1614,6 +1724,17 @@
     ],
     "author": "League of Legends Wiki",
     "note": "2026-07, patch 26.24"
+  },
+  {
+    "id": "wiki-invulnerability",
+    "title": "Invulnerability (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Invulnerability",
+    "kind": "wiki",
+    "champions": [
+      "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "wiki-katarina-death-lotus",

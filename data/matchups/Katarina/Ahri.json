@@ -11,7 +11,7 @@
     "Charme raté avant le niveau 6 : all-in tout de suite, elle n'a aucun dash pour fuir.",
     "Après le niveau 6, garde le Lotus mortel (R) tant qu'il lui reste un dash d'Assaut spirituel (R)."
   ],
-  "danger": "Charme (E), 12 s de cooldown : touché, tu marches vers elle, ton Lotus mortel est coupé et elle déroule Orbe d'illusion (Q) et Lucioles (W) sans riposte.",
+  "danger": "Charme (E), 12 s de cooldown : s'il te touche, tu marches vers elle, ton Lotus mortel est coupé et elle déroule Orbe d'illusion (Q) et Lucioles (W) sans riposte.",
   "window": "Charme parti à côté : 12 s sans contrôle en face. Avant le niveau 6, tu all-in. Après, seulement si ses dashs d'Assaut spirituel (R) sont aussi partis.",
   "setup": {
     "runes": "electrocute",
@@ -23,7 +23,7 @@
   "phases": {
     "early": [
       "Niveau 1 : elle t'attaque à l'auto dès que tu approches. Last-hit à la Lame rebondissante (Q) depuis l'arrière de ta vague et perds un sbire plutôt que des PV.",
-      "Niveau 2, avec Shunpo (E) : si Charme (E) vient de partir, Q, Shunpo sur la dague, auto. Ton niveau 2 bat le sien tant que tu n'es pas charmé.",
+      "Niveau 2, avec Shunpo (E) : si Charme (E) vient de partir, Q, Shunpo sur la dague, auto. Ton niveau 2 bat le sien tant que tu évites Charme.",
       "Orbe d'illusion (Q) inflige des dégâts bruts au retour : sors de la ligne sur le côté, ou Shunpo derrière elle pour que l'orbe ne te retraverse pas.",
       "Niveaux 3 à 5 : elle pousse avec l'Orbe et Lucioles (W). Prends la vague au Q près de ta tour, garde un sbire entre vous et n'entre qu'après Charme."
     ],

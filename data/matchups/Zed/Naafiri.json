@@ -7,7 +7,7 @@
   "difficulty": 3,
   "verdict": "Skill matchup : tu la pokes de plus loin, elle veut t'all-in au 6 avec sa meute. Garde ton W pour sa ruée, ton ultime pour après son Appel de la meute.",
   "keys": [
-    "Esquive la première de ses Dagues des Darkin (Q) : saigné, tu prends la seconde plus fort et elle se soigne.",
+    "Esquive la première de ses Dagues des Darkin (Q) : si tu saignes, la seconde frappe plus fort et la soigne.",
     "Au 6, garde ton W pour Hallali (R) : à son arrivée, W derrière toi, échange, Q puis E. L'ombre reste sur elle.",
     "Marque de la mort après son Appel de la meute (W) : impossible à cibler pendant 1 s, il esquive ta ruée."
   ],
@@ -44,7 +44,7 @@
   "trading": [
     "Trade W, E, Q quand ses deux dagues sont parties, 9 s au rang 1 : sans dague, sa meute n'a pas de cible.",
     "Chiens sur toi : autos dessus d'abord, ils prennent double dégâts. Ensuite seulement le trade sur elle.",
-    "Elle active Appel de la meute pendant l'échange : recule. Pendant 5 s, elle tape plus fort avec deux chiens en plus. Reviens après.",
+    "Elle active Appel de la meute pendant l'échange : recule. Pendant 5 s, elle tape plus fort avec des chiens en plus. Reviens après.",
     "Ne tape pas un chien entamé si elle a son Éviscération : la ruée soigne toute sa meute, et tu as tapé pour rien."
   ],
   "killWindow": [
@@ -68,7 +68,7 @@
     }
   ],
   "mistakes": [
-    "Prendre ses deux dagues : saigné, la seconde frappe plus fort, la soigne et lance sa meute sur toi.",
+    "Prendre ses deux dagues : sur une cible qui saigne, la seconde frappe plus fort, la soigne et lance sa meute sur toi.",
     "Lancer la Marque de la mort avec son W prêt : elle devient impossible à cibler et ta ruée ne marque rien.",
     "Poker au W quand Hallali est prête : elle arrive sur toi et tu n'as plus d'ombre pour sortir."
   ],

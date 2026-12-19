@@ -45,14 +45,14 @@
     "Trade court quand elle vient de lancer sa sphère sur la vague et que le E est en cooldown : Q sur un sbire devant elle, Shunpo sur la dague, auto, W, recule.",
     "E disponible : pas de Shunpo sur elle. Elle te repousse à l'arrivée et te combo pendant que tu reviens à pied.",
     "Si tu la vois lancer le E, Shunpo dans son dos : le cône part devant elle, tu esquives l'étourdissement et tu arrives sur elle pour l'all-in.",
-    "Force de la volonté (W) lance une sphère ou un sbire et te ralentit : la sphère suivante devient presque sûre. Ralenti, recule au lieu de forcer."
+    "Force de la volonté (W) lance une sphère ou un sbire et te ralentit : la sphère suivante devient presque sûre. Sous ralentissement, recule au lieu de forcer."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : E en cooldown et elle sous les trois quarts de sa vie. All-in sans ultime, Embrasement dès le début, elle ne peut pas fuir.",
     "Niveau 6 : E parti et pas de sphères autour de toi. All-in complet, ramasse tes deux dagues puis Lotus mortel : elle n'a plus rien pour l'interrompre ni pour sortir de la zone.",
     "Elle rate un étourdissement de loin (sphère puis E) : c'est la même fenêtre, et la plus fréquente à ton elo. Pars tout de suite."
   ],
-  "enemyPlan": "Syndra veut te descendre à distance dès le niveau 1, sphères et autos, pour que tu n'aies jamais assez de vie pour entrer. Elle garde Dispersion des faibles pour ton Shunpo : tu es repoussé, étourdi par une sphère, puis tu prends tout le combo et l'ultime ciblé. Elle pousse pour te coincer sous ta tour et t'empêcher de roam.",
+  "enemyPlan": "Syndra veut te descendre à distance dès le niveau 1, sphères et autos, pour que tu n'aies jamais assez de vie pour entrer. Elle garde Dispersion des faibles pour ton Shunpo : elle te repousse, t'étourdit avec une sphère, puis tu prends tout le combo et l'ultime ciblé. Elle pousse pour te coincer sous ta tour et t'empêcher de roam.",
   "track": [
     {
       "key": "E",

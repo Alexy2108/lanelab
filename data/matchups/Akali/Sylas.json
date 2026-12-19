@@ -32,7 +32,7 @@
     ],
     "mid": [
       "Niveau 6 : la lane passe de ton côté. Ta Maîtrise absolue (R) ajoute une ruée et une exécution : s'il a utilisé son E, all-in de niveau 6, R2 en dernier.",
-      "Détournement (R) vole ta Maîtrise absolue : 80 s de cooldown au rang 1. Sous la moitié de tes PV, ne reste pas à sa portée : entre ses mains, ta propre exécution te finit.",
+      "Détournement (R) vole ta Maîtrise absolue, et il peut la garder jusqu'à 90 s avant de la lancer. Sous la moitié de tes PV, ne reste pas à sa portée : entre ses mains, ta propre exécution te finit.",
       "Il roam pour voler l'ultime de ton jungler ou de ton support. Préviens dès qu'il quitte la lane, pousse ta vague et suis-le par la rivière : en escarmouche, entre après sa chaîne.",
       "Si Régicide gagne vos échanges malgré tout, Orbe de l'oubli au retour suivant : chaque Q et chaque auto renforcée réduit son soin."
     ],
@@ -52,7 +52,7 @@
     "Après le 6 : E utilisé et ton ultime prêt. All-in de niveau 6 : R1 par-dessus lui côté tour, R2 en dernier quand il est bas.",
     "Il a volé ton ultime et l'a lancé sans te tuer : s'il a aussi utilisé son E, reviens sur lui avec ton propre R."
   ],
-  "enemyPlan": "Sylas veut te toucher avec la chaîne d'Enlèvement quand aucun sbire ne te couvre, puis enchaîner Régicide, Croix du forçat et ses autos de zone dans un échange long où il se soigne. Il garde Évasion pour esquiver ton Q et ton E1. Au 6, il vole ta Maîtrise absolue pour t'exécuter quand tu es bas, puis il roam pour voler l'ultime de tes alliés.",
+  "enemyPlan": "Sylas veut te toucher avec la chaîne d'Enlèvement quand aucun sbire ne te couvre, puis enchaîner Régicide, Croix du forçat et ses autos de zone dans un échange long où il se soigne. Il garde Évasion pour esquiver ton Q et ton E1. Au 6, il vole ta Maîtrise absolue pour t'exécuter quand tes PV sont bas, puis il roam pour voler l'ultime de tes alliés.",
   "track": [
     {
       "key": "E",
@@ -90,6 +90,7 @@
     "mobatrainer-akali",
     "lolalytics-emerald-plus",
     "lol-wiki-sylas",
+    "wiki-sylas-hijack",
     "wiki-akali-ability-data"
   ]
 }

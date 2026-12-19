@@ -11,7 +11,7 @@
     "Pas de combo dans le bouclier de Feu intérieur (W) : recule, laisse-le exploser ou disparaître, puis trade.",
     "Ne gaspille pas ta Marque de la mort sur lui : pousse ta vague et va tuer un carry fragile en roam."
   ],
-  "danger": "Fracas meurtrier (Q) chargé : projeté et étourdi, tu ne peux plus revenir sur ton ombre, puis l'explosion de Feu intérieur (W) et ses autos suivent.",
+  "danger": "Fracas meurtrier (Q) chargé : il te projette et t'étourdit, plus de retour sur ton ombre, puis l'explosion de Feu intérieur (W) et ses autos suivent.",
   "window": "Fracas meurtrier (Q) relâché, sur la vague ou dans le vide : 10 s au rang 1 à partir du relâchement. Trade W, E, Q avec autos, et ressors avant son retour.",
   "setup": {
     "runes": "first-strike",
@@ -28,12 +28,12 @@
       "Niveaux 1 à 3 : il pousse au Fracas meurtrier (Q). Last-hit au Shuriken-rasoir (Q) et pique-le quand il avance pour un sbire : il frappe au corps à corps, toi tu trades de loin.",
       "Fracas meurtrier : il se fige et charge une zone devant lui. Chargé assez longtemps, il projette et étourdit. Dès qu'il commence, sors par le côté : il ne peut pas bouger pendant la charge.",
       "Feu intérieur (W) : un bouclier qu'il peut faire exploser après 3 s, avec des dégâts selon tes PV max. Ne mets pas ton combo dedans et éloigne-toi quand il arrive à terme.",
-      "Cri du tueur (E) : s'il touche un sbire, le sbire est projeté et tout ce qu'il traverse est ralenti. Ne reste pas aligné derrière ta vague : ralenti, tu ne sors plus de son Q."
+      "Cri du tueur (E) : s'il touche un sbire, le sbire est projeté et tout ce qu'il traverse est ralenti. Ne reste pas aligné derrière ta vague : sous le ralentissement, tu ne sors plus de son Q."
     ],
     "mid": [
       "Niveau 6 : il encaisse ton combo. Ta Marque de la mort (R) sert aux carries fragiles : pousse ta vague et descends bot, c'est là que tu gagnes cette partie.",
       "Assaut inarrêtable (R) : sa charge de roam et d'engage, que tes sorts n'arrêtent pas, 140 s au rang 1. Elle tourne mal : sors de sa trajectoire par le côté, et ping dès qu'il quitte la lane.",
-      "Il gagne des PV max à chaque ennemi tué avec Feu intérieur et pousse tout. Tu ne le feras pas reculer : frappe sa tour pendant ses roams.",
+      "Feu intérieur lui donne des PV max à chaque ennemi tué, et il pousse tout. Tu ne le feras pas reculer : frappe sa tour pendant ses roams.",
       "Quand il meurt, il se relève quelques secondes : attaques très rapides qui le soignent et frappent selon tes PV max. Échange avec ton ombre pour t'éloigner, ses PV fondent tout seuls."
     ],
     "late": [
@@ -45,12 +45,12 @@
     "Trade quand son Q vient d'être relâché : W à côté de lui, E, Q, deux autos, et ressors avant son retour, 10 s au rang 1.",
     "Fais-lui rater son Q : approche, et dès qu'il se fige pour charger, sors par le côté. Chaque Q raté t'ouvre un trade gratuit.",
     "Bouclier de Feu intérieur (W) actif : recule hors de portée de l'explosion et attends. Son cooldown ne démarre qu'une fois le bouclier disparu.",
-    "Ralenti par un Cri du tueur (E), lâche l'échange : W pour t'éloigner, sinon son Q chargé t'attrape."
+    "Un Cri du tueur (E) te ralentit ? Lâche l'échange : W pour t'éloigner, sinon son Q chargé t'attrape."
   ],
   "killWindow": [
     "En lane, rarement : il faut qu'il rate son Q en étant déjà bien entamé. W, E, Q, autos, Embrasement, et Marque de la mort seulement s'il est bas.",
     "Avec ton jungler, quand Assaut inarrêtable est en cooldown, 140 s au rang 1 : il n'a plus de charge pour fuir.",
-    "Ne le poursuis pas bas en PV : s'il meurt à côté de toi, il se relève, et ses attaques te frappent selon tes PV max."
+    "Ne le poursuis pas si tes PV sont bas : s'il meurt à côté de toi, il se relève, et ses attaques te frappent selon tes PV max."
   ],
   "enemyPlan": "Sion veut pousser chaque vague au Fracas meurtrier pour grossir ses PV max, te bloquer sous ta tour et partir roam avec Assaut inarrêtable. En lane, il cherche à te ralentir au Cri du tueur, souvent en projetant un sbire sur toi, pour placer un Q chargé qui t'étourdit. Il ne te tue pas vite : il mise sur ses roams, les tours et sa solidité en teamfight.",
   "track": [
@@ -68,7 +68,7 @@
     }
   ],
   "mistakes": [
-    "Rester dans la zone de son Fracas meurtrier (Q) pour finir un trade : projeté et étourdi, tu prends l'explosion du bouclier en plus.",
+    "Rester dans la zone de son Fracas meurtrier (Q) pour finir un trade : projection, étourdissement, puis l'explosion du bouclier en plus.",
     "Lancer ta Marque de la mort sur lui : il encaisse, ton ultime est parti pour 120 s au rang 1, et leurs carries sont libres.",
     "Le laisser roam sans rien prendre : ping et frappe sa tour pendant son Assaut inarrêtable (R)."
   ],

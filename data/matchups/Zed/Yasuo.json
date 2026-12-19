@@ -43,7 +43,7 @@
   },
   "trading": [
     "Ouvre au Q de loin quand son Impulsion est pleine : le bouclier encaisse le shuriken puis disparaît après 1 s. Au Q suivant (6 s), ton W, E, Q passe en entier pendant qu'il recharge en marchant.",
-    "Mur de vent levé : ne lance pas ton Q dedans, il bloque aussi celui de l'ombre. Le mur dure 4 s : recule, puis retrade quand il est tombé, tu as alors 25 s au rang 1 devant toi.",
+    "Mur de vent levé : ne lance pas ton Q dedans, il bloque aussi celui de l'ombre. Le mur dure 4 s : recule, puis retrade quand il est tombé, il lui reste alors environ 21 s de cooldown au rang 1.",
     "Il te saute dessus par un sbire : W derrière toi, échange, Q puis E. L'ombre reste à côté de lui et le ralentit, et il ne peut plus refaire Cercle tranchant sur toi avant 10 s au rang 1.",
     "Pas de trade long aux autos avant ton premier objet : sa portée d'attaque est plus grande que la tienne, et son Q revient toutes les 4 s au plus, contre 6 s pour le tien."
   ],
@@ -83,7 +83,7 @@
     },
     {
       "q": "Il traverse ta vague au Cercle tranchant et te saute dessus. Ta réponse ?",
-      "a": "W derrière toi, échange, Q puis E. L'ombre reste à sa place, le ralentit et double ton shuriken. Il ne peut plus refaire Cercle tranchant sur toi avant 10 s au rang 1 : il doit marcher."
+      "a": "W derrière toi, échange, Q puis E. L'ombre reste à sa place, le ralentit et double ton shuriken. Il ne peut plus refaire Cercle tranchant sur toi avant 10 s au rang 1 : il lui faut un sbire ou marcher."
     }
   ],
   "sources": [

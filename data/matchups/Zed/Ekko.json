@@ -7,11 +7,11 @@
   "difficulty": 4,
   "verdict": "Lane égale pour les guides, mais l'un de tes pires winrates (47,5 %) : son ultime annule ton all-in. Farme, et ne le tue que sans Chronofracture.",
   "keys": [
-    "Cercle de Convergence parallèle (W) au sol : sors-en à pied ou au W avant qu'il se forme. S'il y entre avec toi, étourdi 2,25 s.",
+    "Cercle de Convergence parallèle (W) au sol : sors-en à pied ou au W avant qu'il se forme. S'il y entre avec toi, 2,25 s de stun.",
     "Ne lui laisse pas trois coups gratuits (E, auto, Q) : RéZonance (P) part et il gagne le trade. Recule après le deuxième.",
     "Force sa Chronofracture (R) avant ta Marque de la mort, et lance l'Embrasement dès le début de l'all-in : son ultime le soigne."
   ],
-  "danger": "Convergence parallèle (W) : la zone se forme un peu plus de 3 s après le lancer. S'il entre dedans avec toi, étourdi 2,25 s, sans W pour sortir, et tout son combo passe.",
+  "danger": "Convergence parallèle (W) : la zone se forme un peu plus de 3 s après le lancer. S'il y entre avec toi : 2,25 s d'étourdissement sans W pour sortir, et tout son combo.",
   "window": "Rush déphasé (E) parti, 9 s au rang 1 : trade W, E, Q. All-in quand Chronofracture (R) est partie : 110 s au rang 1, un peu moins que ta Marque de la mort.",
   "setup": {
     "runes": "first-strike",
@@ -37,7 +37,7 @@
       "Il roam autant que toi. Pousse avec lui, et arrive en deuxième sur la rivière, une fois sa zone tombée."
     ],
     "late": [
-      "En teamfight, il entre par un flanc et pose sa zone sur ton équipe. Ne lance pas ta Marque de la mort dans un cercle qui va se former : s'il y entre, tu y restes étourdi.",
+      "En teamfight, il entre par un flanc et pose sa zone sur ton équipe. Ne lance pas ta Marque de la mort dans un cercle qui va se former : s'il y entre, tu y restes sous étourdissement.",
       "Ce n'est pas ta première cible tant qu'il a son ultime : il remonte le temps et revient soigné. Tue leur carry, puis lui quand Chronofracture est partie.",
       "En sidelane, il te bat avec son ultime disponible. Prends le duel seulement après l'avoir vu partir, Embrasement au début."
     ]
@@ -46,7 +46,7 @@
     "Trade W, E, Q juste après son Rétrobang sur la vague : il lui manque un sort pour placer ses trois coups.",
     "Après le Rush déphasé, sa prochaine auto gagne de la portée et le téléporte sur toi : reculer à pied ne suffit pas. W derrière toi, échange, Q puis E : l'ombre reste à côté de lui.",
     "Deux coups de lui sur toi : recule et laisse les marques expirer, elles durent 4 s. Le troisième lui donne des dégâts et une grosse vitesse pour repartir.",
-    "Sous 30 % de tes PV, ses autos font des dégâts magiques en plus grâce à Convergence parallèle. Bas en vie, ne reste pas au contact pour un sbire."
+    "Sous 30 % de tes PV, ses autos font des dégâts magiques en plus grâce à Convergence parallèle. PV bas, ne reste pas au contact pour un sbire."
   ],
   "killWindow": [
     "Avant le 6 : zone ratée et Rush déphasé utilisé, lui sous la moitié de ses PV. W, E, Q, auto et Embrasement : il n'a plus de dash ni d'étourdissement.",
@@ -69,7 +69,7 @@
     }
   ],
   "mistakes": [
-    "Lancer la Marque de la mort sur un Ekko qui a son ultime : il remonte le temps pendant ta ruée, tu n'as rien marqué et il revient soigné.",
+    "Lancer la Marque de la mort sur un Ekko qui a son ultime : il remonte le temps, revient soigné loin de ton combo, et ta marque ne le tue pas.",
     "Poker au W juste avant qu'il pose sa zone : tu n'as plus de sortie, et l'étourdissement de 2,25 s te coûte la vie.",
     "Rester pour un sbire après deux coups de lui : le troisième déclenche RéZonance, il gagne l'échange et repart avec la vitesse."
   ],
@@ -80,7 +80,7 @@
     },
     {
       "q": "Un cercle apparaît au sol sous toi pendant un trade. Que fais-tu ?",
-      "a": "Tu sors, à pied ou au W, avant qu'il se forme, un peu plus de 3 s après le lancer. S'il entre dedans avec toi, tu es étourdi 2,25 s et il enchaîne tout son combo."
+      "a": "Tu sors, à pied ou au W, avant qu'il se forme, un peu plus de 3 s après le lancer. S'il entre dedans avec toi, tu subis 2,25 s d'étourdissement et il enchaîne tout son combo."
     },
     {
       "q": "Vous avez tous les deux utilisé votre ultime. Lequel revient en premier ?",

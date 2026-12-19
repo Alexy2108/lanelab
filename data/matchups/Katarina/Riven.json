@@ -32,7 +32,7 @@
       "Si elle dépense ses trois Q pour avancer ou farmer, c'est ton tour : Q sur un sbire, Shunpo sur la dague, auto, Préparation (W), et tu ressors avant le retour de ses dashs."
     ],
     "mid": [
-      "Niveau 6 : Lame de l'exilée (R) lui donne de l'attaque et de la portée pendant une quinzaine de secondes, puis Taillade du vent, un tir à distance qui fait plus mal sur une cible basse. Ne reste pas en lane entamé.",
+      "Niveau 6 : Lame de l'exilée (R) lui donne de l'attaque et de la portée pendant une quinzaine de secondes, puis Taillade du vent, un tir à distance qui fait plus mal sur une cible basse. Ne reste pas en lane avec des PV entamés.",
       "Quand elle active son ultime, refuse le combat et recule. Il a 120 s de cooldown au rang 1 : une fois l'effet terminé, tu as plus d'une minute pour la jouer sans lui.",
       "Ton Lotus mortel (R) : seulement après Décharge de ki et son troisième Q. L'étourdissement comme la projection coupent ta canalisation.",
       "Elle veut le 1v1, toi les escarmouches. Prends ta vague quand elle est à la base ou qu'elle vient de dépenser ses dashs, puis roam bot avec ton ultime."
@@ -45,12 +45,12 @@
   },
   "trading": [
     "Poke au Q quand elle vient last-hit, puis recule : ton Q porte loin, elle doit dépenser un dash pour répondre.",
-    "Ne ramasse une dague près d'elle que si Décharge de ki est en cooldown, 11 s au rang 1. Sinon tu es étourdi au contact et elle déroule ses Q.",
+    "Ne ramasse une dague près d'elle que si Décharge de ki est en cooldown, 11 s au rang 1. Sinon elle t'étourdit au contact et déroule ses Q.",
     "Le bouclier de Bravoure ne dure qu'un instant : n'envoie pas tes dégâts dedans, attends qu'il disparaisse, puis frappe.",
     "Si elle saute sur toi, Shunpo sur un sbire ou une dague côté tour dès son premier Q. Ne reste pas pour l'échange d'autos : chaque sort lui charge une auto renforcée."
   ],
   "killWindow": [
-    "Avant 6 : pas seul. Avec ton jungler, quand ses trois Q et Bravoure viennent de partir : elle n'a plus aucun moyen de fuir.",
+    "Avant 6 : jamais sans aide. Avec ton jungler, quand ses trois Q et Bravoure viennent de partir : elle n'a plus aucun moyen de fuir.",
     "Après 6 : son ultime en cooldown, Décharge de ki et troisième Q partis, elle déjà entamée. All-in complet avec Embrasement.",
     "Si elle te plonge sous ta tour avec tout son kit et que tu survis à l'étourdissement, retourne-toi : elle n'a plus rien pendant plusieurs secondes."
   ],

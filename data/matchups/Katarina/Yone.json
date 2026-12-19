@@ -5,7 +5,7 @@
   "role": "mid",
   "patch": "26.24",
   "difficulty": 2,
-  "verdict": "Favorable dès le niveau 2 : tu le harcèles en trades courts et Shunpo (E) esquive sa ruée. Il ne gagne que les longs échanges d'autos, alors ne reste pas collé.",
+  "verdict": "Favorable dès le niveau 2 : tu le harcèles en trades courts et Shunpo (E) esquive sa ruée. Il ne gagne que les longs échanges d'autos, alors ne t'éternise pas.",
   "keys": [
     "Trade court uniquement : Q, Shunpo (E) sur la dague, auto, et tu ressors avec Préparation (W).",
     "À 2 effets d'Acier mortel (Q), sa prochaine ruée te projette : sors de portée ou esquive au Shunpo.",
@@ -43,7 +43,7 @@
   "trading": [
     "Trade court : Q sur un sbire devant lui, Shunpo sur la dague, auto, Préparation, et tu ressors avant qu'il enchaîne ses autos. Chaque seconde de plus au corps à corps est pour lui.",
     "Trade quand Fendoir spirituel (W) vient de partir sur la vague : sans lui, pas de bouclier pour absorber ta dague. Le bouclier est bien plus gros s'il touche un champion.",
-    "Ne reste pas aligné avec tes sbires : Acier mortel traverse la ligne, te touche en même temps que la vague et lui donne ses effets gratuitement.",
+    "Ne reste pas dans l'axe de tes sbires : Acier mortel traverse la ligne, te touche en même temps que la vague et lui donne ses effets gratuitement.",
     "Ruée esquivée : c'est ton tour. Il doit toucher deux Acier mortel avant de pouvoir te projeter de nouveau."
   ],
   "killWindow": [

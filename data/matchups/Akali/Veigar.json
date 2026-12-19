@@ -4,8 +4,8 @@
   "enemy": "Veigar",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 2,
-  "verdict": "Lane favorable, mais 49,2 % sur la partie : il gagne de la puissance à chaque sort. Tue-le avant son premier objet, puis ferme la partie tôt.",
+  "difficulty": 3,
+  "verdict": "Équilibré (49,2 %) : il est faible tôt, mais sa cage punit tes ruées et chaque sort le renforce. Prends l'avance avant son premier objet, puis ferme la partie.",
   "keys": [
     "Fais partir sa Profanation (E) avant ton all-in : environ 20 s au rang 1, plus long que ton propre E (16 s).",
     "Tôt, il est faible : freeze, entame-le au Q et à l'auto renforcée, puis all-in avant son premier objet.",
@@ -31,7 +31,7 @@
     ],
     "mid": [
       "Niveau 6 : Explosion primordiale (R) est ciblée, et ses dégâts doublent au maximum sur une cible basse. Sous la moitié de tes PV, sors de ses 650 de portée. Dans ton nuage, il ne peut pas te cibler.",
-      "Cage disponible : pas de R1 ni d'E2 vers lui. Il pose le bord sur ta trajectoire et tu arrives étourdi. Cage posée avec toi au centre : bats-toi, loin du bord.",
+      "Cage disponible : pas de R1 ni d'E2 vers lui. Il pose le bord sur ta trajectoire et le bord t'étourdit à l'arrivée. Cage posée avec toi au centre : bats-toi, loin du bord.",
       "Il pousse lentement et ne suit pas tes roams. Après un kill ou un retour forcé, descends bot : chaque minute qu'il farme en paix le rend plus fort.",
       "Il vient de lancer sa cage sur ton jungler ou sur la vague : all-in de niveau 6, R2 en dernier. Il n'a plus rien pour t'arrêter."
     ],
@@ -44,18 +44,18 @@
     "Signal du trade : Coup malin lancé sur un sbire. Q, sors du cercle, auto renforcée, recule. Son Q revient en 6 s au rang 1.",
     "Dans la cage, ne panique pas : tu as de la place pour bouger à l'intérieur. Esquive Matière noire et frappe-le, tant que tu restes loin du bord.",
     "Ne lui donne pas de charges gratuites : chaque Coup malin ou Matière noire qui te touche le rend plus fort pour toute la partie.",
-    "Pas d'E1 sur lui quand il est collé à sa cage : ton E2 te fait traverser le bord et tu arrives étourdi."
+    "Pas d'E1 sur lui quand il est collé à sa cage : ton E2 te fait traverser le bord, qui t'étourdit."
   ],
   "killWindow": [
-    "Niveaux 2 et 3 : son Q vient de partir, tu as plus de la moitié de tes PV. Combo de niveau 3 avec Embrasement.",
+    "Niveaux 3 à 5 : son Q vient de partir, tu as plus de la moitié de tes PV. Combo de niveau 3 avec Embrasement.",
     "Niveau 6 : cage en cooldown. All-in de niveau 6, R2 en dernier : sans cage, il n'a plus rien pour t'arrêter.",
     "Il pose la cage trop tôt ou à côté : elle dure 3 s, puis il n'a plus de défense jusqu'à son retour."
   ],
-  "enemyPlan": "Veigar veut farmer ses charges au Coup malin sans mourir, et te toucher au passage pour gagner encore de la puissance. Il garde Profanation pour ton E2 ou ton R1 : étourdi sur le bord, tu prends Matière noire, Coup malin et, après le 6, Explosion primordiale qui achève les cibles entamées. Plus la partie dure, plus il tue en un combo : il joue la montre.",
+  "enemyPlan": "Veigar veut farmer ses charges au Coup malin sans mourir, et te toucher au passage pour gagner encore de la puissance. Il garde Profanation pour ton E2 ou ton R1 : le bord t'étourdit et tu prends Matière noire, Coup malin et, après le 6, Explosion primordiale qui achève les cibles entamées. Plus la partie dure, plus il tue en un combo : il joue la montre.",
   "track": [
     {
       "key": "E",
-      "why": "Son seul contrôle et sa seule défense. En cooldown : environ 20 s au rang 1 où il ne peut ni t'arrêter ni fuir."
+      "why": "Son seul contrôle et sa seule défense. En cooldown : environ 20 s au rang 1 où il ne peut pas t'arrêter."
     },
     {
       "key": "R",
@@ -67,7 +67,7 @@
     }
   ],
   "mistakes": [
-    "All-in alors que sa cage est disponible : il la pose sur ton E2 ou ton R1, et tu arrives étourdi au milieu de son combo.",
+    "All-in alors que sa cage est disponible : il la pose sur ton E2 ou ton R1, et le bord t'étourdit au milieu de son combo.",
     "Rester en lane à mi-vie après le 6 : son ultime ciblé t'achève.",
     "Laisser traîner une partie où tu as gagné la lane : il rattrape tout avec ses charges."
   ],
@@ -78,7 +78,7 @@
     },
     {
       "q": "Il pose la cage et tu es à l'intérieur. Que fais-tu ?",
-      "a": "Tu restes dedans, loin du bord : c'est en traversant le bord qu'on est étourdi. Esquive Matière noire en bougeant et frappe-le, la cage disparaît après 3 s."
+      "a": "Tu restes dedans, loin du bord : seul le bord étourdit, quand tu le traverses. Esquive Matière noire en bougeant et frappe-le, la cage disparaît après 3 s."
     },
     {
       "q": "Niveau 8, tu es à 45 % de PV et il a son ultime. Que fais-tu ?",
@@ -88,6 +88,7 @@
   "sources": [
     "mobatrainer-akali",
     "daito-mobafire-akali",
+    "anguish-mobafire-akali-26-24",
     "lolalytics-emerald-plus",
     "lol-wiki-veigar"
   ]

@@ -7,7 +7,7 @@
   "difficulty": 3,
   "verdict": "Skill matchup, gagnant aux stats (53,8 %) : tout se joue sur son Croissant lunaire et son ultime. Esquive le Q, et ne fight pas quand elle a son R et pas toi.",
   "keys": [
-    "Esquive le Croissant lunaire (Q) : touchée, son Rush lunaire (E) est gratuit. Touchée quand même, W : elle ne peut plus te cibler.",
+    "Esquive le Croissant lunaire (Q), qui rend Rush lunaire (E) gratuit. S'il te touche, W : invisible, elle ne peut plus te viser.",
     "Ne trade pas dans son bouclier de Corps célestes (W) : recule, laisse-le finir, puis reviens.",
     "Après 6, pas de fight quand elle a Attraction lunaire (R) et pas toi : 100 s de cooldown au rang 1, contre 120 pour ton ultime."
   ],
@@ -37,20 +37,20 @@
     ],
     "late": [
       "En teamfight, elle plonge avec Q, E et Attraction lunaire au milieu de ton équipe. Laisse-la entrer : son ultime parti, entre par le flanc sur leur carry.",
-      "Ne reste pas collée à tes alliés quand elle cherche l'angle : chaque champion attiré en plus augmente les dégâts de sa frappe.",
+      "Écarte-toi de tes alliés quand elle cherche l'angle : chaque champion attiré en plus augmente les dégâts de sa frappe.",
       "Elle encaisse plus que leurs carries. Sauf si elle est déjà basse, ne la vise pas en premier : passe à côté et prends leur backline."
     ]
   },
   "trading": [
     "Trade seulement après un Croissant lunaire raté. Si elle lance quand même Rush lunaire sans marque, il part pour 22 s au rang 1 : punis chaque Q raté jusqu'à son retour.",
-    "Son Q te touche avant son E : W tout de suite et recule dans la fumée. Invisible, tu ne peux pas être ciblée par Rush lunaire, et elle doit avancer à découvert.",
+    "Son Q te touche avant son E : W tout de suite et recule dans la fumée. Invisible, Rush lunaire ne peut plus te viser, et elle doit avancer à découvert.",
     "Corps célestes actif : les sphères explosent au contact et le bouclier dure jusqu'à 5 s. Recule avec la vitesse de ton W, laisse-le finir, puis reviens.",
     "Pas d'échange aux autos : après chaque sort, sa vitesse d'attaque grimpe et son coup renforcé frappe en zone. Q, sors du cercle, auto renforcée, et tu ressors."
   ],
   "killWindow": [
     "Avant 6 : Croissant lunaire raté, bouclier terminé, elle déjà entamée. All-in E1, E2, Q, auto, W, Q avec Embrasement.",
     "Après 6 : son Q raté et Attraction lunaire en cooldown. Combo complet, R2 en dernier quand elle est basse.",
-    "Elle a tout lancé sur toi et tu es sortie de la zone : retourne-toi avec ton combo complet. Son ultime ne revient pas avant 100 s au rang 1."
+    "Elle a tout lancé sur toi et tu as quitté la zone : retourne-toi avec ton combo complet. Son ultime ne revient pas avant 100 s au rang 1."
   ],
   "enemyPlan": "Diana veut te toucher avec le Croissant lunaire, puis te sauter dessus au Rush lunaire sans cooldown et gagner l'échange avec le bouclier et les sphères de Corps célestes. Au 6, elle ajoute Attraction lunaire pour te tirer hors de ton nuage et te tuer en un combo. Au rang 1, son ultime revient avant le tien : elle cherche le fight dans ce créneau.",
   "track": [

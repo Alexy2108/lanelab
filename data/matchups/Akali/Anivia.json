@@ -9,9 +9,9 @@
   "keys": [
     "All-in seulement sur une Lance de glace (Q) ratée : 11 s au rang 1 sans étourdissement pour elle.",
     "Ne frappe l'œuf de Renaissance (P) que si tu as de quoi le finir : énergie, E, ultime. Sinon elle revient avec tous ses PV.",
-    "Avant ton E2, regarde son mur : Cristallisation (W) posée sur ta trajectoire coupe ton dash au milieu de son combo."
+    "Lance reçue : W dès que tu peux agir. Sa Gelure (E) doublée est ciblée, elle ne vise pas ce qu'elle ne voit pas."
   ],
-  "danger": "Lance de glace (Q) : étourdi 1,1 s au rang 1 et gelé, tu prends une Gelure (E) doublée. Si son mur coupe ton dash en plus, tu restes dans sa zone et tu meurs.",
+  "danger": "Lance de glace (Q) : 1,1 s d'étourdissement au rang 1, puis Gelure (E) doublée. Avec Cristallisation (W) dans ton dos, tu ne sors pas à pied de sa zone : tu y meurs.",
   "window": "Lance de glace ratée : 11 s au rang 1, surtout aux niveaux 2 à 5, avant sa tempête. Le vrai kill arrive quand son œuf est en cooldown : 240 s.",
   "setup": {
     "runes": "electrocute",
@@ -27,12 +27,12 @@
       "Niveau 1 : elle harcèle à l'auto (600 de portée) et à la Gelure (E), ciblée, 4 s de cooldown. Sans Lance de glace avant, la Gelure fait peu de dégâts : last-hit au Q sans paniquer.",
       "La Lance de glace (Q) avance lentement et étourdit en explosant, et elle peut la faire exploser en route. Esquive sur le côté, jamais en reculant dans l'axe. Le salto de ton E1 peut te sortir de l'explosion.",
       "Niveaux 2 à 5 : tu gagnes les escarmouches. Lance ratée : E1, E2, Q, auto, W, Q. Ne commence pas si tu n'as pas de quoi finir l'œuf derrière.",
-      "Avec Téléportation, rentre dès qu'elle t'a gelé et entamé, et reviens sans perdre de vague. Après le 6, elle te poussera sous ta tour à chaque vague."
+      "Avec Téléportation, rentre dès que ses trades ont pris tes PV, et reviens sans perdre de vague. Après le 6, elle te poussera sous ta tour à chaque vague."
     ],
     "mid": [
-      "Niveau 6 : elle pose la Tempête glaciale (R) sur chaque vague. À pleine taille, après 1,5 s, elle ralentit fort et te gèle : la Gelure double sans même la Lance. Sors-en, même dans ton nuage : la trace du ralentissement montre où tu es.",
-      "Ton all-in attend que la Lance et le mur soient partis : étourdi ou bloqué par le mur, tu restes dans sa tempête.",
-      "Elle te pousse sous ta tour mais n'a aucune mobilité. Prends ta vague au Q, puis roam bot ou rejoins un fight par Téléportation : elle ne peut pas te suivre.",
+      "Niveau 6 : elle pose la Tempête glaciale (R) sur chaque vague. À pleine taille, après 1,5 s, elle ralentit fort et te gèle : la Gelure double sans même la Lance. Sors-en, même dans ton nuage : la tempête te touche quand même.",
+      "Ton all-in attend que la Lance et le mur soient partis : sous étourdissement ou face à son mur, tu restes dans sa tempête.",
+      "Elle te pousse sous ta tour mais n'a aucun dash. Prends ta vague au Q, puis roam bot ou rejoins un fight par Téléportation : elle n'a rien pour te suivre vite.",
       "Œuf passé : note l'heure, Renaissance met 240 s à revenir. Pendant ce temps, ta prochaine fenêtre est un vrai kill : prépare-la avec ton jungler."
     ],
     "late": [
@@ -42,7 +42,7 @@
   },
   "trading": [
     "Trade court quand la Lance vient de rater : Q, sors du cercle, auto renforcée, recule. Sa Gelure seule ne gagne pas l'échange.",
-    "Touché par la Lance, tu es gelé 3 s et la Gelure suivante fait double : recule hors de portée de sa Gelure et ne réponds pas.",
+    "Si la Lance te touche, sa Gelure fait double pendant 3 s : recule hors de sa portée ou mets ton W, et ne réponds pas.",
     "Elle doit s'approcher pour l'auto et la Gelure. Chaque fois qu'elle avance sans sa Lance, punis-la au Q et à l'auto renforcée.",
     "Lance explosée tôt sur tes sbires pour pousser : c'est le même signal qu'une Lance ratée."
   ],
@@ -51,7 +51,7 @@
     "Renaissance en cooldown : la prochaine Lance ratée suffit. Prépare cette fenêtre avec ton jungler.",
     "Après le 6 : Lance et mur partis, toi hors de la tempête. All-in de niveau 6, en gardant des dégâts pour l'œuf."
   ],
-  "enemyPlan": "Anivia veut te tenir à distance à l'auto et à la Gelure, te geler à la Lance de glace pour doubler ses dégâts, et compter sur son œuf pour survivre à ton premier all-in. Au 6, elle pose la Tempête glaciale sur chaque vague pour te coincer sous ta tour. En fight, elle te coupe avec le mur en plein dash et garde son étourdissement pour ton entrée.",
+  "enemyPlan": "Anivia veut te tenir à distance à l'auto et à la Gelure, te geler à la Lance de glace pour doubler ses dégâts, et compter sur son œuf pour survivre à ton premier all-in. Au 6, elle pose la Tempête glaciale sur chaque vague pour te coincer sous ta tour. En fight, elle te coupe de ton équipe avec le mur et garde son étourdissement pour ton entrée.",
   "track": [
     {
       "key": "Q",
@@ -63,13 +63,13 @@
     },
     {
       "key": "W",
-      "why": "Le mur coupe ton E2 en plein dash ou ferme ta sortie. Lancé : 17 s où elle ne peut plus t'isoler."
+      "why": "Le mur bloque ta marche 5 s : il ferme ta sortie à pied ou te garde dans sa tempête. Lancé, ta sortie à pied reste libre."
     }
   ],
   "mistakes": [
     "Frapper l'œuf sans énergie ni sorts pour le finir : elle revient avec tous ses PV et tu as tout dépensé.",
-    "Lancer ton E2 alors que son mur est disponible : posé sur ta trajectoire, il coupe ton dash et tu restes dans son combo.",
-    "Rester dans sa tempête à pleine taille, même dans ton nuage : gelé, chaque Gelure fait double."
+    "Rester visible quand la Lance vient de te toucher : sa Gelure doublée part tout de suite. Ton W l'en empêche, garde-le pour ce moment.",
+    "Rester dans sa tempête à pleine taille, même dans ton nuage : elle te gèle, et chaque Gelure fait double."
   ],
   "quiz": [
     {
@@ -78,7 +78,7 @@
     },
     {
       "q": "Pourquoi Téléportation plutôt qu'Embrasement contre elle ?",
-      "a": "Après le 6, sa tempête pousse chaque vague sous ta tour et son œuf rend le kill difficile. Avec Téléportation, tu rentres sans perdre de vague et tu rejoins les fights qu'elle ne peut pas suivre."
+      "a": "Après le 6, sa tempête pousse chaque vague sous ta tour et son œuf rend le kill difficile. Avec Téléportation, tu rentres sans perdre de vague et tu rejoins des fights qu'elle rejoint lentement."
     },
     {
       "q": "Elle lance sa Lance de glace vers toi. Comment l'esquives-tu ?",
@@ -89,6 +89,8 @@
     "mobatrainer-akali",
     "daito-mobafire-akali",
     "lolalytics-emerald-plus",
-    "lol-wiki-anivia"
+    "lol-wiki-anivia",
+    "anguish-mobafire-akali-26-24",
+    "lol-wiki-akali"
   ]
 }

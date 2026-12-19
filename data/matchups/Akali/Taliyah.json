@@ -7,12 +7,12 @@
   "difficulty": 4,
   "verdict": "Matchup perdant (45,7 %) mais lane jouable : ses mines punissent chaque ruée et elle roam plus vite que toi. Esquive Poussée sismique (W) et elle meurt.",
   "keys": [
-    "Jamais de ruée au-dessus de Défilage tellurique (E) : E1, E2, R1 ou R2 sur une mine, tu es étourdi. Attends 4 s ou contourne.",
+    "Jamais de ruée au-dessus de Défilage tellurique (E) : E1, E2, R1 ou R2 sur une mine, et elle t'étourdit. Attends 4 s ou contourne.",
     "Poussée sismique (W) se soulève moins d'une seconde après : sors de la zone sur le côté, jamais vers ses mines.",
-    "W esquivé et mines disparues : 14 s au rang 1 avant sa prochaine Poussée. Va sur elle, combo complet."
+    "W esquivé : un peu moins de 14 s au rang 1 avant sa prochaine Poussée. Mines disparues, va sur elle, combo complet."
   ],
-  "danger": "Défilage tellurique (E) puis Poussée sismique (W) : elle te projette sur ses mines et tu es étourdi. Toute ruée au-dessus d'une mine fait pareil, tes E et R compris.",
-  "window": "Poussée sismique (W) esquivée ou lancée, et mines disparues (4 s) : 14 s au rang 1 sans projection. Va sur elle et combo complet, elle n'a aucun dash.",
+  "danger": "Défilage tellurique (E) puis Poussée sismique (W) : elle te projette sur ses mines, qui t'étourdissent. Toute ruée au-dessus d'une mine fait pareil, tes E et R compris.",
+  "window": "Poussée sismique (W) esquivée ou lancée, et mines disparues (4 s) : moins de 14 s au rang 1 sans projection. Va sur elle et combo complet, elle n'a aucun dash.",
   "setup": {
     "runes": "electrocute",
     "summoners": [
@@ -32,16 +32,16 @@
     "mid": [
       "Niveau 6 : Mur de la tisseuse (R) lui sert à roam plus vite que toi. Ping dès qu'elle quitte la lane. Tu ne la rattrapes pas : pousse et prends ses plaques, ou joue de l'autre côté.",
       "Elle ne peut pas lancer son mur dans les 3 s qui suivent des dégâts d'un champion. Quand elle s'écarte pour partir, un Q sur elle la retarde et prévient ton équipe.",
-      "All-in : W et mines partis. R1 sur elle, Q, auto, E1, E2, R2 en dernier. Si un champ de mines t'a déjà étourdi, il ne t'étourdit plus : continue ton combo.",
+      "All-in : W et mines partis. R1 sur elle, Q, auto, E1, E2, R2 en dernier. Un champ de mines ne t'étourdit qu'une fois : après son étourdissement, continue ton combo.",
       "Elle pousse vite avec Rafale filée. Reprends la vague au Q dès qu'elle tire ses pierres sur les sbires : c'est aussi le moment où elle ne peut plus te poker."
     ],
     "late": [
-      "En teamfight, elle cherche Poussée sismique dans ses mines sur un groupe. Entre après sa Poussée, par le flanc : mage immobile, ton R2 l'exécute.",
+      "En teamfight, elle cherche Poussée sismique dans ses mines sur un groupe. Entre après sa Poussée, par le flanc : mage sans dash, ton R2 l'exécute.",
       "Avec ses objets, son champ de mines fait très mal. Ne force jamais un E2 ou un R1 à travers : attends 4 s qu'il disparaisse, ou prends une autre cible."
     ]
   },
   "trading": [
-    "Trade au Q quand elle tire sa Rafale filée (Q) sur la vague : 7 s au rang 1, elle ne peut plus te répondre de loin. Sors du cercle, auto renforcée, recule.",
+    "Trade au Q juste après sa Rafale filée (Q) sur la vague, surtout lancée hors de son sol ouvragé : son cooldown y est deux fois plus long. Sors du cercle, auto renforcée, recule.",
     "Ne la laisse pas poker gratuitement : réponds au Q à chaque pierre qu'elle te met, sinon tu arrives au 6 sans PV pour entrer.",
     "Ne reste pas dans le champ de mines : il ralentit de 20 %, et sa Poussée sur toi devient un étourdissement presque garanti.",
     "Ton nuage ne te protège ni des mines ni de la Poussée, ce sont des zones. Il l'oblige seulement à deviner où tu es : bouge dedans."
@@ -55,7 +55,7 @@
   "track": [
     {
       "key": "W",
-      "why": "Projection moins d'une seconde après, vers ses mines. Esquivée ou lancée : 14 s au rang 1, c'est ton all-in."
+      "why": "Projection moins d'une seconde après, vers ses mines. Esquivée ou lancée : un peu moins de 14 s au rang 1, c'est ton all-in."
     },
     {
       "key": "E",
@@ -67,21 +67,21 @@
     }
   ],
   "mistakes": [
-    "Lancer E1 au-dessus de ses mines pour fuir : le salto est une ruée, tu t'étourdis tout seul.",
+    "Lancer E1 au-dessus de ses mines pour fuir : le salto est une ruée, et ses mines t'étourdissent.",
     "Engager avec R1 ou E2 à travers un champ de mines au lieu d'attendre 4 s qu'il disparaisse.",
     "Courir après elle quand elle part sur son mur : tu perds ta vague et tu arrives trop tard."
   ],
   "quiz": [
     {
       "q": "Taliyah vient de poser Défilage tellurique (E) entre vous. Tu E2 sur elle ?",
-      "a": "Non. E2 est une ruée : au-dessus d'une mine, tu es étourdi 0,75 s et sa Poussée sismique (W) arrive. Attends 4 s que les mines disparaissent, ou contourne-les à pied."
+      "a": "Non. E2 est une ruée : au-dessus d'une mine, tu prends 0,75 s d'étourdissement et sa Poussée sismique (W) arrive. Attends 4 s que les mines disparaissent, ou contourne-les à pied."
     },
     {
       "q": "Une zone apparaît sous toi : Poussée sismique (W). Que fais-tu ?",
-      "a": "Sors-en tout de suite sur le côté, à l'opposé des mines : elle se soulève moins d'une seconde après. Son W part alors en cooldown, 14 s au rang 1 : c'est ton all-in."
+      "a": "Sors-en tout de suite sur le côté, à l'opposé des mines : elle se soulève moins d'une seconde après. Son W part alors en cooldown, 14 s au rang 1 depuis son lancer : c'est ton all-in."
     },
     {
-      "q": "Un champ de mines t'a déjà étourdi une fois. Les autres mines du même champ t'étourdissent encore ?",
+      "q": "Tu as déjà pris l'étourdissement d'un champ de mines. Les autres mines du même champ t'étourdissent encore ?",
       "a": "Non : un même champ ne t'étourdit qu'une fois. Continue ton combo à travers, au lieu de reculer et de lui laisser le temps de relancer ses sorts."
     }
   ],

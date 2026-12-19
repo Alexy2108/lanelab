@@ -9,10 +9,10 @@
   "keys": [
     "Farme au Q sans prendre d'autos gratuites : Siphonnage (Q) est ciblé et porte à 600, ta Vague de kunais (Q) à 550.",
     "Champ gravitationnel (W) sous tes pieds : sors-en tout de suite avec ton W, ton E1 ou ton R1. Y rester t'étourdit.",
-    "Au 6, all-in quand son Champ gravitationnel est en cooldown : sans dash, il n'a que le Saut éclair pour fuir."
+    "Au 6, all-in quand son Champ gravitationnel est en cooldown : sans dash, il ne fuit qu'à pied ou au Saut éclair."
   ],
   "danger": "Champ gravitationnel (W) : rester dans la zone t'étourdit 1,5 s, puis Siphonnage, Rayon Hextech et la Tempête arcanique (R) passent. Ton nuage ne te protège pas.",
-  "window": "Champ gravitationnel utilisé : 17 s sans contrôle au rang 1. Si Siphonnage vient aussi de partir, il n'a plus ni bouclier ni auto renforcée : entre.",
+  "window": "Champ gravitationnel utilisé : il revient 17 s après le lancer au rang 1. Si Siphonnage vient aussi de partir, il n'a plus ni bouclier ni auto renforcée : entre.",
   "setup": {
     "runes": "electrocute",
     "summoners": [
@@ -36,7 +36,7 @@
       "Pistolame terminée, pousse ta vague et va jouer avec ton jungler. Une lane calme lui laisse farmer ses améliorations sans risque."
     ],
     "late": [
-      "En teamfight, il pose le Champ gravitationnel sur l'engage et la Tempête arcanique sur le groupe. Attends de voir les deux au sol, puis entre par le côté : sans dash, il n'a que le Saut éclair face à ton R1.",
+      "En teamfight, il pose le Champ gravitationnel sur l'engage et la Tempête arcanique sur le groupe. Attends de voir les deux au sol, puis entre par le côté : il n'a aucun dash pour s'éloigner de ton R1.",
       "Il joue loin derrière sa frontline. Arrive par le brouillard et passe par-dessus un ennemi de devant avec ton R1 pour atterrir près de lui."
     ]
   },
@@ -47,7 +47,7 @@
     "Ne lance pas ton E1 à travers sa vague : le shuriken s'arrête sur le premier sbire et ton E2 te pose dans ses sbires, en plein Rayon Hextech."
   ],
   "killWindow": [
-    "Niveau 6 et plus : Champ gravitationnel en cooldown, lui vers 70 % de PV. Combo complet avec Embrasement avant le R2 : sans dash, il n'a que le Saut éclair pour fuir.",
+    "Niveau 6 et plus : Champ gravitationnel en cooldown, lui vers 70 % de PV. Combo complet avec Embrasement avant le R2 : sans dash, il ne fuit qu'à pied ou au Saut éclair.",
     "Avant le 6, seulement s'il a gaspillé son Champ gravitationnel et Siphonnage sur la vague et qu'il est déjà entamé : E1, E2, Q, auto, W, Q.",
     "Tempête arcanique et Champ gravitationnel déjà utilisés dans un fight : il ne lui reste que Siphonnage et le Rayon Hextech. Reviens sur lui dès que ton E et ton W sont revenus."
   ],
@@ -55,7 +55,7 @@
   "track": [
     {
       "key": "W",
-      "why": "Disponible, ton E2 ou ton R1 sur lui te pose dans le champ : ralentie puis étourdie. En cooldown, tu as 17 s au rang 1 pour l'all-in."
+      "why": "Disponible, ton E2 ou ton R1 sur lui te pose dans le champ : ralentissement puis étourdissement. En cooldown, 17 s au rang 1 pour l'all-in."
     },
     {
       "key": "Q",
@@ -67,14 +67,14 @@
     }
   ],
   "mistakes": [
-    "Prendre des autos et des Siphonnage gratuits pour les sbires de mêlée aux niveaux 1 à 3 : tu arrives au 6 trop basse pour l'all-in.",
-    "Rester dans le Champ gravitationnel pour finir ton combo, ou t'y cacher dans ton nuage : tu es étourdie au milieu de sa vague.",
+    "Prendre des autos et des Siphonnage gratuits pour les sbires de mêlée aux niveaux 1 à 3 : tu arrives au 6 avec trop peu de PV pour l'all-in.",
+    "Rester dans le Champ gravitationnel pour finir ton combo, ou t'y cacher dans ton nuage : tu prends l'étourdissement au milieu de sa vague.",
     "All-in au 6 alors que son W est disponible : ton E2 ou ton R1 te pose dans le champ et le fight est perdu."
   ],
   "quiz": [
     {
       "q": "Niveau 6, Viktor a encore son Champ gravitationnel et il est à 60 % de PV. Tu all-in ?",
-      "a": "Non. Ton E2 ou ton R1 te pose dans le champ et tu es étourdie 1,5 s. Attends qu'il le lance sur la vague ou sur un trade court : tu as ensuite 17 s au rang 1."
+      "a": "Non. Ton E2 ou ton R1 te pose dans le champ et tu prends 1,5 s d'étourdissement. Attends qu'il le lance sur la vague ou sur un trade court : tu as ensuite 17 s au rang 1."
     },
     {
       "q": "Niveau 2, Siphonnage vient de partir sur un sbire. Que fais-tu ?",
@@ -88,6 +88,7 @@
   "sources": [
     "mobatrainer-akali",
     "lol-wiki-viktor",
+    "anguish-mobafire-akali-26-24",
     "lolalytics-emerald-plus"
   ]
 }

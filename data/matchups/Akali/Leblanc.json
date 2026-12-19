@@ -32,12 +32,12 @@
     "mid": [
       "Niveau 6 : Imitation (R) relance son dernier sort de base. W puis R : deux sauts et deux retours. Q puis R : deux Sceaux et un burst bien plus gros. Regarde son dernier sort avant d'entrer.",
       "Si elle lance Distorsion en premier puis Q ou E, son Imitation n'est plus un saut. Une fois son retour utilisé, ou ses 4 s passées, elle n'a plus de dash : all-in.",
-      "Sous 40 % de PV, elle devient invisible 1 s et laisse un clone qui ne fait aucun dégât. Embrasement lancé avant aide à repérer la vraie. Garde ton R2 tant que tu ne sais pas laquelle c'est.",
+      "Sous 40 % de PV, elle devient invisible 1 s et laisse un clone qui ne fait aucun dégât. Si ses Chaînes sont sur toi, la vraie garde le lien, pas le clone. Garde ton R2 tant que tu ne sais pas laquelle c'est.",
       "Elle pousse puis roam. Ne la poursuis pas basse sous sa tour : elle repart à son point de départ ou à l'Imitation. Ping, pousse au Q et prends ses plaques."
     ],
     "late": [
       "En teamfight, elle saute sur un carry puis revient à son point de départ. Entre quand elle a dépensé Distorsion et Imitation : fragile et sans dash, ton R2 l'exécute.",
-      "Si elle te cherche, reste derrière un allié ou tes sbires : les Chaînes s'arrêtent sur le premier ennemi touché, et ton nuage ne te cache plus une fois lié."
+      "Si elle te cherche, reste derrière un allié ou tes sbires : les Chaînes s'arrêtent sur le premier ennemi touché, et ton nuage ne te cache plus une fois la chaîne accrochée."
     ]
   },
   "trading": [
@@ -58,7 +58,7 @@
     },
     {
       "key": "E",
-      "why": "Lien de 1,5 s, puis immobilisation, et tu restes révélé dans le nuage. Lancées et ratées : tu peux entrer."
+      "why": "Lien de 1,5 s, puis immobilisation, et le nuage ne te cache plus. Lancées et ratées : tu peux entrer."
     },
     {
       "key": "R",
@@ -66,7 +66,7 @@
     }
   ],
   "mistakes": [
-    "Poser le nuage avec les Chaînes accrochées : elles te révèlent, et ton W est perdu pour rien.",
+    "Poser le nuage pour te cacher avec les Chaînes accrochées : elles te révèlent. Là, ton W ne sert que pour sa vitesse, en t'éloignant d'elle.",
     "Poursuivre une LeBlanc basse sous sa tour : elle repart à son point de départ ou à l'Imitation, et c'est toi qui restes sous la tour.",
     "Prendre Sceau puis Distorsion gratuitement pour un sbire aux niveaux 1 et 2 : à mi-vie, tu ne peux plus jouer ta lane."
   ],
@@ -77,7 +77,7 @@
     },
     {
       "q": "Chaînes éthérées (E) accrochées. Tu poses Linceul nébuleux (W) pour disparaître ?",
-      "a": "Pas pour te cacher : le lien te révèle. Éloigne-toi pour le casser avant 1,5 s, au salto de l'E1 ou avec la vitesse du W. Sinon, tu es immobilisé 1,5 s."
+      "a": "Pas pour te cacher : le lien te révèle. Éloigne-toi pour le casser avant 1,5 s, au salto de l'E1 ou avec la vitesse du W. Sinon, elle t'immobilise 1,5 s."
     },
     {
       "q": "Niveau 6 : elle a lancé Distorsion puis Sceau de malveillance (Q), et elle est entamée. Tu all-in ?",

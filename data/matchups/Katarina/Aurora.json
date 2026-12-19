@@ -41,7 +41,7 @@
   },
   "trading": [
     "Trade court seulement après son Sortilège : Q sur un sbire devant elle, Shunpo sur la dague, auto, W, recule. Sans lui, elle ne peut ni te ralentir ni se décaler.",
-    "Touché par le Sortilège, tu es très ralenti pendant un instant : n'avance pas, elle enchaîne Maléfice et auto pour son troisième coup.",
+    "Si le Sortilège te touche, il te ralentit fortement pendant un instant : n'avance pas, elle enchaîne Maléfice et auto pour son troisième coup.",
     "Maléfice et Sortilège partent en ligne droite. Esquives-en au moins un des deux, à pied ou au Shunpo sur une dague de côté : si tu prends les deux, le trade est perdu.",
     "Ne la suis pas quand elle disparaît avec son W près d'un buisson ou de la rivière : elle revient sur toi avec tout son combo prêt."
   ],
@@ -59,7 +59,7 @@
   "mistakes": [
     "Trade au niveau 1 ou avancer pour un sbire à l'auto : elle place ses trois coups et tu commences la lane à mi-vie.",
     "Lancer le Lotus mortel alors qu'elle a encore Derrière le voile : elle saute hors de la zone et tu as dépensé ton ultime.",
-    "Shunpo sur elle quand son Sortilège est disponible : ralenti, tu regardes partir une cible qui recule en te tapant."
+    "Shunpo sur elle quand son Sortilège est disponible : il te ralentit et tu regardes partir une cible qui recule en te tapant."
   ],
   "quiz": [
     {

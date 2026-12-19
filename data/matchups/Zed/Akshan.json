@@ -9,10 +9,10 @@
   "keys": [
     "Avant 6, farme au Q et garde tes PV : pas d'échange de coups au contact, il gagne son bouclier en trois coups.",
     "Ne pousse pas loin de ta tour tant qu'Envolée héroïque (E) est prête : il peut arriver sur toi à la corde.",
-    "Au 6, attends que sa corde parte, puis Marque de la mort et Embrasement : sans E, il n'a plus de sortie."
+    "Au 6, attends que sa corde parte, puis Marque de la mort et Embrasement : sans E, il n'a plus que Flash pour sortir."
   ],
-  "danger": "Ses autos doubles et le bouclier de Fourberie (P) tous les trois coups : chaque échange au contact te coûte plus qu'à lui. Bas en PV, Bien mérité ! (R) te finit de loin.",
-  "window": "Envolée héroïque (E) utilisée : 18 s au rang 1, compté à la fin du balancement, sans mobilité ni contrôle dur. Au 6, c'est ton all-in.",
+  "danger": "Ses autos doubles et le bouclier de Fourberie (P) au troisième coup : chaque échange au contact te coûte plus qu'à lui. À bas PV, Bien mérité ! (R) te finit de loin.",
+  "window": "Envolée héroïque (E) utilisée : 18 s au rang 1, compté à la fin du balancement, sans dash ni contrôle dur. Au 6, c'est ton all-in.",
   "setup": {
     "runes": "first-strike",
     "summoners": [
@@ -27,16 +27,16 @@
       "Niveau 1 : il tire deux fois par auto, à 500 de portée, et Vengerang (Q) frappe à l'aller et au retour. Last-hit au Shuriken-rasoir (Q) depuis l'arrière et lâche les sbires qui t'obligent à entrer dans sa portée.",
       "Niveaux 2 à 5 : pas d'échange au contact. Une auto double et Vengerang suffisent à ses trois coups : dégâts bonus et bouclier de Fourberie (P), qui absorbe ton combo pendant qu'il te tire dessus.",
       "Envolée héroïque (E) peut l'amener sur toi dès qu'il l'a : garde ton W pour sortir de sa trajectoire, et ne pousse pas loin de ta tour quand elle est prête.",
-      "Ton objectif jusqu'au 6 : rester haut en PV avec le Bouclier de Doran, prendre les sbires au Q, et recall sur une vague poussée."
+      "Ton objectif jusqu'au 6 : garder tes PV hauts avec le Bouclier de Doran, prendre les sbires au Q, et recall sur une vague poussée."
     ],
     "mid": [
       "Niveau 6 : fais-lui utiliser sa corde, puis Marque de la mort (R), auto, E, Q, Embrasement, retour sur l'ombre du R. Sans E, il n'a ni dash ni contrôle dur pour sortir de ton combo.",
-      "S'il arrive sur toi à la corde, réponds par ta Marque de la mort : impossible à cibler pendant le lancement, tu passes derrière lui, et sa mobilité est partie pour un long cooldown.",
-      "Bien mérité ! (R) : il te verrouille, stocke des balles jusqu'à 2,5 s, puis tire. Elles frappent le premier champion, sbire ou bâtiment touché : bas en PV, mets un sbire ou ta tour entre vous.",
+      "S'il arrive sur toi à la corde, attends qu'il en descende, puis Marque de la mort : impossible à cibler pendant le lancement, tu passes derrière lui, et sa mobilité est partie pour un long cooldown.",
+      "Bien mérité ! (R) : il te verrouille, stocke des balles jusqu'à 2,5 s, puis tire. Elles frappent le premier champion, sbire ou bâtiment touché : à bas PV, mets un sbire ou ta tour entre vous.",
       "Cavalier seul (W) le camoufle pour roam. Ping dès qu'il disparaît de la lane, puis pousse sa vague dans sa tour et prends les plaques."
     ],
     "late": [
-      "Après chacun de tes kills, tu portes une marque Crapule : s'il te tue, il ressuscite les alliés que tu as tués. Après un pick, ressors tout de suite par une ombre au lieu de rester à sa portée.",
+      "Après chacun de tes kills, tu portes une marque Crapule : s'il participe à ta mort, il ressuscite les alliés que tu as tués. Après un pick, ressors tout de suite par une ombre au lieu de rester à sa portée.",
       "En teamfight, il tourne autour du combat à la corde et finit les cibles basses avec son ultime. Une fois son E parti, c'est une cible fragile et sans contrôle dur pour ta marque."
     ]
   },
@@ -44,22 +44,22 @@
     "Avant 6 : Shuriken-rasoir (Q) quand il avance pour un sbire, et W, E, Q seulement si son Envolée héroïque (E) est en cooldown. Recule aussitôt, ses autos doubles portent loin.",
     "Reste à distance, ombre posée à côté de lui : au contact, tu lui donnes ses trois coups, son bouclier de Fourberie (P) et ses dégâts bonus.",
     "Vengerang (Q) va plus loin à chaque ennemi touché, à l'aller comme au retour. Ne reste pas dans l'axe derrière ta vague : décale-toi sur le côté.",
-    "S'il lance la corde pour t'agresser, ne recule pas en ligne droite : W sur le côté, échange, puis reviens sur lui. Il vient de dépenser sa seule mobilité."
+    "S'il lance la corde pour t'agresser, ne recule pas en ligne droite : W sur le côté, échange, puis reviens sur lui. Il vient de dépenser son seul dash."
   ],
   "killWindow": [
     "Niveau 6, Envolée héroïque (E) en cooldown, lui un peu entamé : Marque de la mort, auto, E, Q, Embrasement, retour sur l'ombre du R. Sans corde ni contrôle dur, il n'a plus que Flash.",
     "Avec le Cyclosabre voltaïque et ton R, la lane tourne : cherche le kill à chaque corde gaspillée sur la vague ou pour te harceler.",
-    "Son E revient presque tout de suite s'il participe à un kill pendant le balancement : en escarmouche, ne le compte pas comme parti si un de tes alliés vient de mourir."
+    "Son E revient presque tout de suite s'il participe à un kill : en escarmouche, ne le compte pas comme parti si un de tes alliés vient de mourir."
   ],
-  "enemyPlan": "Akshan veut te harceler aux autos doubles et au Vengerang dès le niveau 1, te priver de sbires et te garder trop bas pour un all-in. Il attend ton engage pour s'éloigner à la corde en te tirant dessus, puis te finir de loin avec son ultime. Dès qu'il a la priorité, il se camoufle et roam sur tes lanes de côté.",
+  "enemyPlan": "Akshan veut te harceler aux autos doubles et au Vengerang dès le niveau 1, te priver de sbires et garder tes PV trop bas pour un all-in. Il attend ton engage pour s'éloigner à la corde en te tirant dessus, puis te finir de loin avec son ultime. Dès qu'il a la priorité, il se camoufle et roam sur tes lanes de côté.",
   "track": [
     {
       "key": "E",
-      "why": "Sa seule mobilité, pour engager comme pour fuir. Le cooldown démarre à la fin du balancement : dès qu'elle est partie, ton all-in passe."
+      "why": "Son seul dash, pour engager comme pour fuir. Le cooldown démarre à la fin du balancement : dès qu'il l'a utilisé, ton all-in passe."
     },
     {
       "key": "R",
-      "why": "Te finit de loin quand tu es bas. Les balles frappent le premier sbire ou bâtiment touché : cache-toi derrière."
+      "why": "Te finit de loin quand tes PV sont bas. Les balles frappent le premier sbire ou bâtiment touché : cache-toi derrière."
     },
     {
       "key": "W",
@@ -69,20 +69,20 @@
   "mistakes": [
     "Échanger des coups au contact avant le 6 : trois coups lui donnent le bouclier de Fourberie (P), et ses autos doubles te suivent quand tu recules.",
     "Lancer la Marque de la mort (R) avec son Envolée héroïque (E) prête : il part à la corde en te tirant dessus, et ton combo ne le touche plus.",
-    "Fuir bas en ligne droite, sans sbire ni tour entre vous : les balles de son ultime frappent selon tes PV manquants."
+    "Fuir à bas PV en ligne droite, sans sbire ni tour entre vous : les balles de son ultime frappent selon tes PV manquants."
   ],
   "quiz": [
     {
       "q": "Niveau 6 : Akshan vient d'utiliser sa corde pour te harceler. Que fais-tu ?",
-      "a": "Marque de la mort, auto, E, Q, Embrasement, retour. Envolée héroïque a 18 s de cooldown au rang 1, qui ne démarre qu'à la fin du balancement : il n'a plus de mobilité ni de contrôle dur."
+      "a": "Marque de la mort, auto, E, Q, Embrasement, retour. Envolée héroïque a 18 s de cooldown au rang 1, qui ne démarre qu'à la fin du balancement : il n'a plus de dash ni de contrôle dur."
     },
     {
-      "q": "Il te verrouille avec Bien mérité ! (R) et tu es bas. Où vas-tu ?",
+      "q": "Il te verrouille avec Bien mérité ! (R) et tes PV sont bas. Où vas-tu ?",
       "a": "Derrière un sbire ou ta tour : les balles frappent le premier champion, sbire ou bâtiment touché, et elles font plus mal selon tes PV manquants."
     },
     {
       "q": "Tu viens de tuer son jungler et Akshan arrive. Pourquoi ressortir tout de suite ?",
-      "a": "Tu portes une marque Crapule : s'il te tue, il ressuscite son jungler. Ressors par une ombre, puis reviens sur lui quand sa corde est partie."
+      "a": "Tu portes une marque Crapule : s'il participe à ta mort, il ressuscite son jungler. Ressors par une ombre, puis reviens sur lui quand sa corde est partie."
     }
   ],
   "sources": [

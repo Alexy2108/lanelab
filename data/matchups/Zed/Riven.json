@@ -12,7 +12,7 @@
     "Trade seulement après ses Ailes brisées (Q) et sa Bravoure (E) dépensées, sinon elle esquive ou bloque ton combo."
   ],
   "danger": "Son all-in : Bravoure (E) pour arriver, Décharge de ki (W) qui t'étourdit et bloque ton ombre, trois Ailes brisées (Q) et une auto renforcée après chaque sort.",
-  "window": "Ses Ailes brisées (Q) et Bravoure (E) dépensées sur la vague : elle ne peut plus te rattraper. Si Décharge de ki est aussi partie, 11 s au rang 1, trade.",
+  "window": "Ses Ailes brisées (Q) et Bravoure (E) dépensées sur la vague : elle n'a plus de dash pour te rattraper. Si Décharge de ki est aussi partie, 11 s au rang 1, trade.",
   "setup": {
     "runes": "first-strike",
     "runesNote": "Si leur équipe a un autre bruiser ou un tank, Conquérant et build bruiser : ta létalité ne tue plus leur frontline.",
@@ -27,28 +27,28 @@
     "early": [
       "Niveau 1 : last-hit au Shuriken-rasoir (Q) depuis l'arrière. Elle n'a aucun sort à distance : un Q quand elle vient prendre un sbire est gratuit si tu restes hors de portée de ses dashs.",
       "Niveau 2 : elle veut l'atteindre avant toi pour te sauter dessus. Recule derrière tes sbires quand la deuxième vague arrive, et garde ton W pour sortir.",
-      "Son combo : Bravoure (E) avec un bouclier, Décharge de ki (W) qui t'étourdit, puis trois Ailes brisées (Q), une auto renforcée après chaque sort. Étourdi, tu ne peux plus échanger avec ton ombre.",
+      "Son combo : Bravoure (E) avec un bouclier, Décharge de ki (W) qui t'étourdit, puis trois Ailes brisées (Q), une auto renforcée après chaque sort. Sous étourdissement, tu ne peux plus échanger avec ton ombre.",
       "Ses Ailes brisées ont 13 s de cooldown au rang 1, comptées dès le premier coup. Si elle les dépense pour avancer ou farmer, trade W, E, Q et ressors avant leur retour."
     ],
     "mid": [
-      "Niveau 6 : Lame de l'exilée (R) lui donne attaque et portée pendant 15 s, puis Taillade du vent, un tir qui fait plus mal sur une cible basse. Activée, recule et refuse le combat.",
-      "Garde ta Marque de la mort (R) pour te sauver : impossible à cibler pendant le lancement, tu esquives sa Taillade du vent et tu sors de son combo, puis tu repars sur ton ombre.",
+      "Niveau 6 : Lame de l'exilée (R) lui donne attaque et portée pendant 15 s, et Taillade du vent, un tir qui fait plus mal sur une cible basse. Activée, recule et refuse le combat.",
+      "Garde ta Marque de la mort (R) pour te sauver : impossible à cibler pendant le lancement, tu sors de son combo et tu repars sur ton ombre. Lancé pile au moment du tir, ton R peut aussi éviter sa Taillade du vent.",
       "Ne la marque qu'après Décharge de ki et son troisième Q : sinon elle t'étourdit à ta sortie, derrière elle, et déroule tout son combo.",
       "Elle veut le 1v1, toi les escarmouches. Pousse quand elle a dépensé ses dashs ou qu'elle est à la base, puis roam bot avec ton ultime."
     ],
     "late": [
       "En teamfight, elle plonge sur ta backline et garde Décharge de ki pour qui l'approche. Entre après son étourdissement, sur leurs carries, pas sur elle.",
-      "En sidelane, ne la duel pas tant que ses sorts sont prêts : prends la vague de loin au Q et repars. Avec ton W disponible, elle ne te rattrape pas."
+      "En sidelane, ne la prends pas en duel tant que ses sorts sont prêts : prends la vague de loin au Q et repars. Avec ton W disponible, elle ne te rattrape pas."
     ]
   },
   "trading": [
     "Poke au Shuriken-rasoir (Q) quand elle vient last-hit, puis recule : elle doit dépenser un dash pour te répondre.",
     "Ton trade W, E, Q tombe dans le bouclier de Bravoure (E) ou elle l'esquive aux Ailes brisées (Q). Lance-le juste après qu'elle a utilisé son E ou ses Q.",
-    "Elle saute sur toi : ombre derrière toi et échange dès son premier dash, avant Décharge de ki (W). Étourdi au contact, tu ne ressors plus.",
+    "Elle saute sur toi : ombre derrière toi et échange dès son premier dash, avant Décharge de ki (W). Sous étourdissement au contact, tu ne ressors plus.",
     "Pas d'échange d'autos au contact : chaque sort lui charge une auto renforcée de Lame runique (P), et elle en lance trois d'affilée."
   ],
   "killWindow": [
-    "Avant 6 : pas seul. Avec ton jungler, quand ses Q et Bravoure viennent de partir : elle n'a plus de dash pour fuir.",
+    "Avant 6 : jamais sans aide. Avec ton jungler, quand ses Q et Bravoure viennent de partir : elle n'a plus de dash pour fuir.",
     "Après 6 : son ultime en cooldown, Décharge de ki et ses Q partis, elle entamée. Marque de la mort, auto, E, Q, Embrasement, retour sur l'ombre du R.",
     "Elle te plonge sous ta tour avec tout son kit et tu survis : échange avec ton ombre, puis retourne-toi. Elle n'a plus rien pendant plusieurs secondes."
   ],
@@ -60,7 +60,7 @@
     },
     {
       "key": "Q",
-      "why": "Trois dashs, le dernier projette. Partis, il ne lui reste que Bravoure pour bouger jusqu'à leur retour, 13 s au rang 1."
+      "why": "Trois dashs, le dernier projette. Partis, il ne lui reste que Bravoure pour bouger jusqu'à leur retour, 13 s après le premier coup."
     },
     {
       "key": "R",
@@ -70,7 +70,7 @@
   "mistakes": [
     "Échanger au contact aux niveaux 2 et 3 comme contre un mage : elle gagne l'échange direct avec ses dashs et son étourdissement.",
     "Lancer ton combo dans le bouclier de Bravoure (E) : tu dépenses tout pour rien, et elle riposte avec tous ses sorts.",
-    "Rester en lane bas en PV après le 6 : Taillade du vent te finit à distance."
+    "Rester en lane à bas PV après le 6 : Taillade du vent te finit à distance."
   ],
   "quiz": [
     {
@@ -79,17 +79,18 @@
     },
     {
       "q": "Elle te saute dessus au niveau 3. Ton réflexe ?",
-      "a": "Échange avec ton ombre posée derrière toi dès son premier dash, avant son étourdissement. Étourdi, tu ne peux plus revenir sur ton ombre et elle déroule son combo."
+      "a": "Échange avec ton ombre posée derrière toi dès son premier dash, avant son étourdissement. Sous étourdissement, tu ne peux plus revenir sur ton ombre et elle déroule son combo."
     },
     {
       "q": "Niveau 6, elle active Lame de l'exilée (R). Tu fais quoi ?",
-      "a": "Tu recules et tu refuses le combat : l'effet dure 15 s, pour 120 s de cooldown au rang 1. Tu la joues une fois l'effet terminé."
+      "a": "Tu recules et tu refuses le combat : l'effet dure 15 s, puis 120 s de cooldown au rang 1. Tu la joues une fois l'effet terminé."
     }
   ],
   "sources": [
     "aikopanda-mobafire-26-24",
     "acee1-mobafire-26-18",
     "lolalytics-emerald-plus",
-    "lol-wiki-riven"
+    "lol-wiki-riven",
+    "wiki-untargetability"
   ]
 }

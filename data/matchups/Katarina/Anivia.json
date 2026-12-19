@@ -11,7 +11,7 @@
     "All-in aux niveaux 2 et 3 sur un Q raté. Si elle passe en œuf loin de sa tour, tape l'œuf, sinon recule.",
     "Après le 6, ne te bats jamais dans la Tempête glaciale (R) : pousse ta vague et roam, elle ne suit pas."
   ],
-  "danger": "Lance de glace (Q) : étourdi et gelé, tu prends une Gelure (E) doublée. Avec le mur de Cristallisation (W) qui te déplace, c'est ce qui coupe ton Lotus mortel.",
+  "danger": "Lance de glace (Q) : elle t'étourdit et te gèle, sa Gelure (E) est alors doublée. Avec le mur de Cristallisation (W) qui te déplace, c'est ce qui coupe ton Lotus mortel.",
   "window": "Lance de glace ratée : 11 s de cooldown au rang 1 sans étourdissement. Surtout aux niveaux 2 à 5, avant la tempête. Encore mieux quand son œuf est en cooldown.",
   "setup": {
     "runes": "electrocute",
@@ -39,7 +39,7 @@
   },
   "trading": [
     "Trade court quand la Lance de glace vient de rater : Q sur un sbire devant elle, Shunpo sur la dague, auto, W. Sa Gelure seule ne gagne pas l'échange.",
-    "Touché par la Lance : tu es gelé quelques secondes et la Gelure suivante fait double. Recule hors de sa portée le temps que ça passe, ne réponds pas.",
+    "La Lance te touche : elle te gèle quelques secondes et la Gelure suivante fait double. Recule hors de sa portée le temps que ça passe, ne réponds pas.",
     "Elle doit s'approcher pour l'auto et la Gelure : ton Shunpo va plus loin. Chaque fois qu'elle avance sans son Q, tu peux la punir.",
     "Si elle fait exploser la Lance tôt sur tes sbires pour pousser, c'est le même signal qu'un Q raté."
   ],

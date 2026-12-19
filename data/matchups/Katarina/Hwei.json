@@ -24,7 +24,7 @@
       "Niveau 1 : il poke avec Feu dévastateur (QQ), une boule de feu qui explose sur le premier ennemi touché et éclabousse autour. Ne te colle pas au sbire visé, last-hit à la Lame rebondissante (Q).",
       "Niveau 2 : il a en général ses Tourments. Peur esquivée ou dépensée sur la vague, all-in tout de suite : Q, Shunpo (E) sur la dague, auto, Embrasement. Il n'a ni dash ni soin.",
       "Ses Désastres, les sorts du Q (rouge), ont 10 s de cooldown au rang 1. Q lancé sur la vague : il ne peut plus te punir quand tu vas chercher ta dague, trade court.",
-      "Signature du Visionnaire (P) : touché par un sort, tu es marqué 4 s, et le sort suivant déclenche une explosion sous tes pieds. Après un sort reçu, recule le temps que la marque parte."
+      "Signature du Visionnaire (P) : chaque sort qui te touche pose une marque 4 s, et le sort suivant déclenche une explosion sous tes pieds. Après un sort reçu, recule le temps que la marque parte."
     ],
     "mid": [
       "Niveau 6 : Vision de désespoir (R) est un tir en ligne qui s'accroche au premier champion touché, grossit en te ralentissant, puis explose. Esquive-le sur le côté ou au Shunpo.",
@@ -41,12 +41,12 @@
   "trading": [
     "Poke au Q sur un sbire devant lui, mais ne va chercher la dague que si un Tourment vient de partir : c'est sur ta dague qu'il t'attend avec la peur.",
     "Arrive de biais et garde un sbire dans l'axe : Visage effroyable (EQ) est un tir en ligne qui s'arrête sur le premier ennemi touché.",
-    "De près, la peur te ralentit presque totalement. Tourments disponibles : frappe, ramasse ta dague et ressors avec Préparation (W), ne reste pas collé à lui.",
-    "Éclair enflammé (QW) tombe après 1 s et fait bien plus mal à une cible seule ou immobilisée, surtout entamée. Bas en PV, reste près de tes sbires et bouge sans arrêt."
+    "De près, la peur te ralentit presque totalement. Tourments disponibles : frappe, ramasse ta dague et ressors avec Préparation (W), ne reste pas au contact.",
+    "Éclair enflammé (QW) tombe après 1 s et fait bien plus mal à une cible seule ou immobilisée, surtout entamée. À bas PV, reste près de tes sbires et bouge sans arrêt."
   ],
   "killWindow": [
     "Dès le niveau 2 : Tourment utilisé et lui entamé. All-in avec Embrasement. Il lui reste l'Étang (WW), un bouclier de zone, et le Ruisseau (WQ) pour courir : pose ton Q sur sa fuite.",
-    "Niveau 6 : Tourment parti, Lotus mortel complet. Si Vision de désespoir t'accroche en plein all-in, finis-le : c'est un ralentissement, et reculer ralenti dans sa zone est pire."
+    "Niveau 6 : Tourment parti, Lotus mortel complet. Si Vision de désespoir t'accroche en plein all-in, finis-le : c'est un ralentissement, et reculer sous ralentissement dans sa zone est pire."
   ],
   "enemyPlan": "Hwei veut te tenir à distance : poke avec Feu dévastateur, vague poussée au Champ de lave, et un Tourment gardé pour le moment où tu sautes. S'il te fait peur ou t'immobilise, il enchaîne avec l'Éclair enflammé et l'explosion de sa Signature. Au niveau 6, il t'accroche Vision de désespoir pour te ralentir et placer tout le reste.",
   "track": [

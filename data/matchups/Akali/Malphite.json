@@ -15,6 +15,7 @@
   "window": "Choc au sol (E) lancé sur la vague, 7 s de cooldown, et bouclier cassé : trade aux autos et au Q. Son ultime parti : 130 s au rang 1 pour jouer sans crainte.",
   "setup": {
     "runes": "conqueror",
+    "runesNote": "Pour Malphite tank (Poigne de l'immortel, Égide solaire), le plus joué. S'il part AP (Comète arcanique), reprends Électrocution et la Pistolame.",
     "summoners": [
       "flash",
       "ignite"
@@ -37,7 +38,7 @@
     ],
     "late": [
       "En teamfight, il ouvre avec Saut éclair et Force indomptable sur ton équipe groupée. Reste sur le flanc, hors de la zone, et entre juste après la projection.",
-      "Ne le prends jamais en première cible : avec son armure, même Conquérant ne le tue pas vite. Frappe leur carry, et laisse-le à ton équipe."
+      "Ne le prends jamais en première cible : avec ses PV et ses résistances, même Conquérant ne le tue pas vite. Frappe leur carry, et laisse-le à ton équipe."
     ]
   },
   "trading": [
@@ -49,7 +50,7 @@
   "killWindow": [
     "Avant ses objets de tank : bouclier cassé, Choc au sol (E) parti, lui entamé par ton poke. E1, E2, Q, auto, W, Q, Embrasement.",
     "Niveau 6 : son ultime parti, sinon il te le lance au milieu de ton all-in. R1, Q, autos, E1, E2, R2 quand il est bas.",
-    "Après ses premiers objets, tu ne le tues plus seul : le kill vient avec ton jungler, son ultime en cooldown."
+    "Après ses premiers objets, tu ne le tues plus sans aide : le kill vient avec ton jungler, son ultime en cooldown."
   ],
   "enemyPlan": "Malphite veut farmer tranquille en te harcelant à l'Éclat sismique, garder son bouclier plein et monter son armure. Il ne cherche pas le duel : il garde Force indomptable pour un gank de son jungler, un roam bot ou ton all-in. En teamfight, il ouvre avec son ultime sur le plus de monde possible.",
   "track": [
@@ -69,7 +70,7 @@
   "mistakes": [
     "Trader aux autos juste après son Choc au sol : ta vitesse d'attaque est réduite, il gagne l'échange.",
     "Entrer sans casser son Bouclier de granit : son armure est triplée tant qu'il tient.",
-    "Rester bas en lane au 6 sans vision : Force indomptable avec son jungler, et tu meurs sans pouvoir répondre."
+    "Rester à bas PV en lane au 6 sans vision : Force indomptable avec son jungler, et tu meurs sans pouvoir répondre."
   ],
   "quiz": [
     {

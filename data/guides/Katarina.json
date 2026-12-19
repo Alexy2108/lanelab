@@ -78,7 +78,7 @@
       "name": "All-in complet (niveau 6)",
       "keys": "E → auto → W → dague du W → Q → E (dague du Q) → R → Embrasement",
       "when": "Ses contrôles sont en cooldown et il ne peut plus sortir de la zone. Ramasse les deux dagues avant de lancer le Lotus mortel : ce sont elles qui font le gros des dégâts.",
-      "note": "Tu n'es pas obligé de finir la canalisation : si une dague ramassée ou une auto suffit à tuer, coupe l'ultime et termine."
+      "note": "Rien ne t'oblige à finir la canalisation : si une dague ramassée ou une auto suffit à tuer, coupe l'ultime et termine."
     },
     {
       "name": "Récupérer Shunpo avec le W",
@@ -214,8 +214,8 @@
     "mid": [
       "Pousse la vague du mid avant chaque objectif, puis rejoins la rivière par le brouillard. Ne lance jamais toi-même le dragon ou le Héraut : attends dans un buisson que ton jungler ou ton support engage.",
       "Joue les escarmouches à 2v2 et 3v3 : reste à portée de Shunpo, hors de vue, et entre sur la première cible entamée. C'est là que tes resets valent le plus.",
-      "Tu n'es pas un split pusher. Prends la vague de côté, pousse-la au-delà de la rivière, puis reviens vers ton équipe avant le prochain objectif.",
-      "Ne plonge sous une tour adverse qu'avec le Sablier de Zhonya ou après l'engage de ton équipe. Seul et sans Sablier, tu donnes ta prime.",
+      "Le split push n'est pas ton rôle. Prends la vague de côté, pousse-la au-delà de la rivière, puis reviens vers ton équipe avant le prochain objectif.",
+      "Ne plonge sous une tour adverse qu'avec le Sablier de Zhonya ou après l'engage de ton équipe. Sans allié ni Sablier, tu donnes ta prime.",
       "Après un kill en sidelane, regarde tes cooldowns. Pas de Shunpo ni de dague au sol : tu pars, même si le suivant a l'air tuable."
     ],
     "late": [
@@ -231,7 +231,7 @@
     "Entre par le côté ou par derrière, jamais à travers leur frontline : ton Shunpo doit arriver sur l'ADC ou le support, pas sur le tank.",
     "Priorité : ADC, support, mid, jungler, top. Mais une cible presque morte à portée passe avant tout : c'est le premier reset qui ouvre les suivants.",
     "Reste sur ta cible jusqu'à sa mort. L'Embrasement te permet de ressortir tout en restant sur le kill, mais partir trop tôt te coûte le reset.",
-    "Si ton équipe perd le fight avant ton entrée, n'entre pas. Vivant, tu défends la vague suivante. Mort, tu donnes une prime en plus."
+    "Si ton équipe perd le fight avant ton entrée, n'entre pas. En vie, tu défends la vague suivante. Si tu meurs, tu donnes une prime en plus."
   ],
   "mistakes": [
     "Entrer en premier. Tu prends tous les contrôles, ton ultime est coupé et ton équipe joue le fight à quatre.",

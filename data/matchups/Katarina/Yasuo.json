@@ -29,12 +29,12 @@
     ],
     "mid": [
       "Niveau 6 : avant le Lotus mortel, vérifie deux choses. Mur de vent parti (25 s au rang 1) et aucune tornade chargée. S'il en manque une, tu gardes l'ultime et tu trades court.",
-      "S'il pose le mur en plein combat, Shunpo de son côté du mur, collé à lui : seuls les couteaux qui traversent le mur sont détruits. Tes dagues ramassées et Shunpo ne sont pas des projectiles.",
+      "S'il pose le mur en plein combat, Shunpo de son côté du mur, au contact : seuls les couteaux qui traversent le mur sont détruits. Tes dagues ramassées et Shunpo ne sont pas des projectiles.",
       "Deux charges de Tempête menaçante : place-toi sur le côté, pas dans l'axe de la vague, la tornade traverse les sbires. Shunpo au moment où elle part, puis tu as ta fenêtre.",
       "Lane fermée ? Pousse au Q et au W puis descends bot avec le Lotus mortel. Tu pèses plus que lui hors de la lane tant qu'il n'a pas ses objets."
     ],
     "late": [
-      "Refuse le duel en sidelane : une fois équipé, il gagne le combat long. Tu le tues groupé, quand il a traversé ta frontline et que Mur de vent est parti.",
+      "Refuse le duel en sidelane : une fois équipé, il gagne le combat long. Tu le tues en groupe, quand il a traversé ta frontline et que Mur de vent est parti.",
       "En teamfight, il garde Mur de vent pour ton Lotus mortel ou pour son ADC. Entre après le mur, ou arrive du même côté que ta cible : aucun couteau ne doit le traverser.",
       "Dernier soupir part sur n'importe quel champion projeté en l'air. Si son équipe a d'autres projections, attends qu'elles soient sorties avant de canaliser."
     ]
@@ -68,7 +68,7 @@
     },
     {
       "q": "Il pose Mur de vent entre vous deux pendant ton all-in. Que fais-tu ?",
-      "a": "Shunpo de son côté du mur, collé à lui. Le mur ne détruit que les projectiles qui le traversent : ton Q et les couteaux du Lotus mortel. Shunpo et les dagues ramassées passent."
+      "a": "Shunpo de son côté du mur, au contact. Le mur ne détruit que les projectiles qui le traversent : ton Q et les couteaux du Lotus mortel. Shunpo et les dagues ramassées passent."
     },
     {
       "q": "Pourquoi ouvrir le trade au Q plutôt qu'au Shunpo quand sa barre d'Impulsion est pleine ?",

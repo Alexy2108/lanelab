@@ -18,12 +18,12 @@
     "summoners": ["flash", "ignite"],
     "start": "doran-shield",
     "build": "ap-burst",
-    "buildNote": "Coques en acier tôt : tous ses dégâts de lane sont physiques. Sceau noir au premier retour si tu n'es pas mort."
+    "buildNote": "Coques en acier tôt : tous ses dégâts de lane sont physiques. Sceau noir au premier retour, sauf après une mort."
   },
   "phases": {
     "early": [
       "Niveau 1 : il commence la lane avec son passif chargé, sa première compétence est renforcée. Il jette sa lance de plus loin que ton Q : traite-le comme un tireur, last-hit au Q et laisse les sbires avancés.",
-      "Niveau 2 : il a son étourdissement. Tant qu'il est disponible, reste à plus de 600 de lui ou collé à tes sbires arrière. S'il avance pour sauter, Shunpo vers tes sbires avant qu'il soit à portée.",
+      "Niveau 2 : il a son étourdissement. Tant qu'il est disponible, reste à plus de 600 de lui ou au contact de tes sbires arrière. S'il avance pour sauter, Shunpo vers tes sbires avant qu'il soit à portée.",
       "Niveaux 3 à 5 : tu ne trades que si Assaut martial vient de sortir. Q, Shunpo sur la dague, auto, recule. S'il lève son Égide face à toi, arrête tout : rien ne passe pendant 1,5 s.",
       "Ne reste jamais en lane sous 20 % de PV : sa lance fait bien plus mal sur une cible basse, et il te la jette par-dessus la vague."
     ],

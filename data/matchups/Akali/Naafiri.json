@@ -21,7 +21,7 @@
     ],
     "start": "doran-ring",
     "build": "gunblade",
-    "buildNote": "Si elle te tue en lane : Coques en acier et Protège-bras du savant tôt. La stase annule son entrée avec Hallali."
+    "buildNote": "Si elle te tue en lane : Coques en acier et Protège-bras du savant tôt. Stase à l'arrivée de son Hallali : ni elle ni sa meute ne te blessent."
   },
   "phases": {
     "early": [
@@ -31,7 +31,7 @@
       "Niveau 3 : meute morte et W en cooldown, all-in. E1 quand elle est sortie de sa vague, E2, Q, auto, W, Q, Embrasement."
     ],
     "mid": [
-      "Niveau 6 : Hallali (R) est ciblé, à 900 de portée, et peut te révéler dans ton nuage : ne compte pas sur ton W pour l'éviter. Bas en vie et elle à portée, recule vers ta tour.",
+      "Niveau 6 : Hallali (R) est ciblé, à 900 de portée : une fois lancé, il te révèle même dans ton nuage, ton W ne l'arrête plus. À bas PV et elle à portée, recule vers ta tour.",
       "Quand elle fonce sur toi avec Hallali, lance ton E1 sur elle pendant sa ruée : tu gardes ton E2 pour la suivre ou pour sortir.",
       "Garde ton R2 pour après son Appel de la meute : pendant sa première seconde, elle est impossible à cibler et ta ruée passe sans la toucher.",
       "Elle pousse puis part chercher un kill sur un côté : Hallali se relance une fois après une élimination. Préviens dès qu'elle quitte la lane et suis-la par la rivière."
@@ -43,7 +43,7 @@
   },
   "trading": [
     "D'abord la meute : autos sur les chiens, Q dans le paquet. Ses chiens peuvent prendre ton E1 à sa place : lance-le quand aucun chien n'est entre vous.",
-    "Trade court quand ses deux dagues sont parties : Q, sors du cercle, auto renforcée, recule. Une dague t'a touché : attends la fin du saignement.",
+    "Trade court quand ses deux dagues sont parties : Q, sors du cercle, auto renforcée, recule. Si une dague te touche, attends la fin du saignement.",
     "Elle lance Appel de la meute pendant l'échange : recule. Pendant 5 s, elle a des chiens en plus. Reviens après, son W est parti.",
     "Esquiver la première dague compte double : pas de saignement, donc pas de bonus ni de soin sur la seconde."
   ],
@@ -74,7 +74,7 @@
   ],
   "quiz": [
     {
-      "q": "Sa première dague t'a touché. Que fais-tu ?",
+      "q": "Sa première dague te touche. Que fais-tu ?",
       "a": "Tu sors de la ligne de la seconde : sur une cible qui saigne, elle consomme le saignement, frappe plus fort et la soigne. Attends la fin du saignement (5 s) avant de trader."
     },
     {
@@ -91,6 +91,7 @@
     "makilov-mobafire-naafiri",
     "lolalytics-emerald-plus",
     "lol-wiki-naafiri",
-    "lol-wiki-seekers-armguard"
+    "lol-wiki-seekers-armguard",
+    "anguish-mobafire-akali-26-24"
   ]
 }

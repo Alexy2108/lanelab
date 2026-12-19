@@ -11,7 +11,7 @@
     "Trade de loin : ombre à côté de lui, E, Q, sans réactiver le W. Tu restes hors de portée de sa dorée.",
     "Dès le 6, pousse chaque vague avant lui et ping dès qu'il lance Destinée (R) : ses plaques sont à toi."
   ],
-  "danger": "Carte dorée de Bonne pioche (W) : étourdissement ciblé sur son auto, à 525 de portée. Étourdi, tu ne peux plus revenir sur ton ombre, et son jungler finit le travail.",
+  "danger": "Carte dorée de Bonne pioche (W) : étourdissement ciblé sur son auto, à 525 de portée. Sous étourdissement, plus de retour sur ton ombre, et son jungler finit le travail.",
   "window": "Carte lancée, sur un sbire ou sur toi : Bonne pioche (W) revient 6 s plus tard, puis il doit refaire tourner ses cartes. Entre tout de suite, il n'a aucun dash.",
   "setup": {
     "runes": "first-strike",
@@ -44,7 +44,7 @@
     "Carte lancée sur un sbire : trade W, E, Q immédiat. Bonne pioche (W) revient 6 s après la carte lancée, et il doit encore attendre la dorée en faisant tourner les cartes.",
     "Pose l'ombre à côté de lui et reste à distance : ta taillade et tes shurikens partent de l'ombre et de loin, et ta position reste hors de portée de sa dorée.",
     "Cartes qui tournent pendant ton trade : ne réactive pas le W pour aller au contact. Recule, il gaspille sa dorée sur un sbire ou la garde sans pouvoir la placer.",
-    "Carte rouge verrouillée : écarte-toi de tes sbires, elle ralentit tout autour de la cible. Ralenti dans l'axe d'Atouts (Q), tu prends tout son poke."
+    "Carte rouge verrouillée : écarte-toi de tes sbires, elle ralentit tout autour de la cible. Ralentissement dans l'axe d'Atouts (Q) : tu prends tout son poke."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : carte lancée et lui entamé par tes shurikens. W à côté de lui, E, Q, puis échange pour l'auto et Embrasement : il n'a ni dash ni bouclier pour s'en sortir.",
@@ -73,7 +73,7 @@
   "quiz": [
     {
       "q": "Ses cartes tournent au-dessus de sa tête et ton W est prêt. Tu vas sur lui ?",
-      "a": "Non. La dorée est un étourdissement ciblé sur sa prochaine auto : tu ne l'esquives pas, et étourdi tu ne peux plus revenir sur ton ombre. Attends qu'il lance sa carte, puis trade."
+      "a": "Non. La dorée est un étourdissement ciblé sur sa prochaine auto : tu ne l'esquives pas, et sous étourdissement tu ne peux plus revenir sur ton ombre. Attends qu'il lance sa carte, puis trade."
     },
     {
       "q": "Il lance Destinée (R) au niveau 6. Que fais-tu ?",

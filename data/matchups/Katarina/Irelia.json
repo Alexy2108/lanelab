@@ -11,7 +11,7 @@
     "Ne te bats jamais dans sa vague ni quand elle a 4 charges de Ferveur ionienne (P). Recule et laisse-les tomber.",
     "Arrête ton burst dès qu'elle charge Danse de défi (W) : elle encaisse moins de dégâts. Reprends après."
   ],
-  "danger": "Duo parfait (E), 16 s au rang 1 : étourdi entre les deux lames et marqué, tu lui rends Rush fatal (Q) et tu prends ses autos à 4 charges. Il coupe aussi ton Lotus mortel.",
+  "danger": "Duo parfait (E), 16 s au rang 1 : entre ses lames, il t'étourdit et te marque, tu lui rends Rush fatal (Q) et prends ses autos à 4 charges. Il coupe aussi ton ultime.",
   "window": "Duo parfait raté, pas de charges de Ferveur, et elle loin de ses sbires : trade court avant le 6, all-in complet avec le Lotus mortel après.",
   "setup": {
     "runes": "conqueror",
@@ -29,7 +29,7 @@
     ],
     "mid": [
       "Niveau 6 et premier retour : le rapport s'inverse. Duo parfait parti, E, auto, W, dagues, Lotus mortel. Elle n'a plus rien pour couper la canalisation.",
-      "Pointe de l'avant-garde (R) te marque et pose un mur de lames qui ralentit fort ceux qui le traversent. Marqué, tu lui rends Rush fatal : Shunpo loin d'elle plutôt que de traverser le mur à pied.",
+      "Pointe de l'avant-garde (R) te marque et pose un mur de lames qui ralentit fort ceux qui le traversent. Sa marque sur toi lui rend Rush fatal : Shunpo loin d'elle plutôt que de traverser le mur à pied.",
       "Elle veut rester en lane et se battre dans les sbires. Pousse au Q et au W, puis roam : tes resets valent plus en escarmouche que ses duels, et tu reviens avec un objet d'avance.",
       "Si elle a pris l'avantage, ne joue plus la vague au corps à corps. Farme au Q, Coques en acier, et attends ton équipe."
     ],
@@ -57,7 +57,7 @@
     { "key": "W", "why": "Pendant la charge, elle réduit tes dégâts et ne peut pas être interrompue. Utilisée, elle prend ton combo plein pot pendant son cooldown." }
   ],
   "mistakes": [
-    "Engager au Shunpo alors que Duo parfait est disponible : étourdi et marqué, tu lui offres un dash gratuit et le trade.",
+    "Engager au Shunpo alors que Duo parfait est disponible : étourdissement et marque, tu lui offres un dash gratuit et le trade.",
     "Se battre au milieu de sa vague : chaque sbire tué lui rend Rush fatal, la soigne et recharge sa Ferveur.",
     "Vider ton combo ou ton Lotus mortel pendant Danse de défi au lieu d'attendre qu'elle la relâche."
   ],

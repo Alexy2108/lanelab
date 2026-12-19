@@ -5,14 +5,14 @@
   "role": "mid",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Skill matchup : il te pique et pousse de loin, mais sans son W il n'a aucun dash. Tiens la lane au Bouclier de Doran, puis entre dès que son W est parti.",
+  "verdict": "Skill matchup (46,8 %, peu de parties) : il te pique et pousse de loin, mais sans son W il n'a aucun dash. Tiens au Bouclier de Doran, et entre après son W.",
   "keys": [
     "Électrocution et Bouclier de Doran : il te pique avant toi. Ton but, tenir la lane jusqu'au 6.",
     "Reste loin du milieu de ta vague : Bombe rebondissante (Q) explose sur le premier ennemi touché.",
-    "N'entre qu'après sa Charge explosive (W) : 20 s au rang 1 sans dash ni repoussement."
+    "N'entre qu'après sa Charge explosive (W) : 20 s au rang 1 depuis son lancement, sans dash ni repoussement."
   ],
   "danger": "Charge explosive (W) : elle te repousse loin de lui, ou le propulse hors de ta portée. Lancée sur ton entrée, elle fait tomber tout ton combo dans le vide.",
-  "window": "Charge explosive utilisée (20 s au rang 1) : plus de dash ni de repoussement. W, échange, E, Q, Embrasement. Au 6, W puis Marque de la mort depuis l'ombre.",
+  "window": "Charge explosive lancée : 20 s au rang 1 sans dash ni repoussement. W, échange, E, Q, Embrasement. Au 6, W puis Marque de la mort depuis l'ombre.",
   "setup": {
     "runes": "electrocute",
     "summoners": [
@@ -33,7 +33,7 @@
       "Niveau 6 : W vers lui, échange, puis Marque de la mort (R) depuis l'ombre, une fois son W parti. Électrocution et Embrasement suffisent sur un Ziggs entamé.",
       "S'il garde sa Charge explosive, il se propulse loin pendant ta marque. Elle explose quand même, mais tes dégâts pendant la marque s'effondrent : attends son W.",
       "Charge explosive achève aussi une tour basse (sous 25 % de ses PV au rang 1). Ne laisse pas ta tour du mid descendre trop bas : il la finit en un sort.",
-      "Méga bombe infernale (R) tombe de très loin, plus d'une seconde et demie après son lancement. Bas en PV, ne recall pas à un endroit qu'il voit : son ultime t'y finit."
+      "Méga bombe infernale (R) tombe de très loin, plus d'une seconde et demie après son lancement. À bas PV, ne recall pas à un endroit qu'il voit : son ultime t'y finit."
     ],
     "late": [
       "En teamfight, il pilonne de loin et garde son W pour se dégager. Entre par le flanc juste après qu'il l'a utilisé, ou quand il pousse seul une sidelane.",
@@ -51,15 +51,15 @@
     "Niveau 6 : W en cooldown, W puis Marque de la mort depuis l'ombre. Électrocution, E, Q, Embrasement, puis retour sur ton ombre.",
     "Jamais sous sa tour : il te repousse avec son W, et la tour finit le travail."
   ],
-  "enemyPlan": "Ziggs veut te tenir sous ta tour à la Bombe rebondissante et pousser pour prendre tes plaques, puis ta tour avec sa Charge explosive. Il garde ce W pour te repousser quand tu entres ou pour se propulser hors de ta portée. Au 6, sa Méga bombe infernale aide ses autres lanes ou finit un Zed bas en PV.",
+  "enemyPlan": "Ziggs veut te tenir sous ta tour à la Bombe rebondissante et pousser pour prendre tes plaques, puis ta tour avec sa Charge explosive. Il garde ce W pour te repousser quand tu entres ou pour se propulser hors de ta portée. Au 6, sa Méga bombe infernale aide ses autres lanes ou finit un Zed à bas PV.",
   "track": [
     {
       "key": "W",
-      "why": "Son seul dash et son repoussement. Partie, 20 s au rang 1 : c'est ta fenêtre d'all-in."
+      "why": "Son seul dash et son repoussement. Lancée, 20 s au rang 1 : c'est ta fenêtre d'all-in."
     },
     {
       "key": "R",
-      "why": "Tombe de très loin avec un délai. Prête, ne reste pas bas en PV en lane ou en recall visible."
+      "why": "Tombe de très loin avec un délai. Prête, ne reste pas à bas PV en lane ou en recall visible."
     },
     {
       "key": "E",
@@ -74,7 +74,7 @@
   "quiz": [
     {
       "q": "Quel sort de Ziggs dois-tu voir partir avant d'entrer ?",
-      "a": "Charge explosive (W) : elle te repousse ou le propulse loin de toi. Une fois partie, 20 s au rang 1 sans dash ni repoussement."
+      "a": "Charge explosive (W) : elle te repousse ou le propulse loin de toi. Une fois lancée, 20 s au rang 1 sans dash ni repoussement."
     },
     {
       "q": "Comment l'atteindre au 6 alors qu'il reste loin ?",

@@ -4,8 +4,8 @@
   "enemy": "Xerath",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 4,
-  "verdict": "Lane pénible et matchup perdant (47,4 % sur 1 800 parties) : il te pique de très loin. Survis jusqu'au 6 et au Cyclosabre, puis punis chaque E raté.",
+  "difficulty": 3,
+  "verdict": "Lane jouable pour les guides haut elo, mais matchup perdant (47,4 % sur 1 800 parties) : il te pique de très loin. Survis jusqu'au 6, puis punis chaque E raté.",
   "keys": [
     "Électrocution et Bouclier de Doran : il te touche toujours en premier, Premier coup ne s'active pas.",
     "Farme loin du centre de ta vague, derrière un sbire : Orbe d'électrocution (E) s'arrête sur le premier ennemi touché.",
@@ -21,7 +21,7 @@
     ],
     "start": "doran-shield",
     "build": "lethality",
-    "buildNote": "Bottes tôt pour esquiver ses sorts, puis Manteau de la nuit en 2e objet : son bouclier bloque l'Orbe d'électrocution qui t'attend à l'entrée."
+    "buildNote": "Bottes tôt pour esquiver ses sorts, puis Manteau de la nuit en 2e objet : son bouclier bloque le prochain sort, idéalement l'Orbe d'électrocution qui t'attend à l'entrée."
   },
   "phases": {
     "early": [
@@ -53,15 +53,15 @@
     "Niveau 6 : E en cooldown, W vers lui puis Marque de la mort depuis l'ombre. Électrocution et Embrasement suffisent sur un Xerath entamé.",
     "Gank de ton jungler : son E n'étourdit qu'une cible. Même s'il l'a encore, il ne peut pas vous arrêter tous les deux : entre juste après ton jungler."
   ],
-  "enemyPlan": "Xerath veut te tenir à mi-vie avec Rayon arcanique et Œil de la destruction pendant qu'il pousse, pour que tu ne puisses jamais avancer jusqu'à lui. Il garde Orbe d'électrocution pour ton W ou ta marche vers lui : étourdi de loin, tu prends tout son combo. Au 6, Rite arcanique termine un Zed bas en PV ou aide ses autres lanes à distance.",
+  "enemyPlan": "Xerath veut te tenir à mi-vie avec Rayon arcanique et Œil de la destruction pendant qu'il pousse, pour que tu ne puisses jamais avancer jusqu'à lui. Il garde Orbe d'électrocution pour ton W ou ta marche vers lui : il t'étourdit de loin et tu prends tout son combo. Au 6, Rite arcanique termine un Zed bas en PV ou aide ses autres lanes à distance.",
   "track": [
     {
       "key": "E",
-      "why": "Son seul contrôle dur et sa seule défense. Raté ou bloqué, 13 s au rang 1 : c'est ta fenêtre d'all-in."
+      "why": "Son seul contrôle dur et sa meilleure défense. Raté ou bloqué, 13 s au rang 1 : c'est ta fenêtre d'all-in."
     },
     {
       "key": "R",
-      "why": "Il est immobile pendant son ultime. Utilisé ailleurs, il est une cible fixe. Prêt, ne reste pas bas en PV en lane."
+      "why": "Il reste sur place tant qu'il tire. Utilisé ailleurs, c'est une cible fixe. Prêt, ne reste pas en lane avec peu de PV."
     },
     {
       "key": "W",
@@ -71,7 +71,7 @@
   "mistakes": [
     "Prendre Premier coup : il te touche toujours en premier, la rune part en cooldown sans jamais s'activer.",
     "Farmer au milieu de ta vague : son Q et son W touchent toi et tes sbires d'un seul coup, et tu es à mi-vie au 3.",
-    "Marcher vers lui alors que son E est prêt : étourdi de loin, tu prends tout son combo sans l'avoir touché."
+    "Marcher vers lui alors que son E est prêt : il t'étourdit de loin et tu prends tout son combo sans l'avoir touché."
   ],
   "quiz": [
     {

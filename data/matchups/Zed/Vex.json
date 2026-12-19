@@ -11,7 +11,7 @@
     "Trade de loin : ombre à côté d'elle, E, Q, sans réactiver le W. Reste hors de la zone de Lâchez-moi ! (W).",
     "Peur lancée sur la vague ou esquivée : all-in tout de suite, avant son retour."
   ],
-  "danger": "Malheur et Désespoir (P) : son prochain sort de base effraie. Tu arrives au W ou au R, Lâchez-moi ! (W) t'effraie, et effrayé tu ne peux plus revenir sur ton ombre.",
+  "danger": "Malheur et Désespoir (P) : son prochain sort de base effraie. Tu arrives au W ou au R, Lâchez-moi ! (W) t'effraie, et sous la peur tu ne peux plus revenir sur ton ombre.",
   "window": "Juste après sa peur : 25 s de cooldown au niveau 1, 16 s en fin de partie, un peu moins chaque fois qu'elle consomme une marque sur toi.",
   "setup": {
     "runes": "first-strike",
@@ -21,23 +21,23 @@
     ],
     "start": "doran-blade",
     "build": "lethality",
-    "buildNote": "Sandales de Mercure à la place des Bottes de lucidité : la ténacité raccourcit sa peur, et tous ses dégâts sont magiques."
+    "buildNote": "Sandales de Mercure à la place des Bottes de lucidité : la ténacité raccourcit sa peur, et tous ses sorts infligent des dégâts magiques."
   },
   "phases": {
     "early": [
       "Niveau 1 : last-hit au Shuriken-rasoir (Q), sur le côté de ta vague. Mistral perdant (Q) porte à 1200 et accélère en vol : esquive-le par un pas de côté dès qu'elle lance.",
-      "Malheur et Désespoir (P) : son prochain sort de base effraie, 25 s de cooldown au niveau 1. Effrayé, tu ne peux plus lancer de sort, donc plus d'échange avec ton ombre.",
+      "Malheur et Désespoir (P) : son prochain sort de base effraie, 25 s de cooldown au niveau 1. Sous la peur, tu ne peux plus lancer de sort, donc plus d'échange avec ton ombre.",
       "Chaque échange d'ombre près d'elle te marque : son prochain sort ou sa prochaine auto sur toi fait des dégâts bonus et rapproche sa peur suivante. Ne réactive pas ton W pour rien.",
-      "Niveau 3 : ton trade W, E, Q se fait de loin, l'ombre à côté d'elle et toi hors de la zone de Lâchez-moi ! (W). Sa peur au contact ne touche que ce qui l'entoure."
+      "Niveau 3 : ton trade W, E, Q se fait de loin, l'ombre à côté d'elle et toi hors de la zone de Lâchez-moi ! (W). Mais son Q et Ténèbres imminentes (E) portent aussi la peur : esquive-les de côté."
     ],
     "mid": [
       "Niveau 6 : pas de Marque de la mort (R) tant que sa peur est prête. Tu réapparais derrière elle, son W t'effraie, et tu ne peux plus revenir sur ton ombre. Attends qu'elle la dépense.",
       "Peur partie, sur la vague ou sur un poke raté : Marque de la mort, auto, E, Q, Embrasement, retour sur l'ombre du R. Mieux encore si le bouclier de son W est aussi parti.",
-      "Déferlement d'Ombre (R) : un projectile à très longue portée qui s'arrête sur le premier champion touché, puis elle se rue dessus. Bas en PV, ne reste pas en ligne face à elle : recall hors de vue.",
-      "Si la cible de son ultime meurt vite, elle peut le relancer gratuitement. En escarmouche, elle enchaîne les cibles basses : n'y arrive pas entamé."
+      "Déferlement d'Ombre (R) : un projectile à très longue portée qui s'arrête sur le premier champion touché, puis elle se rue dessus. À bas PV, ne reste pas en ligne face à elle : recall hors de vue.",
+      "Si la cible de son ultime meurt vite, elle peut le relancer gratuitement. En escarmouche, elle enchaîne les cibles basses : n'y arrive pas à bas PV."
     ],
     "late": [
-      "En teamfight, elle garde sa peur pour le premier qui plonge. Entre quand elle vient d'effrayer ton tank : effrayé au milieu d'eux, tu ne ressors plus.",
+      "En teamfight, elle garde sa peur pour le premier qui plonge. Entre quand elle vient d'effrayer ton tank : sous la peur au milieu d'eux, tu ne ressors plus.",
       "Ton échange d'ombre et ta Marque de la mort près d'elle te marquent. Choisis une cible loin d'elle pour ton entrée, sinon tu lui rends sa peur plus vite.",
       "Sa peur et son bouclier partis, elle n'a ni dash défensif ni soin : c'est une cible fragile pour ta marque."
     ]
@@ -46,12 +46,12 @@
     "Peur prête : poke seulement. Shuriken-rasoir (Q) quand elle avance, ou ombre à côté d'elle, E, Q, sans réactiver le W. Tu restes hors de la zone de Lâchez-moi ! (W).",
     "Peur partie, sur la vague ou sur un poke raté : trade complet avec une auto au contact, puis recule avant son retour.",
     "Elle te vise avec un sort chargé de peur : échange avec ton ombre pour l'esquiver. Tu prends une marque au passage : recule ensuite, son prochain sort te fera plus mal.",
-    "Touché par Ténèbres imminentes (E), tu es ralenti et marqué : son prochain sort te fait plus mal. Recule avant de penser à échanger."
+    "Si Ténèbres imminentes (E) te touche, tu prends un ralentissement et une marque : son prochain sort te fait plus mal. Recule avant de penser à échanger."
   ],
   "killWindow": [
     "Peur utilisée et Lâchez-moi ! (W) en cooldown, 16 s au rang 1 : W, E, Q, auto, Embrasement. Après 6, ajoute la Marque de la mort et ressors par l'ombre du R.",
     "Elle se rue sur toi avec son ultime alors que sa peur n'est pas prête : retourne-toi, elle est au corps à corps et ton combo passe.",
-    "Jamais d'all-in avec sa peur prête, même si elle est basse : effrayé, tu ne finis pas ton combo et tu ne ressors pas."
+    "Jamais d'all-in avec sa peur prête, même si elle est basse : sous la peur, tu ne finis pas ton combo et tu ne ressors pas."
   ],
   "enemyPlan": "Vex veut te piquer au Mistral perdant à travers ta vague et garder sa peur pour ton arrivée. Dès que tu échanges avec ton ombre ou fonces sur elle, son W t'effraie, puis Ténèbres imminentes et son Q finissent le travail. Chaque ruée près d'elle lui donne une marque et une peur plus rapide. Au 6, elle te finit de très loin au Déferlement d'Ombre.",
   "track": [
@@ -65,22 +65,22 @@
     },
     {
       "key": "R",
-      "why": "Elle te finit de très loin quand tu es bas, ou suit ton roam. En cooldown, tu peux rester en lane entamé."
+      "why": "Elle te finit de très loin quand tes PV sont bas, ou suit ton roam. En cooldown, tu peux rester en lane à mi-vie."
     }
   ],
   "mistakes": [
-    "Marque de la mort ou échange d'ombre sur elle sans savoir si Malheur et Désespoir (P) est prêt : effrayé à son contact, tu prends tout son combo sans pouvoir ressortir.",
+    "Marque de la mort ou échange d'ombre sur elle sans savoir si Malheur et Désespoir (P) est prêt : sous la peur à son contact, tu prends tout son combo sans pouvoir ressortir.",
     "Échanger avec ton ombre pour esquiver chaque Mistral perdant (Q) : chaque échange te marque et accélère le retour de sa peur. Un pas de côté suffit souvent.",
-    "Rester en lane bas en PV après le 6 : Déferlement d'Ombre (R) te trouve de très loin."
+    "Rester en lane à bas PV après le 6 : Déferlement d'Ombre (R) te trouve de très loin."
   ],
   "quiz": [
     {
       "q": "Que se passe-t-il quand tu échanges avec ton ombre près de Vex ?",
-      "a": "Tu es marqué : son prochain sort ou sa prochaine auto sur toi fait des dégâts bonus et réduit le cooldown de sa peur. N'échange que pour trader ou esquiver sa peur."
+      "a": "Elle te marque : son prochain sort ou sa prochaine auto sur toi fait des dégâts bonus et réduit le cooldown de sa peur. N'échange que pour trader ou esquiver sa peur."
     },
     {
       "q": "Niveau 6, sa peur est prête et elle est à mi-vie. Tu lances ta Marque de la mort ?",
-      "a": "Non : tu réapparais à côté d'elle, son W t'effraie, et effrayé tu ne peux plus revenir sur ton ombre. Attends qu'elle dépense sa peur, puis entre."
+      "a": "Non : tu réapparais à côté d'elle, son W t'effraie, et sous la peur tu ne peux plus revenir sur ton ombre. Attends qu'elle dépense sa peur, puis entre."
     },
     {
       "q": "Elle vient de dépenser sa peur sur ta vague au niveau 4. Que fais-tu ?",

@@ -7,11 +7,11 @@
   "difficulty": 5,
   "verdict": "Lane très dure : son W punit chaque Shunpo et son ultime annule le tien. Mais la partie reste jouable : ne la combats pas, farme, roam, gagne ailleurs.",
   "keys": [
-    "Ne Shunpo (E) jamais sur elle tant que le Cercle de givre (W) est disponible : immobilisé, tu ne ressors pas.",
+    "Ne Shunpo (E) jamais sur elle tant que le Cercle de givre (W) est disponible : il t'immobilise et tu ne ressors pas.",
     "Farme sur le côté de ta vague, pas derrière : l'Éclat de glace (Q) éclate sur le premier sbire et traverse.",
     "Après 6, prends ta vague puis roam bot ou top avec ton ultime : ton kill n'est pas sur elle."
   ],
-  "danger": "Cercle de givre (W), instantané, 10 s au rang 1 : si tu Shunpo sur elle, tu es immobilisé à ses pieds. Après 6, Tombeau polaire (R) t'étourdit et coupe ton ultime.",
+  "danger": "Cercle de givre (W), instantané, 10 s au rang 1 : si tu Shunpo sur elle, il t'immobilise à ses pieds. Après 6, Tombeau polaire (R) t'étourdit et coupe ton ultime.",
   "window": "Cercle de givre utilisé sur la vague : trade court, pas plus. Un vrai all-in demande aussi Tombeau polaire en cooldown, 120 s au rang 1, ou ton jungler.",
   "setup": {
     "runes": "conqueror-resolve",
@@ -24,7 +24,7 @@
     "early": [
       "Niveau 1 : last-hit à la Lame rebondissante (Q), placé sur le côté de tes sbires, jamais dans leur alignement. L'Éclat de glace (Q) éclate sur le premier ennemi touché, puis les éclats traversent et te ralentissent.",
       "Niveau 2 : prends Préparation (W) plutôt que Shunpo (E). Tu n'as aucun kill à menacer, et la vitesse t'aide à esquiver ses Q et à revenir sur tes sbires.",
-      "Niveau 3 et après : Shunpo sur elle finit dans le Cercle de givre (W). Immobilisé, tu ne peux plus Shunpo et tu prends tout son combo. Trade seulement juste après qu'elle l'a utilisé sur la vague.",
+      "Niveau 3 et après : Shunpo sur elle finit dans le Cercle de givre (W). Il t'immobilise : plus de Shunpo, et tu prends tout son combo. Trade seulement juste après qu'elle l'a utilisé sur la vague.",
       "Son Éclat de glace passe de 7 s à 3 s de cooldown en montant ses rangs : plus la lane dure, plus elle te poke. Lâche des sbires et garde tes PV pour tes roams."
     ],
     "mid": [
@@ -42,17 +42,17 @@
   "trading": [
     "Ton trade sans risque : Q à distance sur un sbire proche d'elle pour que les rebonds la touchent. Ne va chercher la dague que si le Cercle de givre vient de partir.",
     "Si elle lance le Cercle de givre sur la vague, tu as environ 10 s au rang 1 : Q, Shunpo sur la dague, auto, W, recule.",
-    "Ne réponds pas à son poke en avançant sur elle. C'est ce qu'elle attend : toi dans le rayon de son W, immobilisé à côté de sa vague.",
+    "Ne réponds pas à son poke en avançant sur elle. C'est ce qu'elle attend : toi dans le rayon de son W, à côté de sa vague, pour t'immobiliser.",
     "Esquive l'Éclat de glace par un pas de côté. Reculer en ligne droite derrière tes sbires te laisse dans la trajectoire des éclats."
   ],
   "killWindow": [
     "Avant 6 : Cercle de givre utilisé sur la vague, elle déjà entamée. All-in sans ultime avec Embrasement, encore mieux si Chemin glacial est aussi en cooldown.",
-    "Après 6, seul : il faut le Cercle de givre ET le Tombeau polaire en cooldown. Sinon ton ultime est coupé ou elle se met dans la glace.",
+    "Après 6, sans aide : il faut le Cercle de givre ET le Tombeau polaire en cooldown. Sinon ton ultime est coupé ou elle se met dans la glace.",
     "Avec ton jungler : attends qu'elle ait utilisé Chemin glacial, 24 s au rang 1, son seul moyen de fuir. Laisse ton jungler prendre le Cercle de givre, puis entre."
   ],
   "enemyPlan": "Lissandra veut te poke à l'Éclat de glace à travers tes sbires, te garder sous ta tour et attendre que tu Shunpo sur elle pour répondre au Cercle de givre. Au niveau 6, elle appelle son jungler : Chemin glacial pour arriver sur toi, Cercle de givre, Tombeau polaire, et tu ne joues plus. En teamfight, elle garde son étourdissement pour ton entrée.",
   "track": [
-    { "key": "W", "why": "Instantané autour d'elle. Disponible, tout Shunpo sur elle te laisse immobilisé à ses pieds. Utilisé, tu peux trade court." },
+    { "key": "W", "why": "Instantané autour d'elle. Disponible, tout Shunpo sur elle finit en immobilisation à ses pieds. Utilisé, tu peux trade court." },
     { "key": "R", "why": "Étourdissement qui coupe ton Lotus mortel, ou glace qui la rend inciblable. Sans lui en cooldown, pas d'all-in." },
     { "key": "E", "why": "Son seul déplacement, pour engager comme pour fuir. En cooldown, elle ne peut ni te sauter dessus ni échapper à un gank." }
   ],
@@ -68,7 +68,7 @@
     },
     {
       "q": "Où te placer pour farmer face à son Éclat de glace ?",
-      "a": "Sur le côté de ta vague, jamais aligné derrière tes sbires : le sort éclate sur le premier ennemi touché et les éclats traversent tout ce qui est derrière."
+      "a": "Sur le côté de ta vague, jamais dans l'axe de tes sbires : le sort éclate sur le premier ennemi touché et les éclats traversent tout ce qui est derrière."
     },
     {
       "q": "Niveau 7, la vague est au milieu et leur jungler n'est pas visible. Tu avances pour pousser ?",

@@ -19,7 +19,7 @@
       "body": [
         { "p": "Les premiers camps de la jungle apparaissent à 0:55 et les crabes de la rivière à 2:55. Un jungler fait le plus souvent son premier parcours d'un côté à l'autre, puis sort vers un crabe ou vers une lane. Autour de 2:55, il est donc dans la rivière ou dans une lane : c'est la première fenêtre de gank." },
         { "list": [
-          "Pose ta première balise dans la rivière un peu avant 2:55, du côté où tu es exposé.",
+          "Pose ta première balise dans la rivière un peu avant 2:55, du côté le plus dangereux pour toi.",
           "Note où il apparaît pour la première fois et dis-le à voix haute : « vu en haut à 3:10 ».",
           "Un jungler qui gank très tôt d'un côté a sauté des camps : il n'arrive pas de l'autre côté tout de suite."
         ] }
@@ -70,7 +70,7 @@
     }
   ],
   "quiz": [
-    { "q": "Il est 3:05, leur jungler vient de ganker la toplane. Tu es en botlane avec une vague neutre. Qu'est-ce que ça change pour toi ?", "a": "Tu as une fenêtre pour jouer agressif : il lui faut du temps pour traverser la carte. Trade ou pousse maintenant, et repose une balise avant qu'il puisse arriver." },
+    { "q": "Il est 3:05, leur jungler vient de ganker la toplane. Tu es en botlane avec une vague neutre. Qu'est-ce que ça change pour toi ?", "a": "Tu as une fenêtre pour passer à l'offensive : il lui faut du temps pour traverser la carte. Trade ou pousse maintenant, et repose une balise avant qu'il puisse arriver." },
     { "q": "Tu es en mid avec une seule balise. Où la poses-tu et où te places-tu ?", "a": "Dans la rivière d'un côté, et tu joues de ce côté de la lane. Un gank par l'autre côté doit traverser toute la lane pour t'atteindre." },
     { "q": "Leur botlane, qui jouait en retrait, avance soudain sur vous sans avantage visible. Que supposes-tu ?", "a": "Leur jungler ou leur mid arrive derrière eux. Tu recules tout de suite vers ta tour, et tu pingues ensuite." },
     { "q": "À quel moment poser ta première balise de lane ?", "a": "Un peu avant 2:55, quand les crabes apparaissent et que les junglers sortent de leur premier parcours. Posée trop tôt, elle expire avant de servir." },

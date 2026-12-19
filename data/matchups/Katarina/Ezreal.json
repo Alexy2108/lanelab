@@ -11,7 +11,7 @@
     "All-in dès qu'il utilise Transfert arcanique (E), même pour te poke : hors Saut éclair, il n'a aucune autre sortie.",
     "Jamais de Lotus mortel (R) avant son blink. Fais-le sortir, reviens sur lui au Shunpo (E), puis ultime."
   ],
-  "danger": "Flux essentiel (W) traverse tes sbires et reste 4 s sur toi. Son prochain sort ou sa prochaine auto fait exploser l'orbe, Électrocution comprise. Marqué, recule.",
+  "danger": "Flux essentiel (W) traverse tes sbires et reste 4 s sur toi. Son prochain sort ou sa prochaine auto fait exploser l'orbe, Électrocution comprise. Orbe sur toi : recule.",
   "window": "Transfert arcanique utilisé : 26 s de cooldown au rang 1, 14 s au rang 5. Sans blink, il n'a ni sortie ni contrôle : all-in complet, Lotus mortel compris.",
   "setup": {
     "runes": "electrocute",
@@ -25,11 +25,11 @@
       "Niveau 1 : il t'attaque à 550 de portée dès que tu approches. Last-hit au Q et laisse les sbires trop avancés. Il prend presque toujours le niveau 2 avant toi : recule quand sa vague va le lui donner.",
       "Niveau 2 : il prend son blink, qu'il maxe en premier sur ce patch. S'il saute vers toi pour trade, il se livre : Q, Shunpo sur la dague, auto, et retiens que son blink est parti pour longtemps.",
       "Niveau 3 : ton premier vrai all-in, à condition que son blink soit en cooldown et que tu aies gardé tes PV. Il joue lui aussi avec Embrasement : à mi-vie, tu attends la fenêtre suivante.",
-      "Sans marque de Flux essentiel sur toi, le tir de son blink part sur l'ennemi le plus proche de lui. Reste collé derrière tes sbires et il le gaspille sur l'un d'eux."
+      "Sans marque de Flux essentiel sur toi, le tir de son blink part sur l'ennemi le plus proche de lui. Reste juste derrière tes sbires et il le gaspille sur l'un d'eux."
     ],
     "mid": [
       "Niveau 6, blink en cooldown : tu le tues, rien dans son kit ne coupe ton Lotus mortel. Blink disponible : premier passage sans ultime, récupère Shunpo sur la dague du W, retourne sur lui, puis ultime.",
-      "Arc térébrant (R) : 1 seconde d'incantation, en ligne droite, sur toute la carte. De près, Shunpo sur le côté. Bas en PV, ne recall pas dans l'axe de la lane.",
+      "Arc térébrant (R) : 1 seconde d'incantation, en ligne droite, sur toute la carte. De près, Shunpo sur le côté. À bas PV, ne recall pas dans l'axe de la lane.",
       "Il pousse lentement avant ses objets : Tir mystique ne touche qu'une cible. Pousse au Q et aux dagues, puis descends bot. Il ne peut répondre à ton roam qu'avec son ultime.",
       "Plus il monte son blink, plus il revient vite (14 s au rang 5) : tes fenêtres raccourcissent avec le temps. Prends ton avance tôt, pendant qu'il est à 26 s."
     ],
@@ -41,7 +41,7 @@
   },
   "trading": [
     "Trade court quand son Q vient de partir sur la vague : Q sur un sbire devant lui, Shunpo sur la dague, auto, Préparation (W), recule. S'il blink pour fuir, ton prochain passage est un all-in.",
-    "Marqué par Flux essentiel : sors de sa portée pendant 4 secondes. L'orbe seul ne fait rien, c'est le coup suivant qui le fait exploser.",
+    "Flux essentiel sur toi : sors de sa portée pendant 4 secondes. L'orbe seul ne fait rien, c'est le coup suivant qui le fait exploser.",
     "Chaque Tir mystique qui touche, sbire compris, lui rend 1,5 s sur tous ses sorts, blink compris. S'il farme au Q, son blink revient plus vite : punis-le tôt, sans attendre.",
     "Ne reste pas à mi-distance après un trade : il te suit aux autos avec la vitesse d'attaque de son passif. Tu es sur lui ou hors de portée, jamais entre les deux."
   ],
@@ -50,7 +50,7 @@
     "Niveau 6 : blink en cooldown et lui à portée de Shunpo. Ramasse tes deux dagues puis Lotus mortel : il n'a plus que le Saut éclair pour sortir de la zone, et rien pour couper la canalisation.",
     "Blink disponible : force-le d'abord. S'il l'utilise pour fuir ton premier Shunpo, la dague du W te rend Shunpo presque aussitôt et il n'a plus rien."
   ],
-  "enemyPlan": "Ezreal veut te faire payer chaque sbire aux niveaux 1 et 2, à l'auto et au Tir mystique, pour que tu arrives au niveau 3 trop bas pour all-in. Ensuite il colle Flux essentiel, blink pour le faire exploser avec le tir autoguidé et une auto, puis recule. Dès qu'il te voit avancer, il garde son blink pour fuir et te finit de loin avec Arc térébrant.",
+  "enemyPlan": "Ezreal veut te faire payer chaque sbire aux niveaux 1 et 2, à l'auto et au Tir mystique, pour que tu arrives au niveau 3 avec trop peu de PV pour all-in. Ensuite il colle Flux essentiel, blink pour le faire exploser avec le tir autoguidé et une auto, puis recule. Dès qu'il te voit avancer, il garde son blink pour fuir et te finit de loin avec Arc térébrant.",
   "track": [
     { "key": "E", "why": "Sa seule sortie et le cœur de son burst. Utilisé, il est à pied sans aucun contrôle : c'est ta fenêtre de kill, ultime compris." },
     { "key": "W", "why": "L'orbe sur toi annonce son burst. Raté ou explosé, il lui faut 8 s pour le relancer : c'est le moment d'avancer." },
@@ -58,7 +58,7 @@
   ],
   "mistakes": [
     "Lancer le Lotus mortel alors qu'il a son blink : il sort de la zone et tu as perdu ton ultime pour rien.",
-    "Last-hit à l'auto aux niveaux 1 et 2 et encaisser ses attaques : tu arrives au niveau 3 trop bas pour jouer ton all-in.",
+    "Last-hit à l'auto aux niveaux 1 et 2 et encaisser ses attaques : tu arrives au niveau 3 avec trop peu de PV pour jouer ton all-in.",
     "Le poursuivre à pied après son blink : il te kite au Tir mystique et aux autos. Attends la prochaine fenêtre."
   ],
   "quiz": [
@@ -72,7 +72,7 @@
     },
     {
       "q": "Lequel de ses sorts tes sbires arrêtent-ils, et lequel passe à travers ?",
-      "a": "Ils arrêtent Tir mystique. Flux essentiel les traverse et reste 4 s sur toi : le tir de son blink vise alors en priorité la cible marquée. Marqué, tu recules hors de portée."
+      "a": "Ils arrêtent Tir mystique. Flux essentiel les traverse et reste 4 s sur toi : le tir de son blink vise alors en priorité la cible marquée. Avec l'orbe sur toi, tu recules hors de portée."
     }
   ],
   "sources": [

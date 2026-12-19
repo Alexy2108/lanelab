@@ -8,11 +8,11 @@
   "verdict": "Équilibré : il te pique de très loin, mais il est immobile et rien chez lui n'est ciblé. Esquive, puis arrive au W et au R dès que son E est parti.",
   "keys": [
     "Reste en diagonale de lui : Fission du plasma (Q) part tout droit puis se divise à angle droit.",
-    "Pas d'échange d'ombre ni de marque sur lui tant que Dislocation tectonique (E) est prête : étourdi, tu prends tout.",
+    "Pas d'échange d'ombre ni de marque sur lui tant que Dislocation tectonique (E) est prête : en l'air, tu prends tout.",
     "Au 6, pour arriver sur lui : W vers lui, échange, puis Marque de la mort. Un bon Vel'Koz ne te laisse pas venir à pied."
   ],
   "danger": "Dislocation tectonique (E) : une zone qui te projette et t'étourdit après un court délai. Tu ne peux plus rien lancer, son combo passe, et ses dégâts bruts suivent.",
-  "window": "Dislocation tectonique (E) ratée ou lancée sur la vague : 12 s au rang 1 sans contrôle ni moyen de fuir. Il n'a ni dash, ni bouclier, ni soin.",
+  "window": "Dislocation tectonique (E) ratée ou lancée sur la vague : 12 s au rang 1 sans contrôle dur. Il n'a ni dash, ni bouclier, ni soin.",
   "setup": {
     "runes": "electrocute",
     "summoners": [
@@ -25,9 +25,9 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il pique avec Fission du plasma (Q) et Ouverture de faille (W). Last-hit au Shuriken-rasoir (Q) en diagonale, ni dans l'axe de ta vague ni collé à un sbire, là où partent les deux moitiés du Q.",
+      "Niveau 1 : il pique avec Fission du plasma (Q) et Ouverture de faille (W). Last-hit au Shuriken-rasoir (Q) en diagonale, ni dans l'axe de ta vague ni au contact d'un sbire, là où partent les deux moitiés du Q.",
       "Ouverture de faille a deux charges, longues à revenir. Trois sorts touchés déclenchent Décomposition organique (P), des dégâts bruts : après deux touches, sors de sa portée quelques secondes.",
-      "Dislocation tectonique (E) tombe après un court délai. Dès que tu vois la zone sous toi, échange avec ton ombre pour en sortir : projeté, tu es étourdi et tu ne peux plus rien lancer.",
+      "Dislocation tectonique (E) tombe après un court délai. Dès que tu vois la zone sous toi, échange avec ton ombre pour en sortir : en l'air, tu ne peux plus rien lancer.",
       "Avec le Bouclier de Doran, tiens la lane sans forcer. Trade W, E, Q seulement quand il vient de rater son Q ou de lancer son E sur la vague, puis recule."
     ],
     "mid": [
@@ -37,26 +37,26 @@
       "S'il reste sous sa tour sans te laisser entrer, pousse et descends bot : il n'a aucun dash pour suivre ton roam."
     ],
     "late": [
-      "En teamfight, il reste loin derrière et canalise son rayon sur ton équipe. Arrive par le flanc pendant le rayon ou juste après son E : il meurt sans pouvoir fuir.",
+      "En teamfight, il reste loin derrière et canalise son rayon sur ton équipe. Arrive par le flanc pendant le rayon ou juste après son E : il n'a que Flash pour fuir.",
       "Avec le Manteau de la nuit, son bouclier absorbe le premier sort qu'il te lance. Tu peux entrer même s'il garde son E, tant que le bouclier est actif."
     ]
   },
   "trading": [
     "Rien n'est ciblé chez lui : chaque sort esquivé est un trade gagné. Juste après un Fission du plasma (Q) raté, 7 s de cooldown, W à côté de lui, E, Q, et recule.",
     "Recule en diagonale, pas en ligne droite face à lui : son Q te ralentit fortement et sa faille tombe sur le chemin que tu prends.",
-    "Ne gaspille pas ton W pour un simple poke quand son E est prêt : c'est ta seule façon de sortir de la Dislocation tectonique (E) quand tu la vois tomber.",
+    "Ne gaspille pas ton W pour un simple poke quand son E est prêt : c'est ton moyen le plus sûr de sortir de la Dislocation tectonique (E) quand tu la vois tomber.",
     "S'il avance pour un sbire à portée de ton ombre, punis tout de suite : W à côté de lui, E, Q. Il n'a aucun dash pour sortir du ralentissement de ton ombre."
   ],
   "killWindow": [
-    "Dislocation tectonique ratée ou lancée sur la vague, avant ou après 6 : W vers lui, échange, E, Q, auto, Embrasement. 12 s au rang 1 sans contrôle ni fuite.",
+    "Dislocation tectonique ratée ou lancée sur la vague, avant ou après 6 : W vers lui, échange, E, Q, auto, Embrasement. 12 s au rang 1 sans contrôle dur ni dash.",
     "Niveau 6 : son E en cooldown, ou lui en train de canaliser son rayon après avoir lancé son E. W, échange, Marque de la mort, auto, E, Q, Embrasement, retour.",
     "Son E prêt : approche pour le lui faire lancer, échange avec ton ombre pour l'esquiver, puis entre. N'y va jamais en ligne droite."
   ],
-  "enemyPlan": "Vel'Koz veut te tenir loin avec Fission du plasma et Ouverture de faille, empiler trois touches pour les dégâts bruts de son passif, et pousser sous ta tour. Il garde Dislocation tectonique pour l'arrivée de ton ombre ou de ta marque : projeté et étourdi, tu prends tout, et après 6 son rayon te finit.",
+  "enemyPlan": "Vel'Koz veut te tenir loin avec Fission du plasma et Ouverture de faille, empiler trois touches pour les dégâts bruts de son passif, et pousser sous ta tour. Il garde Dislocation tectonique pour l'arrivée de ton ombre ou de ta marque : une fois en l'air, tu prends tout, et après 6 son rayon te finit.",
   "track": [
     {
       "key": "E",
-      "why": "Son seul contrôle et sa seule défense. Prête, pas d'engage. Ratée ou lancée, 12 s au rang 1 pour l'all-in."
+      "why": "Son seul contrôle dur et sa seule défense. Prête, pas d'engage. Ratée ou lancée, 12 s au rang 1 pour l'all-in."
     },
     {
       "key": "Q",
@@ -68,7 +68,7 @@
     }
   ],
   "mistakes": [
-    "Échanger avec ton ombre ou lancer ta marque sur lui avec Dislocation tectonique (E) prête : étourdi en l'air, tu prends tout son combo.",
+    "Échanger avec ton ombre ou lancer ta marque sur lui avec Dislocation tectonique (E) prête : en l'air, tu prends tout son combo.",
     "Marcher vers lui sous ses sorts au lieu de W, échange, puis R : un bon Vel'Koz ne te laisse jamais arriver à pied.",
     "Prendre Premier coup : il te touche avant toi de très loin et la rune ne s'active presque jamais. Électrocution et Bouclier de Doran."
   ],
@@ -79,11 +79,11 @@
     },
     {
       "q": "Quel sort de Vel'Koz décide de ton all-in ?",
-      "a": "Dislocation tectonique (E), 12 s au rang 1 : elle te projette et t'étourdit, et tu ne peux plus rien lancer. Ratée ou utilisée, il n'a plus ni contrôle ni fuite."
+      "a": "Dislocation tectonique (E), 12 s au rang 1 : elle te projette et t'étourdit, et tu ne peux plus rien lancer. Ratée ou utilisée, il n'a plus ni contrôle dur ni dash."
     },
     {
       "q": "Pourquoi le Manteau de la nuit en 2e objet contre lui ?",
-      "a": "Son bouclier bloque le prochain sort ennemi, souvent la Dislocation tectonique qu'il garde pour ton entrée. Tu arrives sur lui sans être projeté."
+      "a": "Son bouclier bloque le prochain sort ennemi, souvent la Dislocation tectonique qu'il garde pour ton entrée. Tu arrives sur lui sans projection."
     }
   ],
   "sources": [

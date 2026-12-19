@@ -12,7 +12,7 @@
     "All-in quand Shunpo (E) est parti sans dague au sol près d'elle : il ne lui reste que Préparation (W) et Saut éclair."
   ],
   "danger": "Lotus mortel (R) : jusqu'à 2,5 s de couteaux sur les 3 champions les plus proches, même dans ton nuage, et tes soins réduits. Rien pour le couper : sors de la zone.",
-  "window": "Shunpo (E) vient de partir et aucune dague n'est au sol près d'elle : 12 s au rang 1 sans ruée. Après le 6, garde ton R2 pour sortir de son Lotus mortel (R).",
+  "window": "Shunpo (E) parti, sans dague au sol près d'elle ni Préparation (W) pour en lancer une : 12 s au rang 1 sans Shunpo. Après le 6, garde R2 pour sortir du Lotus mortel (R).",
   "setup": {
     "runes": "electrocute-bone",
     "summoners": [
@@ -26,7 +26,7 @@
     "early": [
       "Niveau 1 : sa Lame rebondissante (Q) est ciblée et porte à 625, ta Vague de kunais (Q) à 550. Q quand elle avance pour un sbire, sors du cercle, auto. Un seul Q : deux au rang 1 te laissent sans énergie.",
       "Sa Lame rebondit sur tes sbires et pousse la vague vers toi. Laisse-la venir et freeze près de ta tour : pour farmer, elle doit avancer loin de la sienne.",
-      "Niveaux 2 et 3 : elle Shunpo (E) sur toi, pose Linceul nébuleux (W). Elle ne peut plus te cibler, ni au Q ni au Shunpo. Écarte-toi des dagues au sol : ramassées, elles frappent en zone, nuage compris.",
+      "Niveaux 2 et 3 : si elle Shunpo (E) sur toi, pose Linceul nébuleux (W). Elle ne peut plus te cibler, ni au Q ni au Shunpo. Écarte-toi des dagues au sol : ramassées, elles frappent en zone, nuage compris.",
       "Dès le niveau 3, ne lance jamais ton W et ton E dans le même trade. Et E1 seulement s'il touche à coup sûr : elle saute par-dessus au Shunpo et ton E part en cooldown pour rien."
     ],
     "mid": [
@@ -36,7 +36,7 @@
       "Elle part roam bot dès que sa vague est poussée. Ping tout de suite, pousse au Q et suis-la si ta vague le permet : avec un kill là-bas, elle reset et revient plus forte."
     ],
     "late": [
-      "En teamfight, elle attend un premier kill pour reset ses sorts. Reste hors de la mêlée : son Lotus la révèle et la garde immobile. Dès qu'un allié la contrôle, R1 sur elle, combo, R2.",
+      "En teamfight, elle attend un premier kill pour reset ses sorts. Reste hors de la mêlée : pendant son Lotus, elle ne bouge plus. Dès qu'un allié la contrôle, R1 sur elle, combo, R2.",
       "Chaque élimination baisse ses cooldowns de 15 s. Tue-la avant son premier reset, ou attends qu'elle ait dépensé Shunpo pour entrer : sans lui, elle ne sort plus du fight."
     ]
   },
@@ -51,7 +51,7 @@
     "Niveau 6 : même condition, elle vers 70 % de PV. Si elle lance son Lotus mortel (R) pendant ton combo, R2 à travers elle quand elle est basse : tu l'exécutes et tu sors de la zone.",
     "Elle a gaspillé son Lotus mortel sur ta vague ou un roam raté : 75 s au rang 1 sans son burst de zone. All-in dès que Shunpo part."
   ],
-  "enemyPlan": "Katarina pousse avec sa Lame rebondissante, puis attend que ton W et ton E soient partis pour Shunpo sur toi et ramasser ses dagues. Au 6, elle cherche un Lotus mortel sur toi quand tu es entamé, ou elle part roam bot avec. En teamfight, elle attend un premier kill pour enchaîner ses resets.",
+  "enemyPlan": "Katarina pousse avec sa Lame rebondissante, puis attend que ton W et ton E soient partis pour Shunpo sur toi et ramasser ses dagues. Au 6, elle cherche un Lotus mortel sur toi quand tu as perdu des PV, ou elle part roam bot avec. En teamfight, elle attend un premier kill pour enchaîner ses resets.",
   "track": [
     {
       "key": "E",
@@ -63,7 +63,7 @@
     },
     {
       "key": "Q",
-      "why": "Poke ciblé qui pose une dague près de toi, souvent avant son all-in. Touché : recule hors de la dague."
+      "why": "Poke ciblé qui pose une dague près de toi, souvent avant son all-in. Il t'a touché : recule hors de la dague."
     }
   ],
   "mistakes": [

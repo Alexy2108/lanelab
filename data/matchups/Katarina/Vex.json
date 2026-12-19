@@ -30,12 +30,12 @@
     ],
     "mid": [
       "Niveau 6 : pas de Lotus mortel (R) tant que sa peur est prête, elle arrête ta canalisation. All-in seulement dans les secondes qui suivent sa peur, et mieux encore quand le bouclier de son W est aussi parti.",
-      "Déferlement d'Ombre (R) : un projectile à très longue portée qui s'arrête sur le premier champion touché, puis elle se rue sur lui. Bas en PV, ne reste pas en ligne droite face à elle : recall hors de vue ou derrière ta tour.",
-      "Si la cible de son ultime meurt dans les secondes qui suivent, elle peut le relancer gratuitement. En escarmouche, elle enchaîne les cibles basses : n'y arrive pas entamé.",
+      "Déferlement d'Ombre (R) : un projectile à très longue portée qui s'arrête sur le premier champion touché, puis elle se rue sur lui. À bas PV, ne reste pas en ligne droite face à elle : recall hors de vue ou derrière ta tour.",
+      "Si la cible de son ultime meurt dans les secondes qui suivent, elle peut le relancer gratuitement. En escarmouche, elle enchaîne les cibles basses : n'y arrive pas avec des PV entamés.",
       "Elle pousse plus vite que toi. Prends ta vague au Q et aux dagues avant de roam, et préviens quand elle disparaît : son ultime porte très loin."
     ],
     "late": [
-      "En teamfight, elle garde sa peur pour le premier qui plonge. Entre quand elle vient d'effrayer quelqu'un d'autre : effrayé, ton Lotus mortel s'arrête et tu es au milieu d'eux.",
+      "En teamfight, elle garde sa peur pour le premier qui plonge. Entre quand elle vient d'effrayer quelqu'un d'autre : sous la peur, ton Lotus mortel s'arrête et tu es au milieu d'eux.",
       "Tout dash ou blink près d'elle marque son auteur. Choisis une cible loin d'elle pour ton entrée, et ne multiplie pas les Shunpo dans sa zone.",
       "Une fois sa peur et son bouclier partis, elle n'a ni dash défensif ni soin : c'est une cible fragile pour un reset."
     ]
@@ -43,29 +43,29 @@
   "trading": [
     "Peur prête : poke seulement. Q sur un sbire proche d'elle pour que les rebonds la touchent, et laisse la dague au sol.",
     "Peur partie : Q, Shunpo sur la dague, auto, W, recule. Un seul Shunpo par trade : chaque Shunpo de plus est une marque de plus pour elle.",
-    "N'utilise pas Shunpo pour esquiver son Q quand un pas de côté suffit : tu te marques tout seul et sa peur revient plus vite.",
-    "Touché par Ténèbres imminentes, tu es ralenti 2 s et marqué : son prochain sort te fait plus mal. Recule avec la vitesse du W avant de penser à échanger."
+    "N'utilise pas Shunpo pour esquiver son Q quand un pas de côté suffit : tu te marques toi-même et sa peur revient plus vite.",
+    "Ténèbres imminentes te ralentit 2 s et te marque : son prochain sort te fait plus mal. Recule avec la vitesse du W avant de penser à échanger."
   ],
   "killWindow": [
     "Peur utilisée et son W en cooldown, 16 s au rang 1 : all-in avec Embrasement. Après 6, ajoute le Lotus mortel une fois tes dagues ramassées.",
     "Elle se rue sur toi avec son ultime alors que sa peur n'est pas prête : retourne-toi, elle est au corps à corps sans contrôle.",
-    "Jamais d'all-in quand la peur est prête, même si elle est basse : effrayé, tu ne finis pas ton combo et c'est elle qui te tue."
+    "Jamais d'all-in quand la peur est prête, même si elle est basse : sous la peur, tu ne finis pas ton combo et c'est elle qui te tue."
   ],
-  "enemyPlan": "Vex veut te poke au Mistral perdant à travers ta vague et garder sa peur pour ton Shunpo. Dès que tu arrives sur elle, son W t'effraie, puis Ténèbres imminentes et son Q finissent le travail. Chacun de tes Shunpo lui donne une marque et une peur plus rapide. Au niveau 6, elle te finit de très loin avec Déferlement d'Ombre quand tu es bas.",
+  "enemyPlan": "Vex veut te poke au Mistral perdant à travers ta vague et garder sa peur pour ton Shunpo. Dès que tu arrives sur elle, son W t'effraie, puis Ténèbres imminentes et son Q finissent le travail. Chacun de tes Shunpo lui donne une marque et une peur plus rapide. Au niveau 6, elle te finit de très loin avec Déferlement d'Ombre quand tes PV sont bas.",
   "track": [
     { "key": "P", "why": "Sa peur. Prête, tu n'entres pas et tu ne lances pas ton ultime. Juste après, tu as ta fenêtre." },
     { "key": "W", "why": "Bouclier et dégâts autour d'elle : c'est souvent le sort qui porte la peur quand tu arrives au contact." },
-    { "key": "R", "why": "Elle te finit de très loin quand tu es bas, ou suit ton roam. En cooldown, tu peux rester en lane entamé." }
+    { "key": "R", "why": "Elle te finit de très loin quand tes PV sont bas, ou suit ton roam. En cooldown, tu peux rester en lane avec des PV entamés." }
   ],
   "mistakes": [
-    "Shunpo sur elle sans savoir si sa peur est prête : effrayé au contact, tu prends tout son combo.",
+    "Shunpo sur elle sans savoir si sa peur est prête : elle t'effraie au contact et tu prends tout son combo.",
     "Multiplier les Shunpo pour esquiver ses sorts : chacun te marque et accélère le retour de sa peur.",
     "Rester en lane à bas PV après le niveau 6 : Déferlement d'Ombre te trouve de très loin."
   ],
   "quiz": [
     {
       "q": "Que se passe-t-il chaque fois que tu Shunpo près de Vex ?",
-      "a": "Tu es marqué : son prochain sort ou sa prochaine auto sur toi fait des dégâts bonus et lui rend une partie du cooldown de sa peur."
+      "a": "Tu portes sa marque : son prochain sort ou sa prochaine auto sur toi fait des dégâts bonus et lui rend une partie du cooldown de sa peur."
     },
     {
       "q": "Elle vient de dépenser sa peur sur ta vague au niveau 4. Que fais-tu ?",

@@ -7,12 +7,12 @@
   "difficulty": 3,
   "verdict": "Skill matchup, 53,6 % pour toi : il te bat au corps à corps, tu le bats à distance. Pique-le au shuriken et ne le laisse jamais te coller.",
   "keys": [
-    "Pique-le de loin : ton Shuriken-rasoir (Q) porte à 900, son Ratissage (W) à 650. Jamais de trade au corps à corps.",
+    "Pique au Shuriken-rasoir (Q) quand son Ratissage (W) vient de partir : il porte aussi loin que ton Q. Jamais de corps à corps.",
     "Il saute sur toi avec Diplomatie noxienne (Q) : W derrière toi, échange, Q puis E.",
     "Assaut ténébreux (R) lancé : sors de ses lames au W et kite jusqu'à ce qu'il réapparaisse, 2,5 s au plus."
   ],
   "danger": "Diplomatie noxienne (Q) frappe en critique au corps à corps, Ratissage (W) te ralentit au retour, et une auto sur 3 blessures déclenche Saignée fatale (P).",
-  "window": "Son Q parti sur un sbire (8 s au rang 1) ou son W raté (9 s au rang 1) : W, E, Q de loin, puis recule. Son R parti (100 s au rang 1), all-in avec ta marque.",
+  "window": "Son Q parti sur un sbire (8 s au rang 1, moitié moins s'il l'a tué) ou son W raté (9 s au rang 1) : W, E, Q, puis recule. Son R parti, all-in avec ta marque.",
   "setup": {
     "runes": "first-strike",
     "summoners": [
@@ -21,12 +21,12 @@
     ],
     "start": "doran-blade",
     "build": "lethality",
-    "buildNote": "Brouilleur oraculaire au premier retour après le niveau 6 : il te montre Talon pendant son ultime, et tes shurikens peuvent le toucher."
+    "buildNote": "Brouilleur oraculaire au premier retour après le niveau 6 : il montre la silhouette de Talon pendant son ultime, tu sais où viser tes shurikens."
   },
   "phases": {
     "early": [
       "Niveau 1 : Diplomatie noxienne (Q) le fait sauter sur une cible jusqu'à 575. Garde cette distance quand elle est prête, et last-hit au Shuriken-rasoir (Q) de loin.",
-      "Niveaux 2 et 3 : Ratissage (W) part en éventail puis revient et ralentit 1 s. Sors de l'éventail par le côté avant le retour des lames : ralenti, tu es à portée de son saut.",
+      "Niveaux 2 et 3 : Ratissage (W) part en éventail puis revient et ralentit 1 s. Sors de l'éventail par le côté avant le retour des lames : le ralentissement te laisse à portée de son saut.",
       "Niveau 3 : trade W à côté de lui, E, Q quand son Q est en cooldown. Il gagne tout combat au corps à corps : ne réactive pas l'ombre pour aller sur lui.",
       "Saignée fatale (P) : chaque sort qui te touche te met une blessure, et à 3, sa prochaine auto te fait saigner fort. Après son W et son Q sur toi, recule avant l'auto."
     ],
@@ -41,9 +41,9 @@
     ]
   },
   "trading": [
-    "Pique au Q à ta portée max : il ne répond qu'à 650 avec son W, et son saut ne porte qu'à 575.",
+    "Pique au Q quand son Ratissage (W) est en cooldown : ses lames portent aussi loin que ton Q, mais son saut ne porte qu'à 575.",
     "Il saute sur toi au Q : W derrière toi, échange, Q puis E. L'ombre reste à côté de lui et le ralentit, et tu repars à distance.",
-    "Ne reste pas dans l'éventail de Ratissage au retour des lames : ralenti 1 s, tu ne peux plus garder ta distance.",
+    "Ne reste pas dans l'éventail de Ratissage au retour des lames : le ralentissement de 1 s t'empêche de garder ta distance.",
     "Trade W, E, Q quand son Q vient de partir sur un sbire : 8 s au rang 1 sans saut, moitié moins s'il a tué le sbire."
   ],
   "killWindow": [
@@ -77,11 +77,11 @@
     },
     {
       "q": "Pourquoi ne jamais trader au corps à corps contre lui ?",
-      "a": "Diplomatie noxienne critique au corps à corps, et une auto sur 3 blessures déclenche sa saignée. À distance, ton Q à 900 porte plus loin que son W (650) et son saut (575)."
+      "a": "Diplomatie noxienne critique au corps à corps, et une auto sur 3 blessures déclenche sa saignée. À distance, il n'a que son saut (575) et Ratissage : esquive les lames, puis pique-le au Q."
     },
     {
-      "q": "Quel achat propre à ce matchup ?",
-      "a": "Le Brouilleur oraculaire. Il te montre Talon pendant son ultime, et tes shurikens peuvent le toucher au lieu de partir au hasard."
+      "q": "Que changes-tu au premier retour après le niveau 6 ?",
+      "a": "Prends le Brouilleur oraculaire. Il montre la silhouette de Talon pendant son ultime : tu sais où viser tes shurikens au lieu de les lancer au hasard."
     }
   ],
   "sources": [

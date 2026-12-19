@@ -12,7 +12,7 @@
     "Au 6, garde Linceul nébuleux (W) pour sa Marque de la mort (R) : lance-le quand il réapparaît dans ton dos, pas avant."
   ],
   "danger": "Marque de la mort (R) et Embrasement : il arrive dans ton dos sans pouvoir être ciblé, et la marque explose 3 s plus tard. Sans ton W à ce moment, tu meurs.",
-  "window": "Ombre vivante partie : 20 s au rang 1 à partir du lancement, 3 s de moins à chaque Taillade qui te touche. Après le 6, attends aussi sa Marque de la mort.",
+  "window": "Ombre vivante partie : 20 s au rang 1 dès le lancement, 3 s de moins si sa Taillade des ombres (E), pas celle de l'ombre, te touche. Après le 6, attends aussi sa marque.",
   "setup": {
     "runes": "electrocute-bone",
     "summoners": [
@@ -38,14 +38,14 @@
     ],
     "late": [
       "En teamfight, il saute sur ton carry ou sur toi avec la Marque de la mort. Sablier de Zhonya juste avant l'explosion : la marque ne te fait rien et il reste sans ultime au milieu de ton équipe. Sans Sablier, W dès qu'il réapparaît.",
-      "En sidelane, il cherche le 1v1. Sans W ni ultime, ne l'affronte pas seul : recule vers ton équipe et laisse-le venir dans un fight à plusieurs."
+      "En sidelane, il cherche le 1v1. Sans W ni ultime, ne l'affronte pas en 1v1 : recule vers ton équipe et laisse-le venir dans un fight à plusieurs."
     ]
   },
   "trading": [
     "Trade court quand son shuriken vient de partir sur la vague : Q, sors du cercle, auto renforcée, recule. Son Q a 6 s de cooldown, tu as le temps.",
     "Pas de trade quand son ombre du W est posée près de toi : il échange sa place, la taillade de l'ombre te ralentit et tu prends deux shurikens sans pouvoir répondre.",
     "Sous la moitié de tes PV, ses autos ajoutent les dégâts magiques de Mépris des faibles (P). À mi-vie, ne reste plus au corps à corps : farme au Q de loin.",
-    "Chaque fois que sa Taillade des ombres te touche, son W revient 3 s plus tôt. Reste hors de portée de sa taillade et sa fenêtre sans ombre dure plus longtemps."
+    "Chaque fois que sa Taillade des ombres te touche (la sienne, pas celle de l'ombre), son W revient 3 s plus tôt. Reste hors de portée de sa taillade et sa fenêtre sans ombre dure plus longtemps."
   ],
   "killWindow": [
     "Avant le 6 : Ombre vivante utilisée et lui entamé. Combo de niveau 3 avec Embrasement : sans ombre, il n'a plus que Saut éclair pour fuir.",

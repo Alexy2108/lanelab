@@ -4,18 +4,18 @@
   "enemy": "Irelia",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 4,
-  "verdict": "Lane dure, tu la tues rarement seul. Mais 49,5 % sur 1 700 parties : farme loin de ses sbires, pique-la de loin et gagne la partie par tes roams.",
+  "difficulty": 5,
+  "verdict": "Lane très dure, tu la tues rarement sans aide. Mais 49,5 % sur 1 700 parties : farme loin de ses sbires, pique-la de loin et gagne la partie par tes roams.",
   "keys": [
     "Farme loin de ses sbires bas en PV : chacun est un Rush fatal (Q) qui se relance pour te rejoindre.",
     "Ne trade pas dans Danse de défi (W) : tes dégâts physiques y sont fortement réduits. Attends qu'elle frappe.",
-    "Ne reste jamais entre les deux lames de Duo parfait (E) : étourdi et marqué, tu prends Q, autos et soins."
+    "Ne reste jamais entre les deux lames de Duo parfait (E) : elle t'étourdit, te marque, puis Q, autos et soins."
   ],
-  "danger": "Duo parfait (E) : étourdi 0,75 s et marqué, puis Rush fatal (Q) se relance sur toi et la soigne. Étourdi, tu ne peux pas réactiver ton ombre pour sortir.",
+  "danger": "Duo parfait (E) : 0,75 s d'étourdissement et une marque, puis Rush fatal (Q) se relance sur toi et la soigne. Sous étourdissement, pas de retour sur ton ombre.",
   "window": "Son E parti (jusqu'à 16 s au rang 1) et sa Danse de défi utilisée, aucun sbire bas en PV près de toi : W à côté d'elle, E, Q, puis recule.",
   "setup": {
     "runes": "first-strike",
-    "runesNote": "Option d'un guide Challenger (V222) : Volonté en secondaire avec Plaque d'os contre ses trades courts. Rare en Émeraude+ : la page par défaut reste sûre.",
+    "runesNote": "Option d'un guide Challenger (V222) : Volonté en secondaire avec Plaque d'os contre ses trades courts. La page par défaut reste le choix sûr.",
     "summoners": [
       "flash",
       "ignite"
@@ -26,14 +26,14 @@
   "phases": {
     "early": [
       "Niveau 1 : Rush fatal (Q) la fait foncer sur un sbire, et se relance aussitôt s'il le tue. Reste loin de ses sbires casters bas en PV et last-hit au Shuriken-rasoir (Q) de loin.",
-      "Niveaux 2 et 3 : Duo parfait (E) pose une lame, puis une seconde, et les deux se rejoignent. Dès que la première est au sol, sors de l'axe entre elles : étourdi, tu es marqué pour son Q.",
+      "Niveaux 2 et 3 : Duo parfait (E) pose une lame, puis une seconde, et les deux se rejoignent. Dès que la première est au sol, sors de l'axe entre elles : sinon elle t'étourdit et te marque pour son Q.",
       "Ferveur ionienne (P) : à 4 charges, ses autos gagnent vitesse et dégâts. Elle vient de toucher plusieurs sorts ? Recule, ses charges ne durent que 6 s sans nouveau coup.",
       "Trade au Q de loin, ou W, E, Q, seulement quand son Q est en cooldown et qu'aucun sbire bas en PV n'est près de toi. Sinon elle te rejoint gratuitement."
     ],
     "mid": [
       "Niveau 6 : Pointe de l'avant-garde (R) marque ceux qu'elle touche et laisse un mur qui ralentit de 90 % ceux qui le traversent. Ne traverse pas le mur : contourne-le ou attends 2,5 s.",
       "Ta Marque de la mort (R) te rend impossible à cibler pendant le lancement : garde-la pour esquiver son E ou son ultime quand ils arrivent sur toi, puis reviens sur ton ombre.",
-      "Tu la tues rarement seul. Pousse quand son Q est en cooldown et descends bot, ou appelle ton jungler : son E parti, elle fuit surtout par un Q sur un sbire, ou au Saut éclair.",
+      "Tu la tues rarement sans aide. Pousse quand son Q est en cooldown et descends bot, ou appelle ton jungler : son E parti, elle fuit surtout par un Q sur un sbire, ou au Saut éclair.",
       "Elle pousse vite en relançant son Q sur la vague. Prends ce que tu peux sous ta tour sans forcer un sbire à sa portée : un roam réussi vaut plus que trois sbires."
     ],
     "late": [
@@ -49,7 +49,7 @@
   ],
   "killWindow": [
     "E raté, W utilisé, elle sous 50 % et loin de sa vague : W, réactive, E, Q, autos et Embrasement, qui réduit aussi les soins de son Q.",
-    "Niveau 6 : mêmes conditions, puis Marque de la mort. Seul, c'est rare : ton kill vient le plus souvent d'un gank où son E est parti sur ton jungler."
+    "Niveau 6 : mêmes conditions, puis Marque de la mort. Sans aide, c'est rare : ton kill vient le plus souvent d'un gank où son E est parti sur ton jungler."
   ],
   "enemyPlan": "Irelia veut se battre dans la vague. Elle relance Rush fatal de sbire en sbire pour te rejoindre, cumule Ferveur ionienne, t'étourdit avec Duo parfait et relance son Q sur ta marque en se soignant. Elle garde Danse de défi pour encaisser ton combo, et au 6 son ultime te marque et te ralentit derrière son mur.",
   "track": [

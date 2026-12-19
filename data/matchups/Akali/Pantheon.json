@@ -30,7 +30,7 @@
       "Niveau 6 : ton all-in suit un ordre. Son W part, ton premier trade fait sortir l'Égide, puis E1, E2, Q, auto, R1 par-dessus lui, W, Q, R2 en dernier.",
       "L'Égide ne bloque que ce qui vient de la direction où il regarde. R1 par-dessus lui te place dans son dos : tes dégâts suivants passent.",
       "Météore (R) : il s'envole vers une autre lane et ne retombe qu'après plus de 4 s. Ping dès qu'il disparaît, pousse et prends ses plaques. Il en a pour 180 s au rang 1.",
-      "Survis jusqu'aux niveaux 6 et 7 sans être trop basse : ensuite ton burst dépasse le sien, et c'est toi qui forces les trades."
+      "Survis jusqu'aux niveaux 6 et 7 sans perdre trop de PV : ensuite ton burst dépasse le sien, et c'est toi qui forces les trades."
     ],
     "late": [
       "En teamfight, il saute sur un carry avec son étourdissement ciblé. Entre après l'avoir vu partir sur quelqu'un d'autre : il n'a pas d'autre contrôle dur.",
@@ -66,13 +66,13 @@
   ],
   "mistakes": [
     "Lancer ton combo de face dans l'Égide : 1,5 s de dégâts perdus, et il te frappe en sortie.",
-    "Rester à portée de son W sans ton Linceul nébuleux disponible : étourdie, tu prends tout son combo.",
+    "Rester à portée de son W sans ton Linceul nébuleux disponible : il t'étourdit, et tu prends tout son combo.",
     "Chercher le kill avant le 6 parce qu'il est entamé : sans ton ultime, il gagne le trade long."
   ],
   "quiz": [
     {
       "q": "Il s'avance pour sauter avec Assaut martial. Ta réponse ?",
-      "a": "Linceul nébuleux : invisible, tu ne peux plus être ciblée, et son saut ne part pas. Tu gardes ta vie pour le trade suivant."
+      "a": "Linceul nébuleux : dans le nuage, il ne peut plus te cibler, et son saut ne part pas. Tu gardes ta vie pour le trade suivant."
     },
     {
       "q": "Il lève son Égide face à toi pendant ton all-in. Que fais-tu ?",

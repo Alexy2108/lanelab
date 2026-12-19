@@ -8,7 +8,7 @@
   "verdict": "Lane difficile : elle te burst puis repart avec Distorsion (W). Survis, punis chaque Distorsion utilisée : sur la partie entière, tu gagnes (53 %).",
   "keys": [
     "Distorsion (W) utilisée et retour fait : elle n'a plus de dash, c'est ta fenêtre. 15 s de cooldown au rang 1.",
-    "Chaînes éthérées (E) : garde un sbire entre vous. Accroché, casse le lien au Shunpo (E) avant 1,5 s.",
+    "Chaînes éthérées (E) : garde un sbire entre vous. Si elles t'accrochent, casse le lien au Shunpo (E) avant 1,5 s.",
     "Ne reste pas en lane à mi-vie : rentre et reviens avec Téléportation. Elle vit de ces kills-là."
   ],
   "danger": "Sceau de malveillance (Q) puis Distorsion (W) : la marque explose et elle revient à son point de départ avant ta riposte. Au niveau 6, Imitation (R) double le burst.",
@@ -32,7 +32,7 @@
       "Niveau 6 : Imitation (R) copie son dernier sort, avec 45 s de cooldown au rang 1. Deux Distorsion ou deux Sceaux d'affilée : son burst te tue de bien plus haut.",
       "Elle n'a aucun contrôle qui coupe ton Lotus mortel (R) : son immobilisation t'empêche seulement de bouger. Elle en sort au dash : lance-le quand Distorsion et Imitation sont parties.",
       "Sous 40 % de PV, elle devient invisible 1 s et laisse un clone qui ne fait aucun dégât. Ne lance pas ton ultime à l'aveugle : attends de voir laquelle lance un sort.",
-      "Elle pousse puis roam. Ping dès qu'elle disparaît et pousse la vague dans sa tour. Ne la suis pas seul dans la jungle : sans sbire, rien ne bloque ses Chaînes."
+      "Elle pousse puis roam. Ping dès qu'elle disparaît et pousse la vague dans sa tour. Ne la suis pas dans la jungle sans allié : sans sbire, rien ne bloque ses Chaînes."
     ],
     "late": [
       "En teamfight, elle saute sur un carry puis revient à son point de départ. Entre quand elle a dépensé Distorsion : elle ne peut ni fuir, ni arrêter ton Lotus mortel.",
@@ -53,18 +53,18 @@
   "enemyPlan": "LeBlanc veut te marquer avec le Sceau de malveillance, sauter sur toi avec Distorsion pour faire exploser la marque, puis revenir à son point de départ avant ta riposte. Elle répète jusqu'à ce que tu sois à mi-vie, puis ajoute les Chaînes éthérées et Imitation pour te tuer. Si tu ne meurs pas, elle pousse et part roam pour prendre ses kills ailleurs.",
   "track": [
     { "key": "W", "why": "Son dash d'attaque et sa seule fuite. Utilisée et retour fait : 15 s au rang 1 sans dash, tu peux entrer." },
-    { "key": "E", "why": "Lien de 1,5 s puis immobilisation : plus de Shunpo. Lancées et ratées, tu trades sans risque d'être bloqué." },
+    { "key": "E", "why": "Lien de 1,5 s puis immobilisation : plus de Shunpo. Lancées et ratées, tu trades sans risque d'immobilisation." },
     { "key": "R", "why": "Copie son dernier sort : un deuxième dash ou un deuxième burst. Cooldown court, 45 s au rang 1 : vérifie-le avant chaque all-in." }
   ],
   "mistakes": [
     "Sauter sur elle alors que Distorsion est disponible : elle dash plus loin ou revient à son point de départ, et ton combo tombe dans le vide.",
-    "Rester en lane entamé après le niveau 6 : Sceau, Distorsion et Imitation te tuent sans que tu puisses répondre.",
-    "Continuer ton trade dans le lien des Chaînes : immobilisé, tu ne peux plus Shunpo et tu prends tout le reste de son combo."
+    "Rester en lane avec des PV entamés après le niveau 6 : Sceau, Distorsion et Imitation te tuent sans que tu puisses répondre.",
+    "Continuer ton trade dans le lien des Chaînes : elles t'immobilisent, tu ne peux plus Shunpo et tu prends tout le reste de son combo."
   ],
   "quiz": [
     { "q": "LeBlanc saute sur ta vague avec Distorsion puis revient à son point de départ. Que fais-tu ?", "a": "Tu entres : elle n'a plus de dash pendant 15 s au rang 1. Q, Shunpo sur la dague, auto, W. Après le niveau 6, vérifie d'abord qu'Imitation est partie aussi." },
-    { "q": "Les Chaînes éthérées viennent de s'accrocher à toi. Combien de temps as-tu, et pour faire quoi ?", "a": "1,5 s pour casser le lien : Shunpo sur un sbire ou une dague à l'opposé d'elle, ou sors à pied avec la vitesse de Préparation. Sinon tu es immobilisé." },
-    { "q": "Son immobilisation coupe-t-elle ton Lotus mortel ?", "a": "Non. Immobilisé, tu ne peux plus bouger ni Shunpo, mais la canalisation continue. Elle échappe à ton ultime avec Distorsion, pas avec un contrôle." }
+    { "q": "Les Chaînes éthérées viennent de s'accrocher à toi. Combien de temps as-tu, et pour faire quoi ?", "a": "1,5 s pour casser le lien : Shunpo sur un sbire ou une dague à l'opposé d'elle, ou sors à pied avec la vitesse de Préparation. Sinon elles t'immobilisent." },
+    { "q": "Son immobilisation coupe-t-elle ton Lotus mortel ?", "a": "Non. Pendant l'immobilisation, tu ne peux plus bouger ni Shunpo, mais la canalisation continue. Elle échappe à ton ultime avec Distorsion, pas avec un contrôle." }
   ],
   "sources": ["kazuki-mobafire-26-23", "ronges1-katarina-sheet-s12", "mooostache-mobafire-2019", "lolalytics-emerald-plus", "lol-wiki-leblanc", "wiki-katarina-death-lotus"]
 }

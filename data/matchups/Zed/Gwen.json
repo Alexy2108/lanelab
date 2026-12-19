@@ -32,7 +32,7 @@
     ],
     "mid": [
       "Niveau 6 : Marque de la mort quand sa brume est en cooldown, Embrasement dès le début pour réduire ses soins. Si elle active la brume pendant ton combo, reviens sur ton ombre au lieu de rester dedans.",
-      "Piqûre (R) lance des aiguilles en ligne, jusqu'à trois lancers en 8 s, qui ralentissent. Ralenti, échange avec ton ombre : elle n'a aucun contrôle dur pour bloquer ton W.",
+      "Piqûre (R) lance des aiguilles en ligne, jusqu'à trois lancers en 8 s, qui ralentissent. Sous le ralentissement, échange avec ton ombre : elle n'a aucun contrôle dur pour bloquer ton W.",
       "Avant son premier objet, c'est toi qui menaces. Pousse au Q, descends bot avec ton ultime et creuse l'écart sur la carte plutôt que sur elle.",
       "Elle se soigne de ses coups sur toi : ne reste pas en lane à mi-vie en espérant la finir aux autos. Rentre, puis reviens avec ton avance."
     ],
@@ -50,7 +50,7 @@
   ],
   "killWindow": [
     "Niveaux 3 à 5 : brume en cooldown, elle sous les deux tiers de sa vie. W, E, Q, auto et Embrasement, puis tu ressors si elle ne meurt pas.",
-    "Niveau 6, avant son premier objet : brume partie. Marque de la mort, Embrasement, combo, puis retour sur ton ombre. Elle n'a rien pour t'arrêter.",
+    "Niveau 6, avant son premier objet : brume partie. Marque de la mort, Embrasement, combo, puis retour sur ton ombre. Elle n'a aucun contrôle dur pour t'arrêter.",
     "Elle gaspille sa brume sur ton poke ou pour farmer sous pression : son cooldown de 22 s au rang 1 commence, et tout ton combo passe."
   ],
   "enemyPlan": "Gwen veut survivre aux premiers niveaux, puis t'imposer des combats longs : ruée avec Élan incisif, autos qui chargent ses ciseaux, puis Tchac, tchac ! centré sur toi, en se soignant à chaque coup. Elle garde Brume sacrée pour ta Marque de la mort et ton combo. Avec deux objets, elle te bat en duel et plonge ta backline à l'abri de sa brume.",
@@ -65,7 +65,7 @@
     },
     {
       "key": "R",
-      "why": "Ses aiguilles ralentissent et la soignent. Garde ton W tant qu'elle peut les relancer : ralenti sans ombre, tu ne sors plus."
+      "why": "Ses aiguilles ralentissent et la soignent. Garde ton W tant qu'elle peut les relancer : sans ombre sous le ralentissement, tu ne sors plus."
     }
   ],
   "mistakes": [

@@ -11,7 +11,7 @@
     "Riposte quand elle a vidé son combo, sur toi ou sur la vague : 7 s sans sorts, 11 s au rang 1 pour Audace (E).",
     "Elle disparaît dans l'herbe : lance Préparation (W) et reste sur ta dague au lieu de fuir en ligne droite."
   ],
-  "danger": "Tour de force suprême (R) : l'onde te repousse et coupe ton Lotus mortel (R). Près d'un mur, de la rivière ou d'un buisson, tu es en plus étourdi et son combo te tue.",
+  "danger": "Tour de force suprême (R) : l'onde te repousse et coupe ton Lotus mortel (R). Près d'un mur, de la rivière ou d'un buisson, elle t'étourdit en plus et son combo te tue.",
   "window": "Terraforce (W) et Audace (E) viennent de partir : plus de dash pendant plusieurs secondes. Avant le niveau 6 tu ripostes fort, après seulement si son ultime est parti.",
   "setup": {
     "runes": "conqueror-resolve",
@@ -29,22 +29,22 @@
       "Son combo Audace, Q, Terraforce, Q vide tous ses sorts. Avec Plaque d'os et le Bouclier de Doran, tu l'encaisses : riposte aussitôt, elle n'a plus de dash pour sortir de tes dagues."
     ],
     "mid": [
-      "Niveau 6 : Tour de force suprême (R) te repousse, puis l'onde explose le long des murs, de la rivière et des buissons qu'elle atteint. Étourdi, tu prends tout. 120 s de cooldown.",
-      "Reste au centre de la lane, de ton côté de la rivière, jamais collé à un mur. Entamé alors qu'elle a son ultime : rentre, elle te tue depuis un mur avec le Saut éclair.",
+      "Niveau 6 : Tour de force suprême (R) te repousse, puis l'onde explose le long des murs, de la rivière et des buissons qu'elle atteint. Si elle t'étourdit, tu prends tout. 120 s de cooldown.",
+      "Reste au centre de la lane, de ton côté de la rivière, jamais au pied d'un mur. Si tes PV baissent alors qu'elle a son ultime, rentre : elle te tue depuis un mur avec le Saut éclair.",
       "Ultime parti, elle redevient tuable : Lotus mortel (R) quand Terraforce et Audace sont en cooldown. Avec l'élément herbe elle peut disparaître, et tes couteaux ne la visent plus.",
-      "Elle pousse en deux sorts puis roam. Ping dès qu'elle disparaît et pousse ta vague. Ne la suis pas seul : dans la rivière et la jungle, tout est mur pour son ultime."
+      "Elle pousse en deux sorts puis roam. Ping dès qu'elle disparaît et pousse ta vague. Ne la suis pas sans allié : dans la rivière et la jungle, tout est mur pour son ultime."
     ],
     "late": [
       "En teamfight, elle veut son ultime sur plusieurs cibles contre un mur. Reste hors de l'axe et entre après l'onde : elle est au milieu de ton équipe, dashs dépensés, et c'est une cible à reset.",
       "Les fights dans la jungle et les couloirs l'avantagent. Si tu dois y entrer, attends que Tour de force suprême soit parti avant de canaliser ton Lotus mortel.",
-      "Elle vise les cibles fragiles et isolées, toi compris. Ne te promène pas seul le long d'un mur quand elle n'est pas visible sur la carte."
+      "Elle vise les cibles fragiles et isolées, y compris toi. Ne te promène pas sans allié le long d'un mur quand elle n'est pas visible sur la carte."
     ]
   },
   "trading": [
     "Poke au Q quand son arme n'a pas d'élément, et ne va chercher la dague que si Audace vient de partir : c'est sur ta dague qu'elle te saute dessus.",
     "N'ouvre pas le trade à cooldowns égaux : son burst court dépasse le tien. Laisse-la vider son combo, encaisse, puis riposte : Q, Shunpo sur la dague, auto, Préparation (W).",
     "Élément herbe : son Q crée une zone d'herbe où elle est invisible jusqu'à 3 s, tant qu'elle n'attaque pas. Préparation, reste sur ta dague : elle la prend si elle revient.",
-    "Élément rivière : immobilisé une demi-seconde, tu ne peux pas Shunpo. Élément roche : ne reste pas en lane sous la moitié de tes PV, c'est son seuil de dégâts bonus."
+    "Élément rivière : il t'immobilise une demi-seconde, tu ne peux pas Shunpo. Élément roche : ne reste pas en lane sous la moitié de tes PV, c'est son seuil de dégâts bonus."
   ],
   "killWindow": [
     "Avant le niveau 6 : Audace et Terraforce dépensés, sur toi ou sur la vague, et elle entamée. All-in avec Embrasement : aucun dash pour sortir pendant plusieurs secondes.",
@@ -57,7 +57,7 @@
     { "key": "W", "why": "Petit dash et nouvel élément, 7 s. Il relance aussi son Q : tant qu'il est prêt, son combo a un deuxième coup et une sortie." }
   ],
   "mistakes": [
-    "Te battre collé à un mur ou dans la rivière après son niveau 6 : tu lui offres l'étourdissement de son ultime.",
+    "Te battre au pied d'un mur ou dans la rivière après son niveau 6 : tu lui offres l'étourdissement de son ultime.",
     "Lancer le Lotus mortel alors qu'elle a son ultime ou l'élément herbe : l'onde te coupe, ou elle disparaît et tes couteaux ne la visent plus.",
     "Rester en lane sous la moitié de tes PV : son Q de roche et son ultime te tuent en un seul combo."
   ],

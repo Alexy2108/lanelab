@@ -5,7 +5,7 @@
   "role": "mid",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Skill matchup (52,4 %) : elle te poke avant le 6, mais n'a que Dispersion des faibles pour se défendre. Ce sort parti, elle n'a que Saut éclair pour fuir.",
+  "verdict": "Skill matchup (52,4 %) : elle te poke avant le 6, mais n'a que Dispersion des faibles pour t'arrêter. Ce sort parti, elle n'a que Saut éclair pour fuir.",
   "keys": [
     "Fais sortir Dispersion des faibles (E) avant chaque engage : 17 s au rang 1 sans repousser ni étourdir. Sans ça, ni E2 ni R1.",
     "Jamais dans l'axe elle, sphère, toi : la Sphère noire (Q) poussée par son E t'étourdit 1,25 s, même dans ton nuage.",
@@ -40,7 +40,7 @@
   "trading": [
     "Sphère lancée sur la vague et E en cooldown : avance, Vague de kunais, sors du cercle, auto renforcée, recule. La pointe du Q ralentit : elle recule moins vite.",
     "E disponible : pas d'E2 sur elle. Garde la marque (3 s) et attends qu'elle gaspille son E, sinon laisse tomber le trade.",
-    "Force de la volonté (W) te ralentit de 25 % pendant 1,5 s : sa sphère suivante devient facile. Ralentie, recule au lieu de forcer.",
+    "Force de la volonté (W) te ralentit de 25 % pendant 1,5 s : sa sphère suivante devient facile. Si elle te ralentit, recule au lieu de forcer.",
     "Ton Linceul nébuleux (W) ne te protège pas de son combo : son E frappe en cône, la sphère part en ligne, et l'étourdissement te révèle."
   ],
   "killWindow": [
@@ -48,11 +48,11 @@
     "Niveau 6 : E en cooldown et ta vie haute, même si elle est pleine : combo complet, R2 en dernier quand elle est basse.",
     "Elle rate son combo sphère plus E de loin : c'est la fenêtre la plus fréquente. Pars tout de suite, son E ne revient pas avant 17 s au rang 1."
   ],
-  "enemyPlan": "Syndra veut te descendre à distance avant le 6, sphères et autos, pour que tu n'aies jamais la vie d'entrer. Elle garde Dispersion des faibles pour ton E2 ou ton R1 : tu es repoussée, étourdie par une sphère, puis elle lance Déchaînement de puissance avec toutes les sphères au sol. Elle pousse vite pour te bloquer sous ta tour.",
+  "enemyPlan": "Syndra veut te descendre à distance avant le 6, sphères et autos, pour que tu n'aies jamais la vie d'entrer. Elle garde Dispersion des faibles pour ton E2 ou ton R1 : elle te repousse, t'étourdit avec une sphère, puis lance Déchaînement de puissance avec toutes les sphères au sol. Elle pousse vite pour te bloquer sous ta tour.",
   "track": [
     {
       "key": "E",
-      "why": "Sa seule défense : elle coupe tes ruées et étourdit avec une sphère. Partie, elle n'a ni dash ni contrôle dur : tu entres."
+      "why": "Son seul contrôle dur : elle coupe tes ruées et étourdit avec une sphère. Partie, elle n'a ni dash ni contrôle dur : tu entres."
     },
     {
       "key": "R",
@@ -64,7 +64,7 @@
     }
   ],
   "mistakes": [
-    "E2 ou R1 sur elle avec son E disponible : repoussée en plein vol, ta ruée est perdue et tu restes à pied dans ses sphères.",
+    "E2 ou R1 sur elle avec son E disponible : elle te repousse en plein vol, ta ruée est perdue et tu restes à pied dans ses sphères.",
     "Poser le W en te croyant à l'abri : son E et ses sphères touchent le nuage, et l'étourdissement te révèle.",
     "Encaisser trois sphères pour des sbires avant le 6 : à mi-vie, son ultime te tue au premier combo."
   ],

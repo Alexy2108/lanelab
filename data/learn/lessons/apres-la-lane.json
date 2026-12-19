@@ -6,7 +6,7 @@
   "forRole": "all",
   "order": 20,
   "patch": "26.24",
-  "summary": "Après la lane, ton avance ne vaut que si tu continues à prendre de l'or seul et à forcer quelqu'un à venir te voir.",
+  "summary": "Après la lane, ton avance ne vaut que si tu continues à prendre de l'or en solo et à forcer quelqu'un à venir te voir.",
   "tldr": [
     "Mid en avance : va dans la lane de côté du prochain objectif. Ne campe pas en mid à cinq.",
     "Ton cycle : pousser une vague, disparaître, frapper ou rejoindre. Puis recommencer.",
@@ -17,7 +17,7 @@
     {
       "title": "Pourquoi ton impact disparaît",
       "body": [
-        { "p": "En lane, tu avais une vague pour toi seul et un adversaire à punir. Après, si tu restes en mid avec quatre alliés, vous partagez l'or et l'expérience d'une seule vague. Ton avance fond en quelques minutes, sans que tu sois mort une seule fois. C'est exactement le « plus d'impact après la lane » sur Akali et Zed." },
+        { "p": "En lane, tu avais une vague rien que pour toi et un adversaire à punir. Après, si tu restes en mid avec quatre alliés, vous partagez l'or et l'expérience d'une seule vague. Ton avance fond en quelques minutes, sans que tu meures une seule fois. C'est exactement le « plus d'impact après la lane » sur Akali et Zed." },
         { "p": "La solution n'est pas de chercher des kills partout. C'est de garder un revenu de solo lane et de forcer leur équipe à réagir à toi." }
       ]
     },
@@ -40,7 +40,7 @@
           "Va du côté du prochain objectif : en bas avant un dragon, en haut avant les Larves du Néant ou le Héraut. Sans Téléportation, tu dois pouvoir rejoindre à pied.",
           "Une minute avant l'objectif, ta vague est poussée et tu quittes la lane par la rivière ou par leur jungle, pour arriver sur le flanc.",
           "Aucun objectif avant deux minutes : prends d'abord la vague de côté qui arrive vers ta tour. C'est de l'or sans risque.",
-          "Avant de dépasser la rivière, regarde l'heure du prochain objectif. Si ton équipe se bat pendant que tu pousses à l'opposé, tu es parti trop tard ou du mauvais côté."
+          "Avant de dépasser la rivière, regarde l'heure du prochain objectif. Si ton équipe se bat pendant que tu pousses à l'opposé, tu as bougé trop tard ou du mauvais côté."
         ] },
         { "warn": "Ne pousse pas au-delà de la rivière si tu vois moins de trois ennemis sur la carte. Ceux qui manquent viennent pour toi, et ton avance devient leur prime." }
       ]
@@ -63,7 +63,7 @@
         { "list": [
           "Première tour de botlane tombée, d'un côté ou de l'autre : monte en mid avec ton support. C'est la lane la plus courte, donc la plus sûre.",
           "Ton avance sert à tuer des tours. Après chaque combat gagné, tape la tour la plus proche avant de penser au kill suivant.",
-          "Ne va pas seul prendre une vague de côté au-delà de la rivière sans vision. Laisse-la à ton mid ou à ton top.",
+          "Ne va pas prendre une vague de côté au-delà de la rivière sans allié ni vision. Laisse-la à ton mid ou à ton top.",
           "Twitch : après un retour en base, rejoins le prochain combat par un flanc en Embuscade (Q) plutôt que de marcher en mid à découvert.",
           "Ta quête terminée te donne de l'or bonus sur chaque sbire : ne saute aucune vague en milieu de partie."
         ] }

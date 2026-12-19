@@ -30,18 +30,18 @@
       "Linceul nébuleux (W) : invisible, il ne peut plus te viser au Q. Mais la retombée de Joueur/Filou frappe en zone et ralentit : sors du point d'impact."
     ],
     "mid": [
-      "Niveau 6 : Pêche au gros (R) s'accroche au premier champion touché, pas aux sbires. Accroché, tu es révélé et ralenti, et le requin sort 2 s plus tard. Esquive le poisson sur le côté : tes sbires ne te couvrent pas.",
+      "Niveau 6 : Pêche au gros (R) s'accroche au premier champion touché, pas aux sbires. S'il s'accroche à toi, il te révèle et te ralentit, et le requin sort 2 s plus tard. Esquive le poisson sur le côté : tes sbires ne te couvrent pas.",
       "Plus le poisson vient de loin, plus le requin est gros. De près, il le lance juste après son Q pour ne pas le rater : ne reste pas à portée de Frappe de l'oursin avec ton W en cooldown.",
-      "Vos ultimes ont le même cooldown au rang 1, 120 s. S'il rate le poisson ou le lance sur un autre, tu as l'avantage pendant 2 minutes : all-in dès que son E part.",
+      "Vos ultimes ont 120 s de cooldown au rang 1, mais le tien ne part qu'après ton R2 : le sien revient un peu avant. S'il rate le poisson ou le lance sur un autre, tu as l'avantage pendant 2 minutes : all-in dès que son E part.",
       "Pistolame Hextech : son actif ralentit à 700 de portée. Garde-le pour son atterrissage après Joueur/Filou, pas pour l'engage."
     ],
     "late": [
       "En teamfight, il cherche un carry avec le requin puis ressort au saut. Entre après les deux : sans E, c'est un corps à corps fragile que ton R2 exécute.",
-      "Sablier de Zhonya : active-le au moment où le requin sort sous toi, puis reprends ton combo. Si tu es accroché, éloigne-toi de tes alliés : le requin repousse tous ceux qui t'entourent."
+      "Sablier de Zhonya : active-le au moment où le requin sort sous toi, puis reprends ton combo. Si le poisson est sur toi, éloigne-toi de tes alliés : le requin repousse tous ceux qui t'entourent."
     ]
   },
   "trading": [
-    "Q quand il avance pour un sbire, sors du cercle, auto renforcée, recule tout de suite. Il ne peut te répondre qu'en dashant au Q.",
+    "Q quand il avance pour un sbire, sors du cercle, auto renforcée, recule tout de suite. Pour répondre, il doit venir sur toi au Q ou à l'E.",
     "Il saute sur toi avec Joueur/Filou (E) : ne lance rien pendant qu'il est sur sa lance, tes sorts ne le touchent pas. Écarte-toi du point de chute et réponds quand il atterrit.",
     "Joueur/Filou parti : E1, E2, Q, auto, Électrocution. Sans saut, et son Q déjà utilisé, il ne sort du trade qu'au Saut éclair.",
     "Trident marin (W) fait saigner à chaque auto et renforce sa prochaine attaque. N'échange pas d'autos avec lui : Q, auto renforcée, et tu ressors."
@@ -59,7 +59,7 @@
     },
     {
       "key": "R",
-      "why": "Poisson accroché : révélé dans le nuage, projeté 2 s plus tard. Raté ou utilisé : 120 s au rang 1 pour ton all-in."
+      "why": "Poisson accroché : il te révèle dans le nuage et le requin te projette 2 s plus tard. Raté ou utilisé : 120 s au rang 1 pour ton all-in."
     },
     {
       "key": "Q",

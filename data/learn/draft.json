@@ -188,7 +188,7 @@
         },
         {
           "trait": "detection",
-          "why": "révélé avant d'ouvrir le feu, tu perds ton angle et l'effet de surprise"
+          "why": "si on te révèle avant d'ouvrir le feu, tu perds ton angle et l'effet de surprise"
         },
         {
           "trait": "projectiles",
@@ -214,7 +214,7 @@
         },
         {
           "trait": "peel",
-          "why": "repoussé ou ralenti avant le rang S, tu restes au contact sans ultime"
+          "why": "si on te repousse ou te ralentit avant le rang S, tu restes au contact sans ultime"
         },
         {
           "trait": "anti-dash",

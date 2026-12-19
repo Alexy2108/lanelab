@@ -12,7 +12,7 @@
     "Préviens dès qu'il quitte la lane au niveau 6 : Assaut inarrêtable (R) lui sert à roam."
   ],
   "danger": "Fracas meurtrier (Q) chargé : il te projette en l'air et t'étourdit, puis fait exploser son bouclier sur toi. Cette projection coupe aussi ton Lotus mortel.",
-  "window": "Fracas meurtrier (Q) raté ou utilisé sur la vague : 10 s au rang 1 pour trade aux autos et aux dagues, et pour canaliser ton ultime sans être coupé.",
+  "window": "Fracas meurtrier (Q) raté ou utilisé sur la vague : 10 s au rang 1 pour trade aux autos et aux dagues, et pour canaliser ton ultime sans interruption.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "ignite"],
@@ -25,7 +25,7 @@
       "Niveaux 1 à 3 : il pousse la vague avec Fracas meurtrier (Q). Avec la Lame de Doran et Conquérant, échange aux autos quand son Q est en cooldown, 10 s au rang 1, puis recule avant qu'il revienne.",
       "Fracas meurtrier : il se fige et charge une zone devant lui. Chargé assez longtemps, il projette en l'air et étourdit. Dès qu'il commence, sors par le côté ou Shunpo (E) derrière lui : il ne peut pas bouger pendant la charge.",
       "Feu intérieur (W) : un bouclier qu'il peut faire exploser après 3 secondes. Ne dépense pas tes dagues dedans, et éloigne-toi quand il arrive à terme : l'explosion tape selon tes PV max.",
-      "Cri du tueur (E) : s'il touche un sbire, le sbire est projeté et tout ce qu'il traverse est ralenti et perd de l'armure. Ne reste pas aligné derrière ta vague : ralenti, tu ne sors plus de son Q."
+      "Cri du tueur (E) : s'il touche un sbire, le sbire est projeté et tout ce qu'il traverse est ralenti et perd de l'armure. Ne reste pas dans l'axe derrière ta vague : sous ralentissement, tu ne sors plus de son Q."
     ],
     "mid": [
       "Niveau 6 : Assaut inarrêtable (R) est sa charge de roam et d'engage, insensible aux contrôles. Il tourne très mal : sors de sa trajectoire par le côté, et préviens ton équipe dès qu'il disparaît.",
@@ -43,7 +43,7 @@
     "Trade quand son Q vient de partir : Lame rebondissante (Q), Shunpo sur la dague, deux ou trois autos pour monter Conquérant, Préparation (W), et tu ressors avant le retour de son Q.",
     "Fais-lui rater son Q : entre dans la zone, ressors par le côté dès qu'il se fige. Chaque Q raté t'ouvre 10 s au rang 1.",
     "Bouclier actif : recule hors de portée de l'explosion et attends. Il dure quelques secondes, et son cooldown ne démarre qu'une fois le bouclier disparu.",
-    "Ne te bats pas ralenti : après un Cri du tueur reçu, lâche l'échange et sors avec la vitesse du W."
+    "Ne te bats pas sous ralentissement : après un Cri du tueur reçu, lâche l'échange et sors avec la vitesse du W."
   ],
   "killWindow": [
     "En lane, rarement. Il faut qu'il rate son Q déjà bien entamé : Conquérant monté, dagues, Lotus mortel entier, Embrasement.",
@@ -57,7 +57,7 @@
     { "key": "W", "why": "Bouclier puis explosion autour de lui. Garde tes dégâts pour le moment où il a disparu." }
   ],
   "mistakes": [
-    "Rester dans la zone de son Q pour finir un trade : projeté, étourdi, tu prends l'explosion du bouclier en plus.",
+    "Rester dans la zone de son Q pour finir un trade : projection, étourdissement, tu prends l'explosion du bouclier en plus.",
     "Vouloir le tuer en un combo comme un mage : il encaisse, tu n'as plus de sorts et il te charge son Q dessus.",
     "Rester à côté de son cadavre après l'avoir tué au lieu de t'éloigner."
   ],

@@ -4,14 +4,14 @@
   "enemy": "Ekko",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 3,
-  "verdict": "Équilibré (51,4 %) : après son niveau 1, la lane est à toi jusqu'au 6, puis dangereuse. Punis ses Rétrobang sur la vague, puis respecte son ultime.",
+  "difficulty": 2,
+  "verdict": "Favorable (51,4 %) : après son niveau 1, la lane est à toi jusqu'au 6, puis plus risquée. Punis ses Rétrobang sur la vague, puis respecte son ultime.",
   "keys": [
     "Niveau 1, il a souvent Déluge de lames : last-hit au Q de loin. Trade quand il lance Rétrobang (Q) sur la vague.",
     "Cercle de Convergence parallèle (W) sous toi : sors-en au W ou à l'E1 tout de suite. Il n'étourdit que s'il y entre.",
     "Garde ton R2 tant qu'il a Chronofracture (R) : il remonte le temps, se soigne, et ton exécution part dans le vide."
   ],
-  "danger": "Convergence parallèle (W) : s'il entre dans la zone pendant que tu y es, tu es étourdi, puis Rush déphasé, Rétrobang et RéZonance. Dès le niveau 7, ce combo te tue.",
+  "danger": "Convergence parallèle (W) : s'il entre dans la zone pendant que tu y es, il t'étourdit puis enchaîne Rush déphasé, Rétrobang et RéZonance. Après le 6, ça gagne l'all-in.",
   "window": "Rush déphasé (E) utilisé sans placer sa RéZonance sur toi : 9 s au rang 1 sans dash, all-in. Après le 6, attends aussi sa Chronofracture (110 s au rang 1).",
   "setup": {
     "runes": "electrocute-bone",
@@ -28,12 +28,12 @@
       "Niveau 1 : ses trois coups déclenchent RéZonance (P), et le Déluge de lames rend son premier trade très fort. Last-hit au Q, ne reste pas au corps à corps, laisse Plaque d'os amortir le reste.",
       "Rétrobang (Q) part, ralentit s'il touche un champion, puis revient vers lui : sors de la ligne sur le côté. Quand il le lance sur la vague pour farmer, avance et trade : Q, sors du cercle, auto renforcée.",
       "Niveaux 2 à 5 : son trade, c'est Rush déphasé (E), auto, Rétrobang. S'il lance son E sans placer trois coups sur toi, all-in : E1, E2, Q, auto, W, Q.",
-      "Convergence parallèle (W) se forme quelques secondes après le lancer. Ratée ou esquivée, il n'a plus d'étourdissement pendant 22 s au rang 1."
+      "Convergence parallèle (W) se forme quelques secondes après le lancer. Ratée ou esquivée, il n'a plus d'étourdissement pendant un long moment : 22 s de cooldown au rang 1."
     ],
     "mid": [
       "Niveau 6 : Chronofracture (R) le rend impossible à cibler, le ramène là où il était 4 s plus tôt, lui rend une partie des PV perdus et blesse autour de ce point. Ne te bats pas à l'endroit d'où il vient.",
-      "Dès le niveau 7, son combo complet te tue : esquive ses Rétrobang et ne lui donne plus de trade gratuit. Pousse ta vague dès qu'il recule et roam avant lui.",
-      "Ton E1 l'a marqué et il remonte le temps : garde le E2, il te ramène sur lui à son point d'arrivée, après l'explosion. Tu n'as que 3 s pour le relancer.",
+      "Après le 6, son all-in devient dangereux : il plonge, et Chronofracture le sauve si ça tourne mal. Esquive ses Rétrobang et ne lui donne plus de trade gratuit. Pousse ta vague dès qu'il recule et roam avant lui.",
+      "Pendant Chronofracture, il est impossible à cibler : ton E2 ne se relance pas et ton R2 ne le touche pas. Recule hors de son point d'arrivée, puis reviens finir le combo une fois l'explosion passée.",
       "Chronofracture partie, il ne peut plus effacer ton combo : c'est ta fenêtre de kill. R1 par-dessus lui côté tour, R2 en dernier."
     ],
     "late": [
@@ -44,13 +44,13 @@
   "trading": [
     "Trade quand son Rétrobang vient de partir sur la vague : Q, sors du cercle, auto renforcée, recule. Sans son Q, il lui manque un coup pour sa RéZonance.",
     "Avec deux marques de RéZonance sur toi, recule et laisse-les expirer : le troisième coup ajoute des dégâts et lui donne de la vitesse.",
-    "Après son Rush déphasé, sa prochaine auto porte plus loin et le téléporte sur toi : reculer à pied ne l'évite pas. Ton W lancé avant qu'il frappe l'annule, il lui faut une cible.",
-    "Sous 30 % de tes PV, ses autos font des dégâts magiques en plus avec le passif de Convergence parallèle. Bas en vie, ne reste pas au corps à corps."
+    "Après son Rush déphasé, sa prochaine auto porte plus loin et le téléporte sur toi : reculer à pied ne l'évite pas. Elle a besoin d'une cible visible : pose ton W avant qu'il frappe et ne te révèle pas pendant les 3 s qu'il a pour la lancer.",
+    "Sous 30 % de tes PV, ses autos font des dégâts magiques en plus avec le passif de Convergence parallèle. À bas PV, ne reste pas au corps à corps."
   ],
   "killWindow": [
     "Avant le 6 : Rush déphasé utilisé sans RéZonance sur toi, ou Convergence ratée. Combo de niveau 3 avec Embrasement.",
     "Après le 6 : Chronofracture utilisée. All-in complet, R2 en dernier : il ne peut plus remonter le temps pour effacer tes dégâts.",
-    "Il est bas et tu n'as pas vu son ultime : finis-le au Q et à l'Embrasement, et garde E2 et R2 pour son point d'arrivée."
+    "Il est bas et tu n'as pas vu son ultime : finis-le au Q et à l'Embrasement, et garde ton E et ton R2 pour son point d'arrivée."
   ],
   "enemyPlan": "Ekko veut gagner le niveau 1 avec Déluge de lames et RéZonance, puis placer Rush déphasé, auto et Rétrobang à chaque trade. Il pose Convergence parallèle là où tu vas te battre et y entre pour t'étourdir. Dès le 6, il plonge sans risque : si ça tourne mal, Chronofracture le ramène en arrière, le soigne et te blesse. Il pousse et roam autant que toi.",
   "track": [
@@ -60,7 +60,7 @@
     },
     {
       "key": "W",
-      "why": "Son seul étourdissement. Zone ratée ou expirée : 22 s au rang 1 où tu te bats où tu veux."
+      "why": "Son seul étourdissement. Zone ratée ou expirée : long cooldown (22 s au rang 1) où tu te bats où tu veux."
     },
     {
       "key": "E",
@@ -70,7 +70,7 @@
   "mistakes": [
     "Trader au corps à corps au niveau 1 contre son Déluge de lames : tu perds le premier échange et la priorité de la vague.",
     "Lancer R2 alors qu'il a encore Chronofracture : il remonte le temps juste avant, ton exécution part dans le vide et il revient soigné.",
-    "Rester dans le cercle de Convergence parallèle pour finir ton combo : il y entre, tu es étourdi et son combo te tue."
+    "Rester dans le cercle de Convergence parallèle pour finir ton combo : il y entre, t'étourdit et son combo te tue."
   ],
   "quiz": [
     {
@@ -92,6 +92,8 @@
     "opgg-ekko-mid-runes-26-24",
     "lolalytics-emerald-plus",
     "lol-wiki-ekko",
+    "wiki-akali-ability-data",
+    "anguish-mobafire-akali-26-24",
     "riot-patch-26-24"
   ]
 }

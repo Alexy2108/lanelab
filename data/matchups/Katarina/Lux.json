@@ -5,13 +5,13 @@
   "role": "mid",
   "patch": "26.24",
   "difficulty": 2,
-  "verdict": "Favorable : aucune mobilité et une seule défense, l'Entrave de lumière. Esquivée, tu la tues. Prise sous ta tour, c'est toi qui meurs.",
+  "verdict": "Favorable : aucune mobilité et une seule défense, l'Entrave de lumière. Esquivée, tu la tues. Si elle te touche sous ta tour, c'est toi qui meurs.",
   "keys": [
     "Garde deux sbires entre elle et toi : l'Entrave de lumière (Q) traverse la première cible et immobilise la deuxième.",
     "Entrave ratée ou lancée sur la vague : Shunpo (E) sur elle tout de suite, tu as 10 secondes sans contrôle en face.",
     "Anomalie radieuse (E) posée derrière toi : avance vers elle au lieu de reculer dans le ralentissement."
   ],
-  "danger": "Entrave de lumière (Q) : immobilisé, tu ne peux plus Shunpo et tu prends tout son combo, Anomalie radieuse, auto du passif et Éclat final dès le niveau 6.",
+  "danger": "Entrave de lumière (Q) : elle t'immobilise, plus de Shunpo, et tu prends tout son combo, Anomalie radieuse, auto du passif et Éclat final dès le niveau 6.",
   "window": "Entrave partie : 10 s de cooldown, elle n'a plus rien pour t'arrêter ni pour fuir. Dès le niveau 2 si elle la rate, all-in au niveau 3 avec Embrasement.",
   "setup": {
     "runes": "electrocute",
@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle harcèle à l'Anomalie radieuse (E) puis à l'auto. Chaque sort te marque avec Illumination (P) et son auto suivante fait exploser la marque : touché, sors de sa portée d'auto.",
+      "Niveau 1 : elle harcèle à l'Anomalie radieuse (E) puis à l'auto. Chaque sort te marque avec Illumination (P) et son auto suivante fait exploser la marque : si un sort te touche, sors de sa portée d'auto.",
       "Niveau 2 : si elle rate l'Entrave de lumière (Q), trade tout de suite. Q sur un sbire devant elle, Shunpo sur la dague, auto. Elle ne peut que reculer à pied.",
       "Niveau 3 : all-in avec Embrasement sur une Entrave ratée. Si elle dépense son Anomalie sur la vague, prends un trade court : sans ralentissement, elle ne peut pas te tenir à distance.",
       "Sous ta tour, ne reste jamais immobile pour un last-hit : c'est là qu'elle place l'Entrave, puis tout le reste. Bouge entre chaque sbire."
@@ -41,7 +41,7 @@
     "Trade court quand l'Entrave vient de partir : Q sur un sbire devant elle, Shunpo sur la dague, auto, W, et tu ressors avant qu'elle revienne.",
     "Entrave disponible : pas de Shunpo sur elle sans sbires entre vous. À bout portant, elle ne la rate pas.",
     "Si elle la lance quand tu es près d'elle, Shunpo sur un sbire à côté d'elle : tu esquives en restant à portée, et tu enchaînes.",
-    "L'Anomalie reste au sol quelques secondes avant d'exploser. Sors-en vers l'avant ou au Shunpo, et ne lui offre pas l'auto qui suit quand tu es marqué."
+    "L'Anomalie reste au sol quelques secondes avant d'exploser. Sors-en vers l'avant ou au Shunpo, et ne lui offre pas l'auto qui suit quand tu portes sa marque."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : Entrave ratée et elle sous les trois quarts de sa vie. All-in sans ultime, Embrasement dès le début, elle ne peut pas s'échapper.",
@@ -57,12 +57,12 @@
   "mistakes": [
     "Shunpo sur elle alors que l'Entrave est disponible et qu'aucun sbire ne vous sépare.",
     "Te croire à l'abri derrière un seul sbire : l'Entrave immobilise aussi la deuxième cible touchée.",
-    "Reculer en ligne droite dans l'Anomalie radieuse, ralenti, puis prendre l'Entrave et l'Éclat final derrière."
+    "Reculer en ligne droite dans l'Anomalie radieuse, subir le ralentissement, puis prendre l'Entrave et l'Éclat final derrière."
   ],
   "quiz": [
     {
       "q": "Combien de sbires faut-il entre Lux et toi pour être à l'abri de l'Entrave de lumière ?",
-      "a": "Deux. L'Entrave immobilise jusqu'à deux unités : elle traverse la première cible et s'arrête sur la deuxième. Derrière un seul sbire, tu es pris."
+      "a": "Deux. L'Entrave immobilise jusqu'à deux unités : elle traverse la première cible et s'arrête sur la deuxième. Derrière un seul sbire, elle t'atteint quand même."
     },
     {
       "q": "Niveau 3, Lux vient de rater son Entrave. Que fais-tu ?",

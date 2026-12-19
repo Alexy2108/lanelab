@@ -65,7 +65,7 @@
     }
   ],
   "quiz": [
-    { "q": "Leur mid utilise son Saut éclair à 9:15 pour t'échapper. Que fais-tu de cette information ?", "a": "Tu la notes : il revient vers 14:15. D'ici là, il est tuable sur chaque all-in et chaque gank. Tu pingues ton jungler et tu joues agressif dès que son sort de fuite est parti." },
+    { "q": "Leur mid utilise son Saut éclair à 9:15 pour t'échapper. Que fais-tu de cette information ?", "a": "Tu la notes : il revient vers 14:15. D'ici là, il est tuable sur chaque all-in et chaque gank. Tu pingues ton jungler et tu passes à l'offensive dès que son sort de fuite est parti." },
     { "q": "Tu joues Zed. Leur mage a un Sablier de Zhonya disponible, leur ADC n'a aucun objet défensif. Sur qui poses-tu Marque de la mort ?", "a": "Sur l'ADC. Le Sablier annule ta marque : une cible qui l'a coûte deux passages. Tu prends celle que tu tues en un." },
     { "q": "Malphite vient de rater Force indomptable sur ton équipe. Que proposes-tu ?", "a": "De forcer tout de suite un combat ou un objectif. Son ultime a 130 secondes de cooldown au rang 1 : leur équipe n'a plus son engage." },
     { "q": "En teamfight, leur carry est derrière deux contrôles et leur support vient d'utiliser tous ses sorts devant toi. Quelle cible prends-tu ?", "a": "Le support. Il est atteignable et tuable maintenant. Le carry ne passe pas la première question : tu ne peux pas l'atteindre sans prendre les contrôles." },

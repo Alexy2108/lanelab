@@ -11,7 +11,7 @@
     "Sors du nuage dès qu'elle le pose : dedans tu ne peux ni la voir ni la cibler. Reviens quand il disparaît.",
     "Tant qu'elle a son shuriken ou son ultime, ton Shunpo (E) sert à esquiver, pas à engager."
   ],
-  "danger": "Maîtrise absolue (R) au niveau 6 : une ruée ciblée sur toi, puis une seconde 2,5 s après, d'autant plus forte que tu es bas en PV. Entamé, tu restes loin d'elle.",
+  "danger": "Maîtrise absolue (R) au niveau 6 : une ruée ciblée sur toi, puis une seconde 2,5 s après, d'autant plus forte que tes PV sont bas. S'ils baissent, tu restes loin d'elle.",
   "window": "Le nuage vient de se dissiper et son shuriken est parti, les deux en cooldown : sans nuage ni ruée, c'est une mêlée fragile. Trade avant le retour de l'un des deux.",
   "setup": {
     "runes": "conqueror-resolve",
@@ -50,11 +50,11 @@
     "Après le niveau 6 : il faut en plus que son ultime soit en cooldown. Avec ses deux ruées disponibles, elle retourne le combat ou s'en va.",
     "Avant le 6, shuriken raté puis nuage posé pour fuir : attends à la sortie du nuage avec une dague prête. Elle en ressort sans aucun sort de fuite."
   ],
-  "enemyPlan": "Akali te poke à la Vague de kunais quand tu viens last-hit, puis sort du cercle pour placer son auto renforcée. Elle attend ton Shunpo : dès qu'il est parti, tu ne peux plus esquiver son shuriken. Elle pose son nuage pour annuler ta riposte et recharger son énergie. Au niveau 6, elle te plonge dessus avec l'ultime dès que tu es entamé.",
+  "enemyPlan": "Akali te poke à la Vague de kunais quand tu viens last-hit, puis sort du cercle pour placer son auto renforcée. Elle attend ton Shunpo : dès qu'il est parti, tu ne peux plus esquiver son shuriken. Elle pose son nuage pour annuler ta riposte et recharger son énergie. Au niveau 6, elle te plonge dessus avec l'ultime dès que tes PV baissent.",
   "track": [
     { "key": "W", "why": "Tant qu'il est disponible, elle annule n'importe quel trade. Une fois le nuage dissipé, tu as ta seule vraie fenêtre de la lane." },
     { "key": "E", "why": "Shuriken disponible : reste derrière tes sbires et garde Shunpo pour l'esquiver. Parti : elle n'a plus de ruée hors ultime." },
-    { "key": "R", "why": "Disponible, elle te tue dès que tu es entamé. Utilisé, son cooldown est bien plus long que celui de ton Lotus mortel." }
+    { "key": "R", "why": "Disponible, elle te tue dès que tes PV baissent. Utilisé, son cooldown est bien plus long que celui de ton Lotus mortel." }
   ],
   "mistakes": [
     "Rester dans le nuage pour la chercher : tu ne peux pas la cibler, elle enchaîne Q et autos renforcées sur toi.",
@@ -72,7 +72,7 @@
     },
     {
       "q": "Niveau 6 : elle vient de te traverser avec la première ruée de son ultime. À quoi sert ton Shunpo ?",
-      "a": "À esquiver la seconde ruée, disponible 2,5 s après la première. Elle part en ligne droite et frappe plus fort si tu es bas en PV : Shunpo sur une dague ou un sbire loin d'elle."
+      "a": "À esquiver la seconde ruée, disponible 2,5 s après la première. Elle part en ligne droite et frappe plus fort si tes PV sont bas : Shunpo sur une dague ou un sbire loin d'elle."
     }
   ],
   "sources": [

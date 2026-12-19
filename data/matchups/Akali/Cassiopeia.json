@@ -8,10 +8,10 @@
   "verdict": "Skill matchup en lane, stats pour toi (56,7 %, peu de parties) : esquive Bombe nocive (Q) et elle est faible. N'entre jamais avec Miasmes (W) prêt.",
   "keys": [
     "Esquive Bombe nocive (Q), qui tombe après un court délai. Sans poison sur toi, Morsure fatale (E) fait peu et ne la soigne pas.",
-    "Dans Miasmes (W), plus aucune ruée : ni E1, ni E2, ni R. Pose ton nuage, sa Morsure ciblée ne te vise plus.",
+    "Dans Miasmes (W), ni ruée ni Saut éclair : ni E1, ni E2, ni R. Pose ton nuage, sa Morsure ciblée ne te vise plus.",
     "Regard de la Méduse (R) n'étourdit que si tu lui fais face : quand elle le lance, tourne-lui le dos."
   ],
-  "danger": "Miasmes (W) puis Regard de la Méduse (R) : inerte et ralenti, puis étourdi 2 s si tu lui fais face. Morsure fatale (E) en boucle, et tu n'as plus de ruée.",
+  "danger": "Miasmes (W) puis Regard de la Méduse (R) : ni ruée ni Saut éclair, puis 2 s d'étourdissement si tu lui fais face. Et Morsure fatale (E) en boucle.",
   "window": "Miasmes (W) parti, long cooldown (24 s au rang 1), et Bombe nocive (Q) esquivée : trade ou all-in. Après le 6, attends aussi son ultime, ou entre dos à elle.",
   "setup": {
     "runes": "electrocute",
@@ -24,13 +24,13 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Bombe nocive (Q) tombe 0,4 s après le lancer dans un petit cercle. Bouge dès que tu le vois et last-hit à la Vague de kunais (Q). Chaque Bombe prise te coûte une grosse part de ta vie.",
-      "Empoisonné, recule hors de portée de Morsure fatale (E) pendant les 3 s du poison : c'est sur une cible empoisonnée qu'elle fait ses dégâts et qu'elle se soigne.",
-      "Si elle pousse et s'avance loin de sa tour, punis-la : E1, E2, Q, auto. Sans dash, elle ne fuit qu'à pied, mais garde ton W pour son Miasmes (W).",
-      "Ne compte pas sur son mana pour l'user : elle en manque rarement. Force le trade quand elle sort de position, pas quand tu crois qu'elle est à sec."
+      "Niveau 1 : Bombe nocive (Q) tombe 0,4 s après le lancer dans un petit cercle. Bouge dès que tu le vois et last-hit à la Vague de kunais (Q). Chaque Bombe prise, ce sont 3 s de Morsures renforcées.",
+      "Sous poison, recule hors de portée de Morsure fatale (E) pendant les 3 s du poison : c'est sur une cible empoisonnée qu'elle fait ses dégâts et qu'elle se soigne.",
+      "Si elle pousse et s'avance loin de sa tour, punis-la : E1, E2, Q, auto. Sans dash, elle ne fuit qu'à pied, plus vite si sa Bombe vient de te toucher. Garde ton W pour ses Miasmes (W).",
+      "Sa Bombe porte à 850, sa Morsure à 700 : pour te toucher, elle doit s'avancer. Trade quand elle le fait sans Miasmes prêt, jamais en allant la chercher sous sa tour."
     ],
     "mid": [
-      "Niveau 6 : Regard de la Méduse (R) est un cône de 850 devant elle, avec 0,5 s d'incantation. Face à elle, tu es étourdi 2 s. Dos tourné, tu es seulement ralenti 2 s.",
+      "Niveau 6 : Regard de la Méduse (R) est un cône de 850 devant elle, avec 0,5 s d'incantation. Face à elle : 2 s d'étourdissement. Dos tourné : 2 s de ralentissement seulement.",
       "All-in seulement Miasmes parti : E1, E2, Q, auto, R1, W, Q, R2. Dans ton nuage, sa Morsure ne te vise plus, mais sa Bombe et son ultime te touchent toujours.",
       "Elle n'a ni dash ni bottes. Pousse au Q et va jouer avec ton jungler : elle te suit mal, et ses Miasmes ne servent à rien si elle n'est pas là.",
       "Embrasement réduit les soins de sa Morsure fatale, et l'actif de la Pistolame Hextech l'empêche de reprendre de la distance. Garde les deux pour la fin de l'all-in."
@@ -68,21 +68,21 @@
   ],
   "mistakes": [
     "Lancer E2 ou R1 sur elle avec Miasmes prêt : elle le pose sous toi et tu ne peux plus ressortir.",
-    "Lui faire face quand elle lance son ultime : dos tourné, tu n'es que ralenti.",
+    "Lui faire face quand elle lance son ultime : dos tourné, il ne fait que te ralentir.",
     "Rester immobile pour un last-hit : sa Bombe tombe après un court délai, et chaque poison active ses Morsures."
   ],
   "quiz": [
     {
       "q": "Cassiopeia pose Miasmes (W) sous toi. Que fais-tu ?",
-      "a": "Tu ne peux plus faire de ruée. Pose Linceul nébuleux (W) : sa Morsure fatale (E) est ciblée et ne te vise plus invisible. Sors du poison à pied avec la vitesse du W."
+      "a": "Plus de ruée ni de Saut éclair. Pose Linceul nébuleux (W) : sa Morsure fatale (E) est ciblée et ne te vise plus invisible. Sors du poison à pied avec la vitesse du W."
     },
     {
       "q": "Niveau 6, elle lance Regard de la Méduse (R). Comment l'éviter ?",
-      "a": "Tourne-lui le dos pendant les 0,5 s d'incantation : face à elle, tu es étourdi 2 s, de dos seulement ralenti. Ou sors du cône de 850 devant elle."
+      "a": "Tourne-lui le dos pendant les 0,5 s d'incantation : face à elle, il t'étourdit 2 s, de dos il te ralentit seulement. Ou sors du cône de 850 devant elle."
     },
     {
       "q": "Quand l'all-in est-il ouvert contre elle ?",
-      "a": "Miasmes parti et Bombe nocive (Q) esquivée. Après le 6, son ultime doit être parti aussi. Sans dash, elle ne fuit pas : E1, E2, Q, auto, R2 en dernier, Embrasement contre ses soins."
+      "a": "Miasmes parti et Bombe nocive (Q) esquivée. Après le 6, son ultime doit être parti aussi. Sans dash, elle fuit mal : E1, E2, Q, auto, R2 en dernier, Embrasement contre ses soins."
     }
   ],
   "sources": [

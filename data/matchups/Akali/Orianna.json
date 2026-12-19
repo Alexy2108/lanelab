@@ -28,7 +28,7 @@
     ],
     "mid": [
       "Niveau 6 : Ordre : Onde de choc (R) attire et étourdit tout autour de la sphère. Tant qu'elle l'a, trade court sans R1. Dès qu'elle la lance sur un gank ou sur la vague, all-in.",
-      "Sous ta tour, ne farme pas groupée avec tes sbires près de la sphère : elle peut t'attirer avec la vague d'une seule Onde de choc.",
+      "Sous ta tour, ne farme pas au milieu de tes sbires près de la sphère : elle peut t'attirer avec la vague d'une seule Onde de choc.",
       "Ne la laisse pas freeze devant sa tour, c'est sa zone sûre. Casse le freeze en poussant au Q, puis roam : elle n'a aucun dash pour te suivre.",
       "Sphère posée sur elle avec Ordre : Protection (E) : ton E2 et ton auto arrivent dans sa Dissonance. Attends qu'elle relance la sphère ailleurs avant d'entrer."
     ],
@@ -49,7 +49,7 @@
     "Niveau 6 et après : même situation, et Onde de choc en cooldown. E1, E2, Q, auto, R1 côté tour, W, Q, R2 en dernier : rien ne coupe plus tes ruées.",
     "Elle vient de lancer Onde de choc sur un gank ou sur la vague : tu as 110 s au rang 1 pour la tuer avec ton ultime."
   ],
-  "enemyPlan": "Orianna te frappe à la sphère et à l'auto chaque fois que tu approches d'un sbire, pousse la vague et te garde basse en PV. Elle garde la sphère sur elle ou entre vous pour punir ton E2 : Dissonance pour te ralentir, puis, dès le 6, Onde de choc dès que tu arrives sur elle. Elle freeze devant sa tour pour te forcer à avancer.",
+  "enemyPlan": "Orianna te frappe à la sphère et à l'auto chaque fois que tu approches d'un sbire, pousse la vague et garde tes PV bas. Elle garde la sphère sur elle ou entre vous pour punir ton E2 : Dissonance pour te ralentir, puis, dès le 6, Onde de choc dès que tu arrives sur elle. Elle freeze devant sa tour pour te forcer à avancer.",
   "track": [
     {
       "key": "R",
@@ -65,7 +65,7 @@
     }
   ],
   "mistakes": [
-    "E2 ou R1 sur elle avec la sphère sur elle et son ultime prêt : attirée, étourdie, tu perds tout ton combo.",
+    "E2 ou R1 sur elle avec la sphère sur elle et son ultime prêt : elle t'attire, t'étourdit, et tu perds tout ton combo.",
     "Farmer à côté de la sphère posée : Dissonance te blesse et te ralentit, et la sphère suivante tombe sur toi.",
     "Laisser arriver le late sans avance : ses teamfights pèsent de plus en plus. Prends tes kills entre les niveaux 3 et 9."
   ],

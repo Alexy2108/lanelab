@@ -7,12 +7,12 @@
   "difficulty": 3,
   "verdict": "Skill matchup (49,2 %) : il te poke de très loin, mais il n'a ni dash ni bouclier. Tout se joue sur Dislocation tectonique : ratée, il meurt.",
   "keys": [
-    "Place-toi en diagonale : Fission du plasma (Q) part tout droit puis se divise à angle droit, et ralentit fort.",
+    "Fission du plasma (Q) se divise à angle droit sur le sbire touché : ne te tiens pas à côté du sbire visé, mais derrière ce sbire.",
     "Fais-lui rater Dislocation tectonique (E), 12 s au rang 1, puis all-in : il n'a ni dash ni bouclier.",
     "Il vide ses deux Ouverture de faille (W) sur la vague : c'est ton trade, il ne lui reste que son Q."
   ],
-  "danger": "Dislocation tectonique (E) : une zone qui tombe après un court délai, te projette et t'étourdit 0,75 s. Touchée, tu prends son combo et les dégâts bruts de son passif.",
-  "window": "Dislocation tectonique ratée ou utilisée : 12 s au rang 1 sans contrôle, avec le Saut éclair pour seule fuite. Pendant son rayon, il ne bouge plus.",
+  "danger": "Dislocation tectonique (E) : zone qui tombe après un court délai, te projette et t'étourdit 0,75 s. S'il te touche, son combo suit, avec les dégâts bruts du passif.",
+  "window": "Dislocation tectonique ratée ou utilisée : un peu moins de 12 s au rang 1 sans contrôle dur, et aucun dash pour fuir. Pendant son rayon, il ne bouge plus.",
   "setup": {
     "runes": "electrocute",
     "summoners": [
@@ -24,34 +24,34 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il poke avec Fission du plasma (Q) et Ouverture de faille (W) de bien plus loin que ta Vague de kunais (Q). Farme en diagonale par rapport à lui, pas dans l'axe de ta vague : c'est là que partent les deux moitiés du Q.",
+      "Niveaux 1 et 2 : Fission du plasma (Q) et Ouverture de faille (W) portent à 1050, ta Vague de kunais (Q) à 550. Ne reste pas à côté du sbire qu'il vise : son Q s'y divise et les deux moitiés partent sur les côtés.",
       "Ouverture de faille a deux charges qui reviennent lentement. S'il vient de poser les deux sur la vague, il ne lui reste que son Q pour te répondre : avance et trade.",
-      "Niveaux 2 et 3 : ton meilleur moment si son E est raté ou pas encore appris. E1 quand il est sorti de sa vague, E2, Q, auto, W, Q, et Embrasement s'il est entamé.",
+      "Niveau 3 : ton meilleur moment si son E est raté ou pas encore appris. E1 quand il est sorti de sa vague, E2, Q, auto, W, Q, et Embrasement s'il est entamé.",
       "Trois touches de ses sorts déclenchent Décomposition organique (P), des dégâts bruts. Après deux touches, sors de sa portée quelques secondes au lieu de rester devant lui."
     ],
     "mid": [
-      "Niveau 6 : s'il te touche avec Dislocation tectonique, il enchaîne W, Q et Désintégrateur de formes de vie (R), un rayon canalisé qui passe en dégâts bruts une fois que son passif t'a marquée. Tout dépend encore de son E.",
+      "Niveau 6 : s'il te touche avec Dislocation tectonique, il enchaîne W, Q et Désintégrateur de formes de vie (R), un rayon canalisé qui fait des dégâts bruts si son passif vient d'exploser sur toi. Tout dépend encore de son E.",
       "Pendant son rayon, il ne bouge plus et ne lance rien sans couper le rayon. S'il canalise à ta portée avec son E déjà parti, R1 sur lui, puis ton combo.",
       "Son E en cooldown au niveau 6 : all-in complet, E1, E2, Q, auto, R1, W, Q, R2. Il n'a ni dash, ni bouclier, ni soin.",
       "Il pousse fort de loin. Prends ta vague avant de roam : sinon il prend tes plaques sans le moindre risque."
     ],
     "late": [
-      "En teamfight, il reste loin derrière et canalise son rayon sur le groupe. Arrive par le flanc pendant qu'il canalise ou juste après son E : il ne peut pas fuir.",
+      "En teamfight, il reste loin derrière et canalise son rayon sur le groupe. Arrive par le flanc pendant qu'il canalise ou juste après son E : il n'a aucun dash pour fuir.",
       "S'il garde Dislocation tectonique pour ton entrée, prends d'abord une autre cible hors de sa portée, puis reviens sur lui avec tes sorts revenus."
     ]
   },
   "trading": [
-    "Aucun de ses sorts n'est ciblé : chaque sort esquivé est un trade gagné. Juste après un Q raté, 7 s de cooldown : Q, sors du cercle, auto renforcée.",
+    "Aucun de ses sorts n'est ciblé : chaque sort esquivé est un trade gagné. Juste après un Q raté, un peu moins de 7 s de cooldown : Q, sors du cercle, auto renforcée.",
     "Il nettoie sa vague avec ses deux failles. Ne reste pas dans la ligne, et trade pendant qu'il farme : il regarde ses sbires, pas toi.",
     "Ton nuage ne te protège pas de lui : tous ses sorts sont des lignes et des zones. Utilise ton W pour te replacer et esquiver, pas pour encaisser.",
     "Ne lance pas l'all-in avec ton E en cooldown : sans lui, tu ne peux ni sortir de sa Dislocation ni rester sur lui."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : Dislocation tectonique ratée ou pas encore apprise. All-in sans ultime avec Embrasement : il n'a que le Saut éclair.",
+    "Niveaux 3 à 5 : Dislocation tectonique ratée ou pas encore apprise. All-in sans ultime avec Embrasement : sans dash, il ne fuit qu'au Saut éclair ou en te ralentissant au Q.",
     "Niveau 6 : son E en cooldown, ou lui en train de canaliser son rayon avec son E déjà parti. Combo complet, R2 en dernier.",
     "Il n'a plus son Saut éclair : même avec son E prêt, approche pour le lui faire lancer, esquive-le sur le côté, puis tue-le."
   ],
-  "enemyPlan": "Vel'Koz veut te tenir à distance avec Fission du plasma et Ouverture de faille, empiler trois touches pour les dégâts bruts de son passif et pousser la vague sous ta tour. Il garde Dislocation tectonique pour ton E2 ou ton R1 : projetée en l'air, tu prends tout, et après 6 son rayon te finit.",
+  "enemyPlan": "Vel'Koz veut te tenir à distance avec Fission du plasma et Ouverture de faille, empiler trois touches pour les dégâts bruts de son passif et pousser la vague sous ta tour. Il garde Dislocation tectonique pour ton E2 ou ton R1 : en l'air, tu prends tout, et après 6 son rayon te finit.",
   "track": [
     {
       "key": "E",
@@ -67,9 +67,9 @@
     }
   ],
   "mistakes": [
-    "Arriver sur lui en ligne droite avec son E prêt : la zone tombe où tu atterris et tu es étourdie au milieu de son combo.",
+    "Arriver sur lui en ligne droite avec son E prêt : la zone tombe où tu atterris et l'étourdissement te laisse au milieu de son combo.",
     "Rester dans son poke sans W ni E de prêt : tu ne peux plus l'approcher et tu finis par recall sans avoir joué.",
-    "Farmer alignée derrière tes sbires : son Q se divise à angle droit et te touche à côté de la vague."
+    "Farmer à côté du sbire qu'il vise : son Q se divise sur le sbire, et une moitié part droit sur toi."
   ],
   "quiz": [
     {
@@ -77,8 +77,8 @@
       "a": "Tu entres : R1 ou E2 sur lui, puis ton combo. Il ne bouge pas pendant le rayon et n'a ni dash ni bouclier. S'il coupe le rayon, son E est toujours en cooldown."
     },
     {
-      "q": "Où te placer face à Fission du plasma ?",
-      "a": "En diagonale : le projectile part tout droit puis se divise en deux à angle droit quand il touche un ennemi ou qu'il le réactive. Chaque moitié ralentit fort."
+      "q": "Où te placer face à Fission du plasma (Q) ?",
+      "a": "Derrière un sbire, dans l'axe de son tir : le Q s'arrête sur le sbire et ses deux moitiés partent à angle droit, sur les côtés. Jamais à côté du sbire visé. Il peut aussi le diviser plus tôt en le réactivant."
     },
     {
       "q": "Niveau 3, il vient de poser ses deux Ouverture de faille sur la vague. Que fais-tu ?",
@@ -89,6 +89,7 @@
     "mobatrainer-akali",
     "daito-mobafire-akali",
     "lol-wiki-velkoz",
+    "anguish-mobafire-akali-26-24",
     "lolalytics-emerald-plus"
   ]
 }

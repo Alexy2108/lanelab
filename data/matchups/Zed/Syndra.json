@@ -38,25 +38,25 @@
     "late": [
       "En teamfight, elle garde son E pour celui qui plonge sur elle. Attends de le voir partir sur ton tank, puis Marque de la mort depuis le flanc : c'est une cible sans dash.",
       "Garde un œil sur son ultime : s'il part sur un allié, elle n'a plus son burst ciblé pour toi. S'il est prêt, entre avec assez de PV et réponds-lui par ta Marque de la mort.",
-      "Plus tard, son passif améliore son E : il ralentit fortement tous ceux qu'il repousse. Sans W pour ressortir, tu n'en sors pas : garde-le jusqu'à ce que son E soit parti."
+      "Plus tard, son passif améliore son E : il ralentit fortement tous ceux qu'il repousse. Sans W pour ressortir, tu restes dans son combo : garde-le jusqu'à ce que son E soit parti."
     ]
   },
   "trading": [
     "Trade W, E, Q juste après une sphère lancée sur la vague : son Q a 7 s de cooldown, il ne lui reste que Force de la volonté (W) pour te répondre.",
-    "Son E est prêt : ne réactive pas le W pour aller sur elle. Elle te repousse à l'arrivée, et avec une sphère derrière toi tu es étourdi au milieu de son combo.",
+    "Son E est prêt : ne réactive pas le W pour aller sur elle. Elle te repousse à l'arrivée, et avec une sphère derrière toi, elle t'étourdit au milieu de son combo.",
     "Force de la volonté te ralentit 1,5 s : recule au lieu de forcer, sa sphère suivante devient presque sûre pendant ce temps.",
     "Elle rate son étourdissement ou lance le E sur la vague : 17 s au rang 1 sans contrôle dur. W sur elle, réactive, E, Q, autos et Embrasement."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : E parti et elle sous 60 % de ses PV. W, réactive, E, Q, autos et Embrasement : sans dash, elle n'a que Saut éclair et le ralentissement de son W pour fuir.",
     "Niveau 6 : E en cooldown, ou en réponse à son R. Marque de la mort, auto, E, Q, Embrasement, puis retour sur ton ombre pendant que la marque explose.",
-    "Elle a lancé son R ailleurs, sur ton jungler ou sur un roam : 120 s au rang 1 sans burst ciblé. C'est le moment de forcer, même un peu entamé."
+    "Elle a lancé son R ailleurs, sur ton jungler ou sur un roam : 120 s au rang 1 sans burst ciblé. C'est le moment de forcer, même avec quelques PV en moins."
   ],
-  "enemyPlan": "Syndra veut te descendre à distance aux sphères et aux autos pour que tu n'aies jamais assez de PV pour entrer. Elle garde Dispersion des faibles pour le moment où tu réactives ton ombre ou réapparais derrière elle : repoussé, étourdi par une sphère, puis Déchaînement de puissance ciblé avec toutes les sphères au sol.",
+  "enemyPlan": "Syndra veut te descendre à distance aux sphères et aux autos pour que tu n'aies jamais assez de PV pour entrer. Elle garde Dispersion des faibles pour le moment où tu réactives ton ombre ou réapparais derrière elle : elle te repousse, sa sphère t'étourdit, puis Déchaînement de puissance part avec toutes les sphères au sol.",
   "track": [
     {
       "key": "E",
-      "why": "Son seul contrôle dur et sa seule défense. Parti, elle est immobile pendant 17 s au rang 1 : tu entres."
+      "why": "Son seul contrôle dur et sa meilleure défense. Parti, elle n'a ni contrôle dur ni dash pendant 17 s au rang 1 : tu entres."
     },
     {
       "key": "R",

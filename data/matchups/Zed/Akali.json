@@ -12,7 +12,7 @@
     "Prends le Brouilleur oraculaire avant le 6 : il montre sa silhouette dans le nuage, et tes Q et E l'y touchent."
   ],
   "danger": "Lancer acrobatique (E) quand ton W est en cooldown : elle te marque, revient sur toi et te finit. Au 6, la seconde ruée de Maîtrise absolue (R) exécute une cible basse.",
-  "window": "Nuage dissipé et shuriken lancé : environ 25 s sans Linceul nébuleux (W) au rang 1 et 16 s sans E. Trade W, E, Q, ou all-in si elle est déjà entamée.",
+  "window": "Nuage dissipé : encore 20 s sans Linceul nébuleux (W) au rang 1. Shuriken lancé : 16 s sans E. Trade W, E, Q, ou all-in si elle est déjà entamée.",
   "setup": {
     "runes": "first-strike",
     "summoners": [
@@ -31,7 +31,7 @@
       "Premier retour : Brouilleur oraculaire si tu ne l'as pas déjà. Ne force rien avant le Cyclosabre voltaïque : c'est lui qui rend ton poke dangereux pour elle."
     ],
     "mid": [
-      "Niveau 6 : son all-in devient mortel. Elle te marque au E, revient, puis R1 et R2 quand tu es bas. Entamé et sans W, recule sous ta tour : la seconde ruée frappe d'autant plus fort que tu as perdu de PV.",
+      "Niveau 6 : son all-in devient mortel. Elle te marque au E, revient, puis R1 et R2 quand tu es bas. PV entamés et sans W, recule sous ta tour : plus il te manque de PV, plus la seconde ruée frappe fort.",
       "Ton all-in : W et E d'Akali partis, elle vers 60 % de ses PV. Marque de la mort (R) depuis un endroit sûr, Embrasement, et garde ton W pour après ton retour.",
       "Elle attend ton retour sur l'ombre du R pour te lancer son E. Si son shuriken est prêt, reviens seulement avec ton W disponible, ou reste dehors.",
       "Une fois le Cyclosabre voltaïque fini, poke-la à chaque vague : elle doit venir au contact pour te toucher, toi non. Pousse et roam quand son ultime est en cooldown."
@@ -51,13 +51,13 @@
   "killWindow": [
     "Avant le 6 : nuage et shuriken en cooldown, elle sous la moitié de ses PV, ton W prêt. W, E, Q, auto et Embrasement : il ne lui reste que Saut éclair pour fuir.",
     "Au 6 : W et E d'Akali utilisés, elle vers 60 %. R depuis un endroit sûr, combo, Embrasement, puis retour sur ton ombre si elle survit : sans shuriken, elle ne t'y attend pas.",
-    "Elle rate son shuriken en voulant engager : c'est 16 s sans ruée au rang 1. Si son nuage est déjà parti, c'est le moment de l'all-in."
+    "Elle rate son shuriken en voulant engager : 16 s sans Lancer acrobatique au rang 1, à compter du lancer. Si son nuage est déjà parti, c'est le moment de l'all-in."
   ],
   "enemyPlan": "Akali reste derrière ses sbires pour affaiblir ton shuriken et attend que ton Ombre vivante parte. Sans W, elle te marque au Lancer acrobatique, revient sur toi et te finit aux kunais et aux autos. Son nuage annule ta riposte. Au 6, elle t'attend au retour de ta Marque de la mort avec son E, puis plonge avec son ultime dès que tu es bas.",
   "track": [
     {
       "key": "W",
-      "why": "Nuage prêt : elle annule ton trade et tu ne peux pas la cibler. Dissipé : environ 25 s au rang 1 où tes sorts la touchent à découvert."
+      "why": "Nuage prêt : elle annule ton trade et tu ne peux pas la cibler. Dissipé : 20 s au rang 1 où tes sorts la touchent à découvert."
     },
     {
       "key": "E",

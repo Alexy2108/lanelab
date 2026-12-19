@@ -9,10 +9,10 @@
   "keys": [
     "N'entre qu'après un Tourment, peur, œil ou mâchoires : ils partagent le cooldown de son Sujet : Tourments (E), 12 s au rang 1.",
     "Poke W, E, Q quand ses Désastres, les sorts de son Q, viennent de partir : sans dash, il n'esquive pas tes deux shurikens.",
-    "Touché par deux de ses sorts, sors tout de suite de la Signature du Visionnaire (P) qui apparaît sous toi."
+    "Deux de ses sorts t'ont touché : sors tout de suite de la Signature du Visionnaire (P) qui apparaît sous toi."
   ],
-  "danger": "Visage effroyable (EQ) : une peur en ligne, arrêtée par le premier ennemi touché. Effrayé, tu ne lances plus rien, ni W ni retour de R, et il enchaîne ses Désastres.",
-  "window": "Un Tourment parti, peur, œil ou mâchoires : 12 s au rang 1 sans contrôle. W, E, Q, ou R s'il est entamé : il n'a aucun dash. Ses Désastres partis aussi, c'est gratuit.",
+  "danger": "Visage effroyable (EQ) : une peur en ligne, arrêtée par le premier ennemi touché. Sous la peur, tu ne lances plus rien, ni W ni retour de R, et il enchaîne ses Désastres.",
+  "window": "Tourment parti (peur, œil ou mâchoires) : 12 s au rang 1 sans peur ni immobilisation. W, E, Q, ou R s'il est entamé : il n'a aucun dash. Désastres partis aussi : gratuit.",
   "setup": {
     "runes": "first-strike",
     "summoners": [
@@ -33,7 +33,7 @@
     "mid": [
       "Niveau 6 : Vision de désespoir (R) s'accroche au premier champion touché, le ralentit de plus en plus pendant 3 s, puis explose. Esquive le tir sur le côté.",
       "Ta Marque de la mort seulement quand un Tourment est parti. Sinon tu apparais à côté de lui, il te fait peur à bout portant, et tu ne peux plus revenir sur ton ombre.",
-      "Œil des abysses (EW) : un œil posé au sol vise le champion le plus proche, puis tire une immobilisation. Immobilisé, ton W ne t'échange plus : reste loin de l'œil.",
+      "Œil des abysses (EW) : un œil posé au sol vise le champion le plus proche, puis tire une immobilisation. Sous immobilisation, ton W ne t'échange plus : reste loin de l'œil.",
       "Il nettoie la vague de loin au Champ de lave (QE). Avec le Cyclosabre voltaïque, prends la vague et descends bot quand il a dépensé son Tourment : sans dash, il te suit mal."
     ],
     "late": [
@@ -45,12 +45,12 @@
     "Poke W, E, Q quand ses Désastres viennent de partir : il n'a ni dash ni moyen d'esquiver tes deux shurikens.",
     "Arrive de biais, un sbire dans l'axe : Visage effroyable s'arrête sur le premier ennemi touché.",
     "Ne reste pas à mi-distance à encaisser Feu dévastateur et Éclair enflammé (QW). Sois hors de sa portée, ou sur lui quand le Tourment est parti.",
-    "Éclair enflammé tombe après un délai et fait plus mal à une cible isolée ou immobilisée. Bouge dès que tu vois la zone, surtout quand tu es entamé."
+    "Éclair enflammé tombe après un délai et fait plus mal à une cible isolée ou immobilisée. Bouge dès que tu vois la zone, surtout à bas PV."
   ],
   "killWindow": [
     "Avant le 6 : Tourment parti et lui sous la moitié. W, E, Q, auto : il lui reste l'Étang (WW), un bouclier de zone, et le Ruisseau (WQ) pour courir.",
     "Après le 6 : Tourment parti. R, auto, E, Q, puis retour sur ton ombre de R. Avec Purge prête, tu peux forcer même s'il garde la peur : purge et termine.",
-    "Il rate Visage effroyable sur toi : 12 s au rang 1 sans contrôle. C'est ta meilleure fenêtre de la lane, ne la laisse pas passer."
+    "Il rate Visage effroyable sur toi : 12 s au rang 1 sans peur ni immobilisation. C'est ta meilleure fenêtre de la lane, ne la laisse pas passer."
   ],
   "enemyPlan": "Hwei veut te tenir à distance : poke au Feu dévastateur, vague poussée au Champ de lave, et un Tourment gardé pour le moment où tu engages. S'il te fait peur ou t'immobilise, il enchaîne Éclair enflammé et sa Signature. Au 6, il t'accroche Vision de désespoir pour te ralentir, et il attend ta Marque de la mort pour te faire peur à l'arrivée.",
   "track": [

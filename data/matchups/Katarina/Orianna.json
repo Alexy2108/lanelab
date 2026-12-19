@@ -49,16 +49,16 @@
     "Niveau 6 et après : même situation, et son Onde de choc en cooldown. Ramasse tes dagues, puis Lotus mortel : elle n'a plus rien pour couper la canalisation.",
     "Elle vient d'utiliser Onde de choc sur un gank ou une escarmouche : tu as plus d'une minute et demie au rang 1 pour la tuer avec ton ultime."
   ],
-  "enemyPlan": "Orianna te frappe à l'auto et à la sphère chaque fois que tu approches d'un sbire, pousse la vague sous ta tour et te garde bas en PV. Elle laisse la sphère sur elle ou entre vous deux pour punir ton Shunpo : Dissonance pour te ralentir, puis, à partir du niveau 6, Onde de choc dès que tu arrives sur elle ou que tu canalises.",
+  "enemyPlan": "Orianna te frappe à l'auto et à la sphère chaque fois que tu approches d'un sbire, pousse la vague sous ta tour et garde tes PV bas. Elle laisse la sphère sur elle ou entre vous deux pour punir ton Shunpo : Dissonance pour te ralentir, puis, à partir du niveau 6, Onde de choc dès que tu arrives sur elle ou que tu canalises.",
   "track": [
     { "key": "Q", "why": "Sphère lancée : quelques secondes sans poke et une sphère loin d'elle. C'est ta fenêtre pour Shunpo, à condition d'arriver loin de la sphère." },
     { "key": "R", "why": "Prête, elle coupe ton Lotus mortel et te tue derrière. Utilisée, elle n'a plus rien pour couper ta canalisation : all-in avec l'ultime." },
     { "key": "E", "why": "Son bouclier, et le moyen de ramener la sphère sur elle. Utilisé, la sphère reste où elle est pendant ton trade." }
   ],
   "mistakes": [
-    "Lancer le Lotus mortel alors qu'elle a Onde de choc : tu es attiré, étourdi, et l'ultime est perdu.",
+    "Lancer le Lotus mortel alors qu'elle a Onde de choc : elle t'attire, t'étourdit, et l'ultime est perdu.",
     "Aller ramasser une dague posée près de la sphère, ou Shunpo sur Orianna quand la sphère est sur elle.",
-    "Last-hit au corps à corps aux niveaux 1 et 2 et encaisser ses autos : tu arrives trop bas pour jouer tes fenêtres des niveaux 3 à 5."
+    "Last-hit au corps à corps aux niveaux 1 et 2 et encaisser ses autos : tu arrives avec trop peu de PV pour jouer tes fenêtres des niveaux 3 à 5."
   ],
   "quiz": [
     {

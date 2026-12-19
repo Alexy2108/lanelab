@@ -4,10 +4,10 @@
   "enemy": "Ryze",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 4,
-  "verdict": "Lane difficile (48,5 %) : sa Prison runique est ciblée et il te poke à travers tes sbires. Tu le tues seulement W parti et lui vers 60 % de PV.",
+  "difficulty": 5,
+  "verdict": "Lane très dure (48,5 %) : Prison runique ciblée, poke à travers tes sbires, et ses objets le rendent solide. Tu ne le tues que W parti, lui vers 60 % de PV.",
   "keys": [
-    "N'entre qu'après sa Prison runique (W), 11 s au rang 1 : immobilisée, tu ne peux plus faire d'E2 ni de R1.",
+    "N'entre qu'après sa Prison runique (W), 11 s au rang 1 : après Flux, elle t'immobilise et bloque ton E2 et ton R1.",
     "Écarte-toi de tes sbires : Flux envoûtant (E) marque autour de sa cible, puis Court-circuit (Q) rebondit sur toi.",
     "Il avance pour son combo : W. Dans ton nuage, Flux et Prison runique, tous deux ciblés, ne peuvent plus te viser."
   ],
@@ -32,12 +32,12 @@
     ],
     "mid": [
       "Niveau 6 : son ultime est un portail, pas un sort de combat. Prison runique en cooldown et lui vers 60 % : E1, E2, Q, auto, R1, W, Q, R2 avec Embrasement.",
-      "Immobilisée, tu ne peux plus faire de ruée, mais tu peux lancer Q et W. W sur place : invisible, il ne peut plus te cibler avec Flux, et son Court-circuit doit te trouver dans la fumée.",
+      "Sous immobilisation, tu ne peux plus faire de ruée, mais tu peux lancer Q et W. W sur place : invisible, il ne peut plus te viser avec Flux, et son Court-circuit doit te trouver dans la fumée.",
       "Portail transdimensionnel (R) : il le canalise 2 s en continuant à bouger, puis se téléporte, inciblable à l'arrivée. C'est sa fuite pendant ton all-in : tu n'as rien pour l'interrompre, finis-le avant.",
       "Il pousse vite grâce au Flux qui se propage, puis roam ou plonge avec son jungler par le portail. Ping dès qu'il disparaît avec son ultime disponible."
     ],
     "late": [
-      "En teamfight, il garde la Prison runique pour le premier qui plonge. Entre quand il vient de l'utiliser sur un allié : immobilisée au milieu d'eux, tu ne ressors pas.",
+      "En teamfight, il garde la Prison runique pour le premier qui plonge. Entre quand il vient de l'utiliser sur un allié : immobilisation au milieu d'eux, et tu ne ressors pas.",
       "Il devient plus solide avec ses objets. Prends ton premier reset sur un carry fragile et ne le poursuis pas : après deux sorts, son Court-circuit lui donne de la vitesse."
     ]
   },
@@ -56,7 +56,7 @@
   "track": [
     {
       "key": "W",
-      "why": "Immobilisation ciblée si tu es marquée par Flux. En cooldown, ton E2 sur lui n'est plus puni : c'est ta fenêtre."
+      "why": "Immobilisation ciblée si Flux te marque. En cooldown, ton E2 sur lui n'est plus puni : c'est ta fenêtre."
     },
     {
       "key": "R",
@@ -64,8 +64,8 @@
     }
   ],
   "mistakes": [
-    "E2 sur lui avec sa Prison runique prête : immobilisée à ses pieds, tu prends tout son combo sans pouvoir ressortir.",
-    "Farmer collée à tes sbires : Flux puis Court-circuit te touchent à travers ta propre vague.",
+    "E2 sur lui avec sa Prison runique prête : immobilisation à ses pieds, et tu prends tout son combo sans pouvoir ressortir.",
+    "Farmer au contact de tes sbires : Flux puis Court-circuit te touchent à travers ta propre vague.",
     "Lancer l'all-in quand il est encore haut en PV : il survit, ses sorts reviennent en quelques secondes et c'est toi qui meurs."
   ],
   "quiz": [
@@ -85,6 +85,7 @@
   "sources": [
     "mobatrainer-akali",
     "lol-wiki-ryze",
+    "anguish-mobafire-akali-26-24",
     "wiki-akali-ability-data",
     "riot-patch-26-24",
     "lolalytics-emerald-plus"

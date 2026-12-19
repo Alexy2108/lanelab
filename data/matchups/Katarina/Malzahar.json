@@ -28,7 +28,7 @@
       "Ne reste pas à côté d'un sbire qui meurt sous Visions maléfiques (E) : elles sautent sur l'ennemi le plus proche, et ses créatures foncent sur la cible infectée."
     ],
     "mid": [
-      "Niveau 6 : il garde Poigne du Néant (R) pour ton Shunpo. Supprimé, tu prends ses créatures, ses Visions et le gank qui suit. Ne plonge pas sur lui sans savoir où est son jungler.",
+      "Niveau 6 : il garde Poigne du Néant (R) pour ton Shunpo. Sous suppression, tu prends ses créatures, ses Visions et le gank qui suit. Ne plonge pas sur lui sans savoir où est son jungler.",
       "Il pousse chaque vague avec Visions maléfiques et ses créatures. Laisse-lui la priorité, prends les sbires sous ta tour au Q et aux dagues, sans perdre de PV pour rien.",
       "Il est immobile et suit mal les roams. Dès que ta vague est propre, descends bot avec ton ultime : c'est là que ton avance du début de lane rapporte.",
       "Avec la Ceinture de mercure : Shunpo, laisse-le lancer son ultime, retire la suppression, puis combo complet. Garde le Lotus mortel pour après, sinon il est coupé quand même."
@@ -40,7 +40,7 @@
   },
   "trading": [
     "Q sur un sbire devant lui : le rebond casse le bouclier et pose la dague. Shunpo dessus, auto, W, et tu ressors avant que ses créatures arrivent.",
-    "Appel du Néant ouvre deux portails et réduit au silence la ligne entre eux après un court délai. Réduit au silence, tu n'as ni Shunpo ni W : sors de la ligne dès que tu vois les portails.",
+    "Appel du Néant ouvre deux portails et réduit au silence la ligne entre eux après un court délai. Sous silence, tu n'as ni Shunpo ni W : sors de la ligne dès que tu vois les portails.",
     "Ses créatures sont ses vrais dégâts tôt. Trois créatures sur toi avec les Visions : tu perds le trade. Tue-les à l'auto ou recule le temps qu'elles disparaissent.",
     "Laisse-le pousser, puis saute sur lui quand il avance pour finir sa vague : il a déjà dépensé ses sorts sur les sbires."
   ],
@@ -49,7 +49,7 @@
     "Après le 6 : Poigne du Néant utilisée, sur toi sous ta tour ou sur un allié en rivière. Tu as une fenêtre complète de Lotus mortel avant qu'elle revienne.",
     "Avec la Ceinture de mercure prête : tu forces son ultime, tu l'annules et tu le tues derrière. Son Q reste à esquiver, il coupe aussi ta canalisation."
   ],
-  "enemyPlan": "Malzahar veut passer les premiers niveaux à l'abri de son bouclier passif, puis pousser chaque vague avec Visions maléfiques et ses créatures pour te coller sous ta tour. Au niveau 6, il garde Poigne du Néant pour ton Shunpo : supprimé, tu prends tout son combo et son jungler arrive. En teamfight, il attrape le premier qui plonge.",
+  "enemyPlan": "Malzahar veut passer les premiers niveaux à l'abri de son bouclier passif, puis pousser chaque vague avec Visions maléfiques et ses créatures pour te coller sous ta tour. Au niveau 6, il garde Poigne du Néant pour ton Shunpo : sous suppression, tu prends tout son combo et son jungler arrive. En teamfight, il attrape le premier qui plonge.",
   "track": [
     { "key": "R", "why": "Suppression ciblée qui coupe ton ultime. Tant qu'il l'a, tu ne l'all-in pas. Partie : il n'a plus que son silence pour t'arrêter." },
     { "key": "P", "why": "Bouclier actif : ton premier coup est presque annulé et il ignore les contrôles. Retire-le au Q avant d'entrer." },

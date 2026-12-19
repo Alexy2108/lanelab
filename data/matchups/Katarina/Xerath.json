@@ -9,7 +9,7 @@
   "keys": [
     "Ne farme jamais dans l'axe du sbire qu'il vise : Rayon arcanique (Q) traverse toute la vague.",
     "Garde un sbire entre vous deux : Orbe d'électrocution (E) s'arrête sur le premier ennemi touché.",
-    "Orbe ratée ou utilisée : all-in immédiat. Une fois sur lui, reste collé, il n'a aucun dash."
+    "Orbe ratée ou utilisée : all-in immédiat. Une fois sur lui, reste au contact, il n'a aucun dash."
   ],
   "danger": "Orbe d'électrocution (E), 13 s au rang 1 : son seul contrôle dur. Plus elle vient de loin, plus elle étourdit longtemps, et elle coupe ton Lotus mortel.",
   "window": "Orbe partie : 13 s au rang 1 sans contrôle dur, c'est ton all-in. Rayon arcanique tiré (9 s au rang 1) : fenêtre pour un trade court derrière un sbire.",
@@ -50,14 +50,14 @@
     "Niveau 6 : même condition, et tu ajoutes le Lotus mortel après tes deux dagues. Sans Orbe, rien dans son kit n'arrête la canalisation.",
     "Il canalise son ultime à portée de Shunpo : il est immobile. Saute, il doit choisir entre annuler son ultime et mourir."
   ],
-  "enemyPlan": "Xerath veut te tenir à distance. Il tire Rayon arcanique à travers la vague chaque fois que tu viens last-hit, te ralentit avec Œil de la destruction, et garde l'Orbe pour le moment où tu sautes : étourdi, tu prends tout. Il pousse sous ta tour pour te faire rater des sbires, puis finit les cibles basses de très loin avec Rite arcanique.",
+  "enemyPlan": "Xerath veut te tenir à distance. Il tire Rayon arcanique à travers la vague chaque fois que tu viens last-hit, te ralentit avec Œil de la destruction, et garde l'Orbe pour le moment où tu sautes : elle t'étourdit et tu prends tout. Il pousse sous ta tour pour te faire rater des sbires, puis finit les cibles basses de très loin avec Rite arcanique.",
   "track": [
     { "key": "E", "why": "Son seul contrôle dur. Disponible, tu approches derrière un sbire et tu gardes le Lotus mortel. Utilisé, il est sans défense : all-in." },
     { "key": "Q", "why": "Son poke principal. Pendant qu'il le charge il est ralenti, et une fois tiré tu as plusieurs secondes pour trade sans rien prendre." },
     { "key": "R", "why": "Il s'immobilise pour tirer. En lane, c'est une occasion de lui sauter dessus. En roam, il peut finir ta cible ou toi de très loin." }
   ],
   "mistakes": [
-    "Farmer derrière le sbire qu'il last-hit : tu prends chaque Rayon arcanique et tu arrives au niveau 3 trop bas pour all-in.",
+    "Farmer derrière le sbire qu'il last-hit : tu prends chaque Rayon arcanique et tu arrives au niveau 3 avec trop peu de PV pour all-in.",
     "Lancer le Lotus mortel alors que l'Orbe est disponible : même à bout portant, elle coupe la canalisation.",
     "Rester à mi-distance après un trade : c'est sa portée idéale. Tu es sur lui, ou hors de portée derrière tes sbires."
   ],

@@ -4,14 +4,14 @@
   "enemy": "Lux",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 2,
-  "verdict": "Favorable (51,6 %) : lane de patience avant le 6, à toi ensuite. Esquive son Entrave de lumière et elle n'a plus rien pour t'arrêter ni pour fuir.",
+  "difficulty": 3,
+  "verdict": "Équilibré (51,6 %) : lane de patience avant le 6, à toi ensuite. Esquive son Entrave de lumière : elle n'a ni autre contrôle dur ni dash.",
   "keys": [
     "Ne prends jamais son Entrave de lumière (Q) pour rien. Un seul sbire ne la bloque pas : elle immobilise les deux premiers touchés.",
     "Entrave partie (10 s) : E1, E2 et combo. Elle n'a ni dash ni second contrôle dur, seulement un ralentissement et un bouclier.",
     "Si elle refuse le combat sous sa tour, pousse et roam : elle ne te suit pas, et la sidelane sera à toi plus tard."
   ],
-  "danger": "Entrave de lumière (Q) : 2 s immobilisé, plus d'E2 ni de R. Suivent Anomalie radieuse, l'auto de son passif et, dès le 6, Éclat final : à mi-vie, tu meurs.",
+  "danger": "Entrave de lumière (Q) : 2 s d'immobilisation, plus d'E2 ni de R. Suivent Anomalie radieuse, l'auto de son passif et, dès le 6, Éclat final : tout son burst sans sortie.",
   "window": "Entrave lancée sur la vague ou ratée : 10 s sans contrôle dur. Avant le 6, trade, ou all-in au niveau 3 si elle est entamée. Après le 6, all-in complet.",
   "setup": {
     "runes": "electrocute",
@@ -24,14 +24,14 @@
   },
   "phases": {
     "early": [
-      "Niveaux 1 et 2 : elle pousse et harcèle à l'Anomalie radieuse (E), puis à l'auto qui fait exploser la marque d'Illumination (P), active 6 s. Touché par un de ses sorts, recule hors de ses 550 de portée d'auto.",
+      "Niveaux 1 et 2 : elle pousse et harcèle à l'Anomalie radieuse (E), puis à l'auto qui fait exploser la marque d'Illumination (P), active 6 s. Si un de ses sorts te touche, recule hors de ses 550 de portée d'auto.",
       "Last-hit au Q en bougeant. Sous ta tour, ne reste jamais immobile pour un sbire : c'est là qu'elle place l'Entrave, puis tout le reste.",
       "Niveau 3 : Entrave ratée ou lancée sur la vague, all-in. E1 quand aucun sbire n'est devant elle, E2, Q, auto, W, Q, Embrasement. Elle ne peut reculer qu'à pied ou au Saut éclair.",
       "Elle lance l'Anomalie quand tu entres : avance droit vers elle pour sortir de la zone par l'avant, au lieu de reculer dans le ralentissement et l'explosion."
     ],
     "mid": [
       "Niveau 6 : la lane passe de ton côté. Ton R1 couvre la distance qu'elle te refusait : Entrave partie, R1 sur elle, Q, auto, E1, E2, R2 en dernier.",
-      "Éclat final (R) : 1 s de charge, puis un rayon très long, 60 s au rang 1. Entrave puis Éclat final te tue depuis la moitié de ta vie. Le nuage ne t'en protège pas : sors de la ligne.",
+      "Éclat final (R) : 1 s de charge, puis un rayon très long, 60 s au rang 1. Entrave puis Éclat final, c'est son combo de kill. Le nuage ne t'en protège pas : sors de la ligne.",
       "Elle pousse vite mais ne suit pas tes roams. Vague poussée, descends bot ou va en rivière avec ton jungler, puis reviens pour la vague suivante.",
       "Barrière prismatique (W) lui donne un bouclier à l'aller et un au retour, 2,5 s chacun. Lancée juste avant ton all-in, attends qu'il expire ou garde ton R2 pour finir."
     ],
@@ -42,9 +42,9 @@
   },
   "trading": [
     "Trade court quand l'Entrave vient de partir : Q, sors du cercle, auto renforcée, recule avant qu'elle revienne.",
-    "Entrave disponible : pas d'E1 de face. Elle te voit venir, et immobilisé, tu ne peux plus faire ton E2.",
-    "Marqué par Illumination, ne reste pas à portée de son auto : elle fait exploser la marque et gagne l'échange.",
-    "Ton nuage ne la gêne pas : son Anomalie et son Éclat final sont des zones qui te touchent dedans. Garde ton W pour l'énergie de l'all-in."
+    "Entrave disponible : pas d'E1 de face. Elle te voit venir, et sous l'Entrave, tu ne peux plus faire ton E2.",
+    "Avec la marque d'Illumination sur toi, ne reste pas à portée de son auto : elle fait exploser la marque et gagne l'échange.",
+    "Ton nuage ne te protège pas de ses sorts : Entrave, Anomalie et Éclat final te touchent dedans. Garde ton W pour l'énergie de l'all-in."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : Entrave ratée et elle sous les trois quarts de ses PV. Combo de niveau 3 avec Embrasement.",
@@ -59,7 +59,7 @@
     },
     {
       "key": "R",
-      "why": "Avec l'Entrave, le combo qui te tue à mi-vie. Utilisé, elle n'a plus ce burst pendant une minute au rang 1."
+      "why": "Avec l'Entrave, son combo de kill. Utilisé, elle n'a plus ce burst pendant une minute au rang 1."
     },
     {
       "key": "E",
@@ -68,7 +68,7 @@
   ],
   "mistakes": [
     "Te cacher derrière un seul sbire contre son Entrave : elle traverse le premier et t'immobilise quand même.",
-    "Lancer ton E1 de face alors que son Entrave est prête : immobilisé, ton E2 ne part plus et tu prends tout son combo.",
+    "Lancer ton E1 de face alors que son Entrave est prête : sous l'Entrave, ton E2 ne part plus et tu prends tout son combo.",
     "Rester dans ton nuage face à son Anomalie ou à son Éclat final : tu es invisible, pas intouchable."
   ],
   "quiz": [
@@ -88,6 +88,7 @@
   "sources": [
     "mobatrainer-akali",
     "daito-mobafire-akali",
+    "anguish-mobafire-akali-26-24",
     "lolalytics-emerald-plus",
     "lol-wiki-lux"
   ]

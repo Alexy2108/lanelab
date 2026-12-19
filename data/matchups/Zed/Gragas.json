@@ -11,7 +11,7 @@
     "Pas de Marque de la mort tant que son E est prêt : il t'étourdit à ta sortie et tu ne repasses plus sur ton ombre.",
     "Il vient de boire avec Rage d'ivrogne (W) : recule, ses dégâts subis baissent pendant 2,5 s."
   ],
-  "danger": "Coup de bidon (E) : il charge, te percute et t'étourdit 1 s, puis auto renforcée et Fût roulant (Q). Étourdi, tu ne peux plus revenir sur ton ombre pour sortir.",
+  "danger": "Coup de bidon (E) : il charge, te percute et t'étourdit 1 s, puis auto renforcée et Fût roulant (Q). Sous étourdissement, plus de retour sur ton ombre pour sortir.",
   "window": "Coup de bidon (E) raté dans le vide : 14 s au rang 1 sans étourdissement. S'il percute quoi que ce soit, même un sbire, le cooldown baisse de 40 %.",
   "setup": {
     "runes": "first-strike",
@@ -28,13 +28,13 @@
     "early": [
       "Niveau 1 : last-hit au Shuriken-rasoir (Q) à portée maximale, et sors tout de suite de la zone du Fût roulant (Q). Plus il le laisse au sol, plus il fait mal et ralentit.",
       "Niveaux 2 à 5 : il boit avec Rage d'ivrogne (W), charge avec Coup de bidon (E), t'étourdit et frappe. Garde un sbire entre vous, sans t'y coller : l'impact étourdit tout ce qui est autour.",
-      "Pose ton ombre derrière toi avant de trader. S'il te charge, tu es étourdi 1 s, puis tu échanges avec l'ombre pour ressortir avant son auto renforcée et son fût.",
+      "Pose ton ombre derrière toi avant de trader. S'il te charge, tu subis 1 s d'étourdissement, puis tu échanges avec l'ombre pour ressortir avant son auto renforcée et son fût.",
       "Coup de bidon raté dans le vide : 14 s au rang 1. S'il touche quelque chose, même un sbire, il le récupère bien plus vite : ta vraie fenêtre, c'est une charge dans le vide."
     ],
     "mid": [
       "Niveau 6 : pas de Marque de la mort (R) tant que Coup de bidon est prêt. Il t'étourdit à ta sortie, derrière lui, et tu ne repasses plus sur ton ombre.",
       "Fût explosif (R) repousse loin du centre de l'explosion, 100 s au rang 1. Il s'en sert pour te renvoyer vers lui ou vers son jungler : garde ton W pour revenir en arrière.",
-      "Tu ne le tues pas seul en lane : son W réduit tes dégâts et son passif le soigne après un sort. Prends ta vague au Q et roam bot, tes kills sont là-bas.",
+      "Sans aide, tu ne le tues pas en lane : son W réduit tes dégâts et son passif le soigne après un sort. Prends ta vague au Q et roam bot, tes kills sont là-bas.",
       "Pose une balise sur le côté de la lane après 6 : Coup de bidon puis Fût explosif te livrent à son jungler."
     ],
     "late": [
@@ -43,13 +43,13 @@
     ]
   },
   "trading": [
-    "Reste à portée maximale : Shuriken-rasoir (Q) quand il avance pour un sbire, puis recule. Au contact avec Coup de bidon (E) prêt, tu es étourdi et tu prends tout.",
+    "Reste à portée maximale : Shuriken-rasoir (Q) quand il avance pour un sbire, puis recule. Au contact avec Coup de bidon (E) prêt, il t'étourdit et tu prends tout.",
     "Rage d'ivrogne (W) réduit ses dégâts subis pendant 2,5 s après sa boisson : s'il vient de boire, recule et attends la fin avant ton trade.",
     "N'attends rien d'un petit poke : Tournée (P) le soigne après un sort, toutes les quelques secondes. Garde tes PV et ton énergie pour un vrai trade ou tes roams.",
-    "Fût roulant (Q) au sol : sors de la zone tout de suite. Ralenti dedans, tu n'esquives plus sa charge."
+    "Fût roulant (Q) au sol : sors de la zone tout de suite. Sous son ralentissement, tu n'esquives plus sa charge."
   ],
   "killWindow": [
-    "Seul en lane, presque jamais : il faut un Coup de bidon raté dans le vide, Fût explosif en cooldown, lui déjà bas, et Embrasement pour réduire ses soins.",
+    "Sans aide en lane, presque jamais : il faut un Coup de bidon raté dans le vide, Fût explosif en cooldown, lui déjà bas, et Embrasement pour réduire ses soins.",
     "Avec ton jungler : juste après un Coup de bidon raté, il n'a plus de dash pour fuir. W, E, Q, puis Marque de la mort s'il est à portée.",
     "En escarmouche, ses deux contrôles partis sur tes alliés : ta marque passe, et il ne peut plus te bloquer."
   ],
@@ -69,18 +69,18 @@
     }
   ],
   "mistakes": [
-    "Lancer ta Marque de la mort (R) avec son Coup de bidon (E) prêt : étourdi à ta sortie, tu ne repasses plus sur ton ombre.",
+    "Lancer ta Marque de la mort (R) avec son Coup de bidon (E) prêt : il t'étourdit à ta sortie, et tu ne repasses plus sur ton ombre.",
     "Forcer des trades comme contre un mage : il réduit tes dégâts, se soigne, et te rend plus que ce qu'il a pris.",
-    "Rester collé au sbire qu'il percute : l'étourdissement touche tout ce qui est proche de l'impact."
+    "Rester au contact du sbire qu'il percute : l'étourdissement touche tout ce qui est proche de l'impact."
   ],
   "quiz": [
     {
       "q": "Qu'est-ce qui arrête son Coup de bidon (E) ?",
-      "a": "Le premier ennemi rencontré, sbire compris. Mais l'impact étourdit tout ce qui est proche : garde un sbire entre vous sans rester collé à lui."
+      "a": "Le premier ennemi rencontré, sbire compris. Mais l'impact étourdit tout ce qui est proche : garde un sbire entre vous sans rester à son contact."
     },
     {
       "q": "Niveau 6, Gragas est à mi-vie et son Coup de bidon est prêt. Tu lances ta marque ?",
-      "a": "Non : il t'étourdit à ta sortie derrière lui, et étourdi tu ne peux plus revenir sur ton ombre. Attends qu'il rate sa charge, puis entre."
+      "a": "Non : il t'étourdit à ta sortie derrière lui, et sous étourdissement tu ne peux plus revenir sur ton ombre. Attends qu'il rate sa charge, puis entre."
     },
     {
       "q": "Il vient de boire et avance sur toi. Tu trades ?",

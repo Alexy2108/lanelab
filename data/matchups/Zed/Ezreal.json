@@ -11,7 +11,7 @@
     "Il blink pour fuir ? W dans sa direction et réactive : Ombre vivante (W) porte à 650, son blink à 475.",
     "Au 6, son blink ne retire pas ta marque : Marque de la mort (R) dès qu'il est entamé, W gardé pour le suivre."
   ],
-  "danger": "Flux essentiel (W) collé sur toi, puis Transfert arcanique (E) : le tir autoguidé fait exploser l'orbe, Électrocution en plus. Marqué, recule pendant 4 s.",
+  "danger": "Flux essentiel (W) collé sur toi, puis Transfert arcanique (E) : le tir autoguidé fait exploser l'orbe, Électrocution en plus. Orbe sur toi : recule pendant 4 s.",
   "window": "Transfert arcanique utilisé : 26 s au rang 1, un peu moins à chaque Q qu'il touche. Sans blink, il n'a plus que Saut éclair et aucun contrôle : all-in, ultime compris.",
   "setup": {
     "runes": "first-strike",
@@ -33,7 +33,7 @@
       "Niveau 6 : Marque de la mort (R) sur lui dès qu'il est vers 60 % de ses PV. S'il blink pendant la marque, elle explose quand même : suis-le au W pour que tes shurikens comptent dedans.",
       "Ton retour par l'ombre du R et ton W suffisent à sortir : il n'a aucun contrôle pour te retenir. Le vrai risque, c'est son jungler, alors ne lance pas l'ultime sans l'avoir localisé.",
       "Il pousse lentement avant ses objets : son Q ne touche qu'une cible. Pousse au Q et descends bot avec ton ultime. Il ne répond à ton roam qu'avec Arc térébrant (R), de loin.",
-      "Arc térébrant traverse toute la carte après 1 s de préparation. Bas en PV, ne recall pas dans l'axe de la lane et ne fuis pas en ligne droite."
+      "Arc térébrant traverse toute la carte après 1 s de préparation. PV bas, ne recall pas dans l'axe de la lane et ne fuis pas en ligne droite."
     ],
     "late": [
       "En teamfight, il reste derrière et poke. C'est une cible idéale : fragile, sans contrôle, souvent isolée sur un côté. Marque de la mort depuis le brouillard, W gardé pour suivre son blink.",
@@ -42,7 +42,7 @@
   },
   "trading": [
     "Trade W, E, Q juste après un Tir mystique lancé sur un sbire : son meilleur poke est en cooldown, tu touches et tu recules avant qu'il revienne.",
-    "Marqué par Flux essentiel : sors de sa portée pendant 4 s. L'orbe seul ne fait rien, c'est son coup suivant ou son blink qui le fait exploser.",
+    "Orbe de Flux essentiel sur toi : sors de sa portée pendant 4 s. L'orbe seul ne fait rien, c'est son coup suivant ou son blink qui le fait exploser.",
     "Chaque Tir mystique qui touche lui retire 1,5 s sur tous ses sorts, blink compris. S'il farme au Q, son blink revient plus vite : punis-le tôt.",
     "Ne reste pas à mi-distance après un trade : à 550 de portée d'attaque, avec la vitesse d'attaque de son passif, il gagne l'échange long. Tu es sur lui ou hors de portée."
   ],
@@ -51,7 +51,7 @@
     "Niveau 6 : Marque de la mort, auto, E, Q, Embrasement. S'il blink, W derrière lui et Q : la marque rejoue une part de ces dégâts quand elle explose.",
     "Il a lancé son blink sur toi pour trade et tu as encore tes PV : retourne tout de suite sur lui. C'est l'erreur à punir à ton elo."
   ],
-  "enemyPlan": "Ezreal veut te faire payer chaque sbire aux niveaux 1 et 2, à l'auto et au Tir mystique, pour que tu arrives au niveau 3 trop bas pour trader. Ensuite il colle Flux essentiel, blink pour le faire exploser avec le tir autoguidé et Électrocution, puis recule. Dès que tu avances, il garde son blink pour fuir et te finit de loin avec Arc térébrant.",
+  "enemyPlan": "Ezreal veut te faire payer chaque sbire aux niveaux 1 et 2, à l'auto et au Tir mystique, pour que tu arrives au niveau 3 avec trop peu de PV pour trader. Ensuite il colle Flux essentiel, blink pour le faire exploser avec le tir autoguidé et Électrocution, puis recule. Dès que tu avances, il garde son blink pour fuir et te finit de loin avec Arc térébrant.",
   "track": [
     {
       "key": "E",
@@ -59,7 +59,7 @@
     },
     {
       "key": "W",
-      "why": "L'orbe sur toi annonce son burst. Raté ou explosé, il lui faut 8 s pour le relancer : c'est le moment d'avancer."
+      "why": "L'orbe sur toi annonce son burst. Raté ou explosé, il ne revient que 8 s après son lancement : c'est le moment d'avancer."
     },
     {
       "key": "R",
@@ -82,7 +82,7 @@
     },
     {
       "q": "Lequel de ses sorts tes sbires arrêtent-ils ?",
-      "a": "Tir mystique. Flux essentiel les traverse et reste 4 s sur toi : son blink tire alors en priorité sur toi. Marqué, tu recules hors de portée."
+      "a": "Tir mystique. Flux essentiel les traverse et reste 4 s sur toi : son blink tire alors en priorité sur toi. Orbe sur toi : recule hors de portée."
     }
   ],
   "sources": [

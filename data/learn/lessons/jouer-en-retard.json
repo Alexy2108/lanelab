@@ -6,7 +6,7 @@
   "forRole": "all",
   "order": 40,
   "patch": "26.24",
-  "summary": "En retard, tu ne gagnes plus la partie tout seul, mais tu peux encore la perdre tout seul : arrête de mourir, puis attends leur erreur.",
+  "summary": "En retard, tu ne gagnes plus la partie par toi-même, mais tu peux encore la perdre par toi-même : arrête de mourir, puis attends leur erreur.",
   "tldr": [
     "Tu es en retard dès que tu perds un trade à PV égaux. À partir de là, plus de trade.",
     "Laisse la vague venir, farme devant ta tour, rentre avant un plongeon.",
@@ -31,7 +31,7 @@
         { "list": [
           "Ne tape plus la vague : prends seulement les derniers coups et laisse-la venir devant ta tour.",
           "Un sbire qui te coûte un sort adverse dans la figure ne vaut pas le coup. Reste à portée d'expérience et laisse-le.",
-          "Garde une balise du côté d'où vient leur jungler : un joueur en retard est la cible préférée des plongeons.",
+          "Garde une balise du côté d'où vient leur jungler : une lane en retard est la cible préférée des plongeons.",
           "Grosse vague qui arrive, toi sous la moitié de tes PV : rentre avant. Tu perds des sbires, pas ta vie.",
           "Appelle ton jungler quand ton adversaire a dépassé le milieu de la lane et que tu as tes sorts. Sans PV ni sorts, son gank devient un 1v2 pour lui."
         ] },
@@ -41,7 +41,7 @@
     {
       "title": "Après la lane : un autre métier",
       "body": [
-        { "p": "En retard, tu n'es plus celui qui entre sur leur carry. Tu deviens celui qui punit une erreur." },
+        { "p": "En retard, tu n'es plus là pour entrer sur leur carry. Ton travail devient de punir une erreur." },
         { "list": [
           "Assassin : reste près de ton ADC et tue celui qui plonge sur lui. Un plongeur qui a tout utilisé est à ta portée, même en retard.",
           "Prends les vagues que personne ne prend, de ton côté de la carte seulement.",

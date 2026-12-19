@@ -32,13 +32,13 @@
     ],
     "mid": [
       "Niveau 6 : pas de Lotus mortel (R) avant d'avoir vu le Bain de sang. Flaque partie, il n'a plus rien pour sortir de ta canalisation : aucun contrôle dans son kit.",
-      "Peste sanguine (R) : infecté, tu subis plus de dégâts pendant quelques secondes, puis la zone explose et le soigne. Recule le temps de l'explosion au lieu de continuer le duel.",
-      "Ne laisse pas une grosse vague arriver sous ta tour quand tu es bas : il plonge, se met à l'abri de la tour dans sa flaque et te finit. Rentre à la base avant.",
+      "Peste sanguine (R) : sous infection, tu subis plus de dégâts pendant quelques secondes, puis la zone explose et le soigne. Recule le temps de l'explosion au lieu de continuer le duel.",
+      "Ne laisse pas une grosse vague arriver sous ta tour quand tes PV sont bas : il plonge, se met à l'abri de la tour dans sa flaque et te finit. Rentre à la base avant.",
       "Il pousse lentement tôt et n'a aucun moyen de t'arrêter : dès que ta vague est poussée, descends bot. C'est là que se gagne cette partie."
     ],
     "late": [
       "En teamfight, ne le prends pas pour cible : flaque, puis souvent un Sablier de Zhonya, tu n'auras pas ton reset. Saute sur ses carries pendant qu'il est au milieu de ton équipe.",
-      "Il n'a aucun contrôle dur : rien chez lui ne coupe ton Lotus mortel. Le danger, c'est d'entrer déjà infecté par Peste sanguine et à mi-vie.",
+      "Il n'a aucun contrôle dur : rien chez lui ne coupe ton Lotus mortel. Le danger, c'est d'entrer à mi-vie avec Peste sanguine déjà sur toi.",
       "Il devient plus fort que toi avec les objets. Force les fights autour des objectifs dès tes deux premiers objets, ne laisse pas la partie traîner."
     ]
   },
@@ -53,7 +53,7 @@
     "Niveau 6 : flaque en cooldown et jauge vide. Ramasse tes deux dagues, puis Lotus mortel : il ne peut ni fuir ni t'interrompre.",
     "Il utilise la flaque pour avancer sur toi ou esquiver un simple Q : c'est le signal, tu as près d'une demi-minute."
   ],
-  "enemyPlan": "Vladimir veut passer les premiers niveaux en se soignant sur la vague et sur toi, puis te harceler avec une Transfusion de plus en plus rapide. Il garde le Bain de sang pour ton all-in ou ton ultime, et s'en sert pour plonger sous ta tour si tu es bas. Avec le niveau 6 et des objets, il te tue en un combo et retourne les teamfights avec Peste sanguine.",
+  "enemyPlan": "Vladimir veut passer les premiers niveaux en se soignant sur la vague et sur toi, puis te harceler avec une Transfusion de plus en plus rapide. Il garde le Bain de sang pour ton all-in ou ton ultime, et s'en sert pour plonger sous ta tour si tes PV sont bas. Avec le niveau 6 et des objets, il te tue en un combo et retourne les teamfights avec Peste sanguine.",
   "track": [
     {
       "key": "W",
@@ -65,7 +65,7 @@
     },
     {
       "key": "R",
-      "why": "Infecté, tu prends plus de dégâts puis ça explose et le soigne. Sans elle, il ne gagne plus un duel long contre toi."
+      "why": "Sous infection, tu prends plus de dégâts puis ça explose et le soigne. Sans elle, il ne gagne plus un duel long contre toi."
     }
   ],
   "mistakes": [

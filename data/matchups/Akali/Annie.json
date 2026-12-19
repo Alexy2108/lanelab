@@ -11,7 +11,7 @@
     "Étourdissement dépensé, sur toi ou sur la vague : il lui faut 4 sorts pour le refaire. E1, E2, Q, auto, elle n'a aucun dash.",
     "Désintégration (Q) est ciblée : dans ton Linceul nébuleux (W), elle ne te vise plus. Reste hors du cône d'Incinération (W)."
   ],
-  "danger": "Pyromanie (P) chargée : Désintégration (Q), ciblée, t'étourdit 1,25 s, puis Incinération (W) et, au 6, Invocation : Tibbers (R). Elle te tue d'un seul combo.",
+  "danger": "Pyromanie (P) chargée : Désintégration (Q), ciblée, t'étourdit 1,25 s avant le 6, puis Incinération (W) et, au 6, Invocation : Tibbers (R). Elle te tue d'un seul combo.",
   "window": "Juste après son étourdissement : il lui faut 4 sorts pour le refaire. Trade ou all-in avant, elle n'a aucun dash. Après le 6, attends aussi que Tibbers soit sorti.",
   "setup": {
     "runes": "electrocute",
@@ -37,7 +37,7 @@
       "Elle n'a aucun dash. Pousse au Q quand elle a vidé ses sorts sur la vague, puis va jouer avec ton jungler : elle ne peut pas suivre ton roam à temps."
     ],
     "late": [
-      "En teamfight, elle garde Saut éclair, Tibbers et l'étourdissement pour le premier qui plonge, souvent toi. Reste sur le flanc et n'entre qu'après les avoir vus partir sur un autre.",
+      "En teamfight, elle garde Saut éclair, Tibbers et l'étourdissement pour la première cible qui plonge, souvent toi. Reste sur le flanc et n'entre qu'après les avoir vus partir sur un autre.",
       "Sans charges ni ours, elle est fragile et immobile : R1 sur elle, combo, R2. Avec le Voile de la banshee, son premier sort ciblé est absorbé."
     ]
   },

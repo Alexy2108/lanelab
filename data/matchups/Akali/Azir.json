@@ -29,7 +29,7 @@
     "mid": [
       "Niveau 6 : Partition impériale (R) a 120 s de cooldown au rang 1. Tant qu'il l'a, pas d'all-in près de sa tour : le mur t'envoie dessous et te coupe la sortie 5 s.",
       "Il l'utilise sur une escarmouche ou pour te repousser : note l'heure. Pendant environ deux minutes, chaque Q mal placé de sa part devient un all-in complet.",
-      "Téléportation : recall dès que tu es basse et reviens en TP sans perdre de vague. Pistolame en poche, garde-la pour rejoindre un fight bot ou top par le flanc.",
+      "Téléportation : recall dès que tes PV sont bas et reviens en TP sans perdre de vague. Pistolame en poche, garde-la pour rejoindre un fight bot ou top par le flanc.",
       "Plan par défaut : pousse au Q, puis joue sur la carte avec ton jungler. Il devient très fort avec les objets : prends ton avance ailleurs, pas sous sa tour."
     ],
     "late": [
@@ -46,7 +46,7 @@
   ],
   "killWindow": [
     "Avant le 6 : soldats loin de lui, Sables mouvants en cooldown, lui entamé et loin de sa tour. E1, E2, Q, auto, W, Q.",
-    "Après le 6 : il faut aussi son ultime en cooldown. E1, E2, Q, auto, R1 côté tour, W, Q, R2. Avec le mur disponible, tu ne le tues pas seule.",
+    "Après le 6 : il faut aussi son ultime en cooldown. E1, E2, Q, auto, R1 côté tour, W, Q, R2. Avec le mur disponible, tu ne le tues pas en solo.",
     "Pendant le combo, reste entre lui et ses soldats : son E s'arrête sur toi et il ne sort pas de ta portée."
   ],
   "enemyPlan": "Azir pose un soldat près de la vague et te frappe à travers tes sbires chaque fois que tu viens last-hit. Il envoie ses soldats sur toi au Q pour te ralentir. Si tu sautes sur lui, il fuit vers un soldat avec Sables mouvants ou te renvoie avec son mur, sous sa tour si possible. Il veut farmer tranquille : il devient très fort avec les objets.",

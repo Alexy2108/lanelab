@@ -45,7 +45,7 @@
       "body": [
         { "list": [
           "Va à ta première mort et mets en pause dix secondes avant. Que voyais-tu sur la minimap ? Où était ta vague ?",
-          "Va au combat qui a fait basculer la partie. Où étais-tu trente secondes avant ? Quels sorts adverses étaient disponibles quand tu es entré ?",
+          "Va au combat qui a fait basculer la partie. Où étais-tu trente secondes avant ? Quels sorts adverses étaient disponibles au moment de ton entrée ?",
           "Écris une seule phrase : l'erreur qui revient. C'est ton thème de la prochaine session.",
           "Ne note pas les erreurs de tes alliés : tu ne peux pas les corriger.",
           "Enregistre tes parties dans Suivi. Au bout de vingt, tu vois quels matchups te coûtent le plus."
@@ -80,7 +80,7 @@
   ],
   "quiz": [
     { "q": "Katarina est bannie. Tu hésites entre Akali, que tu joues souvent, et un champion vu en vidéo. Que prends-tu en classée ?", "a": "Akali, ton plan B. Un nouveau champion s'apprend en partie normale. En classée, une partie sur un champion maîtrisé t'apprend le jeu plutôt que le champion." },
-    { "q": "Ranked Rush : tu es affiché « Fer IV » pour ta première partie de janvier. À quel niveau d'adversaires t'attends-tu ?", "a": "À ton niveau réel. Seul le rang affiché a été remis à zéro, pas le MMR. Les parties ne sont pas plus faciles, ce sont les LP qui montent plus vite." },
+    { "q": "Ranked Rush : ton rang affiché est « Fer IV » pour ta première partie de janvier. À quel niveau d'adversaires t'attends-tu ?", "a": "À ton niveau réel. Seul le rang affiché a été remis à zéro, pas le MMR. Les parties ne sont pas plus faciles, ce sont les LP qui montent plus vite." },
     { "q": "Tu as une heure et demie pour jouer en classée. Comment l'organises-tu ?", "a": "Dix minutes d'échauffement, un thème de travail, trois classées avec la fiche ouverte en sélection, la checklist après chaque défaite, et dix minutes de review à la fin." },
     { "q": "Dans ta review, tu vois ton jungler rater trois ganks. Qu'est-ce que tu notes ?", "a": "Rien sur lui. Tu notes ta propre erreur qui revient, par exemple ta vague poussée sans balise avant chaque gank adverse. C'est la seule chose que tu peux corriger." },
     { "q": "Tu joues 35 parties par semaine sans monter. Que changes-tu en premier ?", "a": "Le contenu, pas le volume : un thème par session et une review par jour. Rejouer plus de parties identiques ne corrige pas l'erreur qui revient." }

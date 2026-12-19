@@ -11,7 +11,7 @@
     "Il lève Égide impénétrable (E) : W derrière lui, échange, et ton Q le touche dans le dos.",
     "Il s'envole avec Météore (R) ? Ping, puis pousse sa vague sous sa tour et prends ses plaques."
   ],
-  "danger": "Assaut martial (W) : il saute sur toi depuis 600 et t'étourdit 1 s, puis Lance astrale (Q) et autos. Étourdi, tu ne peux pas réactiver ton ombre pour sortir.",
+  "danger": "Assaut martial (W) : il saute sur toi depuis 600 et t'étourdit 1 s, puis Lance astrale (Q) et autos. Sous étourdissement, tu ne peux pas réactiver ton ombre pour sortir.",
   "window": "Assaut martial utilisé (13 s au rang 1) : plus de saut ni d'étourdissement. W, E, Q, recule. Pendant son Égide, frappe-le de dos ou attends 1,5 s.",
   "setup": {
     "runes": "first-strike",
@@ -30,7 +30,7 @@
       "Niveau 3 : trade W, E, Q seulement après son W. Son saut parti, il ne peut plus t'engager pendant 13 s au rang 1 : c'est ton tour."
     ],
     "mid": [
-      "Niveau 6 : garde ta Marque de la mort (R) pour son Assaut martial. Lance-la dès qu'il saute sur toi, ou juste après l'étourdissement, pour passer derrière lui et retourner le combat.",
+      "Niveau 6 : garde ta Marque de la mort (R) pour son Assaut martial. Lance-la dès qu'il saute sur toi, au plus tard à la fin de l'étourdissement, pour passer derrière lui et retourner le combat.",
       "Météore (R) a 180 s de cooldown au rang 1 : il canalise, s'envole, puis s'abat et ralentit fort à l'atterrissage. S'il part vers une autre lane, ping et prends ses plaques.",
       "Avant de descendre bot, regarde s'il a son ultime : il peut tomber sur ta cible et te ralentir en plein combo.",
       "Avec le Cyclosabre voltaïque, la lane passe de ton côté. Avant, ne force rien : chaque échange qu'il gagne retarde ton objet."
@@ -78,7 +78,7 @@
     },
     {
       "q": "Pourquoi garder plus de 600 de distance avant le 6 ?",
-      "a": "Assaut martial est ciblé, porte à 600 et t'étourdit 1 s. Étourdi, tu ne peux pas réactiver ton ombre : il te finit à la lance et aux autos."
+      "a": "Assaut martial est ciblé, porte à 600 et t'étourdit 1 s. Sous étourdissement, tu ne peux pas réactiver ton ombre : il te finit à la lance et aux autos."
     },
     {
       "q": "Il vient de revenir de base. Tu trades ?",
@@ -88,6 +88,7 @@
   "sources": [
     "v222-mobafire-26-14",
     "lolalytics-emerald-plus",
-    "lol-wiki-pantheon"
+    "lol-wiki-pantheon",
+    "wiki-untargetability"
   ]
 }

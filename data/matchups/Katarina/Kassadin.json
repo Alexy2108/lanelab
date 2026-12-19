@@ -28,7 +28,7 @@
       "Garde la vague de ton côté de la rivière : il doit avancer loin de sa tour pour chaque sbire. Chaque sbire et chaque niveau que tu lui refuses retarde son niveau 6."
     ],
     "mid": [
-      "Niveau 6 : Fissure (R) est un blink à 5 s de cooldown au rang 1. Il sort de tes dagues et de ton Lotus mortel (R) quand il veut : seul, tu ne le tues plus sans contrôle allié.",
+      "Niveau 6 : Fissure (R) est un blink à 5 s de cooldown au rang 1. Il sort de tes dagues et de ton Lotus mortel (R) quand il veut : sans contrôle allié, tu ne le tues plus.",
       "Chaque Fissure rapprochée double son coût en mana pendant 15 s. S'il vient d'en enchaîner deux ou trois pour te poursuivre, il n'a plus de quoi fuir : c'est là que tu te retournes.",
       "Ne le chasse pas sous sa tour. Pousse la vague, descends bot avec ton ultime : il est encore faible aux niveaux 6 à 10 et ses réponses lui coûtent du mana.",
       "Force les dragons et les larves du Néant avec ton équipe pendant cette fenêtre. Ton avance doit devenir des objectifs avant son niveau 11, où Fissure passe à 3,5 s."
@@ -43,7 +43,7 @@
     "Punis chaque last-hit : il vient au corps à corps ou dépense l'Orbe sur un sbire. Dans le premier cas, Q et auto. Dans le second, tu as 9 s au rang 1 pour entrer.",
     "Le bouclier de l'Orbe ne dure que 1,5 s et n'absorbe que la magie. Ne gaspille pas tes dagues dedans : auto d'abord, dague ensuite, ou attends qu'il tombe.",
     "Lame éthérée (W) renforce sa prochaine auto et lui rend du mana, bien plus sur un champion. Quand il l'active, recule d'un pas, puis reviens trader : 7 s de cooldown.",
-    "Tes sorts lancés près de lui accélèrent le retour de Pulsation (E), son cône qui ralentit. Après un long échange, attends-toi à le prendre et garde Shunpo pour rester collé."
+    "Tes sorts lancés près de lui accélèrent le retour de Pulsation (E), son cône qui ralentit. Après un long échange, attends-toi à le prendre et garde Shunpo pour le recoller."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : Orbe du Néant utilisé, all-in complet avec Embrasement. C'est ta meilleure fenêtre de la partie : il ne peut ni fuir, ni couper ton ultime.",

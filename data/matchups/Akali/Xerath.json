@@ -30,7 +30,7 @@
       "Niveau 6 : Orbe partie et lui vers 70 % de PV ? All-in complet. Orbe prête : force-la d'abord, en t'approchant derrière un sbire.",
       "Rite arcanique (R) : il s'immobilise jusqu'à 10 s pour tirer de très loin. Lancé à portée de ton R1 ou de ton E, saute-lui dessus : s'il bouge, son ultime s'arrête.",
       "Il pousse puis se colle à sa tour : tu ne le laneras pas vraiment. Pistolame terminée, pousse au Q et joue sur la carte : sans dash, il ne répond à tes roams qu'avec son ultime, de loin.",
-      "Basse après un roam, rentre par le brouillard : il peut te finir depuis le mid avec Rite arcanique. Pose ton W et change de direction quand les tirs arrivent."
+      "À bas PV après un roam, rentre par le brouillard : il peut te finir depuis le mid avec Rite arcanique. Pose ton W et change de direction quand les tirs arrivent."
     ],
     "late": [
       "En teamfight, il poke loin derrière son équipe. Entre de flanc par le brouillard : il ne te voit pas venir et doit lancer l'Orbe dans l'urgence.",
@@ -39,7 +39,7 @@
   },
   "trading": [
     "Signal du trade : il charge Rayon arcanique. Esquive sur le côté, puis Vague de kunais, sors du cercle, auto renforcée. Son Q est en cooldown, il n'a plus de poke.",
-    "Jamais de trade sans sbire entre vous quand l'Orbe est prête : étourdie, tu prends Q et W sur une cible immobile.",
+    "Jamais de trade sans sbire entre vous quand l'Orbe est prête : s'il t'étourdit, tu prends son Q et son W sans pouvoir bouger.",
     "Une fois au contact, tu gagnes. Son W ralentit plus fort au centre de la zone : sors du centre et reste sur lui au lieu de reculer.",
     "Ton nuage ne bloque pas ses sorts de zone : il les vise à l'aveugle sur ta position. Bouge dans le W, change de direction."
   ],
@@ -48,7 +48,7 @@
     "Niveau 6 : Orbe partie et lui vers 70 % de PV. E1, E2, Q, auto, R1 par-dessus lui côté tour, W, Q, R2 en dernier.",
     "Il canalise son ultime à portée de ton R1 : il est immobile. Saute-lui dessus, il doit choisir entre annuler son ultime et mourir."
   ],
-  "enemyPlan": "Xerath veut te tenir loin. Il tire Rayon arcanique à travers la vague dès que tu viens last-hit, te ralentit avec Œil de la destruction et garde l'Orbe pour ton E2 ou ton R1 : étourdie, tu prends tout. Il pousse sous ta tour pour te faire rater des sbires, puis finit les cibles basses de très loin avec Rite arcanique.",
+  "enemyPlan": "Xerath veut te tenir loin. Il tire Rayon arcanique à travers la vague dès que tu viens last-hit, te ralentit avec Œil de la destruction et garde l'Orbe pour ton E2 ou ton R1 : sous étourdissement, tu prends tout. Il pousse sous ta tour pour te faire rater des sbires, puis finit les cibles basses de très loin avec Rite arcanique.",
   "track": [
     {
       "key": "E",
@@ -64,7 +64,7 @@
     }
   ],
   "mistakes": [
-    "E2 ou R1 avec son Orbe prête et sans sbire entre vous : étourdie jusqu'à 2,25 s, tu prends tout son combo.",
+    "E2 ou R1 avec son Orbe prête et sans sbire entre vous : jusqu'à 2,25 s d'étourdissement, et tu prends tout son combo.",
     "Farmer derrière le sbire qu'il vise : Rayon arcanique traverse toute la ligne.",
     "Plonger sous sa tour avant le 6 parce qu'il est bas : il a poussé exprès, et sa tour finit le travail."
   ],

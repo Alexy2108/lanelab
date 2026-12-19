@@ -30,12 +30,12 @@
     "mid": [
       "Niveau 6 : Attraction lunaire (R) t'attire et te ralentit, puis une frappe tombe autour d'elle après un court délai. Garde Shunpo pour sortir de la zone avant la frappe, sur un sbire ou une dague loin d'elle.",
       "Ne lance pas le Lotus mortel (R) avant son ultime : l'attraction coupe la canalisation. Le sien a 100 s de cooldown au rang 1, le tien 75 : ta fenêtre s'ouvre juste après qu'elle l'a utilisé.",
-      "À mi-vie, elle te plonge sous ta tour dès que le Q touche. Reste hors de portée du Q quand tu es entamé, ou recall : ne compte pas sur la tour pour te sauver.",
+      "À mi-vie, elle te plonge sous ta tour dès que le Q touche. Reste hors de portée du Q quand il te manque des PV, ou recall : ne compte pas sur la tour pour te sauver.",
       "Elle nettoie vite ses vagues et part en escarmouche. Suis-la, mais entre après son Attraction lunaire : son ultime fait plus de dégâts à chaque champion attiré en plus."
     ],
     "late": [
       "En teamfight, elle plonge avec Q, E puis Attraction lunaire au milieu de ton équipe. Laisse-la entrer : son ultime parti, elle n'a plus rien pour couper ton Lotus mortel.",
-      "Ne reste pas collé à tes alliés quand elle cherche l'angle : chaque champion attiré en plus augmente les dégâts de sa frappe.",
+      "Ne te colle pas à tes alliés quand elle cherche l'angle : chaque champion attiré en plus augmente les dégâts de sa frappe.",
       "Elle encaisse mieux que leurs carries. Sauf si elle est déjà basse, passe à côté d'elle et prends ton premier reset sur leur backline."
     ]
   },
@@ -57,7 +57,7 @@
     { "key": "W", "why": "Bouclier et sphères : tant qu'ils tournent, tu perds l'échange. Attends la fin pour entrer." }
   ],
   "mistakes": [
-    "Lancer le Lotus mortel avant son Attraction lunaire : attiré, ultime coupé, et sa frappe te tombe dessus.",
+    "Lancer le Lotus mortel avant son Attraction lunaire : elle t'attire, ultime coupé, et sa frappe te tombe dessus.",
     "Répondre à son engage au lieu de sortir : bouclier actif, tu perds l'échange à chaque fois avant 6.",
     "Shunpo sur une dague près d'elle alors que son Croissant lunaire est disponible."
   ],

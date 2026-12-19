@@ -72,7 +72,7 @@
     { "q": "Blitzcrank vient de rater son Grappin propulsé au niveau 2. Que fais-tu ?", "a": "Tu avances et tu trades : son grappin a 20 secondes de cooldown au rang 1. C'est ta fenêtre, pas le moment de souffler." },
     { "q": "Pourquoi un sbire devant toi ne te protège-t-il pas de Leona ?", "a": "Sa Lame du zénith (E) traverse les sbires et l'amène sur le dernier champion touché. Contre elle, c'est la distance qui te protège." },
     { "q": "Ton support part poser une balise dans la rivière et leur duo avance. Que fais-tu ?", "a": "Tu recules sous ta tour tout de suite. Tu es en 1v2 : quelques sbires perdus valent mieux qu'un engage que personne ne peut suivre." },
-    { "q": "Ton support d'engage part sur leur ADC. Quelle est l'erreur la plus coûteuse que tu puisses faire ?", "a": "Hésiter. S'il engage et que tu ne tapes pas sa cible dans la seconde, il meurt pour rien. Mieux vaut suivre un engage moyen à deux que le refuser seul." }
+    { "q": "Ton support d'engage part sur leur ADC. Quelle est l'erreur la plus coûteuse que tu puisses faire ?", "a": "Hésiter. S'il engage et que tu ne tapes pas sa cible dans la seconde, il meurt pour rien. Mieux vaut suivre un engage moyen à deux que le refuser de ton côté." }
   ],
   "sources": ["wiki-experience", "riot-patch-26-1"]
 }

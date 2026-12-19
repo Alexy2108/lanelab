@@ -90,7 +90,7 @@
       "name": "All-in au 6 (sortie par le R)",
       "keys": "R → auto → E → Q → auto → Embrasement → R (retour)",
       "when": "Il n'a plus de Flash, de stase ni de dash, et tu as lancé le R depuis un endroit sûr. Tu reviens sur ton ombre de départ pendant que la marque explose, et ton W reste libre pour suivre ou fuir.",
-      "note": "L'ombre du R reste 9 s là où tu as lancé l'ultime. Tu peux y revenir une demi-seconde après être réapparu, mais pas pendant sa dernière 1,25 s."
+      "note": "L'ombre du R reste 9 s là où tu as lancé l'ultime. Tu peux y revenir une demi-seconde après ta réapparition, mais pas pendant sa dernière 1,25 s."
     },
     {
       "name": "Triple shuriken (burst maximum)",
@@ -308,7 +308,7 @@
       "Dès que tu as le Cyclosabre voltaïque et que la première tour de bot tombe, prends une sidelane. C'est là que Zed gagne ses parties, pas en groupe au mid avec ton équipe.",
       "Pousse ta vague de côté vers le prochain objectif avant qu'il apparaisse. S'ils envoient un seul joueur, tue-le. S'ils en envoient deux, ton équipe joue l'objectif à 4 contre 3 : dis-le-lui.",
       "Après chaque kill avec le Briseur de bastion, frappe la tour ou le monstre épique le plus proche : Sabotage reste chargé jusqu'à ta mort. Un pick qui ne finit pas en tour, c'est une partie qui dure.",
-      "Avant de pousser au-delà de la rivière, compte les ennemis visibles. S'il en manque trois, recule : personne ne doit te trouver seul sans W.",
+      "Avant de pousser au-delà de la rivière, compte les ennemis visibles. S'il en manque trois, recule : personne ne doit te trouver sans allié ni W.",
       "Ne chasse pas le tank ou le bruiser qui vient défendre. Ton ultime est pour le carry isolé : ADC, mid ou jungler fragile qui passe près de ta sidelane."
     ],
     "late": [
@@ -372,7 +372,7 @@
   "quiz": [
     {
       "q": "Où réapparais-tu quand tu réactives la Marque de la mort (R) ?",
-      "a": "Sur l'ombre laissée là où tu as lancé l'ultime. Elle reste 9 s, et tu peux y revenir une demi-seconde après être réapparu, sauf pendant sa dernière 1,25 s. Lance donc ton R depuis un endroit sûr."
+      "a": "Sur l'ombre laissée là où tu as lancé l'ultime. Elle reste 9 s, et tu peux y revenir une demi-seconde après ta réapparition, sauf pendant sa dernière 1,25 s. Lance donc ton R depuis un endroit sûr."
     },
     {
       "q": "Combien de temps dure l'ombre d'Ombre vivante (W), et comment raccourcir son cooldown ?",

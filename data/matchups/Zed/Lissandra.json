@@ -5,13 +5,13 @@
   "role": "mid",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Équilibré : tu la piques de loin avec ton ombre, mais Tombeau polaire (R) t'empêche presque toujours de la tuer seul. Farme, garde ta Purge, gagne ailleurs.",
+  "verdict": "Équilibré : tu la piques de loin avec ton ombre, mais Tombeau polaire (R) t'empêche presque toujours de la tuer en 1v1. Farme, garde ta Purge, gagne ailleurs.",
   "keys": [
     "Trade de loin : ombre à côté d'elle, E, Q. Ne réactive pas le W tant que son Cercle de givre (W) est prêt.",
     "Pas de Marque de la mort sur elle avec Tombeau polaire (R) disponible : elle se met dans la glace ou t'étourdit.",
     "Purge pour son immobilisation ou son étourdissement, jamais pour un ralentissement de son Q."
   ],
-  "danger": "Cercle de givre (W) puis Tombeau polaire (R) à ton arrivée au W ou au R : immobilisé, tu ne peux plus revenir sur ton ombre, puis étourdi pendant que son jungler arrive.",
+  "danger": "Cercle de givre (W) puis Tombeau polaire (R) à ton arrivée : l'immobilisation bloque l'échange avec l'ombre du W, puis l'étourdissement te garde pour son jungler.",
   "window": "Cercle de givre et Tombeau polaire en cooldown, 10 s et 120 s au rang 1 : là seulement tu entres. Avant, contente-toi du trade de loin avec ton ombre.",
   "setup": {
     "runes": "first-strike",
@@ -32,7 +32,7 @@
     ],
     "mid": [
       "Niveau 6 : pas de Marque de la mort (R) sur elle avec ses sorts prêts. Si elle se met dans la glace avant la fin de ta ruée, la marque ne s'applique pas. Sinon, Cercle de givre et Tombeau polaire (R) t'attendent derrière elle.",
-      "Immobilisé par son W, tu ne peux plus échanger avec l'ombre du W. Purge retire l'immobilisation comme l'étourdissement : garde-la pour ce moment, puis ressors par une ombre.",
+      "Sous l'immobilisation de son W, tu ne peux plus échanger avec l'ombre du W. Purge retire l'immobilisation comme l'étourdissement : garde-la pour ce moment, puis ressors par une ombre.",
       "Ton plan : pique-la au Q pendant qu'elle farme, prends ta vague, puis roam bot avec ton ultime. Seule, elle a toujours de quoi survivre à ton combo.",
       "Avec son jungler, elle arrive au Chemin glacial (E) puis enchaîne W et R sur toi. Si leur jungler n'est pas visible, ne dépasse pas le milieu de la lane."
     ],
@@ -42,12 +42,12 @@
     ]
   },
   "trading": [
-    "Ton trade : ombre à côté d'elle, E, Q, toi à distance. Son Cercle de givre (W) ne touche que ce qui l'entoure : il ne lui reste que l'Éclat de glace (Q) pour te répondre.",
+    "Ton trade : ombre à côté d'elle, E, Q, toi à distance. Son Cercle de givre (W) ne touche que ce qui l'entoure : tant qu'elle ne vient pas sur toi au Chemin glacial (E), elle ne répond qu'à l'Éclat de glace (Q).",
     "Esquive l'Éclat de glace par un pas de côté, pas en reculant derrière tes sbires : il éclate sur le premier touché et les éclats continuent derrière.",
     "Cercle de givre lancé sur la vague : 10 s au rang 1. Tu peux allonger le trade avec une auto, mais recule avant son retour et garde ton W pour sortir."
   ],
   "killWindow": [
-    "Seul : Cercle de givre et Tombeau polaire en cooldown, Chemin glacial aussi pour qu'elle ne fuie pas. Sinon, poke et farme : tu n'as pas d'Embrasement pour finir.",
+    "En 1v1 : Cercle de givre et Tombeau polaire en cooldown, Chemin glacial aussi pour qu'elle ne fuie pas. Sinon, poke et farme : tu n'as pas d'Embrasement pour finir.",
     "Avec ton jungler : laisse-le prendre son W et son ultime, puis Marque de la mort, E, Q. Purge prête si le Tombeau polaire arrive sur toi."
   ],
   "enemyPlan": "Lissandra veut te piquer à l'Éclat de glace à travers tes sbires, pousser pour te garder sous ta tour, et attendre que tu arrives sur elle au W ou au R pour t'immobiliser au Cercle de givre et t'étourdir au Tombeau polaire. Avec son jungler, elle arrive au Chemin glacial. Seule face à ta marque, elle se met dans la glace.",
@@ -67,7 +67,7 @@
   ],
   "mistakes": [
     "Lancer la Marque de la mort sur elle avec son Tombeau polaire (R) prêt : elle se met dans la glace avant ta ruée et la marque ne s'applique pas, ou elle t'étourdit à l'arrivée.",
-    "Réactiver le W pour aller sur elle avec son Cercle de givre (W) prêt : immobilisé à ses pieds, tu ne peux plus revenir sur ton ombre.",
+    "Réactiver le W pour aller sur elle avec son Cercle de givre (W) prêt : immobilisation à ses pieds, et plus d'échange avec ton ombre.",
     "Gaspiller la Purge sur le ralentissement de son Éclat de glace (Q) : elle sert pour l'immobilisation et l'étourdissement de sa chaîne."
   ],
   "quiz": [

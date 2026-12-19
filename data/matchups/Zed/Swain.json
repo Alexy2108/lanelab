@@ -8,10 +8,10 @@
   "verdict": "Favorable (51,8 %) : tu le pokes de plus loin et il n'a aucun dash. Tout repose sur sa Capture : esquivée, tu gagnes. Ne reste pas dans son ultime.",
   "keys": [
     "Farm derrière tes sbires : le retour de Capture (E) explose sur le premier ennemi touché et immobilise 1,5 s.",
-    "Pas d'all-in tant que Capture est prête : immobilisé, ton W ne s'échange plus avec l'ombre et il t'attire contre lui.",
+    "Pas d'all-in tant que Capture est prête : sous l'enracinement, ton W ne s'échange plus avec l'ombre et il t'attire vers lui.",
     "Il active Incarnation démoniaque (R) : Embrasement, puis sors de sa zone. Son ultime s'éteint sans champion à drainer."
   ],
-  "danger": "Capture (E) : au retour, elle t'immobilise 1,5 s, plus d'échange avec ton ombre, puis il t'attire contre lui. Poigne mortifère (Q) et, au 6, son ultime te drainent.",
+  "danger": "Capture (E) : au retour, elle t'immobilise 1,5 s, plus d'échange avec ton ombre, puis il t'attire vers lui. Poigne mortifère (Q) et, au 6, son ultime te drainent.",
   "window": "Capture ratée ou lancée sur la vague, 12 s de cooldown au rang 1 : trade W, E, Q ou all-in. Après le 6, encore mieux quand son ultime vient de s'éteindre.",
   "setup": {
     "runes": "first-strike",
@@ -27,7 +27,7 @@
       "Niveau 1 : Poigne mortifère (Q) tire cinq projectiles en cône à courte portée : plus tu es près, plus tu en prends. Farm au Q de loin, ton shuriken porte à 900.",
       "Capture : l'aller ne fait rien, c'est le retour vers lui qui explose sur le premier ennemi touché. Après l'aller, mets un sbire entre lui et toi, ou sors de la ligne.",
       "Niveau 3 : Capture ratée, c'est ton all-in. W, E, Q, autos et Embrasement : il n'a ni dash ni bouclier, seulement Saut éclair.",
-      "Œil de l'empire (W) explose 1,5 s après sa pose, ralentit de 50 % et te révèle 6 s. Sors du cercle : ralenti, tu n'esquives plus la Capture qui suit."
+      "Œil de l'empire (W) explose 1,5 s après sa pose, ralentit de 50 % et te révèle 6 s. Sors du cercle : avec ce ralentissement, tu n'esquives plus la Capture qui suit."
     ],
     "mid": [
       "Niveau 6 : Incarnation démoniaque draine tout autour de lui et le soigne tant qu'il touche un champion. Si ton combo ne tue pas, sors de sa zone : sans champion à drainer, elle s'éteint vite.",
@@ -45,22 +45,22 @@
     "Trade W, E, Q après une Capture ratée, puis sors du cône de sa Poigne mortifère avant qu'il te réponde.",
     "Capture disponible : ne reste pas au contact. À bout portant, l'aller te traverse et le retour te prend avant que tu réagisses.",
     "Son Q revient de plus en plus vite avec les rangs, 3 s au rang 5. Les échanges longs sont pour lui : frappe en rafale, puis recule.",
-    "Pris dans la Capture, ton W attend la fin de l'immobilisation. Dès que tu bouges, échange avec ton ombre hors du cône de son Q."
+    "Sous la Capture, ton W attend la fin de l'immobilisation. Dès que tu bouges, échange avec ton ombre hors du cône de son Q."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : Capture ratée, lui sous les trois quarts de sa vie. W, E, Q, autos et Embrasement dès le début pour réduire ses soins.",
-    "Niveau 6 : Capture en cooldown et lui déjà entamé. Marque de la mort, Embrasement, combo, puis retour sur ton ombre : rien ne t'arrête.",
+    "Niveau 6 : Capture en cooldown et lui déjà entamé. Marque de la mort, Embrasement, combo, puis retour sur ton ombre : plus rien ne bloque ton W.",
     "Il active son ultime trop tôt, pour pousser ou sur un mauvais trade : recule, laisse-le s'éteindre, puis reviens. Il a 120 s de cooldown."
   ],
-  "enemyPlan": "Swain veut te toucher avec Capture : immobilisé puis attiré contre lui, tu prends tous les projectiles de Poigne mortifère et il se soigne avec le fragment d'âme arraché. Au 6, il active Incarnation démoniaque dès que tu entres et gagne le combat long en te drainant. Il pose Œil de l'empire pour te révéler et préparer les ganks de son jungler.",
+  "enemyPlan": "Swain veut te toucher avec Capture : il t'enracine, t'attire vers lui, te met tous les projectiles de Poigne mortifère et se soigne avec le fragment d'âme arraché. Au 6, il active Incarnation démoniaque dès que tu entres et gagne le combat long en te drainant. Il pose Œil de l'empire pour te révéler et préparer les ganks de son jungler.",
   "track": [
     {
       "key": "E",
-      "why": "Son seul vrai contrôle, il bloque ton W. Partie : 12 s au rang 1 où il est immobile et sans défense."
+      "why": "Son seul contrôle dur, il bloque ton W. Partie : 12 s au rang 1, depuis son lancement, sans enracinement."
     },
     {
       "key": "R",
-      "why": "Actif, il gagne le combat long. Laisse-le s'éteindre avant de te battre : ensuite, 120 s sans drain."
+      "why": "Actif, il gagne le combat long. Laisse-le s'éteindre avant de te battre : le cooldown de 120 s part dès l'activation."
     },
     {
       "key": "W",
@@ -78,12 +78,12 @@
       "a": "Au retour. L'aller ne fait rien, puis la vague revient vers lui et explose sur le premier ennemi touché : un sbire entre vous te protège."
     },
     {
-      "q": "Immobilisé par la Capture, peux-tu échanger avec ton ombre ?",
+      "q": "La Capture t'immobilise. Peux-tu échanger avec ton ombre ?",
       "a": "Non : un enracinement bloque la réactivation d'Ombre vivante. Attends la fin des 1,5 s, puis échange hors du cône de son Q."
     },
     {
       "q": "Il active Incarnation démoniaque au milieu de ton all-in. Que fais-tu ?",
-      "a": "Embrasement pour réduire ses soins, et tu finis si le kill est là. Sinon tu sors de sa zone : sans champion à drainer, son ultime s'éteint, et il met 120 s à revenir."
+      "a": "Embrasement pour réduire ses soins, et tu finis si le kill est là. Sinon tu sors de sa zone : sans champion à drainer, son ultime s'éteint, et ses 120 s de cooldown ont démarré à l'activation."
     }
   ],
   "sources": [

@@ -9,7 +9,7 @@
   "keys": [
     "Pas d'all-in ni de Lotus mortel (R) tant que Joueur/Filou (E) est disponible : pendant le saut, il est inciblable.",
     "Il vient de sauter : Shunpo (E) sur lui dès qu'il a atterri. Il n'a plus d'esquive pendant 16 s au rang 1.",
-    "Niveau 6 : esquive le poisson de Pêche au gros (R) sur le côté ou au Shunpo. Accroché, tu es projeté 2 s après."
+    "Niveau 6 : esquive le poisson de Pêche au gros (R) sur le côté ou au Shunpo. S'il t'accroche, le requin te projette 2 s après."
   ],
   "danger": "Pêche au gros (R) : le poisson s'accroche à toi, le requin te projette en l'air et coupe ton Lotus mortel. Tout son combo suit et tu meurs.",
   "window": "Joueur/Filou (E) utilisé, sur la vague ou pour sortir d'un trade : 16 s au rang 1 sans esquive. Après le niveau 6, attends aussi que le poisson soit parti.",
@@ -36,7 +36,7 @@
     ],
     "late": [
       "En teamfight, il vise un carry avec le requin puis ressort avec Joueur/Filou. Entre après les deux : sans saut, c'est un corps à corps fragile, une très bonne cible à reset.",
-      "Le requin repousse et ralentit tous ceux qui entourent la cible. Si un allié porte le poisson, ne canalise pas ton Lotus mortel à côté de lui : tu serais repoussé et coupé.",
+      "Le requin repousse et ralentit tous ceux qui entourent la cible. Si un allié porte le poisson, ne canalise pas ton Lotus mortel à côté de lui : le requin te repousserait et couperait ta canalisation.",
       "Avec le Sablier de Zhonya, tu peux entrer avec le poisson sur toi : active-le au moment où le requin sort, puis reprends ton combo."
     ]
   },

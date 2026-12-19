@@ -11,7 +11,7 @@
     "Éclat sismique (Q) est ciblé à 625 : hors de tes last-hits, reste au-delà de cette portée pour ne pas te faire user.",
     "Avant chaque engage sur un carry, vérifie que Force indomptable (R) est partie. Prête, elle t'attend à ta sortie."
   ],
-  "danger": "Force indomptable (R) : ruée impossible à arrêter qui projette en zone. Projeté, plus de W ni de retour de R : son équipe te tue à la sortie de ta marque.",
+  "danger": "Force indomptable (R) : ruée impossible à arrêter qui projette en zone. En l'air, plus de W ni de retour de R : son équipe te tue à la sortie de ta marque.",
   "window": "Avant le 6 : W, E, Q quand Choc au sol (E) vient de partir et que son bouclier est cassé. Après : son ultime parti, 130 s au rang 1 pour roam et marquer ses carries.",
   "setup": {
     "runes": "first-strike",
@@ -29,11 +29,11 @@
       "Niveau 1 : il vient au corps à corps pour last-hit, toi tu farmes au Shuriken-rasoir (Q). Bouclier de granit (P) absorbe ton premier poke : un shuriken isolé finit surtout dans le bouclier.",
       "Éclat sismique (Q), 8 s de cooldown, te ralentit 3 s et te vole ta vitesse. Impossible à esquiver : ne reste pas à sa portée pour rien, et garde ton W pour fuir un gank.",
       "Pas d'échange au contact : Choc au sol (E) réduit ta vitesse d'attaque et Coup de tonnerre (W) frappe en cône. Tes trades se font de loin, bouclier tombé.",
-      "Ne force pas de kill : V222 et AikoPanda jouent cette lane pour le farm. Avec Téléportation, rentre dès que tu es bas et reviens sans perdre de vague."
+      "Ne force pas de kill : V222 et AikoPanda jouent cette lane pour le farm. Avec Téléportation, rentre dès que tes PV sont bas et reviens sans perdre de vague."
     ],
     "mid": [
       "Niveau 6 : Force indomptable (R) part de 1000 de portée, ne s'arrête pas et projette en zone. Avec son jungler, c'est son plan de kill : balise sur le côté et ne pousse pas sans vision.",
-      "Il joue AP et lance son ultime sur toi : ta Marque de la mort sur une cible à portée te rend impossible à cibler pendant sa projection, comme le conseille AikoPanda.",
+      "Il joue AP et fonce sur toi avec son ultime : Marque de la mort sur une cible à portée pendant sa ruée, avant l'impact. Impossible à cibler, tu esquives la projection (conseil d'AikoPanda).",
       "Son ultime parti, 130 s au rang 1 : descends bot ou va sur la rivière. Il n'a plus rien pour te punir à ton arrivée sur un fight.",
       "Il roam aussi : son ultime sur ta botlane lance un kill. Ping dès qu'il quitte la lane, et Téléportation sur le fight si un allié y a une balise ou un sbire."
     ],
@@ -84,7 +84,7 @@
     },
     {
       "q": "Malphite joue AP et lance son ultime sur toi. Que fais-tu ?",
-      "a": "Marque de la mort sur une cible à portée : impossible à cibler, tu esquives sa projection. C'est le conseil d'AikoPanda contre un Malphite AP."
+      "a": "Marque de la mort sur une cible à portée pendant sa ruée, avant l'impact : impossible à cibler, tu esquives sa projection. Une fois en l'air, c'est trop tard. C'est le conseil d'AikoPanda contre un Malphite AP."
     }
   ],
   "sources": [

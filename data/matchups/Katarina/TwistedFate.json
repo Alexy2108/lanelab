@@ -42,7 +42,7 @@
   "trading": [
     "Carte lancée : trade court immédiat. Q sur un sbire devant lui, Shunpo sur la dague, auto, Préparation, et tu ressors. La fenêtre est courte, n'hésite pas.",
     "Les cartes se mettent à tourner alors que tu es déjà sur lui : la dorée arrive en une seconde environ. Ressors avec Préparation au lieu de continuer.",
-    "Carte rouge : dégâts et ralentissement en zone autour de la cible. S'il la verrouille, écarte-toi de tes sbires de mêlée, sinon tu es ralenti dans l'axe d'Atouts.",
+    "Carte rouge : dégâts et ralentissement en zone autour de la cible. S'il la verrouille, écarte-toi de tes sbires de mêlée, sinon elle te ralentit dans l'axe d'Atouts.",
     "Carte bleue : des dégâts et du mana pour lui, mais aucun contrôle. Dès qu'elle est verrouillée, avance et prépare ta dague : elle va partir sur un sbire."
   ],
   "killWindow": [

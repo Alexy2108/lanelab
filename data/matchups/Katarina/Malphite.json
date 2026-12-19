@@ -30,7 +30,7 @@
     "mid": [
       "Niveau 6 : Force indomptable (R) part de loin, ne s'arrête pas et te projette 1,5 s. Seul, il te tue rarement à pleine vie. Avec son jungler, oui : garde tes PV hauts et une balise sur le côté.",
       "Pas de Lotus mortel (R) sur lui ni près de lui tant que son ultime est disponible. S'il l'utilise, même pour un roam, tu as 130 s au rang 1 de liberté totale.",
-      "Après ses premiers objets de tank, tu ne le tues plus seul. Pousse la vague et descends bot : en dehors de son ultime, il n'a aucun dash pour te suivre.",
+      "Après ses premiers objets de tank, tu ne le tues plus sans aide. Pousse la vague et descends bot : en dehors de son ultime, il n'a aucun dash pour te suivre.",
       "Il roam aussi : son ultime sur ta botlane lance un kill presque sûr. Ping dès qu'il quitte la lane et suis-le : tu arrives en deuxième sur un fight déjà lancé."
     ],
     "late": [
@@ -55,7 +55,7 @@
     { "key": "P", "why": "Bouclier de 10 % de ses PV max, qui revient hors combat. Tant qu'il tient, son armure monte : casse-le au Q avant d'entrer." }
   ],
   "mistakes": [
-    "Lancer le Lotus mortel à sa portée alors que son ultime est prêt : projeté 1,5 s, canalisation coupée, et son équipe suit.",
+    "Lancer le Lotus mortel à sa portée alors que son ultime est prêt : 1,5 s de projection, canalisation coupée, et son équipe suit.",
     "Échanger des autos pendant Choc au sol ou sur son bouclier intact : tu perds le trade sans lui faire de dégâts.",
     "T'acharner sur lui après ses objets d'armure : tu ne le tues plus. Tes kills sont sur ses carries et sur la botlane."
   ],

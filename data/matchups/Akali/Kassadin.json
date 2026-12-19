@@ -30,7 +30,7 @@
       "Niveaux 3 à 5 : ton meilleur moment. Orbe parti sur un sbire : E1, E2, Q, auto, W, Q. Sans dash ni soin avant le 6, il ne fuit qu'à pied ou au Saut éclair."
     ],
     "mid": [
-      "Niveau 6 : Fissure (R) le pose sur toi toutes les 5 s au rang 1. Chaque Fissure dans les 15 s double son coût en mana : tôt, deux ou trois suffisent à le vider.",
+      "Niveau 6 : Fissure (R) le pose sur toi toutes les 5 s au rang 1. Chaque Fissure dans les 15 s double le coût de la suivante : 40, 80, 160, puis 320 de mana. Tôt, trois ou quatre de suite le vident.",
       "S'il entre à la Fissure avec peu de mana, il ne pourra pas ressortir. Retourne-toi et all-in, ultime compris.",
       "Pulsation (E) se recharge plus vite à chaque sort lancé près de lui, les tiens compris. Après un long échange, attends-toi au ralentissement et garde E2 ou R2 pour le rattraper.",
       "Ta fenêtre se ferme au 11 : Fissure passe à 3,5 s, puis à 2 s au 16. Pousse, joue avec ton jungler et transforme chaque kill en plaques et en dragons."
@@ -49,7 +49,7 @@
   "killWindow": [
     "Niveaux 3 à 5 : Orbe parti, bouclier tombé, lui entamé par tes Q. E1, E2, Q, auto, W, Q, Embrasement.",
     "Niveau 6 : ton ultime prêt, lui vers 70 % de PV. Combo complet, R1 côté tour pour couper sa fuite, R2 en dernier quand il a déjà utilisé sa Fissure (R).",
-    "Il vient d'enchaîner deux ou trois Fissures pour te poursuivre : son mana ne suit plus. Retourne-toi et finis-le."
+    "Il vient d'enchaîner trois ou quatre Fissures pour te poursuivre et sa barre de mana est presque vide : il ne peut plus ressortir. Retourne-toi et finis-le."
   ],
   "enemyPlan": "Kassadin veut traverser les cinq premiers niveaux sans mourir : il last-hit à l'Orbe du Néant, abandonne des sbires et garde son bouclier pour tes trades. Au 6, il te harcèle à la Fissure et à l'auto de Lame éthérée. Son vrai but est le niveau 11 puis 16, où Fissure revient presque sans arrêt et où il plonge tes carries.",
   "track": [
@@ -78,7 +78,7 @@
     },
     {
       "q": "Niveau 7 : il vient d'enchaîner trois fois Fissure (R) pour te poursuivre. Que fais-tu ?",
-      "a": "Tu te retournes. Chaque Fissure dans les 15 s double son coût en mana : tôt, il n'a plus de quoi ressortir. Combo complet, R2 en dernier."
+      "a": "Regarde sa barre de mana. Chaque Fissure dans les 15 s double le coût de la suivante : la 4e coûte 320. S'il ne peut plus la payer, retourne-toi : combo complet, R2 en dernier."
     },
     {
       "q": "Pourquoi finir la partie tôt contre Kassadin ?",

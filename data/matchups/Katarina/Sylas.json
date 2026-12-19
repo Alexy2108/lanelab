@@ -43,21 +43,21 @@
     "Trade court quand l'Enlèvement vient de partir : Q sur un sbire devant lui, Shunpo sur la dague, auto, W, recule.",
     "Compte ses sorts : chacun lui stocke une auto renforcée. S'il vient d'en lancer deux ou trois sur la vague, n'entre pas, ses prochaines autos font la moitié de son combo.",
     "Quand il fait Évasion vers toi, la chaîne arrive juste après : décale-toi derrière un sbire ou Shunpo sur le côté au moment où elle part. Ton Shunpo gardé pour ça vaut plus qu'un Shunpo d'engage.",
-    "Ne reste pas collé à ses sbires pour farmer : ses autos renforcées frappent en zone et te pokent sans qu'il dépense un sort sur toi."
+    "Ne reste pas au contact de ses sbires pour farmer : ses autos renforcées frappent en zone et te pokent sans qu'il dépense un sort sur toi."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : Enlèvement raté, lui sous la moitié de ses PV. All-in sans ultime, Embrasement tôt : le soin de Régicide grossit quand il lui manque des PV.",
     "Après 6 : Enlèvement utilisé, puis all-in complet. S'il a déjà volé et lancé ton ultime, il n'a plus rien pour répondre à ton Lotus mortel.",
     "Méfie-toi du Sylas presque mort : c'est là que Régicide le soigne le plus. Garde une dague ou l'Embrasement pour finir avant qu'il saute sur toi."
   ],
-  "enemyPlan": "Sylas veut te toucher avec la chaîne de l'Enlèvement dès qu'aucun sbire ne te couvre, puis enchaîner sorts et autos renforcées en se soignant avec Régicide. Il gagne tout échange qui dure. Au niveau 6, il vole ton Lotus mortel et le canalise sur toi pendant que tu es étourdi ou ralenti. Ensuite il roam pour voler les ultimes de tes alliés.",
+  "enemyPlan": "Sylas veut te toucher avec la chaîne de l'Enlèvement dès qu'aucun sbire ne te couvre, puis enchaîner sorts et autos renforcées en se soignant avec Régicide. Il gagne tout échange qui dure. Au niveau 6, il vole ton Lotus mortel et le canalise sur toi dès qu'il t'étourdit ou te ralentit. Ensuite il roam pour voler les ultimes de tes alliés.",
   "track": [
     { "key": "E", "why": "Son étourdissement : il lance son combo et coupe ton Lotus mortel. Disponible, reste derrière un sbire. Parti, tu peux entrer." },
     { "key": "W", "why": "Son dash ciblé et son soin. En cooldown, il perd l'échange et ne peut plus remonter ses PV." },
     { "key": "R", "why": "Il vole ton Lotus mortel. S'il le canalise sur toi, sors de la zone au Shunpo au lieu de finir ton combo." }
   ],
   "mistakes": [
-    "Lancer le Lotus mortel avec son Enlèvement disponible : étourdi, projeté en l'air, ultime coupé.",
+    "Lancer le Lotus mortel avec son Enlèvement disponible : étourdissement, projection, ultime coupé.",
     "Rester au corps à corps après ton trade : chaque sort lui donne une auto renforcée, et Régicide lui rend les PV que tu as pris.",
     "Rester dans son Lotus mortel volé pour finir ton combo au lieu de Shunpo dehors."
   ],

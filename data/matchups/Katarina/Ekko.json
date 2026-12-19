@@ -8,10 +8,10 @@
   "verdict": "Skill matchup de cooldowns. Tu gagnes les trades quand son Q ou son E vient de partir, tu perds dans sa zone d'étourdissement ou en oubliant son ultime.",
   "keys": [
     "Trade seulement quand Rétrobang (Q) ou Rush déphasé (E) vient de partir : avec les deux, c'est lui qui gagne.",
-    "Sors de la Convergence parallèle (W) dès que le cercle apparaît : s'il y entre avec toi, tu es étourdi.",
+    "Sors de la Convergence parallèle (W) dès que le cercle apparaît : s'il y entre avec toi, il t'étourdit.",
     "Après le 6, force sa Chronofracture (R) avec un premier combo. Lotus mortel et Embrasement viennent après."
   ],
-  "danger": "Convergence parallèle (W) : la zone se forme quelques secondes après le lancer. S'il y entre pendant que tu es dedans, tu es étourdi et ton Lotus mortel est coupé.",
+  "danger": "Convergence parallèle (W) : la zone se forme quelques secondes après le lancer. S'il y entre pendant que tu es dedans, il t'étourdit et ton Lotus mortel est coupé.",
   "window": "Trade court quand son Q ou son E est en cooldown (9 s au rang 1). All-in quand sa Chronofracture est partie : 110 s au rang 1, contre 75 pour ton Lotus mortel.",
   "setup": {
     "runes": "electrocute",
@@ -79,7 +79,7 @@
     },
     {
       "q": "Un cercle apparaît au sol sous toi pendant un trade. Que fais-tu ?",
-      "a": "Shunpo hors du cercle, sur une dague ou un sbire. C'est Convergence parallèle : s'il entre dedans avec toi, tu es étourdi et il enchaîne tout son combo."
+      "a": "Shunpo hors du cercle, sur une dague ou un sbire. C'est Convergence parallèle : s'il entre dedans avec toi, il t'étourdit et enchaîne tout son combo."
     },
     {
       "q": "Quel est le bon moment pour un trade court contre Ekko en lane ?",

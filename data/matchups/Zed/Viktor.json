@@ -11,7 +11,7 @@
     "N'arrive sur lui ni au W ni au R tant que son Champ gravitationnel (W) est disponible : il le pose sur toi.",
     "Farme au Q jusqu'au Cyclosabre voltaïque. All-in au 6 quand son W est parti, Embrasement compris."
   ],
-  "danger": "Champ gravitationnel (W) posé là où tu arrives au W ou au R : ralenti, puis étourdi si tu restes dedans, et tout son burst passe. Sans ombre pour ressortir, tu meurs.",
+  "danger": "Champ gravitationnel (W) posé où tu arrives au W ou au R : il ralentit, puis étourdit si tu restes dedans, et tout son burst passe. Sans ombre pour ressortir, tu meurs.",
   "window": "Champ gravitationnel (W) lancé : 17 s de cooldown au rang 1, et il n'a aucun dash. Si Siphonnage (Q) est parti aussi, plus de bouclier ni d'auto renforcée.",
   "setup": {
     "runes": "electrocute",
@@ -41,20 +41,20 @@
     ]
   },
   "trading": [
-    "Bon trade : son Rayon Hextech (E) vient de partir sur la vague. W à côté de lui, E, Q, et tu recules : il n'a plus que Siphonnage (Q) pour répondre, et ton ombre le ralentit.",
+    "Bon trade : son Rayon Hextech (E) vient de partir sur la vague. W à côté de lui, E, Q, et tu recules : il ne répond plus qu'au Siphonnage (Q) ou au Champ gravitationnel (W), dont tu sors à pied avant l'étourdissement.",
     "Siphonnage disponible : il te le lance dès que tu entres, gagne un bouclier qui mange ton combo et te frappe avec l'auto renforcée. Attends qu'il le lance sur un sbire.",
-    "Ne réactive pas ton W pour aller sur lui quand son Champ gravitationnel (W) est prêt : tu arrives dans la zone, ralenti puis étourdi au milieu de sa vague, sans sortie."
+    "Ne réactive pas ton W pour aller sur lui quand son Champ gravitationnel (W) est prêt : tu arrives dans la zone, sous ralentissement puis étourdissement au milieu de sa vague, sans sortie."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : Champ gravitationnel (W) et Siphonnage (Q) utilisés, lui déjà entamé. W, E, Q, auto, Embrasement : il n'a aucun dash pour sortir du ralentissement de ton ombre.",
     "Niveau 6 : son W en cooldown et lui vers 60 % de ses PV. Marque de la mort (R), auto, E, Q, Embrasement, retour sur l'ombre du R. Regarde d'abord s'il a un Sablier de Zhonya.",
     "Après le Cyclosabre voltaïque, c'est ta lane : trade à chaque Champ gravitationnel gaspillé sur la vague, et R dès qu'il est entamé et que son W est parti."
   ],
-  "enemyPlan": "Viktor veut te piquer de loin au Rayon Hextech, te faire payer chaque sbire avec Siphonnage et son auto renforcée, et pousser pour te bloquer sous ta tour. Il garde le Champ gravitationnel pour l'arrivée de ton ombre ou de ta marque : ralenti, étourdi, et tout son burst passe. Chaque sbire tué améliore ses sorts : plus la lane dure, plus il pèse.",
+  "enemyPlan": "Viktor veut te piquer de loin au Rayon Hextech, te faire payer chaque sbire avec Siphonnage et son auto renforcée, et pousser pour te bloquer sous ta tour. Il garde le Champ gravitationnel pour l'arrivée de ton ombre ou de ta marque : ralentissement, étourdissement, puis tout son burst. Chaque sbire tué améliore ses sorts : plus la lane dure, plus il pèse.",
   "track": [
     {
       "key": "W",
-      "why": "Disponible, ton arrivée au W ou au R finit dans le champ. Lancé, 17 s au rang 1 sans contrôle ni fuite : c'est ton all-in."
+      "why": "Disponible, ton arrivée au W ou au R finit dans le champ. Lancé, 17 s au rang 1 sans contrôle dur ni dash : c'est ton all-in."
     },
     {
       "key": "Q",
@@ -62,7 +62,7 @@
     },
     {
       "key": "E",
-      "why": "Son poke de loin et sa poussée. Juste après, il n'a plus de quoi te toucher à distance : avance pour ton trade."
+      "why": "Son poke de loin et sa poussée. Juste après, il n'a plus de quoi te toucher de loin : avance pour ton trade."
     }
   ],
   "mistakes": [

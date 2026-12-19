@@ -7,7 +7,7 @@
   "difficulty": 3,
   "verdict": "Skill matchup (51,6 %) : Mur de vent bloque ton Q et ton shuriken, sa tornade t'ouvre à son ultime. Fais sortir le mur, puis all-in loin des sbires.",
   "keys": [
-    "Feinte ta Vague de kunais (Q) pour faire sortir Mur de vent (W). Mur posé : attends ses 4 s, puis trade, il n'en a plus pour 25 s.",
+    "Feinte ta Vague de kunais (Q) pour faire sortir Mur de vent (W). Mur posé : attends ses 4 s, puis trade, il n'en a plus pour 20 s.",
     "Trade loin de tes sbires : ce sont eux qu'il traverse au Cercle tranchant (E) pour te coller et ressortir.",
     "Deux charges de Tempête d'acier (Q) : la tornade est prête. Sors de son axe avant de farmer, elle lui ouvre son ultime."
   ],
@@ -24,12 +24,12 @@
       "Niveau 1 : il gagne l'échange long aux autos et aux Tempête d'acier (Q). Farme à la Vague de kunais (Q) de loin, elle porte plus loin que son Q. Ne reste jamais au contact après ton Q.",
       "Niveau 2 : prends Linceul nébuleux (W). S'il traverse ta vague au Cercle tranchant (E) pour te coller, pose-le : tant que tu ne tapes pas, il ne peut pas te cibler. Ne le gaspille pas pour farmer.",
       "Niveau 3 : Lancer acrobatique (E) seulement sans sbire entre vous et avec Mur de vent (W) en cooldown. Le mur détruit ton shuriken, et sans marque tu n'as pas d'E2.",
-      "Impulsion pleine (barre sous sa vie) : Voie du vagabond (P) lui donne un bouclier d'une seconde au premier coup. Ouvre au Q pour le faire sauter, et laisse passer cette seconde avant ton auto renforcée."
+      "Impulsion pleine (barre sous sa vie) : Voie du vagabond (P) lui donne un bouclier d'une seconde au premier coup. Ouvre au Q pour le déclencher, et laisse passer cette seconde avant ton auto renforcée."
     ],
     "mid": [
       "Niveau 6 : R1 et R2 de Maîtrise absolue (R) sont des ruées, le mur ne les arrête pas. Mais ton Q et ton shuriken, si : n'engage qu'avec le mur parti, ou garde R2 pour finir une cible basse.",
       "Dès qu'il a Dernier soupir (R), chaque tornade qui te touche peut te tuer. Deux charges sur lui : recule hors de portée de la tornade avant d'aller au last-hit.",
-      "Mur posé en plein combat : il dure 4 s. Recule, laisse-le tomber, puis reviens avec ton Q. Ne paie pas 110 d'énergie au rang 1 pour un sort qui disparaît.",
+      "Mur posé en plein combat : il dure 4 s. Recule, laisse-le tomber, puis reviens avec ton Q. Un Q jeté dans le mur disparaît, et ton énergie avec.",
       "Lane fermée et Pistolame Hextech en poche : pousse au Q et va jouer avec ton jungler. En rivière, il a peu de sbires pour sauter : c'est là que vos ganks le prennent."
     ],
     "late": [
@@ -47,7 +47,7 @@
   "killWindow": [
     "Niveaux 3 à 5 : mur en cooldown, zéro charge de tornade, lui entamé et loin de tes sbires. E1, E2, Q, auto, W, Q avec Embrasement.",
     "Niveau 6 : mêmes conditions. E1, E2, Q, auto, R1 par-dessus lui côté tour, W, Q, puis R2 quand il est bas. Il ne te reste qu'à surveiller sa tornade.",
-    "Tornade esquivée : il doit recharger deux Q avant sa prochaine projection : pas de Dernier soupir sans l'aide de son jungler. C'est le meilleur moment pour engager."
+    "Tornade esquivée : il doit retoucher deux Q avant sa prochaine projection : pas de Dernier soupir sans l'aide de son jungler. C'est le meilleur moment pour engager."
   ],
   "enemyPlan": "Yasuo veut te battre aux autos et aux Tempête d'acier dès le niveau 1, au milieu de ta vague, où chacun de tes sbires lui sert de tremplin. Il garde Mur de vent pour ton Q ou ton shuriken, puis te colle au Cercle tranchant quand tu n'as plus d'énergie. Au 6, il attend qu'une tornade te touche pour lancer Dernier soupir et finir le combo.",
   "track": [
@@ -67,12 +67,12 @@
   "mistakes": [
     "Lancer la Vague de kunais ou le shuriken dans Mur de vent : 110 d'énergie perdue au rang 1, et il te colle pendant que tu es à sec.",
     "Trader au milieu de ta vague : il saute de sbire en sbire, sort de ton cercle et ressort avant ta riposte.",
-    "Farmer dans l'axe de sa tornade au 6 : projection, Dernier soupir, et tu es morte avant d'avoir pu poser ton W."
+    "Farmer dans l'axe de sa tornade au 6 : projection, Dernier soupir, et tu meurs avant d'avoir pu poser ton W."
   ],
   "quiz": [
     {
       "q": "Il a Mur de vent et tu veux trade. Que fais-tu ?",
-      "a": "Tu feintes : avance comme pour lancer ta Vague de kunais. S'il pose le mur, attends ses 4 s, puis trade. Il n'en a plus pendant 25 s au rang 1."
+      "a": "Tu feintes : avance comme pour lancer ta Vague de kunais. S'il pose le mur, attends ses 4 s, puis trade. Au rang 1, il n'en a plus pendant une vingtaine de secondes."
     },
     {
       "q": "Niveau 6, son mur est disponible. Qu'est-ce qui passe, qu'est-ce qui ne passe pas ?",
@@ -80,7 +80,7 @@
     },
     {
       "q": "Il traverse ta vague au Cercle tranchant pour te coller. Ta réponse ?",
-      "a": "Linceul nébuleux : invisible, tu ne peux plus être ciblé par son E tant que tu ne tapes pas. Bouge dans le nuage, sa tornade te touche quand même."
+      "a": "Linceul nébuleux : dans le nuage, il ne peut plus te cibler avec son E tant que tu ne tapes pas. Bouge dans le nuage, sa tornade te touche quand même."
     }
   ],
   "sources": [

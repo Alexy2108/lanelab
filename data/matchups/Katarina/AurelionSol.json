@@ -23,7 +23,7 @@
     "early": [
       "Niveau 1 : il te harcèle au Souffle de lumière (Q), qui porte plus loin que ton Q. Le rayon s'arrête sur le premier ennemi touché : reste derrière un sbire et last-hit au Q.",
       "Niveau 2 : Q sur un sbire devant lui, Shunpo (E) sur la dague, auto. Il ne peut répondre qu'en s'arrêtant pour canaliser, et bouger coupe son sort. Tu gagnes chaque échange.",
-      "Niveau 3 : all-in avec Embrasement. S'il pose le Trou noir (E), il t'attire lentement vers le centre sans t'empêcher de jouer. Ne reste au centre que si tu n'es pas très bas : il exécute.",
+      "Niveau 3 : all-in avec Embrasement. S'il pose le Trou noir (E), il t'attire lentement vers le centre sans t'empêcher de jouer. Ne reste au centre que si tes PV ne sont pas très bas : il exécute.",
       "S'il décolle avec Vol astral (W) pour fuir, il met un instant à partir. Suis-le au Shunpo sur une dague ou un sbire près de son point de chute, pas à pied dans son rayon."
     ],
     "mid": [
@@ -49,7 +49,7 @@
     "Niveau 6 : son étoile est tombée à côté ou il l'a utilisée ailleurs. Lotus mortel complet, il n'a plus rien pour l'arrêter.",
     "Il utilise Vol astral pour avancer sur toi en soufflant : esquive sur le côté, puis rentre à son atterrissage. Il n'a plus de sortie."
   ],
-  "enemyPlan": "Aurelion Sol veut survivre à la lane en nettoyant les vagues de loin, amasser de la poussière d'étoile et partir roam avec Vol astral. Contre toi, il garde le Trou noir et l'Étoile finale pour ton saut : attiré, étourdi, puis brûlé au souffle. Son vrai plan est d'atteindre le milieu de partie, où ses zones immenses gagnent les fights.",
+  "enemyPlan": "Aurelion Sol veut survivre à la lane en nettoyant les vagues de loin, amasser de la poussière d'étoile et partir roam avec Vol astral. Contre toi, il garde le Trou noir et l'Étoile finale pour ton saut : il t'attire, t'étourdit, puis te brûle au souffle. Son vrai plan est d'atteindre le milieu de partie, où ses zones immenses gagnent les fights.",
   "track": [
     { "key": "R", "why": "Son seul contrôle, le seul sort qui coupe ton Lotus mortel. Utilisé : tu canalises sans risque pendant près de deux minutes." },
     { "key": "W", "why": "Sa fuite et ses roams. En cooldown : il ne peut plus t'échapper en lane. S'il s'envole vers un côté, préviens." },
@@ -67,7 +67,7 @@
     },
     {
       "q": "Son Trou noir t'attire pendant ton Lotus mortel. Tu coupes ton ultime ?",
-      "a": "Non, l'attraction ne coupe pas la canalisation. Seule son Étoile finale t'étourdit. Coupe seulement si tu es très bas au centre du trou noir, qui exécute."
+      "a": "Non, l'attraction ne coupe pas la canalisation. Seule son Étoile finale t'étourdit. Coupe seulement si tes PV sont très bas au centre du trou noir, qui exécute."
     },
     {
       "q": "Un grand cercle apparaît sous toi pendant ton ultime. Que fais-tu ?",

@@ -12,10 +12,10 @@
     "Trade en rafale, jamais long : chaque auto qu'elle place charge son Tchac, tchac ! (Q) et la soigne."
   ],
   "danger": "Combat long au corps à corps : ses autos chargent Tchac, tchac ! (Q), dégâts bruts au centre, et Mille coupures (P) la soigne. Avec un objet, elle gagne l'all-in.",
-  "window": "Brume sacrée en cooldown (22 s au rang 1), avant son premier objet. Poke au Q quand elle vient last-hit : elle n'a aucun poke à distance.",
+  "window": "Brume sacrée en cooldown (22 s au rang 1), avant son premier objet. Poke au Q quand elle vient last-hit : avant le 6, elle n'a aucun poke à distance.",
   "setup": {
     "runes": "electrocute-bone",
-    "runesNote": "Plaque d'os : bruiser de mêlée très forte au niveau 1, qui cherche l'échange long aux autos.",
+    "runesNote": "Plaque d'os : Gwen est une bruiser de mêlée très forte au niveau 1, qui cherche l'échange long aux autos.",
     "summoners": [
       "flash",
       "ignite"
@@ -32,8 +32,8 @@
     ],
     "mid": [
       "Avant son premier objet, c'est toi qui menaces. All-in brume en cooldown, Embrasement dès le début pour réduire les soins de Mille coupures (P).",
-      "Niveau 6 : Piqûre (R) lance des aiguilles qui ralentissent, jusqu'à trois fois en 8 s. Ralenti, tu ne fuis plus à pied : garde ton E1 ou ton R2 pour sortir.",
-      "Ton R2 ne la touche pas tant que tu es hors de sa brume : lance-le brume en cooldown, ou une fois entré dedans avec ton R1.",
+      "Niveau 6 : Piqûre (R) lance des aiguilles qui ralentissent, jusqu'à trois fois en 8 s. Sous ralentissement, tu ne fuis plus à pied : garde ton E1 ou ton R2 pour sortir.",
+      "Ton R2 ne la touche pas tant que tu es hors de sa brume : lance-le brume en cooldown, ou une fois dans la brume avec ton R1.",
       "Elle ne peut pas arrêter tes roams. Pousse au Q et descends bot : creuse l'écart sur la carte avant son premier objet."
     ],
     "late": [
@@ -48,7 +48,7 @@
     "N'entre jamais dans la brume pour finir un trade : tu es à sa portée, elle a ses résistances, et tes sorts sont déjà partis."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : brume en cooldown ou pas encore apprise, elle sous les deux tiers de ses PV. Combo de niveau 3 avec Embrasement.",
+    "Niveaux 2 à 5 : brume en cooldown ou pas encore apprise, elle déjà entamée par tes pokes. Combo de niveau 3 avec Embrasement.",
     "Niveau 6, avant son premier objet : brume partie. All-in de niveau 6, R2 en dernier.",
     "Elle gaspille la brume pour farmer ou sur ton poke : une vingtaine de secondes où tout ton combo passe."
   ],
@@ -60,11 +60,11 @@
     },
     {
       "key": "Q",
-      "why": "Ses dégâts bruts. Juste après, elle n'a plus que ses autos pendant quelques secondes : c'est le moment du trade court."
+      "why": "Ses dégâts bruts. Juste après, ses plus gros dégâts sont partis pour quelques secondes : c'est le moment du trade court."
     },
     {
       "key": "E",
-      "why": "Sa ruée pour te recoller. Utilisée : tu ressors librement après ton trade, elle ne peut plus te suivre."
+      "why": "Sa ruée pour te recoller. Utilisée : tu ressors librement après ton trade, elle n'a plus de ruée pour te recoller."
     }
   ],
   "mistakes": [
@@ -90,6 +90,7 @@
     "mobatrainer-akali",
     "licetepepe-mobafire-gwen-mid",
     "lolalytics-emerald-plus",
-    "lol-wiki-gwen"
+    "lol-wiki-gwen",
+    "anguish-mobafire-akali-26-24"
   ]
 }

@@ -4,12 +4,12 @@
   "enemy": "Aurora",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 3,
-  "verdict": "Équilibré (50 %) : elle domine avant le 6 avec sa portée, tu reprends la main ensuite. Survis sans tomber bas, puis joue autour de son W.",
+  "difficulty": 4,
+  "verdict": "Difficile (50 %) : elle domine avant le 6 avec sa portée, tu reprends la main ensuite. Lane dure, partie égale : survis jusqu'au 6, puis joue autour de son W.",
   "keys": [
-    "Avant le 6, ne descends jamais vers 40 % de PV : c'est son all-in. Rentre à temps, la Téléportation te ramène en lane.",
+    "Avant le 6, ne reste pas en lane à bas PV : c'est son all-in. Rentre à temps, la Téléportation te ramène en lane.",
     "Trade seulement quand Sortilège (E) vient de partir : 15 s au rang 1 sans ralentissement ni recul pour elle.",
-    "Attends son Derrière le voile (W) avant ton E1 : elle saute pour l'esquiver. W parti, elle n'a plus de sortie."
+    "Attends son Derrière le voile (W) avant ton E1 : elle saute pour l'esquiver. W parti, ton E1 trouve sa cible."
   ],
   "danger": "Maléfice (Q), Sortilège (E) et auto : au troisième coup, Abjuration spirituelle (P) frappe selon tes PV max et la soigne. Répété avant le 6, tu sors de la lane.",
   "window": "Sortilège parti : trade court. All-in quand Derrière le voile (W) est aussi parti, 22 s au rang 1. Attention, il revient dès qu'elle participe à un kill.",
@@ -39,16 +39,16 @@
   },
   "trading": [
     "Trade court seulement après son Sortilège : Q, sors du cercle, auto renforcée, W pour l'énergie, Q, recule.",
-    "Touché par le Sortilège, tu es très ralenti pendant 1 s : n'avance pas, elle enchaîne Maléfice et auto pour son troisième coup.",
+    "Si le Sortilège te touche, tu perds presque toute ta vitesse pendant 1 s : n'avance pas, elle enchaîne Maléfice et auto pour son troisième coup.",
     "Maléfice et Sortilège partent en ligne droite : esquives-en au moins un. Si tu prends les deux, le trade est perdu.",
     "Elle disparaît avec Derrière le voile près d'un buisson ou de la rivière : ne la suis pas, elle revient avec tout son combo."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : Sortilège et Derrière le voile en cooldown, elle sous les deux tiers de ses PV. Combo de niveau 3 : elle n'a plus rien pour s'éloigner.",
+    "Niveaux 3 à 5 : Sortilège et Derrière le voile en cooldown, elle sous les deux tiers de ses PV. Combo de niveau 3 : il ne lui reste que le Saut éclair pour s'éloigner.",
     "Après le 6 : W parti. All-in de niveau 6, R1 par-dessus elle côté tour, R2 en dernier.",
     "Après un échange d'ultimes, son R revient après le tien : reprends-la en escarmouche pendant cet écart."
   ],
-  "enemyPlan": "Aurora veut te harceler dès le niveau 1 avec sa portée : Maléfice, Sortilège, auto, trois coups qui déclenchent son passif et la soignent. Vers 40 % de tes PV, elle t'all-in. Elle garde le Sortilège pour ralentir ton E2 et reculer, et Derrière le voile pour esquiver ton E1. Elle doit prendre son avance avant ton 6.",
+  "enemyPlan": "Aurora veut te harceler dès le niveau 1 avec sa portée : Maléfice, Sortilège, auto, trois coups qui déclenchent son passif et la soignent. Quand tes PV sont bas, elle t'all-in. Elle garde le Sortilège pour ralentir ton E2 et reculer, et Derrière le voile pour esquiver ton E1. Elle doit prendre son avance avant ton 6.",
   "track": [
     {
       "key": "W",
@@ -65,13 +65,13 @@
   ],
   "mistakes": [
     "Lancer ton E1 alors que son W est prêt : elle saute, devient invisible, et ton combo part dans le vide.",
-    "Rester en lane vers 40 % de PV avant le 6 pour une vague : c'est son kill, surtout avec Embrasement.",
+    "Rester en lane à bas PV avant le 6 pour une vague : c'est son kill, surtout si elle a pris Embrasement.",
     "Lancer E2 ou R2 pendant qu'elle traverse sa zone d'un bord à l'autre : elle est impossible à cibler et ton sort part dans le vide."
   ],
   "quiz": [
     {
       "q": "Pourquoi Téléportation contre Aurora ?",
-      "a": "Tu ne la tues pas avant le 6 et elle te pousse sous ta tour. Avec Téléportation, tu rentres dès que tu es bas sans perdre de vague, et tu arrives au 6 à égalité, quand la lane s'équilibre."
+      "a": "Tu ne la tues pas avant le 6 et elle te pousse sous ta tour. Avec Téléportation, tu rentres dès que tes PV sont bas sans perdre de vague, et tu arrives au 6 à égalité, quand la lane s'équilibre."
     },
     {
       "q": "Tu engages et elle a encore son W. Que fais-tu de ton E1 ?",
@@ -87,6 +87,7 @@
     "auroraaddict-mobafire-aurora",
     "skill-capped-akali-26-23",
     "lolalytics-emerald-plus",
+    "anguish-mobafire-akali-26-24",
     "lol-wiki-aurora"
   ]
 }

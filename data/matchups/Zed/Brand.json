@@ -4,14 +4,14 @@
   "enemy": "Brand",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 3,
-  "verdict": "Skill matchup : il te brûle de loin, mais n'a ni dash ni bouclier. Garde un sbire entre vous et punis chaque Brûlure ratée par un all-in.",
+  "difficulty": 2,
+  "verdict": "Favorable (51,9 %, peu de parties) : il te brûle de loin, mais n'a ni dash ni bouclier. Garde un sbire entre vous et punis chaque Brûlure ratée par un all-in.",
   "keys": [
     "Reste loin de ta vague : Conflagration (E) se propage d'un sbire en feu jusqu'à toi.",
     "En flammes, garde un sbire entre vous : Brûlure (Q) s'arrête sur le premier ennemi et n'étourdit qu'une cible en feu.",
     "Brûlure partie (8 s au rang 1) : W, échange, E, Q, Embrasement. Il n'a aucun dash pour fuir."
   ],
-  "danger": "Brûlure (Q) sur toi en flammes : étourdi 1,75 s, sans pouvoir réactiver ton ombre. Il pose le reste, et Flammes (P) explose 2 s après la troisième charge.",
+  "danger": "Brûlure (Q) sur toi en flammes : 1,75 s d'étourdissement, sans pouvoir réactiver ton ombre. Il pose le reste, et Flammes (P) explose 2 s après la troisième charge.",
   "window": "Brûlure ratée ou lancée sur la vague : 8 s au rang 1 sans étourdissement. W, échange, E, Q, Embrasement, et au 6 Marque de la mort dans la même fenêtre.",
   "setup": {
     "runes": "first-strike",
@@ -26,25 +26,25 @@
   "phases": {
     "early": [
       "Niveau 1 : Colonne de flammes (W) frappe après un court délai quand tu viens last-hit. Pas de côté dès que le cercle apparaît, et last-hit au Shuriken-rasoir (Q) de loin.",
-      "Ne farme pas collé à ta vague : sur un sbire en flammes, Conflagration (E) se propage deux fois plus loin et te touche avec lui.",
+      "Ne farme pas au contact de ta vague : sur un sbire en flammes, Conflagration (E) se propage deux fois plus loin et te touche avec lui.",
       "Niveau 3 : trade W à côté de lui, E, Q juste après une Brûlure lancée. Ses flammes durent 4 s : avec déjà une ou deux charges, recule derrière un sbire au lieu de rester à mi-distance.",
       "Il pousse vite avec sa colonne et ses flammes. Farme à ta tour sans perdre de PV : ton all-in arrive dès qu'il gaspille sa Brûlure."
     ],
     "mid": [
-      "Niveau 6 : Brûlure en cooldown, Marque de la mort (R), auto, E, Q, Embrasement. Il n'a ni dash ni stase pour sortir de ta marque.",
-      "Pyrolyse (R) rebondit entre toi, ses sbires et lui-même. Collé à lui près de sa vague, tu prends plusieurs rebonds : tue-le vite, ou fais le combat loin des sbires.",
-      "Il est lent et sans dash : pousse et descends bot. Sans dash, il te suit à pied et arrive après toi.",
-      "Appelle ton jungler quand il pousse : un Brand avancé sans Saut éclair ne peut que ralentir la poursuite avec sa Brûlure."
+      "Niveau 6 : Brûlure en cooldown, Marque de la mort (R), auto, E, Q, Embrasement. Sans Sablier de Zhonya, il n'a ni dash ni stase pour sortir de ta marque.",
+      "Pyrolyse (R) rebondit entre toi, tes sbires et lui-même, et peut te toucher plusieurs fois. Quand il l'a, ne reste pas dans ta vague et finis-le vite dans ta marque.",
+      "Sans dash, il te suit à pied et arrive après toi : pousse ta vague et descends bot.",
+      "Appelle ton jungler quand il pousse : un Brand avancé sans Saut éclair n'a que sa Brûlure pour arrêter la poursuite, et seulement sur une cible en flammes."
     ],
     "late": [
-      "En teamfight, ses flammes et Pyrolyse punissent les groupes. Attends qu'il lance son ultime, puis entre par le flanc : immobile et fragile, c'est une bonne première cible.",
+      "En teamfight, ses flammes et Pyrolyse punissent les groupes. Attends qu'il lance son ultime, puis entre par le flanc : sans dash et fragile, c'est une bonne première cible.",
       "Tu brûles avec trois charges ? Éloigne-toi de tes alliés : l'explosion de Flammes touche tout ce qui est autour de toi."
     ]
   },
   "trading": [
     "Pas de trade moyen : un W, E, Q court juste après une Brûlure ratée, ou l'all-in. Rester à mi-distance en flammes, c'est lui offrir son étourdissement.",
     "Tu brûles et sa Brûlure est prête : mets-toi derrière un sbire, sur le côté. Reculer en ligne droite à découvert, c'est prendre l'étourdissement dans le dos.",
-    "Conflagration est ciblée mais courte (625) : pour te l'appliquer directement, il doit s'approcher. Punis-le au W, E, Q quand il avance.",
+    "Conflagration est ciblée mais de courte portée : pour te l'appliquer directement, il doit s'approcher. Punis-le au W, E, Q quand il avance.",
     "Esquive sa colonne : sans elle et sans sbire en feu près de toi, il n'a que Conflagration pour t'enflammer avant sa Brûlure."
   ],
   "killWindow": [
@@ -64,12 +64,12 @@
     },
     {
       "key": "R",
-      "why": "Ses rebonds punissent les combats longs près des sbires. Utilisée, tu peux rester sur lui plus longtemps."
+      "why": "Ses rebonds punissent les combats longs près de tes sbires. Utilisée, tu peux rester sur lui plus longtemps."
     }
   ],
   "mistakes": [
-    "Farmer collé à ta vague : sa Conflagration se propage des sbires en feu jusqu'à toi.",
-    "Réactiver ton ombre sur lui en flammes alors que sa Brûlure est prête : étourdi 1,75 s à côté de lui.",
+    "Farmer au contact de ta vague : sa Conflagration se propage des sbires en feu jusqu'à toi.",
+    "Réactiver ton ombre près de lui quand tu brûles et que sa Brûlure est prête : 1,75 s d'étourdissement à côté de lui.",
     "Reculer à découvert quand tu brûles, au lieu de te mettre derrière un sbire qui arrête sa Brûlure."
   ],
   "quiz": [

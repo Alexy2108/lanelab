@@ -9,9 +9,9 @@
   "keys": [
     "Farm derrière deux sbires : l'Entrave de lumière (Q) traverse le premier et s'arrête sur le deuxième.",
     "Pas de Marque de la mort tant qu'elle a son Entrave : elle te l'envoie quand tu réapparais, et son combo suit.",
-    "Prends Purge : immobilisé, ton W ne s'échange plus avec l'ombre. Purge retire l'Entrave et te rend ta sortie."
+    "Prends Purge : sous l'Entrave, ton W ne s'échange plus avec l'ombre. Purge retire l'Entrave et te rend ta sortie."
   ],
-  "danger": "Entrave de lumière (Q) : immobilisé, tu ne peux plus échanger avec ton ombre. Anomalie radieuse (E), auto et Éclat final (R) suivent, et dès le 6 ce combo te tue entamé.",
+  "danger": "Entrave de lumière (Q) : sous l'enracinement, plus d'échange avec ton ombre. Anomalie radieuse (E), auto et Éclat final (R) suivent : dès le 6, PV entamés, tu meurs.",
   "window": "Entrave partie, 10 s de cooldown : elle n'a aucun dash, seulement le bouclier de Barrière prismatique (W). Trade W, E, Q, ou Marque de la mort au 6.",
   "setup": {
     "runes": "first-strike",
@@ -25,15 +25,15 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle poke à l'Anomalie radieuse (E) puis à l'auto, qui fait exploser Illumination (P). Touché par un sort, sors de sa portée d'auto (550) au lieu de rester pour un sbire.",
+      "Niveau 1 : elle poke à l'Anomalie radieuse (E) puis à l'auto, qui fait exploser Illumination (P). Si un sort te touche, sors de sa portée d'auto (550) au lieu de rester pour un sbire.",
       "Ton shuriken porte à 900 : touche-la quand elle s'avance pour last-hit, puis recule. Ne réponds pas à son poke en marchant vers elle sans sbires devant toi.",
       "Niveau 3 : elle rate ou gaspille son Entrave sur la vague, trade W, E, Q tout de suite. Elle n'a aucun dash et ne peut que reculer à pied.",
-      "Ne prends pas de dégâts gratuits avant le 6 : entamé, son combo Entrave, Anomalie, Éclat final te tue d'un coup dès son niveau 6."
+      "Ne prends pas de dégâts gratuits avant le 6 : PV entamés, son combo Entrave, Anomalie, Éclat final te tue d'un coup dès son niveau 6."
     ],
     "mid": [
       "Niveau 6 : Éclat final (R) part en ligne après une courte charge, 60 s de cooldown au rang 1. À bas PV, ne repars pas en ligne droite dans la lane : sors de sa vue.",
       "Ta Marque de la mort seulement après son Entrave. Sinon elle te la lance à ta sortie, à bout portant, et tu ne peux plus revenir sur ton ombre du W.",
-      "Pris dans l'Entrave : Purge tout de suite, puis W ou retour sur ton ombre. Garde Purge pour ça, pas pour un ralentissement.",
+      "Sous l'Entrave : Purge tout de suite, puis W ou retour sur ton ombre. Garde Purge pour ça, pas pour un ralentissement.",
       "Elle pousse vite mais n'a aucune mobilité pour suivre tes roams. Pousse à ton tour, puis descends bot quand son Entrave est partie sur ta vague."
     ],
     "late": [
@@ -49,19 +49,19 @@
     "Son bouclier de Barrière prismatique absorbe ton poke. S'il vient de partir, ton prochain shuriken passe en entier."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : Entrave ratée, elle sous les trois quarts de sa vie. W, E, Q, auto : elle n'a ni dash ni contrôle pendant 10 s.",
+    "Niveaux 3 à 5 : Entrave ratée, elle sous les trois quarts de sa vie. W, E, Q, auto : elle n'a ni dash ni contrôle dur pendant 10 s.",
     "Niveau 6 : Entrave partie et elle vers 60 %. Marque de la mort, combo, puis retour sur ton ombre : son bouclier absorbe un peu, pas ton combo.",
     "Elle lance Entrave et Anomalie sur la vague pour pousser : quelques secondes sans immobilisation ni ralentissement. Entre avant qu'elle recule sous sa tour."
   ],
-  "enemyPlan": "Lux veut te garder loin : elle pousse à l'Anomalie radieuse, te marque avec ses sorts et fait exploser la marque à l'auto. Elle garde l'Entrave de lumière pour ton entrée ou ta sortie de Marque de la mort : immobilisé, tu ne peux plus échanger avec ton ombre, et Anomalie plus Éclat final te tuent. En teamfight, elle immobilise deux cibles depuis le fond.",
+  "enemyPlan": "Lux veut te garder loin : elle pousse à l'Anomalie radieuse, te marque avec ses sorts et fait exploser la marque à l'auto. Elle garde l'Entrave de lumière pour ton entrée ou ta sortie de Marque de la mort : sous l'Entrave, tu ne peux plus échanger avec ton ombre, et Anomalie plus Éclat final te tuent. En teamfight, elle immobilise deux cibles depuis le fond.",
   "track": [
     {
       "key": "Q",
-      "why": "Son seul contrôle dur et sa seule défense, il bloque ton W. Partie : 10 s où elle est immobile et sans réponse."
+      "why": "Son seul contrôle dur et sa meilleure défense, il bloque ton W. Partie : 10 s où elle est immobile et sans réponse."
     },
     {
       "key": "R",
-      "why": "Avec l'Entrave, c'est le combo qui te tue entamé. Utilisé, 60 s au rang 1 sans burst pour te punir."
+      "why": "Avec l'Entrave, c'est le combo qui te tue quand tes PV sont entamés. Utilisé, 60 s au rang 1 sans burst pour te punir."
     },
     {
       "key": "E",
@@ -70,12 +70,12 @@
   ],
   "mistakes": [
     "Lancer la Marque de la mort alors qu'elle a son Entrave : elle te l'envoie à ta sortie et son combo te tue avant que tu bouges.",
-    "Compter sur ton ombre pour fuir après l'Entrave : immobilisé, le W ne s'échange plus. Purge d'abord.",
+    "Compter sur ton ombre pour fuir après l'Entrave : sous l'enracinement, le W ne s'échange plus. Purge d'abord.",
     "Farmer derrière un seul sbire : l'Entrave le traverse et t'immobilise quand même."
   ],
   "quiz": [
     {
-      "q": "Tu es pris dans l'Entrave de lumière. Peux-tu échanger avec ton ombre ?",
+      "q": "L'Entrave de lumière te touche. Peux-tu échanger avec ton ombre ?",
       "a": "Non : un enracinement bloque la réactivation d'Ombre vivante. Purge retire l'immobilisation, puis tu échanges avec ton ombre ou tu reviens sur celle du R."
     },
     {

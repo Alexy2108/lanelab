@@ -26,7 +26,7 @@
   "phases": {
     "early": [
       "Niveau 1 : farm au Q. Quand il s'approche, vise-le d'un seul shuriken : le bouclier de Plan du Néant saute et met une trentaine de secondes à revenir en début de partie.",
-      "Appel du Néant (Q) ouvre deux portails de chaque côté de toi et tire entre eux après un court délai. Sors de la ligne : réduit au silence, tu ne peux plus réactiver ton W.",
+      "Appel du Néant (Q) ouvre deux portails de chaque côté de toi et tire entre eux après un court délai. Sors de la ligne : sous silence, tu ne peux plus réactiver ton W.",
       "Niveau 3 : il pousse avec Visions maléfiques (E) et Nuée du Néant (W). Juste après, W à côté de lui, E, Q, et tu recules : ses sorts sont sur la vague, pas sur toi.",
       "Ne reste pas près d'un sbire qui meurt sous Visions maléfiques : elles passent sur l'ennemi le plus proche, et ses créatures foncent sur la cible infectée."
     ],
@@ -51,9 +51,9 @@
   "killWindow": [
     "Niveaux 3 à 5 : bouclier cassé, son Q lancé sur la vague, lui sous 60 % de ses PV. W, E, Q, auto et Embrasement : il n'a aucun dash, seulement Saut éclair.",
     "Après le 6 : Poigne du Néant utilisée, sur toi sous ta tour ou sur un allié en rivière. Tu as plus de deux minutes au rang 1 pour l'all-in au R.",
-    "Avec la Ceinture de mercure prête : tu forces son ultime, tu retires la suppression, puis tu finis ton combo avant qu'elle revienne."
+    "Avec la Ceinture de mercure prête : tu forces son ultime, tu retires la suppression, puis tu finis ton combo pendant que sa Poigne est en cooldown."
   ],
-  "enemyPlan": "Malzahar passe les premiers niveaux derrière son bouclier passif et pousse chaque vague avec Visions maléfiques et ses créatures pour te tenir sous ta tour. Il garde Poigne du Néant pour l'instant où tu réapparais après ta Marque de la mort : supprimé, tu prends tout son combo et son jungler arrive. En teamfight, il attrape le premier qui plonge.",
+  "enemyPlan": "Malzahar passe les premiers niveaux derrière son bouclier passif et pousse chaque vague avec Visions maléfiques et ses créatures pour te tenir sous ta tour. Il garde Poigne du Néant pour l'instant où tu réapparais après ta Marque de la mort : sous suppression, tu prends tout son combo et son jungler arrive. En teamfight, il attrape le premier qui plonge.",
   "track": [
     {
       "key": "R",
@@ -92,6 +92,7 @@
     "aikopanda-mobafire-26-24",
     "lolalytics-emerald-plus",
     "lol-wiki-malzahar",
-    "wiki-quicksilver-sash"
+    "wiki-quicksilver-sash",
+    "wiki-cleanse"
   ]
 }

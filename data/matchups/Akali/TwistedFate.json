@@ -37,18 +37,18 @@
       "Pistolame terminée, roam toi aussi après chaque vague poussée. Si tu restes farmer pendant qu'il tourne, c'est lui qui gagne la partie."
     ],
     "late": [
-      "En teamfight, il garde la carte dorée pour l'assassin qui plonge, donc pour toi. Reste sur le flanc et entre quand elle est partie sur un autre : sans dash, il n'a que le Saut éclair face à ton R1.",
+      "En teamfight, il garde la carte dorée pour l'assassin qui plonge, donc pour toi. Reste sur le flanc et entre quand elle est partie sur un autre : il n'a aucun dash pour s'éloigner de ton R1.",
       "Il pousse une sidelane puis se téléporte dans le dos de ton équipe. S'il active Destinée avant le fight, ton nuage ne te cache plus pendant l'effet : change d'angle ou attends qu'il se termine."
     ]
   },
   "trading": [
     "Carte lancée : trade court immédiat. Q, sors du cercle, auto renforcée, recule. Bonne pioche ne revient que 6 s après la carte lancée.",
     "Les cartes se mettent à tourner alors que tu es sur lui : W tout de suite et recule dans le nuage. Invisible, il ne peut pas te cibler, mais il garde la carte 6 s : ne ressors pas vers lui.",
-    "Carte rouge verrouillée : dégâts et ralentissement en zone autour de la cible. Écarte-toi de tes sbires de mêlée, sinon tu es ralentie en plein dans ses Atouts.",
+    "Carte rouge verrouillée : dégâts et ralentissement en zone autour de la cible. Écarte-toi de tes sbires de mêlée, sinon le ralentissement te garde en plein dans ses Atouts.",
     "Carte bleue : des dégâts et du mana pour lui, aucun contrôle. Dès qu'elle part sur un sbire, c'est ton ouverture."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : carte lancée et lui entamé par ton trade au Q. All-in avec Embrasement : il ne lui reste que le Saut éclair.",
+    "Niveaux 3 à 5 : carte lancée et lui entamé par ton trade au Q. All-in avec Embrasement : il n'a aucun dash pour fuir, seulement le Saut éclair.",
     "Niveau 6 : carte lancée, combo complet sans attendre. S'il survit au premier passage et que les cartes retournent, sors au R2 ou au W au lieu de rester au contact."
   ],
   "enemyPlan": "Twisted Fate veut farmer de loin avec Atouts, garder une carte dorée chaque fois que tu approches et attendre que tu sortes de ton nuage pour t'étourdir. Au 6, il pousse sa vague avec la carte rouge et Atouts, puis part avec Destinée sur une sidelane pour un kill à plusieurs. Il ne cherche pas à te tuer : il veut gagner la partie ailleurs.",
@@ -90,6 +90,7 @@
     "doxamid-mobafire-akali",
     "daito-mobafire-akali",
     "lol-wiki-twisted-fate",
+    "anguish-mobafire-akali-26-24",
     "wiki-akali-ability-data",
     "lolalytics-emerald-plus"
   ]

@@ -4,15 +4,15 @@
   "enemy": "AurelionSol",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 3,
-  "verdict": "Équilibré : la lane est à toi après le 6, mais 46,7 % sur la partie, car il grandit avec sa poussière d'étoile. Tue-le tôt et ferme vite.",
+  "difficulty": 4,
+  "verdict": "Difficile sur la partie (46,7 % sur 691) : la lane est égale, puis à toi après le 6, mais il grandit avec sa poussière d'étoile. Tue-le tôt et ferme vite.",
   "keys": [
     "Au niveau 2, s'il a Souffle de lumière (Q) et Vol astral (W), ne trade pas : il gagne cet échange et te poursuit.",
     "All-in quand il a poussé loin dans ta lane et que son Vol astral est parti : il ne fuit plus qu'à pied ou au Saut éclair.",
     "Après le 6, Étoile finale/Apocalypse (R) tombe 1,25 s après le lancer : sors du cercle à l'E1 ou au R1, puis reviens."
   ],
   "danger": "Vol astral (W) : il survole la lane et souffle sans cooldown pendant le vol. Trade trop profond vers sa tour, et il te poursuit au Souffle de lumière (Q) jusqu'à la mort.",
-  "window": "Vol astral parti (22 s au rang 1) et lui poussé dans ta lane : all-in. Après le 6, attends aussi son ultime, ou esquive-le : il étourdit 1 s.",
+  "window": "Vol astral parti (22 s au rang 1, après l'atterrissage) et lui poussé dans ta lane : all-in. Après le 6, attends aussi son ultime, ou esquive-le : il étourdit 1 s.",
   "setup": {
     "runes": "electrocute",
     "summoners": [
@@ -31,7 +31,7 @@
     ],
     "mid": [
       "Niveau 6 : son Étoile finale tombe 1,25 s après le lancer et étourdit 1 s dans la zone. Ton E1 ou ton R1 te sortent du cercle : esquive-la, puis reviens sur lui.",
-      "Ne le poursuis pas jusqu'à sa tour : il décolle avec Vol astral et souffle sans cooldown pendant le vol. Un kill dans les 3 s après t'avoir touché lui rend presque tout le cooldown du W.",
+      "Ne le poursuis pas jusqu'à sa tour : il décolle avec Vol astral et souffle sans cooldown pendant le vol. Un kill sur un champion qu'il a blessé dans les 3 s lui rend presque tout le cooldown du W.",
       "Il nettoie les vagues de loin et roam avec Vol astral, qui porte très loin. Préviens ton équipe dès qu'il s'envole, et pousse ou suis-le vers la bot.",
       "Ne le laisse pas farmer en paix : chaque sort qui touche un champion lui donne de la poussière d'étoile. Chaque mort avant le 6 retarde toute sa montée en puissance."
     ],
@@ -41,7 +41,7 @@
     ]
   },
   "trading": [
-    "Trade quand il vient de finir un souffle : 3 s de cooldown, il n'a que ses autos. Q, sors du cercle, auto renforcée, recule.",
+    "Trade quand il vient de finir un souffle : 3 s sans son sort de poke. Q, sors du cercle, auto renforcée, recule.",
     "S'il canalise sur toi, sors du rayon au lieu d'encaisser : derrière un sbire ou sur le côté. Il doit tourner son souffle pour te suivre.",
     "Ne trade pas profond vers sa tour : il te suit en vol avec son souffle, et c'est lui qui gagne la poursuite.",
     "Quand il s'arrête pour souffler sur la vague, E1 sur lui : pour l'esquiver, il doit bouger et couper son propre sort."
@@ -69,7 +69,7 @@
   "mistakes": [
     "Trader au niveau 2 alors qu'il a son souffle et son vol : il gagne l'échange et te poursuit.",
     "Poursuivre jusqu'à sa tour : il décolle et te brûle en vol, et un kill lui rend presque tout son W.",
-    "Rester dans le cercle de son Étoile finale pour finir ton combo : étourdi 1 s, tu prends le souffle et le Trou noir."
+    "Rester dans le cercle de son Étoile finale pour finir ton combo : 1 s d'étourdissement, et tu prends le souffle et le Trou noir."
   ],
   "quiz": [
     {
@@ -78,7 +78,7 @@
     },
     {
       "q": "Comment esquiver son Étoile finale ?",
-      "a": "Elle tombe 1,25 s après le lancer : sors du cercle à l'E1 ou au R1, puis reviens sur lui. Étourdi 1 s au milieu, tu prends tout son combo."
+      "a": "Elle tombe 1,25 s après le lancer : sors du cercle à l'E1 ou au R1, puis reviens sur lui. Au milieu, 1 s d'étourdissement, et tu prends tout son combo."
     },
     {
       "q": "Pourquoi le tuer tôt alors que tu gagnes la lane ?",
@@ -88,6 +88,7 @@
   "sources": [
     "mobatrainer-akali",
     "lolalytics-emerald-plus",
-    "lol-wiki-aurelion-sol"
+    "lol-wiki-aurelion-sol",
+    "anguish-mobafire-akali-26-24"
   ]
 }

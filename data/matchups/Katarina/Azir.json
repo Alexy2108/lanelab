@@ -48,7 +48,7 @@
   ],
   "killWindow": [
     "Avant le 6 : soldats loin de lui, dash en cooldown, lui déjà entamé. E, auto, W, dague du W, Q, Shunpo sur la dague, Embrasement. Loin de sa tour seulement.",
-    "Après le 6 : il faut en plus que son ultime soit en cooldown. Avec le mur disponible, tu ne le tues pas seul.",
+    "Après le 6 : il faut en plus que son ultime soit en cooldown. Avec le mur disponible, tu ne le tues pas sans aide.",
     "Ton kill le plus sûr est en bas : sa botlane entamée, lui encore au mid en train de pousser."
   ],
   "enemyPlan": "Azir pose un soldat près de la vague et te frappe à travers tes sbires chaque fois que tu viens last-hit. Il envoie ses soldats sur toi au Q pour te ralentir et enchaîner. Si tu sautes sur lui, il fuit vers un soldat avec Sables mouvants ou te renvoie avec son mur, sous sa tour si possible. Il veut farmer tranquille : il devient très fort avec les objets.",
@@ -58,7 +58,7 @@
     { "key": "Q", "why": "Quand il l'utilise, ses soldats quittent sa position. C'est le signal pour Shunpo sur lui." }
   ],
   "mistakes": [
-    "Lancer le Lotus mortel alors qu'il a son ultime : repoussé, ultime coupé, et tu prends ses soldats sur le chemin du retour.",
+    "Lancer le Lotus mortel alors qu'il a son ultime : il te repousse, ultime coupé, et tu prends ses soldats sur le chemin du retour.",
     "Aller last-hit au corps à corps dans la zone d'un soldat pour ne pas perdre un sbire.",
     "Sauter sur lui près de sa tour sans dague de sortie ni Saut éclair : le mur t'enferme sous la tour."
   ],

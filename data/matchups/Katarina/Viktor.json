@@ -11,7 +11,7 @@
     "N'entre que si le Champ gravitationnel (W) est parti, ou ressors de la zone tout de suite : y rester t'étourdit.",
     "Garde le Lotus mortel (R) tant que sa Tempête arcanique (R) est disponible : elle coupe ta canalisation."
   ],
-  "danger": "Champ gravitationnel (W) posé sous ton Shunpo : ralenti, puis étourdi si tu restes dedans, et tout son combo passe. Sa Tempête arcanique (R) coupe ton ultime.",
+  "danger": "Champ gravitationnel (W) posé sous ton Shunpo : il te ralentit, puis t'étourdit si tu restes dedans, et tout son combo passe. Sa Tempête arcanique (R) coupe ton ultime.",
   "window": "Champ gravitationnel utilisé : 17 s sans contrôle au rang 1. Ton meilleur moment reste les niveaux 2 et 3, avant sa première amélioration.",
   "setup": {
     "runes": "conqueror-resolve",
@@ -46,7 +46,7 @@
     "Trade quand il vient de lancer le Rayon Hextech (E) sur la vague : son poke principal est parti. Encore mieux si Siphonnage vient aussi de partir sur un sbire : plus de bouclier ni d'auto renforcée.",
     "Q sur un sbire pour que la dague tombe à ses pieds, Shunpo dessus, auto, W, recule. Pas de deuxième rotation : son Q revient avant le tien (9 s contre 11 au rang 1).",
     "S'il pose le Champ gravitationnel sur lui, sors avec la vitesse du W ou un Shunpo sur une dague ou un sbire hors de la zone. Tu viens de gagner 17 s sans contrôle en face.",
-    "Ne va pas chercher une dague au milieu de sa vague quand son W est disponible : ralenti dans le champ, tu prends le Rayon Hextech, le Q et la vague."
+    "Ne va pas chercher une dague au milieu de sa vague quand son W est disponible : le champ te ralentit et tu prends le Rayon Hextech, le Q et la vague."
   ],
   "killWindow": [
     "Niveaux 2 et 3 : Siphonnage utilisé, lui déjà entamé par un premier trade, pas de Champ gravitationnel disponible. All-in sans ultime avec Embrasement.",
@@ -57,7 +57,7 @@
   "track": [
     {
       "key": "W",
-      "why": "Disponible, ton Shunpo sur lui finit dans le champ : ralenti puis étourdi. Utilisé, tu peux trade ou all-in jusqu'à son retour."
+      "why": "Disponible, ton Shunpo sur lui finit dans le champ : ralentissement puis étourdissement. Utilisé, tu peux trade ou all-in jusqu'à son retour."
     },
     {
       "key": "R",

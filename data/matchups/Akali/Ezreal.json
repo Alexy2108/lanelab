@@ -8,7 +8,7 @@
   "verdict": "Favorable (56,1 %) : il te poke avant le 6, mais son blink est sa seule défense, et ton E2 le suit même après. Garde ta vie, la lane bascule au 6.",
   "keys": [
     "Farme derrière tes sbires : Tir mystique (Q) s'arrête sur le premier touché. L'orbe de Flux essentiel (W), lui, les traverse.",
-    "Ton shuriken le touche ? E2 même s'il blink : ta ruée suit la marque pendant 3 s, quelle que soit la distance.",
+    "Ton shuriken le touche ? E2 même s'il blink : tu as 3 s pour relancer, et ta ruée le suit à toute distance.",
     "All-in quand Transfert arcanique (E) est en cooldown : 26 s au rang 1, et aucun contrôle dans son kit pour t'arrêter."
   ],
   "danger": "Le poke au Tir mystique (Q) avant le 6 : chaque touche lui retire 1,5 s sur tous ses sorts, blink compris. À mi-vie au 6, tu ne peux plus l'all-in.",
@@ -22,7 +22,7 @@
   "phases": {
     "early": [
       "Niveau 1 : il t'attaque de loin dès que tu approches d'un sbire. Reste derrière ta vague, Tir mystique (Q) s'arrête sur le premier ennemi touché, et last-hit à la Vague de kunais (Q).",
-      "Flux essentiel (W) traverse tes sbires et reste 4 s sur toi. Marquée, recule hors de sa portée : l'orbe seul ne fait rien, c'est son coup suivant qui le fait exploser.",
+      "Flux essentiel (W) traverse tes sbires et reste 4 s sur toi. Orbe sur toi : recule hors de sa portée : l'orbe seul ne fait rien, c'est son coup suivant qui le fait exploser.",
       "Niveau 3 : Lancer acrobatique (E) quand il sort de sa vague. Touché, relance même s'il blink sous sa tour : ta ruée suit la marque, sans limite de distance.",
       "Chaque sort qui touche lui donne une charge de Force grandissante (P) : jusqu'à 50 % de vitesse d'attaque pendant 6 s. Chargé, ne reste pas à portée de ses autos."
     ],
@@ -39,14 +39,14 @@
   },
   "trading": [
     "Trade court quand son Q vient de partir sur un sbire : Vague de kunais, sors du cercle, auto renforcée, recule. Ne reste pas à mi-distance, ses autos et ses Q te rattrapent.",
-    "Marquée par Flux essentiel : pas de trade. Mets un sbire entre vous, son Q s'arrête dessus, et laisse l'orbe expirer en 4 s.",
+    "Orbe de Flux essentiel sur toi : pas de trade. Mets un sbire entre vous, son Q s'arrête dessus, et laisse l'orbe expirer en 4 s.",
     "Chaque Q qui touche, même un sbire, lui retire 1,5 s sur tous ses sorts. Plus il farme au Q, plus son blink revient vite : punis-le tôt.",
     "Ton nuage ne te cache pas de son blink : le tir de Transfert arcanique touche une cible invisible et la révèle 1 s. Recule ou laisse un sbire plus près de lui que toi."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : blink parti, toi au-dessus de la moitié de ta vie. E1, E2, Q, auto, W, Q avec Embrasement : il n'a que Saut éclair.",
     "Niveau 6 : E1 touché. S'il blink, E2 le suit, R1 par-dessus lui côté tour, Q, auto, puis R2 quand il est bas.",
-    "Il blink vers toi pour trader : il vient de te donner 26 s au rang 1. Retourne-toi et all-in."
+    "Il blink vers toi pour trader : plus de blink pour 26 s au rang 1, moins 1,5 s par Q touché. Retourne-toi et all-in."
   ],
   "enemyPlan": "Ezreal veut te faire payer chaque sbire au Tir mystique pour que tu arrives au 6 sans la vie pour l'all-in. Il colle Flux essentiel, blink pour le faire exploser avec le tir autoguidé, puis recule. Quand ton shuriken le touche, il blink sous sa tour, et il finit une Akali basse de loin avec Arc térébrant.",
   "track": [
@@ -56,7 +56,7 @@
     },
     {
       "key": "W",
-      "why": "L'orbe sur toi annonce son burst. Raté ou explosé, il lui faut 8 s pour le relancer : c'est le moment d'avancer."
+      "why": "L'orbe sur toi annonce son burst. Raté, il revient en 8 s, moins à chaque Q touché : c'est le moment d'avancer."
     },
     {
       "key": "R",
@@ -65,13 +65,13 @@
   ],
   "mistakes": [
     "Te cacher dans le nuage contre son blink : le tir autoguidé touche aussi une cible invisible et te révèle 1 s.",
-    "Ne pas relancer E2 parce qu'il a blink loin : ta ruée suit la marque pendant 3 s, quelle que soit la distance.",
+    "Ne pas relancer E2 parce qu'il a blink loin : tu as 3 s pour relancer, et ta ruée le suit à toute distance.",
     "Échanger ta vie contre des sbires avant le 6 : à mi-vie tu ne peux pas l'all-in, et il te finit à l'Arc térébrant."
   ],
   "quiz": [
     {
       "q": "Ton shuriken le touche et il blink vers sa tour. Que fais-tu ?",
-      "a": "E2 : ta ruée suit la marque sans limite de distance pendant 3 s. S'il n'est pas sous sa tour, all-in : son blink est parti pour 26 s au rang 1."
+      "a": "E2 dans les 3 s : ta ruée le suit sans limite de distance. S'il n'est pas sous sa tour, all-in : son blink est parti pour 26 s au rang 1, moins ses Q touchés."
     },
     {
       "q": "Flux essentiel est collé sur toi. Tu lances ton trade ?",

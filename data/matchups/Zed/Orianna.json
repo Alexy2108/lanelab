@@ -11,7 +11,7 @@
     "Trade quand la sphère est loin d'elle et Ordre : Protection (E) en cooldown (9 s) : W, E, Q, recule.",
     "Avant ta Marque de la mort (R), regarde la sphère : sur elle ou sur ta cible, son ultime t'attend."
   ],
-  "danger": "Ordre : Onde de choc (R) part de la sphère après 0,5 s : elle t'attire et t'étourdit 0,75 s. Étourdi en sortie de Marque de la mort, tu ne reviens pas sur ton ombre.",
+  "danger": "Ordre : Onde de choc (R) part de la sphère après 0,5 s : elle t'attire et t'étourdit 0,75 s. À ta sortie de Marque de la mort, tu ne reviens pas sur ton ombre.",
   "window": "Son Q lancé sur la vague et son E en cooldown (9 s) : W, E, Q. Au 6, Marque de la mort quand la sphère est loin d'elle, ou après son ultime (110 s au rang 1).",
   "setup": {
     "runes": "first-strike",
@@ -31,14 +31,14 @@
       "Ordre : Dissonance (W) ralentit autour de la sphère pendant 3 s. Ne farme pas à côté de la sphère et ne t'engage pas quand elle est entre vous."
     ],
     "mid": [
-      "Niveau 6 : Ordre : Onde de choc (R) part de la sphère après 0,5 s, t'attire vers elle et t'étourdit 0,75 s. Étourdi, tu ne peux pas réactiver ton ombre ni revenir sur celle de ton R.",
+      "Niveau 6 : Ordre : Onde de choc (R) part de la sphère après 0,5 s, t'attire vers elle et t'étourdit 0,75 s. Sous étourdissement, tu ne peux pas réactiver ton ombre ni revenir sur celle de ton R.",
       "Marque de la mort quand la sphère est loin d'elle, ou après son ultime (110 s au rang 1). Si elle rappelle la sphère sur elle avec son E pendant ta marque, sors au W tout de suite.",
       "Au Cyclosabre voltaïque, la lane bascule : ton W, E, Q la descend de loin, et tu peux la piquer ou la tuer régulièrement.",
-      "Elle pousse vite avec Q et W. Quand ta vague est chez elle, descends bot : elle est lente et ne te rattrape pas à temps pour sauver sa botlane."
+      "Elle pousse vite avec Q et W. Quand ta vague est chez elle, descends bot : sans dash, elle arrive trop tard pour sauver sa botlane."
     ],
     "late": [
       "En teamfight, sa sphère est souvent sur son engage ou sur son ADC. Avant ta Marque de la mort, regarde où elle est : sur ta cible, son ultime t'attend à l'arrivée.",
-      "Elle-même est fragile et lente. Sphère loin d'elle et ultime parti, c'est ta première cible.",
+      "Elle-même est fragile et sans dash. Sphère loin d'elle et ultime parti, c'est ta première cible.",
       "Son ultime t'attire depuis la sphère posée sur son tank. Entre par le flanc opposé à la sphère, jamais en passant à côté."
     ]
   },
@@ -70,7 +70,7 @@
   ],
   "mistakes": [
     "Rester à portée d'auto pour un sbire aux niveaux 1 à 3 : ses autos montent en dégâts sur toi et son Q suit.",
-    "Lancer la Marque de la mort avec la sphère sur elle et son ultime prêt : étourdi à l'arrivée, tu ne reviens pas sur ton ombre.",
+    "Lancer la Marque de la mort avec la sphère sur elle et son ultime prêt : son onde t'étourdit à l'arrivée et tu ne reviens pas sur ton ombre.",
     "Trader alors que son E est prêt : le bouclier et les résistances de la sphère absorbent ton combo."
   ],
   "quiz": [

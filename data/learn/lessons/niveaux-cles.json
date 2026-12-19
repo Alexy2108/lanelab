@@ -6,7 +6,7 @@
   "forRole": "all",
   "order": 30,
   "patch": "26.24",
-  "summary": "Celui qui prend le niveau 2, 3 ou 6 en premier gagne le combat pendant quelques secondes : sache quand c'est toi.",
+  "summary": "Prendre le niveau 2, 3 ou 6 en premier fait gagner le combat pendant quelques secondes : sache quand c'est ton cas.",
   "tldr": [
     "Un niveau se prépare dix secondes avant : surveille ta barre d'expérience et compte ses sbires ratés.",
     "Tu le prends en premier : avance avant le dernier sbire et tape dès que le niveau tombe.",

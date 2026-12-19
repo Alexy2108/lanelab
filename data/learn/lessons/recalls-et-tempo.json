@@ -11,13 +11,13 @@
     "Rentre sur une vague qui vient de crasher sous sa tour, jamais sur une vague au milieu.",
     "Rentre quand tu peux acheter un vrai composant, ou quand tu ne survis plus à un all-in.",
     "Il rentre et tu ne peux rien prendre : rentre aussi. Ne reste pas en lane avec moins d'objets que lui.",
-    "Sois revenu avec tes achats une minute avant chaque objectif."
+    "Sois de retour avec tes achats une minute avant chaque objectif."
   ],
   "sections": [
     {
       "title": "Le tempo, c'est du temps que l'autre n'a pas",
       "body": [
-        { "p": "Tu pousses ta vague sous sa tour : il doit la farmer, et pendant ce temps tu es libre. Ce temps libre s'appelle le tempo. Tu peux le dépenser de quatre façons : rentrer acheter, roam, poser une balise profonde, ou aider ton jungler. Celui qui a le tempo choisit, l'autre subit." },
+        { "p": "Tu pousses ta vague sous sa tour : il doit la farmer, et pendant ce temps tu es libre. Ce temps libre s'appelle le tempo. Tu peux le dépenser de quatre façons : rentrer acheter, roam, poser une balise profonde, ou aider ton jungler. Le camp qui a le tempo choisit, l'autre subit." },
         { "tip": "Le tempo se perd aussi vite qu'il se gagne. Vague crashée : décide en deux secondes, pas en dix. Rester devant sa tour sans rien faire, c'est le lui rendre." }
       ]
     },
@@ -40,7 +40,7 @@
         { "p": "La recette : fais crasher une grosse vague, si possible avec un sbire canon, et pars dès qu'elle touche la tour. La tour met du temps à la tuer, puis la vague suivante rebondit vers toi. Tu reviens en lane au moment où les sbires se rencontrent de ton côté." },
         { "list": [
           "Tu ne peux pas pousser (retard, vague trop grosse) : laisse-la venir entièrement sous ta tour, farme-la, et rentre dès qu'elle est nettoyée.",
-          "En botlane, rentrez à deux, au même moment. Un ADC seul contre deux joueurs perd la vague, et parfois la vie.",
+          "En botlane, rentrez à deux, au même moment. À un contre deux, l'ADC perd la vague, et parfois la vie.",
           "Tu te dis « encore une vague » : regarde la minimap. Aucun ennemi visible, c'est le signal pour rentrer maintenant."
         ] },
         { "tip": "Achète une Balise de contrôle (75 PO) à chaque retour tant que tu n'en as pas une posée sur la carte." }
@@ -59,11 +59,11 @@
     }
   ],
   "quiz": [
-    { "q": "Tu viens de tuer ton adversaire en lane et ta vague est au milieu. Tu rentres tout de suite ?", "a": "Non. Tu pousses d'abord la vague sous sa tour pour qu'il perde les sbires, puis tu rentres. Seule exception : tu es très bas et quelqu'un arrive." },
+    { "q": "Tu viens de tuer ton adversaire en lane et ta vague est au milieu. Tu rentres tout de suite ?", "a": "Non. Tu pousses d'abord la vague sous sa tour pour qu'il perde les sbires, puis tu rentres. Seule exception : tes PV sont très bas et quelqu'un arrive." },
     { "q": "Tu as 900 PO, la vague est au milieu et elle avance vers toi. Tu rentres acheter ?", "a": "Non : tu perdrais la vague entière. Farme-la sous ta tour ou fais crasher la suivante, puis rentre sur une vague propre." },
     { "q": "Ton adversaire rentre en base sur une bonne vague. Tu ne peux ni roam ni prendre une plaque. Que fais-tu ?", "a": "Tu pousses et tu rentres aussi. Rester, c'est l'attendre en lane avec moins d'objets que lui." },
-    { "q": "Il est 3:30, le premier dragon apparaît à 5:00 et tu as l'or d'un composant. Quel est ton plan ?", "a": "Faire crasher la vague maintenant, rentrer acheter, et être revenu en lane assez tôt pour pousser à nouveau et bouger en premier vers le dragon." },
-    { "q": "Tu es à 40 % de PV, la vague est neutre et ton adversaire a son all-in disponible. Tu restes pour ne pas perdre de sbires ?", "a": "Non. Tu rentres maintenant. Une vague perdue coûte moins qu'une mort : mort, tu lui donnes l'or du kill et tu perds encore plus de sbires." }
+    { "q": "Il est 3:30, le premier dragon apparaît à 5:00 et tu as l'or d'un composant. Quel est ton plan ?", "a": "Faire crasher la vague maintenant, rentrer acheter, et être de retour en lane assez tôt pour pousser à nouveau et bouger en premier vers le dragon." },
+    { "q": "Tu es à 40 % de PV, la vague est neutre et ton adversaire a son all-in disponible. Tu restes pour ne pas perdre de sbires ?", "a": "Non. Tu rentres maintenant. Une vague perdue coûte moins qu'une mort : si tu meurs, tu lui donnes l'or du kill et tu perds encore plus de sbires." }
   ],
   "sources": ["riot-patch-26-1", "wiki-dragon-pit"]
 }

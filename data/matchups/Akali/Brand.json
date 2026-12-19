@@ -28,7 +28,7 @@
     ],
     "mid": [
       "Niveau 6 : même règle. Brûlure en cooldown, all-in complet : E1, E2, Q, auto, R1, W, Q, R2. Brûlure prête et toi en flammes, garde ton R.",
-      "Pyrolyse (R) rebondit entre toi, ses sbires et lui, et touche même une cible invisible. Collée à lui, tu prends plusieurs rebonds : tue-le vite, ou sors.",
+      "Pyrolyse (R) rebondit entre toi, ses sbires et lui, et touche même une cible invisible. Au contact, tu prends plusieurs rebonds : tue-le vite, ou sors.",
       "Il pousse vite avec sa colonne et ses flammes qui se propagent, mais il n'a aucun dash. Prends la vague sous ta tour, pousse à ton tour, puis roam : il arrive toujours après toi.",
       "Son pic, c'est le Sceptre de Rylai : ses sorts ralentissent et il commence à gagner les fights. Prends ton avance avant."
     ],
@@ -53,7 +53,7 @@
   "track": [
     {
       "key": "Q",
-      "why": "Son seul étourdissement, et seulement si tu brûles. Parti, tu as 8 s au rang 1 pour all-in sans risque d'être bloquée."
+      "why": "Son seul étourdissement, et seulement si tu brûles. Parti, tu as 8 s au rang 1 pour all-in sans risque d'étourdissement."
     },
     {
       "key": "E",
@@ -66,8 +66,8 @@
   ],
   "mistakes": [
     "Rester immobile dans ton nuage : sa colonne et les rebonds de son ultime te touchent quand même.",
-    "Engager en flammes avec sa Brûlure prête : étourdie 1,75 s, tu prends ses trois charges et l'explosion.",
-    "Te battre collée à tes alliés avec trois charges sur toi : l'explosion de son passif les touche aussi."
+    "Engager en flammes avec sa Brûlure prête : 1,75 s d'étourdissement, tu prends ses trois charges et l'explosion.",
+    "Te battre au contact de tes alliés avec trois charges sur toi : l'explosion de son passif les touche aussi."
   ],
   "quiz": [
     {

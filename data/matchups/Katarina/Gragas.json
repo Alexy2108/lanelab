@@ -30,23 +30,23 @@
     "mid": [
       "Niveau 6 : Fût explosif (R) projette loin du centre de l'explosion, 100 s de cooldown au rang 1. Il s'en sert pour te renvoyer vers lui ou vers son jungler, ou pour te sortir de ton Lotus mortel (R).",
       "Ton ultime : seulement quand Coup de bidon et Fût explosif sont partis. L'un étourdit, l'autre projette.",
-      "Tu ne le tues pas seul en lane. Prends tes vagues au Q et aux dagues, puis roam : tes kills sont en rivière et en botlane.",
+      "Tu ne le tues pas sans aide en lane. Prends tes vagues au Q et aux dagues, puis roam : tes kills sont en rivière et en botlane.",
       "Place une balise sur le côté de la lane après 6 : son combo Coup de bidon puis Fût explosif te livre à son jungler sans que tu puisses Shunpo."
     ],
     "late": [
-      "En teamfight, son Fût explosif sert à isoler un carry ou à disperser ton équipe. Attends-le avant d'entrer : projeté pendant ton Lotus mortel, tu perds ton ultime.",
+      "En teamfight, son Fût explosif sert à isoler un carry ou à disperser ton équipe. Attends-le avant d'entrer : s'il te projette pendant ton Lotus mortel, tu perds ton ultime.",
       "Il garde Coup de bidon pour le premier qui plonge. Entre par un flanc loin de lui, sur leurs carries.",
       "Il encaisse et se soigne à chaque sort : n'en fais pas ton premier reset, sauf s'il est déjà très bas."
     ]
   },
   "trading": [
-    "Pas d'échange au contact tant que Coup de bidon est disponible : étourdi, tu prends l'auto renforcée et le fût sans pouvoir ressortir.",
+    "Pas d'échange au contact tant que Coup de bidon est disponible : il t'étourdit, puis tu prends l'auto renforcée et le fût sans pouvoir ressortir.",
     "Rage d'ivrogne réduit les dégâts qu'il subit pendant quelques secondes : s'il vient de boire, recule et laisse passer l'effet avant de poser une dague.",
     "N'attends rien d'un poke léger : son passif le soigne après un sort, toutes les quelques secondes. Garde plutôt tes PV pour tes roams.",
-    "Fût roulant au sol : sors de la zone tout de suite, même si un sbire s'y trouve. Ralenti dedans, tu n'esquives plus sa charge."
+    "Fût roulant au sol : sors de la zone tout de suite, même si un sbire s'y trouve. Dedans, le ralentissement t'empêche d'esquiver sa charge."
   ],
   "killWindow": [
-    "Seul en lane, presque jamais. Il faut un Coup de bidon raté dans le vide, Fût explosif en cooldown, lui déjà bas, et Embrasement pour réduire ses soins.",
+    "Sans aide en lane, presque jamais. Il faut un Coup de bidon raté dans le vide, Fût explosif en cooldown, lui déjà bas, et Embrasement pour réduire ses soins.",
     "Avec ton jungler : juste après un Coup de bidon raté, il n'a plus de dash pour fuir.",
     "En escarmouche, une fois ses deux contrôles utilisés sur tes alliés, ton Lotus mortel passe en entier sur le groupe."
   ],
@@ -59,12 +59,12 @@
   "mistakes": [
     "Forcer des trades comme contre un mage : il réduit tes dégâts, se soigne, et te rend plus que ce qu'il a pris.",
     "Lancer le Lotus mortel alors que Coup de bidon ou Fût explosif est disponible.",
-    "Rester collé au sbire qu'il percute : l'étourdissement touche tout ce qui est proche de l'impact."
+    "Rester contre le sbire qu'il percute : l'étourdissement touche tout ce qui est proche de l'impact."
   ],
   "quiz": [
     {
       "q": "Qu'est-ce qui arrête son Coup de bidon ?",
-      "a": "Le premier ennemi rencontré, sbire compris. Mais l'impact étourdit tout ce qui est proche : garde un sbire entre vous sans rester collé à lui."
+      "a": "Le premier ennemi rencontré, sbire compris. Mais l'impact étourdit tout ce qui est proche : garde un sbire entre vous sans rester contre lui."
     },
     {
       "q": "Combien de ses sorts peuvent couper ton Lotus mortel ?",

@@ -34,7 +34,7 @@
       "Niveau 6 : Entrée héroïque a 180 s de cooldown au rang 1, ton Lotus mortel 75 s. Note l'heure quand il l'utilise : pendant ces trois minutes, il ne peut suivre ton roam qu'à pied.",
       "S'il a son ultime, ton roam doit tuer vite : il canalise 2,75 s, puis s'envole et s'abat. Kill pas fait avant son arrivée ? Coupe le Lotus mortel et sors au Shunpo, il projette tout ce qui est dans la zone.",
       "Quand il s'envole vers une autre lane, tu ne peux pas le suivre à temps. Ping, pousse ta vague sous sa tour et prends ses plaques.",
-      "Shunpo utilisé près de lui, tu es mort au premier gank : projection, puis provocation, et son jungler n'a plus qu'à taper. Garde toujours une dague ou ton W pour ressortir."
+      "Shunpo utilisé près de lui, tu meurs au premier gank : projection, puis provocation, et son jungler n'a plus qu'à taper. Garde toujours une dague ou ton W pour ressortir."
     ],
     "late": [
       "En teamfight, il garde provocation et Horion pour protéger ses carries, ou il tombe du ciel avec son ultime. Attends de voir ces contrôles partir avant d'entrer.",
@@ -49,7 +49,7 @@
     "Tes autos font des dégâts physiques : elles ignorent son bouclier anti-magie. C'est la raison de la Lame de Doran et de Conquérant dans cette lane."
   ],
   "killWindow": [
-    "Seul, tu ne le tues pas. Kill possible sur un gank allié seulement : Horion et provocation utilisés, lui entamé et loin de sa tour.",
+    "Sans aide, tu ne le tues pas. Kill possible sur un gank allié seulement : Horion et provocation utilisés, lui entamé et loin de sa tour.",
     "Ton vrai kill est ailleurs : une botlane entamée pendant que son ultime est en cooldown. C'est là que tu prends ton avance, pas au mid."
   ],
   "enemyPlan": "Galio pousse avec sa tornade et l'auto de son passif, puis attend ton Shunpo. Dès que tu es sur lui : Horion, provocation, tornade, et tu perds la moitié de ta vie sans avoir joué. Son bouclier anti-magie efface ton poke. Au niveau 6, il regarde la carte et s'abat avec Entrée héroïque sur le fight où tu viens d'entrer, pour te couper en plein Lotus mortel.",

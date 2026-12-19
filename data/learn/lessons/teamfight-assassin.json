@@ -40,7 +40,7 @@
     {
       "title": "« Je tue un carry puis je meurs »",
       "body": [
-        { "p": "Deux causes, presque toujours. Tu as dépensé ta sortie pour entrer. Ou tu es resté après le kill pour en chercher un deuxième qui n'était pas possible." },
+        { "p": "Deux causes, presque toujours. Tu as dépensé ta sortie pour entrer. Ou tu as traîné après le kill pour en chercher un deuxième qui n'était pas possible." },
         { "list": [
           "Zed : Marque de la mort (R) laisse une ombre à ton point de départ. Marque posée, combo envoyé : reviens à cette ombre ou à celle d'Ombre vivante (W). N'attends pas de voir si la cible meurt.",
           "Akali : garde Linceul nébuleux (W) pour après le kill, pas pour l'approche. Le second dash de Maîtrise absolue (R) peut aussi te servir de sortie si la cible meurt avant.",
@@ -75,10 +75,10 @@
   ],
   "quiz": [
     { "q": "Tu joues Katarina. Le combat démarre, Lissandra n'a utilisé ni Cercle de givre ni Tombeau polaire, et leur ADC est à portée de Shunpo. Tu entres ?", "a": "Non. Tombeau polaire coupe ton Lotus mortel, et Cercle de givre te cloue au milieu d'eux. Tu attends qu'elle les dépense sur quelqu'un d'autre, ou tu vises une cible loin d'elle." },
-    { "q": "Avec Zed, tu viens de poser Marque de la mort et d'envoyer ton combo sur leur ADC. Que fais-tu dans la seconde ?", "a": "Tu reviens à ton ombre sans attendre de voir s'il meurt. La marque explose toute seule, et toi tu es déjà sorti." },
+    { "q": "Avec Zed, tu viens de poser Marque de la mort et d'envoyer ton combo sur leur ADC. Que fais-tu dans la seconde ?", "a": "Tu reviens à ton ombre sans attendre de voir s'il meurt. La marque explose toute seule, et toi, tu es déjà loin." },
     { "q": "Akali : tu veux entrer sur leur mage. Quel sort gardes-tu pour après le kill ?", "a": "Linceul nébuleux (W). Tu l'utilises après le kill pour disparaître pendant que leurs sorts te cherchent, pas pour t'approcher." },
     { "q": "Ton équipe n'a ni tank ni engage. Comment trouves-tu ton entrée en teamfight avec un assassin ?", "a": "Par un pick avant le combat sur une cible isolée, avec vision. Ou en laissant leurs plongeurs sauter sur ton équipe : leur ligne arrière reste seule, et tu entres à ce moment." },
-    { "q": "Tu as tué leur ADC, il te reste peu de sorts et leur mage est à mi-vie à côté de toi. Tu continues ?", "a": "Seulement si tu le tues en un passage avec ce qu'il te reste. Sinon tu sors, tu laisses revenir tes sorts et tu reviens. Un kill et vivant vaut mieux que deux kills et mort." }
+    { "q": "Tu as tué leur ADC, il te reste peu de sorts et leur mage est à mi-vie à côté de toi. Tu continues ?", "a": "Seulement si tu le tues en un passage avec ce qu'il te reste. Sinon tu sors, tu laisses revenir tes sorts et tu reviens. Un kill sans mourir vaut mieux que deux kills et ta mort." }
   ],
   "sources": []
 }

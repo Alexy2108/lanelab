@@ -4,15 +4,15 @@
   "enemy": "Akshan",
   "role": "mid",
   "patch": "26.24",
-  "difficulty": 3,
-  "verdict": "Skill matchup (50,9 %) : il te poke de loin au Vengerang et aux autos doubles. Esquive son Q, trade léger, et tue-le au 6 quand sa corde est partie.",
+  "difficulty": 4,
+  "verdict": "Lane difficile : autos doubles et Vengerang te punissent tôt, son combo peut te tuer. Mais 50,9 % : survis jusqu'au 6 et tue-le quand sa corde est partie.",
   "keys": [
-    "Esquive Vengerang (Q) par le côté : touchée à l'aller et au retour, tu perds le trade et il prend de la vitesse.",
+    "Esquive Vengerang (Q) par le côté : s'il te touche à l'aller et au retour, tu perds le trade et il prend de la vitesse.",
     "All-in quand Envolée héroïque (E) est en cooldown et qu'il est vers 70 % de PV : R1 par-dessus lui, côté tour.",
-    "Basse en PV, mets un sbire entre vous : Bien mérité ! (R) te révèle même dans ton nuage, mais ses balles s'arrêtent dessus."
+    "À bas PV, mets un sbire entre vous : Bien mérité ! (R) te révèle même dans ton nuage, mais ses balles s'arrêtent dessus."
   ],
-  "danger": "Bien mérité ! (R) : il te verrouille de très loin, te révèle pendant sa canalisation, puis tire. Ses dégâts montent avec tes PV manquants : basse, tu meurs de loin.",
-  "window": "Envolée héroïque utilisée : sa seule mobilité, 18 s au rang 1 après la fin du balancement. Il n'a aucun contrôle et il ne lui reste que le Saut éclair : entre.",
+  "danger": "Bien mérité ! (R) : il te verrouille de très loin, te révèle pendant sa canalisation, puis tire. Ses dégâts montent avec tes PV manquants : à bas PV, tu meurs de loin.",
+  "window": "Envolée héroïque utilisée : son seul dash, 18 s au rang 1 après la fin du balancement. Il n'a aucun contrôle pour t'arrêter : entre.",
   "setup": {
     "runes": "electrocute",
     "summoners": [
@@ -30,7 +30,7 @@
       "Niveaux 3 à 5 : trades légers seulement. Ton all-in arrive quand il est vers 60 à 70 % de PV et que sa corde est partie."
     ],
     "mid": [
-      "Niveau 6 : fais-lui utiliser Envolée héroïque (E), puis all-in. E1, E2, Q, auto, R1 par-dessus lui côté tour, W, Q, R2. Placée côté tour, tu coupes sa route vers sa tourelle.",
+      "Niveau 6 : fais-lui utiliser Envolée héroïque (E), puis all-in. E1, E2, Q, auto, R1 par-dessus lui côté tour, W, Q, R2. Côté tour, tu coupes sa route vers sa tourelle.",
       "S'il se balance pendant ton all-in, mets-toi sur sa trajectoire : percuter un champion le fait tomber de la corde, et il se retrouve au corps à corps avec toi.",
       "Bien mérité ! (R) : 2,5 s de canalisation pendant lesquelles il peut bouger, puis il tire. Les balles s'arrêtent sur le premier sbire, champion ou bâtiment touché : mets un sbire entre vous, ou rentre sous ta tour.",
       "Cavalier seul (W) le camoufle près des murs et des buissons pour roam. Ping dès qu'il disparaît, puis pousse ta vague et pars de ton côté."
@@ -43,23 +43,23 @@
   "trading": [
     "Trade quand Vengerang vient de partir : Q, sors du cercle, auto renforcée, puis ressors sur le côté derrière tes sbires. En ligne droite, ses autos doubles te suivent.",
     "Ne lance pas ton combo juste après qu'il t'a mis trois coups : son bouclier de Fourberie absorbe ton burst. Attends qu'il tombe, 2 s plus tard.",
-    "S'il utilise Envolée héroïque pour te tirer dessus, sors de la zone qu'il balaie ou percute-le. Ensuite c'est ton tour : sa seule mobilité est partie.",
+    "S'il utilise Envolée héroïque pour te tirer dessus, sors de la zone qu'il balaie ou percute-le. Ensuite c'est ton tour : son seul dash est parti.",
     "Pas d'E2 sur lui près de sa tour : avec son bouclier, ses autos doubles et la tourelle, tu meurs avant lui."
   ],
   "killWindow": [
-    "Niveau 6 et plus : Envolée héroïque en cooldown, lui vers 60 à 70 % de PV. Combo complet et Embrasement : il n'a ni dash ni contrôle, seulement le Saut éclair.",
+    "Niveau 6 et plus : Envolée héroïque en cooldown, lui vers 60 à 70 % de PV. Combo complet et Embrasement : il n'a plus de dash ni aucun contrôle.",
     "Avant 6, seulement s'il gaspille sa corde pour t'agresser près de ta vague : all-in du niveau 3 avec Embrasement, pas de trade à moitié.",
-    "Sa corde revient presque aussitôt s'il participe à un kill pendant qu'il se balance : en escarmouche, ne la compte pas comme partie si un allié vient de mourir."
+    "Sa corde revient à chaque kill ou assist de sa part : en escarmouche, ne la compte pas comme partie si un allié vient de mourir."
   ],
-  "enemyPlan": "Akshan veut te harceler aux autos doubles et au Vengerang dès le niveau 1, placer ses trois coups pour son bouclier et te garder trop basse pour un all-in. Il garde Envolée héroïque pour fuir ton E2 en te tirant dessus, puis te finit de loin avec Bien mérité !. Dès qu'il a la priorité, il se camoufle et roam.",
+  "enemyPlan": "Akshan veut te harceler aux autos doubles et au Vengerang dès le niveau 1, placer ses trois coups pour son bouclier et te laisser trop peu de PV pour un all-in. Il garde Envolée héroïque pour fuir ton E2 en te tirant dessus, puis te finit de loin avec Bien mérité !. Dès qu'il a la priorité, il se camoufle et roam.",
   "track": [
     {
       "key": "E",
-      "why": "Sa seule mobilité, long cooldown. Utilisée, il ne peut plus sortir de ton all-in : c'est ta fenêtre."
+      "why": "Son seul dash, long cooldown. Utilisée, il ne fuit ton all-in qu'à pied ou au Saut éclair : c'est ta fenêtre."
     },
     {
       "key": "R",
-      "why": "Te révèle et te finit de loin quand tu es basse. Les balles s'arrêtent sur le premier sbire ou bâtiment touché : cache-toi derrière."
+      "why": "Te révèle et te finit de loin quand tu es à bas PV. Les balles s'arrêtent sur le premier sbire ou bâtiment touché : cache-toi derrière."
     },
     {
       "key": "Q",
@@ -69,7 +69,7 @@
   "mistakes": [
     "E2 sur lui près de sa tour : son bouclier, ses autos doubles et la tourelle te tuent avant lui.",
     "Rester en lane à bas PV quand il a son ultime : il te verrouille de loin, et ton nuage ne te cache pas.",
-    "Farmer alignée derrière tes sbires : Vengerang te touche à l'aller et au retour, et chaque trade est perdu d'avance."
+    "Farmer dans l'axe derrière tes sbires : Vengerang te touche à l'aller et au retour, et chaque trade est perdu d'avance."
   ],
   "quiz": [
     {
@@ -77,7 +77,7 @@
       "a": "All-in : E1, E2, Q, auto, R1 par-dessus lui côté tour, W, Q, R2, Embrasement. Envolée héroïque a 18 s de cooldown au rang 1 et il n'a aucun contrôle."
     },
     {
-      "q": "Il te verrouille avec Bien mérité ! et tu es basse. Ton nuage te sauve ?",
+      "q": "Il te verrouille avec Bien mérité ! et tu es à bas PV. Ton nuage te sauve ?",
       "a": "Non : son ultime te révèle pendant la canalisation. Mets un sbire, un allié ou ta tour entre vous : les balles s'arrêtent sur le premier touché."
     },
     {
@@ -89,6 +89,7 @@
     "mobatrainer-akali",
     "daito-mobafire-akali",
     "lol-wiki-akshan",
+    "anguish-mobafire-akali-26-24",
     "riot-patch-26-24",
     "lolalytics-emerald-plus"
   ]

@@ -11,7 +11,7 @@
     "Trade W, E, Q juste après un Charme raté ou lancé sur la vague : 12 s sans contrôle en face.",
     "Pas de Marque de la mort (R) tant que Charme est prêt. Charme parti : R, puis W vers l'endroit où elle dashe, et Q."
   ],
-  "danger": "Charme (E), 12 s de cooldown : il te prend à l'approche ou à la sortie de ta Marque de la mort (R). Charmé, tu ne lances plus rien et tu ne rejoins plus ton ombre.",
+  "danger": "Charme (E), 12 s de cooldown : il te prend à l'approche ou à la sortie de ta Marque de la mort (R). Sous Charme, tu ne lances plus rien et tu ne rejoins plus ton ombre.",
   "window": "Charme parti, sur toi ou sur un sbire : 12 s sans contrôle. Avant le 6, trade ou all-in. Après, R dès que Charme est parti, et garde ton W pour suivre ses dashs.",
   "setup": {
     "runes": "first-strike",
@@ -43,7 +43,7 @@
   "trading": [
     "Pose l'ombre à côté d'elle, pas sur elle, puis E et Q depuis ta position. Tu restes derrière tes sbires, et son Charme bute sur eux.",
     "Charme part en ligne droite : décale-toi sur le côté. Si ton ombre est déjà posée de côté, réactive le W pour sortir de la ligne.",
-    "Pas d'auto au corps à corps quand Charme est prêt : charmé à bout portant, tu prends l'Orbe, Lucioles et ses autos sans répondre.",
+    "Pas d'auto au corps à corps quand Charme est prêt : pris par Charme à bout portant, tu prends l'Orbe, Lucioles et ses autos sans répondre.",
     "Lucioles lui donne un coup de vitesse : si elle l'active en avançant vers toi, elle cherche l'angle du Charme. Recule derrière un sbire."
   ],
   "killWindow": [
@@ -51,7 +51,7 @@
     "Après le 6 : Charme en cooldown. R depuis un endroit sûr, auto, E, Q, Embrasement, et garde le W pour la suivre quand elle dashe.",
     "Charme et Assaut spirituel partis tous les deux : il ne lui reste que Saut éclair. C'est ton meilleur all-in de la lane, même sans ton jungler."
   ],
-  "enemyPlan": "Ahri veut te piquer à l'auto et à l'Orbe d'illusion aux niveaux 1 et 2, se soigner avec son passif, puis pousser. Elle garde Charme pour le moment où tu avances ou ressors de ta Marque de la mort : charmé, tu ne peux plus rien lancer. Au 6, ses trois dashs lui servent à sortir de ta portée, ou à roam pendant que ta vague s'écrase sous ta tour.",
+  "enemyPlan": "Ahri veut te piquer à l'auto et à l'Orbe d'illusion aux niveaux 1 et 2, se soigner avec son passif, puis pousser. Elle garde Charme pour le moment où tu avances ou ressors de ta Marque de la mort : sous Charme, tu ne peux plus rien lancer. Au 6, ses trois dashs lui servent à sortir de ta portée, ou à roam pendant que ta vague s'écrase sous ta tour.",
   "track": [
     {
       "key": "E",

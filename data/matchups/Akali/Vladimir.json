@@ -26,13 +26,13 @@
   "phases": {
     "early": [
       "Niveau 1 : sa Transfusion (Q) est ciblée, tu ne l'esquives pas, 9 s au rang 1. Avance pour tes sbires juste après qu'il l'a lancée et trade : Q, sors du cercle, auto renforcée.",
-      "Sa jauge se remplit pendant le cooldown de la Transfusion. Pleine, la suivante fait plus de dégâts, le soigne plus et lui donne de la vitesse pendant environ 2,5 s. Recule hors de ses 600 de portée le temps qu'elle se vide.",
-      "Vagues de sang (E) : il charge jusqu'à 1,5 s, puis l'orbe explose autour de lui et ralentit en charge complète. Ses projectiles s'arrêtent sur les unités ennemies : mets un sbire entre vous pendant qu'il charge.",
+      "Sa jauge se remplit pendant le cooldown de la Transfusion. Pleine, la suivante fait plus de dégâts, le soigne plus et lui donne un court bonus de vitesse. Elle reste pleine environ 2,5 s : recule hors de ses 600 de portée.",
+      "Vagues de sang (E) : il charge jusqu'à 1,5 s, puis l'orbe explose autour de lui et ralentit s'il a chargé au moins 1 s. Ses projectiles s'arrêtent sur les unités ennemies : mets un sbire entre vous pendant qu'il charge.",
       "Niveau 3 : force la flaque. E1 quand il est sorti de sa vague, E2, Q. S'il plonge, sors de la zone qui ralentit et garde la suite pour sa sortie : W, Q, auto, avec Embrasement."
     ],
     "mid": [
       "Niveau 6 : pas de R2 tant qu'il a son Bain de sang. Il plonge au moment de ton exécution, elle passe sans le toucher et il revient soigné.",
-      "Peste sanguine (R) : infecté, tu prends 10 % de dégâts en plus pendant 4 s, puis la zone explose et le soigne. Ne prends aucun échange pendant ces 4 s : recule et reviens après l'explosion.",
+      "Peste sanguine (R) : sous la peste, tu prends 10 % de dégâts en plus pendant 4 s, puis la zone explose et le soigne. Ne prends aucun échange pendant ces 4 s : recule et reviens après l'explosion.",
       "Après le niveau 7, ses cooldowns raccourcissent avec ses rangs et ses objets : tes fenêtres se ferment. Sans avance à ce moment, pousse ta vague et joue la carte.",
       "Il pousse lentement tôt et n'a aucun contrôle dur. Dès que ta vague est poussée, descends bot ou envahis avec ton jungler : c'est là que tu gagnes cette partie."
     ],
@@ -52,7 +52,7 @@
     "Niveau 6 : flaque en cooldown et jauge vide. All-in de niveau 6, R2 en dernier : sans flaque, il ne peut plus esquiver ton exécution.",
     "Il lance sa flaque pour avancer sur toi ou pour esquiver un simple Q : c'est le signal, tu as près d'une demi-minute."
   ],
-  "enemyPlan": "Vladimir veut passer les premiers niveaux à se soigner sur la vague et sur toi à la Transfusion, sans te donner de vrai trade. Il garde le Bain de sang pour ton all-in et ton exécution, ou pour plonger sous ta tour quand tu es bas. Après le 7 et ses objets, ses cooldowns raccourcissent : il gagne les échanges longs et les teamfights.",
+  "enemyPlan": "Vladimir veut passer les premiers niveaux à se soigner sur la vague et sur toi à la Transfusion, sans te donner de vrai trade. Il garde le Bain de sang pour ton all-in et ton exécution, ou pour plonger sous ta tour quand tes PV sont bas. Après le 7 et ses objets, ses cooldowns raccourcissent : il gagne les échanges longs et les teamfights.",
   "track": [
     {
       "key": "W",
@@ -64,7 +64,7 @@
     },
     {
       "key": "R",
-      "why": "Infecté, tu prends plus de dégâts puis l'explosion le soigne. Utilisée, il n'a plus ce burst ni ce soin pendant environ deux minutes."
+      "why": "Sous la peste, tu prends plus de dégâts puis l'explosion le soigne. Utilisée, il n'a plus ce burst ni ce soin pendant environ deux minutes."
     }
   ],
   "mistakes": [
@@ -90,6 +90,7 @@
     "mobatrainer-akali",
     "doxamid-mobafire-akali",
     "daito-mobafire-akali",
+    "anguish-mobafire-akali-26-24",
     "lolalytics-emerald-plus",
     "lol-wiki-vladimir"
   ]

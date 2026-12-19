@@ -11,7 +11,7 @@
     "Compte ses lancers de Transfusion (Q) : après deux, la suivante est renforcée. Sors de sa portée de 600 tant qu'elle est prête.",
     "Poke au Shuriken-rasoir (Q) dès le niveau 3 et appelle ton jungler : sans flaque, il n'a aucun dash pour fuir."
   ],
-  "danger": "Bain de sang (W) : 2 s impossible à cibler, lancé pendant ta ruée ou ton combo. Ta marque ne s'applique pas, et il ressort pendant que ton W et ton R sont partis.",
+  "danger": "Bain de sang (W) lancé pendant ta ruée : 2 s impossible à cibler, ta marque ne s'applique pas. Il ressort quand ton W et ton R sont partis.",
   "window": "Juste après son Bain de sang, 28 s de cooldown au rang 1 et 15 % de ses PV actuels payés. Avant le 6, après chaque Transfusion : 9 s au rang 1.",
   "setup": {
     "runes": "first-strike",
@@ -31,8 +31,8 @@
     ],
     "mid": [
       "Niveau 6 : force d'abord le Bain de sang, par un trade ou un gank de ton jungler. Flaque partie : Marque de la mort, Embrasement tout de suite, il n'a plus rien pour l'esquiver.",
-      "Peste sanguine (R) : infecté, tu prends 10 % de dégâts en plus pendant 4 s, puis elle explose et le soigne. Infecté en plein combo, ressors par ton ombre au lieu de finir le duel.",
-      "Bas en PV avec une grosse vague qui arrive sous ta tour : rentre avant. Il plonge dans sa flaque, encaisse la tour à l'abri et te finit.",
+      "Peste sanguine (R) : sous la peste, tu prends 10 % de dégâts en plus pendant 4 s, puis elle explose et le soigne. Si elle te touche en plein combo, ressors par ton ombre au lieu de finir le duel.",
+      "PV bas et grosse vague qui arrive sous ta tour : rentre avant. Il plonge dans sa flaque, encaisse la tour à l'abri et te finit.",
       "Il pousse lentement en début de lane. Dès que ta vague est poussée, descends bot : il n'a aucun dash pour suivre ton roam."
     ],
     "late": [
@@ -64,7 +64,7 @@
     },
     {
       "key": "R",
-      "why": "Infecté, tu prends plus de dégâts puis elle explose et le soigne. Sans elle, il ne gagne plus un duel long."
+      "why": "Sous la peste, tu prends plus de dégâts, puis elle explose et le soigne. Sans elle, il ne gagne plus un duel long."
     }
   ],
   "mistakes": [
@@ -91,6 +91,7 @@
     "aikopanda-mobafire-26-24",
     "lolalytics-emerald-plus",
     "lol-wiki-vladimir",
-    "wiki-zed-death-mark"
+    "wiki-zed-death-mark",
+    "wiki-untargetability"
   ]
 }

@@ -11,7 +11,7 @@
     "Charme parti : 12 s sans contrôle. E1, E2, Q, sors du cercle, auto. Avant, tu ne trades qu'au Q.",
     "Elle avance avec Lucioles (W) : pose Linceul nébuleux (W). Ses flammes ne ciblent que les ennemis visibles."
   ],
-  "danger": "Charme (E) : touché, tu marches vers elle, ton E2 ou ton R est coupé, et Orbe d'illusion (Q) te traverse deux fois, en dégâts bruts au retour. Après le 6, tu meurs.",
+  "danger": "Charme (E) : s'il te touche, tu marches vers elle, ton E2 ou ton R est coupé, et Orbe d'illusion (Q) te traverse à l'aller et au retour. Après le 6, tu meurs.",
   "window": "Charme (E) vient de partir : 12 s pour trade ou all-in. Après le 6, attends en plus qu'elle ait brûlé ses dashs d'Assaut spirituel (R), sinon elle esquive ton R2.",
   "setup": {
     "runes": "electrocute",
@@ -20,23 +20,24 @@
       "ignite"
     ],
     "start": "doran-shield",
-    "build": "gunblade"
+    "build": "gunblade",
+    "buildNote": "Bouclier de Doran : elle poke de loin à l'Orbe d'illusion et aux autos, et c'est le départ le plus joué contre elle (Lolalytics Émeraude+, 26.24)."
   },
   "phases": {
     "early": [
       "Niveau 1 : elle tape à 550 de portée, toi à 125. Last-hit à la Vague de kunais (Q) et laisse un sbire plutôt que de prendre Orbe d'illusion (Q) à l'aller et au retour.",
       "Niveaux 2 et 3 : elle cherche auto, Lucioles (W), auto. Quand elle avance avec la vitesse des Lucioles, pose Linceul nébuleux (W) : les flammes ne te visent plus et tu récupères 100 d'énergie.",
       "Charme (E) raté avant le 6 : elle n'a aucun dash, seulement la vitesse des Lucioles et Saut éclair. E1 sur elle quand elle est sortie de sa vague, E2, Q, auto, puis recule avant le retour du Charme.",
-      "Elle pousse plus vite que toi à l'Orbe. Ne la laisse pas farmer tranquille : reste entre elle et sa vague pour qu'elle doive te toucher avant de pousser."
+      "Elle pousse plus vite que toi à l'Orbe. Fais-lui gaspiller l'Orbe : avance vers la vague puis recule. Orbe lancé sur toi ou sur les sbires, c'est ton moment pour Q et auto."
     ],
     "mid": [
       "Niveau 6 : Assaut spirituel (R) lui donne trois dashs, à lancer dans les 15 secondes. Elle les garde pour esquiver ton E2 et ton R2 : pas d'all-in tant qu'elle les a, sauf si elle est déjà basse.",
-      "Ne lance pas ton ultime en même temps que le sien. Attends qu'elle dépense ses trois dashs pour t'engager ou fuir : 140 s de cooldown au rang 1, compté dès le premier. Là, R1 sur elle, R2 en dernier.",
+      "Ne lance pas ton ultime en même temps que le sien. Attends qu'elle dépense ses trois dashs pour t'engager ou fuir : 140 s de cooldown au rang 1. Là, R1 sur elle, R2 en dernier.",
       "Elle roam dès que sa vague est poussée. Pousse au Q avant elle, et suis-la par ta rivière avec ton W prêt : dans la jungle, aucun sbire ne bloque son Charme.",
       "Après la Pistolame Hextech, son actif ralentit à 700 de portée. Garde-le pour après ses dashs : il l'empêche de reprendre de la distance."
     ],
     "late": [
-      "En teamfight, elle cherche un Charme sur celui qui entre seul, donc sur toi. Reste sur le flanc, attends que Charme parte sur un autre, puis R1 par-dessus la frontline.",
+      "En teamfight, elle cherche un Charme sur la cible qui entre sans son équipe, souvent toi. Reste sur le flanc, attends que Charme parte sur un autre, puis R1 par-dessus la frontline.",
       "Chaque élimination pendant son ultime lui rend un dash, jusqu'à trois en réserve. Si ton équipe perd le fight, ressors tôt avec ton W : ses traits ne visent que les ennemis visibles."
     ]
   },
@@ -47,7 +48,7 @@
     "Orbe d'illusion (Q) lancé sur la vague : 7 s sans son poke principal. Avance pour ton Q, elle ne peut te répondre qu'aux autos et aux Lucioles."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : Charme (E) raté et elle déjà entamée. E1, E2, Q, auto, W, Q, Embrasement : sans dash, elle n'a que Saut éclair pour sortir.",
+    "Niveaux 3 à 5 : Charme (E) raté et elle déjà entamée. E1, E2, Q, auto, W, Q, Embrasement : sans dash, elle n'a que la vitesse des Lucioles et Saut éclair pour sortir.",
     "Après le 6 : Charme et Assaut spirituel (R) partis, elle vers 70 % de PV. Combo complet, R1 côté tour pour couper sa fuite, R2 en dernier quand elle est basse.",
     "Elle a brûlé ses trois dashs pour roam ou pour te poursuivre : son R ne revient pas avant longtemps. C'est le moment de la chercher, même sur un gank de ton jungler."
   ],
@@ -67,7 +68,7 @@
     }
   ],
   "mistakes": [
-    "Lancer E2 ou R1 sur elle avec Charme disponible : il interrompt ta ruée et tu restes charmé à côté d'elle, sans sortie.",
+    "Lancer E2 ou R1 sur elle avec Charme disponible : il interrompt ta ruée et tu restes sous Charme à côté d'elle, sans sortie.",
     "Lancer R2 pendant qu'elle a encore un dash d'ultime : elle sort de ta ligne et ton exécution, qui est aussi ta sortie, part dans le vide.",
     "Croire que le nuage te protège de tout : ses Lucioles et les traits de son ultime ne te visent plus, mais Orbe d'illusion et Charme te touchent même invisible."
   ],
