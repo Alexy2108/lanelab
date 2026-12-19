@@ -97,7 +97,7 @@ await step('enregistrer une victoire, l’annuler depuis le débrief, puis une d
   expect(all.length === 1 && all[0].deleted === true, 'la suppression doit laisser une pierre tombale')
   await page.getByRole('button', { name: 'Défaite', exact: true }).click()
   await debrief.getByRole('button', { name: 'Non', exact: true }).click()
-  await debrief.getByRole('button', { name: 'Engagé avant son contrôle' }).click()
+  await debrief.getByRole('button', { name: 'Engager avant son contrôle' }).click()
   await debrief.getByRole('button', { name: 'Mort sur un gank sans ward' }).click()
   await debrief.getByPlaceholder('Une ligne pour toi (facultatif)').fill('Charme pris au niveau 3')
   await debrief.getByRole('button', { name: 'Enregistrer', exact: true }).click()

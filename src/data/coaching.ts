@@ -25,19 +25,19 @@ const BOTH: readonly MyRole[] = ['mid', 'adc']
 /** 14 erreurs (13 en mid, 12 en ADC) et un point positif. */
 export const DEBRIEF_TAGS: readonly DebriefTag[] = [
   { id: 'flash-dispo', label: 'Mort avec Saut éclair dispo', roles: BOTH, goal: 'flash-tot' },
-  { id: 'reste-apres-kill', label: 'Resté après le kill', roles: BOTH, goal: 'apres-kill' },
-  { id: 'avant-controle', label: 'Engagé avant son contrôle', roles: ['mid'], goal: 'attendre-controle' },
-  { id: 'engage-support', label: "Pris par l'engage du support", roles: ['adc'], goal: 'portee-engage' },
+  { id: 'reste-apres-kill', label: 'Rester après le kill', roles: BOTH, goal: 'apres-kill' },
+  { id: 'avant-controle', label: 'Engager avant son contrôle', roles: ['mid'], goal: 'attendre-controle' },
+  { id: 'engage-support', label: "Se faire prendre par l'engage du support", roles: ['adc'], goal: 'portee-engage' },
   { id: 'gank-sans-ward', label: 'Mort sur un gank sans ward', roles: BOTH, goal: 'balise' },
   { id: 'trade-vague', label: 'Trade dans sa vague', roles: BOTH, goal: 'trade-hors-vague' },
-  { id: 'niveaux', label: 'Pris de vitesse au niveau 2, 3 ou 6', roles: BOTH, goal: 'niveaux' },
+  { id: 'niveaux', label: 'Niveaux 2, 3 ou 6 pris en retard', roles: BOTH, goal: 'niveaux' },
   { id: 'roam-rate', label: 'Vague perdue pour un roam raté', roles: ['mid'], goal: 'roam-vague' },
   { id: 'recall', label: 'Recall au mauvais moment', roles: BOTH, goal: 'recall' },
   { id: 'farm-tour', label: 'Farm raté sous tour', roles: BOTH, goal: 'farm-tour' },
   { id: 'ulti-vide', label: 'Ultime lancé dans le vide', roles: BOTH, goal: 'ulti' },
-  { id: 'tf-premier', label: 'Teamfight : entré en premier', roles: BOTH, goal: 'tf-attendre' },
-  { id: 'side-seul', label: 'Mort seul en lane de côté', roles: BOTH, goal: 'side-vision' },
-  { id: 'objectif-absent', label: 'Absent pour un objectif', roles: BOTH, goal: 'objectifs' },
+  { id: 'tf-premier', label: 'Teamfight : entrer en premier', roles: BOTH, goal: 'tf-attendre' },
+  { id: 'side-seul', label: 'Mort sans allié en lane de côté', roles: BOTH, goal: 'side-vision' },
+  { id: 'objectif-absent', label: 'Absence sur un objectif', roles: BOTH, goal: 'objectifs' },
   { id: 'lane-gagnee', label: 'Lane gagnée', roles: BOTH, positive: true },
 ]
 
