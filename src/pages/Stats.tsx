@@ -13,6 +13,7 @@ import { ErrorList } from '../components/Errors.tsx'
 import { findGoal, isErrorTag, tagLabel } from '../data/coaching.ts'
 import { debriefCount, goalStats, topErrors } from '../lib/coach.ts'
 import { GoalBar } from '../components/Goal.tsx'
+import { GuardBanner } from '../components/Guard.tsx'
 import { Button, EmptyState, IconButton, List, SectionTitle } from '../components/ui.tsx'
 import { formatDay, formatRate, formatRecord, typo } from '../lib/format.ts'
 import { sheetRoute } from '../lib/lane.ts'
@@ -95,6 +96,7 @@ export function StatsPage() {
 
   return (
     <Page title="Suivi" home>
+      <GuardBanner />
       <div className="figures figures--big">
         <div>
           <Figure value={formatRate(winrate(overall))}>

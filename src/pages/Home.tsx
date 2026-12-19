@@ -7,6 +7,7 @@ import { Link } from '../components/Link.tsx'
 import { navigate } from '../app/router.ts'
 import { setPrefs, useAppState, usePrefs } from '../app/stores.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
+import { GuardBanner } from '../components/Guard.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { Page } from '../components/Shell.tsx'
 import { Button, DifficultyMark, EmptyState, List, SectionTitle } from '../components/ui.tsx'
@@ -47,6 +48,7 @@ export function HomePage() {
 
   return (
     <Page title="Matchups" home>
+      <GuardBanner />
       <section aria-labelledby="je-joue">
         <SectionTitle id="je-joue">Je joue</SectionTitle>
         <div className="mine">

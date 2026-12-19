@@ -163,6 +163,16 @@ export function SettingsPage() {
         />
       </div>
 
+      <SectionTitle>Sessions</SectionTitle>
+      <div className="card stack">
+        <Switch
+          label="Garde-fou anti-tilt"
+          hint="Après deux défaites de suite, trois défaites dans la journée ou 2 h 30 de jeu, un message te propose une pause. Il se ferme d'un toucher et n'apparaît jamais en mode en game."
+          checked={prefs.guard}
+          onChange={(guard) => setPrefs({ guard })}
+        />
+      </div>
+
       <SectionTitle>Mes données</SectionTitle>
       <div className="card stack">
         <p className="num">

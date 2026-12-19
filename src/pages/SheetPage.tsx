@@ -9,6 +9,7 @@ import { toast } from '../app/toast.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { GoalBar } from '../components/Goal.tsx'
+import { GuardBanner } from '../components/Guard.tsx'
 import { Page } from '../components/Shell.tsx'
 import { DifficultyMark, DifficultyPill, DraftBadge, EmptyState, IconButton, LoadError, SheetSkeleton } from '../components/ui.tsx'
 import type { ChampionBundle, SlimKit } from '../data/app-types.ts'
@@ -94,6 +95,7 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
       ) : (
         <div className={`sheet${lane.length > 1 ? ' sheet--duo' : ''}`}>
           <div className="sheet__main">
+            <GuardBanner compact />
             <div className="sheet__vs" ref={headRef}>
               <ChampionIcon id={me} size={2.5} />
               <span className="grow">
