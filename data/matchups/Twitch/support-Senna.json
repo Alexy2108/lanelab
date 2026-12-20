@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Senna",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée, 54,9 % pour toi : elle poke de plus loin, 600 contre 550, mais elle est fragile et sans dash. Son W parti, sors d'Embuscade sur elle.",
+  "keys": [
+    "Garde un sbire devant toi : Dernière étreinte (W) s'arrête sur le premier ennemi. Puis éloigne-toi du sbire touché.",
+    "Son W parti (11 s) : sors d'Embuscade (Q) sur Senna, pas sur l'ADC. Elle a la portée, pas les PV.",
+    "Ombre perforante (Q) traverse sa cible : ne te tiens pas derrière son ADC ou un sbire dans son axe."
+  ],
+  "danger": "Dernière étreinte (W) : 1 s après l'impact, elle immobilise sa cible et tout ennemi autour, puis Ombre perforante (Q) et les autos à 600 de portée suivent.",
+  "window": "Dernière étreinte (W) lancée : 11 s sans immobilisation. Sors d'Embuscade (Q) sur Senna, autos, Contamination (E). Elle n'a aucun dash pour repartir.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 600 de portée, toi à 550, et elle poke dès qu'elle peut. Ne réponds pas en échange d'autos à distance : farme et attends son W.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : au 2, elle peut avoir Dernière étreinte. Si leur vague arrive avant la tienne, recule derrière tes sbires.",
+      "Dernière étreinte s'arrête sur le premier ennemi, puis la brume s'étend autour de lui après 1 s. Un sbire devant toi te protège, à condition de t'en éloigner avant l'immobilisation.",
+      "Ombre perforante soigne son ADC et ralentit les ennemis derrière sa cible. Chaque attaque de Senna réduit son cooldown : ses autos et son Q vont ensemble."
+    ],
+    "mid": [
+      "Malédiction de la Brume noire (E) camoufle Senna et les alliés qui entrent dans sa brume. Leur duo disparaît : recule ou pose une Balise de contrôle, ils peuvent arriver sur toi.",
+      "Niveau 6 : Ténèbres aveuglantes (R) part de n'importe où après 1 s d'incantation et protège ses alliés touchés. Ne lance pas ton burst sur son ADC juste après ce bouclier.",
+      "Ton 6 : Embuscade, approche, Panique (R) sur Senna à 850. Sans dash, empoisonnée, elle reste à portée de Contamination, qui touche jusqu'à 1200 unités même dans le brouillard.",
+      "Dragons et larves : elle poke de loin et sa brume cache leur entrée. Arrive sous Embuscade par un flanc et cherche Senna en premier."
+    ],
+    "late": [
+      "En teamfight, elle reste loin derrière, avec plus de portée à mesure qu'elle ramasse de la brume. Sous Panique, tes carreaux perçants l'atteignent derrière sa frontline.",
+      "Son W immobilise en zone : tant qu'elle l'a, ne sors pas d'Embuscade juste à côté de ta frontline."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : son W parti, sors d'Embuscade sur elle, autos sous vitesse d'attaque, Contamination à 4 ou 5 cumuls. Elle n'a aucun dash.",
+    "Trade perdant : l'échange d'autos à distance. Elle a 50 de portée en plus, et son Q soigne son ADC pendant qu'il te tape.",
+    "Dose de venin (W) sur elle et son ADC quand ils avancent ensemble : avec le poison sur les deux, ta Contamination touche deux cibles."
+  ],
+  "killWindow": [
+    "Son W parti, Senna à mi-vie : Embuscade, autos, Dose de venin, Contamination. Elle ne sort qu'avec Saut éclair ou la vitesse de son E.",
+    "Niveau 6, son W et son ultime partis : Panique sur Senna et son ADC alignés, tes carreaux touchent les deux."
+  ],
+  "enemyPlan": "Senna veut te poker de plus loin que toi, autos à 600 et Ombre perforante à travers son ADC ou un sbire, en soignant son ADC au passage. Elle garde Dernière étreinte pour t'immobiliser quand tu avances ou quand son ADC entre. Sa Malédiction de la Brume noire cache leur duo pour un engage ou une fuite.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son immobilisation en zone. Partie, 11 s sans contrôle dur : sors d'Embuscade sur elle."
+    },
+    {
+      "key": "E",
+      "why": "Camoufle leur duo dans sa brume. Lancée, ils peuvent arriver sur toi sans être vus : recule."
+    },
+    {
+      "key": "Q",
+      "why": "Poke à travers sa cible, soin et ralentissement. Parti, avance pour farmer."
+    }
+  ],
+  "mistakes": [
+    "Rester collé au sbire que Dernière étreinte vient de toucher : la brume s'étend et t'immobilise 1 s après.",
+    "Échanger des autos à distance : elle a plus de portée et soigne son ADC avec son Q.",
+    "Avancer quand leur duo disparaît dans la brume de son E : ils peuvent être juste devant toi."
+  ],
+  "quiz": [
+    {
+      "q": "Dernière étreinte (W) touche un sbire juste à côté de toi. Que fais-tu ?",
+      "a": "Tu t'éloignes tout de suite : 1 s après l'impact, la brume immobilise tous les ennemis autour de la cible touchée."
+    },
+    {
+      "q": "Pourquoi entrer sur Senna plutôt que sur son ADC ?",
+      "a": "Elle a la portée mais peu de PV et aucun dash. Son W parti, ta sortie d'Embuscade la tue avant qu'elle reparte."
+    },
+    {
+      "q": "Leur duo disparaît dans la brume de Malédiction de la Brume noire (E). Que fais-tu ?",
+      "a": "Tu recules ou tu poses une Balise de contrôle : ils sont camouflés et peuvent arriver sur toi. Un champion ennemi tout proche les révèle aussi."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "lol-wiki-senna",
+    "wiki-stealth"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Thresh",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane à risque mais matchup dans ta moyenne (52 %, près de 5000 parties). Tout se joue sur Peine capitale (Q) : ratée, c'est à toi de trader.",
+  "keys": [
+    "Garde un sbire entre Thresh et toi : Peine capitale (Q) s'arrête sur le premier ennemi qu'elle touche.",
+    "Hook raté : avance tout de suite, Embuscade (Q) et trade sur son ADC avant le retour de la chaîne.",
+    "N'all-in son ADC qu'une fois Lien des ténèbres (W) lancé ailleurs : la lanterne le sort de ton combo."
+  ],
+  "danger": "Peine capitale (Q) t'étourdit, te tire vers lui et te révèle 1,5 s malgré le camouflage. Il se projette sur toi, Fauchage (E) te garde au contact : sans dash, tu meurs.",
+  "window": "Hook raté ou parti sur un sbire : un peu moins de 19 s au rang 1 sans chaîne. Avance et trade sous Embuscade, sans rester à portée de Fauchage s'il marche sur toi.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il frappe à 450 de portée, toi à 550, et ses autos se chargent quand il ne tape pas pendant un moment. Ne le laisse pas venir au contact gratuitement : pose tes autos sur l'ADC quand il avance.",
+      "Course au niveau 2 : c'est son pic, Peine capitale et Fauchage ensemble. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule derrière la vague.",
+      "Thresh caché dans le buisson de lane, c'est un hook sans préavis. Sans vision de lui, reste derrière tes sbires et loin du buisson, ou demande à ton support d'y poser une balise.",
+      "Si ton support a un engage, suivez chaque hook raté : en 2v2 sans sa chaîne, il ne lui reste que Fauchage pour protéger son ADC."
+    ],
+    "mid": [
+      "Niveau 6 : La cage (R) pose des murs autour de lui. Le premier mur que tu brises te ralentit presque totalement pendant 2 s : ne traverse pas, tire de l'extérieur avec Panique (R) à 850 de portée.",
+      "Dragons et larves du Néant : il cherche un hook depuis le brouillard de la rivière. Arrive sous Embuscade par un autre chemin et ne sors qu'après avoir vu sa chaîne partir sur quelqu'un d'autre.",
+      "Quand Thresh roam vers le mid, son ADC n'a plus ni chaîne ni lanterne. Embuscade, Panique, et prends les plaques de tour avec ton support.",
+      "Pendant ton all-in, la lanterne posée à côté de son ADC le fait partir vers Thresh avec un bouclier. Panique porte à 850 : continue à tirer pendant qu'il rejoint son support."
+    ],
+    "late": [
+      "En teamfight, il garde le hook pour le premier qui se montre. Ne sors jamais d'Embuscade avant d'avoir vu Peine capitale partir sur ta frontline.",
+      "Sa lanterne sauve leur carry de ton entrée. Vise d'abord une cible loin de Thresh, ou attends que la lanterne parte, puis enchaîne tes resets."
+    ]
+  },
+  "trading": [
+    "Trade seulement quand le hook est en cooldown ou qu'un sbire te couvre. Sors d'Embuscade sur l'ADC, autos, Contamination (E), puis recule derrière la vague avant le retour de la chaîne.",
+    "Fauchage (E) te repousse ou te tire vers lui selon la direction, puis te ralentit 1 s. Prêt, et Thresh collé à son ADC : ton trade au contact se termine sous ses autos chargées.",
+    "Ne gaspille pas tes autos sur Thresh, il encaisse. Tes autos vont sur l'ADC, et Dose de venin (W) empoisonne les deux quand ils se regroupent."
+  ],
+  "killWindow": [
+    "Hook raté et lanterne partie : son ADC n'a plus d'aide. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls. Avec ton support, le kill est possible dès le niveau 3.",
+    "Niveau 6 : hook en cooldown et Thresh trop loin de son ADC pour la lanterne. Embuscade, Panique à 850 de portée : tes tirs traversent Thresh et touchent l'ADC derrière."
+  ],
+  "enemyPlan": "Thresh attend que tu sortes de derrière tes sbires pour lancer Peine capitale. Un hook réussi : il se projette sur toi, Fauchage te garde au contact, son ADC le rejoint par la lanterne, et tu meurs avant de pouvoir te cacher. Il guette depuis le buisson et garde la lanterne pour sortir son ADC de ton all-in.",
+  "track": [
+    { "key": "Q", "why": "Son engage, et il te révèle malgré le camouflage. Raté, tu as un peu moins de 19 s au rang 1 pour avancer et trader." },
+    { "key": "W", "why": "La lanterne sort son ADC de ton all-in. Lancée ailleurs, l'ADC n'a plus de fuite gratuite : c'est le moment de Panique." },
+    { "key": "E", "why": "Te repousse ou te tire, puis ralentit 1 s. Prêt, il gagne le trade au contact. Parti, tu peux rester sur l'ADC." }
+  ],
+  "mistakes": [
+    "Sortir de derrière la vague pour un last-hit avec le hook disponible : un seul hook au niveau 2 ou 3, et tu meurs.",
+    "Lancer Embuscade pour fuir après un hook : la chaîne te révèle, et Thresh, collé à toi, te voit de toute façon.",
+    "All-in leur ADC sans regarder la lanterne : il clique, part vers Thresh avec un bouclier, et c'est toi qui restes au contact."
+  ],
+  "quiz": [
+    {
+      "q": "Thresh rate Peine capitale (Q) au niveau 3. Combien de temps as-tu ?",
+      "a": "19 s au rang 1, le cooldown part au lancement. Avance, trade sous Embuscade sur l'ADC et recule derrière la vague avant le retour de la chaîne."
+    },
+    {
+      "q": "Son hook t'attrape. Embuscade (Q) peut-elle te sauver ?",
+      "a": "Non. La chaîne te révèle pendant 1,5 s malgré le camouflage, et Thresh, collé à toi, te voit encore. Barrière, et Saut éclair si son ADC arrive pour finir."
+    },
+    {
+      "q": "Tu all-in leur ADC et la lanterne de Thresh apparaît à côté de lui. Que se passe-t-il ?",
+      "a": "L'ADC clique dessus, se rue vers Thresh et prend un bouclier. Garde Panique pour après la lanterne, ou tire à 850 de portée pendant qu'il rejoint Thresh."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "mobafire-twitch-lewistherat-13-24",
+    "lol-wiki-thresh",
+    "wiki-stealth"
+  ]
+}

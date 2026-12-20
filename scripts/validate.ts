@@ -159,7 +159,11 @@ function checkSpellMentions(file: string, value: unknown, kitIds: string[]) {
       for (const m of v.matchAll(/([^.;:!?()«»"]{2,60}?)\s\(([PQWER])\)/g)) {
         const before = norm(m[1])
         const key = m[2]
-        const expected = available.map((k) => nameFor(k, key)).filter((n): n is string => !!n)
+        // Un sort à deux formes s'écrit « Forme A | Forme B » dans le kit : chaque forme est acceptée.
+        const expected = available
+          .map((k) => nameFor(k, key))
+          .filter((n): n is string => !!n)
+          .flatMap((n) => [n, ...(n.includes(' | ') ? n.split(' | ') : [])])
         // Le motif s'arrête sur « : » et « ! » : relire le texte complet qui précède la touche,
         // pour accepter les noms qui en contiennent (« Ordre : Attaque », « Astro-pong ! »).
         const end = (m.index ?? 0) + m[1].length

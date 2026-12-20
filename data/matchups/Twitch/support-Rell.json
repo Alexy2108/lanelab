@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Rell",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (48,7 % sur près de 1500 parties). Son saut porte court, mais elle accélère pour l'atteindre : quand elle fonce sur toi, recule.",
+  "keys": [
+    "Joute endiablée (E) l'accélère vers toi : recule aussitôt. Ferromancie : Descendre en piqué (W) ne porte qu'à 400 unités.",
+    "Frappe dislocatrice (Q) détruit les boucliers : garde Barrière pour après son Q, sinon elle disparaît au premier coup.",
+    "W et Q partis sur ton support ou ratés : sors d'Embuscade (Q) sur l'ADC, loin d'elle, et trade avant leur retour."
+  ],
+  "danger": "Joute endiablée (E) l'accélère, Ferromancie : Descendre en piqué (W) t'étourdit et te projette, puis Frappe dislocatrice (Q) t'étourdit encore. Sans dash, tu prends tout.",
+  "window": "Ses deux contrôles partis : Descendre en piqué lancé, Frappe dislocatrice aussi, un peu moins de 11 s au rang 1. Trade sur l'ADC, hors de portée de Rell.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle frappe à 175 de portée. Frappe dislocatrice (Q) étourdit tous les ennemis sur une ligne courte devant elle, les sbires ne te couvrent pas. Reste à distance et tape l'ADC.",
+      "Course au niveau 2 : son saut et son Q ensemble, deux étourdissements à la suite. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule.",
+      "Joute endiablée lui donne aussi de la vitesse hors combat : elle sort du buisson plus vite que tu ne le crois. Sans vision du buisson de lane, reste loin, ou demande à ton support d'y poser une balise.",
+      "Barrière : garde-la pour après Frappe dislocatrice, qui détruit les boucliers des ennemis touchés. Lancée avant, elle est effacée et tu prends tout le combo."
+    ],
+    "mid": [
+      "Niveau 6 : Tempête magnétique (R) attire les ennemis proches vers elle, puis les tire vers elle pendant 2 s. Ne reste pas au contact de ton support quand elle arrive : elle vous attraperait d'un coup.",
+      "Après son saut, elle peut remonter à cheval : sa prochaine attaque charge avec 100 de portée en plus et t'étourdit. Juste après son W, ne t'avance pas à côté d'elle.",
+      "Une fois W, Q et R partis, elle n'a plus de contrôle. Embuscade, Panique (R) à 850 de portée sur l'ADC, loin d'elle : tes carreaux la traversent et touchent ce qui est derrière.",
+      "Dragons : elle arrive par la rivière, accélérée. Arrive sous Embuscade par un autre chemin et ne sors qu'après son engage sur ta frontline."
+    ],
+    "late": [
+      "En teamfight, elle plonge sur la ligne arrière avec E, W et R. Reste sous Embuscade loin de leur entrée, laisse-la s'engager sur un autre, puis Panique à 850 de portée.",
+      "Elle est très résistante : ne la frappe pas. Tes tirs perçants la traversent et touchent leurs carries derrière elle, c'est là que viennent tes resets."
+    ]
+  },
+  "trading": [
+    "Bon trade : W et Q de Rell partis. Sors d'Embuscade au contact de l'ADC, autos, Contamination (E), puis recule avant leur retour.",
+    "Mauvais trade : t'avancer pour l'ADC quand Rell a E et W. Elle accélère, saute sur toi, t'étourdit, et l'ADC finit.",
+    "Ne frappe pas Rell, elle encaisse. Tes autos vont sur l'ADC, et Dose de venin (W) empoisonne les deux quand ils se regroupent.",
+    "Elle accélère vers toi : Dose de venin sur son chemin la ralentit. Recule en même temps pour rester hors de portée de son saut."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Rell a lancé W et Q sur ton support, son ADC à mi-vie. Embuscade, autos, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
+    "Niveau 6 : Tempête magnétique partie, ou Rell trop loin de son ADC. Embuscade sur le flanc, Panique à 850 de portée : tes carreaux traversent Rell et touchent l'ADC."
+  ],
+  "enemyPlan": "Rell veut te tomber dessus sans préavis : Joute endiablée l'accélère depuis le buisson, Descendre en piqué t'étourdit et te projette, Frappe dislocatrice t'étourdit encore et brise ta Barrière. Son ADC finit le travail. Au 6, Tempête magnétique vous attire, ton support et toi, vers elle pour gagner le 2v2.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son saut d'engage, 400 de portée. Disponible, reste loin d'elle. Parti, elle ne peut plus t'atteindre vite : trade sur l'ADC."
+    },
+    {
+      "key": "Q",
+      "why": "Étourdit et détruit les boucliers, dont ta Barrière. Parti, ta Barrière tient et l'ADC devient ta cible."
+    },
+    {
+      "key": "E",
+      "why": "L'accélère vers toi avec un allié. Lancée, l'engage arrive : recule tout de suite, Dose de venin sur son chemin."
+    }
+  ],
+  "mistakes": [
+    "Lancer Barrière avant sa Frappe dislocatrice (Q) : elle détruit ton bouclier, et tu prends tout le combo.",
+    "Rester à portée quand elle accélère avec Joute endiablée : son saut part de plus près que tu ne le crois.",
+    "Frapper Rell pendant que son ADC te tape : elle est résistante, et tu perds le trade."
+  ],
+  "quiz": [
+    {
+      "q": "Rell lance Joute endiablée (E) et accélère vers toi. Que fais-tu ?",
+      "a": "Tu recules aussitôt, Dose de venin sur son chemin. Son saut ne porte qu'à 400 unités : hors de portée, son engage tombe à vide."
+    },
+    {
+      "q": "Pourquoi garder ta Barrière jusqu'après son Q ?",
+      "a": "Frappe dislocatrice (Q) détruit les boucliers des ennemis touchés. Lancée avant, ta Barrière disparaît au premier coup."
+    },
+    {
+      "q": "Niveau 6, elle saute entre ton support et toi. Que fait Tempête magnétique (R) ?",
+      "a": "Elle attire les ennemis proches vers elle, puis les tire vers elle pendant 2 s. Écarte-toi de ton support avant son saut pour qu'elle ne vous attrape pas d'un coup."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-rell"
+  ]
+}

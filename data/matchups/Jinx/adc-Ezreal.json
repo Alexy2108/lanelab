@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Ezreal",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane dure : il te poke de loin et fuit au Transfert arcanique. Mais tu gagnes la partie (54,5 %) : survis jusqu'au niveau 9 et à tes deux objets.",
+  "keys": [
+    "Reste derrière tes sbires : Tir mystique (Q) s'arrête au premier ennemi touché. Flux essentiel (W) les traverse.",
+    "Reste aux roquettes pour last-hit et toucher la vague de loin : au minigun, tu entres dans ses 550.",
+    "Transfert arcanique (E) utilisé pour entrer : punis. Zap ! (W), Pyromâcheurs ! (E) derrière lui, autos."
+  ],
+  "danger": "Tir mystique (Q) : poke à très longue portée, et chaque Q qui touche réduit ses cooldowns de 1,5 s. Au niveau 6, Arc térébrant (R) finit ton retour à bas PV.",
+  "window": "Transfert arcanique (E) en cooldown (26 s au rang 1, moins à chaque Q qui touche) : il ne peut plus esquiver. Zap !, Pyromâcheurs sur son chemin, autos.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son support poke aussi (Karma, Lux, Xerath) : l'omnivampirisme te rend les PV perdus au Tir mystique."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550, ton minigun à 525. Reste aux roquettes : tu last-hit de plus loin et tu le touches quand il avance. Garde de quoi lancer W et E.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Sans support d'engage, il ne cherche pas un kill au niveau 2 mais ta santé : chaque Q évité compte.",
+      "Niveau 3 : Flux essentiel traverse les sbires et pose une marque de 4 s. Sa prochaine auto ou son prochain sort sur toi la fait exploser : avec la marque sur toi, recule hors de ses 550.",
+      "Tu perds des PV au poke, pas des kills. Si tu tombes sous la moitié de tes PV avant ton premier retour, rentre sur une vague poussée plutôt que de rester à portée de son Q."
+    ],
+    "mid": [
+      "Niveau 6 : Arc térébrant (R) traverse toute la carte après 1 s de charge. À bas PV, rappelle hors de sa vue, ou attends qu'il l'ait tiré ailleurs.",
+      "Niveau 9 : Flip flap ! est maxé, tes roquettes portent 200 plus loin que ton minigun. Le poke s'équilibre : tu le touches à chaque fois qu'il avance pour taper.",
+      "Plaques : il pousse au Tir mystique de loin. Ne te bats pas pour chaque sbire sous ta tour, last-hit aux roquettes et appelle ton jungler quand son Transfert arcanique est parti.",
+      "Dragon : il poke au Q avant le fight. Avance derrière ton support et ton jungler : le Q s'arrête sur le premier de tes alliés qu'il touche."
+    ],
+    "late": [
+      "En teamfight, il poke de loin puis garde Transfert arcanique pour esquiver ce qui arrive sur lui. Tape le plus proche et garde Zap ! pour l'instant où il blink près de ton équipe.",
+      "Son Q porte plus loin que tes roquettes, pas ses autos. Quand il avance pour taper, il entre dans ta portée max : après tes deux objets, les échanges aux autos sont pour toi."
+    ]
+  },
+  "trading": [
+    "Garde un sbire entre lui et toi quand tu vas last-hit : Tir mystique s'arrête dessus. Un Q évité, c'est aussi 1,5 s de cooldown qu'il ne regagne pas.",
+    "Q raté : il a peu de dégâts sans lui. Avance, roquettes sur lui, puis recule avant le Q suivant (5,5 s au rang 1).",
+    "Il blink vers toi pour trade au Transfert arcanique : c'est sa fuite. Zap !, Pyromâcheurs derrière lui, autos : il n'a plus que Saut éclair pour repartir.",
+    "Ne trade pas avec la marque de Flux essentiel sur toi : sa prochaine auto ou son Q la fait exploser."
+  ],
+  "killWindow": [
+    "Transfert arcanique utilisé et Saut éclair absent : Zap !, Pyromâcheurs sur son chemin de retraite, autos. Avec un support qui contrôle, c'est un kill dès le niveau 3.",
+    "Niveau 6 : il recule bas en PV. Super roquette de la mort ! (R) de loin : sans Transfert arcanique, il ne l'évite qu'au Saut éclair."
+  ],
+  "enemyPlan": "Ezreal veut te poker hors de la lane sans jamais se laisser atteindre : Tir mystique à chaque last-hit, Flux essentiel qui traverse tes sbires, Transfert arcanique gardé pour sortir de ton all-in. Au niveau 6, il attend ton retour à bas PV pour Arc térébrant. Il sait qu'il doit prendre l'avance avant tes deux objets.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa fuite. Prête : ne le poursuis pas. Utilisée : il ne sort plus de tes Pyromâcheurs, all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Chaque Q qui touche réduit ses cooldowns de 1,5 s. Raté : il perd son poke et son E revient moins vite."
+    },
+    {
+      "key": "R",
+      "why": "1 s de charge, toute la carte. À bas PV, ne rappelle pas à découvert tant qu'il l'a."
+    }
+  ],
+  "mistakes": [
+    "Farmer au minigun à 525 contre ses 550 : tu entres dans sa portée à chaque sbire et tu prends un Q en prime.",
+    "Poursuivre un Ezreal qui a encore Transfert arcanique : il blink, te poke, et tu as perdu ta position.",
+    "Rappeler à bas PV en pleine lane au niveau 6 : Arc térébrant te finit pendant l'animation."
+  ],
+  "quiz": [
+    {
+      "q": "Ezreal blink vers toi au Transfert arcanique pour trade. Que fais-tu ?",
+      "a": "Tu punis : c'était sa fuite, 26 s au rang 1, moins 1,5 s par Q qui touche. Zap !, Pyromâcheurs derrière lui, autos."
+    },
+    {
+      "q": "Pourquoi tes sbires te protègent de Tir mystique mais pas de Flux essentiel ?",
+      "a": "Tir mystique s'arrête au premier ennemi touché, sbires compris. Flux essentiel ne marque que les champions, les monstres épiques et les bâtiments : il traverse tes sbires."
+    },
+    {
+      "q": "Niveau 6, il te reste 30 % de PV. Où rappelles-tu ?",
+      "a": "Hors de sa vue, loin de la lane : Arc térébrant traverse la carte après 1 s de charge. S'il ne te voit pas, il doit deviner où tu es."
+    }
+  ],
+  "sources": [
+    "primera-espada-mobafire-jinx-26-06",
+    "yunfang-mobafire-jinx-26-24",
+    "emiru-jinx-to-diamond-guide",
+    "kingamazin-challenger-jinx-guide",
+    "lol-wiki-ezreal",
+    "lolalytics-emerald-plus"
+  ]
+}

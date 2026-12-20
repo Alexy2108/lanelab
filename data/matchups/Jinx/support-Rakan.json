@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Rakan",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Rakan engage de loin avec Entrée triomphale, puis repart vers son ADC. Winrate dans ta moyenne (53,3 %) : hors de portée de son W, tu poke sans risque.",
+  "keys": [
+    "Entrée triomphale (W) prête : reste hors de sa portée, derrière ton support. Partie, 14 s au rang 1 : roquettes sur leur ADC.",
+    "Il atterrit près de toi sans te projeter : Pyromâcheurs ! (E) à ses pieds. Enraciné, il ne repart pas avec Valse guerrière (E).",
+    "Au 6, Danse ultime (R) est une course, pas un dash : jette les Pyromâcheurs sur son chemin et recule de côté."
+  ],
+  "danger": "Entrée triomphale (W) : il fonce, te projette en l'air 1 s, son ADC tape, puis il repart avec Valse guerrière (E). Au 6, Danse ultime (R) ajoute un charme.",
+  "window": "W lancé : 14 s au rang 1, compté dès le lancement. Roquettes et trade sur leur ADC. Valse guerrière partie aussi : plus de bouclier ni de Rakan qui revient le couvrir.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Rakan tape au contact, ses autos ne te menacent pas. Plumes enchantées (P) lui donne un bouclier qui avale tes roquettes : vise leur ADC quand il avance pour last-hit, pas Rakan.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : avec deux sorts, Rakan a son premier vrai engage, W pour entrer, E pour repartir. Pousse aux roquettes. S'ils passent niveau 2 avant vous, recule.",
+      "Rémige rayonnante (Q) s'arrête sur le premier ennemi touché. Si elle te touche, Rakan et son ADC se soignent quelques secondes plus tard : derrière tes sbires, tu lui retires son poke et ses soins.",
+      "Niveau 3 : garde les Pyromâcheurs pour son entrée. Lance-les là où il atterrit : s'il y reste, il est enraciné 1,5 s et ne peut plus repartir vers son ADC avec Valse guerrière."
+    ],
+    "mid": [
+      "Niveau 6 : Danse ultime (R) dure 4 s, il accélère et charme chaque ennemi qu'il touche (1 s au rang 1), puis enchaîne son W. Dès qu'il accélère vers toi, recule de côté et garde Saut éclair.",
+      "Son ultime est une course : des Pyromâcheurs entre lui et toi l'enracinent s'il marche dedans, pendant que sa vitesse s'écoule. Jette-les dès qu'il sort du brouillard en accélérant.",
+      "Il quitte souvent la lane après le 6. S'il disparaît, ping ton mid et pousse aux roquettes : leur ADC n'a plus ni bouclier ni engage pour te punir.",
+      "Dragon : il entre depuis le brouillard de la rivière avec R puis W. Laisse ton support et ton jungler passer devant, et tape le monstre aux roquettes derrière eux."
+    ],
+    "late": [
+      "En teamfight, il vise ta ligne arrière avec Danse ultime, Saut éclair puis Entrée triomphale. Reste derrière ta frontline et garde les Pyromâcheurs pour lui, pas pour poke.",
+      "Valse guerrière met un bouclier sur leur carry et ramène Rakan à côté de lui. Une fois son E et son W partis, leur ADC n'a plus de protection : c'est le moment de ta Super roquette de la mort ! (R)."
+    ]
+  },
+  "trading": [
+    "Bon trade : W de Rakan parti. Roquettes sur leur ADC à chaque last-hit, pousse la vague, puis recule un peu avant la fin de ses 14 s.",
+    "Mauvais trade : avancer à portée de son W pour finir un sbire aux roquettes. Un seul sort lui suffit pour te projeter devant son ADC.",
+    "Il entre sur ton support : Pyromâcheurs sur Rakan, Zap ! (W) sur leur ADC s'il suit, puis autos sur le plus proche. Enraciné, Rakan ne repart pas.",
+    "Ne poke pas Rakan : Plumes enchantées absorbe tes roquettes, et chacun de ses coups sur toi raccourcit l'attente de son bouclier. Ton poke va sur leur ADC."
+  ],
+  "killWindow": [
+    "W de Rakan parti et Saut éclair de leur ADC absent : Zap !, Pyromâcheurs sur son chemin de retraite, autos. Avec un support d'engage, c'est un kill dès le niveau 3.",
+    "Rakan enraciné dans tes Pyromâcheurs après son entrée : sans dash possible, il reste à ta portée. Tue-le avec ton support, ou tourne-toi vers leur ADC resté sans lui."
+  ],
+  "enemyPlan": "Rakan veut te surprendre de loin : Entrée triomphale depuis le buisson ou derrière son ADC quand tu avances pour un last-hit, son ADC tape pendant la projection, puis Valse guerrière le ramène à l'abri. Rémige rayonnante poke et soigne pour user ta lane. Au 6, Danse ultime et Saut éclair lui permettent d'atteindre ta position même derrière ton support.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son engage, 14 s au rang 1, cooldown au lancement. Prêt : reste hors de portée. Parti : roquettes et trade sur leur ADC."
+    },
+    {
+      "key": "R",
+      "why": "Course et charme sur chaque ennemi touché. Prêt : garde Pyromâcheurs et Saut éclair. Parti : il ne t'atteint plus de loin."
+    },
+    {
+      "key": "E",
+      "why": "Bouclier sur leur ADC et retour vers lui. Prêt : ton burst sur leur ADC est absorbé. Parti : Rakan reste là où il a atterri."
+    }
+  ],
+  "mistakes": [
+    "Avancer pour un last-hit aux roquettes quand Rakan n'est pas visible : son W part du buisson, sans préavis.",
+    "Lancer les Pyromâcheurs pour poke : quand il entre, tu n'as plus rien pour le garder sur place, 24 s de cooldown au rang 1.",
+    "Poursuivre Rakan après son W : il repart vers son ADC avec Valse guerrière, et tu avances sans dash dans leur portée."
+  ],
+  "quiz": [
+    {
+      "q": "Rakan atterrit à côté de ton support avec Entrée triomphale, sans te projeter. Que fais-tu ?",
+      "a": "Pyromâcheurs ! (E) à ses pieds puis Zap ! (W) : enraciné, il ne peut pas repartir avec Valse guerrière (E). Ton support et toi le punissez."
+    },
+    {
+      "q": "Au 6, Rakan accélère vers toi avec Danse ultime. Comment le stopper ?",
+      "a": "C'est une course, pas un dash : jette les Pyromâcheurs entre lui et toi et recule de côté. S'il marche dedans, il reste enraciné 1,5 s. Sinon, Saut éclair."
+    },
+    {
+      "q": "Son W vient de partir sur ton support. Combien de temps as-tu ?",
+      "a": "14 s au rang 1, comptées dès le lancement. Avance, roquettes sur leur ADC, pousse, puis recule avant son retour."
+    }
+  ],
+  "sources": [
+    "lol-wiki-rakan",
+    "wiki-rakan-grand-entrance",
+    "lol-wiki-root",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Pyke",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Lane très dure : un crochet ou un étourdissement de Pyke et tu meurs. Winrate dans ta moyenne (52,4 %) : joue près de ta tour, perds des sbires, gagne après.",
+  "keys": [
+    "Derrière tes sbires, loin du buisson : Harponnage (Q) s'arrête au premier ennemi touché et met 1 s à atteindre sa pleine portée.",
+    "Pyke disparaît avec Plongée spectrale (W) : recule vers ta tour, Pyromâcheurs ! (E) prêts. Il arrive camouflé et rapide.",
+    "Dès le 6, à bas PV, sors tout de suite de la zone du X : Exécution abyssale (R) exécute et se relance."
+  ],
+  "danger": "Harponnage (Q) te tire hors de tes sbires, Ressac fantôme (E) t'étourdit 1,25 s et leur ADC finit. Dès le 6, Exécution abyssale (R) t'exécute à bas PV et se relance.",
+  "window": "Harponnage (Q) raté ou annulé : environ 10 s au rang 1 sans crochet. Roquettes sur leur ADC, pousse. Il engage dans le vide : Pyromâcheurs ! (E) sous lui.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape au corps à corps. Quand il avance pour un coup de lame (Harponnage tapé, Q), roquette sur lui et recule. Il ne prend pas de PV avec ses objets : chaque roquette compte.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, il a crochet et étourdissement. Pousse aux roquettes pour l'avoir avant lui, sinon recule hors de portée du crochet.",
+      "Pendant qu'il charge le crochet, il est ralenti et sa portée grandit pendant 1 s. Dès que tu vois la charge, mets un sbire entre vous, ne reste pas en ligne avec ton support.",
+      "Ressac fantôme (E) : il fonce, souvent à travers toi, et son fantôme revient vers lui 1 s plus tard en étourdissant les ennemis sur son chemin. Sors de la ligne entre son départ et son arrivée, ne recule pas tout droit."
+    ],
+    "mid": [
+      "Niveau 6 : Exécution abyssale (R) frappe en X 0,5 s après le lancer et exécute sous un seuil de PV. Chaque exécution le relance : à bas PV, quitte la zone dès que le X apparaît, ou rentre.",
+      "Il roam beaucoup grâce à la vitesse de Plongée spectrale (W). Quand il quitte la lane : ping, pousse aux roquettes, prends les plaques. Il revient souvent par le buisson de rivière.",
+      "Balise de contrôle dans le buisson de lane : elle révèle un Pyke camouflé à chaque balayage. Sans elle, considère qu'il y attend.",
+      "Dragon : il attend camouflé dans la rivière. Entre derrière ton support et ton jungler, Pyromâcheurs gardés pour l'endroit où il sortira."
+    ],
+    "late": [
+      "En teamfight, il contourne camouflé et cherche un étourdissement sur toi, puis enchaîne les X. Reste au contact de ta frontline, garde Saut éclair, et lance les Pyromâcheurs à tes pieds quand il disparaît près de toi.",
+      "Il fond vite : Zap ! (W) le révèle, et tant qu'il est visible, Don des noyés (P) ne le soigne pas. Une fois pris dans tes Pyromâcheurs, quelques autos suffisent."
+    ]
+  },
+  "trading": [
+    "Pyke au contact pour un coup de lame : roquette sur lui et recule d'un pas. Il doit venir à toi pour te toucher sans crochet.",
+    "Crochet raté ou annulé (plein cooldown dans les deux cas) : avance et poke leur ADC aux roquettes pendant environ 10 s.",
+    "Pyke camouflé ou hors de vue : arrête de trader, last-hit au minigun derrière tes sbires, près de ta tour.",
+    "Trade perdu : poursuivre leur ADC hors de tes sbires quand Pyke n'est pas visible. Il attend ce pas de trop."
+  ],
+  "killWindow": [
+    "Pyke engage dans le vide (crochet sur un sbire, Ressac raté) : Pyromâcheurs sous lui, Zap !, autos. Sans PV bonus, il meurt vite.",
+    "Harponnage et Ressac fantôme partis : leur lane n'a plus de contrôle. Suis ton support sur leur ADC."
+  ],
+  "enemyPlan": "Pyke veut un crochet ou un étourdissement sur toi pour que son ADC te tue. Il attend dans le buisson ou arrive camouflé avec Plongée spectrale, te tire hors de tes sbires, puis enchaîne Ressac fantôme. Entre deux tentatives, il roam mid et revient par la rivière. Au 6, chaque combat finit par son X, qui se relance à chaque exécution.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Prêt : derrière tes sbires. Raté ou annulé : environ 10 s au rang 1 pour pousser et poke."
+    },
+    {
+      "key": "E",
+      "why": "Son étourdissement de 1,25 s. Prêt, garde tes distances. Parti, il n'a plus de contrôle sûr hors du crochet."
+    },
+    {
+      "key": "R",
+      "why": "Prêt dès le 6 : à bas PV, rentre ou sors du X. Chaque exécution le relance."
+    }
+  ],
+  "mistakes": [
+    "Last-hit au bord de la vague quand Pyke n'est pas visible : il crochète depuis le buisson ou arrive camouflé.",
+    "Reculer en ligne droite après son Ressac fantôme : le fantôme revient sur ce chemin et t'étourdit.",
+    "Rester en lane à bas PV après son 6 pour un dernier sbire : son X t'exécute."
+  ],
+  "quiz": [
+    {
+      "q": "Pyke disparaît près du buisson de lane. Que fais-tu ?",
+      "a": "Tu recules vers ta tour, Pyromâcheurs prêts : Plongée spectrale le camoufle 5 s avec beaucoup de vitesse. Une Balise de contrôle le révèle à chaque balayage."
+    },
+    {
+      "q": "Pyke charge son crochet. Comment l'éviter ?",
+      "a": "Mets un sbire entre lui et toi : Harponnage s'arrête au premier ennemi touché. Pendant la charge, il est ralenti, tu as le temps de bouger."
+    },
+    {
+      "q": "Niveau 6, à bas PV, un X apparaît sous toi. Que fais-tu ?",
+      "a": "Tu sors de la zone tout de suite : Exécution abyssale frappe 0,5 s après le lancer et t'exécute sous un seuil de PV. Saut éclair si tu ne peux pas en sortir à pied."
+    }
+  ],
+  "sources": [
+    "yunfang-mobafire-jinx-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "lol-wiki-pyke",
+    "lol-wiki-control-ward",
+    "lolalytics-emerald-plus"
+  ]
+}

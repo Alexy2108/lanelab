@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Jinx",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré, winrate un peu sous ta moyenne (50,4 %) : roquettes de loin, Pyromâcheurs qui stoppent ta ruée. Entre après eux, en trade court contre son minigun.",
+  "keys": [
+    "Pyromâcheurs ! (E) arrêtent ta ruée et t'enracinent 1,5 s : n'entre pas tant qu'elle les a, 24 s de cooldown au rang 1.",
+    "Pas de duel long contre son minigun : chaque auto monte sa vitesse d'attaque. Entre quand elle tire aux roquettes.",
+    "Elle prend un kill ? Enthousiasme ! (P) lui donne une énorme vitesse : recule pendant ces quelques secondes."
+  ],
+  "danger": "Pyromâcheurs ! (E) sous ta Charge sauvage (E) : la ruée s'arrête, racine de 1,5 s, et son minigun te finit. Avec un support d'engage à côté d'elle, c'est un kill.",
+  "window": "Pyromâcheurs partis (24 s au rang 1) et elle aux roquettes ou sans charges de minigun : Charge sauvage, Tourbillon pour son Zap !, et trade court.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : aux roquettes, elle te tape de plus loin que ses 525 de base. Ne dispute pas les sbires sous ses roquettes, farm au Panache (Q) : chaque roquette lui coûte du mana.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, suis son contrôle. Si les Pyromâcheurs tombent devant elle, n'y entre pas : ils explosent seuls au bout de 5 s.",
+      "Niveau 3 : Tourbillon de lame (W) détruit Zap ! (W), ses roquettes et ses autos. Zap ! part après une courte incantation : lance le Tourbillon quand elle lève le pistolet.",
+      "Zap ! s'arrête sur le premier ennemi touché et ralentit 2 s. Derrière tes sbires, il ne te touche pas et ton support garde son engage."
+    ],
+    "mid": [
+      "Niveau 6 : Super roquette de la mort ! (R) part de n'importe où et tape plus fort sur une cible entamée et de loin. À peu de PV, garde ton Tourbillon pour elle.",
+      "All-in au 6 : rang S sur elle ou son support, puis Charge sauvage une fois ses Pyromâcheurs lancés ailleurs, et Gâchette. Elle n'a aucun dash, seulement Saut éclair.",
+      "Enthousiasme ! se déclenche sur chaque élimination à laquelle elle participe. Si ton support meurt, ne cherche pas le 1v1 pendant ce temps : recule et reviens quand ça retombe.",
+      "Elle pousse fort aux roquettes et prend les plaques. Ses Pyromâcheurs protègent sa tour : pas de dive tant qu'elle les a."
+    ],
+    "late": [
+      "En teamfight, elle tire aux roquettes de loin et garde les Pyromâcheurs pour celui qui plonge sur elle, donc toi. Attends qu'elle les lance sur ton tank ou ton engage, puis entre par le côté.",
+      "Ne lui laisse pas le premier kill du fight : avec Enthousiasme !, elle court et tire beaucoup plus vite. Entre sur elle avant, une fois ses Pyromâcheurs partis."
+    ]
+  },
+  "trading": [
+    "Trade court quand elle passe aux roquettes pour poke : elles tirent plus lentement. Panache, auto, Panache, recule.",
+    "Pas d'échange long contre le minigun : ses charges montent à chaque auto et durent 2,5 s. Recule, laisse-les retomber, reviens.",
+    "Zap ! raté : 8 s au rang 1 sans ralentissement. Avance pour les sbires et pour ton trade."
+  ],
+  "killWindow": [
+    "Pyromâcheurs partis et ton support la contrôle : auto, Charge sauvage, Panache, auto. Elle n'a aucun dash pour sortir.",
+    "Niveau 6 et plus : Pyromâcheurs partis, elle sous mi-vie. Monte le S, Gâchette, Barrière gardée pour son minigun chargé."
+  ],
+  "enemyPlan": "Jinx veut te garder à distance aux roquettes et au Zap !, qui te ralentit et ouvre l'engage de son support. Elle garde ses Pyromâcheurs pour ta Charge sauvage : la ruée s'arrête dessus, la racine te tient sur place, et son minigun chargé gagne l'échange. Au moindre kill, Enthousiasme ! la rend insaisissable à la course.",
+  "track": [
+    { "key": "E", "why": "Arrêtent ta ruée et t'enracinent 1,5 s. Partis, 24 s au rang 1 : elle n'a plus rien contre ton entrée." },
+    { "key": "W", "why": "Ralentit 2 s et ouvre l'engage de son support. Raté, tu avances pour les sbires." },
+    { "key": "R", "why": "Achève une cible entamée de très loin. Ton Tourbillon détruit la roquette : garde-le quand ta vie est basse." }
+  ],
+  "mistakes": [
+    "Passer ta Charge sauvage à travers ses Pyromâcheurs : la ruée s'arrête, 1,5 s de racine, et tu meurs au minigun.",
+    "Rester en duel long contre son minigun chargé : plus l'échange dure, plus elle tape vite.",
+    "Poursuivre une Jinx qui vient de prendre un kill : avec sa vitesse, tu ne la rattrapes pas à pied."
+  ],
+  "quiz": [
+    { "q": "Que font les Pyromâcheurs ! (E) à ta Charge sauvage ?", "a": "Ils l'arrêtent : ta ruée s'interrompt si tu passes dessus, et la racine te tient 1,5 s. N'entre pas tant qu'ils sont devant elle." },
+    { "q": "Pourquoi éviter l'échange long contre elle ?", "a": "Son minigun gagne de la vitesse d'attaque à chaque auto, jusqu'à 3 charges. Plus l'échange dure, plus elle tape vite : fais des trades courts." },
+    { "q": "Jinx vient de tuer ton support. Que fais-tu ?", "a": "Tu recules : Enthousiasme ! lui donne une énorme vitesse de déplacement et de la vitesse d'attaque. Reviens quand l'effet retombe." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "eneshan-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx",
+    "lol-wiki-dash",
+    "wiki-samira-blade-whirl"
+  ]
+}

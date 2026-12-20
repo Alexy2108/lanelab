@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Xayah",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Matchup équilibré (52,6 %, ta moyenne) : tes roquettes la dépassent en portée, mais Appel des lames t'enracine dès que tu passes entre elle et ses plumes.",
+  "keys": [
+    "Avant chaque pas, regarde ses plumes au sol : jamais entre elles et Xayah. Recule de côté, pas en ligne droite.",
+    "Roquettes sur elle quand elle avance pour last-hit, hors de ses 525. Pas d'échange d'autos sous Plumage mortel (W).",
+    "Tant que Rafale de plumes (R) est prête, garde ta Super roquette de la mort ! (R) : elle devient impossible à cibler."
+  ],
+  "danger": "Appel des lames (E) : ses plumes reviennent vers elle, et 3 plumes qui te traversent t'enracinent 1,25 s. Plumage mortel (W) suit, et sans dash tu prends tout.",
+  "window": "Appel des lames (E) lancé : 12 s au rang 1 sans racine. Ses plumes disparues (6 s au sol) aussi : roquettes sur elle, all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 525 comme ton minigun. Roquettes sur elle quand elle avance pour last-hit, puis retour au minigun pour farmer sans vider ta mana.",
+      "Après chaque sort, ses 3 autos suivantes traversent et plantent une plume derrière leur cible (Plumes perçantes, P), pour 6 s. Avant un last-hit, repère les plumes autour de toi.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : avec Dagues jumelles (Q) et Appel des lames (E), elle a déjà sa racine. Pousse aux roquettes. S'ils l'ont avant vous, sors de l'axe de ses plumes.",
+      "Niveau 3 : son trade, c'est Plumage mortel (W), autos qui plantent des plumes derrière toi, puis rappel. Garde Pyromâcheurs ! (E) : quand elle avance sous Plumage, lance-les sur son chemin et recule de côté."
+    ],
+    "mid": [
+      "Niveau 6 : Rafale de plumes (R) la rend impossible à cibler 1,5 s, elle bouge pendant ce temps, puis des plumes tombent devant elle. Ni Zap ! (W) ni Super roquette tant qu'elle peut sauter.",
+      "Rafale de plumes utilisée : 140 s au rang 1 sans esquive. Avec Appel des lames parti aussi, c'est ton all-in avec ton support, et ta Super roquette la finit quand elle recule.",
+      "Avec Rakan, la lane devient une lane d'engage : son entrée te projette, puis les plumes t'enracinent. Dès qu'il est à portée de toi, recule derrière ta vague et garde les Pyromâcheurs pour lui.",
+      "Dragon et larves : ses plumes au sol tiennent l'entrée de la rivière. Entre derrière ton support par un angle qui ne passe pas entre elle et ses plumes."
+    ],
+    "late": [
+      "En teamfight, elle kite derrière sa frontline et garde Rafale de plumes pour esquiver ta Super roquette ou un plongeur. Tape le plus proche, et tourne-toi vers elle quand elle retombe.",
+      "Après un reset, regarde le sol avant de te replacer : une ligne de 3 plumes qui te traverse, et tu restes immobile 1,25 s devant son équipe."
+    ]
+  },
+  "trading": [
+    "Roquettes sur elle à chaque last-hit : elles portent plus loin que ses 525. Trois autos au minigun sur la vague puis roquette, et recule avant qu'elle réponde.",
+    "Plumage mortel (W) actif : 4 s de vitesse d'attaque, et de vitesse de déplacement si elle touche un champion. Recule. Fini, c'est ton tour : roquettes sur elle.",
+    "Ses plumes rappelées sur la vague ou disparues : plus de racine pendant 12 s au rang 1. Avance et poke, ou suis l'engage de ton support.",
+    "Dagues jumelles (Q) laissent leurs plumes au bout de leur trajet. Regarde où elles tombent : derrière elles ou sur le côté, jamais entre elles et Xayah, le rappel ne te touche pas."
+  ],
+  "killWindow": [
+    "Appel des lames et Rafale de plumes partis : ni racine ni esquive. Sur un contrôle de ton support : Pyromâcheurs sur elle, Zap !, minigun.",
+    "Niveau 6, elle recule à bas PV après sa Rafale de plumes : Zap ! puis Super roquette. Sans dash, il ne lui reste que Saut éclair."
+  ],
+  "enemyPlan": "Xayah veut te piéger dans ses plumes : Dagues jumelles et autos renforcées plantent des plumes autour de toi, puis Appel des lames les rappelle à travers toi pendant que Plumage mortel la fait taper vite. Avec un support d'engage, elle aligne ses plumes sur son contrôle. Elle garde Rafale de plumes pour esquiver ta Super roquette ou l'engage de ton support.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa racine, 3 plumes minimum. Lancée : 12 s au rang 1 sans enracinement, avance et poke."
+    },
+    {
+      "key": "R",
+      "why": "Impossible à cibler 1,5 s. Prête : garde Zap ! et ta Super roquette. Utilisée (140 s au rang 1) : elle n'a plus d'esquive."
+    },
+    {
+      "key": "W",
+      "why": "4 s de vitesse d'attaque. Active : recule, ne trade pas. Finie : roquettes sur elle."
+    }
+  ],
+  "mistakes": [
+    "Reculer tout droit vers ta tour avec ses plumes au sol derrière toi : le rappel te traverse et t'enracine. Recule de côté.",
+    "Tirer la Super roquette alors que Rafale de plumes est prête : elle devient impossible à cibler et la roquette passe à travers.",
+    "Échanger des autos pendant son Plumage mortel : 4 s de vitesse d'attaque en plus, elle gagne l'échange."
+  ],
+  "quiz": [
+    {
+      "q": "Trois plumes de Xayah sont au sol derrière toi et son Appel des lames est prêt. Que fais-tu ?",
+      "a": "Tu sors de la ligne entre elle et ses plumes, de côté. 3 plumes qui te traversent t'enracinent 1,25 s. Elles disparaissent au bout de 6 s au sol."
+    },
+    {
+      "q": "Niveau 7, Xayah fuit à bas PV avec Rafale de plumes prête. Tu tires la Super roquette ?",
+      "a": "Pas tant qu'elle peut sauter : impossible à cibler 1,5 s, la roquette passe. Tire quand Rafale de plumes est partie, ou garde-la pour le fight suivant."
+    },
+    {
+      "q": "Elle vient de rappeler ses plumes sur ton support. Que fais-tu ?",
+      "a": "Tu avances : 12 s au rang 1 sans racine. Roquettes sur elle, et all-in avec ton support si Rafale de plumes est partie aussi."
+    }
+  ],
+  "sources": [
+    "lol-wiki-xayah",
+    "wiki-untargetability",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

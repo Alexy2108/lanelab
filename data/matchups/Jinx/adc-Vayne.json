@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Vayne",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane jouable : tes roquettes portent plus loin que ses 550, elle doit rouler vers toi pour trader. Winrate dans ta moyenne (53 %). Après son 6, refuse le duel.",
+  "keys": [
+    "Roquettes sur elle à chaque last-hit : 625 au rang 1, elle tape à 550. Elle doit utiliser Roulade (Q) pour t'atteindre.",
+    "Elle roule vers toi : recule tout de suite. Carreaux d'argent (W) frappe fort à la 3e attaque, ne lui laisse pas la placer.",
+    "Loin des murs : Condamnation (E) te repousse, et contre un mur t'étourdit 1,5 s."
+  ],
+  "danger": "Condamnation (E) contre un mur : 1,5 s d'étourdissement, puis Roulade (Q) et Carreaux d'argent (W) en dégâts bruts. Au 6, Combat ultime (R) : invisible à chaque Roulade.",
+  "window": "Condamnation (E) partie (20 s au rang 1) : roquettes, Zap ! (W) et all-in avec ton support. Avant son 6, elle perd les trades à distance.",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, ton minigun à 525, tes roquettes à 625. Farm au minigun quand elle est loin, et roquette sur elle quand elle avance pour last-hit. Elle nettoie mal la vague au début : pousse.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : prends-le aux roquettes. Au 2, elle a Roulade et une auto renforcée, toi Zap ! (W) pour la ralentir quand elle s'avance.",
+      "Roulade (Q) : 300 de ruée, puis une auto renforcée dans les 3 s. Quand elle roule vers toi, recule hors de ses 550 : sans 3e coup, pas de Carreaux d'argent (W).",
+      "Condamnation (E) te repousse de loin, et un mur derrière toi t'étourdit 1,5 s. Reste au milieu de la lane, pas contre les murs du buisson ou de la rivière."
+    ],
+    "mid": [
+      "Niveau 6 : Combat ultime (R) lui donne des dégâts d'attaque, de la vitesse, et 1 s d'invisibilité à chaque Roulade, qui revient plus vite. Refuse le duel : recule dès qu'elle l'active.",
+      "Elle cherche à rouler sur toi puis à te coller au mur. Garde Pyromâcheurs ! (E) pour sa Roulade : lance-les là où elle arrive, puis recule et Zap !.",
+      "Niveau 9 : roquettes à 725, 175 de plus que ses autos. Poke-la sur les plaques : elle doit avancer à découvert pour répondre.",
+      "Dragon : elle cherche une Condamnation contre les murs de la rivière. Entre par le milieu de l'entrée, derrière ton support, jamais en longeant un mur."
+    ],
+    "late": [
+      "En teamfight, elle contourne et roule invisible sur la cible la plus fragile, souvent toi. Reste derrière ta frontline, Pyromâcheurs à tes pieds quand elle arrive, Saut éclair pour sortir du mur.",
+      "Ses Carreaux d'argent font des dégâts bruts selon les PV max : elle tue aussi les tanks. C'est elle qui doit venir à toi : tape-la dès qu'elle entre dans ta portée, Pyromâcheurs sur son chemin."
+    ]
+  },
+  "trading": [
+    "Poke aux roquettes quand elle avance sans Roulade prête ou juste après l'avoir lancée sur un sbire.",
+    "Elle roule vers toi : recule de ses 550 avant sa 3e attaque. Ses cumuls d'argent tombent après 3,5 s sans coup sur toi.",
+    "Condamnation partie (20 s au rang 1) : c'est ton trade long. Minigun et roquettes, elle n'a plus de quoi te bloquer contre un mur.",
+    "Trade perdu : rester au minigun dans ses 550 près d'un mur. Une Condamnation, et les trois coups passent."
+  ],
+  "killWindow": [
+    "Condamnation et Saut éclair partis, ton support la contrôle : Pyromâcheurs sur elle, Zap !, autos. Sans E, elle ne te repousse plus.",
+    "Avant son 6, elle recule à bas PV : Zap ! pour la ralentir, puis Super roquette de la mort ! (R). Sa Roulade ne fait que 300 de ruée."
+  ],
+  "enemyPlan": "Vayne veut survivre à la lane et finir ses objets : elle sait qu'elle tue tout le monde plus tard. En attendant, elle cherche une Roulade suivie de deux autos pour placer Carreaux d'argent, et une Condamnation quand tu longes un mur. Dès le 6, elle tente le duel en Combat ultime, invisible à chaque Roulade.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Prête : loin des murs, elle peut t'étourdir 1,5 s. Partie (20 s au rang 1) : trade long."
+    },
+    {
+      "key": "R",
+      "why": "Prête dès le 6 : refuse le duel. Active : recule, elle devient invisible à chaque Roulade."
+    },
+    {
+      "key": "Q",
+      "why": "Sa ruée pour t'atteindre. Lancée sur un sbire : elle ne peut plus venir à toi, roquettes."
+    }
+  ],
+  "mistakes": [
+    "Longer les murs de la lane ou de la rivière : Condamnation t'y colle et t'étourdit 1,5 s.",
+    "Rester au minigun après sa Roulade : elle place sa 3e attaque et ses dégâts bruts.",
+    "Accepter le duel après son 6 parce qu'elle est à bas PV : Combat ultime la rend invisible et elle te retourne le combat."
+  ],
+  "quiz": [
+    {
+      "q": "Vayne roule vers toi au niveau 3. Que fais-tu ?",
+      "a": "Tu recules hors de ses 550 tout de suite : Carreaux d'argent ne frappe qu'à la 3e attaque. Puis roquettes quand elle repart."
+    },
+    {
+      "q": "Pourquoi éviter les murs contre Vayne ?",
+      "a": "Condamnation te repousse : contre un mur, l'étourdissement dure 1,5 s, assez pour ses trois coups et l'engage de son support."
+    },
+    {
+      "q": "Niveau 9, Vayne prend des plaques. Comment la poke ?",
+      "a": "Aux roquettes : 725 de portée avec Flip flap ! maxé, 175 de plus que ses autos. Elle doit avancer à découvert pour te répondre."
+    }
+  ],
+  "sources": [
+    "primera-espada-mobafire-jinx-26-06",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lol-wiki-vayne",
+    "riot-patch-26-24",
+    "wiki-jinx-switcheroo",
+    "lolalytics-emerald-plus"
+  ]
+}

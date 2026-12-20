@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Tristana",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : son all-in tient sur sa bombe. Bloque Charge explosive (E) et elle reste au contact sans saut. Après le 6, Tir à impact (R) coupe ta Gâchette.",
+  "keys": [
+    "Avant le 6, garde Tourbillon de lame (W) pour Charge explosive (E) : la bombe fait l'essentiel de son burst.",
+    "Bombe bloquée après son Saut roquette (W) : son saut ne revient pas. Reste et all-in, elle ne peut plus fuir qu'au Saut éclair.",
+    "Dès le 6, garde le Tourbillon pour Tir à impact (R) plutôt que pour la bombe : sa projection coupe ta Gâchette."
+  ],
+  "danger": "Saut roquette (W) puis Charge explosive (E) : la bombe à 4 cumuls explose et lui rend son saut. Dès le 6, Tir à impact (R) te repousse et coupe ta Gâchette.",
+  "window": "Elle a sauté sans kill ni bombe à 4 cumuls : Saut roquette reste en cooldown (22 s au rang 1). Après le 6, entre une fois Tir à impact parti.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, toi à 500. Panache (Q) quand elle avance pour un sbire, mais pas de duel d'autos sous Tir rapide (Q) : 7 s de vitesse d'attaque bonus.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : dès qu'elle a Saut roquette (W), elle peut entrer sur toi. Si ton support engage en premier et touche, suis : auto, Charge sauvage (E), Panache, auto.",
+      "Niveau 3 : Tourbillon de lame (W) détruit Charge explosive (E) au moment où elle la lance, et ses autos. Sans bombe qui explose à 4 cumuls, son saut ne se recharge pas.",
+      "Quand elle tue un sbire, sa bombe passive fait exploser les ennemis proches. Ne farme pas au contact de tes sbires bas en PV quand elle les vise."
+    ],
+    "mid": [
+      "Niveau 6 : Tir à impact (R) te repousse de 600 au rang 1 avec un court étourdissement. Il coupe ta Gâchette infernale (R) et te sort de ta zone de tirs. Ton Tourbillon le détruit.",
+      "Monte ton S au Panache et aux autos, puis attends qu'elle lance Tir à impact sur ton support ou qu'elle le rate. Ensuite, Charge sauvage et Gâchette : elle n'a plus rien pour te couper.",
+      "Tir à impact sur une cible qui porte la bombe double le rayon de l'explosion. Si ton support porte la bombe, écarte-toi de lui.",
+      "Elle pose sa bombe sur ta tour pour les plaques. Une fois posée, elle n'en a plus pour toi jusqu'à la fin de son cooldown : c'est ton trade."
+    ],
+    "late": [
+      "En teamfight, elle saute sur ta backline et garde Tir à impact pour toi. Bloque-le avec ton Tourbillon avant ta Gâchette, ou attends qu'elle le lance sur un autre.",
+      "Sa portée monte avec ses niveaux jusqu'à 700 au 18, plus que ta Charge sauvage (600). Entre par le côté en te ruant d'abord sur un sbire ou un tank plus proche."
+    ]
+  },
+  "trading": [
+    "Pas de duel d'autos quand elle active Tir rapide : 7 s de vitesse d'attaque. Recule et reviens quand le bonus est fini.",
+    "Bombe posée sur toi : chaque auto ou sort ajoute un cumul. Recule hors de sa portée avant le 4e, ou bloque ses autos avec ton Tourbillon pour ne plus en prendre.",
+    "Elle a sauté pour trade et sa bombe n'a pas explosé à 4 cumuls : son saut est en cooldown. Ne recule pas, c'est ton all-in.",
+    "Son atterrissage ralentit de 40 % pendant 2 s. Ne cherche pas à fuir à pied : réponds avec Charge sauvage sur elle."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : elle a sauté sur toi, bombe bloquée ou loin des 4 cumuls. Charge sauvage, Panache, autos : sans son saut, elle ne fuit qu'au Saut éclair.",
+    "Niveau 6 et plus : Tir à impact parti ou bloqué, rang S monté. Gâchette pendant ta ruée : rien d'autre dans son kit ne coupe tes tirs."
+  ],
+  "enemyPlan": "Tristana veut un all-in court : Saut roquette sur toi, Charge explosive, Tir rapide, et la bombe à 4 cumuls qui explose et lui rend son saut pour repartir. Elle pousse vite grâce aux explosions sur les sbires. Au 6, elle garde Tir à impact pour couper ta Gâchette ou te renvoyer loin du fight.",
+  "track": [
+    { "key": "E", "why": "La bombe, son vrai burst. Bloquée par ton Tourbillon, elle ne lui rend pas son saut et le trade est à toi." },
+    { "key": "W", "why": "Son entrée et sa fuite. Utilisé sans kill ni bombe à 4 cumuls, elle reste au contact sans sortie." },
+    { "key": "R", "why": "Projection qui coupe ta Gâchette, détruite par ton Tourbillon. Partie, rien ne t'arrête plus." }
+  ],
+  "mistakes": [
+    "Gâcher Tourbillon de lame sur une auto avant son saut : la bombe passe, explose à 4 cumuls et lui rend son saut.",
+    "Reculer après son saut alors que la bombe est bloquée : elle n'a plus de fuite, c'est ton all-in.",
+    "Lancer la Gâchette quand elle a encore Tir à impact : elle te repousse et tes tirs s'arrêtent."
+  ],
+  "quiz": [
+    { "q": "Tristana saute sur toi avec Saut roquette (W) et lance sa bombe. Que fais-tu ?", "a": "Tourbillon de lame (W) : il détruit Charge explosive (E). Sans bombe à 4 cumuls ni kill, son saut ne revient pas : all-in, elle ne peut plus fuir." },
+    { "q": "Qu'est-ce qui recharge le Saut roquette (W) de Tristana ?", "a": "Un kill sur un champion, ou sa Charge explosive (E) qui explose à 4 cumuls sur un champion. Bloque la bombe et elle reste coincée au contact." },
+    { "q": "Niveau 6, rang S, Tristana a Tir à impact (R). Tu entres ?", "a": "Pas encore : sa projection coupe ta Gâchette. Bloque-le avec ton Tourbillon de lame (W), ou attends qu'elle le lance sur un autre." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "eneshan-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-tristana",
+    "wiki-samira-blade-whirl"
+  ]
+}

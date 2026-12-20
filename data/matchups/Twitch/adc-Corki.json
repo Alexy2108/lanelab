@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Corki",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Ton ADC courant le plus dur (49,2 %) : il te poke de loin et Valkyrie le sort de ton all-in. Cette lane se survit, elle ne se gagne pas.",
+  "keys": [
+    "Lame de Doran. Farme loin de lui et ne prends pas son poke gratuit : Bombe au phosphore (Q) a 9 s de cooldown au rang 1.",
+    "Ton créneau : Valkyrie (W) utilisée, 20 s au rang 1 sans dash. Sors d'Embuscade (Q) sur lui à ce moment-là.",
+    "Dès son 6, garde un sbire entre vous : Barrage de projectiles (R) explose sur le premier ennemi touché."
+  ],
+  "danger": "Son poke : Bombe au phosphore (Q) dès le niveau 1, puis Barrage de projectiles (R) au 6, jusqu'à 4 missiles en réserve. À mi-vie, tu n'as plus de lane.",
+  "window": "Valkyrie (W) utilisée pour attaquer ou fuir : 20 s au rang 1 sans dash. Sors d'Embuscade (Q) au contact, autos, Contamination (E), et recule avant sa Gatling (E).",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : vos portées d'attaque sont égales (550) et ses autos font des dégâts bruts en plus : tu perds l'échange à distance. Farme sur le côté de la vague, hors de la zone de sa Bombe.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : si ton support a un engage et que vous l'atteignez en premier, c'est ton meilleur moment de la lane. Sinon, recule.",
+      "Gatling (E) : 4 s de tirs en cône devant lui, qui réduisent ton armure. Ne reste jamais au contact pendant ce temps : sors du cône, puis reviens.",
+      "Niveaux 3 à 5 : son meilleur moment. Il pousse et te poke à chaque vague. Farme sous ta tour et ne donne pas de kill : rester proche au farm suffit (Wunonn)."
+    ],
+    "mid": [
+      "Niveau 6 : Barrage de projectiles, jusqu'à 4 missiles stockés, un sur trois plus gros et plus long. Chaque missile explose sur le premier ennemi : reste derrière ta vague.",
+      "Ton 6 te donne enfin l'all-in : Embuscade, approche, Panique (R) à 850 de portée. Lance-le quand Valkyrie est partie, sinon il dashe hors de ta ligne.",
+      "Dragons et larves : il poke ton équipe avant le fight. Arrive par la rivière sous Embuscade, il ne te voit pas venir, et sors sur lui quand il a utilisé Valkyrie."
+    ],
+    "late": [
+      "En teamfight, il poke de loin puis entre avec Valkyrie et Gatling sur une cible basse. Garde Panique pour ce moment : il vient de dasher et n'a plus de sortie.",
+      "Il poke à tous les stades de la partie, mais il n'a qu'un dash. Depuis le camouflage, par son flanc, tu le tues avant qu'il recule si son W est parti."
+    ]
+  },
+  "trading": [
+    "Trade court seulement : Valkyrie partie, sors d'Embuscade, trois autos pour Attaque soutenue, Contamination, et recule avant sa Gatling.",
+    "Ne trade pas aux autos à distance : Munitions Hextech (P) ajoute des dégâts bruts à chacune de ses attaques. Il gagne l'échange long.",
+    "Bombe au phosphore partie : 9 s au rang 1 sans son poke principal. Avance à ce moment pour prendre tes sbires.",
+    "Il dashe sur toi : Dose de venin (W) à son arrivée. Sans dash pour repartir, ralenti et empoisonné, il prend ton combo complet."
+  ],
+  "killWindow": [
+    "Niveau 6, Valkyrie partie, lui à mi-vie : Embuscade, approche, Panique, Dose de venin sur sa fuite, Contamination. Sans dash, il ne sort pas de ta portée de 850.",
+    "Il a utilisé Valkyrie pour plonger sur ton support : sors d'Embuscade derrière lui. Seul Saut éclair peut encore le sortir."
+  ],
+  "enemyPlan": "Corki veut te poker sans jamais te laisser approcher : Bombe au phosphore et autos dès le niveau 1, Gatling si tu viens au contact, puis Barrage de projectiles dès le 6. Il pousse sa vague et prend tes plaques. Il garde Valkyrie pour sortir de ton all-in, ou pour finir une cible basse.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son seul dash. Parti, il ne peut sortir de ton all-in qu'avec Saut éclair : c'est ton créneau."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke principal avant le 6. En cooldown, avance pour farmer."
+    },
+    {
+      "key": "R",
+      "why": "Dès le 6, jusqu'à 4 missiles en réserve. Tant qu'il en a, garde un sbire entre vous."
+    }
+  ],
+  "mistakes": [
+    "Trader aux autos à distance égale : ses dégâts bruts et sa Gatling gagnent l'échange long.",
+    "Lancer Panique alors qu'il a Valkyrie : il dashe hors de ta ligne, et tes 90 s de cooldown partent pour rien.",
+    "Farmer sur le côté de la vague sans sbire devant toi après son 6 : chaque missile te touche."
+  ],
+  "quiz": [
+    {
+      "q": "Corki vient d'utiliser Valkyrie (W) pour attraper un sbire. Que fais-tu ?",
+      "a": "Tu entres : 20 s au rang 1 sans dash. Embuscade, autos sous vitesse d'attaque, Contamination, puis recule avant sa Gatling."
+    },
+    {
+      "q": "Comment réduire le poke de Barrage de projectiles (R) ?",
+      "a": "Garde un sbire entre vous : chaque missile explose sur le premier ennemi qu'il touche. Reste derrière ta vague, pas sur son côté."
+    },
+    {
+      "q": "Niveau 4, Corki te poke à chaque vague et tu es à mi-vie. Que fais-tu ?",
+      "a": "Rien de forcé. Farme sous ta tour, rentre sous Embuscade si besoin, et attends ton 6 et sa Valkyrie partie. Contre lui, la lane se survit."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "lol-wiki-corki",
+    "mobalytics-corki-adc-26-23"
+  ]
+}

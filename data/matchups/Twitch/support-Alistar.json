@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Alistar",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (48,3 %) : Coup de tête puis Atomisation, un combo ciblé impossible à esquiver. Joue loin tant qu'il a son W et son Q.",
+  "keys": [
+    "Reste à plus de 650 unités d'Alistar tant qu'il a Coup de tête (W) et Atomisation (Q) : le combo est ciblé.",
+    "Barrière, pas Purge : elle n'enlève pas la projection en l'air. Lame de Doran pour encaisser le premier engage.",
+    "W ou Q parti : plus de combo pendant 14 s au rang 1. Avance et trade son ADC sous Embuscade (Q)."
+  ],
+  "danger": "Coup de tête (W) puis Atomisation (Q) : il te charge, te projette 1 s en l'air, puis Piétinement (E) prépare une attaque qui étourdit. Ciblé, rien à esquiver.",
+  "window": "Coup de tête ou Atomisation lancé sur ton support ou la vague : 14 s au rang 1 sans combo. Sors d'Embuscade (Q) sur son ADC, autos, Contamination (E), recule.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il n'a pas encore son combo. Farme et trade son ADC sous Embuscade si Alistar se tient loin de lui.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : c'est son pic, Coup de tête plus Atomisation. S'ils l'atteignent avant toi, recule hors de portée du W avant qu'il arrive.",
+      "Coup de tête te repousse à l'opposé d'Alistar : s'il passe derrière toi par le buisson ou avec Saut éclair, il t'envoie sur son ADC ou sous sa tour. Garde-le toujours devant toi.",
+      "Piétinement (E) le fait passer à travers les sbires. Chaque tic qui te touche lui donne un cumul, et à 5, son attaque suivante t'étourdit 1 s. Recule dès qu'il te piétine."
+    ],
+    "mid": [
+      "Niveau 6 : Volonté de fer (R) le libère des contrôles au lancement et réduit ses dégâts subis pendant 7 s. Ne tire pas sur lui pendant ce temps, vise son ADC.",
+      "Ton 6 change la lane : sous camouflage, il ne peut pas te cibler. Attends qu'il charge quelqu'un d'autre, puis sors avec Panique (R) : tes carreaux le traversent et touchent son ADC.",
+      "Il quitte la lane pour roam : son ADC n'a plus d'engage. Pousse, prends les plaques et ping ton mid ou ton jungler.",
+      "Dragons et larves : il cherche une cible à l'entrée de la rivière. Arrive sous Embuscade et ne sors qu'après son combo."
+    ],
+    "late": [
+      "En teamfight, il cherche à te projeter vers son équipe. Reste sous camouflage tant qu'il a Coup de tête et Atomisation, sors quand il les a lancés sur ta frontline.",
+      "Sous Volonté de fer, il encaisse : place-toi pour que Panique le traverse et touche son arrière-ligne. Ses PV ne comptent pas, tes cibles sont derrière."
+    ]
+  },
+  "trading": [
+    "Alistar près de son ADC avec W et Q disponibles : pas de trade. Tu n'as ni dash ni moyen d'esquiver un sort ciblé.",
+    "W ou Q partis : trade court sur l'ADC, Embuscade, autos sous vitesse d'attaque, Contamination à 4 ou 5 cumuls, puis recule avant le retour du sort.",
+    "Il avance à pied vers toi sans Coup de tête : Dose de venin (W) sur lui et recule, le ralentissement le garde hors de portée d'Atomisation.",
+    "Après une Atomisation sur la vague, son Coup de tête seul te repousse loin de lui : il ne peut plus enchaîner. C'est le moment d'avancer pour farmer."
+  ],
+  "killWindow": [
+    "Il a gâché son combo sur ton support ou sur la vague, et leur ADC est à mi-vie : Embuscade, autos, Contamination. Sans W ni Q, Alistar ne le protège pas.",
+    "Niveau 6, Alistar sous Volonté de fer devant son ADC : Panique à travers lui sur l'ADC, Dose de venin sur sa fuite. Ton kill est derrière lui."
+  ],
+  "enemyPlan": "Alistar veut le niveau 2 avant toi pour lancer Coup de tête puis Atomisation : charge ciblée, projection en l'air, puis Piétinement et son attaque qui étourdit, pendant que son ADC te tue. Il peut aussi entrer par Saut éclair et Atomisation, sans W. Au 6, Volonté de fer lui permet d'encaisser ta riposte.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son engage ciblé. Parti, il doit marcher jusqu'à toi : tu peux avancer sur la vague."
+    },
+    {
+      "key": "Q",
+      "why": "La projection de son combo, aussi lancée après Saut éclair. Partie, son Coup de tête ne fait que te repousser."
+    },
+    {
+      "key": "R",
+      "why": "7 s de réduction de dégâts et purge de ses contrôles : ne gaspille pas Panique sur lui."
+    }
+  ],
+  "mistakes": [
+    "Farmer à moins de 650 unités d'Alistar alors qu'il a W et Q : le combo est ciblé, tu ne l'esquives pas.",
+    "Prendre Purge contre lui : elle n'enlève pas une projection en l'air. Barrière encaisse le burst qui suit.",
+    "Vider Panique sur Alistar sous Volonté de fer au lieu de viser son ADC à travers lui."
+  ],
+  "quiz": [
+    {
+      "q": "Peux-tu esquiver Coup de tête (W) d'Alistar ?",
+      "a": "Non, il est ciblé. Reste hors de sa portée (650) tant qu'il l'a. Sous camouflage, il ne peut pas te cibler : c'est pour ça que tu sors d'Embuscade seulement après son combo."
+    },
+    {
+      "q": "Pourquoi Barrière plutôt que Purge contre Alistar ?",
+      "a": "Atomisation (Q) te projette en l'air, et Purge n'enlève pas les projections. Barrière encaisse les dégâts de son ADC pendant le combo."
+    },
+    {
+      "q": "Alistar vient de lancer Atomisation (Q) sur ta vague. Que fais-tu ?",
+      "a": "Plus de combo pendant 14 s au rang 1 : son Coup de tête seul te repousse loin de lui. Avance, trade l'ADC sous Embuscade, recule avant le retour du Q."
+    }
+  ],
+  "sources": [
+    "mobafire-twitch-lewistherat-13-24",
+    "champbop-adc-matchup-guide",
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "wiki-stealth",
+    "wiki-cleanse",
+    "lol-wiki-alistar"
+  ]
+}

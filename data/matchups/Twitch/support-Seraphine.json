@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Seraphine",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée : poke et Battement de loin, mais elle est fragile et sans dash. 55,2 %, au-dessus de ta moyenne : punis chaque E lancée.",
+  "keys": [
+    "Compte ses sorts : après deux sorts de base, le troisième part deux fois. Un Battement (E) doublé t'immobilise.",
+    "Battement parti : 11 s sans immobilisation. Sors d'Embuscade (Q) sur elle, pas sur l'ADC : elle meurt vite.",
+    "Dès son 6, ne te place pas derrière ton support dans son axe : Bis (R) s'allonge à chaque champion touché."
+  ],
+  "danger": "Battement (E) immobilise une cible déjà ralentie, et son passif le lance parfois deux fois. Au 6, Bis (R) charme et s'allonge à chaque champion touché.",
+  "window": "Battement (E) lancé : 11 s sans immobilisation. Son ambiophonique (W) parti aussi (22 s) : sors d'Embuscade (Q) sur elle, autos, Contamination (E).",
+  "setup": {
+    "runes": "lethal-tempo-domination",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle poke avec Note aiguë (Q), qui tape plus fort sur une cible blessée. Farme hors de sa zone et garde tes PV hauts : à mi-vie, chaque Q te coûte davantage.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : elle n'a pas d'engage dur, c'est toi qui menaces. Atteins-le en premier, puis Embuscade sur elle dès que son E part.",
+      "Son ambiophonique (W) donne un bouclier à elle et à son ADC, et soigne si elle en avait déjà un. Lance ton trade juste après son W, jamais avant.",
+      "Avec un ADC qui ralentit (Ashe, Varus), son Battement immobilise du premier coup. Contre ce duo, reste hors de portée du E (1300 unités) tant qu'il est disponible."
+    ],
+    "mid": [
+      "Niveau 6 : Bis (R) charme 1,25 s au rang 1 et s'allonge à chaque champion touché, allié ou ennemi. Ne te mets jamais derrière ton support dans son axe.",
+      "Bis parti (160 s au rang 1), elle n'a plus que son E pour te gêner. Embuscade, approche par le côté, Panique (R) sur elle et son ADC alignés.",
+      "Dragons et larves : elle reste derrière son équipe et poke. Contourne sous Embuscade et sors sur elle par le flanc : au contact, elle n'a que Battement pour te ralentir."
+    ],
+    "late": [
+      "En teamfight, elle cherche un Bis qui traverse ton équipe groupée. Reste hors de la ligne de tes alliés tant qu'elle l'a, puis entre quand il est parti.",
+      "Elle est ta première cible : fragile, sans dash, et souvent à portée de Panique derrière sa frontline. Tes carreaux perçants la touchent à travers."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : Battement et Son ambiophonique partis, sors d'Embuscade sur elle, Ruée offensive sur ta première auto, Contamination à 4 ou 5 cumuls.",
+    "Trade perdant : taper son ADC pendant qu'elle a son W. Le bouclier mange ton burst, puis elle te poke au retour.",
+    "Elle lance son E sur la vague pour pousser : plus de contrôle pendant 11 s. Avance et trade tout de suite.",
+    "Dose de venin (W) sur elle quand elle recule : sans dash, elle reste dans ta portée le temps de ta Contamination."
+  ],
+  "killWindow": [
+    "Battement et Son ambiophonique partis, elle à mi-vie : Embuscade, autos, Dose de venin, Contamination. Sans dash, elle ne sort pas de ta portée.",
+    "Niveau 6, Bis lancé sur ton support : Panique sur elle depuis le camouflage, Contamination pour finir. Chasseur de trésors paie le kill."
+  ],
+  "enemyPlan": "Séraphine veut te poker de loin avec Note aiguë, protéger son ADC avec Son ambiophonique, et t'immobiliser avec un Battement doublé ou combiné au ralentissement de son ADC. Au 6, elle cherche un Bis qui traverse ton support et te charme derrière lui. Elle ne veut surtout pas te voir arriver à son contact : elle n'a aucun dash.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son contrôle de lane. Parti, 11 s sans immobilisation : sors d'Embuscade sur elle."
+    },
+    {
+      "key": "R",
+      "why": "Charme qui s'allonge à chaque champion touché. Tant qu'elle l'a, ne t'aligne pas derrière ton support."
+    },
+    {
+      "key": "W",
+      "why": "Bouclier et soin pour son ADC. Parti, ton burst n'est plus absorbé : 22 s pour trade."
+    }
+  ],
+  "mistakes": [
+    "Trader dans Son ambiophonique : le bouclier mange ton burst, puis le soin les remet en vie.",
+    "Ignorer son passif : son troisième sort part deux fois, et un Battement doublé immobilise.",
+    "Se placer derrière son propre support dans l'axe de Bis : le charme s'allonge et vous touche tous les deux."
+  ],
+  "quiz": [
+    {
+      "q": "Séraphine vient de lancer deux sorts de base. Qu'est-ce que ça change ?",
+      "a": "Son prochain sort de base part deux fois (Présence sur scène). Si c'est Battement (E), le premier ralentit et le second immobilise. Sors de sa portée avant son troisième sort."
+    },
+    {
+      "q": "Pourquoi l'attaquer elle plutôt que son ADC ?",
+      "a": "Elle est fragile et sans dash : ta sortie d'Embuscade avec Ruée offensive la tue vite. Attends que Battement et Son ambiophonique soient partis."
+    },
+    {
+      "q": "Au 6, ton support est devant toi face à Séraphine. Où te places-tu ?",
+      "a": "Hors de l'axe entre elle et ton support : Bis (R) s'allonge à chaque champion touché, et le charme te toucherait aussi."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "lol-wiki-seraphine"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Janna",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (51,1 % sur plus de 2000 parties, ta moyenne). Janna casse ton all-in plus qu'elle n'engage : attends Vent hurlant et Mousson.",
+  "keys": [
+    "N'entre pas avant Vent hurlant (Q) : la tornade te projette en l'air. Appâte-la, puis sors d'Embuscade (Q).",
+    "Œil du cyclone (E) sur son ADC : le bouclier tient 4 s. Recule pendant qu'il tient, puis reviens.",
+    "Au 6, sors à 850 sous Panique (R), sur le côté : Mousson (R) repousse tout ce qui est près de Janna."
+  ],
+  "danger": "Vent hurlant (Q) te projette en l'air jusqu'à 1,25 s, puis Mousson (R) te renvoie loin et soigne son équipe : ton all-in tombe dans le vide sous les coups de son ADC.",
+  "window": "Vent hurlant parti, environ 14 s au rang 1 : Embuscade, sors sur l'ADC ou sur Janna, fragile. Au 6, attends aussi Mousson, 130 s au rang 1.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Janna frappe à 550 comme toi, et Alizé (W) te ralentit 2 s, en ciblé, à 550. Tu ne l'esquives pas : reste hors de sa portée quand son ADC veut trader.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Vent hurlant (Q) peut engager : quand la tornade grossit près de Janna, sors de sa ligne.",
+      "Œil du cyclone (E) protège son ADC 4 s et lui donne de l'AD. Ne lance pas ton trade sur une cible sous bouclier : attends qu'il casse ou expire.",
+      "Janna est fragile et sans dash. Quand elle s'avance pour poke, sors d'Embuscade (Q) sur elle, Contamination (E) à 4 ou 5 cumuls, puis recule."
+    ],
+    "mid": [
+      "Niveau 6 : Mousson (R) repousse tous les ennemis proches de Janna, puis soigne son équipe pendant 3 s. Elle s'arrête si Janna bouge ou attaque, mais tu n'as aucun contrôle dur pour la couper.",
+      "Contre Mousson, ne sors pas d'Embuscade au contact : Panique (R) te fait tirer à 850. Reste à cette distance sur le flanc, et laisse-la gâcher son ultime sur ton support.",
+      "Dragons et larves du Néant : Janna garde Vent hurlant pour la première cible qui entre. Laisse ta frontline la prendre, puis sors d'Embuscade.",
+      "Quand Janna roam, son ADC perd ses boucliers et sa protection : Embuscade, Panique, et prends les plaques avec ton support."
+    ],
+    "late": [
+      "En teamfight, Janna protège son carry avec Mousson et Vent hurlant. Attends que ces deux sorts partent sur ta frontline, puis entre : sans eux, leur arrière-ligne est sans protection.",
+      "Si Janna est à portée de Panique, tire-la en premier : fragile et sans dash, elle tombe vite, et leur carry perd ses boucliers."
+    ]
+  },
+  "trading": [
+    "Bon trade : Vent hurlant parti. Embuscade, sors sur l'ADC, autos pendant les 6 s de vitesse d'attaque, Contamination (E), puis recule.",
+    "Mauvais trade : tirer sur un ADC sous Œil du cyclone. Le bouclier absorbe ton burst et lui donne de l'AD pour te répondre.",
+    "Quand la tornade grossit à côté de Janna, recule ou décale-toi : chargée, elle porte plus loin et te projette en l'air plus longtemps."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Vent hurlant et Œil du cyclone partis, cible sous la moitié de ses PV. Embuscade, sors au contact, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveau 6 : Mousson et Vent hurlant partis. Embuscade sur le flanc, Panique à 850 de portée : plus rien ne te repousse."
+  ],
+  "enemyPlan": "Janna veut te poke avec ses autos et Alizé, protéger son ADC avec Œil du cyclone, et garder Vent hurlant pour ta sortie de camouflage. Quand tu all-in, la tornade te projette en l'air, puis Mousson repousse tout le monde et soigne son équipe : ton combo tombe dans le vide.",
+  "track": [
+    { "key": "Q", "why": "Projection en l'air, jusqu'à 1,25 s si elle est chargée. Partie, environ 14 s au rang 1 : c'est ton entrée." },
+    { "key": "R", "why": "Repousse tout autour d'elle, puis soigne. Partie, 130 s au rang 1 : ton all-in au 6 tient." },
+    { "key": "E", "why": "Bouclier de 4 s sur son ADC. Parti, ton burst passe en entier." }
+  ],
+  "mistakes": [
+    "All-in avec Vent hurlant disponible : la tornade te projette en l'air et ton combo s'arrête.",
+    "Sortir d'Embuscade au contact de Janna au 6 : Mousson te renvoie loin, et ton camouflage est gâché.",
+    "Tirer sur l'ADC sous Œil du cyclone : le bouclier mange ton burst."
+  ],
+  "quiz": [
+    {
+      "q": "La tornade de Janna grossit à côté d'elle. Que fais-tu ?",
+      "a": "Tu sors de sa ligne ou tu recules : chargée, Vent hurlant (Q) porte plus loin et projette en l'air jusqu'à 1,25 s."
+    },
+    {
+      "q": "Janna a Mousson (R) au niveau 6. Comment all-in ?",
+      "a": "Sous Panique, à 850 de portée sur le flanc, pas au contact. Mousson repousse les ennemis proches de Janna : laisse-la partir sur ton support."
+    },
+    {
+      "q": "Peux-tu couper Mousson (R) ?",
+      "a": "Non. Elle s'arrête si Janna bouge, attaque ou subit un contrôle dur, et tu n'en as aucun. Reste hors de sa zone et tire de loin."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-janna"
+  ]
+}

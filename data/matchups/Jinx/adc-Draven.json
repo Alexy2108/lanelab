@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Draven",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Lane très dure : ses haches gagnent tout trade avant tes objets. Winrate dans ta moyenne (52,6 %) : ne lui donne aucun kill, attends ton jungler, gagne après.",
+  "keys": [
+    "Pas de trade avant tes objets : last-hit au minigun près de ta tour. Chaque kill lui donne un bonus de PO selon ses cumuls.",
+    "Compte ses haches : deux qui tournent, recule. Une Hache tournoyante (Q) ratée, roquettes sur lui.",
+    "Pyromâcheurs ! (E) au niveau 2, gardés pour son all-in. Division (E) touche tout sur sa ligne : sors-en sur le côté."
+  ],
+  "danger": "Hache tournoyante (Q) : avec deux haches, ses autos te vident vite. Division (E) te ralentit, Pulsion sanguinaire (W) le colle. Au 6, Volée mortelle (R) exécute.",
+  "window": "Une hache ratée, ou Division (E) partie (un peu moins de 16 s au rang 1) : roquettes sur lui. All-in seulement avec ton support et ton jungler.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "exhaust"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il est au plus fort, une hache renforcée à chaque auto. Ne cherche pas le trade : roquette seulement quand il avance pour rattraper une hache, puis recule hors de ses 550.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : avec Leona, Thresh ou Blitzcrank, il force dès qu'il l'a. Prends Pyromâcheurs ! (E) au 2, comme le dit ton guide, et recule vers ta tour s'il passe 2 avant toi.",
+      "Ses haches retombent près de lui, selon ses déplacements. Quand il marche vers une hache de ton côté, il entre dans ta portée : roquette et recule. S'il la rate, ses dégâts chutent jusqu'à sa prochaine Q.",
+      "Laisse la vague venir à ta tour et last-hit au minigun. Perdre des sbires coûte moins qu'une mort : chaque kill lui donne un bonus de PO selon ses cumuls d'Adoration."
+    ],
+    "mid": [
+      "Niveau 6 : Volée mortelle (R) traverse la carte, revient vers lui, et exécute un champion dont les PV sont sous son nombre de cumuls d'Adoration. À bas PV, rentre : il peut te finir de loin.",
+      "Pulsion sanguinaire (W) lui donne vitesse et vitesse d'attaque, et revient à chaque hache rattrapée. Ne fuis pas en ligne droite : Pyromâcheurs sur son chemin, puis Zap ! (W) sur lui.",
+      "Ton jungler vient bot : c'est ta vraie chance. Draven n'a aucun dash, seulement Pulsion sanguinaire et Division pour repousser. Zap !, Pyromâcheurs devant lui, et Super roquette de la mort ! (R) s'il fuit.",
+      "Dragon : ne joue pas le 2v2 contre lui sans ton jungler. Avec ton équipe, tape le plus proche derrière ton support, et garde Pyromâcheurs pour Draven qui avance."
+    ],
+    "late": [
+      "Après tes deux objets, tu le dépasses en teamfight : tes roquettes touchent tout le groupe, lui une cible à la fois. Reste derrière ta frontline et laisse-le venir à toi.",
+      "Quand il arrive sur toi, Fatigue sur lui et Pyromâcheurs sur son chemin : ses dégâts baissent pendant que ton équipe le tue. Garde Saut éclair pour sortir de sa Division."
+    ]
+  },
+  "trading": [
+    "Pas de trade long avant tes objets : ses haches gagnent tout échange au contact, même quand il est plus bas que toi.",
+    "Roquette sur lui quand il marche vers une hache tombée de ton côté, puis recule. Il doit choisir entre sa hache et rester hors de ta portée.",
+    "Il a raté une hache : ses dégâts chutent jusqu'à sa prochaine Q. C'est le seul moment pour un poke plus long aux roquettes.",
+    "Trade perdu : répondre à ses autos au minigun quand il a deux haches en main. Tu perds l'échange en quelques coups."
+  ],
+  "killWindow": [
+    "Ton jungler arrive, Division partie : Zap !, Pyromâcheurs sur son chemin de fuite, autos. Sans dash, il ne lui reste que Pulsion sanguinaire et Saut éclair.",
+    "Niveau 6 : il recule à bas PV. Zap ! pour le ralentir, puis Super roquette de loin."
+  ],
+  "enemyPlan": "Draven veut un kill avant ton premier objet : niveau 2 ou 3 avec son support, deux haches en main, Division pour te repousser et Pulsion sanguinaire pour te coller. Chaque kill lui rapporte un bonus de PO selon ses cumuls d'Adoration. Il veut transformer cette avance en snowball avant que tes deux objets te donnent les teamfights.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Prête : elle te repousse et te ralentit 2 s. Partie : un peu moins de 16 s au rang 1, il n'a plus de quoi te repousser."
+    },
+    {
+      "key": "Q",
+      "why": "Deux haches en main : recule. Une hache ratée : ses dégâts chutent, roquettes sur lui."
+    },
+    {
+      "key": "R",
+      "why": "Prête dès le 6 : à bas PV, rentre. Elle traverse la carte et exécute."
+    }
+  ],
+  "mistakes": [
+    "Trader au niveau 1 ou 2 parce qu'il n'a qu'une auto à placer : ses haches renforcées gagnent tout échange au contact.",
+    "Mourir en lane pour sauver une vague : il encaisse ses cumuls d'Adoration en PO et prend l'avance qu'il cherche.",
+    "Rester en lane à bas PV après son 6 : Volée mortelle t'exécute depuis très loin."
+  ],
+  "quiz": [
+    {
+      "q": "Draven rate une de ses haches. Que fais-tu ?",
+      "a": "Tu poke : sans hache en main, ses autos font bien moins mal jusqu'à sa prochaine Hache tournoyante. Roquettes sur lui, puis recule."
+    },
+    {
+      "q": "Pourquoi éviter de mourir contre Draven, même pour une vague ?",
+      "a": "Chaque kill lui donne un bonus de PO selon ses cumuls d'Adoration. Une mort lui donne l'avance qu'il cherche, alors que la partie se gagne après tes deux objets."
+    },
+    {
+      "q": "Niveau 2, Draven et Leona l'ont avant toi. Que fais-tu ?",
+      "a": "Tu recules vers ta tour. Avec Pyromâcheurs pris au 2, lance-les sur le chemin de leur engage, pas sur eux, puis Fatigue sur Draven s'il arrive."
+    }
+  ],
+  "sources": [
+    "avarice-mobafire-jinx-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lol-wiki-draven",
+    "lolalytics-jinx-vs-draven-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Kalista",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Kalista gagne les échanges longs avant le 9, mais ton winrate est bon (54,2 %) : trade court aux roquettes, tiens la lane et tu la dépasses.",
+  "keys": [
+    "Roquettes sur elle quand elle avance pour last-hit : tu portes plus loin que ses 525. Puis recule, jamais d'échange long.",
+    "Ses lances tombent 4 s après la dernière : après un trade, recule le temps qu'elles disparaissent avant de revenir.",
+    "Elle saute vers toi : Zap ! (W) puis Pyromâcheurs ! (E) sur son point d'arrivée. Enracinée, elle ne peut plus sauter."
+  ],
+  "danger": "L'échange long : chaque auto plante une lance, Extirpation (E) les arrache toutes et te ralentit. Si son support te tape aussi, Sentinelle (W) ajoute des dégâts.",
+  "window": "Perforation (Q) partie : 9 s sans poke de loin. Elle saute sur toi et son support a lancé son contrôle : Zap !, Pyromâcheurs, autos. Au 6, après Appel du destin (R).",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "exhaust"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 525, comme ton minigun. Tes roquettes portent plus loin : touche-la quand elle avance sur un sbire, puis reviens au minigun pour farmer sans vider ta mana.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Extirpation (E) se relance quand elle tue, elle pousse vite. Pousse aux roquettes. Si elle passe niveau 2 avant toi, recule.",
+      "Perforation (Q) s'arrête au premier ennemi touché, sauf si elle le tue : elle le traverse et te transfère ses lances. Reste derrière des sbires pleins de vie, pas derrière un sbire presque mort.",
+      "Niveaux 2 et 3 : Kalista et son support cherchent l'all-in, Sentinelle (W) frappe fort quand les deux te visent. Prends E au niveau 2 si son support a un engage (Leona, Nautilus, Rell), W sinon."
+    ],
+    "mid": [
+      "Niveau 6 : Appel du destin (R) attire son support près d'elle, intouchable jusqu'à 4 s, puis il charge et projette en l'air les ennemis à son arrivée. Avec un support d'engage, c'est une entrée de très loin : garde Saut éclair.",
+      "Le même sort sort son support d'un engage raté : il disparaît et c'est toi qui restes à découvert. Tant que l'ultime de Kalista est prêt, n'avance pas pour finir son support.",
+      "Niveau 9 : Flip flap ! est maxé, tes roquettes portent 200 plus loin que ton minigun. La lane bascule : poke-la à chaque last-hit et prends les plaques avec ton support.",
+      "Dragon : elle envoie Sentinelle patrouiller dans la rivière et voit ton approche. Entre derrière ton support et ton jungler, jamais en premier, et tape le monstre aux roquettes."
+    ],
+    "late": [
+      "En teamfight, elle saute autour de sa frontline et garde Appel du destin pour lancer ou sauver son support. Joue derrière ta frontline et garde Saut éclair tant que ce sort est prêt.",
+      "Ses sauts suivent ses attaques, ce n'est pas un vrai dash. Quand ton équipe l'atteint, Pyromâcheurs sur elle : enracinée, elle ne saute plus, et ta Super roquette de la mort ! (R) achève si elle fuit."
+    ]
+  },
+  "trading": [
+    "Bon trade : roquette sur elle quand elle avance sur un sbire, un ou deux tirs, puis recule. Elle doit marcher vers toi pour répondre, et son support avec elle.",
+    "Mauvais trade : l'échange long au minigun. Elle saute entre chaque tir, ses lances s'empilent et Extirpation les arrache d'un coup en te ralentissant.",
+    "Elle t'a planté des lances : recule hors de sa portée sans en prendre de nouvelle. Au bout de 4 s, elles tombent, et tu reviens roquettes d'abord.",
+    "Zap ! quand elle avance pour trader : un ralentissement rend ses sauts plus lents, et ta roquette suivante la touche pendant qu'elle se replace."
+  ],
+  "killWindow": [
+    "Avant le 6 : Perforation partie, contrôle de son support utilisé, Kalista engagée vers toi. Zap !, Pyromâcheurs sur son saut, autos : enracinée 1,5 s, elle ne recule plus.",
+    "Elle plonge avec son support : Fatigue sur Kalista coupe ses dégâts et sa vitesse, et ton support et toi retournez l'all-in.",
+    "Au 6 : Appel du destin utilisé. Elle ne fuit qu'avec ses sauts ou Saut éclair : Zap ! puis Super roquette quand elle recule à bas PV."
+  ],
+  "enemyPlan": "Kalista veut l'échange long avec son support : chaque auto plante une lance, Sentinelle ajoute des dégâts quand ils frappent la même cible, Extirpation arrache tout et te ralentit. Elle pousse vite avec Extirpation sur les sbires pour prendre le niveau 2 et les plaques. Au 6, elle lance son support sur toi avec Appel du destin, ou le sort d'un engage raté.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Engage de très loin ou sauvetage de son support, long cooldown. Prêt : garde Saut éclair. Parti : ton all-in sur elle passe."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke à travers les sbires qu'elle tue, 9 s. Parti : avance et roquettes sur elle. Prêt : reste derrière des sbires pleins de vie."
+    },
+    {
+      "key": "E",
+      "why": "Arrache toutes les lances et te ralentit, revient quand elle tue. Après chaque échange, sors de sa portée avant qu'elle l'active."
+    }
+  ],
+  "mistakes": [
+    "Rester dans l'échange long au minigun : elle saute hors de ta portée entre chaque tir et ses lances s'empilent jusqu'à l'Extirpation qui te tue.",
+    "Farmer derrière un sbire presque mort : Perforation le tue, le traverse et te transfère ses lances.",
+    "Lancer les Pyromâcheurs pour poke avant le 6, puis subir l'engage de son support sans rien pour le bloquer : 24 s de cooldown au rang 1."
+  ],
+  "quiz": [
+    {
+      "q": "Kalista saute vers toi pour un échange. Quel combo l'arrête ?",
+      "a": "Zap ! (W) pour la ralentir, puis Pyromâcheurs ! (E) là où elle atterrit. Enracinée, elle ne peut plus sauter : tu la tapes, puis tu recules avant que ses lances s'empilent."
+    },
+    {
+      "q": "Pourquoi la poke aux roquettes et pas au minigun ?",
+      "a": "Ton minigun tape à 525, comme elle : chaque tir t'expose à ses lances. Les roquettes portent plus loin, et 200 de plus quand Flip flap ! est maxé au niveau 9."
+    },
+    {
+      "q": "Niveau 6, son support a un engage et Appel du destin est prêt. Que gardes-tu ?",
+      "a": "Saut éclair. Elle peut lancer son support sur toi de loin, avec projection en l'air à l'arrivée. Et ne pourchasse pas son support : elle peut le rendre intouchable."
+    }
+  ],
+  "sources": [
+    "lol-wiki-kalista",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

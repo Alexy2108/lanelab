@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Zilean",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (50,6 % sur près de 1300 parties). Sa double Bombe à retardement (Q) étourdit, mais il est fragile et sans dash : entre après ses bombes.",
+  "keys": [
+    "Bombe sur toi : éloigne-toi de ton support et de ta vague. Une deuxième bombe sur toi la fait exploser et étourdit autour.",
+    "Double bombe partie, Retour rapide (W) aussi : sors d'Embuscade (Q) sur Zilean ou son ADC avant le retour de ses sorts.",
+    "Marque de Retour temporel (R) sur ta cible : change de cible ou attends 5 s. Sinon elle revit, et ta Panique (R) est perdue."
+  ],
+  "danger": "Dès le niveau 2, une deuxième Bombe à retardement (Q) relancée par Retour rapide (W) fait exploser la première sur toi et t'étourdit. Son ADC enchaîne.",
+  "window": "Bombes et Retour rapide partis : sors d'Embuscade (Q) sur Zilean, fragile et sans dash. Distorsion temporelle (E) partie aussi : 15 s sans ralentissement.",
+  "setup": {
+    "runes": "lethal-tempo-domination",
+    "runesNote": "Zilean est un support mage fragile, sans dash : Ruée offensive ajoute des dégâts bruts à ta sortie d'Embuscade et le punit dès qu'il se place mal.",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Il tape à 550 comme toi, et Retour rapide (W) ne se prend pas au niveau 1 : une seule bombe, donc pas d'étourdissement. Pousse avec ton support et mets-lui la pression.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième. S'il prend Retour rapide au 2, deux bombes d'affilée deviennent possibles : respecte-les dès ce niveau.",
+      "Bombe à retardement (Q) se colle sur l'ennemi qu'elle touche, sbire compris, puis explose 3 s après autour de lui. Ne reste pas au contact d'un sbire ou d'un allié qui porte une bombe.",
+      "Distorsion temporelle (E) ralentit fort pendant 2,5 s, ou accélère son ADC. S'il la lance sur toi, ne poursuis pas : recule, elle a 15 s de cooldown."
+    ],
+    "mid": [
+      "Niveau 6 : Retour temporel (R) marque un allié 5 s. S'il subit des dégâts mortels, il passe 3 s invulnérable puis revit avec des PV. Il ne meurt pas : pas de reset d'Embuscade.",
+      "Ton 6 : fais partir son ultime avant ta Panique (R). Trade sur son ADC pour qu'il le marque, puis attends la fin des 5 s ou passe sur Zilean, qui n'a plus rien pour lui-même.",
+      "Il roame vite avec Distorsion temporelle sur lui. Sans Zilean, son ADC n'a plus ni bombe ni ralentissement : pousse avec ton support et cherche le 2v1 sous Embuscade.",
+      "Dragons : il bombarde l'entrée de la rivière et garde Distorsion temporelle pour accélérer son équipe. Arrive sous Embuscade par un autre chemin, sors sur lui après ses bombes."
+    ],
+    "late": [
+      "En teamfight, il garde Retour temporel pour leur carry. Commence par une cible sans marque, ou par Zilean lui-même : il est fragile, et sa mort te rend Embuscade.",
+      "Ses doubles bombes visent les groupes : la deuxième étourdit tous les ennemis autour de la cible. Ne reste pas près d'un allié qui porte une bombe."
+    ]
+  },
+  "trading": [
+    "Bon trade : ses deux bombes ou son W partis. Sors d'Embuscade sur Zilean, autos avec Ruée offensive, Contamination (E), puis recule avant le retour de ses sorts.",
+    "Mauvais trade : entrer avec une bombe sur toi et son W disponible. La deuxième bombe t'étourdit au contact de son ADC, et tu prends tout.",
+    "Bombe lancée dans ta vague : elle se colle au premier sbire qu'elle touche. Écarte-toi de ce sbire jusqu'à l'explosion, puis reviens farmer pendant que son Q recharge.",
+    "Dose de venin (W) sur Zilean et son ADC quand ils se regroupent, puis Contamination quand ils reculent empoisonnés : tu trades sans passer près de ses bombes."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : double bombe lancée sur ton support ou ratée, Distorsion temporelle partie. Embuscade sur Zilean, autos, Dose de venin, Contamination : sans dash, il ne fuit qu'à pied ou avec Saut éclair.",
+    "Niveau 6 : son ultime déjà utilisé, ou posé sur un allié que tu laisses de côté. Panique sur la cible sans marque, à 850 de portée."
+  ],
+  "enemyPlan": "Zilean veut te poker de loin à la Bombe à retardement, puis t'étourdir avec une deuxième bombe relancée par Retour rapide, pour que son ADC te tue. Distorsion temporelle te ralentit pendant la poursuite, ou accélère son ADC hors de ton all-in. Au 6, Retour temporel fait revivre son carry au moment où tu crois l'avoir tué.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Deux bombes sur la même cible : étourdissement autour d'elle. Parties toutes les deux, il ne peut plus t'arrêter."
+    },
+    {
+      "key": "R",
+      "why": "Marque un allié 5 s : s'il meurt, il revit après 3 s. Disponible, garde ta Panique pour une cible sans marque."
+    },
+    {
+      "key": "W",
+      "why": "Relance ses bombes et sa Distorsion. Parti, ses sorts attendent leur vrai cooldown : c'est ton moment."
+    }
+  ],
+  "mistakes": [
+    "Rester près de ton support avec une bombe sur toi : l'explosion le touche, et une deuxième bombe vous étourdit tous les deux.",
+    "Lancer Panique sur une cible marquée par Retour temporel : elle revit après 3 s, et tu n'as plus d'ultime.",
+    "Courir après son ADC accéléré par Distorsion temporelle : tu sors de ta lane, loin de ton support, face à ses bombes."
+  ],
+  "quiz": [
+    {
+      "q": "Zilean te colle une Bombe à retardement (Q) au niveau 2. Que fais-tu ?",
+      "a": "Tu t'éloignes de ton support et de ta vague, sans trader. S'il a Retour rapide (W), une deuxième bombe sur toi fait exploser la première et t'étourdit. Après l'explosion, ses sorts rechargent : reviens."
+    },
+    {
+      "q": "Son ADC porte la marque de Retour temporel (R). Tu lances Panique ?",
+      "a": "Non. S'il prend des dégâts mortels, il passe 3 s invulnérable puis revit, et il ne meurt pas : pas de reset. Change de cible ou attends la fin des 5 s."
+    },
+    {
+      "q": "Pourquoi la page Tempo mortel (Domination) contre Zilean ?",
+      "a": "C'est un support mage fragile et sans dash : Ruée offensive ajoute des dégâts bruts à chaque sortie d'Embuscade, et le punit dès qu'il se place mal."
+    }
+  ],
+  "sources": ["lolalytics-emerald-plus", "lol-wiki-zilean"]
+}

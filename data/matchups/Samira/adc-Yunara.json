@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Yunara",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré, winrate dans ta moyenne (52,7 %) : aucun contrôle dur, mais son Q actif et sa Transe gagnent les échanges longs. Entre quand sa barre de Q est vide.",
+  "keys": [
+    "Regarde la barre sous sa vie : pleine, Déchaînement spirituel (Q) s'active 5 s. Trade quand elle est vide, recule sinon.",
+    "Garde Tourbillon de lame (W) pour son W, Arc du jugement : il ralentit presque à l'arrêt. En Transe, ce rayon ne se bloque plus.",
+    "Transe (R) dure 15 s : recule pendant, reviens après. Elle n'a aucun contrôle dur pour couper ta Gâchette."
+  ],
+  "danger": "Déchaînement spirituel (Q) actif plus son W qui ralentit presque à l'arrêt : 5 s de vitesse d'attaque sans fuite pour toi. Son niveau 2 est son premier pic.",
+  "window": "Barre de Q vide ou Q actif terminé, son W parti (10 s), hors Transe : Charge sauvage sur elle. Sans contrôle dur, elle ne coupe ni ta ruée ni ta Gâchette.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 575, toi à 500. Chaque auto sur toi remplit sa barre de Q plus vite que sur un sbire : ne lui offre pas d'autos gratuites, farm au Panache (Q).",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Q chargé et W, c'est son pic. Si elle y arrive avant toi, recule. Si c'est toi et que ton support engage, entre avant que sa barre se remplisse.",
+      "Niveau 3 : Tourbillon de lame (W) détruit son W, Arc du jugement, et ses autos. Entre juste après son W, barre basse : il ne lui reste que sa vitesse pour fuir.",
+      "Son E, Célérité des kanmei, la rend fantomatique et rapide 1,5 s, encore plus quand elle avance vers toi : c'est aussi son outil de poursuite. Il revient en 9 s : entre juste après."
+    ],
+    "mid": [
+      "Niveau 6 : Transe (R) dure 15 s. Son Q s'active seul, son W devient un rayon que ton Tourbillon ne bloque pas, son E devient une ruée. Recule, sauf si ton support la contrôle.",
+      "Son E revient tout de suite quand elle entre en Transe et quand elle en sort. À la fin des 15 s, attends qu'elle l'utilise avant ta Charge sauvage (E).",
+      "Hors Transe et barre vide, c'est ton all-in : monte le S, Charge sauvage, Gâchette. Elle n'a rien pour la couper, seulement son ralentissement et sa vitesse.",
+      "Sous Q actif, ses autos rebondissent sur tous les ennemis proches de sa cible. Autour du dragon, ne reste pas au contact de ta frontline quand elle tape."
+    ],
+    "late": [
+      "En teamfight, elle lance sa Transe dès qu'on l'approche. Laisse-la la dépenser sur ta frontline, attends la fin des 15 s ou son E, puis entre : 100 s au rang 1 avant la suivante.",
+      "Sans contrôle dur, elle ne coupe jamais ta Gâchette. Si ton équipe la contrôle, c'est ta meilleure cible pour lancer la chaîne de resets."
+    ]
+  },
+  "trading": [
+    "Trade quand sa barre est presque vide : Panache, auto, Panache, et recule avant qu'elle se remplisse.",
+    "Elle avance avec le Q actif : recule, ne réponds pas. En 5 s, sa vitesse d'attaque retombe et sa barre est vide.",
+    "Son W touche : ralentissement presque total, qui décline. Ne commence aucun échange pendant, tu ne peux plus en sortir à pied."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : barre vide, W parti, ton support la contrôle. Auto, Charge sauvage, Panache, auto : elle n'a aucun contrôle pour répondre.",
+    "Niveau 6 et plus : Transe finie ou en cooldown, Q inactif. Monte le S, Gâchette, et garde la Barrière pour son retour aux autos."
+  ],
+  "enemyPlan": "Yunara veut remplir sa barre de Q en te tapant, puis entrer avec le Q actif : vitesse d'attaque, autos qui rebondissent, et son W pour te ralentir presque à l'arrêt. Son niveau 2 est son premier pic. Au 6, sa Transe lui donne une ruée, un rayon que tu ne bloques pas et 15 s de Q actif : elle cherche le fight long que tu ne peux pas fuir.",
+  "track": [
+    { "key": "R", "why": "15 s de Q actif, une ruée et un rayon impossible à bloquer. Partie, 100 s au rang 1 : c'est ton moment." },
+    { "key": "Q", "why": "Barre pleine, elle gagne tout échange pendant 5 s. Barre vide, c'est à toi de trader." },
+    { "key": "W", "why": "Ralentit presque à l'arrêt. Parti ou détruit, tu as 10 s pour entrer sans ralentissement." }
+  ],
+  "mistakes": [
+    "Trader quand sa barre est pleine : le Q s'active et tu perds l'échange en 5 s.",
+    "Entrer pendant sa Transe : elle ressort à la ruée, et son rayon te ralentit sans que ton Tourbillon puisse le bloquer.",
+    "Perdre la course au niveau 2 et rester devant : c'est son pic, Q chargé et W."
+  ],
+  "quiz": [
+    { "q": "La barre sous la vie de Yunara est pleine. Que fais-tu ?", "a": "Tu recules. Déchaînement spirituel s'active pour 5 s : vitesse d'attaque et autos qui rebondissent. Reviens quand il est fini et que la barre est vide." },
+    { "q": "Ton Tourbillon de lame (W) bloque-t-il son W ?", "a": "Oui en temps normal, c'est un projectile. Pendant sa Transe, il devient un rayon qui ne se bloque pas." },
+    { "q": "Yunara a-t-elle un sort qui coupe ta Gâchette infernale ?", "a": "Non, elle n'a aucun contrôle dur, seulement des ralentissements. Dans ce matchup, ce qui coupe ta Gâchette, c'est son support." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-yunara",
+    "mobalytics-counter-yunara",
+    "wiki-projectile",
+    "wiki-samira-blade-whirl"
+  ]
+}

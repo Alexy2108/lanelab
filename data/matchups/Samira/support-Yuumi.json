@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Yuumi",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile (55 %) : Yuumi n'a aucun contrôle dur pour couper ta Gâchette infernale (R). Tue son ADC en un combo, plus vite qu'elle ne le soigne.",
+  "keys": [
+    "Ton combo sur son ADC quand Zouuu ! (E) est parti : sans ce bouclier, il ne survit pas à ton burst.",
+    "Reste derrière tes sbires : sa Tête chat-sseuse (Q) s'arrête sur le premier ennemi touché.",
+    "Si elle se détache de son ADC, elle devient ciblable : Charge sauvage (E) sur elle si elle est à 600."
+  ],
+  "danger": "L'all-in lent : son ADC encaisse ton combo grâce au bouclier et aux soins de Yuumi, puis gagne l'échange long. Tête chat-sseuse (Q) te ralentit quand tu veux sortir.",
+  "window": "Zouuu ! (E) utilisé sur son ADC : 10 s sans bouclier ni bonus de vitesse d'attaque. Entre à ce moment-là, ou quand elle se détache de lui.",
+  "setup": {
+    "runes": "conqueror-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Rappel mortel en 3e à la place des Salutations de Dominik : ses soins sur son ADC décident chaque all-in."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : tant qu'elle est sur son ADC, Yuumi est impossible à cibler. Tape l'ADC au Panache (Q) et aux autos, et reste derrière tes sbires contre son Q.",
+      "Course au niveau 2 : si ton support a un engage et que vous arrivez au 2 en premier, suis son contrôle sur l'ADC. Yuumi n'a rien pour couper ton combo, seulement un bouclier et des soins.",
+      "Tête chat-sseuse (Q) ralentit fort si elle vole longtemps ou si Yuumi est sur son meilleur ami, et elle peut la diriger. Ne te place pas en ligne droite à découvert, les sbires sont ton abri.",
+      "Niveau 3 : ton Tourbillon de lame (W) détruit sa Tête chat-sseuse. Garde-le pour le Q qui arrive pendant ton entrée ou ta sortie, quand le ralentissement te coûterait le fight."
+    ],
+    "mid": [
+      "Niveau 6 : Chat-pitre final (R) envoie 5 vagues qui soignent son équipe et te ralentissent de plus en plus. Pas de racine ni d'étourdissement : ta Gâchette passe, mais tue vite, avant les soins.",
+      "Zouuu ! (E) donne à son ADC un bouclier et de la vitesse d'attaque, avec 10 s de cooldown. Attends qu'elle le lance, recule pendant le bouclier, puis entre quand il tombe.",
+      "Elle quitte parfois son ADC pour rejoindre son jungler ou son mid. Ping : soit un gank arrive dans ton dos, soit son ADC est sans support et tu peux l'all-in avec le tien.",
+      "Son ADC n'a pas de contrôle de support pour te punir. Pousse et prends les plaques avec ton support, il doit défendre sous sa tour avec seulement des soins."
+    ],
+    "late": [
+      "En teamfight, elle reste collée à leur carry et le soigne. Charge sauvage sur ce carry, Gâchette, et finis-le vite, avant que les vagues de son ultime le remontent.",
+      "Achète Rappel mortel avant les gros fights : chaque tir de ta Gâchette applique l'anti-soin, et ses soins perdent leur efficacité sur ta cible."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : son E vient de partir. Auto, Charge sauvage, Panache, auto sur l'ADC : sans bouclier, il ne tient pas l'échange.",
+    "Trade perdant : les petits échanges aux autos. Les soins de Yuumi effacent tes dégâts après chaque trade court, et son ADC revient à pleine vie.",
+    "Elle se détache pour esquiver ou pour soigner un autre allié : elle est alors ciblable. Charge sauvage sur elle si elle est à portée, Panache, autos.",
+    "Garde ton mana pour le vrai combo : un Panache sur une cible qu'elle soigne aussitôt ne sert à rien. Tout ton mana doit partir au moment où son E est en cooldown."
+  ],
+  "killWindow": [
+    "Son E parti, l'ADC sous les deux tiers de sa vie, un contrôle de ton support : auto, E, Q, auto, puis Gâchette dès le 6. Yuumi n'a aucun moyen de couper ton ultime.",
+    "Yuumi détachée près de toi : elle n'a ni dash ni contrôle dur, juste son Q pour te ralentir. Combo sur elle, et ta Charge rechargée te ramène sur l'ADC."
+  ],
+  "enemyPlan": "Yuumi veut un 2v2 sans fight : son ADC farme, elle le soigne après chaque trade et te ralentit au Q quand tu avances. Elle garde Zouuu ! pour ton all-in, bouclier et vitesse d'attaque, pour que son ADC te gagne le duel. Au 6, son ultime ralentit et soigne pendant que son ADC te kite.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Bouclier et vitesse d'attaque sur son ADC, 10 s de cooldown. Parti, ton combo le tue : entre."
+    },
+    {
+      "key": "R",
+      "why": "Cinq vagues qui soignent et ralentissent. Lancé, sors des vagues ou tue vite, avant les dernières."
+    },
+    {
+      "key": "Q",
+      "why": "Son seul poke et son ralentissement. Raté ou bloqué par ton W, tu peux entrer et sortir sans ralentissement."
+    }
+  ],
+  "mistakes": [
+    "Trade court contre l'ADC sans finir : les soins de Yuumi effacent tout et tu perds du mana pour rien.",
+    "Entrer pendant le bouclier de Zouuu ! : ton burst part dans le bouclier et son ADC gagne l'échange avec sa vitesse d'attaque.",
+    "Oublier Rappel mortel : sans anti-soin, son carry survit à ta Gâchette en fin de partie."
+  ],
+  "quiz": [
+    {
+      "q": "Yuumi est attachée à son ADC. Peux-tu la cibler avec Charge sauvage (E) ?",
+      "a": "Non : attachée, seules les tourelles peuvent la cibler. Vise l'ADC. Si elle se détache, elle devient ciblable et n'a ni dash ni contrôle dur."
+    },
+    {
+      "q": "Son ADC a Zouuu ! (E) actif. Tu entres ?",
+      "a": "Non. Le bouclier absorbe ton burst et la vitesse d'attaque lui fait gagner le duel. Recule pendant le bouclier, puis entre : le sort a 10 s de cooldown."
+    },
+    {
+      "q": "Pourquoi ta Gâchette ne risque-t-elle rien contre Yuumi ?",
+      "a": "Elle n'a ni étourdissement, ni projection, ni charme : son Q et son ultime ne font que ralentir. Le seul danger est de ne pas tuer assez vite, à cause de ses soins."
+    }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "eneshan-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "lol-wiki-yuumi",
+    "lol-wiki-samira"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Yuumi",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane à prendre tôt : Yuumi n'a ni engage ni contrôle dur. Ton winrate reste dans ta moyenne (52,7 %) : ses soins font tenir leur ADC, gagne avant qu'il scale.",
+  "keys": [
+    "Reste derrière tes sbires : Tête chat-sseuse (Q) s'arrête au premier ennemi touché, et pilotée de loin elle ralentit fort.",
+    "Course au niveau 2 : avec un support d'engage, all-in leur ADC. Yuumi le soigne, mais rien dans son kit ne le sort d'un contrôle.",
+    "Yuumi se détache de son ADC : Zap ! (W) ou roquettes sur elle. Attachée, personne ne peut la cibler, détachée, si."
+  ],
+  "danger": "Tête chat-sseuse (Q) pilotée qui te touche hors de tes sbires : gros ralentissement, leur ADC tape sous Zouuu ! (E) ou leur jungler arrive. Au 6, Chat-pitre final (R).",
+  "window": "Dès le niveau 2, leur botlane n'a pas d'engage. Zouuu ! (E) parti, 10 s sans bouclier ni vitesse d'attaque : all-in leur ADC avec ton support.",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Rappel mortel à la place des Salutations de Dominik si personne d'autre n'a d'anti-soin : Yuumi soigne leur carry à chaque fight."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Yuumi reste sur son ADC, elle tape à 425 quand elle se détache. Roquettes sur leur ADC quand il vient last-hit, et pousse pour le niveau 2.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : si ton support a un engage, c'est votre meilleur moment. Suis son contrôle : Pyromâcheurs ! (E) sur leur ADC, Zap ! (W), autos.",
+      "Tête chat-sseuse (Q) : attachée, elle la pilote jusqu'à 1,35 s, puis la balle accélère et ralentit fort. Elle s'arrête au premier ennemi touché : reste derrière tes sbires, bouge quand elle tourne vers toi.",
+      "Chat-maraderie (P) : régulièrement, un de ses coups sur un champion la soigne, elle et son ADC. Les trades courts se font effacer : vise l'all-in avec ton support, ou pousse pour les plaques."
+    ],
+    "mid": [
+      "Niveau 6 : Chat-pitre final (R) envoie cinq vagues qui ralentissent, jusqu'à 50 % en se cumulant, et soignent son équipe. Sors de leur ligne par le côté, ne recule pas dedans.",
+      "Elle se détache pour roam ou se replier : elle redevient ciblable. Zap ! puis Pyromâcheurs : l'enracinement remet Félin pour l'autre ! (W) en cooldown, elle ne se rattache pas tout de suite.",
+      "Leur ADC sous Zouuu ! (E) : bouclier et vitesse d'attaque pendant 3 s. Ne trade pas pendant, recule d'un pas et reviens après, il a 10 s de cooldown.",
+      "Leur jungler n'est pas visible : n'avance pas hors de tes sbires. Une Tête chat-sseuse pilotée te garde sur place le temps qu'il arrive."
+    ],
+    "late": [
+      "En teamfight, Yuumi est sur leur carry le plus fort et le garde en vie. Tape le plus proche, et si c'est son hôte, ton Rappel mortel coupe une partie de ses soins.",
+      "Elle se détache rarement en plein fight. Si elle le fait loin de ses alliés, Zap ! et roquettes sur elle : sans elle, leur carry perd soins et bouclier."
+    ]
+  },
+  "trading": [
+    "Trade court peu rentable : ses soins et Zouuu ! rendent les PV à leur ADC. Cherche l'all-in avec ton support, ou pousse pour les plaques.",
+    "Zouuu ! parti : 10 s sans bouclier sur leur ADC. Roquettes sur lui, et all-in si ton support a un contrôle.",
+    "Tête chat-sseuse lancée, 6,5 s de cooldown : avance pour poke leur ADC pendant ce temps, elle n'a plus de ralentissement à distance.",
+    "Leur ADC s'avance hors de ses sbires pour last-hit : Zap ! puis roquettes. Yuumi n'a aucun contrôle dur pour te repousser."
+  ],
+  "killWindow": [
+    "Contrôle de ton support sur leur ADC, Zouuu ! en cooldown : Pyromâcheurs sur lui, Zap !, minigun. Yuumi le soigne mais ne peut pas le sortir du contrôle.",
+    "Yuumi détachée loin de son ADC : Zap ! et roquettes sur elle. Sans elle, leur ADC perd ses soins et son bouclier pour le reste du fight."
+  ],
+  "enemyPlan": "Yuumi veut une lane longue et calme : rester sur son ADC où personne ne peut la cibler, poke à Tête chat-sseuse pilotée, et soigner chaque PV que tu enlèves. Elle ralentit pour son jungler et attend que son ADC scale. Au 6, Chat-pitre final ralentit votre botlane pendant que son ADC tape.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Bouclier et vitesse d'attaque sur leur ADC pendant 3 s. Parti, 10 s sans : c'est le moment de trade."
+    },
+    {
+      "key": "Q",
+      "why": "Ralentit le premier ennemi touché, bien plus fort pilotée de loin. Lancée : 6,5 s pour avancer et poke."
+    },
+    {
+      "key": "R",
+      "why": "Cinq vagues qui ralentissent jusqu'à 50 % et soignent. Prêt : pas d'all-in au milieu de leur ligne."
+    }
+  ],
+  "mistakes": [
+    "Faire des trades courts : ses soins et son bouclier rendent les PV à leur ADC, et tu vides ta mana pour rien.",
+    "Sortir de tes sbires pour last-hit quand leur jungler n'est pas visible : Tête chat-sseuse pilotée te ralentit pour le gank.",
+    "Jouer la lane passive : leur ADC scale avec ses soins, et la lane ne sera jamais plus facile qu'au niveau 2."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi forcer au niveau 2 contre Yuumi ?",
+      "a": "Leur botlane n'a ni engage ni contrôle dur. Sur le contrôle de ton support, Pyromâcheurs, Zap ! et autos sur leur ADC : Yuumi le soigne, mais ne le sort pas."
+    },
+    {
+      "q": "Yuumi se détache de son ADC pour poke. Que fais-tu ?",
+      "a": "Zap ! ou roquettes sur elle : attachée, personne ne peut la cibler. Enracinée par tes Pyromâcheurs, elle remet aussi son rattachement en cooldown."
+    },
+    {
+      "q": "Quel objet contre une Yuumi en fin de partie ?",
+      "a": "Rappel mortel à la place des Salutations de Dominik si personne d'autre n'a d'anti-soin : ses soins font tenir leur carry."
+    }
+  ],
+  "sources": [
+    "lol-wiki-yuumi",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

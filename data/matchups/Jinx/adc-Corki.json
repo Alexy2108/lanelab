@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Corki",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : Bombe au phosphore et autos à dégâts bruts te usent avant ton 6. La partie reste dans ta moyenne (52,2 %) : survis la lane, ne la force pas.",
+  "keys": [
+    "Farme au minigun hors de la zone de Bombe au phosphore (Q). Lancée sur la vague, 9 s au rang 1 : roquettes sur lui.",
+    "Garde Pyromâcheurs ! (E) pour sa Valkyrie (W) : lance-les là où il atterrit, puis recule et Zap ! (W).",
+    "Dès son 6, reste à un pas de tes sbires : Barrage de projectiles (R) explose sur le premier ennemi et éclabousse autour."
+  ],
+  "danger": "Son poke : Bombe au phosphore (Q) à 825, puis jusqu'à 4 missiles de Barrage de projectiles (R) au 6. À mi-vie, Valkyrie (W) et Gatling (E) au contact te finissent.",
+  "window": "Valkyrie (W) utilisée : 20 s au rang 1 sans dash, ton support peut engager. Bombe au phosphore (Q) lancée sur la vague : roquettes sur lui, hors de ses 550.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te garde à mi-vie : l'omnivampirisme te rend les PV perdus aux bombes et aux missiles."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550, ton minigun à 525, et ses autos ajoutent des dégâts bruts (Munitions Hextech, P). Ne fais pas l'échange d'autos : minigun pour last-hit, roquettes seulement quand il avance sur un sbire.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. S'il l'a en premier, recule d'un pas : Valkyrie (W) le pose au contact, Gatling (E) suit.",
+      "Niveaux 3 à 5 : son meilleur moment, Bombe au phosphore (Q) toutes les 9 s au rang 1. Garde Pyromâcheurs ! (E) pour sa Valkyrie, jamais pour poke : lancés, plus rien ne l'arrête au contact.",
+      "Il gagne la lane aux PV, pas forcément aux sbires. À mi-vie, laisse la vague venir vers ta tour et last-hit au minigun : son jungler vient pour une Jinx sans PV."
+    ],
+    "mid": [
+      "Niveau 6 : Barrage de projectiles (R), 2 s de cooldown, jusqu'à 4 missiles en réserve. Chacun revient en 20 s, plus vite quand ses autos te touchent. Un sur trois, la grosse Bertha, frappe plus fort et plus large.",
+      "Chaque missile explose sur le premier ennemi touché et éclabousse autour. Reste derrière ta vague mais à un pas de tes sbires, surtout pour la grosse Bertha. Missiles vidés : avance et poke aux roquettes.",
+      "Ta Super roquette de la mort ! (R) finit un Corki qui recule à bas PV après avoir utilisé Valkyrie : sans dash, il ne l'évite qu'au Saut éclair. Zap ! d'abord pour le ralentir et le révéler.",
+      "Dragon et larves : il poke votre groupe aux missiles avant le fight. Entre derrière ton support et ton jungler, et garde les Pyromâcheurs pour l'endroit où sa Valkyrie atterrit."
+    ],
+    "late": [
+      "En teamfight, il poke aux missiles puis plonge avec Valkyrie et Gatling sur une cible basse. Si c'est toi : Pyromâcheurs sur son point d'arrivée, Zap !, minigun. Il vient d'utiliser son dash.",
+      "Avec Lunettes et Runaan, tes roquettes touchent son groupe de plus loin que ses autos. Tape le plus proche derrière ta frontline, et tourne-toi vers lui dès qu'il a dashé dans ta portée."
+    ]
+  },
+  "trading": [
+    "Échange perdant : rester à 550 de lui et échanger des autos. Ses dégâts bruts gagnent l'échange long, et dès le 6 chaque auto qu'il te met recharge ses missiles plus vite.",
+    "Échange gagnant : Bombe au phosphore lancée sur la vague. Trois autos au minigun sur un sbire, roquette sur lui quand il avance pour last-hit, puis recule hors de ses 550.",
+    "Il saute sur toi avec Valkyrie et lance Gatling : 4 s de tirs en cône qui réduisent ton armure et ta résistance magique. Pyromâcheurs sur son point d'arrivée, sors du cône par le côté, Zap !, roquettes.",
+    "Gatling a 12 s de cooldown : utilisée sur la vague, il n'a plus son meilleur outil au contact. Si ton support a un engage, c'est le moment de le suivre."
+  ],
+  "killWindow": [
+    "Valkyrie partie, Corki à mi-vie, ton support a un contrôle : contrôle, Pyromâcheurs sur lui, Zap !, minigun. Sans dash, il ne sort qu'au Saut éclair.",
+    "Il plonge ton support avec Valkyrie : il atterrit dans ta portée. Pyromâcheurs sous lui, Zap !, autos, il n'a plus de sortie pendant 20 s au rang 1.",
+    "Niveau 6 : il recule vers sa tour à bas PV, Valkyrie en cooldown. Zap ! puis Super roquette de loin."
+  ],
+  "enemyPlan": "Corki veut gagner la lane aux PV : Bombe au phosphore et autos à dégâts bruts dès le niveau 1, Gatling si tu restes au contact, missiles de Barrage dès le 6. Il pousse et te garde à mi-vie pour son jungler. Quand tes PV sont assez bas, il saute sur toi avec Valkyrie, sinon il la garde pour fuir l'engage de ton support.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son seul dash. Prêt : garde les Pyromâcheurs pour son point d'arrivée. Utilisé : 20 s au rang 1, ton support peut engager sans qu'il s'échappe."
+    },
+    {
+      "key": "R",
+      "why": "Jusqu'à 4 missiles en réserve dès le 6. Vidés, chacun revient en 20 s : c'est le moment d'avancer et de poke aux roquettes."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke principal avant le 6, 9 s au rang 1. Lancé sur la vague, il n'a plus que ses autos : roquettes sur lui."
+    }
+  ],
+  "mistakes": [
+    "Lancer les Pyromâcheurs pour poke ou pousser, puis subir Valkyrie et Gatling sans rien pour l'arrêter au contact.",
+    "Échanger des autos à 550 avec lui parce que tu es en avance : ses dégâts bruts gagnent l'échange long.",
+    "Te placer au contact d'un sbire pour bloquer ses missiles : l'explosion éclabousse autour, et la grosse Bertha touche plus large."
+  ],
+  "quiz": [
+    {
+      "q": "Corki saute sur toi avec Valkyrie et lance la Gatling. Que fais-tu ?",
+      "a": "Pyromâcheurs là où il atterrit, puis tu sors du cône par le côté, Zap ! et autos. Il n'a plus de dash pendant 20 s au rang 1."
+    },
+    {
+      "q": "Niveau 7, il tire ses missiles depuis l'arrière de ses sbires. Où te places-tu ?",
+      "a": "Derrière ta vague, à un pas de tes sbires. Chaque missile explose sur le premier ennemi touché et éclabousse autour, la grosse Bertha plus large. Missiles vidés, tu avances."
+    },
+    {
+      "q": "Niveau 4, tu es à mi-vie contre Corki. Tu continues à poke ?",
+      "a": "Non. Il gagne la lane aux PV : last-hit au minigun, laisse la vague venir vers ta tour, garde les Pyromâcheurs pour sa Valkyrie. La partie reste dans ta moyenne, tu n'as pas à gagner cette lane."
+    }
+  ],
+  "sources": [
+    "avarice-mobafire-jinx-26-24",
+    "lol-wiki-corki",
+    "wiki-corki-valkyrie",
+    "wiki-corki-missile-barrage",
+    "lolalytics-emerald-plus"
+  ]
+}

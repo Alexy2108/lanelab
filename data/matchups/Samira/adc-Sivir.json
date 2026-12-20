@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Sivir",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : elle rase tes vagues et te bloque sous ta tour, mais n'a ni dash ni contrôle. Fais partir Bouclier magique (E) et ton all-in la tue.",
+  "keys": [
+    "Ouvre au Panache (Q) : Bouclier magique (E) avale un sort, et ton style monte quand même. Garde Charge sauvage (E) pour après.",
+    "Ne conteste pas sa poussée au milieu de la lane : farme au Panache sous ta tour et ping ton jungler, elle n'a aucun dash.",
+    "Bouclier parti : all-in. Sivir n'a aucun contrôle, rien dans son kit ne coupe ta ruée ni ta Gâchette infernale (R)."
+  ],
+  "danger": "Lame boomerang (Q) et Ricochet (W) : elle rase ta vague, prend le niveau 2 avant toi et te bloque sous ta tour, où son support peut engager.",
+  "window": "Bouclier magique parti (près de 24 s au rang 1) : plus rien ne protège Sivir de ton combo ni du contrôle de ton support. Elle n'a aucun dash pour sortir.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : vous avez la même portée d'auto, 500. Lame boomerang (Q) frappe à l'aller et au retour, moins fort après chaque sbire traversé : reste derrière ta vague.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec sa Lame boomerang, elle pousse plus vite. Si elle y arrive avant vous et que son support a un engage, recule derrière tes sbires.",
+      "Niveau 3 : Tourbillon de lame (W) détruit sa Lame boomerang. Pour l'all-in, fais d'abord partir Bouclier magique (E) avec Panache (Q), puis Charge sauvage (E) dans la foulée.",
+      "Elle pousse pour les plaques avec Ricochet (W), dont les autos rebondissent sur ta vague. Farme sous ta tour au Panache, ping ton jungler : sans dash, elle est une cible de gank."
+    ],
+    "mid": [
+      "Niveau 6 : En chasse (R) accélère toute son équipe pendant 8 s au rang 1, pour engager sur toi ou fuir ton all-in. Quand elle le lance, recule si son support engage, garde ta Charge sauvage pour la rattraper sinon.",
+      "Sous En chasse, chaque auto réduit ses cooldowns : Bouclier magique revient plus vite. Une fois le bouclier parti, entre tout de suite.",
+      "Ton all-in au 6 : Panache pour le bouclier, Charge sauvage, autos, Tourbillon, puis Gâchette infernale (R). Sivir n'a rien pour couper tes tirs.",
+      "Son Bouclier magique peut aussi avaler le contrôle de ton support : pas de contrôle, pas de saut de ton passif. Attends un contrôle qui touche vraiment avant de suivre."
+    ],
+    "late": [
+      "En teamfight, elle tape la frontline avec Ricochet et accélère son équipe. Monte ton S sur leur frontline, puis entre sur elle quand son bouclier est parti.",
+      "Une fois sur elle, seul son support peut couper ta Gâchette. Choisis l'angle d'entrée loin de ce support."
+    ]
+  },
+  "trading": [
+    "Même portée d'auto : un échange d'autos se gagne avec Panache en plus. Trade quand elle avance pour un sbire, puis recule avant sa Lame boomerang.",
+    "Bouclier magique qui bloque un sort la soigne et l'accélère. Ne lance pas ton sort le plus important en premier : Panache, puis Charge sauvage.",
+    "Tu as esquivé l'aller de sa Lame boomerang : décale-toi aussi de la ligne de retour, elle frappe dans les deux sens.",
+    "Pas de trade au milieu de ta vague pendant Ricochet : ses autos rebondissent sur tes sbires et sur toi."
+  ],
+  "killWindow": [
+    "Bouclier magique parti, Sivir devant sa vague : Charge sauvage, Panache, autos. Sans dash ni contrôle, elle ne compte que sur Mille-pattes (P), Saut éclair et En chasse après le 6.",
+    "Niveau 6 : rang S monté, bouclier parti ou pris par ton Panache. Gâchette pendant ta ruée : rien dans son kit ne la coupe."
+  ],
+  "enemyPlan": "Sivir veut gagner la lane en poussant : Lame boomerang et Ricochet rasent ta vague, elle prend le niveau 2 et les plaques, et te pique au Q sous ta tour. Elle garde Bouclier magique pour ta Charge sauvage ou le contrôle de ton support. Au 6, En chasse accélère son équipe pour engager sur toi ou fuir ton all-in.",
+  "track": [
+    { "key": "E", "why": "Bloque un sort, la soigne et l'accélère. Parti, ni ton combo ni le contrôle de ton support ne sont arrêtés." },
+    { "key": "R", "why": "Vitesse pour toute son équipe, 8 s au rang 1. Active, elle peut engager sur toi ou sortir de ton all-in." },
+    { "key": "Q", "why": "Son poke et sa poussée. Partie, elle ne peut plus te punir pendant que tu farmes." }
+  ],
+  "mistakes": [
+    "Lancer Charge sauvage en premier sur une Sivir qui a son bouclier : elle le bloque, se soigne et s'éloigne.",
+    "Contester sa poussée au milieu de la lane : elle rase la vague, tu prends ses Q et tu perds le niveau 2.",
+    "Suivre le contrôle de ton support alors que son bouclier l'a bloqué : pas de saut de ton passif, et tu te retrouves devant sans contrôle."
+  ],
+  "quiz": [
+    { "q": "Sivir a Bouclier magique (E). Comment ouvres-tu ton all-in ?", "a": "Avec Panache (Q) : s'il est bloqué, le bouclier est parti et ton rang de style monte quand même. Puis Charge sauvage (E) et ton combo." },
+    { "q": "Quels sorts de Sivir peuvent couper ta Gâchette infernale (R) ?", "a": "Aucun : Sivir n'a pas de contrôle. Seul son support peut te couper, alors choisis ton angle d'entrée loin de lui." },
+    { "q": "Niveau 2, Sivir a rasé sa vague avant la tienne. Que fais-tu ?", "a": "Tu recules derrière tes sbires : elle a le niveau 2 en premier. Farme au Panache, attends ton niveau ou un gank : elle n'a pas de dash." }
+  ],
+  "sources": [
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "lol-wiki-sivir",
+    "wiki-samira-blade-whirl"
+  ]
+}

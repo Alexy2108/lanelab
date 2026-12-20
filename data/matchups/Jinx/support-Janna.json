@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Janna",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Janna tue peu mais coupe tes all-in : sa tornade et Mousson repoussent ton support. Winrate un peu sous ta moyenne (50,8 %) : poke-la, farm, tu scales.",
+  "keys": [
+    "Vent hurlant (Q) soulève tout sur son passage : quand la tornade se charge, sors de sa ligne, les sbires ne te couvrent pas.",
+    "Poke Janna aux roquettes quand elle avance pour une auto ou Alizé (W) : elle est fragile et tu portes plus loin.",
+    "Pas d'all-in tant que Mousson (R) est prête : elle repousse tout le monde et soigne leur ADC."
+  ],
+  "danger": "Vent hurlant (Q) : la tornade soulève jusqu'à 1,25 s si elle l'a chargée, et traverse les sbires. Avec un ADC de lane, ce soulèvement suffit pour un trade complet.",
+  "window": "Vent hurlant (Q) lancé (14 s de cooldown) et Œil du cyclone (E) parti : trade sur leur ADC. Mousson (R) partie aussi : all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550 et cherche à poke avec ses autos. Tes roquettes portent à 625 : quand elle avance pour taper, roquette sur elle et recule.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Janna n'a pas d'engage, prends le niveau 2 aux roquettes. Si ton support engage, sa tornade et son bouclier le repoussent : ne suis que si elle les a lancés.",
+      "Vent hurlant (Q) : elle charge la tornade jusqu'à 3 s, plus elle charge, plus elle va loin et soulève longtemps. Elle soulève tous les ennemis sur son passage : écarte-toi de la ligne, pas derrière un sbire.",
+      "Œil du cyclone (E) protège leur ADC 4 s et lui donne des dégâts d'attaque tant que le bouclier tient. Bouclier posé : ne trade pas, attends qu'il expire."
+    ],
+    "mid": [
+      "Niveau 6 : Mousson (R) repousse loin tout ce qui est autour d'elle, puis elle canalise un soin jusqu'à 3 s sans bouger. Pendant ce soin, Super roquette de la mort ! (R) sur une cible basse près d'elle.",
+      "Ton jungler vient bot : Janna repousse le gank avec sa tornade et Mousson. Attends qu'elle les ait lancés avant d'avancer, ou ping pour qu'il les fasse sortir.",
+      "Lane calme : elle ne force pas, toi non plus. Farm aux roquettes, prends les plaques quand elle roam, et garde ta mana pour Zap ! (W) et Pyromâcheurs ! (E).",
+      "Dragon : Janna garde Mousson pour casser l'engage de ton équipe. Ne plonge pas sur leur ADC avant qu'elle l'ait lancée, tape le plus proche."
+    ],
+    "late": [
+      "En teamfight, elle protège leur carry : tornade sur ceux qui plongent, Mousson pour repousser tout le monde. Tu n'as pas à plonger : tape le plus proche à portée maximale.",
+      "Elle est fragile et sans dash, seulement plus rapide grâce à Alizé (W). Si elle sort de sa ligne, Zap ! puis Pyromâcheurs devant elle : sa mort lance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Elle avance pour une auto ou un Alizé : roquette sur elle et recule. Elle tape à 550, tu la touches de plus loin.",
+    "Leur ADC a Œil du cyclone sur lui : il tape plus fort sous le bouclier. Recule, puis trade quand le bouclier a expiré.",
+    "Tornade lancée : tu as de longues secondes sans soulèvement. Poke leur ADC aux roquettes et pousse.",
+    "Trade perdu : marcher dans la ligne d'une tornade chargée pour un last-hit. Leur ADC finit son trade pendant que tu es en l'air."
+  ],
+  "killWindow": [
+    "Tornade, bouclier et Mousson partis : leur botlane n'a plus rien pour te repousser. Suis l'engage de ton support, Pyromâcheurs sur la cible, Zap !, autos.",
+    "Janna se place trop en avant et ton support la contrôle : Pyromâcheurs sous elle et toutes tes autos sur elle. Fragile, elle meurt avant que leur ADC réponde."
+  ],
+  "enemyPlan": "Janna veut une lane sans all-in : elle poke à l'auto, ralentit avec Alizé, et garde sa tornade et Mousson pour repousser chaque engage de ton support ou de ton jungler. Elle protège son ADC avec Œil du cyclone pour qu'il gagne les trades. Elle mise sur une partie longue où son ADC survit à chaque fight.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Prête dès le 6 : elle repousse ton all-in et soigne leur ADC. Partie (long cooldown) : all-in avec ton support."
+    },
+    {
+      "key": "Q",
+      "why": "Prête : sors de sa ligne quand elle charge. Lancée : 14 s de cooldown, avance et poke."
+    },
+    {
+      "key": "E",
+      "why": "Bouclier et dégâts pour leur ADC. Posé : recule. Expiré : trade."
+    }
+  ],
+  "mistakes": [
+    "Suivre l'engage de ton support alors que tornade et Mousson sont prêtes : Mousson vous repousse tous les deux, sorts dépensés.",
+    "Se croire à l'abri derrière ses sbires : la tornade soulève tout ce qu'elle traverse.",
+    "Trader leur ADC pendant Œil du cyclone : le bouclier absorbe ton poke et lui donne des dégâts."
+  ],
+  "quiz": [
+    {
+      "q": "Janna charge sa tornade face à toi, tu es derrière tes sbires. Tu es à l'abri ?",
+      "a": "Non : Vent hurlant soulève tous les ennemis sur son passage, sbires et champions. Sors de sa ligne sur le côté."
+    },
+    {
+      "q": "Ton support engage leur ADC, Mousson est prête. Tu suis ?",
+      "a": "Non. Mousson repousse tout le monde autour de Janna et soigne leur ADC. Attends qu'elle l'ait lancée, puis joue l'all-in."
+    },
+    {
+      "q": "Janna canalise Mousson pour soigner leur ADC bas en PV. Que fais-tu ?",
+      "a": "Super roquette sur lui ou sur elle : pendant le soin, Janna ne bouge pas, et leur ADC reste souvent près d'elle pour être soigné."
+    }
+  ],
+  "sources": [
+    "lol-wiki-janna",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

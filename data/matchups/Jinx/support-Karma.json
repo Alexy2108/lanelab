@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Karma",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane de poke : Flamme intérieure et Mantra t'usent dès le niveau 1. Winrate dans ta moyenne (52,9 %) : esquive ses Q derrière tes sbires, la lane s'équilibre.",
+  "keys": [
+    "Derrière tes sbires : Flamme intérieure (Q) explose sur la première unité touchée. Chaque Q esquivé retarde son Mantra (R).",
+    "Volonté concentrée (W) sur toi : marche tout de suite à l'opposé, au-delà de 825, avant que l'enracinement tombe.",
+    "Mantra parti (40 s au rang 1, moins 4 s par sort qui touche) : avance et poke aux roquettes."
+  ],
+  "danger": "Flamme intérieure (Q) renforcée par Mantra (R) : gros poke, puis une zone qui ralentit de 50 % et explose. Si tu restes dedans, Volonté concentrée (W) suit et t'enracine.",
+  "window": "Mantra et Flamme intérieure partis : elle n'a plus de poke ni de ralentissement. Roquettes sur leur ADC, pousse, et suis l'engage de ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te use : l'omnivampirisme te rend les PV perdus à chaque Flamme intérieure."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Mantra est disponible dès le début. Son premier Q renforcé est son meilleur poke : à la première vague, reste derrière tes sbires, la boule explose sur la première unité qu'elle touche.",
+      "Le Q renforcé laisse une zone qui ralentit de 50 % pendant 1,5 s, puis explose. Sors-en par le côté, pas en reculant dans l'axe de la zone.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Q puis W, c'est un ralentissement puis un enracinement. Pousse aux roquettes. S'ils ont le niveau avant toi, recule.",
+      "Chaque sort de Karma qui touche un champion réduit le cooldown de Mantra de 4 s. Un Q esquivé, c'est aussi un Q renforcé qui revient moins vite."
+    ],
+    "mid": [
+      "Après le niveau 6, elle n'a pas de nouvel ultime : Mantra gagne seulement un rang. Elle reste une lane de poke : ne pars pas au dragon à moitié PV après ses Q.",
+      "Exaltation (E) donne bouclier et vitesse à son ADC. Renforcée par Mantra, elle protège aussi les alliés autour. Leur all-in et leur fuite commencent par ce sort : laisse passer les 2,5 s du bouclier.",
+      "Plaques : elle poke la tour et toi au Q. Nettoie la vague aux roquettes de loin, et ne reste pas au contact d'un sbire : l'explosion touche autour de lui.",
+      "Dragon : son Q renforcé ralentit toute une zone à l'entrée de la rivière. Attends qu'elle l'ait lancé pour entrer, derrière ton support."
+    ],
+    "late": [
+      "En teamfight, elle accélère et protège son équipe avec Exaltation renforcée, et poke au Q. Tape le plus proche, et garde Pyromâcheurs ! (E) pour le plongeur qu'elle accélère.",
+      "Elle n'a pas de dash. Quand elle avance pour lancer Volonté concentrée (675 de portée), elle entre dans ta portée max de roquettes : Zap ! (W) puis roquettes."
+    ]
+  },
+  "trading": [
+    "Roquette sur leur ADC quand il last-hit, mais seulement derrière tes sbires : sortir de ta vague, c'est offrir son Q.",
+    "Q esquivé : 9 s au rang 1 sans poke ni ralentissement. Avance, roquettes sur elle ou sur leur ADC, puis recule avant le suivant.",
+    "Volonté concentrée sur toi : arrête ton auto et marche tout de suite à l'opposé de Karma pour casser le lien. Chaque pas compte, il dure 2 s.",
+    "Bouclier d'Exaltation sur leur ADC : attends les 2,5 s du bouclier avant de trader."
+  ],
+  "killWindow": [
+    "Q et Mantra partis, leur ADC sans bouclier : suis l'engage de ton support, Pyromâcheurs sur la cible, Zap !, autos.",
+    "Karma en avant sans Exaltation : Zap !, Pyromâcheurs devant elle, autos. Elle n'a pas de dash, seulement la vitesse de son E."
+  ],
+  "enemyPlan": "Karma veut te faire perdre la lane au poke : Q renforcé au niveau 1, puis un Q chaque fois que tu sors de ta vague. Elle enchaîne ralentissement et Volonté concentrée pour te garder sous les autos de son ADC, et chaque sort qui te touche lui rend Mantra plus vite. Seule, elle n'a pas d'all-in : elle t'use pour son ADC et son jungler.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Prêt : son prochain sort est renforcé, gros Q ou W plus long. Parti : 40 s au rang 1, moins 4 s par sort qui touche."
+    },
+    {
+      "key": "Q",
+      "why": "Explose sur la première unité touchée. Esquivé : 9 s au rang 1 sans poke."
+    },
+    {
+      "key": "W",
+      "why": "Lien de 2 s : sors de 825 pour le casser. Prêt : ne reste pas à 675 d'elle sans sbires devant toi."
+    }
+  ],
+  "mistakes": [
+    "Rester au contact du sbire devant toi : son Q explose sur lui et touche autour.",
+    "Finir une auto quand Volonté concentrée te lie : le lien tient et l'enracinement tombe.",
+    "Engager leur ADC sous Exaltation : bouclier et vitesse, il repart et tu as gâché tes Pyromâcheurs."
+  ],
+  "quiz": [
+    {
+      "q": "Karma te lie avec Volonté concentrée. Que fais-tu ?",
+      "a": "Tu marches tout de suite à l'opposé d'elle : au-delà de 825 avant 2 s, le lien casse. Sinon, 1,6 s d'enracinement au rang 1, plus avec Mantra."
+    },
+    {
+      "q": "Pourquoi esquiver ses Q compte double ?",
+      "a": "Chaque sort qui touche un champion réduit le cooldown de Mantra de 4 s. Un Q esquivé, c'est moins de poke et un Q renforcé qui revient moins vite."
+    },
+    {
+      "q": "Niveau 1, première vague. Où te places-tu ?",
+      "a": "Derrière tes sbires, sans te coller à eux : Mantra est disponible dès le niveau 1, et son Q renforcé explose sur la première unité puis laisse une zone qui ralentit."
+    }
+  ],
+  "sources": [
+    "lol-wiki-karma",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

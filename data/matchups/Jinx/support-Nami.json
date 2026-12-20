@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Nami",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Nami gagne les trades longs au soin et au poke (50,3 % pour toi, un peu sous ta moyenne). Tout se joue sur Prison aqueuse : esquivée, tu joues en avant.",
+  "keys": [
+    "Prison aqueuse (Q) tombe environ 1 s après le lancer : change de direction dès que la bulle part.",
+    "Bénédiction de l'Aquamancienne (E) sur leur ADC : ses 3 prochaines attaques te ralentissent. Recule jusqu'à la fin.",
+    "Trades courts : roquette sur leur ADC puis recule. Un long échange, c'est Flux et reflux (W) qui le soigne."
+  ],
+  "danger": "Prison aqueuse (Q) : 1,5 s en l'air, puis leur ADC te ralentit à chaque auto grâce à Bénédiction de l'Aquamancienne (E). Sans Saut éclair, tu ne ressors pas.",
+  "window": "Bulle ratée : près de 12 s au rang 1 sans contrôle. Avance, roquettes sur leur ADC, suis l'engage de ton support. Nami avance pour son W : roquette sur elle.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Rappel mortel à la place des Salutations de Dominik si personne d'autre n'a d'anti-soin : Flux et reflux soigne leur ADC à chaque trade."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, ton minigun à 525, et elle pose ses autos sur toi à chaque last-hit. Réponds aux roquettes : tu la touches de plus loin qu'elle ne te touche.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : bulle plus Bénédiction ou W, c'est déjà un all-in. Pousse aux roquettes. S'ils l'ont avant toi, recule hors de portée de la bulle.",
+      "Flux et reflux rebondit sur deux champions de plus, en alternant ennemis et alliés. Quand elle soigne leur ADC collé à toi, le flux rebondit sur toi : ne trade pas au contact de leur ADC.",
+      "Elle gagne les échanges qui durent grâce au soin. Un trade court gagné vaut mieux qu'un long trade égal : roquette, recule, recommence au prochain last-hit."
+    ],
+    "mid": [
+      "Niveau 6 : Raz-de-marée (R) avance lentement sur une grande largeur. Il projette 0,5 s et ralentit fort, plus longtemps s'il a parcouru une longue distance. Écarte-toi dès que tu le vois partir.",
+      "Avec un ADC de lane (Lucian, Draven), bulle et Bénédiction rendent leur all-in très dur. Contre ce duo, joue plus loin derrière tes sbires et attends que la bulle parte.",
+      "Quand tu all-in leur ADC, elle garde Raz-de-marée ou la bulle pour le sortir. Lance Pyromâcheurs ! (E) seulement quand ces deux sorts sont partis, sinon il s'échappe.",
+      "Dragon : elle cherche une bulle depuis le brouillard sur celui qui avance en premier. Laisse ton support ou ton jungler entrer avant toi."
+    ],
+    "late": [
+      "En teamfight, elle garde la bulle pour celui qui plonge sur son ADC, et Raz-de-marée pour engager sur ton groupe. La vague est lente : écarte-toi sur le côté au lieu de reculer devant elle.",
+      "Ses soins font durer les fights. Tape le plus proche sans avancer, et garde ta Super roquette de la mort ! (R) pour finir la cible qu'elle essaie de soigner."
+    ]
+  },
+  "trading": [
+    "Roquette sur leur ADC quand il vient last-hit, puis recule. Un long échange, c'est Flux et reflux qui le soigne et te touche au rebond.",
+    "Bénédiction sur leur ADC : pendant 6 s, ses 3 prochaines autos ou sorts te ralentissent et frappent plus fort. Recule hors de sa portée jusqu'à la fin.",
+    "Nami avance pour placer son W ou une auto : roquettes et Zap ! (W) sur elle. Elle recule, et leur ADC perd son soin pour le prochain trade.",
+    "Bulle ratée : près de 12 s au rang 1. C'est le moment de pousser aux roquettes et de suivre l'engage de ton support."
+  ],
+  "killWindow": [
+    "Bulle partie, leur ADC sous la moitié de ses PV : avec un support qui contrôle, Pyromâcheurs sur la cible, Zap !, autos. Son W ne le soigne qu'une fois toutes les 10 s.",
+    "Nami en avant sans bulle : Zap !, Pyromâcheurs devant elle, autos. Elle n'a aucun dash, mais au niveau 6 elle garde Raz-de-marée pour te repousser."
+  ],
+  "enemyPlan": "Nami veut gagner la lane à l'usure : autos et Flux et reflux sur toi à chaque last-hit, soins sur son ADC. Elle attend que tu marches en ligne droite pour placer Prison aqueuse, puis son ADC finit avec Bénédiction et ses autos ralentissantes. Au niveau 6, Raz-de-marée lance l'all-in ou sauve son ADC.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Prête : bouge sans arrêt, jamais en ligne droite. Ratée : près de 12 s au rang 1 pour pousser et trader."
+    },
+    {
+      "key": "E",
+      "why": "Sur leur ADC, ses 3 prochaines attaques ralentissent pendant 6 s. Recule jusqu'à la fin de l'effet."
+    },
+    {
+      "key": "R",
+      "why": "Lente et large : écarte-toi dès qu'elle part. Utilisée (120 s au rang 1), leur all-in et leur fuite perdent leur meilleur outil."
+    }
+  ],
+  "mistakes": [
+    "Rester dans un long trade : son W soigne leur ADC et te touche au rebond, tu perds l'échange même en tapant plus.",
+    "Reculer tout droit vers ta tour à bas PV : la bulle tombe 1 s après le lancer, là où tu vas.",
+    "Trader pendant la Bénédiction de leur ADC : chaque auto te ralentit et tu ne sors plus de sa portée."
+  ],
+  "quiz": [
+    {
+      "q": "Nami lance Bénédiction de l'Aquamancienne sur leur ADC. Que fais-tu ?",
+      "a": "Tu recules hors de sa portée : pendant 6 s, ses 3 prochaines autos ou sorts te ralentissent et ajoutent des dégâts. Tu trades une fois l'effet fini."
+    },
+    {
+      "q": "Comment esquiver Prison aqueuse sans dash ?",
+      "a": "Elle tombe environ 1 s après le lancer, sur une zone. Change de direction dès que la bulle part et ne marche jamais en ligne droite quand Nami est à portée."
+    },
+    {
+      "q": "Nami vient de rater sa bulle au niveau 4. Que fais-tu ?",
+      "a": "Près de 12 s sans contrôle au rang 1. Roquettes sur leur ADC, pousse, et suis l'engage de ton support : il ne leur reste que le soin pour tenir."
+    }
+  ],
+  "sources": [
+    "lol-wiki-nami",
+    "yunfang-mobafire-jinx-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-jinx-vs-nami-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

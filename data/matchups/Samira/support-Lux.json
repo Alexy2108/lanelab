@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Lux",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : Lux te poke de loin mais n'a ni dash ni engage dur. Bloque ou esquive son Entrave de lumière (Q), et ton all-in la tue (54,6 % de victoires).",
+  "keys": [
+    "Un sbire ne suffit pas : Entrave de lumière (Q) racine les deux premiers ennemis touchés. Garde deux sbires entre elle et toi.",
+    "Garde Tourbillon de lame (W) pour l'Entrave, pas pour Anomalie radieuse (E) : c'est la racine qui décide de chaque all-in.",
+    "Entrave ratée, bloquée ou lancée sur ton support : près de 10 s sans racine. Avance et all-in sur elle ou sur son ADC."
+  ],
+  "danger": "Entrave de lumière (Q) : 2 s de racine, plus de Charge sauvage (E). Puis Anomalie radieuse et, dès le 6, Éclat final (R), que ton Tourbillon ne bloque pas.",
+  "window": "Son Q vient de partir, raté, bloqué ou sur ton support : près de 10 s sans racine. Lux n'a aucun dash : à portée de Charge sauvage, elle meurt.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "runesNote": "Purge à la place de Barrière, comme le dit le guide contre Lux : elle retire la racine de l'Entrave et te rend ta Charge sauvage.",
+    "summoners": ["flash", "cleanse"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes si leur mid a aussi des contrôles : la ténacité raccourcit sa racine, et ses dégâts sont magiques."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, toi à 500. Après chaque sort qui te touche, sa prochaine auto inflige des dégâts en plus (Illumination) : quand elle avance pour cette auto, Panache (Q) et auto sur elle.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est Entrave de lumière (Q) puis Anomalie radieuse (E). S'ils l'ont avant vous, recule derrière deux sbires.",
+      "Niveau 3 : Tourbillon de lame (W) détruit l'Entrave et aussi la sphère d'Anomalie radieuse en vol. Garde-le pour l'Entrave : une Anomalie ne fait que ralentir, une racine te livre à leur ADC.",
+      "Elle n'a aucun dash. Dès que l'Entrave est partie, ton support et toi pouvez la viser elle plutôt que leur ADC : elle est fragile et ne sort qu'avec Saut éclair."
+    ],
+    "mid": [
+      "Niveau 6 : Éclat final (R), 1 s d'incantation, très longue portée, et ton Tourbillon ne le bloque pas. Après une racine, sors de la ligne avec Saut éclair ou Purge, sinon le combo te tue.",
+      "Sous sa racine, la Gâchette infernale (R) part quand même : une racine ne la coupe pas. Au rang S avec leur ADC à côté, tire sur place au lieu de chercher ta Charge sauvage.",
+      "Barrière prismatique (W) protège son ADC à l'aller et au retour de la baguette. Sur ton all-in, frappe Lux d'abord si elle est à portée : le kill recharge Charge sauvage pour l'ADC.",
+      "Autour des dragons, elle zone avec Anomalie radieuse et l'Éclat final à travers la fosse. Entre par le côté où elle ne voit pas, après son Entrave."
+    ],
+    "late": [
+      "En teamfight, elle garde l'Entrave pour ta Charge sauvage. Attends qu'elle la lance sur un autre, ou bloque-la avec ton Tourbillon avant d'entrer, puis Gâchette pendant la ruée.",
+      "Elle se place loin derrière son équipe pour l'Éclat final. Ne traverse pas tout leur groupe pour elle : prends l'ADC, et garde ta Charge rechargée pour Lux si elle avance."
+    ]
+  },
+  "trading": [
+    "Elle te touche avec Anomalie radieuse, puis avance pour l'auto d'Illumination : c'est ton trade. Panache et autos sur elle, elle est à ta portée.",
+    "Sors de la zone d'Anomalie dès qu'elle tombe : le ralentissement dure tant que tu es dedans, plus 1 s. Ne farme jamais au milieu de la zone.",
+    "Entrave lancée et ratée : trade long avec ton support, autos et Panache sur Lux. Elle ne peut plus t'immobiliser avant près de 10 s.",
+    "Pas de trade quand elle a son Entrave et que tu n'as pas ton Tourbillon : une racine de 2 s, et leur ADC te tape sans réponse."
+  ],
+  "killWindow": [
+    "Entrave partie, Lux devant sa vague : Charge sauvage sur elle, Panache, autos. Sans dash, elle ne sort qu'avec Saut éclair.",
+    "Niveau 6 : rang S monté, Entrave ratée ou bloquée. Ruée sur leur ADC ou sur Lux, Gâchette pendant la ruée, garde Purge ou Saut éclair pour l'Éclat final."
+  ],
+  "enemyPlan": "Lux veut te poker de loin avec Anomalie radieuse et ses autos chargées, sans jamais te laisser approcher. Elle garde Entrave de lumière pour ta Charge sauvage ou pour une erreur de placement, puis enchaîne Anomalie et, dès le 6, Éclat final. Quand tu entres, sa Barrière prismatique protège son ADC.",
+  "track": [
+    { "key": "Q", "why": "Sa seule racine. Partie, ratée ou bloquée : près de 10 s pendant lesquelles rien ne t'empêche d'entrer." },
+    { "key": "R", "why": "1 s d'incantation, très longue portée, et ton Tourbillon ne la bloque pas. Disponible, elle te finit après chaque racine." },
+    { "key": "E", "why": "Son poke et son ralentissement. En cooldown, elle ne peut plus te punir quand tu avances pour farmer." }
+  ],
+  "mistakes": [
+    "Croire qu'un sbire te couvre : l'Entrave traverse le premier et racine le second, toi.",
+    "Gâcher Tourbillon de lame sur Anomalie radieuse, puis prendre l'Entrave quelques secondes plus tard.",
+    "Rester dans la ligne après une racine au niveau 6 au lieu d'utiliser Purge ou Saut éclair : l'Éclat final arrive 1 s plus tard."
+  ],
+  "quiz": [
+    { "q": "Lux lance Entrave de lumière (Q), un seul sbire entre elle et toi. Ce sbire te couvre-t-il ?", "a": "Non : l'Entrave touche les deux premiers ennemis. Le sbire est le premier, toi le second : racine de 2 s. Il faut deux unités devant toi, ou ton Tourbillon de lame (W)." },
+    { "q": "Tu prends sa racine au rang S, leur ADC juste à côté. Peux-tu lancer la Gâchette infernale (R) ?", "a": "Oui : une racine ne coupe pas la Gâchette. Elle t'empêche seulement de lancer Charge sauvage. Tire sur place, puis Purge ou Saut éclair si l'Éclat final arrive." },
+    { "q": "Que détruit ton Tourbillon de lame contre Lux ?", "a": "Entrave de lumière, la sphère d'Anomalie radieuse et ses autos. Pas l'Éclat final (R), qui n'est pas un projectile." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "lol-wiki-lux",
+    "wiki-lux-light-binding",
+    "wiki-samira-blade-whirl",
+    "wiki-projectile"
+  ]
+}

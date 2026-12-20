@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Lucian",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Il gagne les trades courts des niveaux 1 à 3, toi l'all-in. Matchup gagnant (54,8 %) : survis à son début de lane et entre après sa Poursuite inlassable (E).",
+  "keys": [
+    "Niveaux 1 à 3 : ne réponds pas à son double-tir aux autos. Farm au Panache (Q) et garde tes PV pour l'all-in.",
+    "N'entre qu'après sa Poursuite inlassable (E) : sans elle, il ne fuit ta Gâchette infernale (R) qu'à pied ou au Saut éclair.",
+    "Tourbillon de lame (W) quand son Déluge de balles (R) part : il bloque ses balles, pas Lumière perforante (Q), un laser."
+  ],
+  "danger": "Son trade court : un sort, Pistolero (P) double sa prochaine auto, puis Poursuite inlassable (E) le remet hors de portée. À mi-vie au 6, son Déluge de balles (R) te tue.",
+  "window": "Poursuite inlassable (E) partie : 16 s au rang 1, moins 1 à 2 s par double-tir qui touche. Entre à ce moment, surtout si ton support a un contrôle disponible.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Coques en acier à la place des Jambières gloutonnes si tu perds la lane : ses dégâts passent surtout par ses autos et son double-tir."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : même portée d'attaque que toi (500), mais chaque sort lui donne un double-tir. Laisse-lui le trade aux autos, farm au Panache (Q, 950 de portée) et recule d'un pas dès qu'il lance un sort.",
+      "Course au niveau 2 : poussez la première vague. Si ton support a un engage et que vous arrivez au 2 en premier, suis son contrôle : auto, Charge sauvage (E), Q, auto. Sans contrôle allié, pas d'entrée.",
+      "Ne reste pas dans l'axe d'un sbire proche de lui : Lumière perforante (Q) vise ce sbire et le laser continue derrière jusqu'à toi. Ton Tourbillon de lame (W) ne l'arrête pas, ce n'est pas un projectile.",
+      "Niveau 3 : son all-in arrive avec Poursuite inlassable (E). Laisse-le dasher vers toi, puis réponds : tu as encore ta Charge sauvage, lui n'a plus de dash pour sortir de ton combo."
+    ],
+    "mid": [
+      "Niveau 6 : son Déluge de balles (R) part en ligne pendant plusieurs secondes. Tourbillon quand les balles arrivent, puis sors de la ligne par le côté. Il ne peut lancer ni Q ni W pendant son ultime.",
+      "S'il a encore son E, n'entre pas avec Charge sauvage. Monte le rang S au Panache et aux autos, puis garde E pour le suivre : tu peux le lancer pendant ta Gâchette infernale (R), la zone de tir te suit.",
+      "Avec Nami, Milio ou un autre enchanteur : chaque soin ou bouclier allié recharge les autos renforcées de Pistolero (P). Recule quand son support le soigne, reviens quand le sort est parti.",
+      "Il pousse vite : Lumière perforante et Flamboiement touchent toute la vague. Ne défends pas une plaque sans ton support en perdant tes PV : last-hit sous ta tour et attends ton 6 pour le punir."
+    ],
+    "late": [
+      "En teamfight, il entre et sort au dash pour taper de près : il finit souvent à portée de ta Gâchette. Attends sa Poursuite, puis entre par le côté sur lui ou sur leur mid.",
+      "Son ultime balaie une ligne : ne te place pas dans son axe derrière ton tank. Si tu entres dans sa direction, garde le Tourbillon pour son Déluge de balles."
+    ]
+  },
+  "trading": [
+    "Trade court perdant : il lance un sort, double-tir, recule. Quand Pistolero est chargé, ne réponds pas aux autos, fais un pas en arrière et reviens quand il a tiré.",
+    "Trade gagnant : il utilise Poursuite inlassable pour avancer sur toi. Réponds tout de suite : auto, Charge sauvage, Panache, auto. Il n'a plus de dash pour couper l'échange.",
+    "Les échanges longs sont pour toi : vol de vie de Conquérant et rang S qui monte. Plus le fight dure après son dash, plus tu le gagnes.",
+    "Panache porte à 950, plus loin que son auto (500). Pose-le quand il s'avance pour un last-hit, pas quand son Q est prêt sur un sbire entre vous."
+  ],
+  "killWindow": [
+    "Sa Poursuite partie, lui sous les deux tiers de sa vie et un contrôle de ton support : auto (ton passif saute sur la cible immobilisée), E, Q, auto. Il ne fuit plus qu'à pied ou au Saut éclair.",
+    "Niveau 6 : rang S monté pendant le trade et sa Poursuite partie, Gâchette tout de suite. Ton vol de vie couvre son burst, et ton Tourbillon garde son Déluge de balles.",
+    "Son ultime lancé dans le vide : 110 s de cooldown au rang 1. Force le prochain all-in, il n'a plus rien pour te finir à distance."
+  ],
+  "enemyPlan": "Lucian veut gagner la lane avant ton niveau 6 : un sort, double-tir, recul, sans jamais rester dans un échange long. Il garde Poursuite inlassable pour esquiver le contrôle de ton support ou sortir de ta Gâchette, puis te kite avec la vitesse de Flamboiement. Au 6, il attend que tu entres sans dash pour finir le fight au Déluge de balles.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son trade et sa fuite. Partie, il ne peut plus esquiver ton entrée ni sortir de ta Gâchette : c'est ta fenêtre."
+    },
+    {
+      "key": "R",
+      "why": "Son finisher à distance. Prêt, garde Tourbillon de lame pour ses balles et ne fuis pas en ligne droite à mi-vie."
+    },
+    {
+      "key": "Q",
+      "why": "Laser qui traverse les sbires et ton Tourbillon. Lancé, son double-tir arrive : recule d'un pas au lieu de répondre."
+    }
+  ],
+  "mistakes": [
+    "Entrer avec Charge sauvage alors que sa Poursuite est disponible : il dash hors de portée, te kite et tu n'as plus de dash pour revenir.",
+    "Répondre à ses trades courts aux autos aux niveaux 1 à 3 : son double-tir gagne chaque échange et tu arrives au 6 sans PV.",
+    "Lancer Tourbillon de lame contre Lumière perforante : le laser passe, et ton W manque ensuite contre son Déluge de balles."
+  ],
+  "quiz": [
+    {
+      "q": "Lucian lance Lumière perforante (Q) sur toi. Ton Tourbillon de lame (W) la bloque ?",
+      "a": "Non : c'est un laser, pas un projectile. Ton W bloque ses autos, son Flamboiement (W) et les balles de son Déluge de balles (R). Garde-le pour l'ultime."
+    },
+    {
+      "q": "Niveau 4, il vient de dasher sur toi avec Poursuite inlassable (E) et ton support a un contrôle disponible. Tu fais quoi ?",
+      "a": "Tu entres. Son E a 16 s de cooldown au rang 1, un peu moins s'il touche ses doubles-tirs : il ne fuit plus qu'à pied ou au Saut éclair. Contrôle allié, auto, Charge sauvage, Panache, auto."
+    },
+    {
+      "q": "Niveau 6, il a encore son E. Tu entres avec Charge sauvage ?",
+      "a": "Non. Il dash hors de ta Gâchette et tu n'as plus rien pour suivre. Monte le S à distance, puis garde Charge sauvage pour sa Poursuite : tu peux la lancer pendant la Gâchette, la zone de tir te suit."
+    }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "mobalytics-samira-vs-lucian-26-19",
+    "lol-wiki-lucian",
+    "lol-wiki-samira"
+  ]
+}

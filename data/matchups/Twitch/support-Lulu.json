@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Lulu",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (53,5 % sur près de 5000 parties, ta moyenne). Lulu n'engage pas, elle casse ton all-in : attends que Fantaisie (W) et son ultime partent.",
+  "keys": [
+    "N'all-in qu'après Fantaisie (W). Prête, elle te transforme dès que tu sors d'Embuscade (Q).",
+    "Bouclier de Pix sur son ADC : attends ses 2,5 s avant Contamination (E), sinon ton burst part dedans.",
+    "Tire à ta portée max : 550 en auto, 850 sous Panique (R). Fantaisie porte à 650, la projection de son ultime à 400."
+  ],
+  "danger": "Fantaisie (W) au moment où tu sors du camouflage : 1,2 s au rang 1 sans attaque ni sort, ta vitesse réduite, et son ADC te frappe. Ton Embuscade est gâchée.",
+  "window": "Fantaisie lancée sur son ADC ou sur ton support : un peu moins de 18 s au rang 1 sans polymorph. Au 6, son ultime parti : plus de projection autour de son ADC.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Duo éclatant (Q) ralentit fortement, puis l'effet s'estompe sur 2 s, toutes les 7 s. Esquive-le de côté : s'il te touche, son ADC te rattrape et le trade tourne pour eux.",
+      "Course au niveau 2 avec ton support : première vague et les trois premiers sbires de mêlée de la deuxième. Lulu n'a pas d'engage : le niveau 2 d'avance te sert à trade, pas à fuir.",
+      "Pix à la rescousse ! (E) lancé sur toi te révèle 4 s, camouflage compris. Pix sur toi : ne lance pas Embuscade pour trader, attends que l'effet retombe.",
+      "Fantaisie sur son ADC lui donne vitesse d'attaque et de déplacement pendant 3 s au rang 1. Quand tu vois le buff, recule et laisse passer : ce trade est pour lui."
+    ],
+    "mid": [
+      "Niveau 6 : Croissance prodigieuse (R) grandit son ADC, lui donne des PV bonus et projette les ennemis à moins de 400 unités. Tire à ta portée max et tu restes hors de la projection.",
+      "Panique porte à 850, plus loin que Fantaisie (650). Sous ultime, reste à distance : pour te transformer, elle doit s'avancer vers toi.",
+      "Dragons : elle garde Fantaisie pour ta sortie de camouflage. Laisse ton engage la faire partir, ou sors quand elle l'a lancée sur quelqu'un d'autre.",
+      "Quand Lulu roam au mid, son ADC perd bouclier, polymorph et ultime. Embuscade, approche par le côté, Panique, et prends les plaques avec ton support."
+    ],
+    "late": [
+      "En teamfight, elle protège son carry avec bouclier, polymorph et ultime. Ne plonge pas sur lui en premier : tire depuis 850 sur ce qui est à portée et attends que ses sorts partent.",
+      "Fantaisie partie sur ton tank ou ton bruiser, c'est ton signal : sors d'Embuscade sur le carry, elle n'a plus que son bouclier et son ultime pour le sauver."
+    ]
+  },
+  "trading": [
+    "Trade quand Fantaisie est en cooldown : Embuscade, sors sur l'ADC, autos, Contamination, puis recule.",
+    "Bouclier de Pix sur l'ADC (2,5 s) : continue les autos pour poser le poison, mais garde Contamination pour la fin du bouclier.",
+    "Un Duo éclatant qui te touche te ralentit fortement et son ADC te rattrape. Recule dès qu'il touche, ne finis pas le trade sous ralentissement.",
+    "Ne te bats pas pendant le buff de Fantaisie sur l'ADC : recule 3 s, puis reviens quand l'effet est passé."
+  ],
+  "killWindow": [
+    "Fantaisie partie, son ADC sous la moitié de sa vie : Embuscade, sors au contact, W sur sa fuite, Contamination après le bouclier de Pix.",
+    "Niveau 6 : Fantaisie et ultime partis. Embuscade, Panique à 850 de portée : il ne lui reste que le bouclier et le ralentissement de son Q pour protéger son ADC."
+  ],
+  "enemyPlan": "Lulu ne cherche pas l'engage. Elle poke avec Duo éclatant et Pix, accélère son ADC pour gagner les trades, et attend ton entrée. Dès que tu sors du camouflage, elle te transforme avec Fantaisie et protège son ADC avec le bouclier de Pix. Au 6, son ultime sur son ADC projette tout ce qui est collé à lui.",
+  "track": [
+    { "key": "W", "why": "Polymorph : 1,2 s au rang 1 sans attaque ni sort. Prête, ta sortie d'Embuscade est gâchée. Partie, all-in." },
+    { "key": "R", "why": "PV bonus et projection autour de son ADC. Tant qu'elle l'a, tire à ta portée max, jamais au contact de lui." },
+    { "key": "E", "why": "Bouclier sur l'ADC, ou Pix qui te révèle 4 s malgré le camouflage. Attends la fin de l'effet avant Contamination ou Embuscade." }
+  ],
+  "mistakes": [
+    "Sortir d'Embuscade au contact de son ADC avec Fantaisie prête : 1,2 s sans attaque, et tes 6 s de vitesse d'attaque s'écoulent pour rien.",
+    "Lancer Contamination dans le bouclier de Pix : ton burst part dans le bouclier au lieu des PV de l'ADC.",
+    "Rester au contact de l'ADC alors que son ultime est prêt : 1 s en l'air, et ton all-in s'arrête net."
+  ],
+  "quiz": [
+    {
+      "q": "Lulu a Fantaisie (W) prête et tu es sous Embuscade. Tu sors sur son ADC ?",
+      "a": "Non. Elle te transforme dès que tu sors : 1,2 s au rang 1 sans attaque ni sort. Attends qu'elle la lance, ou tire à 850 avec Panique, hors de sa portée de 650."
+    },
+    {
+      "q": "Pix à la rescousse ! (E) te suit. Pourquoi ne pas lancer Embuscade ?",
+      "a": "Pix te révèle pendant 4 s, camouflage compris. Embuscade ne te cacherait pas : attends que l'effet retombe, puis lance-la."
+    },
+    {
+      "q": "Au 6, comment te placer face à Croissance prodigieuse (R) ?",
+      "a": "À ta portée max : la projection touche les ennemis à moins de 400 unités de l'allié grandi. À 550 en auto, ou 850 sous Panique, tu restes hors de la zone."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-lulu",
+    "wiki-stealth"
+  ]
+}

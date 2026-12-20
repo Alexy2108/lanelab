@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Caitlyn",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Elle tape plus loin que tes roquettes jusqu'au niveau 4 et pousse fort. Tu gagnes la partie (54,5 %) : garde tes sbires, au niveau 5 la portée s'inverse.",
+  "keys": [
+    "Niveaux 1 à 4, ne trade pas : ses 650 dépassent tes roquettes. Last-hit aux roquettes pour ne pas te faire pousser sous ta tour.",
+    "Reste derrière tes sbires : Pacificateur de Piltover (Q) les traverse mais ne fait que 60 % de ses dégâts après le premier.",
+    "Filet de calibre 90 (E) utilisé : elle n'a plus de recul pour fuir. Zap ! (W), Pyromâcheurs ! (E) devant elle, autos."
+  ],
+  "danger": "Un contrôle de son support, puis Piège-yordle (W) sous toi : 1,5 s d'enracinement et un Tir dans la tête de très loin. Contre Lux, Morgana ou Leona, recule d'un cran.",
+  "window": "Filet de calibre 90 parti (16 s au rang 1) : sa fuite est en cooldown. Dès le niveau 5, tes roquettes (675) dépassent ses 650 : poke-la à chaque last-hit.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 650, tes roquettes à 625. Elle te poke à chaque last-hit. Last-hit aux roquettes, de loin, et recule entre deux sbires au lieu de répondre.",
+      "Elle pousse vite pour te mettre sous ta tour. Tes roquettes touchent en zone : nettoie la vague avec elles pour garder la lane au milieu, sans vider ta mana.",
+      "Niveau 2 et 3 : ses pièges et son filet arrivent. Un piège posé sur ton chemin, contourne-le. Sous un contrôle de son support, elle pose le piège sous toi, puis enchaîne son Tir dans la tête.",
+      "Niveau 4 : tes roquettes passent à 650, à égalité. Niveau 5 : 675, tu la dépasses enfin. C'est là que tu commences à poke."
+    ],
+    "mid": [
+      "Niveau 6 : Tir chirurgical (R) part après 1 s de visée, de très loin. Un champion allié qui se place entre vous prend la balle à ta place : à bas PV, reste derrière ton support.",
+      "Niveau 9 : Flip flap ! est maxé, roquettes à 725 contre ses 650. Poke-la à chaque last-hit, elle ne peut plus te rendre la pareille aux autos.",
+      "Plaques : elle pose ses pièges devant sa tour et dans les buissons de lane. Attaque la tour par le côté où aucun piège n'est posé, et laisse ton support passer en premier.",
+      "Dragon : elle piège l'entrée de la rivière avant le fight. Ne marche pas dans un passage étroit qu'elle a pu préparer, passe derrière ton support."
+    ],
+    "late": [
+      "En teamfight, elle tape de 650 et ses pièges couvrent sa backline. Reste à portée max de tes roquettes : tu la touches sans entrer dans sa portée, même avec ses objets.",
+      "Hors Saut éclair, elle n'a qu'un recul pour fuir : le Filet de calibre 90. Quand ton équipe la plonge et qu'elle l'utilise, Zap ! et Pyromâcheurs sur son point d'arrivée."
+    ]
+  },
+  "trading": [
+    "Niveaux 1 à 4 : ne réponds pas à ses autos, tu perds l'échange de portée. Last-hit, recule, et attends qu'elle gaspille un filet ou ses pièges.",
+    "Pacificateur part après une courte charge, en ligne droite. Écarte-toi de l'axe, et garde des sbires devant toi : le second ennemi touché n'en prend que 60 %.",
+    "Filet raté ou utilisé pour avancer : 16 s au rang 1 sans recul. Zap !, Pyromâcheurs sur son chemin, autos.",
+    "Dès le niveau 5, inverse les rôles : roquette sur elle à chaque last-hit, puis recule hors de ses 650."
+  ],
+  "killWindow": [
+    "Filet de calibre 90 parti et Saut éclair absent : Zap !, Pyromâcheurs devant elle, autos. Avec un support qui contrôle, le kill passe dès le niveau 3.",
+    "Niveau 6 : elle recule bas en PV vers sa tour. Zap ! pour la ralentir, puis Super roquette de la mort ! (R) de loin."
+  ],
+  "enemyPlan": "Caitlyn veut gagner la lane avant ton niveau 5 : autos à 650 à chaque last-hit, vague poussée sous ta tour, pièges dans les buissons et sur ton chemin. Avec un support qui contrôle, elle pose le piège sous toi et place son Tir dans la tête de très loin. Elle garde son filet pour fuir quand tu all-in.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa fuite. Prête : ne la poursuis pas. Partie (16 s au rang 1), elle ne sort plus de tes Pyromâcheurs."
+    },
+    {
+      "key": "W",
+      "why": "Ses pièges suivent les contrôles de son support. Repère où ils sont posés avant d'avancer."
+    },
+    {
+      "key": "R",
+      "why": "1 s de visée avant le tir. À bas PV, reste derrière un allié : il prend la balle à ta place."
+    }
+  ],
+  "mistakes": [
+    "Répondre à ses autos aux niveaux 1 à 4 : elle tape de plus loin, tu perds chaque échange.",
+    "Te laisser pousser sous ta tour sans nettoyer la vague aux roquettes : elle prend les plaques et pose ses pièges sous ta tour.",
+    "Poursuivre une Caitlyn qui a encore son filet : elle recule, te ralentit, et tu marches dans un piège."
+  ],
+  "quiz": [
+    {
+      "q": "À quel niveau tes roquettes dépassent-elles sa portée de 650 ?",
+      "a": "Au niveau 5, avec le 3e rang de Flip flap ! (675). Au niveau 4, c'est l'égalité (650). Au niveau 9, 725 : tu la poke sans risque."
+    },
+    {
+      "q": "Son support te contrôle près de Caitlyn. À quoi t'attendre ?",
+      "a": "Un Piège-yordle sous toi : 1,5 s d'enracinement de plus, et un Tir dans la tête qu'elle peut tirer de très loin. Garde Saut éclair contre ce combo."
+    },
+    {
+      "q": "Caitlyn vient d'utiliser Filet de calibre 90 pour avancer. Que fais-tu ?",
+      "a": "Tu punis : 16 s au rang 1 sans recul. Zap !, Pyromâcheurs sur son chemin de retraite, autos."
+    }
+  ],
+  "sources": [
+    "primera-espada-mobafire-jinx-26-06",
+    "yunfang-mobafire-jinx-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lol-wiki-caitlyn",
+    "lol-wiki-jinx",
+    "lolalytics-emerald-plus"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Twitch",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Le plus joué de tes matchups ADC perdants (47,7 %) : il gagne les trades longs au poison et arrive camouflé par ton flanc. Poke de loin, vision sur tes flancs.",
+  "keys": [
+    "Roquette sur lui à chaque last-hit, puis recule : tu tapes plus loin que ses 550. Trade court, jamais long.",
+    "Embuscade (Q) : il disparaît 1 s après. Recule vers tes sbires, et Balise de contrôle au buisson : elle le révèle.",
+    "Dès son 6, Panique (R) lui donne 850 de portée pendant 6 s : recule hors de portée au lieu de rester trade."
+  ],
+  "danger": "Embuscade (Q) : camouflé, il arrive par ton flanc, sort avec de la vitesse d'attaque, et Contamination (E) fait exploser son poison. Au 6, Panique (R) tire à 850.",
+  "window": "Embuscade (Q) utilisée et Twitch visible : 16 s sans camouflage. Contamination (E) partie aussi : roquettes sur lui, et all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Une Balise de contrôle à chaque retour, posée sur le flanc de ta lane ou au buisson de rivière : elle révèle Twitch camouflé dans un rayon de 900."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550, ton minigun à 525. Roquettes sur lui quand il avance pour last-hit, minigun pour farmer. S'il lance Embuscade (Q), recule derrière tes sbires : il en sort avec de la vitesse d'attaque.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, Contamination (E) fait exploser les cumuls de Venin mortel (P) : ne prends pas ses autos sans répondre.",
+      "Trade court seulement : chaque auto ajoute un cumul de poison, et Contamination les fait exploser. Une roquette, un pas en arrière, et sors de sa portée avant qu'il ait 4 ou 5 cumuls sur toi.",
+      "Il disparaît de la lane : ping et recule vers ta tour. Camouflé, il n'est révélé qu'à 500 unités d'un champion ennemi qui le voit, ou par une Balise de contrôle à 900."
+    ],
+    "mid": [
+      "Niveau 6 : Panique (R), 6 s avec 300 de portée en plus et des tirs qui traversent tous les ennemis. À 850, il tape plus loin que tes roquettes : recule de sa ligne, pas en file derrière ton support.",
+      "Panique utilisée : 90 s de cooldown. Sa portée revient à 550 : avance, roquettes sur lui, et force le fight avec ton support.",
+      "Ta Super roquette de la mort ! (R) finit un Twitch bas qui recule à découvert. Tire avant qu'il relance Embuscade : camouflé, tu ne peux plus le viser.",
+      "Dragon et larves : il arrive camouflé par le flanc de la rivière. Balise de contrôle dans le buisson de rivière avant l'objectif, et lance tes Pyromâcheurs ! (E) sur le flanc sans vision."
+    ],
+    "late": [
+      "En teamfight, il entre camouflé par un flanc et ouvre avec Panique. Joue derrière ta frontline, et garde Pyromâcheurs et Saut éclair pour son arrivée, pas pour le premier poke.",
+      "Chaque mort d'un ennemi empoisonné lui rend Embuscade : il enchaîne les resets comme toi. Garde des Balises de contrôle près des objectifs pour le voir arriver."
+    ]
+  },
+  "trading": [
+    "Trade court gagnant : roquette sur lui quand il last-hit, puis recule. Tu tapes plus loin, il doit avancer pour répondre.",
+    "Trade long perdant : son poison s'accumule à chaque auto et Contamination les fait exploser. Sors du combat avant ses 4 ou 5 cumuls.",
+    "Contamination partie (12 s au rang 1) : il n'a plus de burst. Avance et poke, ou suis l'engage de ton support.",
+    "Il sort d'Embuscade sur toi et s'arrête pour taper : Pyromâcheurs sous lui, Zap ! (W), recule. Sans dash, il reste pris 1,5 s."
+  ],
+  "killWindow": [
+    "Embuscade en cooldown, Twitch visible et son support loin : contrôle de ton support, Pyromâcheurs sur lui, Zap !, minigun. Sans dash, il ne sort qu'au Saut éclair.",
+    "Panique utilisée et Twitch à mi-vie : roquettes sur lui, Super roquette s'il recule. Il ne peut se cacher qu'une fois Embuscade revenue."
+  ],
+  "enemyPlan": "Twitch veut t'user en trades longs : autos qui empoisonnent, Contamination à 4 ou 5 cumuls, puis recul. Il disparaît en Embuscade pour revenir par ton flanc ou ganker mid. Au 6, Panique lui donne plus de portée que toi : il tire à travers ton support et ta frontline, et chaque kill lui rend son camouflage.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Camouflage 1 s après le lancer, cooldown seulement à la fin. Disparu : recule et ping. Visible après sa sortie : 16 s sans camouflage."
+    },
+    {
+      "key": "R",
+      "why": "6 s à 850 de portée, tirs qui traversent tout. Prête : recule de sa ligne. Partie : 90 s pour forcer."
+    },
+    {
+      "key": "E",
+      "why": "Fait exploser son poison. Partie : 12 s au rang 1 sans burst, avance et poke."
+    }
+  ],
+  "mistakes": [
+    "Rester dans un trade long contre lui : son poison s'accumule et Contamination gagne l'échange.",
+    "Farmer une vague de côté sans vision quand Twitch n'est pas visible : il arrive camouflé par ton flanc.",
+    "Garder ta position face à Panique parce que d'habitude tu tapes plus loin : pendant 6 s, il tire à 850."
+  ],
+  "quiz": [
+    {
+      "q": "Twitch lance Embuscade et disparaît en lane. Que fais-tu ?",
+      "a": "Tu pings et tu recules vers tes sbires et ta tour. Il n'est révélé qu'à 500 unités de toi ou par une Balise de contrôle : ne farme pas loin de ton support."
+    },
+    {
+      "q": "Il active Panique au niveau 6. Tu continues le trade ?",
+      "a": "Non : pendant 6 s, il tire à 850, plus loin que tes roquettes, à travers tous les ennemis. Recule hors de portée et reviens après."
+    },
+    {
+      "q": "Pourquoi des trades courts seulement contre Twitch ?",
+      "a": "Chaque auto ajoute un cumul de poison et Contamination les fait exploser. Une roquette, un pas en arrière : tu gagnes le poke sans le laisser cumuler."
+    }
+  ],
+  "sources": [
+    "tapin-jinx-adc-guide-26-06",
+    "opgg-jinx-vs-twitch-26-24",
+    "lol-wiki-twitch",
+    "wiki-twitch-ability-data",
+    "wiki-stealth",
+    "lol-wiki-control-ward",
+    "emiru-jinx-to-diamond-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

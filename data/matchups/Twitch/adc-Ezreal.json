@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Ezreal",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (Wunonn) : il te poke de loin et sort de ton all-in avec son E. Sur la partie, l'un de tes meilleurs matchups (55 %) : survis, puis dépasse-le.",
+  "keys": [
+    "Farme derrière tes sbires : Tir mystique (Q) s'arrête sur le premier ennemi touché, et chaque Q réussi baisse ses cooldowns.",
+    "N'all-in qu'après Transfert arcanique (E) : son seul dash, un long cooldown, réduit à chaque Q qui touche.",
+    "Ne lui donne rien avant ton 6 : il gagne la lane, tu gagnes la partie. Farme à distance et laisse la vague venir."
+  ],
+  "danger": "Te faire user par Tir mystique (Q), puis entrer alors que Transfert arcanique (E) est prêt : il se téléporte hors de ton combo et te finit à distance.",
+  "window": "Transfert arcanique (E) utilisé pour poke ou fuir : jusqu'à 26 s au rang 1, moins 1,5 s par Q qui touche. Embuscade, sors au contact, Dose de venin (W) sur lui.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il a 550 de portée en auto comme toi, mais Tir mystique (Q) porte bien plus loin. Last-hit derrière tes sbires : le Q s'arrête sur eux et ne te touche pas.",
+      "Course au niveau 2 avec ton support : première vague et les trois premiers sbires de mêlée de la deuxième. S'ils arrivent 2 avant vous, recule : son poke double avec Flux essentiel (W).",
+      "Flux essentiel se colle au premier champion touché, sans s'arrêter sur les sbires, et reste 4 s. Avec l'orbe sur toi, recule hors de sa portée : sa prochaine auto ou son prochain sort la fait exploser.",
+      "Ne cherche pas à gagner la lane (Wunonn). Premier retour : Dague dentelée ou Pioche vers le Percepteur, et farme sans prendre son poke."
+    ],
+    "mid": [
+      "Niveau 6 : Arc térébrant (R) traverse la carte après 1 s de lancement et touche tout sur sa ligne. À bas PV, rentre à la base au lieu de rester en lane pour un dernier sbire.",
+      "Sous Panique (R), tu tires à 850 de portée, lui à 550 en auto. Sors d'Embuscade sur lui quand son E est parti : il ne peut plus te fuir qu'avec Saut éclair.",
+      "Dragons : il poke à travers la rivière avec Q et W. Arrive sous Embuscade, attends qu'il dépense son E pour se placer ou pour finir quelqu'un, puis sors sur lui.",
+      "Il garde l'avantage jusqu'à tes deux ou trois objets. D'ici là, joue les escarmouches 2v2 où son E est parti, pas les duels à distance."
+    ],
+    "late": [
+      "En teamfight, il reste loin et poke. Contourne leur frontline sous Embuscade et sors sur lui après son E : il ne lui reste que Saut éclair pour sortir.",
+      "Tu le bats en fin de partie (Wunonn). Ne force rien avant tes 3 objets : ensuite, chaque fight où tu sors sur lui hors de vue est à toi."
+    ]
+  },
+  "trading": [
+    "Trade quand il vient de rater son Q ou de le lancer sur un sbire : Embuscade, sors au contact, autos, Contamination (E), puis recule derrière ta vague.",
+    "Mauvais trade : le poursuivre. Transfert arcanique le met 475 unités plus loin, et il te poke pendant que tu reviens à pied.",
+    "Chaque sort qui te touche lui donne de la vitesse d'attaque, jusqu'à 5 cumuls de 6 s. Après deux ou trois sorts reçus, recule : son trade aux autos devient plus fort que le tien.",
+    "Entre deux last-hits, bouge de côté pour esquiver ses Q (Wunonn) : chaque Q raté lui coûte du poke et lui laisse ses cooldowns longs."
+  ],
+  "killWindow": [
+    "E parti, Ezreal sous les deux tiers de sa vie, ton support à côté : Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveau 6 : E parti, ou utilisé pour entrer sur ton support. Embuscade, Panique à 850 de portée : il ne lui reste que Saut éclair."
+  ],
+  "enemyPlan": "Ezreal veut t'user de loin avec Tir mystique et Flux essentiel, sans jamais entrer à ta portée. Chaque Q réussi raccourcit ses cooldowns et lui donne de la vitesse d'attaque. Il garde Transfert arcanique pour sortir de ton all-in, et son ultime pour finir ta fuite ou ta dernière vague à bas PV.",
+  "track": [
+    { "key": "E", "why": "Son seul dash, pour fuir ou finir. Parti, il ne peut plus sortir de ton all-in : jusqu'à 26 s au rang 1, moins s'il touche ses Q." },
+    { "key": "Q", "why": "Son poke, toutes les 5,5 s au rang 1. Chaque Q qui touche baisse ses autres cooldowns de 1,5 s." },
+    { "key": "R", "why": "Global, après 1 s de lancement. À bas PV, ne reste pas en lane tant qu'il l'a." }
+  ],
+  "mistakes": [
+    "Farmer devant tes sbires : chaque Q qui te touche baisse ses cooldowns et rapproche son prochain E.",
+    "All-in alors que son E est disponible : il se téléporte, te poke, et ton Embuscade part en cooldown pour rien.",
+    "Rester en lane à bas PV pour un dernier sbire au lieu de rentrer : son ultime te finit depuis l'autre bout de la carte."
+  ],
+  "quiz": [
+    {
+      "q": "Ezreal vient d'utiliser Transfert arcanique (E) pour poke. Que fais-tu ?",
+      "a": "Tu trades ou tu all-in : son seul dash est en cooldown, jusqu'à 26 s au rang 1 moins 1,5 s par Q qui touche. Embuscade, sors au contact, Dose de venin pour le ralentir."
+    },
+    {
+      "q": "Pourquoi farmer derrière tes sbires contre lui ?",
+      "a": "Tir mystique (Q) s'arrête sur le premier ennemi touché : le sbire devant toi prend le tir à ta place. Chaque Q qui te touche lui rend aussi ses cooldowns plus vite."
+    },
+    {
+      "q": "Niveau 7, tu es à bas PV en lane et il a son ultime. Que fais-tu ?",
+      "a": "Tu rentres à la base tout de suite. Arc térébrant (R) traverse la carte après 1 s de lancement : un dernier sbire ne vaut pas ta prime."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "champbop-adc-matchup-guide",
+    "lolalytics-emerald-plus",
+    "lol-wiki-ezreal"
+  ]
+}

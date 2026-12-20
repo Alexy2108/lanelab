@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Nautilus",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Lane très dure : une ancre qui touche et tu meurs. Pourtant ton winrate est bon (54,6 %) : bloque son engage aux Pyromâcheurs, survis, la partie se gagne après.",
+  "keys": [
+    "Derrière tes sbires, toujours : Abordage (Q) s'arrête au premier ennemi touché. Pas un pas devant ta vague.",
+    "Prends Pyromâcheurs ! (E) au niveau 2 et garde-les pour lui : lancés sur son chemin, ils l'arrêtent 1,5 s.",
+    "Niveau 6 : Grenade ASM (R) te suit jusqu'à toi, 825 de portée. Tant qu'elle est prête, reste plus loin que ça."
+  ],
+  "danger": "Abordage (Q) qui touche : il vous tire l'un vers l'autre, Coup écrasant (P) t'immobilise, Répliques (E) te ralentit, leur ADC finit. Grenade ASM (R) ne s'esquive pas.",
+  "window": "Ancre ratée : un peu moins de 14 s au rang 1, moitié moins si elle a accroché un mur. Roquettes sur leur ADC et avance avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "ghost"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : s'il a pris Abordage, il peut déjà t'engager. Reste derrière tes sbires et last-hit au minigun. Roquettes sur leur ADC seulement quand une rangée de sbires te couvre.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : c'est leur all-in. Pousse aux roquettes, prends Pyromâcheurs, et s'ils l'ont avant toi, recule hors de ses 1 150 d'ancre.",
+      "Si l'ancre te touche : Pyromâcheurs à tes pieds dès la fin de la traction, il y arrive pour son Coup écrasant. Puis Fantôme ou Saut éclair vers ta tour, pas vers leur ADC.",
+      "L'ancre qui accroche un mur lui rend la moitié de son cooldown : une ancre ratée dans un mur revient deux fois plus vite. Reste derrière tes sbires même après."
+    ],
+    "mid": [
+      "Niveau 6 : Grenade ASM te suit, porte à 825 et projette en l'air ceux qu'elle croise. Tes roquettes portent moins loin : avant de poke leur ADC, regarde à quelle distance est Nautilus.",
+      "Grenade ASM utilisée : 120 s au rang 1. C'est ta fenêtre pour poke et pousser aux roquettes, il ne lui reste que l'ancre pour engager.",
+      "Dragon et plaques : il lance son ancre depuis le brouillard. Avance derrière ton support et ton jungler : l'ancre s'arrête sur le premier de tes alliés qu'elle touche.",
+      "Fantôme te sert à sortir de sa portée après son engage, ou à kiter quand il fonce sur toi. Ne le gaspille pas pour poursuivre un kill en lane."
+    ],
+    "late": [
+      "En teamfight, il ouvre à Grenade ASM sur toi ou à l'ancre sur le premier qui dépasse. Reste derrière ta frontline, et garde Pyromâcheurs pour son arrivée.",
+      "Ultime parti, il ne lui reste que l'ancre pour engager à distance. S'il est la cible la plus proche, tape-le aux roquettes : l'éclaboussure touche ceux qui sont derrière lui."
+    ]
+  },
+  "trading": [
+    "Ancre partie : roquettes sur leur ADC à chaque last-hit, et pousse. Sans ancre, il doit marcher jusqu'à toi pour placer Coup écrasant.",
+    "Il marche vers toi : Pyromâcheurs sur son chemin, Zap ! (W) et recule. Il ne t'atteint qu'en passant par le piège.",
+    "Ancre prête : last-hit au minigun derrière tes sbires, jamais aux roquettes depuis le bord de ta vague.",
+    "L'ancre accroche ton support : Nautilus et lui se rejoignent à mi-chemin. Pyromâcheurs à cet endroit, puis Zap ! sur leur ADC s'il suit."
+  ],
+  "killWindow": [
+    "Ancre ratée et Grenade ASM en cooldown : leur botlane n'a plus d'engage. All-in sur leur ADC avec ton support, Pyromâcheurs sur la cible, Zap !, autos.",
+    "Nautilus pris dans tes Pyromâcheurs loin de son ADC : il encaisse trop pour mourir. Tourne-toi vers leur ADC s'il est à portée, sinon recule."
+  ],
+  "enemyPlan": "Nautilus veut une ancre sur toi : il attend derrière son ADC ou dans le buisson que tu sortes de ta vague, puis ancre, Coup écrasant, Répliques, et leur ADC finit. Au niveau 6, il n'a plus besoin de viser : Grenade ASM te suit jusqu'à toi. Il sait que tes Pyromâcheurs l'arrêtent : il attend que tu les lances pour engager.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Prête : derrière tes sbires. Ratée : un peu moins de 14 s au rang 1, moitié moins si elle a touché un mur."
+    },
+    {
+      "key": "R",
+      "why": "Ne s'esquive pas, 825 de portée. Prête : reste hors de portée. Utilisée (120 s au rang 1) : poke et pousse."
+    }
+  ],
+  "mistakes": [
+    "Lancer Pyromâcheurs pour poke : il attend ce moment pour l'ancre, et tu n'as plus rien pour l'arrêter pendant 24 s au rang 1.",
+    "Poke leur ADC à moins de 825 de Nautilus après son niveau 6 : Grenade ASM part et tu ne peux pas l'esquiver.",
+    "Brûler Fantôme pour poursuivre un kill en lane : c'est ta sortie après son engage."
+  ],
+  "quiz": [
+    {
+      "q": "Nautilus a son ultime, tu veux poke leur ADC. Que vérifies-tu ?",
+      "a": "Ta distance à Nautilus. Grenade ASM porte à 825 et te suit, tes roquettes portent moins loin au niveau 6. Plus près, elle part et tu ne l'esquives pas."
+    },
+    {
+      "q": "Niveau 2 : W ou E contre Nautilus ?",
+      "a": "E. Lancés sur son chemin quand il fonce, les Pyromâcheurs l'enracinent 1,5 s : son all-in s'arrête avant d'arriver sur toi."
+    },
+    {
+      "q": "L'ancre de Nautilus te touche. Que fais-tu ?",
+      "a": "Pyromâcheurs à tes pieds dès la fin de la traction : il arrive dessus pour son Coup écrasant. Puis Fantôme ou Saut éclair vers ta tour, pas vers leur ADC."
+    }
+  ],
+  "sources": [
+    "primera-espada-mobafire-jinx-26-06",
+    "yunfang-mobafire-jinx-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-jinx-vs-nautilus-26-24",
+    "lol-wiki-nautilus",
+    "lolalytics-emerald-plus"
+  ]
+}

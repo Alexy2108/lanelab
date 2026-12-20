@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "KogMaw",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Matchup équilibré (Wunonn), 50,6 % sur près de 1300 parties. Tu gagnes les autos tant que son W est en cooldown : son Barrage décide de chaque trade.",
+  "keys": [
+    "Trade aux autos quand Barrage bio-arcanique (W) est en cooldown : tu tapes à 550, lui à 500, et il n'a aucun dash.",
+    "Il lance son W : recule, ou Embuscade (Q) et attends 8 s sous camouflage qu'il retombe, puis all-in (Wunonn).",
+    "Sous 40 % de tes PV max, sors de la portée d'Artillerie vivante (R) : ses dégâts doublent sur toi."
+  ],
+  "danger": "Barrage bio-arcanique (W) : 8 s avec plus de portée que toi et des dégâts sur tes PV max. Bave caustique (Q) réduit ton armure en plus : ne trade jamais pendant son W.",
+  "window": "Barrage bio-arcanique (W) terminé : il retombe à 500 de portée, toi à 550, et il n'a aucun dash. Sors d'Embuscade (Q) sur lui avant que son W revienne.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Tu tapes à 550, lui à 500 : trade aux autos (Wunonn), surtout quand il avance pour un last-hit. Bave caustique (Q) s'arrête sur le premier ennemi touché : reste derrière tes sbires.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux, trade sous Embuscade avec Contamination (E) : sans dash, il ne recule qu'à pied.",
+      "Dès qu'il a Barrage bio-arcanique (W), il tape de plus loin que toi pendant 8 s, 130 de portée en plus au rang 1. Recule, ou camoufle-toi et attends qu'il retombe.",
+      "Limon du Néant (E) laisse une traînée qui ralentit pendant 3 s. Ne la traverse pas pour finir un trade : contourne-la par le côté."
+    ],
+    "mid": [
+      "Niveau 6 : Artillerie vivante (R) tire de très loin, avec des dégâts doublés sur une cible sous 40 % de ses PV max. À bas PV, recule hors de portée au lieu de rester farmer.",
+      "Son R ne révèle pas les champions camouflés : sous Embuscade, il ne te voit pas venir. Flanque-le quand son W est terminé, Panique (R) à 850 de portée : il n'a aucun dash.",
+      "Surprise d'Icathia (P) : après sa mort, il reste 4 s actif et plus rapide, puis explose en dégâts bruts autour de lui. Éloigne-toi de son corps.",
+      "Dragons : il tape l'objectif et ton équipe de loin sous W. Arrive sous Embuscade et attends la fin de son W pour sortir sur lui."
+    ],
+    "late": [
+      "Il te bat en duel à objets égaux (LewisTheRat) : ne le prends pas de face. En teamfight, cible-le en premier depuis le flanc, quand son W est terminé.",
+      "Il reste derrière sa frontline, protégé par son support. Contourne-le sous Embuscade : tes tirs de Panique traversent sa frontline et le touchent."
+    ]
+  },
+  "trading": [
+    "Bon trade : son W en cooldown. Sors d'Embuscade au contact, autos, Contamination (E), puis recule avant son retour.",
+    "Mauvais trade : l'échange pendant son W. Il tape de plus loin, et chaque auto ajoute des dégâts sur tes PV max.",
+    "Bave caustique (Q) te touche : ton armure et ta résistance magique baissent pendant 4 s. Recule pendant ce temps plutôt que de lancer un échange.",
+    "Il lance son W : Embuscade et attends 8 s sous camouflage (Wunonn), puis sors sur lui avec la vitesse d'attaque."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : W terminé, Kog'Maw sous la moitié de sa vie, contrôle de ton support sur lui. Embuscade, autos, Dose de venin (W) sur sa fuite, Contamination : sans dash, il ne fuit qu'à pied.",
+    "Niveau 6 : W terminé et son support loin. Embuscade sur le flanc, Panique à 850 de portée. Recule ensuite de son corps : il explose 4 s après sa mort."
+  ],
+  "enemyPlan": "Kog'Maw veut trader pendant son Barrage bio-arcanique : 8 s où il tape de plus loin que toi, avec des dégâts sur tes PV max. Il réduit ton armure avec Bave caustique et te ralentit avec Limon du Néant. Au 6, il finit les cibles basses de très loin avec Artillerie vivante. Il n'a aucun dash et compte sur son support pour le protéger.",
+  "track": [
+    {
+      "key": "W",
+      "why": "8 s de portée en plus et de dégâts sur tes PV max. Actif, recule ou camoufle-toi. Terminé, c'est ton moment."
+    },
+    {
+      "key": "R",
+      "why": "Tirs de très loin, doublés sous 40 % de tes PV max. À bas PV, sors de sa portée."
+    },
+    {
+      "key": "E",
+      "why": "Traînée qui ralentit 3 s. Partie, il ne peut plus te ralentir pendant ton entrée ou ta fuite."
+    }
+  ],
+  "mistakes": [
+    "Rester dans l'échange pendant son W : il tape de plus loin et chaque auto pèse sur tes PV max.",
+    "Rester farmer à bas PV dans la portée de son R : sous 40 % de tes PV max, ses tirs doublent.",
+    "Poursuivre sur son corps après le kill : il explose en dégâts bruts 4 s après sa mort."
+  ],
+  "quiz": [
+    {
+      "q": "Kog'Maw lance Barrage bio-arcanique (W). Que fais-tu ?",
+      "a": "Tu recules, ou Embuscade et tu attends 8 s sous camouflage qu'il retombe (Wunonn). Ensuite, sors sur lui : sans W, il tape de moins loin que toi."
+    },
+    {
+      "q": "Tu viens de le tuer. Pourquoi reculer ?",
+      "a": "Surprise d'Icathia (P) : il reste 4 s actif après sa mort, puis explose en dégâts bruts autour de lui."
+    },
+    {
+      "q": "Niveau 6, tu es sous 40 % de tes PV max et tu farmes. Quel danger ?",
+      "a": "Artillerie vivante (R) : elle tire de très loin, et ses dégâts doublent sous 40 % des PV max. Recule hors de portée avant de reprendre le farm."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-kogmaw"
+  ]
+}

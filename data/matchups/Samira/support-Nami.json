@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Nami",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile, et ton winrate suit (53 %) : Nami n'a que sa bulle pour arrêter ton entrée avant le 6, et ton Tourbillon la détruit. Bulle partie, l'all-in est à vous.",
+  "keys": [
+    "Garde Tourbillon de lame (W) pour Prison aqueuse (Q) : la bulle met environ 1 s à tomber, lance-le quand elle arrive.",
+    "Bulle partie, 12 s au rang 1 : avant le 6, elle n'a plus aucun contrôle dur. C'est là que tu entres.",
+    "Après le 6, Raz-de-marée (R) te projette et coupe ta Gâchette : attends la vague ou garde ton Tourbillon pour elle."
+  ],
+  "danger": "Prison aqueuse (Q) sur ta Charge sauvage (E) : 1,5 s en l'air au milieu d'eux, Gâchette coupée, et leur ADC tape avec sa Bénédiction de l'Aquamancienne (E).",
+  "window": "Bulle détruite ou ratée : 12 s au rang 1 sans contrôle dur avant son niveau 6. Niveau 2 si ton support engage, sinon niveau 3 avec ton Tourbillon.",
+  "setup": {
+    "runes": "conqueror-inspiration",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Flux et reflux (W) rebondit entre vous et eux, il soigne ses alliés et blesse les ennemis. Ne reste pas au contact de ton support quand elle le lance sur lui, le rebond suivant est pour toi.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, le 2v2 est pour vous. Entre en deuxième, quand la bulle est partie sur ton support ou dans le vide.",
+      "Niveau 3 : Tourbillon de lame (W) détruit la bulle, Flux et reflux et la vague. La bulle tombe environ 1 s après son lancer : attends qu'elle arrive sur toi pour tourner.",
+      "Bénédiction de l'Aquamancienne (E) renforce les 3 prochains coups de leur ADC avec un ralentissement. Quand il la porte, recule : il gagne le trade court."
+    ],
+    "mid": [
+      "Niveau 6 : Raz-de-marée (R) part de très loin, projette et ralentit fort tous ceux qu'il touche. Il coupe ta Gâchette : bulle déjà partie, garde ton Tourbillon pour la vague.",
+      "Bulle et vague parties, leur bot n'a plus rien contre ta Gâchette : monte le rang S, Charge sauvage sur l'ADC ou sur Nami, Gâchette sur les deux.",
+      "Nami n'a aucun dash. Si elle est la plus proche, tue-la d'abord : le kill recharge ta Charge sauvage pour aller chercher l'ADC.",
+      "Avant chaque dragon, sa vague ouvre leur engage ou coupe le tien. Ne lance pas ta Gâchette avant de l'avoir vue partir."
+    ],
+    "late": [
+      "En teamfight, elle garde la bulle pour la première ruée sur son ADC. Laisse ton tank ou ton engage la prendre, puis entre.",
+      "Si elle garde Raz-de-marée, lance ton Tourbillon sur la vague avant ta Gâchette : pendant la Gâchette, tu ne peux plus le lancer."
+    ]
+  },
+  "trading": [
+    "Trade quand la bulle est partie : Panache (Q), auto, Panache, recule. Sans bulle, elle ne punit pas ton avancée.",
+    "Pas de trade contre un ADC qui porte sa Bénédiction : 3 coups qui ralentissent et ajoutent des dégâts magiques. Recule le temps du buff.",
+    "Ses soins de Flux et reflux effacent les petits pokes : cherche un all-in court sur une bulle ratée plutôt qu'un échange de poke qu'elle soigne."
+  ],
+  "killWindow": [
+    "Avant le 6 : bulle partie ou détruite, ton support contrôle l'un des deux. Elle n'a ni dash ni second contrôle dur, l'all-in tue.",
+    "Après le 6 : bulle et vague parties. Tue Nami si elle est la plus proche, puis Charge sauvage rechargée sur l'ADC et nouvelle Gâchette."
+  ],
+  "enemyPlan": "Nami veut gagner la lane au poke : Flux et reflux qui rebondit, un ADC renforcé par sa Bénédiction qui te ralentit, et des soins pour que tu n'aies jamais l'avantage. Elle garde Prison aqueuse pour ta Charge sauvage : la bulle te suspend en l'air et coupe ta Gâchette. Au 6, Raz-de-marée sert à repousser ton entrée ou à lancer leur all-in.",
+  "track": [
+    { "key": "Q", "why": "Son seul contrôle avant le 6. Partie, 12 s au rang 1 pour entrer sans finir en l'air." },
+    { "key": "R", "why": "Projette et coupe ta Gâchette. Tant qu'elle l'a, garde ton Tourbillon pour la vague." },
+    { "key": "E", "why": "Leur ADC porte la Bénédiction : 3 coups qui ralentissent. Recule le temps du buff, puis reviens." }
+  ],
+  "mistakes": [
+    "Lancer Tourbillon dès qu'elle lance la bulle : elle met environ 1 s à tomber, ton Tourbillon ne dure que 0,75 s.",
+    "Charge sauvage sur l'ADC alors que Nami a sa bulle : 1,5 s en l'air au milieu d'eux, sans Gâchette.",
+    "Échanger du poke pendant toute la lane : ses soins gagnent les échanges longs, ton avantage est l'all-in."
+  ],
+  "quiz": [
+    { "q": "Quand lances-tu Tourbillon de lame contre Prison aqueuse (Q) ?", "a": "Quand la bulle arrive sur toi, pas quand Nami la lance : elle met environ 1 s à tomber et ton Tourbillon ne dure que 0,75 s." },
+    { "q": "Quels sorts de Nami coupent ta Gâchette infernale ?", "a": "Prison aqueuse (1,5 s en l'air) et Raz-de-marée (projection). Ton Tourbillon détruit les deux, mais tu ne peux pas le lancer pendant la Gâchette." },
+    { "q": "Niveau 7, bulle et vague parties, Nami devant son ADC. Qui vises-tu ?", "a": "Nami d'abord : elle n'a aucun dash. Le kill recharge ta Charge sauvage, tu fonces sur l'ADC et tu relances la Gâchette." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-nami",
+    "wiki-samira-blade-whirl",
+    "lol-wiki-channel"
+  ]
+}

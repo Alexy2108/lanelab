@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Corki",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane à égalité à 15 min, mais 48,4 % : son poke et son scaling gagnent plus tard. Prends ton avance en lane, à chaque Valkyrie (W) qu'il gaspille.",
+  "keys": [
+    "Reste derrière tes sbires : ses missiles de Barrage de projectiles (R) explosent sur le premier ennemi touché.",
+    "Entre après sa Valkyrie (W) : 20 s au rang 1 sans dash, et aucun contrôle dur pour t'arrêter.",
+    "Garde Tourbillon de lame (W) pour la grosse Bertha ou pour couvrir ton entrée, pas pour un missile normal."
+  ],
+  "danger": "Le poke à distance : Bombe au phosphore (Q, 825 de portée) et jusqu'à 4 missiles stockés de Barrage de projectiles (R). Tu arrives au 6 à mi-vie et il refuse ton all-in.",
+  "window": "Valkyrie (W) utilisée pour trade ou fuir : 20 s au rang 1. Il n'a ni dash ni contrôle dur, Charge sauvage (E) le colle et ta Gâchette infernale (R) le finit.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : sa portée d'attaque est de 550, la tienne de 500, et sa Bombe au phosphore (Q) porte à 825. Farm derrière ta ligne de sbires au Panache (Q), ne t'avance pas pour un last-hit sous sa bombe.",
+      "Course au niveau 2 : tant qu'il n'a pas Valkyrie (W), il n'a aucun dash. Si ton support a un engage et que vous arrivez au 2 en premier, suis son contrôle : auto, Charge sauvage (E), Q, auto.",
+      "Niveau 3 et après : quand il lance Valkyrie pour venir trade avec Gatling (E), ne recule pas. Il atterrit à ta portée sans fuite : Charge sauvage sur lui, Panache, autos, ton vol de vie gagne l'échange.",
+      "Son Gatling réduit ton armure et ta résistance magique pendant le trade de près. Sors du cône par le côté au lieu de rester devant lui à échanger des autos."
+    ],
+    "mid": [
+      "Niveau 6 : Barrage de projectiles (R) a 2 s de cooldown, 4 missiles stockés au maximum, et chaque troisième est une grosse Bertha au rayon plus large. Compte-les : missiles vidés, chacun revient en 20 s.",
+      "Ses autos sur toi rechargent ses missiles plus vite. Ne lui laisse pas les échanges aux autos à distance : chaque auto qu'il te met te vaut un missile de plus.",
+      "Au 6, monte ton rang S au Panache et aux autos, puis entre quand sa Valkyrie est partie. Sans elle, il ne sort de ta Gâchette infernale (R) qu'à pied ou au Saut éclair.",
+      "Avant un dragon, il poke de loin à la bombe et aux missiles. Passe par le côté du mur, hors de sa ligne de tir, et entre avec ton support plutôt que d'attendre sous la pluie de missiles."
+    ],
+    "late": [
+      "En teamfight, il tire de loin et garde Valkyrie pour s'échapper quand tu arrives. Attends que son dash parte, ou que ton équipe le force à l'utiliser, puis Charge sauvage et Gâchette.",
+      "Il fait beaucoup de dégâts sans s'approcher. Entre par le côté plutôt qu'en face de sa ligne de tir, et lance le Tourbillon quand une bombe ou une grosse Bertha arrive pendant ton entrée."
+    ]
+  },
+  "trading": [
+    "Trade perdant : rester à 500-550 de lui et échanger des autos. Il a plus de portée, sa bombe et ses missiles, et ses autos rechargent son ultime.",
+    "Trade gagnant : il lance Valkyrie pour trade de près. Réponds tout de suite, auto, Charge sauvage, Panache, auto : il ne peut plus repartir.",
+    "Ton Tourbillon bloque sa bombe, ses missiles et ses autos, pas les balles de son Gatling. Garde-le pour la grosse Bertha qui arrive pendant ton entrée, pas pour une bombe au niveau 2.",
+    "Panache porte à 950 : pose-le quand il s'avance pour un last-hit et que son Q vient d'être lancé sur la vague."
+  ],
+  "killWindow": [
+    "Valkyrie partie et lui à portée de Charge sauvage (600) : auto, E, Q, auto. Sans dash ni contrôle dur, il ne fuit qu'à pied ou au Saut éclair.",
+    "Niveau 6 : Valkyrie partie, missiles vidés sur la vague ou sur ton support, ton rang S monté. Gâchette : il n'a rien pour te couper.",
+    "Un contrôle de ton support le touche alors que sa Valkyrie est prête : entre quand même. Ton passif te fait sauter dessus, et tant qu'il est immobilisé il ne peut pas dasher."
+  ],
+  "enemyPlan": "Corki veut gagner la lane sans jamais se battre de près : bombe et missiles depuis l'arrière de ses sbires, puis des autos à 550 qui rechargent son ultime. Il garde Valkyrie pour fuir ton entrée. S'il voit ton W ou ta Charge sauvage partir, il dash sur toi avec Gatling pour un trade court. Plus la partie dure, plus ses dégâts à distance comptent.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son seul dash. Prêt, il sort de ta Gâchette. Utilisé, tu as 20 s au rang 1 pour entrer, il n'a aucun contrôle dur."
+    },
+    {
+      "key": "R",
+      "why": "Son poke principal, jusqu'à 4 missiles stockés. Vidés, chacun revient en 20 s : c'est le moment d'avancer."
+    },
+    {
+      "key": "Q",
+      "why": "Bombe de zone à 825 qui te révèle. Lancée sur la vague, il n'a plus de poke court pendant quelques secondes : avance au Panache."
+    }
+  ],
+  "mistakes": [
+    "Entrer avec Charge sauvage alors que sa Valkyrie est prête : il dash hors de portée et te poke pendant que ton E recharge.",
+    "Farmer hors de l'abri de tes sbires : chaque missile te touche directement au lieu d'exploser sur un sbire devant toi.",
+    "Gaspiller Tourbillon de lame sur une bombe en début de lane : il te manque ensuite pour couvrir ton entrée sous ses missiles."
+  ],
+  "quiz": [
+    {
+      "q": "Ton Tourbillon de lame (W) bloque-t-il le Gatling (E) de Corki ?",
+      "a": "Non. Il détruit sa Bombe au phosphore, ses missiles et ses autos, mais les balles de Gatling ne sont pas des projectiles. Contre le Gatling, sors du cône par le côté."
+    },
+    {
+      "q": "Corki lance Valkyrie (W) pour venir te trade de près. Que fais-tu ?",
+      "a": "Tu réponds tout de suite : auto, Charge sauvage, Panache, auto. Son dash a 20 s de cooldown au rang 1 et il n'a aucun contrôle dur : il ne peut plus repartir."
+    },
+    {
+      "q": "Il vient de tirer ses 4 missiles sur la vague. Pourquoi c'est ton moment ?",
+      "a": "Chaque missile revient en 20 s, un peu plus vite s'il te touche aux autos. Pendant ce temps, son poke à distance se limite à sa bombe : avance et prends tes sbires, ou entre si sa Valkyrie est partie."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "mobalytics-samira-vs-corki-26-24",
+    "mobafire-saiyan-samira",
+    "lol-wiki-corki",
+    "wiki-corki-missile-barrage",
+    "wiki-corki-valkyrie",
+    "lol-wiki-samira"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Jhin",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Lane pénible avant le 6, matchup favorable sur la partie (Wunonn, 53 % sur plus de 7000 parties). Jhin n'a aucun dash : punis ses rechargements.",
+  "keys": [
+    "Trade sous Embuscade (Q) juste après sa 4e balle : Murmure (P) recharge 2,5 s, il ne peut plus attaquer.",
+    "Un dégât de Jhin, de son support ou d'un piège te marque 4 s : sors de l'axe de Floraison mortelle (W).",
+    "Au 6, flanque-le pendant Rappel de rideau (R) : s'il bouge, son ultime s'arrête. Panique (R) le punit."
+  ],
+  "danger": "Floraison mortelle (W) après un sort de son support ou un piège-lotus : racine de 1,25 s au rang 1, puis sa 4e balle et le combo du support. Sans dash, tu prends tout.",
+  "window": "Pendant les 2,5 s de rechargement après sa 4e balle, ou après un W raté (un peu moins de 12 s sans racine). Au 6, quand il canalise son ultime près du fight.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q), puis compte ses balles. Il en a 4, et la 4e crit toujours, plus fort sur une cible entamée. Avance pour last-hit quand il vient de la tirer, recule quand elle est chargée.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Grenade dansante (Q) frappe plus fort après chaque sbire qu'elle tue : écarte-toi des sbires bas de vie.",
+      "Dès qu'il a Public captif (E), ses pièges-lotus sont invisibles dans les buissons. Un piège déclenché te ralentit 2 s et te marque pour sa racine : n'entre jamais dans un buisson de lane sans vision.",
+      "Avec Nautilus, Leona ou Thresh à côté de lui, chaque contrôle du support est suivi du W. Contre ces duos, reste derrière tes sbires et laisse-les pousser jusqu'au niveau 6."
+    ],
+    "mid": [
+      "Niveau 6 : Rappel de rideau (R) tire 4 balles de très loin, chacune te ralentit fortement et la 4e crit. À bas PV, ne fuis pas en ligne droite dans son champ de tir : change de direction entre deux balles.",
+      "Pendant qu'il canalise, il ne peut pas bouger sans couper son ultime. S'il le lance près du fight, contourne-le sous Embuscade et sors à 850 de portée avec Panique : il n'a aucun dash.",
+      "Avant chaque dragon, il pose des pièges dans les buissons de rivière. Arrive sous Embuscade par un autre chemin, et laisse ton support ou une balise de contrôle passer devant toi.",
+      "Quand son support roam, Jhin reste sans allié et sans dash en lane. Embuscade, approche par le côté, Panique : il ne peut fuir qu'à pied ou avec Saut éclair."
+    ],
+    "late": [
+      "En teamfight, il reste loin derrière pour tirer W et ultime. Contourne leur frontline sous Embuscade et sors sur lui : sans dash, c'est souvent ton premier reset.",
+      "Chaque kill de Jhin fait fleurir un piège-lotus sur le cadavre. Ne passe pas sur le corps d'un allié qu'il vient de tuer pour chasser."
+    ]
+  },
+  "trading": [
+    "Bon trade : sa 4e balle part sur un sbire ou sur ton support. Embuscade, sors au contact, autos pendant les 2,5 s de rechargement, Contamination (E), puis recule.",
+    "Mauvais trade : avancer quand sa 4e balle est chargée. Elle crit toujours et frappe plus fort sur une cible entamée, il gagne l'échange.",
+    "Après un critique, il gagne de la vitesse pendant 2 s. Ne le poursuis pas à pied : Dose de venin (W) sur sa fuite, puis Contamination quand il sort de portée.",
+    "W de Jhin raté ou lancé sur la vague : il ne peut plus te tenir pendant un peu moins de 12 s. Avance, prends tes sbires et cherche le trade."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : W parti, contrôle de son support utilisé, Jhin sous les deux tiers de sa vie. Embuscade, sors pendant son rechargement, W sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveau 6 : il canalise Rappel de rideau ou il vient de rater son W. Embuscade sur le flanc, Panique à 850 de portée. Vérifie son Saut éclair avant : il n'a aucun dash, seulement la vitesse de ses critiques."
+  ],
+  "enemyPlan": "Jhin veut te poke avec sa 4e balle et sa grenade qui rebondit sur les sbires, puis te tenir avec son W dès que son support ou un piège te touche. Il piège les buissons pour préparer la racine. Au 6, il ultime de loin pour finir une cible entamée. Il sait qu'il n'a aucune fuite : il garde son support entre vous deux.",
+  "track": [
+    { "key": "W", "why": "Sa seule immobilisation. Partie ou ratée, il ne peut plus te tenir sur place pendant un peu moins de 12 s : c'est le moment d'avancer." },
+    { "key": "P", "why": "4 balles, puis 2,5 s de rechargement. Sa 4e partie, il ne peut plus attaquer : sors d'Embuscade à ce moment." },
+    { "key": "R", "why": "Il canalise sans bouger et ralentit à chaque balle. Prêt, ne fuis pas en ligne droite à bas PV. En cours, flanque-le." }
+  ],
+  "mistakes": [
+    "Trade quand sa 4e balle est chargée : le critique et ses dégâts sur PV manquants gagnent l'échange pour lui.",
+    "Rester dans l'axe de son W après un sort de son support ou un piège : racine, 4e balle, et tout le combo du support derrière.",
+    "Traverser un buisson de lane ou de rivière sans vision : un piège-lotus invisible te ralentit et prépare sa racine."
+  ],
+  "quiz": [
+    {
+      "q": "Jhin vient de tirer sa 4e balle sur un sbire. Que fais-tu ?",
+      "a": "Tu trades : Murmure recharge pendant 2,5 s et il ne peut plus attaquer. Embuscade, autos, Contamination, puis tu recules avant la fin du rechargement."
+    },
+    {
+      "q": "Sa Floraison mortelle (W) te tient sur place alors que Jhin n'a pas encore tiré sur toi. Pourquoi ?",
+      "a": "Un dégât de son support, ou un piège-lotus, te marque pendant 4 s. La balle enracine toute cible marquée. Après un sort de son support, sors de son axe tout de suite."
+    },
+    {
+      "q": "Niveau 6, il canalise Rappel de rideau (R) près du fight. Que fais-tu ?",
+      "a": "Tu le contournes sous Embuscade. S'il bouge, son ultime s'arrête. Sors à 850 de portée avec Panique : il n'a aucun dash, seulement Saut éclair."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-jhin"
+  ]
+}

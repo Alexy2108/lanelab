@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Nautilus",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré, winrate dans ta moyenne (52,8 %) : ton Tourbillon bloque son ancre, mais Grenade ASM ne se bloque pas et coupe ta Gâchette. Attends son ultime.",
+  "keys": [
+    "Avant le niveau 3, reste derrière tes sbires : Abordage (Q) s'arrête sur le premier ennemi touché.",
+    "Tourbillon de lame (W) détruit l'ancre : lance-le quand elle vole. Ratée ou détruite, 14 s au rang 1 sans engage.",
+    "Pas de Gâchette tant qu'il a Grenade ASM (R) : elle te poursuit, ne se bloque pas et te projette."
+  ],
+  "danger": "Grenade ASM (R) pendant ta Gâchette : ciblée, ton Tourbillon ne l'arrête pas, projection puis étourdissement. Avant le 6, c'est son Abordage (Q) sur toi.",
+  "window": "Ancre détruite ou ratée dans le vide (14 s au rang 1) : leur bot n'a plus d'engage. Après le 6, attends aussi sa Grenade ASM, puis Gâchette sur l'ADC.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes si leur mid a aussi des contrôles, comme le prévoit le guide contre Nautilus."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : sa première auto sur toi applique Coup écrasant (P), une racine courte qui bloque ta Charge sauvage (E). Ne le laisse pas arriver au contact pour un dernier coup.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est ancre, auto qui racine, Répliques (E). S'ils l'ont avant vous, recule derrière ta vague.",
+      "Niveau 3 : Tourbillon de lame (W) détruit Abordage. Il ne peut ni bouger ni attaquer pendant que l'ancre vole : ratée, il reste devant ton support sans engage.",
+      "Son ancre touche ton support ? N'entre pas tout de suite : laisse passer son auto et ses Répliques, puis entre sur l'ADC qui avance pour finir."
+    ],
+    "mid": [
+      "Niveau 6 : Grenade ASM (R) poursuit sa cible, projette tout ce qu'elle traverse et l'étourdit à l'arrivée. Ton Tourbillon ne l'arrête pas : attends qu'elle parte.",
+      "Grenade ASM utilisée (120 s au rang 1), sur toi ou sur ton support : il ne lui reste que l'ancre pour couper ta Gâchette. Ancre aussi partie, monte le S et entre sur l'ADC.",
+      "Coup écrasant et Répliques ne coupent pas ta Gâchette : une racine et des ralentissements. Une fois la Gâchette lancée, seules l'ancre et l'ultime t'arrêtent.",
+      "Avant chaque dragon, compte ses deux engages, ancre et Grenade ASM. Les deux disponibles : ne te montre pas en premier dans la rivière."
+    ],
+    "late": [
+      "En teamfight, il garde l'ancre ou l'ultime pour toi. Laisse son ultime partir sur ton tank ou ton engage, puis entre par le côté sur l'ADC.",
+      "Il est tank : ne gâche pas ta Gâchette sur lui. Ta cible est l'ADC ou le mid, et Nautilus seulement après un reset."
+    ]
+  },
+  "trading": [
+    "Ne trade pas sur Nautilus, il encaisse. Tes Panache (Q) vont sur l'ADC, et quand Nautilus avance pour son auto qui racine, recule d'un pas.",
+    "Ancre ratée : c'est ton trade sur l'ADC. Il lui reste Coup écrasant et Répliques, qui ralentissent sans couper ta Gâchette.",
+    "Ancre qui touche un mur : il avance et récupère la moitié du cooldown. Ce n'est pas une vraie fenêtre, attends la prochaine ancre ratée dans le vide."
+  ],
+  "killWindow": [
+    "Avant le 6 : ancre détruite ou ratée, ton support contrôle l'ADC. Auto, Charge sauvage, Panache, auto : il ne reste à Nautilus que sa racine d'auto et un ralentissement.",
+    "Après le 6 : Grenade ASM partie et ancre en cooldown. Monte le S, Gâchette sur l'ADC, Barrière pour encaisser l'auto qui racine."
+  ],
+  "enemyPlan": "Nautilus veut t'attraper avant ton Tourbillon : ancre depuis le buisson ou entre tes sbires au niveau 2, auto qui racine, Répliques, et son ADC finit. Ensuite, il garde l'ancre pour ta ruée et Grenade ASM pour ta Gâchette, parce que ton Tourbillon ne l'arrête pas. Avec un mid à contrôle, il prépare les ganks de son jungler sur toi.",
+  "track": [
+    { "key": "R", "why": "Impossible à bloquer, elle coupe ta Gâchette. Partie, 120 s au rang 1 : c'est ton moment." },
+    { "key": "Q", "why": "Ton Tourbillon la détruit. Ratée dans le vide ou détruite, 14 s au rang 1 sans engage. Sur un mur, moitié moins." },
+    { "key": "P", "why": "Sa première auto sur toi t'enracine : pas de Charge sauvage pendant ce temps. Elle ne revient pas tout de suite sur toi." }
+  ],
+  "mistakes": [
+    "Lancer la Gâchette alors qu'il a son ultime : projection, étourdissement, et tes tirs s'arrêtent.",
+    "Rester dans l'axe du buisson avant le niveau 3 : sans Tourbillon, l'ancre te prend et la lane bascule.",
+    "Gâcher ton Tourbillon sur un poke de l'ADC, puis prendre l'ancre juste après."
+  ],
+  "quiz": [
+    { "q": "Quel sort de Nautilus ton Tourbillon de lame (W) ne bloque-t-il pas ?", "a": "Grenade ASM (R) : elle poursuit sa cible et ne se détruit pas comme un projectile. Attends qu'elle parte avant ta Gâchette." },
+    { "q": "Son Abordage (Q) touche un mur. Tu as 14 s de fenêtre ?", "a": "Non : sur un mur, l'ancre lui rend la moitié du cooldown. La vraie fenêtre, c'est une ancre détruite ou ratée dans le vide." },
+    { "q": "L'auto de Nautilus t'enracine pendant ta Gâchette. Elle s'arrête ?", "a": "Non, une racine ne coupe pas la Gâchette. Elle t'empêche seulement d'utiliser Charge sauvage pendant sa durée." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-nautilus",
+    "wiki-projectile",
+    "wiki-samira-blade-whirl",
+    "lol-wiki-channel",
+    "lol-wiki-root"
+  ]
+}

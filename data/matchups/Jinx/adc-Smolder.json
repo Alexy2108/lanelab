@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Smolder",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane à prendre : il est faible avant ses cumuls, tes roquettes portent plus loin. Winrate correct (53,2 %), mais il scale : prends l'avance avant 125 cumuls.",
+  "keys": [
+    "Roquette sur lui chaque fois qu'il avance pour tuer un sbire à Boule de feu draconique (Q) : chaque sbire raté, un cumul en moins.",
+    "Esquive Atchoum ! (W) de côté : il ralentit 1,5 s, et chaque sort qui te touche lui donne un cumul de Dragon en herbe (P).",
+    "Flap, flap, flap ! (E) utilisé : il n'a plus de fuite. All-in avec ton support : Pyromâcheurs ! (E), Zap ! (W), minigun."
+  ],
+  "danger": "Le laisser farmer : à 125 cumuls, Boule de feu draconique (Q) lance des éclats en plus, à 225 elle brûle et exécute sous 6,5 % des PV max. Là, il te dépasse.",
+  "window": "Flap, flap, flap ! (E) utilisé : un peu moins de 24 s au rang 1, il ne fuit plus qu'au Saut éclair. Zap ! (W), Pyromâcheurs ! (E) sur son chemin, minigun.",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550 mais fait peu de dégâts. Boule de feu draconique (Q) est ciblée : pour tuer un sbire, il doit s'en approcher. Roquette sur lui à ce moment, minigun pour ton farm.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Si ton support a un engage et que vous y arrivez en premier, suis son contrôle : Pyromâcheurs ! (E) sur Smolder, Zap ! (W), autos.",
+      "Atchoum ! (W) porte très loin, ralentit de 35 % pendant 1,5 s et explose s'il touche un champion. Quand il le lance, bouge de côté : s'il te touche, il gagne un cumul et son support peut engager.",
+      "Niveaux 3 à 5 : il n'a pas de quoi gagner un trade. Poke-le à chaque last-hit et pousse pour le garder sous sa tour : un Smolder qui recule rate des sbires, donc des cumuls."
+    ],
+    "mid": [
+      "Niveau 6 : MAMAAAN ! (R) part de derrière lui, porte très loin, soigne Smolder et ralentit au centre. Ne poursuis pas un Smolder bas qui l'a encore : il se soigne et le ralentissement te garde à sa portée.",
+      "Flap utilisé et R parti : Zap ! puis Super roquette de la mort ! (R) sur un Smolder qui recule à bas PV. Il ne l'évite qu'au Saut éclair.",
+      "Dès 25 cumuls, sa Boule de feu explose en zone à l'impact. Quand il tire sur ton support ou sur un sbire à côté de toi, tu prends l'explosion : garde un pas d'écart.",
+      "Dragon et larves : poussez avec ton support et forcez les objectifs tant qu'il a peu de cumuls. Plus la lane dure, plus il se rapproche de 125 puis 225."
+    ],
+    "late": [
+      "À 225 cumuls, sa Boule de feu brûle et exécute sous 6,5 % des PV max. À bas PV, sors de ses 550 au lieu de finir une cible : son prochain tir te tue.",
+      "En teamfight, il cherche les groupes serrés : sa Boule de feu explose en zone, et Flap tire sur l'ennemi visible le plus proche et le plus blessé. Bats-toi en terrain ouvert, et tape-le dès que Flap est parti."
+    ]
+  },
+  "trading": [
+    "Il avance pour tuer un sbire à Boule de feu : roquette sur lui. Soit il prend les dégâts, soit il rate le sbire et son cumul.",
+    "Pas d'échange d'autos au minigun : il tape à 550, toi à 525. Reste à portée de roquettes, hors de la sienne, et reviens au minigun pour last-hit.",
+    "Atchoum ! parti (un peu moins de 14 s au rang 1) : il n'a plus de ralentissement pour son support. Avance et poke, ou suis l'engage de ton support.",
+    "Il fuit en Flap, flap, flap ! par-dessus un mur : ne le suis pas à pied, tu n'as pas de dash. Zap ! le touche encore pendant le vol, ou garde ta Super roquette."
+  ],
+  "killWindow": [
+    "Flap utilisé et ton support a un contrôle : contrôle, Pyromâcheurs sur Smolder, Zap !, minigun. Sans dash, il ne sort qu'au Saut éclair.",
+    "Niveau 6, MAMAAAN ! parti (120 s au rang 1), Smolder à mi-vie : il n'a plus de soin. Zap ! puis Super roquette quand il recule."
+  ],
+  "enemyPlan": "Smolder veut farmer en paix : tuer un maximum de sbires à Boule de feu draconique et toucher ses sorts sur toi pour monter ses cumuls. Il garde Flap, flap, flap ! pour fuir ton engage, et Atchoum ! pour ralentir et préparer l'engage de son support. Il accepte de perdre la lane tant qu'il atteint 125 puis 225 cumuls.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul dash, par-dessus les murs. Utilisé : un peu moins de 24 s au rang 1, all-in avec ton support."
+    },
+    {
+      "key": "R",
+      "why": "Le soigne et ralentit au centre, de très loin. Prêt : ne poursuis pas un Smolder bas. Utilisé : 120 s au rang 1."
+    },
+    {
+      "key": "W",
+      "why": "Ralentit 1,5 s et prépare l'engage de son support. Raté : un peu moins de 14 s au rang 1, avance et poke."
+    }
+  ],
+  "mistakes": [
+    "Le laisser farmer parce qu'il ne te menace pas en lane : c'est son plan, et à 225 cumuls il te dépasse.",
+    "Poursuivre un Smolder bas au-dessus d'un mur ou avec son R prêt : il se soigne, et tu restes en avant sans dash.",
+    "Rester au contact de ton support quand sa Boule de feu a 25 cumuls : elle explose en zone et vous touche à la fois."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 3, Smolder avance pour tuer un sbire à Boule de feu draconique. Que fais-tu ?",
+      "a": "Roquette sur lui. Sa Boule de feu est ciblée, il doit s'approcher : chaque sbire qu'il rate, c'est un cumul de Dragon en herbe en moins."
+    },
+    {
+      "q": "Il fuit au Flap, flap, flap ! à mi-vie et tu as ton 6. Que fais-tu ?",
+      "a": "Pas de poursuite à pied au-dessus du mur. Zap ! pour le ralentir et le révéler, puis Super roquette. Si MAMAAAN ! est prêt, il peut se soigner : tire quand même, de loin, sans avancer."
+    },
+    {
+      "q": "Tu gagnes la lane contre Smolder. Tu peux jouer tranquillement ?",
+      "a": "Non : il scale quoi qu'il arrive, 125 puis 225 cumuls. Transforme ton avance en plaques et en dragons avant qu'il les atteigne."
+    }
+  ],
+  "sources": [
+    "primera-espada-mobafire-jinx-26-06",
+    "lol-wiki-smolder",
+    "mobalytics-counter-smolder",
+    "lolalytics-emerald-plus"
+  ]
+}

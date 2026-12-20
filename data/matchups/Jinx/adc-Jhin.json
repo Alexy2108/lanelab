@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Jhin",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "La lane penche pour Jhin : 4e balle et Floraison mortelle punissent chaque pas de trop. La partie est équilibrée (51,9 %) et tu le dépasses après deux objets.",
+  "keys": [
+    "Roquettes sur lui quand il avance pour last-hit : elles portent plus loin que ses 550. Minigun pour farmer.",
+    "Trade juste après sa 4e balle : il recharge 2,5 s sans auto. 4e balle chargée, recule hors de sa portée.",
+    "Après un coup de lui ou de son support, change d'axe : Floraison mortelle (W) traverse les sbires et t'enracine."
+  ],
+  "danger": "Floraison mortelle (W) : si lui ou son support t'a fait des dégâts dans les 4 s, elle t'enracine (1,25 s au rang 1). Suivent la 4e balle et Grenade dansante (Q).",
+  "window": "4e balle tirée (2,5 s de recharge) ou Floraison mortelle en cooldown (12 s) : roquettes et minigun sur lui. Les deux partis et pas de Saut éclair : all-in.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tire à 550, ton minigun à 525. Passe aux roquettes pour le toucher quand il avance sur un sbire, puis reviens au minigun pour last-hit sans vider ta mana.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : roquettes sur la vague. Sa Grenade dansante (Q) frappe plus fort à chaque ennemi qu'elle tue en rebondissant : ne reste pas au contact de sbires bas en PV.",
+      "Niveau 3 : Floraison mortelle n'enracine qu'une cible abîmée par eux depuis moins de 4 s. Après une auto de Jhin ou un sort de son support, change de direction : le tir part après un temps de charge visible.",
+      "Ses pièges-lotus (Public captif, E) deviennent invisibles et ralentissent. Une Balise de contrôle les révèle : pose-la au buisson de lane avant d'y entrer."
+    ],
+    "mid": [
+      "Niveau 6 : Rappel de rideau (R) tire 4 balles de très loin, chacune ralentit et la 4e est un coup critique. À bas PV, ne recule pas en ligne droite : la balle s'arrête au premier champion, reste derrière un allié.",
+      "Pendant qu'il canalise son ultime, il ne bouge pas : s'il marche, l'ultime s'arrête. S'il est déjà entamé, c'est une cible immobile pour ta Super roquette de la mort ! (R).",
+      "Niveau 9 : Flip flap ! est maxé, tes roquettes portent 200 plus loin que ton minigun. Tu le poke sur les plaques sans entrer dans ses 550.",
+      "Dragon : ses pièges et son W depuis le brouillard couvrent l'entrée de la rivière. Laisse ton support et ton jungler entrer en premier, tu tapes derrière eux."
+    ],
+    "late": [
+      "En teamfight, il reste loin et attend que son équipe te touche pour placer Floraison mortelle. Joue derrière ta frontline, hors de sa ligne de vue, et garde Saut éclair pour sortir de l'enracinement suivant.",
+      "Il n'a aucun dash, seulement la vitesse de ses coups critiques et Saut éclair. Quand ton équipe l'atteint, Zap ! (W) puis Pyromâcheurs ! (E) devant lui : il reste dans le piège et tu le finis."
+    ]
+  },
+  "trading": [
+    "Compte ses balles : après la 4e, il recharge 2,5 s. Roquettes ou trois autos au minigun puis roquette pendant ce temps, et recule avant la fin du rechargement.",
+    "4e balle chargée, il avance pour la placer. Reste à portée de roquettes, hors de ses 550, et touche-le quand il vient last-hit.",
+    "Floraison mortelle en cooldown (12 s) : c'est le moment de pousser la vague aux roquettes et de lui refuser des sbires.",
+    "Trade perdu : rester au milieu de tes sbires bas en PV pendant qu'il lance Grenade dansante. Elle rebondit sur jusqu'à trois autres ennemis et grossit à chaque mort."
+  ],
+  "killWindow": [
+    "Floraison mortelle partie, 4e balle utilisée, Saut éclair absent : Zap !, Pyromâcheurs sur son chemin de retraite, autos. Avec un support qui contrôle, c'est un kill dès le niveau 3.",
+    "Niveau 6 : il recule vers sa tour à bas PV. Zap ! pour le ralentir, puis Super roquette de loin : sans dash, il ne l'évite qu'au Saut éclair."
+  ],
+  "enemyPlan": "Jhin veut te faire payer chaque last-hit : 4e balle quand tu avances, Grenade dansante quand tu restes près de sbires bas en PV, puis Floraison mortelle dès que son support a placé un sort sur toi. Il pose ses pièges-lotus sur ton côté de la vague. Il sait que tu le dépasses en fin de partie : il veut prendre l'avance avant tes deux objets.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son enracinement. Prêt : chaque coup reçu de lui ou de son support te rend vulnérable 4 s. En cooldown, avance et poke."
+    },
+    {
+      "key": "P",
+      "why": "4e balle chargée : il cherche un trade. Tirée : il recharge 2,5 s sans auto, c'est ton trade."
+    },
+    {
+      "key": "R",
+      "why": "Prêt, ne recule jamais à bas PV en ligne droite. En canalisation, il est immobile : cible facile pour ta Super roquette."
+    }
+  ],
+  "mistakes": [
+    "Trader pendant que sa 4e balle est chargée : coup critique, dégâts selon tes PV manquants, et la vitesse pour te suivre.",
+    "Reculer tout droit après un sort de son support : Floraison mortelle t'enracine et la 4e balle suit.",
+    "Entrer dans le buisson de lane sans vision : un piège-lotus invisible te ralentit et Floraison mortelle arrive."
+  ],
+  "quiz": [
+    {
+      "q": "Jhin vient de tirer sa 4e balle sur un sbire. Que fais-tu ?",
+      "a": "Tu trades : il recharge 2,5 s sans pouvoir tirer d'auto. Roquettes ou minigun sur lui, puis tu recules avant la fin du rechargement."
+    },
+    {
+      "q": "Son support vient de te toucher avec un sort. Pourquoi te méfier de Jhin pendant les secondes suivantes ?",
+      "a": "Pendant 4 s, Floraison mortelle (W) t'enracine si elle te touche (1,25 s au rang 1), et elle traverse les sbires. Change de direction au lieu de reculer tout droit."
+    },
+    {
+      "q": "Jhin canalise Rappel de rideau loin derrière son équipe. Quelle chance as-tu ?",
+      "a": "Il ne peut pas bouger sans arrêter son ultime. S'il est déjà entamé, Zap ! et Super roquette de la mort le touchent sans qu'il puisse l'éviter, sauf au Saut éclair."
+    }
+  ],
+  "sources": [
+    "antiwis-mobafire-jhin-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lol-wiki-jhin",
+    "lol-wiki-control-ward",
+    "lolalytics-emerald-plus"
+  ]
+}

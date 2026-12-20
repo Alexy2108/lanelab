@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Lulu",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lulu n'engage pas : elle poke, accélère leur ADC et coupe ton all-in. Winrate dans ta moyenne (52,2 %) : poke aux roquettes, all-in après Fantaisie.",
+  "keys": [
+    "Roquettes sur leur ADC et sur Lulu quand ils avancent : elle tape à 550 et n'a ni grappin ni saut.",
+    "All-in leur ADC seulement quand Fantaisie (W) est partie : sur toi, elle t'empêche d'attaquer et de lancer tes sorts.",
+    "Esquive Duo éclatant (Q), son ralentissement ouvre leurs trades. Pix sur toi, la lance part de lui : recule."
+  ],
+  "danger": "Fantaisie (W) sur toi : ni auto ni sort pendant 1,2 s au rang 1, pendant que leur ADC, accéléré et protégé par Pix, te tape. Puis Duo éclatant (Q) te ralentit.",
+  "window": "Fantaisie partie (18 s) et, après le niveau 6, Croissance prodigieuse (R) en cooldown : leur ADC n'a plus de sauvetage. All-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, et Pix ajoute ses tirs à chacune de ses autos. Roquettes sur elle quand elle avance pour poke : tu la touches avant d'être à sa portée.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pas de gros all-in chez elle, plutôt Duo éclatant et le bouclier de Pix sur son ADC. Pousse aux roquettes pour trader en premier.",
+      "Niveau 3 : Fantaisie arrive. Sur leur ADC, elle lui donne vitesse et vitesse d'attaque pour 3 s au rang 1 : recule pendant ce temps, il va forcer le trade.",
+      "Pix à la rescousse ! (E) sur toi : Pix te suit 4 s, te révèle, et sa lance de Duo éclatant part de lui, collée à toi. Recule hors de portée de Lulu tant qu'il est là."
+    ],
+    "mid": [
+      "Niveau 6 : Croissance prodigieuse projette en l'air pendant 1 s les ennemis autour de son allié et lui donne des PV. Ne reste pas au contact de leur ADC ou de leur plongeur, garde ta portée max.",
+      "Elle garde Fantaisie et son ultime pour sauver leur ADC. Fais-les sortir d'abord, sur ton support ou sur une menace d'engage, puis all-in quand les deux sont partis.",
+      "Plaques : elle poke au Q pendant que son ADC tape la tour. Nettoie la vague aux roquettes et défends à portée max, hors de ses 550.",
+      "Dragon : leur ADC accéléré et protégé gagne les échanges courts. Bats-toi au dragon quand Fantaisie a déjà été utilisée, pas avant."
+    ],
+    "late": [
+      "En teamfight, elle accélère leur plongeur avec Fantaisie et le grossit avec son ultime. Garde Pyromâcheurs ! (E) pour lui, sur son chemin, et recule.",
+      "Elle te garde Fantaisie (650 de portée). Tes roquettes maxées portent à 725 : reste derrière ta frontline et touche-la si elle avance pour la lancer."
+    ]
+  },
+  "trading": [
+    "Roquette sur leur ADC quand il last-hit, puis recule. Si Lulu avance pour poke, roquette sur elle : elle tape à 550, tu la touches de plus loin.",
+    "Duo éclatant raté : 7 s de cooldown. C'est ta fenêtre pour un trade aux roquettes sans ralentissement.",
+    "Bouclier de Pix sur leur ADC (2,5 s) : n'échange pas pendant ce temps, attends qu'il tombe.",
+    "Leur ADC reçoit Fantaisie : il a vitesse et vitesse d'attaque, il va forcer. Recule hors de sa portée jusqu'à la fin du bonus."
+  ],
+  "killWindow": [
+    "Fantaisie partie et Croissance prodigieuse en cooldown : leur ADC n'a plus de sauvetage. Suis l'engage de ton support : Pyromâcheurs sur la cible, Zap ! (W), autos.",
+    "Lulu avance sans son ADC pour placer Fantaisie : Zap !, Pyromâcheurs devant elle, autos. Elle n'a pas de dash, seulement la vitesse qu'elle peut se donner avec Fantaisie."
+  ],
+  "enemyPlan": "Lulu veut faire de son ADC un monstre : vitesse et vitesse d'attaque de Fantaisie, bouclier de Pix, ralentissement de Duo éclatant pour qu'il te rattrape. Elle te poke au Q pendant le farm. Quand tu all-in, elle te polymorphe et grossit son ADC avec Croissance prodigieuse pour le sortir du piège.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sur toi : ni auto ni sort. Partie (18 s), ton all-in sur leur ADC peut tuer."
+    },
+    {
+      "key": "R",
+      "why": "Prête, ton all-in finit en l'air. Utilisée (120 s au rang 1), leur ADC n'a plus de PV bonus ni de projection."
+    },
+    {
+      "key": "Q",
+      "why": "Son ralentissement ouvre leurs trades. Raté : tu as 7 s pour trader sans lui."
+    }
+  ],
+  "mistakes": [
+    "All-in leur ADC alors que Fantaisie est prête : polymorphie, plus d'auto ni de sort, et il te retourne le trade.",
+    "Rester à côté de leur ADC ou de leur plongeur quand Lulu a son ultime : la projection te garde 1 s sur place.",
+    "Trader pendant le bouclier de Pix ou la Fantaisie de leur ADC : tu tapes un bouclier pendant qu'il tape plus vite."
+  ],
+  "quiz": [
+    {
+      "q": "Tu veux all-in leur ADC bas en PV. Que vérifies-tu d'abord ?",
+      "a": "Fantaisie et Croissance prodigieuse. Avec l'une des deux, Lulu te coupe ou le sauve. Attends qu'elle les utilise, sur ton support par exemple."
+    },
+    {
+      "q": "Lulu envoie Pix à la rescousse sur toi. Pourquoi reculer ?",
+      "a": "Pix te suit 4 s et te révèle, et sa lance de Duo éclatant part de lui : collée à toi, elle est très dure à esquiver."
+    },
+    {
+      "q": "Pourquoi garder tes Pyromâcheurs en teamfight contre Lulu ?",
+      "a": "Elle accélère leur plongeur avec Fantaisie et le grossit avec son ultime. Les Pyromâcheurs sur son chemin l'arrêtent 1,5 s, le temps de reculer."
+    }
+  ],
+  "sources": [
+    "lol-wiki-lulu",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

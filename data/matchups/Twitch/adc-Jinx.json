@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Jinx",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile (Wunonn) et ton 2e meilleur winrate parmi les ADC courants (55,7 %). Jinx n'a aucun dash : évite son poke tôt, puis entre sous camouflage.",
+  "keys": [
+    "Avant ton 6, évite son poke : avec Flip flap ! (Q), ses roquettes portent plus loin que tes autos.",
+    "Pyromâcheurs ! (E) protège Jinx du plongeon : appâte-les, puis sors d'Embuscade (Q) quand ils sont partis.",
+    "Une fois au contact, reste sur elle : Dose de venin (W) la ralentit et elle n'a aucun dash pour sortir."
+  ],
+  "danger": "Pyromâcheurs ! (E) sous tes pieds à ta sortie de camouflage : 1,5 s sur place sous ses autos au minigun. Avec un support d'engage, ils suivent chaque contrôle.",
+  "window": "Pyromâcheurs partis : jusqu'à 24 s au rang 1 sans défense. Embuscade, sors au contact et reste sur elle : sans dash, elle ne fuit qu'à pied ou avec Saut éclair.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : en roquettes, elle porte à 625 au rang 1, toi à 550. Farme à la limite sans lui offrir d'échange. Chaque roquette lui coûte 20 de mana : plus elle poke, moins elle a de quoi se défendre.",
+      "Course au niveau 2 avec ton support : première vague et les trois premiers sbires de mêlée de la deuxième. Si vous passez 2 avant eux, entrez sous Embuscade : elle n'a aucun dash pour sortir.",
+      "Zap ! (W) part après un court lancement et s'arrête sur le premier ennemi touché. Reste derrière tes sbires, et bouge quand elle s'arrête pour viser.",
+      "Après un kill ou une tour, Enthousiasme ! (P) lui donne une énorme vitesse qui décroît sur 6 s. Ne la poursuis pas à ce moment : elle repart plus vite que toi."
+    ],
+    "mid": [
+      "Niveau 6 : sous Panique (R), tu tires à 850, plus loin que ses roquettes. Embuscade, approche par le côté, Panique : elle doit marcher vers toi pour te répondre.",
+      "Super roquette de la mort ! (R) traverse la carte et frappe plus fort sur une cible entamée. À bas PV, rentre au lieu de rester en lane pour un dernier sbire.",
+      "Avant le dragon, elle jette ses Pyromâcheurs dans l'entrée de la rivière. Contourne-les sous Embuscade, ou attends qu'ils explosent après 5 s, puis sors sur elle.",
+      "Avec Leona, Nautilus ou Thresh à côté d'elle, chaque contrôle du support est suivi de ses Pyromâcheurs. Contre ces duos, attends que l'engage parte avant de sortir."
+    ],
+    "late": [
+      "En teamfight, elle reste derrière et jette ses Pyromâcheurs devant elle pour se protéger. Contourne-les par le flanc sous Embuscade : sans dash, c'est l'une de tes cibles de reset les plus faciles.",
+      "Si elle participe à un kill, Enthousiasme ! la rend très rapide et lui donne de la vitesse d'attaque. Tue-la en premier, avant que les resets ne s'enchaînent de son côté."
+    ]
+  },
+  "trading": [
+    "Pas d'échange d'autos à distance contre ses roquettes : elle porte plus loin. Tes trades se font au contact, sous Embuscade, quand ses Pyromâcheurs sont partis.",
+    "Au contact, elle repasse au minigun pour la vitesse d'attaque. Reste sur elle quand même : Dose de venin la ralentit, Contamination (E) à 5 ou 6 cumuls la finit.",
+    "Laisse-la poke les sbires en roquettes : à court de mana, elle ne peut plus lancer Pyromâcheurs ni Zap pour se défendre."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Pyromâcheurs partis, son support loin ou sans contrôle. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls : elle n'a aucun dash pour sortir.",
+    "Niveau 6 : Embuscade sur le flanc, Panique à 850, plus loin que ses roquettes. Elle n'a aucun dash : vérifie son Saut éclair avant d'entrer."
+  ],
+  "enemyPlan": "Jinx veut te poke avec ses roquettes, qui portent plus loin que tes autos, et avec Zap ! derrière ta vague. Quand tu sors du camouflage, elle jette ses Pyromâcheurs sous tes pieds et te tire dessus au minigun. Avec un support d'engage, elle attend son contrôle pour poser les Pyromâcheurs. Après un kill, Enthousiasme ! la fait repartir très vite.",
+  "track": [
+    { "key": "E", "why": "Son anti-plongeon : 1,5 s sur place. Partis, jusqu'à 24 s au rang 1 : sors d'Embuscade et reste sur elle." },
+    { "key": "W", "why": "Long rayon qui ralentit 2 s et s'arrête sur le premier ennemi. Garde un sbire entre elle et toi." },
+    { "key": "R", "why": "Roquette globale, plus forte sur une cible entamée. À bas PV, rentre au lieu de rester en lane." }
+  ],
+  "mistakes": [
+    "Échanger des autos à distance contre ses roquettes entre les niveaux 1 et 5 : elle porte plus loin, et tu perds la vie gardée pour l'all-in.",
+    "Sortir d'Embuscade droit sur elle avec ses Pyromâcheurs disponibles : 1,5 s sur place sous ses autos.",
+    "La poursuivre juste après un kill de son équipe : Enthousiasme ! lui donne une énorme vitesse, tu ne la rattrapes pas."
+  ],
+  "quiz": [
+    {
+      "q": "Jinx a ses Pyromâcheurs ! (E) disponibles et tu es sous Embuscade. Que fais-tu ?",
+      "a": "Tu attends qu'elle les lance, sur ton support ou sur ta vague. Ensuite, jusqu'à 24 s au rang 1 sans défense : sors au contact et reste sur elle."
+    },
+    {
+      "q": "Pourquoi ne pas échanger des autos avec elle avant ton 6 ?",
+      "a": "Avec Flip flap ! (Q), ses roquettes portent 100 à 200 unités plus loin que sa portée de base, donc plus loin que tes 550. Sous Panique, c'est toi qui portes à 850."
+    },
+    {
+      "q": "Elle vient de participer à un kill. Tu la poursuis ?",
+      "a": "Non. Enthousiasme ! lui donne une énorme vitesse de déplacement qui décroît sur 6 s, et de la vitesse d'attaque. Attends que l'effet retombe."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "champbop-adc-matchup-guide",
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
+  ]
+}

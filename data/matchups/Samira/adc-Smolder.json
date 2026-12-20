@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Smolder",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Lane favorable : il est faible tôt et n'a qu'une fuite, Flap, flap, flap ! (E). Mais 49,5 % : il scale. Prends ton avance avant qu'il cumule son passif.",
+  "keys": [
+    "Joue agressif avant le 6 : chaque Boule de feu draconique (Q) sur toi le met à portée de ta Charge sauvage (E).",
+    "Attends son vol, Flap, flap, flap ! (E), avant d'entrer : plus de 20 s au rang 1 sans fuite, et aucun contrôle dur.",
+    "Garde Tourbillon de lame (W) pour son ultime : MAMAAAN ! (R) te ralentit et le soigne, ton W le bloque."
+  ],
+  "danger": "Le laisser farmer sans pression : chaque sbire tué au Q et chaque sort sur toi monte Dragon en herbe (P). À 225 cumuls, son Q brûle et exécute les cibles basses.",
+  "window": "Flap, flap, flap ! (E) utilisé : plus de 20 s au rang 1 sans fuite. Charge sauvage sur lui, Panache, autos : il n'a plus que ses jambes, Saut éclair et son W.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : sa portée est de 550, la tienne de 500, mais ses dégâts sont faibles. Pose ton Panache (Q) chaque fois qu'il s'avance pour last-hit au Q : chaque sbire raté, c'est un cumul de passif en moins.",
+      "Course au niveau 2 : c'est ta lane. Si ton support a un engage et que vous arrivez au 2 en premier, suis son contrôle : auto, Charge sauvage (E), Q, auto. Smolder lui-même pèse très peu dans ce 2v2.",
+      "Sa Boule de feu draconique (Q) est ciblée et porte à peine plus loin que son auto. Quand il te la lance, il est à moins de 600 de toi : Charge sauvage sur lui pour un trade.",
+      "Atchoum ! (W) te ralentit 1,5 s. S'il te touche juste avant ton entrée, attends la fin du ralentissement : sous ralentissement, tu ne rattrapes pas sa fuite."
+    ],
+    "mid": [
+      "Niveau 6 : MAMAAAN ! (R) part de très loin en ligne, ralentit au centre et soigne Smolder. Tourbillon de lame (W) quand le souffle arrive sur toi, sinon sors par le côté.",
+      "Son vol, Flap, flap, flap ! (E), dure 1,25 s, lui donne beaucoup de vitesse et passe les murs. Il le garde pour fuir : monte ton rang S au Panache et aux autos avant d'utiliser ta Charge, pour la garder après son vol.",
+      "Plus la lane dure, plus il cumule. Pousse avec ton support pour les plaques et les dragons, force les fights tant qu'il est faible : c'est maintenant que tu gagnes, pas en fin de partie.",
+      "S'il joue avec un enchanteur qui le protège pendant qu'il farm, vise le moment où ce support est loin de lui ou vient d'utiliser son bouclier."
+    ],
+    "late": [
+      "Avec 225 cumuls, son Q brûle et exécute les cibles basses. Ne reste pas dans les fights longs à faible vie : entre, prends ton reset, et sors avec ta Charge rechargée.",
+      "En teamfight, il reste à 550 derrière sa frontline et garde son vol pour fuir. Entre par le côté quand son E est parti, Gâchette infernale (R) pendant la ruée : il n'a aucun contrôle dur pour la couper."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : il s'avance pour Q un sbire ou toi. Charge sauvage sur lui, Panache, auto, puis recule. Tes dégâts tôt sont bien plus forts que les siens.",
+    "Trade perdant : le poursuivre quand son vol est disponible. Il s'envole, passe un mur, et ton E est gaspillé pendant 20 s au rang 1.",
+    "Ton Tourbillon bloque sa Boule de feu, son Atchoum ! et son ultime. Garde-le pour l'ultime après le 6, ou pour le W qui ralentirait ton entrée.",
+    "Ses cumuls viennent aussi de ses sorts sur toi. Chaque poke qu'il te met l'aide à scaler : reste hors de sa portée de Q quand tu n'as pas de trade à prendre."
+  ],
+  "killWindow": [
+    "Son vol parti, lui à portée de Charge sauvage (600) : auto, E, Q, auto. Il n'a aucun contrôle dur, seul le ralentissement de son W peut te freiner.",
+    "Niveau 6 : vol en cooldown, ton rang S monté. Gâchette tout de suite : il ne peut rien couper, et son ultime ne te ralentit que s'il touche le centre."
+  ],
+  "enemyPlan": "Smolder veut une lane calme : farmer au Q pour monter ses cumuls, poker au Atchoum ! et t'user sans jamais se battre de près. Il garde son vol pour fuir ta Charge sauvage. Au 6, il ralentit et se soigne avec son ultime. Il attend ses 225 cumuls pour exécuter tout le monde en fin de partie.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul dash, plus de 20 s au rang 1. Parti, il ne sort plus de ta Gâchette qu'à pied ou au Saut éclair : entre."
+    },
+    {
+      "key": "R",
+      "why": "Ralentissement et soin à très longue portée. Disponible, garde ton Tourbillon pour lui dans les all-in."
+    },
+    {
+      "key": "W",
+      "why": "Ralentissement de 1,5 s. Lancé et raté, rien ne freine plus ta poursuite : avance."
+    }
+  ],
+  "mistakes": [
+    "Jouer passif en début de lane : il cumule son passif au Q sans pression et devient ingérable en fin de partie.",
+    "Lancer Charge sauvage sur lui alors que son vol est prêt : il s'envole au-dessus d'un mur et tu restes sans dash.",
+    "Utiliser Tourbillon de lame sur son Q au niveau 6 alors que son ultime arrive ensuite."
+  ],
+  "quiz": [
+    {
+      "q": "Smolder te lance Boule de feu draconique (Q). Pourquoi c'est une occasion ?",
+      "a": "Le Q est ciblé et porte à peine plus loin que son auto : il est à moins de 600 de toi, portée de ta Charge sauvage (E). S'il n'a plus son vol, entre."
+    },
+    {
+      "q": "Quels sorts de Smolder ton Tourbillon de lame (W) bloque-t-il ?",
+      "a": "Boule de feu draconique (Q), Atchoum ! (W) et MAMAAAN ! (R) : ce sont des projectiles. Garde-le pour l'ultime, qui ralentit et le soigne."
+    },
+    {
+      "q": "Pourquoi forcer les fights en lane contre lui ?",
+      "a": "Il est faible tôt et monte son passif avec ses sorts et ses sbires tués au Q. À 225 cumuls, son Q brûle et exécute. Ton avance doit venir avant, en lane et aux premiers dragons."
+    }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "mobafire-saiyan-samira",
+    "lolalytics-emerald-plus",
+    "lol-wiki-smolder",
+    "lol-wiki-samira"
+  ]
+}

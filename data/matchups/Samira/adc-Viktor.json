@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Viktor",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile : il te pique au Rayon et sa W puis sa R coupent ton entrée. Son early est faible : gagne la lane avant son premier objet. 41,7 % sur peu de parties.",
+  "keys": [
+    "Garde Charge sauvage (E) tant que Champ gravitationnel (W) est disponible : il le pose sur ta ruée et t'étourdit.",
+    "Joue les niveaux 2 à 5 avec ton support : Viktor n'a pas de dash et son early est faible. Force avant son premier objet.",
+    "Ne te place jamais dans l'axe de ta vague : Rayon Hextech (E) traverse tes sbires et te touche avec eux."
+  ],
+  "danger": "Entrer dans Champ gravitationnel (W) : il ralentit, puis étourdit 1,5 s après environ une seconde dedans. Ensuite, l'impact de Tempête arcanique (R) coupe ta Gâchette.",
+  "window": "Sa W posée ou ratée : il n'a plus rien pour arrêter ta ruée pendant un long cooldown. Entre à ce moment, idéalement après son Siphonnage (Q) et son bouclier.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes : ses sorts font des dégâts magiques et sa W étourdit."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 525, toi à 500. Siphonnage (Q) lui donne un bouclier et renforce sa prochaine auto : ne trade pas quand il vient de le lancer. Farm au Panache (Q) en restant hors de l'axe de sa vague.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto. Viktor n'a aucun dash pour sortir.",
+      "Champ gravitationnel (W) est sa seule défense contre ton entrée. Posé sur toi, sors-en tout de suite : le champ s'active après un court délai, ralentit, puis étourdit si tu restes dedans.",
+      "Il veut farmer de loin jusqu'à son premier objet. Chaque trade gagné ou retour forcé avant ce moment le retarde : c'est ta seule période vraiment confortable."
+    ],
+    "mid": [
+      "Niveau 6 : Tempête arcanique (R), 700 de portée. L'impact interrompt les canalisations et coupe ta Gâchette, puis la tempête suit le premier champion touché pendant 6,5 s. Sors-en au lieu de tirer dedans.",
+      "Le cooldown de son ultime (120 s au rang 1) démarre à la fin de la tempête. Ultime et W partis, ton all-in de niveau 6 n'a plus rien en face.",
+      "Ses améliorations de sorts (passif) arrivent tard, la première vers 15 minutes. Avant, force les plaques et le premier dragon avec ton support pendant que sa W est partie.",
+      "Il pousse vite au Rayon pour roam ou poker près du dragon. Ne le suis pas dans la rivière sans vision : un champ dans un passage étroit et tu ne peux plus entrer ni sortir."
+    ],
+    "late": [
+      "En teamfight, il reste derrière sa frontline et pose son champ devant elle pour couper les plongeons. Entre par le côté, jamais à travers le champ, et après sa Tempête.",
+      "Sa Tempête suit le premier champion touché : si elle part sur un allié, c'est ton moment. Charge sauvage sur lui, Gâchette pendant la ruée, Barrière gardée."
+    ]
+  },
+  "trading": [
+    "Trade court juste après son Rayon (12 s au rang 1) : Q, auto, Q, puis recule. Il ne peut plus te punir de loin pendant ce temps.",
+    "Pas de trade contre son bouclier frais : il absorbe ton Panache et son auto renforcée te rend le coup. Attends qu'il lance Siphonnage sur un sbire ou sur ton support.",
+    "Ne te bats jamais dans son champ : recule d'abord, reviens quand il a disparu (4,5 s). Il n'a alors plus de contrôle pour la suite du trade.",
+    "Son Rayon touche la vague et toi d'un seul trait : tiens-toi en diagonale de tes sbires, pas derrière eux dans l'axe de Viktor."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : sa W partie, ton support le contrôle. Auto, Charge sauvage, Panache, auto : sans dash, il ne fuit qu'avec Saut éclair.",
+    "Niveau 6 : rang S monté, sa W et sa R parties. Gâchette pendant ta ruée, Barrière gardée : il ne lui reste que son bouclier."
+  ],
+  "enemyPlan": "Viktor veut te tenir à 525 et te poker au Rayon Hextech à travers ta vague, puis atteindre son premier objet sans se battre. Quand tu entres, il pose Champ gravitationnel sur ta ruée pour t'étourdir et laisse son support te finir. Au 6, l'impact de sa Tempête arcanique coupe ta Gâchette et la tempête te suit pendant ta fuite.",
+  "track": [
+    { "key": "W", "why": "Sa seule défense contre ta Charge sauvage. Posée ou ratée, il ne peut plus t'étourdir pendant un long cooldown : c'est ta fenêtre." },
+    { "key": "R", "why": "Son impact coupe ta Gâchette. Partie, ton all-in de niveau 6 n'a plus rien en face pendant 120 s au rang 1." },
+    { "key": "Q", "why": "Bouclier et auto renforcée : tant qu'il l'a, il gagne le trade court. Lancé sur un sbire, c'est ton moment." }
+  ],
+  "mistakes": [
+    "Dasher sur lui avec sa W disponible : champ, étourdissement, et ta Charge sauvage est partie pour rien.",
+    "Lancer la Gâchette alors qu'il a son ultime : l'impact coupe tes tirs dès le début.",
+    "Rester derrière tes sbires dans son axe : son Rayon touche la vague et toi à chaque fois qu'il pousse."
+  ],
+  "quiz": [
+    { "q": "Viktor pose Champ gravitationnel (W) sous toi pendant ta ruée. Que fais-tu ?", "a": "Tu sors du champ tout de suite : il ralentit, puis il étourdit 1,5 s si tu restes dedans environ une seconde. Tu reviens quand il a disparu, 4,5 s après son activation." },
+    { "q": "Pourquoi attendre son ultime avant ta Gâchette infernale (R) ?", "a": "L'impact de Tempête arcanique (R) interrompt les canalisations et coupe ta Gâchette. Attends qu'il la lance, sur toi hors rang S ou sur un allié." },
+    { "q": "Quand forcer le combat contre un Viktor en botlane ?", "a": "Avant son premier objet et ses améliorations : son early est faible et il n'a pas de dash. Niveaux 2 à 5 avec ton support, dès que sa W est partie." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-viktor",
+    "wiki-viktor-gravity-field",
+    "wiki-viktor-arcane-storm",
+    "mobalytics-viktor-adc-guide",
+    "wiki-samira-inferno-trigger",
+    "lol-wiki-channel"
+  ]
+}

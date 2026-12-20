@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Sivir",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane égale : elle tape à 500, tes roquettes à 625, mais elle pousse plus vite et bloque un sort au Bouclier magique. Winrate dans ta moyenne (53 %).",
+  "keys": [
+    "Roquettes sur elle à chaque last-hit : 625 au rang 1 contre ses 500. Même ton minigun porte plus loin qu'elle.",
+    "Lame boomerang (Q) revient vers elle : esquive sur le côté, jamais en reculant sur sa trajectoire de retour.",
+    "Zap ! (W) d'abord pour faire sortir Bouclier magique (E). Super roquette de la mort ! (R) seulement après."
+  ],
+  "danger": "Lame boomerang (Q) à l'aller et au retour, puis Ricochet (W) au milieu des sbires. Au 6, En chasse (R) accélère toute son équipe vers toi avec l'engage de son support.",
+  "window": "Bouclier magique (E) lancé : long cooldown (24 s au rang 1). Zap ! (W) et Super roquette de la mort ! (R) passent. Avec Lame boomerang (Q) partie aussi, trade.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 500, ton minigun à 525, tes roquettes à 625. Poke-la à chaque last-hit sans entrer dans sa portée : c'est la lane où ta portée compte le plus.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Ricochet (W) et Lame boomerang nettoient vite. Pousse aux roquettes dès la première vague pour ne pas prendre de retard.",
+      "Lame boomerang (Q) traverse tout sur une longue ligne et revient vers elle. Esquive l'aller sur le côté, puis reste hors de la ligne entre la lame et Sivir pour le retour.",
+      "Elle pousse plus vite que toi : ne cherche pas à garder la vague devant ta tour. Last-hit aux roquettes quand plusieurs sbires sont bas, et garde ta mana pour Zap ! (W) et Pyromâcheurs ! (E)."
+    ],
+    "mid": [
+      "Niveau 6 : En chasse (R) donne de la vitesse à toute son équipe autour d'elle. Avec Leona ou Nautilus, elle s'en sert pour engager : recule dès qu'elle l'active, Pyromâcheurs sur le chemin du support.",
+      "Bouclier magique (E) bloque un sort et la soigne. Lance Zap ! d'abord : s'il est bloqué, son bouclier est en cooldown et ta Super roquette de la mort ! (R) passe.",
+      "Elle prend les plaques vite avec Ricochet. Roquettes sur la vague en même temps, et poke-la quand elle tape la tour : elle est dans ta portée, pas toi dans la sienne.",
+      "Dragon : En chasse fait arriver son équipe vite dans la rivière. Joue derrière ton support et garde Saut éclair et Pyromâcheurs pour le premier qui arrive sur toi."
+    ],
+    "late": [
+      "En teamfight, ses Ricochet touchent tout le groupe comme tes roquettes. Tape le plus proche, et quand elle lance En chasse, recule d'un pas : son équipe arrive plus vite que prévu.",
+      "Elle n'a ni dash ni contrôle. Pour finir, Zap ! puis Super roquette : avec le bouclier déjà parti, seule sa vitesse la sauve."
+    ]
+  },
+  "trading": [
+    "Poke aux roquettes quand elle vient last-hit : tu la touches de plus loin, elle doit avancer à découvert pour répondre.",
+    "Ne gâche pas Zap ! quand son bouclier est prêt pour un poke inutile. Garde-le pour forcer le bouclier juste avant ton all-in.",
+    "Ricochet actif (4 s) : ses autos rebondissent des sbires jusqu'à toi. Écarte-toi de ta vague pendant ce temps.",
+    "Trade perdu : rester entre elle et sa Lame boomerang au retour. Tu prends les deux passages."
+  ],
+  "killWindow": [
+    "Bouclier magique lancé, Lame boomerang partie, ton support la contrôle : Pyromâcheurs sur elle, Zap !, autos. Elle n'a aucun dash.",
+    "Niveau 6 : elle recule à bas PV avec le bouclier en cooldown. Zap ! pour la ralentir, puis Super roquette de loin."
+  ],
+  "enemyPlan": "Sivir veut pousser plus vite que toi avec Ricochet et Lame boomerang, prendre les plaques et t'enfermer sous ta tour. Elle garde Bouclier magique pour ton Zap ! ou ta Super roquette, et se soigne au passage. Au 6, elle lance En chasse avec l'engage de son support pour que toute son équipe te tombe dessus.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Prêt : il bloque Zap ! ou ta Super roquette. Parti (long cooldown) : tous tes sorts passent."
+    },
+    {
+      "key": "R",
+      "why": "Prête dès le 6 : toute son équipe accélère vers toi. Lancée : recule d'un pas."
+    },
+    {
+      "key": "Q",
+      "why": "Elle frappe à l'aller et au retour. Partie : trade aux roquettes."
+    }
+  ],
+  "mistakes": [
+    "Tirer la Super roquette sur Sivir bouclier prêt : il bloque ta roquette et la soigne.",
+    "Reculer en ligne droite après sa Lame boomerang : la lame te reprend au retour.",
+    "Jouer passif alors que même ton minigun la dépasse en portée : elle pousse, prend les plaques, et tu perds ta lane sans un trade."
+  ],
+  "quiz": [
+    {
+      "q": "Sivir est à bas PV et son Bouclier magique est prêt. Super roquette tout de suite ?",
+      "a": "Non. Zap ! d'abord : s'il est bloqué, le bouclier part en long cooldown. Ensuite ta Super roquette passe."
+    },
+    {
+      "q": "Elle lance Lame boomerang vers toi. Comment l'éviter deux fois ?",
+      "a": "Esquive l'aller sur le côté, puis ne te remets pas entre la lame et Sivir : elle revient vers elle en touchant tout sur son chemin."
+    },
+    {
+      "q": "Qui gagne la portée au niveau 1 ?",
+      "a": "Toi : elle tape à 500, ton minigun à 525 et tes roquettes à 625. Poke-la à chaque last-hit."
+    }
+  ],
+  "sources": [
+    "tapin-jinx-adc-guide-26-06",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lol-wiki-sivir",
+    "wiki-jinx-switcheroo",
+    "lolalytics-emerald-plus"
+  ]
+}

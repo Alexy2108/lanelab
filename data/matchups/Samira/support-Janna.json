@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Janna",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane jouable avant le 6, mais winrate de 47,9 % : ensuite, Mousson (R) coupe chaque Gâchette. Bloque sa tornade tôt, et n'entre qu'après son ultime.",
+  "keys": [
+    "Avant le 6, garde Tourbillon de lame (W) pour Vent hurlant (Q) : sans tornade, Janna n'a plus de projection et meurt à ton all-in.",
+    "Après le 6, n'entre pas tant que Mousson (R) est disponible : sa projection coupe ta Gâchette. Laisse ton support la provoquer.",
+    "Mousson lancée : 130 s au rang 1 sans elle. Entre tout de suite, puis force le dragon et les plaques."
+  ],
+  "danger": "Mousson (R) quand tu lances ta Gâchette : projection jusqu'à 875, tirs coupés, puis 3 s de soins sur son équipe. Ton Tourbillon ne la bloque pas.",
+  "window": "Avant le 6 : tornade bloquée ou lancée, un peu moins de 14 s sans projection. Après le 6 : Mousson utilisée, 130 s au rang 1 pour ton all-in.",
+  "setup": {
+    "runes": "conqueror-inspiration",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Œil du cyclone (E) protège son ADC et lui donne de l'AD pendant 4 s. Ne trade pas contre lui sous ce bouclier : Panache (Q) quand il est tombé.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Janna n'a pas d'engage, mais Vent hurlant (Q) coupe le tien. Si ton support engage, suis-le seulement après la tornade.",
+      "Niveau 3 : Tourbillon de lame (W) détruit la tornade de Vent hurlant. Garde-le pour elle : tornade bloquée, plus de projection jusqu'à son cooldown, et Janna est fragile.",
+      "Elle peut charger sa tornade jusqu'à 3 s pour une projection plus longue. Quand tu la vois grossir, sors de son axe ou garde ton W pour le moment où elle part."
+    ],
+    "mid": [
+      "Niveau 6 : Mousson (R) repousse tous les ennemis autour d'elle jusqu'à 875, coupe ta Gâchette infernale (R) et soigne son équipe pendant 3 s.",
+      "Entre en deuxième : laisse ton support engager. Si Janna répond avec Mousson, Charge sauvage (E) et Gâchette tout de suite, elle n'a plus d'ultime.",
+      "Sa canalisation de soins s'arrête sur un étourdissement ou une projection. Si ton support en a un, ping-le pour qu'il le garde pour Mousson.",
+      "Œil du cyclone peut aussi protéger sa tour et lui donner de l'AD. Pas de plongée sous tour quand son bouclier est disponible."
+    ],
+    "late": [
+      "En teamfight, elle garde Mousson pour ta Gâchette. Attends qu'elle la lance sur ton engage, ou entre par un côté éloigné d'elle, à plus de 875.",
+      "Tant qu'elle a sa tornade et son ultime, le fight se joue à distance : monte ton S au Panache sur leur frontline et attends qu'elle utilise ses sorts."
+    ]
+  },
+  "trading": [
+    "Trade court au Panache sur l'ADC quand Œil du cyclone est parti. Sous bouclier, il gagne de l'AD : ne lui offre pas un échange d'autos.",
+    "Alizé (W) est ciblé et ralentit 2 s. Pas d'all-in pendant ce ralentissement : sa tornade peut te cueillir avant que tu l'atteignes.",
+    "Tornade bloquée par ton Tourbillon : plus de projection avant son cooldown. All-in sur Janna, plus fragile que son ADC.",
+    "Si elle lance sa tornade sur la vague pour pousser, c'est ta fenêtre de trade avant son retour."
+  ],
+  "killWindow": [
+    "Avant le 6 : tornade bloquée ou partie, Janna à portée de Charge sauvage. Auto, Charge sauvage, Panache, autos : elle ne peut plus te repousser.",
+    "Après le 6 : Mousson utilisée sur ton support ou ailleurs. Rang S monté, Charge sauvage et Gâchette, Tourbillon gardé pour sa tornade."
+  ],
+  "enemyPlan": "Janna ne cherche pas le kill : elle veut que ton all-in échoue. Elle protège son ADC avec Œil du cyclone, te ralentit avec Alizé et garde Vent hurlant pour couper ta ruée. Après le 6, elle attend ta Gâchette pour lancer Mousson, te renvoyer loin et soigner son équipe pendant 3 s.",
+  "track": [
+    { "key": "R", "why": "Projection de zone qui coupe ta Gâchette, puis soins. Lancée, 130 s au rang 1 : c'est ta fenêtre de fight." },
+    { "key": "Q", "why": "Sa projection à distance, détruite par ton Tourbillon. Partie, elle ne peut plus couper ta ruée avant le 6." },
+    { "key": "E", "why": "Bouclier et AD bonus sur son ADC pendant 4 s. Actif, ne trade pas contre lui." }
+  ],
+  "mistakes": [
+    "Lancer la Gâchette dès le rang S alors que Mousson est disponible : tu te fais repousser loin et ses soins remettent tout le monde sur pied.",
+    "Lancer Tourbillon de lame avant qu'elle relâche sa tornade : elle attend la fin de ton W pour la lâcher.",
+    "Vider ton combo sur un ADC sous Œil du cyclone : le bouclier avale ton burst et le trade est perdu."
+  ],
+  "quiz": [
+    { "q": "Niveau 6, rang S, Janna a encore Mousson (R). Tu lances la Gâchette ?", "a": "Non : Mousson te repousse jusqu'à 875 et coupe tes tirs, et ton Tourbillon ne la bloque pas. Laisse ton support engager, puis entre quand elle a utilisé son ultime." },
+    { "q": "Avant le 6, comment rendre Janna vulnérable ?", "a": "Bloque Vent hurlant (Q) avec Tourbillon de lame (W). Sans tornade, elle n'a plus de projection avant son cooldown : all-in sur elle ou sur son ADC." },
+    { "q": "Ton support engage, Janna répond avec Mousson (R). Que fais-tu ?", "a": "Tu entres : 130 s au rang 1 sans ultime. Charge sauvage (E) sur leur ADC, Gâchette pendant la ruée, Tourbillon gardé pour sa tornade." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "lol-wiki-janna",
+    "wiki-samira-blade-whirl"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "MissFortune",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Matchup équilibré (53 %, ta moyenne) : elle gagne les échanges courts avec Doublé, toi les longs au minigun. Évite ses rebonds et le cône de Barrage de plomb.",
+  "keys": [
+    "Jamais derrière un sbire bas en PV dans son axe : Doublé (Q) le tue et rebondit sur toi en coup critique.",
+    "Barrage de plomb (R) : sors du cône par le côté. Un étourdissement de ton support le coupe, tes Pyromâcheurs non.",
+    "Pluie de balles (E) partie, 18 s au rang 1 : plus de ralentissement. Trade au minigun, l'échange long est pour toi."
+  ],
+  "danger": "Doublé (Q) sur un sbire bas à côté de toi : le rebond te touche en coup critique. Au 6, Barrage de plomb (R) canalise 3 s en cône et vide ta barre si tu restes dedans.",
+  "window": "Pluie de balles (E) partie : 18 s au rang 1 sans ralentissement. Barrage de plomb (R) lancé ou coupé : 120 s au rang 1. Minigun sur elle, l'échange long est pour toi.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, ton minigun à 525. Roquettes sur elle quand elle avance pour last-hit, et pas derrière un sbire bas dans son axe : Doublé (Q) qui le tue rebondit sur toi en coup critique.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Avec Leona, Nautilus ou Rell, son niveau 2 est un all-in : s'ils l'ont avant vous, recule et prends Pyromâcheurs ! (E).",
+      "Pluie de balles (E) : 2 s de zone qui ralentit de 40 %. Sors-en de côté tout de suite : rester dedans, c'est offrir l'engage à son support.",
+      "Fanfaronne (W) lui donne de la vitesse quand personne ne la touche : une roquette sur elle la lui retire. Activée, elle tape plus vite pendant 4 s : recule hors de ses 550 jusqu'à la fin."
+    ],
+    "mid": [
+      "Niveau 6 : Barrage de plomb (R) tire en cône pendant 3 s, de très loin. Dès qu'elle le lance, sors du cône par le côté : reculer dans l'axe te laisse sous les balles.",
+      "Pendant Barrage de plomb, elle ne bouge pas. Un étourdissement ou une projection de ton support le coupe. Tes Pyromâcheurs et Zap ! (W) ne coupent pas une canalisation : garde-les pour après.",
+      "Avec un support d'engage, son combo du 6 : contrôle, Pluie de balles, Barrage de plomb. Quand son support part sur toi, pense d'abord à sortir du futur cône, Saut éclair si besoin.",
+      "Dragon : elle attend que ton équipe se groupe dans le puits pour Barrage de plomb. Entre de côté, pas en file derrière ton support, et garde de l'espace avec tes alliés."
+    ],
+    "late": [
+      "En teamfight, elle cherche un Barrage de plomb sur votre groupe serré. Si elle canalise à bas PV hors de ta portée, Super roquette de la mort ! (R) : elle ne bouge pas pendant 3 s.",
+      "Elle n'a aucun dash, seulement la vitesse de Fanfaronne et Saut éclair. Quand ton équipe l'atteint, Zap !, Pyromâcheurs devant elle, puis minigun."
+    ]
+  },
+  "trading": [
+    "Échange court perdant : elle place une auto sur une nouvelle cible (Cœur volage, P) avec Doublé, puis recule. Ne la poursuis pas au minigun, tu n'atteins pas ses 550.",
+    "Échange long gagnant : le bonus de Cœur volage ne revient que quand elle change de cible. Quand ton support engage, reste sur elle au minigun : ta vitesse d'attaque monte, ses dégâts non.",
+    "Pluie de balles partie (18 s au rang 1) : son support n'a plus de ralentissement pour engager. Avance et roquettes sur elle à chaque last-hit.",
+    "Doublé a un cooldown court (7 s au rang 1). Avant chaque last-hit, regarde quels sbires bas sont entre elle et toi, et décale-toi hors de leur axe."
+  ],
+  "killWindow": [
+    "Pluie de balles et Barrage de plomb en cooldown : ni ralentissement ni dégâts de zone. All-in avec ton support : contrôle, Pyromâcheurs, Zap !, minigun.",
+    "Elle canalise Barrage de plomb à bas PV hors de ta portée : Super roquette, elle reste immobile pendant la canalisation."
+  ],
+  "enemyPlan": "Miss Fortune veut gagner les échanges courts : Doublé qui rebondit sur toi depuis un sbire bas, auto renforcée par Cœur volage, puis elle recule. Avec un support d'engage, elle pose Pluie de balles sur leur contrôle. Au 6, elle attend que tu restes dans un couloir ou en groupe avec ton support pour Barrage de plomb.",
+  "track": [
+    {
+      "key": "R",
+      "why": "3 s de canalisation en cône. Prêt : pas en file avec ton support. Un étourdissement de ton support la coupe, tes Pyromâcheurs non."
+    },
+    {
+      "key": "Q",
+      "why": "Rebond en coup critique si le premier tir tue. 7 s au rang 1 : jamais derrière un sbire bas dans son axe."
+    },
+    {
+      "key": "E",
+      "why": "Ralentit de 40 % pendant 2 s et prépare l'engage de son support. Partie : 18 s au rang 1 pour trade."
+    }
+  ],
+  "mistakes": [
+    "Last-hit derrière un sbire bas en PV dans l'axe de Miss Fortune : Doublé le tue et rebondit sur toi en coup critique.",
+    "Reculer en ligne droite dans le cône de Barrage de plomb au lieu d'en sortir par le côté.",
+    "Lancer les Pyromâcheurs pour couper Barrage de plomb : un enracinement n'interrompt pas sa canalisation."
+  ],
+  "quiz": [
+    {
+      "q": "Un sbire bas en PV est entre Miss Fortune et toi, juste devant toi. Que fais-tu ?",
+      "a": "Tu sors de son axe. Doublé tue le sbire et rebondit sur la cible derrière lui, en coup critique quand le premier tir tue : toi."
+    },
+    {
+      "q": "Elle lance Barrage de plomb sur toi. Tes Pyromâcheurs peuvent la couper ?",
+      "a": "Non : un enracinement ne coupe pas une canalisation. Sors du cône par le côté. Un étourdissement ou une projection de ton support l'interrompt."
+    },
+    {
+      "q": "Ton support engage Miss Fortune. Échange court ou long ?",
+      "a": "Long. Cœur volage ne frappe fort qu'à chaque nouvelle cible, alors que ton minigun accélère à chaque tir. Reste sur elle, hors du cône si son ultime est prêt."
+    }
+  ],
+  "sources": [
+    "lol-wiki-miss-fortune",
+    "lol-wiki-channel",
+    "lol-wiki-root",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Tristana",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Tristana gagne les all-in courts avec sa bombe et son saut, toi le poke : tes roquettes portent plus loin. Winrate dans ta moyenne (52,2 %) : punis ses sauts.",
+  "keys": [
+    "Roquettes sur elle à chaque last-hit : 625 au rang 1 contre ses 550. Sa portée grandit, mais tes roquettes restent devant.",
+    "Charge explosive (E) sur toi : sors de sa portée. Chaque auto ajoute un cumul, au 4e la bombe explose et lui rend son saut.",
+    "Elle saute avec Saut roquette (W) : Pyromâcheurs ! (E) là où elle atterrit, puis Zap ! (W). Sans reset, plus de saut pour fuir."
+  ],
+  "danger": "Charge explosive (E) sur toi, Saut roquette (W) au contact avec 40 % de ralentissement et Tir rapide (Q). Bombe pleine ou kill : son saut revient tout de suite.",
+  "window": "Saut roquette (W) sans kill ni bombe pleine : un peu moins de 22 s sans saut au rang 1. Pyromâcheurs ! (E), Zap ! (W), autos. Au 6, gare à Tir à impact (R).",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, tes roquettes portent à 625. Roquette sur elle quand elle avance pour last-hit, minigun pour farmer. Ses sbires tués à l'auto explosent : ne reste pas au contact de sa vague basse en PV.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, elle a sa bombe et souvent son saut. Prends le niveau 2 aux roquettes. Avec Leona ou Nautilus à côté d'elle, prends Pyromâcheurs ! (E) au 2.",
+      "Saut roquette (W) : elle atterrit au contact et ralentit de 40 % pendant 2 s. Le saut se voit : lance les Pyromâcheurs là où elle va tomber, pas sur elle, puis recule et Zap ! (W).",
+      "Charge explosive (E) colle une bombe 4 s. Chaque auto ou sort ajoute 25 % de dégâts, au 4e cumul elle explose et lui rend son saut. Dès que la bombe est sur toi, sors de ses 550."
+    ],
+    "mid": [
+      "Niveau 6 : Tir à impact (R) te repousse loin avec un court étourdissement. Elle s'en sert pour te renvoyer vers son équipe, ou pour te sortir de portée quand tu la retournes en all-in.",
+      "Elle pousse vite les vagues et les tours avec sa bombe. Ne la laisse pas prendre les plaques seule : roquettes sur la vague, et poke-la quand elle bombe la tour.",
+      "Niveau 9 : roquettes à 725. Elle gagne de la portée à chaque niveau mais reste derrière toi pendant toute la lane : poke-la à chaque last-hit sans entrer dans sa portée.",
+      "Dragon : elle saute dans la rivière dès qu'un allié à toi est contrôlé. Garde Pyromâcheurs pour son atterrissage et laisse ton support entrer en premier."
+    ],
+    "late": [
+      "En teamfight, elle saute sur la cible la plus fragile dès qu'un kill est proche : chaque élimination lui rend son saut. Pyromâcheurs à tes pieds quand elle arrive, et Saut éclair pour sortir de son ralentissement.",
+      "Son Tir à impact te repousse si tu avances : reste à ta portée maximale. Sans saut, elle est immobile : Zap !, Pyromâcheurs devant elle, et Super roquette de la mort ! (R) si elle fuit."
+    ]
+  },
+  "trading": [
+    "Poke aux roquettes quand elle vient last-hit : tu la touches de plus loin qu'elle ne te touche, pendant toute la lane.",
+    "Bombe sur toi : recule hors de sa portée, la bombe explose au bout de 4 s avec peu de cumuls. Ne lui offre pas le 4e coup.",
+    "Tir rapide (Q) actif (7 s) : elle tape très vite. Recule, et reviens aux roquettes une fois l'effet fini.",
+    "Trade perdu : rester au minigun dans ses 550 avec la bombe sur toi. Elle remplit les cumuls, explose, et récupère son saut pour te suivre."
+  ],
+  "killWindow": [
+    "Elle a sauté sans reset : un peu moins de 22 s sans saut. Pyromâcheurs sous elle, Zap !, autos : il ne lui reste que Saut éclair et Tir à impact pour te repousser.",
+    "Niveau 6 : elle recule à bas PV sans saut. Zap ! pour la ralentir, puis Super roquette de loin."
+  ],
+  "enemyPlan": "Tristana veut un all-in au niveau 2 ou 3 : bombe sur toi, Tir rapide, saut au contact pour te ralentir, puis la bombe explose et lui rend son saut pour finir ou repartir. Elle pousse fort pour prendre les plaques. Au 6, elle garde Tir à impact pour te repousser si tu la retournes.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Prêt : elle peut sauter sur toi, Pyromâcheurs gardés. Parti sans reset : elle ne peut plus fuir, all-in."
+    },
+    {
+      "key": "E",
+      "why": "Sa bombe : 4 cumuls la font exploser et rendent le saut. Sur toi : sors de sa portée."
+    },
+    {
+      "key": "R",
+      "why": "Prêt dès le 6 : il te repousse loin si tu avances sur elle. Parti : ton all-in passe."
+    }
+  ],
+  "mistakes": [
+    "Lancer les Pyromâcheurs sur elle quand elle saute : ils s'arment trop tard. Vise l'endroit où elle atterrit.",
+    "Rester dans sa portée avec la bombe sur toi : le 4e cumul explose et lui rend Saut roquette.",
+    "Jouer passif alors que tes roquettes portent plus loin : elle prend les plaques seule et arrive au 6 avant toi."
+  ],
+  "quiz": [
+    {
+      "q": "Tristana pose Charge explosive sur toi. Que fais-tu ?",
+      "a": "Tu recules hors de ses 550 : chaque auto ajoute un cumul, et au 4e la bombe explose tout de suite et lui rend Saut roquette."
+    },
+    {
+      "q": "Elle saute sur toi avec Saut roquette. Où lances-tu les Pyromâcheurs ?",
+      "a": "Là où elle va atterrir, pas sur elle : le saut se voit, et les Pyromâcheurs mettent près d'une seconde à s'armer. Puis recule et Zap !."
+    },
+    {
+      "q": "Elle a sauté sur ton support sans le tuer. Que fais-tu ?",
+      "a": "Tu joues : sans kill ni bombe pleine, elle n'a plus de saut pendant un peu moins de 22 s. Pyromâcheurs sous elle, Zap !, autos."
+    }
+  ],
+  "sources": [
+    "lol-wiki-tristana",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "wiki-jinx-switcheroo",
+    "lolalytics-emerald-plus"
+  ]
+}

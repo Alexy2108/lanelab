@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Bard",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré, un peu au-dessus de ta moyenne (55,2 % sur près de 1400 parties). Bard roam souvent : punis son ADC sans allié, et sors de l'axe de son Q.",
+  "keys": [
+    "Pas de sbire ni de mur juste derrière toi dans l'axe de Bard : Lien cosmique (Q) étourdit alors les deux cibles.",
+    "Bard part ramasser ses carillons ou roamer : son ADC est sans allié. Sors d'Embuscade (Q) sur lui avec ton support.",
+    "Destin tempéré (R) : sors du cercle doré avant qu'il tombe. Il fige et révèle tout ce qui est dedans pendant 2,5 s."
+  ],
+  "danger": "Lien cosmique (Q) : un sbire ou un mur derrière toi, et l'étourdissement tombe, 1 s au rang 1. Son ADC tape, et au 6 Destin tempéré (R) prépare leur engage.",
+  "window": "Lien cosmique parti, 11 s au rang 1, ou Bard hors de la lane : Embuscade, sors sur son ADC et trade sans craindre l'étourdissement.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Bard frappe à 500, toi à 550. Ses Meeps ajoutent des dégâts à ses autos, puis un ralentissement quand il a assez de carillons. Quand il s'avance pour poke, tire-le à 550 et recule.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Bard part tôt ramasser ses carillons : sans lui, son ADC ne tient pas un 2v1.",
+      "Lien cosmique (Q) ralentit la première cible, puis continue 300 unités : un sbire, un champion ou un mur derrière elle, et l'étourdissement frappe les deux. Ne farme pas juste derrière un sbire dans son axe, ni dos au mur.",
+      "Les sanctuaires de Don du gardien (W) soignent et accélèrent ses alliés. Un ennemi qui marche dessus les détruit : passe dessus dès qu'ils sont sur ton chemin."
+    ],
+    "mid": [
+      "Niveau 6 : Destin tempéré (R) fige tout ce qui est dans le cercle pendant 2,5 s, alliés compris, et révèle les champions ennemis. Il tombe après un délai : sors du cercle dès qu'il apparaît.",
+      "Il s'en sert aussi pour sauver son ADC : en stase, l'ADC est intouchable 2,5 s. Ne vide pas Panique (R) dessus, recule et reprends quand il en sort.",
+      "Quand Bard roam, ping ton mid et ta jungle, puis punis son ADC : Embuscade, Panique à 850 de portée, et prends les plaques avec ton support.",
+      "Dragons et larves du Néant : il cherche un Lien cosmique contre un mur de la rivière. Arrive sous Embuscade par l'autre côté, loin des murs."
+    ],
+    "late": [
+      "En teamfight, ne sors pas d'Embuscade avant son ultime : Destin tempéré révèle et fige les ennemis, et ton entrée finit en stase pendant que leur équipe se place.",
+      "Son ultime fige aussi ses alliés. Quand il le lance sur son propre carry, recule, laisse passer les 2,5 s, puis reviens sur un autre angle avec Panique encore active."
+    ]
+  },
+  "trading": [
+    "Bon trade : Lien cosmique parti. Embuscade, sors sur son ADC, autos pendant les 6 s de vitesse d'attaque, Contamination (E), puis recule.",
+    "Mauvais trade : poursuivre son ADC le long du mur de la lane. Un Lien cosmique qui touche le mur derrière toi, et l'étourdissement tombe.",
+    "Bard frappe à 500, toi à 550 : quand il vient poke ton support, punis-le à la limite de ta portée, il ne peut pas te répondre de là."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Lien cosmique parti ou Bard hors de la lane, ADC sous la moitié de ses PV. Embuscade, sors au contact, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveau 6 : Destin tempéré et Lien cosmique partis. Embuscade sur le flanc, Panique à 850 : plus rien ne sauve son ADC."
+  ],
+  "enemyPlan": "Bard veut t'étourdir avec Lien cosmique en se servant d'un sbire ou d'un mur derrière toi, puis laisser son ADC frapper. Il part souvent ramasser des carillons ou roamer, et revient par un angle inattendu. Au 6, Destin tempéré fige ta cible au milieu de ton all-in, ou te fige pour l'engage de son équipe.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Étourdissement contre un sbire, un champion ou un mur. Parti, 11 s au rang 1 : trade sans regarder derrière toi."
+    },
+    {
+      "key": "R",
+      "why": "Stase de 2,5 s sur tout le cercle, révèle les ennemis. Parti, 110 s au rang 1 : ton all-in ne sera pas figé."
+    }
+  ],
+  "mistakes": [
+    "Farmer juste derrière un sbire dans l'axe de Bard : Lien cosmique étourdit le sbire et toi.",
+    "Vider Panique sur un ADC en stase dans Destin tempéré : il est intouchable 2,5 s pendant que ton ultime s'écoule.",
+    "Ignorer ses roams : Bard absent, c'est le moment de punir son ADC, pas de farmer tranquille."
+  ],
+  "quiz": [
+    {
+      "q": "Un sbire est entre Bard et toi. Lien cosmique (Q) peut-il t'étourdir ?",
+      "a": "Oui. Le projectile continue 300 unités derrière la première cible : s'il te touche ensuite, l'étourdissement frappe le sbire et toi. Sors de son axe."
+    },
+    {
+      "q": "Le cercle de Destin tempéré (R) apparaît sous toi. Que fais-tu ?",
+      "a": "Tu sors du cercle tout de suite : il tombe après un délai, puis fige et révèle tout ce qui est dedans pendant 2,5 s."
+    },
+    {
+      "q": "Bard disparaît de la lane au niveau 4. Que fais-tu ?",
+      "a": "Tu préviens ton mid, puis tu cherches un trade sur son ADC sans allié : Embuscade, autos, Contamination, avec ton support."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-bard"
+  ]
+}

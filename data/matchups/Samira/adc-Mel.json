@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Mel",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : Mel te poke de loin et sa W détruit tes balles, mais elle n'a pas de dash. Attends sa Réfutation, puis colle-la. 45,7 % sur peu de parties.",
+  "keys": [
+    "Ne tire pas dans Réfutation (W) : la nova détruit tes balles et te les renvoie. Attends qu'elle la lance (30 s au rang 1).",
+    "Sa W partie, Charge sauvage (E) sur elle : à 200 de portée, tes autos et Panache (Q) passent à l'épée, sans projectile.",
+    "Garde Tourbillon de lame (W) pour Piège solaire (E) : c'est un projectile, et sa racine ouvre tout son combo."
+  ],
+  "danger": "Lancer Gâchette infernale (R) dans sa Réfutation (W) : tes tirs sont des projectiles, la nova les détruit et les renvoie. Puis Piège solaire (E) t'enracine.",
+  "window": "Réfutation lancée (30 s au rang 1) et Piège solaire raté : elle n'a plus ni bouclier ni contrôle. Charge sauvage sur elle, tout à l'épée, Gâchette une fois la nova finie.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes : tous ses sorts font des dégâts magiques et Piège solaire enracine."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, toi à 500, et Barrage lumineux (Q) explose en zone à 950. La première explosion fait l'essentiel des dégâts : un pas de côté quand elle lève le bras suffit souvent.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : si ton support a un grappin ou un engage en projectile, attendez que sa W soit partie. Réfutation détruit aussi ses projectiles à lui.",
+      "Niveau 3 : Tourbillon de lame (W) détruit l'orbe de Piège solaire (E). Plus elle voyage loin, plus la racine dure : ne reste pas à la limite de sa portée, c'est là qu'elle est la plus longue.",
+      "Chaque sort lui donne des projectiles bonus sur sa prochaine auto, et chaque coup t'empile Accablement. Ne laisse pas un trade durer : plus tu as de cumuls, plus son exécution arrive tôt."
+    ],
+    "mid": [
+      "Niveau 6 : Éclipse dorée (R) frappe de n'importe où tous ceux qui portent Accablement. À bas PV avec beaucoup de cumuls, rentre à la base au lieu de rester devant la vague.",
+      "Son exécution se compare à tes PV plus tes boucliers : Barrière et Arc-bouclier immortel relèvent ce seuil. Garde la Barrière pour le moment où elle lance son ultime.",
+      "Elle pousse au Barrage puis pose son orbe sur le chemin du dragon. Passe derrière ton support : il prend l'orbe, et sa racine partie, tu entres.",
+      "Réfutation donne aussi bouclier et vitesse à son support. Après la nova, le bouclier dure 2 s : laisse-le passer avant ta Gâchette si tu peux."
+    ],
+    "late": [
+      "En teamfight, elle garde Réfutation pour ton entrée. Monte ton S sur leur frontline, attends que sa nova parte sur un autre allié, puis entre sur elle par le côté.",
+      "Son ultime finit les cibles marquées de loin : après ta chaîne de resets, ne reste pas à bas PV dans le combat. Une seule Éclipse dorée peut te tuer à travers la carte."
+    ]
+  },
+  "trading": [
+    "Elle vient de lancer sa W sur un sbire ou sur ton support : c'est ton trade. Q, auto, Q, et tu as 30 s au rang 1 sans nova en face.",
+    "Pas de Panache à distance quand elle a sa W : ton tir est renvoyé en projectiles magiques. Approche-toi pour frapper à l'épée ou attends.",
+    "Son orbe rate : Piège solaire a 11 s au rang 1. Avance, monte ton style sur elle et recule avant qu'il revienne.",
+    "Ne prends pas trois Barrages d'affilée en farmant : chaque explosion qui te touche raccourcit son cooldown et t'empile Accablement."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : sa W et son orbe partis, ton support la contrôle. Charge sauvage, puis tout à l'épée au contact : elle n'a pas de dash.",
+    "Niveau 6 : rang S monté, sa nova finie et son orbe parti. Gâchette sur elle, Barrière gardée contre son ultime s'il vient en riposte."
+  ],
+  "enemyPlan": "Mel veut te poker au Barrage lumineux et t'enraciner de loin avec Piège solaire pour empiler Accablement. Quand tu entres, elle lance Réfutation au moment où tu tires : tes balles et ta Gâchette sont détruites et te reviennent dessus. Au 6, elle attend que tu sois à bas PV avec assez de cumuls pour t'achever de n'importe où avec Éclipse dorée.",
+  "track": [
+    { "key": "W", "why": "Sa nova détruit tes balles et ta Gâchette. Partie, 30 s au rang 1 : tes tirs passent et elle n'a plus de bouclier." },
+    { "key": "E", "why": "Sa seule racine. Ratée ou détruite par ton Tourbillon, elle ne peut plus t'arrêter pendant 11 s au rang 1." },
+    { "key": "R", "why": "Exécution à distance sur les cibles marquées. Tant qu'elle l'a, ne reste pas à bas PV en lane ni après un fight." }
+  ],
+  "mistakes": [
+    "Ouvrir à distance avec Panache ou lancer la Gâchette alors que sa W est disponible : tout est renvoyé sur toi.",
+    "Lancer Tourbillon de lame sur son Barrage au lieu de le garder pour son orbe : la racine passe et tout son combo suit.",
+    "Rester en lane à bas PV avec beaucoup de cumuls d'Accablement après son niveau 6 : son ultime t'exécute de loin."
+  ],
+  "quiz": [
+    { "q": "Tu es au rang S, Mel a encore Réfutation (W). Tu lances la Gâchette ?", "a": "Non. Tes tirs de Gâchette sont des projectiles : sa nova les détruit et te les renvoie. Attends qu'elle la lance, ou entre à l'épée au contact puis Gâchette après la nova." },
+    { "q": "Pourquoi coller Mel à moins de 200 unités ?", "a": "À cette distance, tes autos et Panache (Q) passent à l'épée et ne sont plus des projectiles : sa Réfutation ne peut pas les détruire." },
+    { "q": "Qu'est-ce qui protège de l'exécution d'Accablement ?", "a": "Ses dégâts stockés se comparent à tes PV plus tes boucliers. Barrière ou Arc-bouclier relèvent le seuil, et rentrer à la base efface le risque." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-mel",
+    "wiki-mel-rebuttal",
+    "lol-wiki-samira",
+    "wiki-samira-blade-whirl"
+  ]
+}

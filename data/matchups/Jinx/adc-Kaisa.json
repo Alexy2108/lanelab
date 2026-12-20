@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Kaisa",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane jouable, bon winrate (54,5 %) : tes roquettes portent plus loin que ses 525. Elle gagne si elle te trouve sans sbires ou avec une marque Plasma au 6.",
+  "keys": [
+    "Roquettes sur elle à chaque last-hit : tu la touches hors de ses 525. Minigun pour farmer, mana pour W et E.",
+    "Reste près de tes sbires : Pluie d'Icathia (Q) répartit ses projectiles entre les ennemis proches.",
+    "Esquive Rayon du Néant (W) derrière tes sbires : s'il te touche, Instinct meurtrier (R) peut sauter sur toi de loin."
+  ],
+  "danger": "Instinct meurtrier (R) : une marque Plasma sur toi (son auto, son W, un contrôle de son support) et elle se rue sur toi avec un bouclier, 2 000 de portée au rang 1.",
+  "window": "Surpresseur (E) utilisé : elle n'a plus de vitesse pour entrer ni pour fuir. Roquettes, Zap ! et Pyromâcheurs sur elle. Instinct meurtrier aussi en cooldown : all-in.",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 525 comme ton minigun, et sa Pluie d'Icathia porte à 600. Passe aux roquettes pour la toucher quand elle vient last-hit : elle doit entrer dans ta portée pour te rendre les dégâts.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : roquettes sur la vague. Si ta vague fond et qu'il ne te reste plus de sbires, recule : sa Pluie d'Icathia met alors tous ses projectiles sur toi.",
+      "Niveau 3 : elle entre au Surpresseur (E), ghostée et rapide, mais sans pouvoir attaquer pendant la charge. Lance Pyromâcheurs ! (E) entre elle et toi, puis Zap ! (W) et recule.",
+      "Rayon du Néant part après 0,4 s, de très loin, et touche le premier ennemi sur sa route. Derrière tes sbires, il frappe un sbire. À découvert, il te révèle et pose 2 marques Plasma."
+    ],
+    "mid": [
+      "Niveau 6 : Instinct meurtrier demande une marque Plasma posée depuis moins de 4 s. Esquive son W et les contrôles de son support : sans marque, elle ne peut pas sauter sur toi.",
+      "Quand elle saute sur toi, elle arrive près de toi avec un bouclier de 2 s. Pyromâcheurs à tes pieds, Zap !, puis recule en tirant : son ultime est parti pour 130 s au rang 1.",
+      "Avec Leona ou Nautilus, chaque contrôle de leur support pose une marque : leur engage est suivi de l'ultime de Kai'Sa. Joue un pas plus loin derrière tes sbires que d'habitude.",
+      "Dragon : elle ouvre au W depuis le brouillard de la rivière. Avance derrière ton support et ton jungler : le rayon s'arrête sur le premier de tes alliés qu'il touche."
+    ],
+    "late": [
+      "En teamfight, elle attend une marque sur toi pour plonger à l'ultime. Garde Pyromâcheurs pour son arrivée et Saut éclair pour sortir de sa portée, pas pour finir un kill.",
+      "Elle reste à 525 de portée d'auto : à portée max de tes roquettes, tu la touches avant qu'elle t'atteigne. Une fois son ultime utilisé, elle n'a que le Surpresseur pour s'approcher."
+    ]
+  },
+  "trading": [
+    "Roquettes quand elle avance pour last-hit, puis recule d'un pas. Tu tires de plus loin que ses autos et que sa Pluie d'Icathia.",
+    "Ne trade pas loin de tes sbires : Pluie d'Icathia répartit ses 6 projectiles entre les ennemis proches, sbires compris. Avec tes sbires autour, tu n'en prends qu'une partie.",
+    "Elle lance Surpresseur pour t'atteindre : pendant la charge, elle ne tire pas. Pyromâcheurs sur son chemin, Zap !, puis autos en reculant.",
+    "Rayon du Néant raté : un peu moins de 20 s au rang 1 avant le suivant. Avance et poke, elle n'a plus de quoi te marquer de loin."
+  ],
+  "killWindow": [
+    "Surpresseur et Instinct meurtrier utilisés : elle n'a ni vitesse ni saut. Zap !, Pyromâcheurs devant elle sur son chemin de retraite, autos.",
+    "Elle saute sur toi à l'ultime et reste au contact : Pyromâcheurs à tes pieds, 1,5 s d'enracinement. Son bouclier dure 2 s, tape-la ensuite pendant que ton support la contrôle."
+  ],
+  "enemyPlan": "Kai'Sa veut te trouver loin de tes sbires pour mettre toute sa Pluie d'Icathia sur toi, puis entrer au Surpresseur et taper jusqu'à la 5e marque Plasma. De loin, elle cherche un Rayon du Néant pour te marquer. Au niveau 6, toute marque sur toi (son auto, son W, un contrôle de son support) lui ouvre Instinct meurtrier.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Prêt : aucune marque Plasma sur toi, esquive son W. En cooldown (130 s au rang 1), elle n'a plus de saut : all-in."
+    },
+    {
+      "key": "W",
+      "why": "S'il te touche, il te révèle et te marque : l'ultime peut suivre. Raté : un peu moins de 20 s au rang 1."
+    },
+    {
+      "key": "E",
+      "why": "Sa vitesse pour entrer et pour fuir. Utilisé : elle ne sort plus de tes Pyromâcheurs."
+    }
+  ],
+  "mistakes": [
+    "Rester devant elle sans sbires autour après avoir poussé la vague : Pluie d'Icathia met tous ses projectiles sur toi.",
+    "Lancer Pyromâcheurs pour poke : elle arrive au Surpresseur ou à l'ultime et tu n'as plus rien pour l'arrêter.",
+    "Avancer en teamfight juste après son W ou un contrôle de son équipe : la marque est sur toi, l'ultime arrive."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6. Kai'Sa est loin de toi. Qu'est-ce qui lui permet de sauter sur toi ?",
+      "a": "Une marque Plasma posée depuis moins de 4 s : son auto, Rayon du Néant ou un contrôle de son support. Sans marque, Instinct meurtrier ne peut pas te cibler."
+    },
+    {
+      "q": "Pourquoi rester près de tes sbires quand elle peut lancer Pluie d'Icathia ?",
+      "a": "Ses 6 projectiles se répartissent entre les ennemis proches, sbires compris. Sans sbires autour, ils te touchent tous."
+    },
+    {
+      "q": "Elle lance Surpresseur et fonce vers toi. Que fais-tu ?",
+      "a": "Pyromâcheurs sur son chemin : pendant la charge, elle ne peut pas attaquer. Une fois qu'elle est enracinée, Zap ! et recule en tirant."
+    }
+  ],
+  "sources": [
+    "lol-wiki-kaisa",
+    "riot-patch-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

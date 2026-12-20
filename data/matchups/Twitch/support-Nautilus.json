@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Nautilus",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (53 % sur près de 4000 parties, ta moyenne). Tout tient à Abordage (Q) : derrière tes sbires et loin des murs, il n'engage pas avant son 6.",
+  "keys": [
+    "Garde un sbire entre Nautilus et toi : Abordage (Q) s'arrête sur le premier ennemi touché.",
+    "Farme loin des murs : s'il accroche le terrain, il fonce à côté de toi et récupère la moitié du cooldown.",
+    "Abordage raté dans le vide : 2v2 sans son engage. Embuscade (Q), sors sur l'ADC et punis avec ton support."
+  ],
+  "danger": "Abordage (Q) : 1 s d'étourdissement, il arrive sur toi, Coup écrasant (P) t'immobilise encore et Répliques (E) te ralentit. Au 6, Grenade ASM (R) ciblée te poursuit.",
+  "window": "Abordage dans le vide, pas sur un mur : un peu moins de 14 s au rang 1 sans engage. Au 6, Grenade ASM partie : long cooldown, 120 s au rang 1.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son auto porte à 175, la tienne à 550. Sa première auto sur toi t'immobilise : ne le laisse jamais venir au contact, recule de deux pas quand il avance.",
+      "Course au niveau 2 : c'est là qu'il engage, Abordage puis Répliques. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent 2 avant vous, recule derrière la vague.",
+      "Près du mur de la rivière ou de ta tour, il accroche le terrain pour arriver sur toi et récupère la moitié du cooldown. Farme au milieu de la lane, pas contre les murs.",
+      "Colère du titan (W) lui donne un bouclier pendant 6 s et des dégâts de zone sur ses autos. Quand il l'active à côté de toi, recule : ses autos touchent tout ce qui entoure sa cible."
+    ],
+    "mid": [
+      "Niveau 6 : Grenade ASM (R) poursuit sa cible à 825 de portée, la projette puis l'étourdit. Tant qu'il l'a, reste à plus de 825 de lui ou derrière ta frontline.",
+      "L'onde projette aussi tout ce qu'elle traverse sur son chemin. Quand il vise ton support, ne te place pas entre eux deux.",
+      "Dragons et larves du Néant : il arrive par le brouillard de la rivière pour accrocher un mur près de toi. Viens sous Embuscade, loin des murs, et sors après son engage sur ta frontline.",
+      "Quand Nautilus roam, son ADC perd tout son engage et sa protection. Embuscade, Panique (R), et prends les plaques de tour avec ton support."
+    ],
+    "late": [
+      "En teamfight, il cherche le carry qui se montre, au hook ou à l'ultime. Reste sous Embuscade jusqu'à ce qu'il ait lancé son Q ou son R sur quelqu'un d'autre.",
+      "Son ultime parti, il n'a plus que son hook et ses autos au contact pour te toucher. Sous Panique, tu tires à 850, loin de ses 175 de portée."
+    ]
+  },
+  "trading": [
+    "Tes autos portent à 550, les siennes à 175 : poke son ADC quand Nautilus est loin, jamais quand il avance sur toi avec son hook disponible.",
+    "Hook raté : Embuscade, sors sur l'ADC, autos, Contamination (E), puis recule. Sans son Q, il ne peut pas te rattraper.",
+    "Ne trade pas à côté de lui : sa première auto t'immobilise, Répliques te ralentit, et son ADC te frappe pendant ce temps."
+  ],
+  "killWindow": [
+    "Q raté dans le vide, son ADC sous les deux tiers de sa vie : Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls. Nautilus ne protège plus qu'au contact.",
+    "Niveau 6 : Q et R partis. Embuscade, Panique à 850 de portée : Nautilus ne peut plus arriver sur toi à temps."
+  ],
+  "enemyPlan": "Nautilus veut t'accrocher : Abordage depuis le brouillard ou sur un mur près de toi, puis son auto qui t'immobilise, Répliques qui te ralentit, et son ADC qui finit. Au niveau 2, il engage dès qu'il arrive avant toi. Au 6, Grenade ASM lui donne un engage ciblé sur le carry de son choix.",
+  "track": [
+    { "key": "Q", "why": "Son engage. Raté dans le vide, un peu moins de 14 s au rang 1. Sur un mur, il récupère la moitié du cooldown." },
+    { "key": "R", "why": "Ciblée, elle poursuit sa cible et la projette. Tant qu'il l'a, reste à plus de 825 de lui." }
+  ],
+  "mistakes": [
+    "Farmer contre le mur de la lane ou de la rivière : il accroche le terrain et arrive sur toi sans avoir besoin de te toucher.",
+    "Compter un hook sur un mur comme un hook raté : il récupère la moitié du cooldown et revient vite.",
+    "Avancer à moins de 825 de lui après le 6 avec son ultime prêt : il te projette et son ADC finit le travail."
+  ],
+  "quiz": [
+    {
+      "q": "Nautilus lance Abordage (Q) sur le mur à côté de toi. Est-ce une fenêtre ?",
+      "a": "Non. Il fonce vers le mur, arrive près de toi et récupère la moitié du cooldown. Recule : sa première auto t'immobilise."
+    },
+    {
+      "q": "Après son niveau 6, à quelle distance rester de lui ?",
+      "a": "Plus de 825 : c'est la portée de Grenade ASM (R), ciblée, qui poursuit sa cible et la projette. Sous Panique, tu tires à 850."
+    },
+    {
+      "q": "Abordage part dans le vide au niveau 3. Que fais-tu ?",
+      "a": "Un peu moins de 14 s au rang 1 sans son engage. Embuscade, sors sur l'ADC avec ton support, autos, Contamination, puis recule avant son retour."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "mobafire-twitch-lewistherat-13-24",
+    "lol-wiki-nautilus"
+  ]
+}

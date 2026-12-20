@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Leona",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (48,3 %) : chaque Lame du zénith (E) qui te touche donne un all-in, racine puis étourdissement. Tout se joue sur ton Tourbillon de lame (W).",
+  "keys": [
+    "Garde Tourbillon de lame (W) pour sa Lame du zénith (E). Lance-le quand l'épée part, pas avant : il ne dure que 0,75 s.",
+    "Sans W, reste hors de portée de son E : tes sbires ne l'arrêtent pas, l'épée traverse toute la ligne.",
+    "N'entre jamais sur Leona. Entre sur son ADC quand son E et son Bouclier de l'aube (Q) sont partis sur ton support."
+  ],
+  "danger": "Lame du zénith (E) puis Bouclier de l'aube (Q) : racine, étourdissement de 1 s, et son ADC tape tout ce temps. Son Q coupe aussi ta Gâchette infernale (R).",
+  "window": "Son E bloqué ou raté : un peu moins de 12 s au rang 1 sans engage. Avance, prends tes sbires, et entre sur l'ADC si son Q est aussi parti.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "cleanse"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "runesNote": "Purge à la place de Barrière : elle retire la racine de sa Lame du zénith et les étourdissements de son Q et de son ultime.",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes si leur mid a aussi des contrôles : ses dégâts sont magiques et la ténacité raccourcit ses étourdissements."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle n'a qu'un sort. Si elle prend Lame du zénith (E), farm hors de sa portée. Si elle prend Bouclier de l'aube (Q), elle doit marcher jusqu'à toi : recule d'un pas et tape-la au Panache (Q).",
+      "Course au niveau 2 : c'est son pic. Si elle l'atteint avant vous, recule hors de portée de son E jusqu'à ce que ton support ait aussi deux sorts. E puis Q, et son ADC tape pendant tout le contrôle.",
+      "Niveau 3 : prends Tourbillon de lame. Tant qu'il est disponible, tu peux farmer devant : si elle lance son E, W au moment où l'épée part, puis Charge sauvage (E) sur un sbire pour te replacer.",
+      "Ton W a 30 s de cooldown au rang 1, son E 12 s : après ton blocage, elle a deux nouvelles tentatives avant ton prochain W. Recule à la limite de l'XP jusqu'à son retour."
+    ],
+    "mid": [
+      "Niveau 6 : Éruption solaire (R) tombe après un court délai, étourdit 1,75 s au centre et ralentit au bord. Dès que tu vois la zone, sors par le côté : au centre, ta Gâchette est coupée et tu ne peux plus rien faire.",
+      "Son ultime a 90 s de cooldown au rang 1. Lancé sur toi ou ton support, c'est le moment de forcer le 2v2 : elle n'a plus que son Q pour te couper.",
+      "Elle roam au mid quand sa botlane pousse. Ping dès qu'elle disparaît, et punis son ADC sans support : Charge sauvage, Panache, autos, il n'a plus personne pour te stopper.",
+      "Avant chaque dragon, elle cherche une Lame du zénith dans le flanc depuis le brouillard. Garde ton W pour elle quand tu entres dans la rivière, et ne passe pas devant ton support."
+    ],
+    "late": [
+      "En teamfight, elle ouvre le fight avec son E ou son ultime, puis garde Bouclier de l'aube pour la cible qui plonge sur son ADC. Attends que ce Q parte sur quelqu'un d'autre avant ta Charge sauvage.",
+      "Sous Éclipse (W), elle encaisse beaucoup moins pendant 3 s : ne lance jamais ta Gâchette pour elle seule. Ta cible, c'est l'ADC ou le mid derrière elle.",
+      "Si elle t'attrape en premier, Purge sur l'étourdissement, puis Charge sauvage à travers un ennemi du côté de ta fuite. Ton équipe peut alors rendre le fight pendant qu'elle est au milieu."
+    ]
+  },
+  "trading": [
+    "Elle lance son E et tu le bloques au Tourbillon : elle ne dash pas, son engage est perdu. Avance d'un pas et Panache son ADC tant que son E recharge.",
+    "Elle te touche avec son E : ne fuis pas en marchant, elle arrive avec Bouclier de l'aube. Si ton support est à côté, réponds sur leur ADC à portée de ta Charge sauvage (600), pas sur elle.",
+    "Ses sorts te marquent de Rayon de soleil (P) : la première attaque de son ADC qui suit ajoute des dégâts magiques. Après son E, ne réponds qu'avec ton support à côté.",
+    "Pas de trade sur Leona : elle est la plus solide de la lane et Éclipse réduit les dégâts. Pose tes Panache sur l'ADC, même si elle est plus proche."
+  ],
+  "killWindow": [
+    "Son E bloqué par ton W, son Q parti ou Leona loin de son ADC, et un contrôle de ton support : entre sur l'ADC. Auto, Charge sauvage, Panache, auto, avant le retour de son E.",
+    "Niveau 6 : son E et son ultime partis sur ton support, ton rang S monté. Gâchette sur l'ADC : seul son Q peut encore te couper, regarde-le partir avant de lancer."
+  ],
+  "enemyPlan": "Leona veut le niveau 2 en premier, puis Lame du zénith sur toi, Bouclier de l'aube, et son ADC qui tape pendant tes 1,5 s de contrôle. Elle feinte son E pour te faire lancer ton W, puis revient 12 s plus tard quand il est en cooldown. Au 6, elle attend ta Charge sauvage sur son ADC pour te couper avec son Q ou t'écraser sous son ultime.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son engage, et ton W l'arrête. Bloqué ou raté, elle ne peut plus venir sur toi pendant quelques secondes : avance."
+    },
+    {
+      "key": "Q",
+      "why": "Étourdissement d'1 s qui coupe ta Gâchette. Tant qu'il est disponible à côté de son ADC, ne lance pas ton ultime sur lui."
+    },
+    {
+      "key": "R",
+      "why": "Étourdissement de zone qui coupe ta Gâchette. Utilisé, tu as 90 s au rang 1 pour forcer les fights."
+    }
+  ],
+  "mistakes": [
+    "Lancer Tourbillon de lame pour farmer ou pour les dégâts : 30 s sans bouclier contre son E, et elle n'attend que ça.",
+    "Se croire à l'abri derrière ses sbires : sa Lame du zénith traverse toute la ligne et s'accroche au dernier champion touché.",
+    "Lancer la Gâchette sur Leona ou à côté d'elle avec son Q disponible : un étourdissement et ton ultime s'arrête."
+  ],
+  "quiz": [
+    {
+      "q": "Leona lance Lame du zénith (E) sur toi. Que fais-tu, et quand ?",
+      "a": "Tourbillon de lame (W) au moment où l'épée part : il détruit le projectile pendant 0,75 s. Sans champion touché, elle ne dash pas. Puis Charge sauvage sur un sbire pour te replacer."
+    },
+    {
+      "q": "Tu viens de bloquer son E. Tu as combien de temps avant le prochain ?",
+      "a": "Un peu moins de 12 s au rang 1, et ton W a 30 s de cooldown. Profites-en pour farmer et poke son ADC, puis recule avant son retour : elle aura une ou deux tentatives de plus avant ton W."
+    },
+    {
+      "q": "Niveau 6, son ADC est à portée, rang S monté, mais Bouclier de l'aube (Q) est disponible à côté de lui. Tu lances la Gâchette ?",
+      "a": "Non. Son Q t'étourdit 1 s et coupe ta Gâchette. Attends qu'il parte sur ton support, ou que ton support la contrôle, puis entre."
+    }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "mobalytics-counter-samira",
+    "lolalytics-emerald-plus",
+    "lol-wiki-leona",
+    "wiki-leona-zenith-blade",
+    "lol-wiki-samira"
+  ]
+}

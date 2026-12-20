@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Lucian",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane dure : il gagne chaque trade court au contact, surtout avec Nami ou Milio. Winrate dans ta moyenne (53 %) : tiens la lane à distance, tu le dépasses après.",
+  "keys": [
+    "Garde ta portée : il tape à 500, tes roquettes plus loin. Roquette quand il last-hit, recule quand il avance.",
+    "Lumière perforante (Q) traverse un sbire pour te toucher derrière : ne reste pas dans l'axe Lucian, sbire, toi.",
+    "Il dash au contact avec Poursuite inlassable (E) : Pyromâcheurs ! (E) à tes pieds, Zap ! (W), minigun."
+  ],
+  "danger": "Poursuite inlassable (E), Lumière perforante (Q) et ses double-tirs : chaque tir qui touche recharge son dash, et un contrôle de son support sur toi renforce ses tirs.",
+  "window": "Il a dashé pour entrer et tu es hors de ses 500 : sans cible, son E revient lentement (jusqu'à 16 s au rang 1). Roquettes, Zap !, Pyromâcheurs sur son chemin.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 500, ton minigun à 525 et tes roquettes à 625. Roquette sur lui à chaque last-hit : il doit avancer dans ta portée pour te rendre les dégâts aux autos.",
+      "Lumière perforante vise une unité à 500 et le rayon continue jusqu'à 1 000 : il la lance sur un sbire pour te toucher derrière. Place-toi en diagonale de ta vague, pas pile derrière un sbire qu'il peut viser.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Q et E, c'est déjà un trade fort. Pousse aux roquettes. Avec Nami, Milio ou Braum, s'ils ont le niveau 2 avant toi, recule.",
+      "Chaque contrôle de son support sur toi renforce ses deux prochains tirs. Un engage de leur support, c'est Lucian qui dash juste après : Pyromâcheurs entre lui et toi."
+    ],
+    "mid": [
+      "Niveau 6 : Déluge de balles (R) tire pendant 3 s, chaque balle touche le premier ennemi. Place un sbire ou ton support entre vous, et continue de bouger : il peut marcher et dash pendant le tir.",
+      "Ses dégâts arrivent tôt : son avance compte surtout avant tes deux objets. Ne prends pas de duel en sidelane avant Lunettes et Runaan.",
+      "Plaques : il doit dash à 500 pour taper ta tour ou toi. Défends à portée max de roquettes, et garde Pyromâcheurs pour son entrée sous ta tour.",
+      "Dragon : il attend que son support contrôle quelqu'un pour dash sur toi. Reste derrière ton support et garde Pyromâcheurs pour Lucian, pas pour le dragon."
+    ],
+    "late": [
+      "En teamfight, il doit dash à 500 pour taper. Pyromâcheurs sur son point d'arrivée, puis recule hors de sa portée pendant l'enracinement : sans cible à toucher, son dash revient lentement.",
+      "Après tes trois objets, tu le dépasses en dégâts sur la durée. Ne prends plus de duel court à sa portée : joue à portée max de roquettes, derrière ta frontline."
+    ]
+  },
+  "trading": [
+    "Roquette sur lui quand il avance pour last-hit, puis recule d'un pas : il doit entrer dans ta portée pour te rendre les dégâts aux autos.",
+    "Il dash au contact : réponds au minigun au lieu de fuir de dos, puis Zap ! quand il repart. Chaque double-tir qui touche raccourcit le cooldown de son dash.",
+    "Son W, Flamboiement, explose sur le premier ennemi touché et marque les cibles autour pendant 6 s. Quand lui ou un allié tape une cible marquée, il gagne de la vitesse : recule pendant la marque.",
+    "Q raté ou lancé sur la vague : 9 s au rang 1. C'est ton moment pour poke aux roquettes."
+  ],
+  "killWindow": [
+    "Son E utilisé pour entrer, ton E et ton W prêts : Pyromâcheurs à tes pieds (1,5 s d'enracinement), Zap !, minigun. Avec ton support, c'est un kill dès le niveau 3.",
+    "Niveau 6 : il recule bas en PV sans son E. Zap ! puis Super roquette de la mort ! (R) : il ne l'esquive qu'au Saut éclair."
+  ],
+  "enemyPlan": "Lucian veut des trades courts au contact : dash, Q à travers un sbire, double-tir, et il repart avant ta réponse. Avec un support qui contrôle ou qui soigne, il cherche le kill dès le niveau 2 ou 3. Il sait qu'il doit prendre l'avance tôt : à trois objets, tu le dépasses.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son engage et sa fuite. Il le recharge en touchant : recule hors de ses 500 après son entrée."
+    },
+    {
+      "key": "Q",
+      "why": "Traverse un sbire jusqu'à 1 000 de portée. Raté : 9 s au rang 1 pour trader."
+    },
+    {
+      "key": "R",
+      "why": "3 s de balles qui touchent le premier ennemi : garde un sbire ou un allié entre vous."
+    }
+  ],
+  "mistakes": [
+    "Te croire à l'abri derrière un sbire : Lumière perforante le traverse et te touche.",
+    "Fuir de dos quand il dash au contact : il te rattrape au double-tir. Réponds au minigun et lance Pyromâcheurs.",
+    "Prendre la course au niveau 2 à la légère contre Lucian et Nami : bulle, dash, double-tir, et tu meurs."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi un sbire devant toi ne te protège pas de Lumière perforante ?",
+      "a": "Il vise une unité à 500 et le rayon continue jusqu'à 1 000 : lancé sur ton sbire, il te touche derrière. Décale-toi de l'axe."
+    },
+    {
+      "q": "Lucian lance Déluge de balles sur toi. Que fais-tu ?",
+      "a": "Place un sbire ou ton support entre vous : chaque balle touche le premier ennemi sur sa route. Il peut bouger pendant le tir, alors continue de te décaler."
+    },
+    {
+      "q": "Il dash au contact pour trader au niveau 3. Que fais-tu ?",
+      "a": "Pyromâcheurs à tes pieds, Zap !, minigun. Fuir de dos lui laisse ses double-tirs, et chaque tir qui touche recharge son dash."
+    }
+  ],
+  "sources": [
+    "yunfang-mobafire-jinx-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lol-wiki-lucian",
+    "lolalytics-emerald-plus"
+  ]
+}

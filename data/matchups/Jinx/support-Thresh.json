@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Thresh",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Un crochet qui touche et tu meurs, mais ton winrate est dans ta moyenne (52,1 %) : derrière tes sbires, il rate, et chaque raté te donne la lane.",
+  "keys": [
+    "Reste derrière tes sbires : Peine capitale (Q) s'arrête au premier ennemi touché. Jamais en ligne avec ton support.",
+    "Crochet raté : un peu moins de 19 s au rang 1 sans crochet. Avance, roquettes sur leur ADC, pousse.",
+    "All-in leur ADC seulement si Lien des ténèbres (W) est parti : la lanterne le protège et le ramène vers Thresh."
+  ],
+  "danger": "Peine capitale (Q) : 1,5 s d'étourdissement, il se tire sur toi, Fauchage (E) te repousse vers eux et leur ADC finit. Sans Saut éclair, un crochet est un kill.",
+  "window": "Crochet raté ou lancé sur un sbire : un peu moins de 19 s au rang 1. Roquettes sur leur ADC, et all-in avec ton support si la lanterne est partie aussi.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 450, tes roquettes portent bien plus loin. Ses autos se chargent quand il ne tape pas (passif de Fauchage) : quand il avance pour en placer une, roquette sur lui et recule.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : avec crochet et Fauchage, il a un vrai all-in. Pousse aux roquettes. S'il l'a avant toi, recule hors de ses 1 075 de crochet.",
+      "Niveau 2 : W par défaut. Niveau 3 : garde Pyromâcheurs ! (E) pour son saut. S'il crochète ton support et se tire sur lui, lance-les là où il va atterrir.",
+      "Le crochet part après une demi-seconde d'animation. Quand Thresh sort du brouillard ou du buisson, arrête ton auto et bouge : un ADC qui tire sur place est la cible qu'il attend."
+    ],
+    "mid": [
+      "Niveau 6 : crochet, saut, Fauchage puis La cage (R). Le premier mur brisé ralentit de 99 % pendant 2 s, les suivants moins. Si la cage se ferme sur toi, brise le mur côté ton équipe, jamais côté leur ADC.",
+      "Sa lanterne sert aussi à son jungler, qui peut se ruer dessus. Thresh qui pose la lanterne près de ton buisson de lane, c'est un gank : recule vers ta tour.",
+      "Quand il quitte la lane pour roam, ping et pousse aux roquettes : leur ADC n'a plus ni crochet ni lanterne. Prends les plaques avec ton support.",
+      "Dragon : il crochète depuis le brouillard de la rivière. Avance derrière ton support et ton jungler : le crochet s'arrête sur le premier de tes alliés qu'il touche."
+    ],
+    "late": [
+      "En teamfight, il cherche ton flanc pour un crochet. Garde un allié ou des sbires entre lui et toi : il ne passe pas à travers.",
+      "Sa lanterne sort la cible que ton équipe plonge, et La cage coupe ceux qui avancent sur son ADC. Tape le plus proche et garde ta Super roquette de la mort ! (R) pour celui que la lanterne a sauvé."
+    ]
+  },
+  "trading": [
+    "Crochet parti : poke leur ADC aux roquettes à chaque last-hit et pousse la vague. Pendant ce temps, Thresh ne menace plus ta position.",
+    "Crochet prêt : last-hit au minigun derrière tes sbires, et roquettes seulement quand une rangée de sbires te couvre de lui.",
+    "Il avance pour une auto chargée ou un Fauchage : roquette sur lui et recule d'un pas. Il tape à 450, tu le touches de plus loin.",
+    "Ton support se fait crocheter : Pyromâcheurs sur ton support, là où Thresh arrive, puis Zap ! (W) sur lui. Si leur ADC suit, il entre dans ta portée."
+  ],
+  "killWindow": [
+    "Crochet et lanterne partis : leur ADC n'a plus de sauvetage. Avec un support d'engage, suis son contrôle : Pyromâcheurs sur la cible, Zap !, autos.",
+    "Thresh pris dans tes Pyromâcheurs après son saut : 1,5 s d'enracinement. Tourne tes autos vers leur ADC s'il est à portée, Thresh encaisse trop."
+  ],
+  "enemyPlan": "Thresh veut un crochet sur toi. Il attend dans le buisson ou derrière son ADC que tu sortes de tes sbires pour un last-hit, puis enchaîne étourdissement, saut et Fauchage. Sa lanterne ramène son jungler sur ta lane et sort son ADC quand vous all-in. Au niveau 6, La cage te retient le temps que leur ADC finisse.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Prêt : derrière tes sbires, jamais en ligne avec ton support. Raté : un peu moins de 19 s au rang 1 pour poke et pousser."
+    },
+    {
+      "key": "W",
+      "why": "La lanterne sauve leur ADC et amène leur jungler. Partie : ton all-in sur leur ADC peut tuer."
+    },
+    {
+      "key": "R",
+      "why": "La cage ralentit de 99 % pendant 2 s au premier mur brisé. Prête : un crochet suivi de la cage te garde à leur portée."
+    }
+  ],
+  "mistakes": [
+    "Sortir de derrière tes sbires pour un last-hit aux roquettes quand Thresh est hors de vue : il lance depuis le buisson.",
+    "All-in leur ADC bas en PV alors que la lanterne est prête : bouclier, il se rue vers Thresh et tu restes en avant sans dash.",
+    "Entrer dans le buisson de lane sans vision : Thresh y attend avec son crochet, et la lanterne pour son jungler."
+  ],
+  "quiz": [
+    {
+      "q": "Thresh rate Peine capitale au niveau 3. Que fais-tu ?",
+      "a": "Tu avances : un peu moins de 19 s sans crochet au rang 1. Roquettes sur leur ADC, pousse la vague, et all-in avec ton support si la lanterne est partie aussi."
+    },
+    {
+      "q": "Il crochète ton support et va se tirer sur lui. Où lances-tu les Pyromâcheurs ?",
+      "a": "Sur ton support, là où Thresh va atterrir : ils tombent en 0,4 s et s'arment en 0,5 s. Puis Zap ! sur lui, et autos sur leur ADC s'il suit."
+    },
+    {
+      "q": "Leur ADC est bas en PV, la lanterne de Thresh est prête. Tu le poursuis ?",
+      "a": "Non. Lien des ténèbres (W) lui donne un bouclier et le ramène vers Thresh d'un clic. Tu avances sans dash pour rien, à portée du crochet."
+    }
+  ],
+  "sources": [
+    "lol-wiki-thresh",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

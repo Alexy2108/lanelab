@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Smolder",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane à prendre : il est faible avant ses cumuls et n'a qu'un dash. Mais 52,8 %, ta moyenne : laisse-le farmer tranquille et il te rattrape.",
+  "keys": [
+    "Mets-lui la pression à chaque last-hit : chaque sbire tué par Boule de feu draconique (Q) lui donne un cumul.",
+    "Pousse pour le niveau 2 en premier, puis trade sous Embuscade (Q) : tôt, il n'a pas de quoi répondre.",
+    "Flap, flap, flap ! (E) parti : 24 s au rang 1 sans dash. Sors d'Embuscade sur lui à ce moment, c'est ton all-in."
+  ],
+  "danger": "Le laisser farmer : à 125 cumuls, Boule de feu draconique (Q) lance des éclats en plus, à 225 elle brûle et exécute sous 6,5 % de PV max. Là, il te dépasse.",
+  "window": "Flap, flap, flap ! (E) utilisé : 24 s au rang 1 sans dash. Embuscade (Q), sors au contact, autos, Dose de venin (W) sur sa fuite, Contamination (E).",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade. Il n'a qu'un sort et aucun cumul : quand il avance pour tuer un sbire au Q, sors au contact, ta vitesse d'attaque de sortie gagne l'échange.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : atteins-le en premier avec ton support, puis trade avec Contamination à 4 ou 5 cumuls.",
+      "Il gagne ses cumuls en touchant des champions avec ses sorts et en tuant des sbires au Q. Avance chaque fois qu'il vient last-hit : un Smolder qui recule farme moins de cumuls.",
+      "Atchoum ! (W) te ralentit 1,5 s et prépare l'engage de son support. Quand il le lance vers toi, recule d'abord, trade ensuite."
+    ],
+    "mid": [
+      "Niveau 6 : MAMAAAN ! (R) part de derrière lui, porte très loin, ralentit au centre et le soigne au passage. Ne lance pas ton all-in pour finir un Smolder bas qui a encore son R.",
+      "Ton 6 te donne l'all-in : Embuscade, approche, Panique (R) à 850 de portée. Son E parti, il ne sort qu'avec Saut éclair.",
+      "Dragons et larves : sa Q explose en zone dès 25 cumuls, et son R balaie les fights serrés. Entre par un flanc sous Embuscade, pas au milieu du puits avec ton équipe."
+    ],
+    "late": [
+      "À 225 cumuls, il devient l'hypercarry de son équipe. En teamfight, il est ta cible dès qu'il a lancé son E : Panique sur lui depuis le camouflage.",
+      "Ses tirs de E visent l'ennemi visible le plus proche et le plus blessé : sous camouflage, ils ne te ciblent pas. Approche-le sous Embuscade et sors à son contact."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : il avance pour last-hit au Q, tu sors d'Embuscade au contact, autos sous vitesse d'attaque, Contamination, puis recule avant son support.",
+    "Il lance son E pour fuir : suis-le sous Embuscade, et finis avec Contamination, qui touche jusqu'à 1200 unités même dans le brouillard.",
+    "Après un Atchoum ! qui te touche, ne reste pas à portée de son support pendant le ralentissement. Recule, puis reviens trader."
+  ],
+  "killWindow": [
+    "Son E parti, lui à mi-vie : Embuscade, autos, Dose de venin, Contamination. Sans dash, seul Saut éclair peut le sortir.",
+    "Niveau 6, son R utilisé pour poker ou nettoyer la vague : il ne peut plus se soigner. Panique et all-in complet."
+  ],
+  "enemyPlan": "Smolder veut une lane calme : farmer ses cumuls avec Boule de feu draconique, poker avec Atchoum ! et laisser son support jouer pour lui. Il garde Flap, flap, flap ! pour fuir ton all-in ou finir une cible basse. Chaque minute sans pression le rapproche de 125 puis 225 cumuls, où il te dépasse.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul dash, par-dessus les murs. Parti, 24 s au rang 1 : c'est ton all-in."
+    },
+    {
+      "key": "R",
+      "why": "Le soigne et ralentit au centre. Disponible, ton all-in sur un Smolder bas peut se retourner."
+    },
+    {
+      "key": "W",
+      "why": "Ralentissement de 1,5 s qui prépare l'engage de son support. Parti, avance pour trade."
+    }
+  ],
+  "mistakes": [
+    "Le laisser farmer tranquille : chaque sbire tué au Q lui donne un cumul, et à 225 il te dépasse.",
+    "Lancer ton all-in alors qu'il a son E : il s'envole hors de ta portée, même par-dessus un mur.",
+    "Finir un kill à côté de lui quand il a MAMAAAN ! : il se soigne, te ralentit, et le trade se retourne."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi mettre la pression à Smolder dès le niveau 1 ?",
+      "a": "Ses dégâts viennent de ses cumuls : chaque sbire tué par Boule de feu draconique (Q) en donne un. Moins il en a, plus il reste faible. À 225, sa Q brûle et exécute."
+    },
+    {
+      "q": "Smolder vient de s'envoler avec Flap, flap, flap ! (E). Que fais-tu ?",
+      "a": "24 s au rang 1 sans dash : c'est ton all-in. Embuscade, sors au contact, Dose de venin sur sa fuite, Contamination."
+    },
+    {
+      "q": "Les tirs de son E peuvent-ils te viser sous Embuscade ?",
+      "a": "Non : ils ciblent un ennemi visible, le plus proche et le plus blessé. Approche sous camouflage et sors à son contact."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "lol-wiki-smolder",
+    "mobalytics-counter-smolder"
+  ]
+}

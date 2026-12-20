@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Alistar",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Son combo Coup de tête et Atomisation tue dès le niveau 2, mais ton winrate est proche de ta moyenne (51,1 %) : reste hors de ses 650, chaque combo raté t'aide.",
+  "keys": [
+    "Reste à plus de 650 d'Alistar : Coup de tête (W) est ciblé, tes sbires ne le bloquent pas. Poke leur ADC quand il est loin de lui.",
+    "Niveau 1, il n'a qu'un sort : roquettes sur leur ADC et pousse. Au 2, son combo avec Atomisation (Q) arrive : recule.",
+    "Combo lancé sur ton support : un peu moins de 14 s au rang 1 sans engage. Roquettes sur leur ADC et suis ton support."
+  ],
+  "danger": "Coup de tête (W) et Atomisation (Q) : il fonce sur toi de 650, te projette 1 s en l'air, leur ADC tape. Au Saut éclair, il passe dans ton dos pour te renvoyer vers eux.",
+  "window": "Coup de tête (W) et Atomisation (Q) partis : un peu moins de 14 s au rang 1 sans engage. Roquettes sur leur ADC, pousse, et all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il n'a qu'un sort, donc pas de combo. Roquettes sur leur ADC quand il vient last-hit, et pousse aux roquettes pour atteindre le niveau 2 avant eux.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : son combo Coup de tête (W) puis Atomisation (Q) arrive. S'ils l'ont avant vous, recule à plus de 650 de lui jusqu'au 2 de ton support.",
+      "Prends Pyromâcheurs ! (E) au 2 contre lui. Tu ne peux rien lancer pendant la projection, mais dès que tu retombes, lance-les sous lui : 1,5 s d'enracinement pendant que tu recules.",
+      "Piétinement (E) dure 5 s autour de lui. S'il touche un champion assez souvent, sa prochaine auto étourdit 1 s. Il avance en Piétinement : Zap ! (W) et recule hors de sa portée d'auto."
+    ],
+    "mid": [
+      "Niveau 6 : Volonté de fer (R) retire ses contrôles au lancer, puis réduit ses dégâts subis pendant 7 s. Enraciné par tes Pyromâcheurs, il s'en libère : vise leur ADC, pas lui.",
+      "Il roam au mid quand leur vague pousse : ping, roquettes sur leur ADC et prends les plaques. Sans lui, leur ADC n'a ni engage ni projection pour te punir.",
+      "Gank de leur jungler : Coup de tête te repousse loin d'Alistar. S'il passe entre ta tour et toi, il te renvoie vers son équipe. Garde ta tour derrière toi, et lui devant.",
+      "Dragon : il entre au Saut éclair puis Atomisation sur votre groupe depuis le brouillard. Avance derrière ton support et ton jungler, pas en tête, et pas au contact d'eux."
+    ],
+    "late": [
+      "En teamfight, il entre sur la première cible qu'il atteint avec Coup de tête et Atomisation, puis Volonté de fer pour encaisser. Reste derrière ta frontline à plus de 650 de lui, Saut éclair prêt.",
+      "Sous Volonté de fer, il encaisse 55 % de dégâts en moins au rang 1 : ne vide pas tes roquettes sur lui. Tape la cible derrière lui, l'éclaboussure le fait pour toi."
+    ]
+  },
+  "trading": [
+    "Combo parti sur ton support : roquettes sur leur ADC à chaque last-hit et pousse. Sans Coup de tête, Alistar doit marcher jusqu'à toi.",
+    "Coup de tête prêt : poke leur ADC seulement si Alistar est loin de lui. Une roquette tirée à côté d'Alistar t'amène dans ses 650.",
+    "Il projette ton support : Pyromâcheurs sous Alistar, puis autos sur leur ADC s'il suit. Alistar encaisse trop, ne le vise pas.",
+    "Ne reste pas au contact de ton support quand Alistar approche : Atomisation projette tous les ennemis autour de lui, et leur ADC tape librement."
+  ],
+  "killWindow": [
+    "Coup de tête, Atomisation et Volonté de fer partis : leur botlane n'a plus ni engage ni peel. All-in leur ADC avec ton support : contrôle, Pyromâcheurs, Zap !, autos.",
+    "Il rate son combo ou le lance sur ton support loin de leur ADC : un peu moins de 14 s sans engage. Leur ADC est sans protection, roquettes et autos sur lui."
+  ],
+  "enemyPlan": "Alistar veut son combo sur toi : il attend que tu entres dans ses 650 pour un last-hit ou un poke, puis Coup de tête et Atomisation, et leur ADC tape pendant la projection. Avec Saut éclair, il passe dans ton dos pour te renvoyer vers son équipe. Son passif soigne son ADC après ses contrôles, et Volonté de fer le rend très dur à tuer.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Ciblé, 650 de portée, tes sbires ne le bloquent pas. Prêt : reste hors de portée. Parti : un peu moins de 14 s au rang 1 sans engage."
+    },
+    {
+      "key": "Q",
+      "why": "La projection en l'air de 1 s qui suit le Coup de tête. Partie : son engage n'est plus qu'un recul, tu peux suivre ton support."
+    },
+    {
+      "key": "R",
+      "why": "Retire ses contrôles et réduit ses dégâts 7 s. Prête : il se libère de tes Pyromâcheurs. Partie : 120 s au rang 1."
+    }
+  ],
+  "mistakes": [
+    "Poke leur ADC aux roquettes à côté d'Alistar : tu entres dans ses 650 et son combo arrive.",
+    "Rester au contact de ton support quand Alistar engage : Atomisation vous projette en même temps.",
+    "Vider tes roquettes sur Alistar en teamfight : sous Volonté de fer, il encaisse et leur ADC continue de taper."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 2, leur botlane l'atteint avant vous et Alistar avance. Que fais-tu ?",
+      "a": "Tu recules à plus de 650 de lui : Coup de tête puis Atomisation arrivent, et tes sbires ne bloquent pas un sort ciblé. Tu reviens quand ton support a ses deux sorts."
+    },
+    {
+      "q": "Alistar vient de lancer Coup de tête et Atomisation sur ton support. Que fais-tu ?",
+      "a": "Pyromâcheurs sous Alistar, puis roquettes sur leur ADC s'il suit. Il n'a plus d'engage pendant un peu moins de 14 s au rang 1."
+    },
+    {
+      "q": "Tu le prends dans tes Pyromâcheurs au niveau 7. Il va rester enraciné ?",
+      "a": "Pas s'il a Volonté de fer (R) : elle retire ses contrôles au lancer. Vise leur ADC, et garde les Pyromâcheurs pour après son ultime."
+    }
+  ],
+  "sources": [
+    "lol-wiki-alistar",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

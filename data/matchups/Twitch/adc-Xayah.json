@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Xayah",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : Appel des lames t'immobilise et Plumage mortel gagne les échanges longs. 52,7 % malgré tout : survis à ses trades, ton 6 ouvre la lane.",
+  "keys": [
+    "Jamais entre Xayah et ses plumes au sol : 3 plumes rappelées par Appel des lames (E) t'immobilisent 1,25 s.",
+    "Plumage mortel (W) lancé : 4 s de vitesse d'attaque. Recule ou passe sous Embuscade (Q), ne trade pas dedans.",
+    "Trade quand son E est parti : 12 s au rang 1 sans immobilisation. Sors d'Embuscade sur elle, autos, Contamination (E)."
+  ],
+  "danger": "Appel des lames (E) : ses plumes au sol reviennent vers elle, et 3 plumes qui te touchent t'immobilisent 1,25 s. Sans dash, tu prends tout son Plumage mortel (W).",
+  "window": "Appel des lames (E) lancé : 12 s au rang 1 sans immobilisation. Plumage mortel (W) fini aussi : sors d'Embuscade (Q) sur elle, autos, Contamination (E), recule.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : après chaque sort, ses 3 attaques suivantes plantent une plume au sol derrière sa cible (Plumes perçantes, P), pour 6 s. Regarde le sol autour de toi avant de choisir où farmer.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : au 2, elle peut avoir Dagues jumelles (Q) et Appel des lames, donc l'immobilisation. Si elle y arrive avant toi, recule hors de l'axe de ses plumes.",
+      "Niveaux 3 à 5 : son trade, c'est Dagues jumelles, autos sous Plumage mortel, puis rappel des plumes. Avant le rappel, sors de la ligne entre elle et ses plumes, de côté et pas en reculant.",
+      "Avec Rakan, la lane devient une lane d'engage : son entrée te projette, puis les plumes t'immobilisent. Dès que Rakan est à portée de toi, recule derrière ta vague."
+    ],
+    "mid": [
+      "Niveau 6 : Rafale de plumes (R) la rend impossible à cibler 1,5 s et laisse des plumes devant elle. Ne lance ni Panique (R) ni Contamination pendant son saut, attends qu'elle retombe.",
+      "Rafale de plumes partie (140 s au rang 1), elle n'a plus d'esquive : c'est le moment de ton all-in. Sors de la ligne de ses nouvelles plumes avant d'entrer.",
+      "Dragons et larves : ses plumes tiennent les entrées de rivière. Arrive sous Embuscade par un flanc, pas de face, pour ne pas finir sur la ligne de ses plumes."
+    ],
+    "late": [
+      "En teamfight, elle garde Rafale de plumes pour esquiver ton entrée. Sors d'Embuscade, laisse-la sauter, puis lance Panique quand elle retombe.",
+      "Ses plumes au sol dessinent les lignes à éviter. Choisis ton angle pour que les lignes entre elle et ses plumes ne passent pas par toi."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : son E parti, sors d'Embuscade, autos sous vitesse d'attaque, Contamination à 4 ou 5 cumuls, puis recule avant qu'elle replante des plumes.",
+    "Trade perdant : rester au contact pendant Plumage mortel. Elle gagne l'échange d'autos. Laisse-la l'utiliser dans le vide et passe sous camouflage jusqu'à la fin (Wunonn).",
+    "Après chaque sort, elle a 3 attaques renforcées qui plantent des plumes : compte-les, et place-toi hors de leur ligne avant son rappel."
+  ],
+  "killWindow": [
+    "Appel des lames et Rafale de plumes partis : ni immobilisation ni esquive. Embuscade, Panique, Dose de venin (W) sur sa fuite, Contamination.",
+    "Avant le 6 : son E parti et elle à mi-vie après un trade sur ton support. Sors d'Embuscade, elle ne peut plus te fixer."
+  ],
+  "enemyPlan": "Xayah veut te piéger sur la ligne de ses plumes : Dagues jumelles et attaques renforcées pour en planter, puis Appel des lames pour t'immobiliser. Elle gagne l'échange long sous Plumage mortel. Au 6, elle garde Rafale de plumes pour esquiver ton all-in ou ta Panique, puis te rattrape avec un nouveau rappel.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son immobilisation. Partie, elle ne peut plus te fixer pendant 12 s au rang 1 : trade."
+    },
+    {
+      "key": "R",
+      "why": "Son esquive : impossible à cibler 1,5 s. Tant qu'elle l'a, garde Panique."
+    },
+    {
+      "key": "W",
+      "why": "4 s de vitesse d'attaque : pas de trade pendant, recule ou passe sous camouflage."
+    }
+  ],
+  "mistakes": [
+    "Reculer en ligne droite vers ses plumes au sol : le rappel te traverse et t'immobilise. Sors de côté.",
+    "Trader au contact pendant Plumage mortel : elle gagne l'échange d'autos.",
+    "Lancer Panique alors qu'elle a encore Rafale de plumes : elle saute, tes tirs passent dans le vide, et 90 s de cooldown partent."
+  ],
+  "quiz": [
+    {
+      "q": "Xayah a 4 plumes au sol derrière toi. Où te places-tu ?",
+      "a": "Hors des lignes entre elle et ses plumes : au rappel, elles reviennent vers elle et 3 plumes t'immobilisent 1,25 s. Sors de côté, pas en reculant dans l'axe."
+    },
+    {
+      "q": "Elle active Plumage mortel (W) devant toi. Que fais-tu ?",
+      "a": "Tu ne trades pas : 4 s de vitesse d'attaque en plus pour elle. Recule ou passe sous Embuscade jusqu'à la fin de l'effet, puis reviens."
+    },
+    {
+      "q": "Niveau 6, elle a encore Rafale de plumes (R). Tu lances Panique ?",
+      "a": "Non : elle devient impossible à cibler 1,5 s et tes tirs passent dans le vide. Attends qu'elle saute, puis Panique quand elle retombe."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "lol-wiki-xayah",
+    "wiki-untargetability"
+  ]
+}

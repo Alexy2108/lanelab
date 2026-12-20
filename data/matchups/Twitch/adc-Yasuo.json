@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Yasuo",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Lane très dure (Wunonn), winrate bas (47,5 % sur 850 parties). Il passe par ta vague et bloque tes tirs : survis à la lane, tu le bats plus tard.",
+  "keys": [
+    "Mur de vent (W) disponible : pas de Panique (R) ni de Dose de venin (W) vers lui, il bloque tes projectiles 4 s.",
+    "Deux Tempête d'acier (Q) touchées : la troisième part en tornade et projette. Sors de sa ligne, sinon Dernier soupir (R) suit.",
+    "Cercle tranchant (E) passe de sbire en sbire jusqu'à toi : ne te tiens pas juste derrière ta vague quand il est à portée."
+  ],
+  "danger": "Sa tornade de Tempête d'acier (Q) ou une projection de son support, puis Dernier soupir (R) : tu restes en l'air pendant qu'il frappe. Mur de vent (W) bloque ta riposte.",
+  "window": "Mur de vent (W) parti : long cooldown, tes autos, ta Dose de venin et Panique (R) passent. Bouclier déjà déclenché, pas de tornade chargée : trade sous Embuscade (Q).",
+  "setup": {
+    "runes": "press-the-attack",
+    "runesNote": "Yasuo domine la lane (47,5 % sur 850 parties) : prends la page des trades courts que le guide garde contre les ADC qui dominent la lane.",
+    "summoners": [
+      "flash",
+      "exhaust"
+    ],
+    "start": "doran-blade",
+    "build": "crit-collector",
+    "buildNote": "Ange gardien avant la Soif-de-sang, comme le guide le prévoit contre les plongeurs : il passe par ta vague pour t'atteindre à chaque fight."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il frappe à 175, toi à 550. Voie du vagabond (P) lui donne un bouclier quand il a assez marché : touche-le d'une auto pour le déclencher, puis recule avant son retour.",
+      "Cercle tranchant (E) vise n'importe quelle unité ennemie, sbires compris, et une même cible ne sert qu'une fois toutes les 10 s au rang 1. Ta vague est son chemin vers toi : reste sur le côté, pas juste derrière.",
+      "Course au niveau 2 : avec Q et E, il plonge sur toi dès le niveau 2. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule hors de portée.",
+      "Deux Tempête d'acier touchées en 6 s chargent sa tornade. Tant qu'elle est chargée, ne reste pas dans sa ligne : elle porte bien plus loin que son coup normal."
+    ],
+    "mid": [
+      "Niveau 6 : Dernier soupir (R) bondit sur une cible projetée et la garde en l'air. Toute projection devient un kill, sa tornade ou le contrôle de son support. Garde Saut éclair pour esquiver la tornade.",
+      "Pas de Panique (R) face à son Mur de vent : il bloque tes carreaux 4 s. Feins l'entrée, attends qu'il lance son W, puis Panique depuis un autre angle.",
+      "Il plonge sur toi avec Cercle tranchant : Fatigue sur lui, recule en tirant. Contamination (E) n'est pas un projectile : son Mur de vent ne l'arrête pas.",
+      "Dragons : il traverse les sbires pour arriver sur ta ligne arrière. Arrive sous Embuscade, hors de sa vue, et ne sors qu'après sa tornade et son W."
+    ],
+    "late": [
+      "En teamfight, il attend une projection de son équipe pour Dernier soupir. Reste loin de leur engage sous Embuscade, et sors après son R ou son W.",
+      "Tu le bats plus tard (Wunonn) : à trois objets, Panique le tue depuis 850 de portée, hors de ses dashs, une fois son Mur de vent parti."
+    ]
+  },
+  "trading": [
+    "Bon trade : bouclier déclenché, W parti, pas de tornade chargée. Sors d'Embuscade, trois autos pour Attaque soutenue, Contamination (E), puis recule hors de portée de ses dashs.",
+    "Mauvais trade : le laisser au contact. Ses chances de critique sont doublées, il enchaîne Tempête d'acier sans arrêt, et sa tornade arrive vite.",
+    "Son Mur de vent bloque tes autos et ta Dose de venin : finis le trade avec Contamination, qui passe au travers.",
+    "Sans sbire ni champion entre vous pour Cercle tranchant, il doit marcher jusqu'à toi : recule et tire à ce moment, tu tapes à 550."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : rare. Seulement si ton support le contrôle, W parti et Yasuo sous la moitié de sa vie : autos, Dose de venin, Contamination. Sinon, farme.",
+    "Niveau 6 : il a dépensé R et W sur ton support. Embuscade sur le flanc, Panique à 850 de portée, Fatigue s'il se retourne : sans cible à traverser, il ne t'atteint pas."
+  ],
+  "enemyPlan": "Yasuo veut te tomber dessus par ta vague : Cercle tranchant de sbire en sbire, Tempête d'acier au contact, puis sa tornade ou le contrôle de son support pour Dernier soupir. Son bouclier absorbe ton premier trade, et Mur de vent bloque tes autos, ta Dose de venin et Panique au moment où tu ripostes.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Bloque tes projectiles 4 s, autos et Panique comprises. Parti, long cooldown : tes tirs passent."
+    },
+    {
+      "key": "Q",
+      "why": "Deux touches chargent la tornade qui projette. Chargée, reste hors de sa ligne."
+    },
+    {
+      "key": "R",
+      "why": "Bondit sur une cible projetée et la garde en l'air. Disponible, chaque projection te tue."
+    }
+  ],
+  "mistakes": [
+    "Lancer Panique (R) dans son Mur de vent : tes carreaux sont bloqués, et il t'arrive dessus.",
+    "Te tenir juste derrière ta vague : il bondit de sbire en sbire avec Cercle tranchant jusqu'à toi.",
+    "Rester dans la ligne de sa tornade chargée : projection, Dernier soupir, et tu meurs."
+  ],
+  "quiz": [
+    {
+      "q": "Son Mur de vent (W) est levé entre vous. Quel sort passe quand même ?",
+      "a": "Contamination (E) : ce n'est pas un projectile. Tes autos, ta Dose de venin et tes carreaux de Panique sont bloqués pendant 4 s."
+    },
+    {
+      "q": "Pourquoi éviter de te tenir juste derrière ta vague contre lui ?",
+      "a": "Cercle tranchant (E) vise n'importe quelle unité ennemie, sbires compris : il passe de sbire en sbire jusqu'à toi."
+    },
+    {
+      "q": "Comment déclencher son bouclier avant ton trade ?",
+      "a": "Une auto suffit : Voie du vagabond (P) le déclenche dès qu'un champion le touche, pour 1 s. Recule, puis trade quand il est parti."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-yasuo",
+    "wiki-yasuo-sweeping-blade"
+  ]
+}

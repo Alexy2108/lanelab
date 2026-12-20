@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Vayne",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : tu gagnes les all-in contre elle avant ses objets (54,9 %). Tout tient à Condamnation (E), son seul contrôle : bloque-la et rien ne te coupe.",
+  "keys": [
+    "Ne trade jamais dos à un mur : Condamnation (E) te repousse et t'étourdit 1,5 s si tu touches le décor.",
+    "Garde Tourbillon de lame (W) pour Condamnation : bloquée, elle n'a plus de contrôle pendant 20 s au rang 1. All-in à ce moment.",
+    "Force la lane tant qu'elle n'a pas ses objets : chaque all-in gagné la retarde, une lane à égalité la laisse scaler."
+  ],
+  "danger": "Condamnation (E) : carreau qui te repousse de 475, 1,5 s d'étourdissement contre un mur. Elle coupe ta ruée et ta Gâchette infernale (R).",
+  "window": "Condamnation partie ou bloquée (20 s au rang 1) : elle n'a plus qu'une Roulade (Q) courte et Saut éclair pour fuir. Niveaux 2 à 6, l'all-in est à toi.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, toi à 500. Panache (Q) quand elle avance pour un sbire, puis recule : elle est faible tant qu'elle n'a pas ses objets.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : si ton support engage et touche, suis avec auto, Charge sauvage (E), Panache, auto. Sa Roulade (Q) est courte : ta Charge sauvage (600) la rattrape.",
+      "Niveau 3 : Tourbillon de lame (W) détruit le carreau de Condamnation (E) et ses autos. Avec lui en main, all-in : sans Condamnation, elle ne peut ni te repousser ni t'étourdir.",
+      "Ne farme pas contre le mur de la lane : Condamnation te repousse de 475, et le décor derrière toi transforme la poussée en étourdissement."
+    ],
+    "mid": [
+      "Niveau 6 : Combat ultime (R) lui donne de l'AD et 1 s d'invisibilité à chaque Roulade. Invisible, elle ne peut pas être ciblée par ta Charge sauvage : attends qu'elle réapparaisse.",
+      "Ton all-in reste devant au 6 : rang S monté, Charge sauvage, Gâchette infernale (R) pendant la ruée. Lance-la seulement quand Condamnation est partie ou bloquée.",
+      "Son ultime dure 8 s au rang 1 et se prolonge si elle participe à un kill. Si elle le lance avec Condamnation prête, recule hors de sa portée et reviens à la fin.",
+      "Après un kill, pousse la vague et prends les plaques et le dragon avec ton support. Chaque minute de lane calme la rapproche de ses objets."
+    ],
+    "late": [
+      "En teamfight, elle garde Condamnation pour toi. Bloque-la avec ton Tourbillon avant d'entrer, et n'entre jamais avec un mur dans ton dos.",
+      "Elle roule invisible sous ultime : ne gâche pas ta Charge sauvage dans le vide. Rue-toi sur un autre ennemi proche ou attends 1 s qu'elle réapparaisse."
+    ]
+  },
+  "trading": [
+    "Carreaux d'argent (W) frappe au 3e coup de suite sur toi, en dégâts bruts. Coupe sa série : recule après son 2e coup, ou bloque le 3e avec ton Tourbillon.",
+    "Roulade (Q) renforce son auto suivante : quand elle roule vers toi, elle cherche un trade. Si Condamnation est partie, réponds avec Charge sauvage et ton combo.",
+    "Condamnation bloquée ou ratée : 20 s au rang 1 sans contrôle. C'est le moment du trade long ou de l'all-in, pas du farm.",
+    "Garde la lane ouverte derrière toi quand tu trades. Elle cherche l'angle qui te pousse dans le mur."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 6 : Condamnation partie ou bloquée. Charge sauvage, Panache, autos : sa Roulade est courte, seul Saut éclair la sauve.",
+    "Après le 6 : Condamnation partie, rang S monté. Gâchette pendant ta ruée, avant qu'elle roule invisible hors de ta portée."
+  ],
+  "enemyPlan": "Vayne veut survivre à la lane et arriver à ses objets. Elle garde Condamnation pour toi : te coller à un mur, couper ta ruée ou ta Gâchette. Elle trade par séries de trois coups pour les dégâts bruts de Carreaux d'argent. Au 6, elle roule invisible sous Combat ultime pour que ta Charge sauvage n'ait plus de cible.",
+  "track": [
+    { "key": "E", "why": "Son seul contrôle : projection, étourdissement contre un mur. Partie ou bloquée (20 s au rang 1), rien ne coupe ton all-in." },
+    { "key": "R", "why": "AD bonus et 1 s d'invisibilité après chaque Roulade. Actif, ta Charge sauvage peut perdre sa cible." }
+  ],
+  "mistakes": [
+    "Trader dos au mur de la lane : Condamnation devient 1,5 s d'étourdissement.",
+    "Lancer la Gâchette sans avoir bloqué Condamnation : elle te repousse et tes tirs s'arrêtent.",
+    "Jouer la lane passive alors que tu la gagnes : elle arrive à ses objets et retourne la partie."
+  ],
+  "quiz": [
+    { "q": "Vayne a Condamnation (E), un mur juste derrière toi. Que fais-tu ?", "a": "Tu te décales : le carreau te repousse de 475 et t'étourdit 1,5 s si tu touches le mur. Garde ton Tourbillon de lame (W) prêt, il détruit le carreau." },
+    { "q": "Vayne roule sous Combat ultime (R) et disparaît. Tu lances Charge sauvage (E) sur elle ?", "a": "Non : tu ne peux pas cibler un champion que tu ne vois pas. Attends 1 s qu'elle réapparaisse, ou rue-toi sur un autre ennemi proche." },
+    { "q": "Pourquoi forcer la lane contre Vayne ?", "a": "Tu gagnes les all-in contre elle avant ses objets (54,9 % sur 1 772 parties). Plus la partie dure, plus elle devient dure à tuer." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "lol-wiki-vayne",
+    "riot-patch-26-24",
+    "wiki-stealth",
+    "wiki-samira-blade-whirl"
+  ]
+}

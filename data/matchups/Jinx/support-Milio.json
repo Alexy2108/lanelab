@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Milio",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane calme : Milio n'a qu'un contrôle, sa boule de feu, et des soins. Ton winrate est dans ta moyenne (52,5 %) : poke leur ADC, engage seulement après son Q.",
+  "keys": [
+    "Reste derrière tes sbires : Ultra méga boule de feu (Q) s'arrête au premier ennemi touché, le repousse et l'étourdit 1 s.",
+    "All-in seulement après sa boule de feu, 10 s de cooldown : avant, elle repousse ton support dès son entrée.",
+    "Flammes vitales (R) retire les contrôles de leur ADC, sauf les projections : Pyromâcheurs ! (E) après son R."
+  ],
+  "danger": "Ultra méga boule de feu (Q) qui te touche : elle te repousse, t'étourdit 1 s, puis l'explosion ralentit autour. Leur ADC, sous Feu de camp (W), tape de plus loin.",
+  "window": "Ultra méga boule de feu (Q) partie : 10 s sans contrôle. Flammes vitales (R) aussi (160 s au rang 1) : all-in leur ADC avec ton support, Pyromâcheurs ! (E), Zap ! (W).",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : ses sorts renforcent la prochaine attaque de son ADC (Tout feu tout flamme, P), mais il n'a pas d'engage. Roquettes sur leur ADC à chaque last-hit et pousse pour le niveau 2.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : si ton support a un engage, attendez que la boule de feu parte. Elle repousse et étourdit le premier champion qui entre.",
+      "Ultra méga boule de feu (Q) s'arrête au premier ennemi touché. Sur un sbire, l'explosion qui suit est plus grande et ralentit autour : derrière tes sbires, garde un pas d'écart.",
+      "Feu de camp (W) : 6 s de zone qui soigne leur ADC et allonge sa portée d'attaque. Ne trade pas contre lui dedans : recule, et reviens quand la zone disparaît (29 s de cooldown au rang 1)."
+    ],
+    "mid": [
+      "Niveau 6 : Flammes vitales (R) soigne son équipe, retire ses contrôles sauf les projections en l'air, puis donne de la ténacité. Ton all-in sur leur ADC attend qu'il l'ait utilisée, ou une projection de ton support.",
+      "Chaud devant ! (E) : deux charges de bouclier et de vitesse sur leur ADC. Sous deux boucliers, ton poke ne passe pas : pousse et prends les plaques au lieu de forcer.",
+      "Quand il quitte la lane pour roam, ping et poke leur ADC : sans Milio, il n'a plus ni soins, ni boucliers, ni boule de feu pour repousser ton support.",
+      "Dragon : il garde la boule de feu pour le champion qui entre en premier. Laisse ton support ou ton jungler la prendre, puis avance pour taper aux roquettes."
+    ],
+    "late": [
+      "En teamfight, il reste sur son carry : Feu de camp, boucliers et Flammes vitales. Tape le plus proche, et garde ta Super roquette de la mort ! (R) pour après ses soins.",
+      "Milio n'a aucun dash. S'il est la cible la plus proche, roquettes sur lui : l'éclaboussure touche aussi le carry qu'il protège."
+    ]
+  },
+  "trading": [
+    "Roquettes sur leur ADC quand il avance pour last-hit. Ses soins et boucliers effacent un poke isolé : enchaîne plusieurs roquettes quand ses boucliers sont partis.",
+    "Feu de camp actif : leur ADC tape plus loin et se soigne pendant 6 s. Recule et reviens après.",
+    "Boule de feu partie : 10 s sans contrôle. Avance, poke, et suis l'engage de ton support.",
+    "Pyromâcheurs sur leur ADC après Flammes vitales seulement : avant, Milio retire l'enracinement."
+  ],
+  "killWindow": [
+    "Boule de feu et Flammes vitales parties : leur ADC n'a plus ni repoussement ni purge. Contrôle de ton support, Pyromâcheurs, Zap !, minigun.",
+    "Ton support projette leur ADC en l'air : Flammes vitales ne retire pas les projections. Minigun sur lui pendant la projection, puis Pyromâcheurs sur son chemin de fuite."
+  ],
+  "enemyPlan": "Milio veut une lane longue où son ADC prend l'avantage : Feu de camp pour lui donner plus de portée que toi, boucliers de Chaud devant ! sur chaque trade, et la boule de feu pour repousser ton support s'il engage. Au 6, Flammes vitales retire les contrôles de son équipe et retourne ton all-in.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Son seul contrôle : repousse et étourdit 1 s. Partie : 10 s, ton support peut engager."
+    },
+    {
+      "key": "R",
+      "why": "Retire les contrôles de son équipe, sauf les projections. Prête : garde tes Pyromâcheurs. Partie : 160 s au rang 1."
+    },
+    {
+      "key": "W",
+      "why": "Portée et soins pour leur ADC pendant 6 s. Active : recule. Partie : 29 s au rang 1, avance."
+    }
+  ],
+  "mistakes": [
+    "Engager leur ADC quand Flammes vitales est prête : il retire ton enracinement et celui de ton support, et soigne tout le monde.",
+    "Trader contre leur ADC dans Feu de camp : il tape de plus loin et se soigne.",
+    "Sortir de tes sbires quand la boule de feu est prête : elle t'étourdit 1 s, et leur ADC ou leur jungler en profite."
+  ],
+  "quiz": [
+    {
+      "q": "Ton support veut engager au niveau 3, la boule de feu de Milio est prête. Tu suis ?",
+      "a": "Pas encore. Elle repousse et étourdit le premier ennemi touché : elle casse votre entrée. Attendez qu'elle parte, 10 s de cooldown."
+    },
+    {
+      "q": "Milio a Flammes vitales prête. Comment faire tenir un contrôle sur leur ADC ?",
+      "a": "Une projection en l'air : Flammes vitales retire les autres contrôles, pas celle-là. Sinon, attends qu'il l'utilise, puis Pyromâcheurs."
+    },
+    {
+      "q": "Leur ADC entre dans Feu de camp. Que fais-tu ?",
+      "a": "Tu recules : il gagne de la portée d'attaque et se soigne pendant 6 s. Tu reviens poke quand la zone disparaît."
+    }
+  ],
+  "sources": [
+    "lol-wiki-milio",
+    "primera-espada-mobafire-jinx-26-06",
+    "yunfang-mobafire-jinx-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

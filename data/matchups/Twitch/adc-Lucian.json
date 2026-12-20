@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Lucian",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Lane très dure : burst court et dash qui revient vite. Pourtant tu gagnes 52 % de ces parties : survis jusqu'au 6, il décline quand tes objets arrivent.",
+  "keys": [
+    "Lame de Doran, et reste hors de sa portée tant qu'il a Poursuite inlassable (E). Son dash fait tout son burst.",
+    "Ne farme jamais derrière un sbire aligné avec lui : Lumière perforante (Q) traverse sa cible et te touche derrière.",
+    "Trade seulement quand son E est parti : sors d'Embuscade (Q) sur lui, autos, Contamination (E), puis recule."
+  ],
+  "danger": "Poursuite inlassable (E), Lumière perforante (Q) et ses double-tirs : un burst très court. Ses double-tirs sur toi raccourcissent son dash, il revient vite.",
+  "window": "Poursuite inlassable (E) partie sur la vague ou dans un trade : 16 s au rang 1, moins après ses double-tirs. Sors d'Embuscade (Q) sur lui à ce moment, pas avant.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade et farm. Ta portée d'attaque (550) dépasse la sienne (500) de peu : last-hit au bord de la vague, jamais collé à ses sbires où son Q et son double-tir te touchent ensemble.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : s'ils l'atteignent avant toi, recule hors de portée de son dash. Lucian niveau 2 avec un support d'engage, c'est leur kill.",
+      "Niveaux 3 à 5 : laisse-le pousser et farme sous ta tour s'il le faut. Ton but est de rester proche de lui au farm, pas de gagner la lane (Wunonn).",
+      "Il te pousse sous ta tour pour te priver de rappel : Embuscade puis rappel dans la seconde, le rappel se canalise sous camouflage. Premier retour : Dague dentelée ou Pioche."
+    ],
+    "mid": [
+      "Niveau 6 : Panique (R) te donne 850 de portée, lui en a 500. Son E parti, Embuscade, approche, Panique, et tu tires hors de sa portée : le premier niveau où tu gagnes le 2v2.",
+      "Déluge de balles (R) : chaque balle s'arrête sur le premier ennemi touché. Mets un sbire entre lui et toi ou sors de la ligne. Il bouge pendant le tir, mais il ne peut pas attaquer.",
+      "Dragons et larves : il veut forcer le fight tôt avec son dash. Pousse ta vague, arrive par la rivière sous Embuscade et attends qu'il lance son E sur quelqu'un pour entrer."
+    ],
+    "late": [
+      "Courte portée et un dash : en teamfight, il plonge sur la cible la plus proche. Reste sous camouflage tant qu'il a son E, puis Panique quand il l'a lancé sur ta frontline.",
+      "Avec trois objets, tu le dépasses en duel à distance : tire à 850 sous Panique, hors de ses 500. Au contact et avant tes objets, c'est encore lui qui gagne."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : son E parti, sors d'Embuscade à son contact, Attaque soutenue en trois autos sous la vitesse d'attaque, Contamination à 4 ou 5 cumuls, puis recule avant le retour du dash.",
+    "Trade perdant : rester au contact de la vague pendant qu'il a son E. Il dashe, Q, double-tirs, et ressort hors de ta portée avant ta Contamination.",
+    "Pistolero (P) : quand son support le soigne ou lui donne un bouclier, ou quand un ennemi proche se fait immobiliser, ses 2 attaques suivantes font des dégâts magiques en plus. Recule à ce moment.",
+    "Dose de venin (W) sur lui juste après son dash : le ralentissement freine sa sortie à pied, et le poison prépare ta Contamination."
+  ],
+  "killWindow": [
+    "Niveau 6, son E et son Saut éclair partis : Embuscade, Panique hors de sa portée, Dose de venin sur sa fuite, Contamination. Il ne peut plus te rattraper ni sortir.",
+    "Il a plongé sur ton support avec son E et perdu la moitié de sa vie : sors d'Embuscade derrière lui. Sans dash, il ne quitte pas ta portée de 850 sous Panique.",
+    "Avant le 6 : kill seulement s'il a gaspillé son E sous ta tour et que son support n'a plus son contrôle."
+  ],
+  "enemyPlan": "Lucian veut gagner la lane avant ton niveau 6 : niveau 2 avant toi, puis dash, Lumière perforante et double-tirs, et il ressort avant ta riposte. Ses double-tirs raccourcissent son dash, donc il recommence vite. Avec un support d'engage, il cherche le kill au niveau 2 ou 3. Ensuite il pousse et prend tes plaques pour retarder ton Percepteur.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son dash d'entrée et de sortie. Parti, il ne peut ni te rattraper ni fuir : c'est le moment de trade avant le 6."
+    },
+    {
+      "key": "Q",
+      "why": "Son burst, qui traverse ses sbires. En cooldown, tu peux te rapprocher de la vague pour farmer."
+    },
+    {
+      "key": "R",
+      "why": "Gros burst en ligne dès le 6. Tant qu'il l'a, garde un sbire entre lui et toi."
+    }
+  ],
+  "mistakes": [
+    "Trader aux niveaux 2 et 3 alors que son E est disponible : il dashe, burst et repart, tu perds la moitié de ta vie pour rien.",
+    "Farmer derrière un sbire aligné avec lui : Lumière perforante te touche à travers.",
+    "Lancer Panique de face alors qu'il a son E : il dashe hors de ta ligne ou sur toi, et tes 90 s de cooldown partent pour rien."
+  ],
+  "quiz": [
+    {
+      "q": "Lucian vient d'utiliser Poursuite inlassable (E) pour attraper un sbire. Que fais-tu ?",
+      "a": "Tu trades : sors d'Embuscade sur lui, autos sous vitesse d'attaque, Contamination à 4 ou 5 cumuls, puis recule. Ses double-tirs raccourcissent le cooldown de son dash : ne traîne pas."
+    },
+    {
+      "q": "Niveau 6, il lance Déluge de balles (R) vers toi. Comment réduire les dégâts ?",
+      "a": "Chaque balle touche le premier ennemi sur son chemin : place un sbire entre vous ou sors de la ligne. Il peut bouger pendant le tir, mais pas attaquer."
+    },
+    {
+      "q": "Tu perds la lane contre Lucian. Est-ce grave ?",
+      "a": "Pas si tu ne meurs pas. Tu gagnes 52 % de ces parties : il domine avant le 6, toi après tes trois objets. Farme sous ta tour et garde tes PV."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "lol-wiki-lucian"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Yunara",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane égale (52,7 %) : avant son niveau 6, tes roquettes la dominent. Pendant sa Transe, recule. En teamfight à cinq, tu la dépasses.",
+  "keys": [
+    "Niveaux 1 à 5, poke aux roquettes : tu portes plus loin que ses 575, et elle supporte mal le poke avant son ultime.",
+    "Transe (R) activée : recule 15 s. Son W devient un rayon qui ralentit, son E un dash.",
+    "Son W, Arc du jugement, traverse tes sbires et ralentit fort : écarte-toi de l'axe quand elle le lance."
+  ],
+  "danger": "Transe (R) : 15 s de vitesse d'attaque, un W qui ralentit très fort et un dash. Si elle t'atteint au début de sa Transe sans tes Pyromâcheurs, tu perds le duel.",
+  "window": "Avant son niveau 6, et après chaque Transe (100 s au rang 1) : roquettes à chaque last-hit. Son E utilisé (9 s), elle n'a plus de vitesse pour fuir : all-in.",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 575, tes roquettes à 625. Son niveau 1 est fort au contact : ne reste pas dans sa portée, poke-la de plus loin quand elle vient last-hit.",
+      "Ses autos chargent Déchaînement spirituel (Q) : 1 cumul par sbire, 2 par champion, 8 pour l'activer. Après plusieurs autos sur la vague, elle cherche un trade pour finir la charge : recule à ce moment.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Arc du jugement part après un court temps de charge et traverse les sbires : écarte-toi de l'axe.",
+      "Avant son niveau 6, elle est faible contre le poke et le zonage. C'est ta période : prends l'avance en sbires et en PV, le kill n'est pas obligatoire."
+    ],
+    "mid": [
+      "Niveau 6 : pendant les 15 s de Transe, son Q tourne en continu, son W devient Arc de la ruine, un rayon qui ralentit très fort, et son E devient Ombres ineffables, un dash. Recule à portée max ou sous ta tour.",
+      "Transe finie : 100 s au rang 1 avant la suivante. C'est le moment de poke, de prendre les plaques ou de forcer le dragon avec ton support.",
+      "Son E revient à chaque entrée et à chaque sortie de Transe. Ne la poursuis pas juste après la fin de sa Transe : elle a de nouveau sa vitesse pour repartir.",
+      "Dragon : son W ralentit tout ce qu'il traverse. Avance derrière ta frontline et garde Pyromâcheurs ! (E) pour son dash."
+    ],
+    "late": [
+      "En teamfight, elle active Transe puis entre au dash. Pyromâcheurs sur son chemin, Zap ! (W) et recule : au début de sa Transe, tu ne gagnes pas le duel.",
+      "En teamfight à cinq, tu scales mieux qu'elle. Ne prends pas de duel en sidelane pendant sa Transe : joue groupé, et tape-la aux roquettes quand elle entre."
+    ]
+  },
+  "trading": [
+    "Roquette sur elle quand elle avance pour last-hit, puis recule : tu touches à 625 contre ses 575 dès le niveau 1.",
+    "Elle a tapé plusieurs sbires et avance vers toi : elle veut finir la charge de son Q sur toi. Recule, et reprends le poke une fois l'effet fini (5 s).",
+    "Arc du jugement raté : 10 s de cooldown. Avance et poke, elle n'a plus de ralentissement pour te punir.",
+    "Son E, Célérité des kanmei : 1,5 s de fantôme et de vitesse, plus encore quand elle fonce vers toi. Pyromâcheurs sur son chemin, elle entre dedans."
+  ],
+  "killWindow": [
+    "Avant son niveau 6, son E utilisé et Saut éclair absent : Zap !, Pyromâcheurs devant elle, autos. Avec un support qui contrôle, c'est un kill dès le niveau 3.",
+    "Après sa Transe, son E revient : laisse-la l'utiliser, puis all-in avec ton support. Tu as 100 s au rang 1 avant sa prochaine Transe."
+  ],
+  "enemyPlan": "Yunara veut passer ses niveaux 1 à 5 sans perdre trop de PV, en chargeant son Q sur la vague pour gagner les trades longs. Au niveau 6, elle cherche le trade pendant sa Transe : W qui te ralentit, dash, autos en continu. Elle sait que tu la dépasses en teamfight : elle veut prendre l'avance en duel et en sidelane.",
+  "track": [
+    {
+      "key": "R",
+      "why": "15 s de Transe : recule. Finie : 100 s au rang 1 sans rayon ni dash, c'est ton moment."
+    },
+    {
+      "key": "W",
+      "why": "Traverse tes sbires et ralentit très fort un court instant. Raté : tu as 10 s pour trader."
+    },
+    {
+      "key": "E",
+      "why": "Fantôme et vitesse pour entrer ou fuir. Revient à chaque entrée et sortie de Transe."
+    }
+  ],
+  "mistakes": [
+    "Trader pendant sa Transe : W qui ralentit, dash, autos accélérées. Recule 15 s et reviens.",
+    "Compter sur tes sbires pour bloquer son W : il les traverse.",
+    "Poursuivre juste après la fin de sa Transe : son E vient de revenir et elle repart."
+  ],
+  "quiz": [
+    {
+      "q": "Yunara active Transe au niveau 6. Que fais-tu ?",
+      "a": "Tu recules à portée max ou sous ta tour pendant 15 s : son Q tourne en continu, son W devient un rayon qui ralentit et son E un dash. Ensuite, 100 s au rang 1 sans Transe."
+    },
+    {
+      "q": "Pourquoi poke avant son niveau 6 ?",
+      "a": "Tes roquettes (625) portent plus loin que ses 575, et elle supporte mal le poke avant son ultime. Après, elle devient mobile et bien plus difficile à punir."
+    },
+    {
+      "q": "Elle a tapé plusieurs sbires d'affilée et marche vers toi. Pourquoi reculer ?",
+      "a": "Elle veut finir la charge de Déchaînement spirituel (Q) sur toi : 2 cumuls par auto sur un champion, 8 pour l'activer. Actif, il lui donne vitesse d'attaque et dégâts pendant 5 s."
+    }
+  ],
+  "sources": [
+    "infinem-mobafire-yunara-26-24",
+    "lol-wiki-yunara",
+    "lolalytics-emerald-plus"
+  ]
+}

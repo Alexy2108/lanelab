@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Nami",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (50 % sur 5500 parties, un peu sous ta moyenne). Nami gagne les trades longs au soin : esquive sa Prison aqueuse (Q) et trade court.",
+  "keys": [
+    "Sors d'Embuscade (Q) après sa Prison aqueuse (Q), ou loin d'elle : la bulle te tient 1,5 s devant son ADC.",
+    "Bulle lancée vers toi : pas de côté tout de suite, elle tombe environ 1 s après le lancement.",
+    "Trades courts : Contamination (E) à 4 ou 5 cumuls puis recule, avant que son soin ne rende la vie à son ADC."
+  ],
+  "danger": "Prison aqueuse (Q) au moment où tu sors du camouflage : 1,5 s en l'air au contact de son ADC, sous ses autos renforcées par Bénédiction de l'Aquamancienne (E).",
+  "window": "Bulle ratée ou partie sur ton support : un peu moins de 12 s au rang 1 sans contrôle. Sors d'Embuscade sur l'ADC, trade court, et recule avant son retour.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector",
+    "buildNote": "Rappel mortel à la place des Salutations de Dominik, comme le prévoit le guide contre Nami : ses soins rallongent chaque fight."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Flux et reflux (W) te blesse puis rebondit pour soigner son ADC, ou l'inverse, toutes les 10 s. Ne trade pas long : l'échange penche de son côté dès que le soin passe.",
+      "Course au niveau 2 avec ton support : première vague et les trois premiers sbires de mêlée de la deuxième. S'ils arrivent 2 avant vous, recule hors de portée de la bulle jusqu'à ton niveau 2.",
+      "Bénédiction de l'Aquamancienne (E) renforce les 3 prochaines attaques ou sorts de son ADC pendant 6 s, avec un ralentissement. Quand tu vois l'effet sur lui, recule : il vient chercher le trade.",
+      "Si ton support a un engage, entrez juste après une bulle ratée : sans elle, Nami n'a que le ralentissement de Bénédiction pour vous repousser."
+    ],
+    "mid": [
+      "Niveau 6 : Raz-de-marée (R) part de très loin, projette 0,5 s et ralentit fortement 2 à 4 s. La vague est large mais lente : sors de son chemin sur le côté dès que tu la vois.",
+      "Son ultime sert aussi à casser ton all-in : sous ce ralentissement, tu ne rattrapes plus personne. Panique (R) porte à 850 : tire de loin au lieu de courir.",
+      "Avant chaque dragon, elle cherche une bulle dans la rivière étroite. Arrive par le flanc sous Embuscade, et ne sors qu'après avoir vu sa bulle partir sur ta frontline.",
+      "Quand Nami roam au mid, son ADC perd son soin et sa bulle. Embuscade, approche par le côté, Panique, et prends les plaques de tour avec ton support."
+    ],
+    "late": [
+      "En teamfight, elle garde la bulle et la vague pour celui qui plonge sur son carry. Laisse ta frontline les prendre, puis sors sur un flanc, loin de l'axe de sa vague.",
+      "Ses soins et sa vitesse rallongent leurs fights. Empoisonne-les tous avec Dose de venin (W) et les tirs perçants de Panique : chaque cible empoisonnée qui meurt te rend Embuscade."
+    ]
+  },
+  "trading": [
+    "Trade après sa bulle : Embuscade, sors sur l'ADC, autos, Contamination à 4 ou 5 cumuls, puis recule avant que Flux et reflux revienne.",
+    "Bulle prête : sors d'Embuscade du côté de son ADC opposé à Nami, et fais un pas de côté dès qu'elle la lance. La bulle met environ 1 s à tomber.",
+    "Quand son ADC porte Bénédiction de l'Aquamancienne, recule : ses 3 prochaines attaques te ralentissent et le trade est pour lui.",
+    "Ne gaspille pas tes autos sur Nami : son W peut aussi la soigner. Tes dégâts vont sur l'ADC."
+  ],
+  "killWindow": [
+    "Bulle partie, son ADC sous la moitié de sa vie : Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls. Finis vite avec Contamination, un trade qui dure laisse revenir le soin.",
+    "Niveau 6 : bulle et Raz-de-marée partis. Embuscade, Panique à 850 de portée : Nami n'a plus de contrôle pour t'arrêter, seulement le ralentissement de Bénédiction."
+  ],
+  "enemyPlan": "Nami veut des trades longs. Son ADC tape avec Bénédiction, qui ralentit, Flux et reflux te blesse puis soigne son ADC, et la bulle lancée quand tu avances transforme l'échange en kill. Elle garde Prison aqueuse pour ta sortie de camouflage. Au 6, Raz-de-marée ouvre leur all-in ou casse le tien.",
+  "track": [
+    { "key": "Q", "why": "Son seul contrôle en lane avant le 6. Ratée, un peu moins de 12 s au rang 1 : sors d'Embuscade sur l'ADC." },
+    { "key": "R", "why": "Projette et ralentit fortement, de très loin. Prête, elle casse ton all-in. Partie, Panique sans risque de vague." },
+    { "key": "W", "why": "Le soin de son ADC à chaque échange. Parti, ton trade court gagne vraiment des PV." }
+  ],
+  "mistakes": [
+    "Sortir d'Embuscade au contact de son ADC alors que la bulle est prête : 1,5 s en l'air, et tu prends tout.",
+    "Trader long entre les niveaux 1 et 3 : son soin rend la vie à son ADC et l'échange tourne en sa faveur.",
+    "Fuir Raz-de-marée en ligne droite dans son axe : la vague te rattrape, te projette et te ralentit 2 à 4 s."
+  ],
+  "quiz": [
+    {
+      "q": "Nami lance Prison aqueuse (Q) vers toi. Combien de temps pour l'esquiver ?",
+      "a": "Environ 1 s entre le lancement et l'impact. Un pas de côté suffit, la zone est petite. Si elle te touche, tu restes 1,5 s en l'air devant son ADC."
+    },
+    {
+      "q": "Pourquoi les trades longs perdent-ils contre Nami ?",
+      "a": "Flux et reflux (W) te blesse puis soigne son ADC toutes les 10 s, et Bénédiction rend ses attaques plus fortes et ralentissantes. Trade court, Contamination, puis recule."
+    },
+    {
+      "q": "Quel objet changer contre Nami, et pourquoi ?",
+      "a": "Rappel mortel à la place des Salutations de Dominik, comme le dit le guide : ses soins rallongent chaque fight, et l'anti-soin les coupe."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-nami"
+  ]
+}

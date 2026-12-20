@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Ezreal",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane égale : il ne te tue pas mais te poke de loin. Ton winrate contre lui est bon (54,7 %) : farm derrière tes sbires et gagne la partie en teamfight.",
+  "keys": [
+    "Farm derrière tes sbires : Tir mystique (Q) s'arrête sur le premier ennemi touché. Ne lui laisse jamais une ligne libre vers toi.",
+    "N'entre qu'après Transfert arcanique (E) : 26 s au rang 1, moins s'il touche ses Q. Sans lui, il ne sort plus de ta Gâchette.",
+    "S'il a son blink, monte le S sans Charge sauvage (E) et garde-la, ou Saut éclair, pour le suivre pendant la Gâchette."
+  ],
+  "danger": "Le poke de Tir mystique (Q) et Flux essentiel (W) pendant que tu farmes : à mi-vie, tu ne peux plus entrer, et son support n'a plus qu'à engager sur toi.",
+  "window": "Transfert arcanique parti : il n'a plus que Saut éclair pour fuir. Niveau 2 si ton support engage, sinon niveau 6 avec le rang S et ta Charge sauvage en main.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550 et relance Tir mystique (Q) toutes les 5,5 s au rang 1. Last-hit derrière tes sbires au Panache (Q), jamais sans sbire entre lui et toi.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, suis son contrôle. Si son blink est en cooldown ou pas encore pris, il ne sort pas de ton entrée.",
+      "Flux essentiel (W) traverse les sbires et se colle au premier champion pendant 4 s. Orbe sur toi : recule hors de sa portée, sa prochaine auto ou son Q l'explose.",
+      "Niveau 3 : Tourbillon de lame (W) détruit ses Q, son orbe et son ultime. Ne le gâche pas sur un Q de poke que tes sbires peuvent prendre à ta place."
+    ],
+    "mid": [
+      "Niveau 6 : monte le rang S sans Charge sauvage (auto, Panache, auto, Tourbillon, auto, Panache), puis Gâchette. Quand il blinke hors de la zone, Charge sauvage sur lui : la zone te suit.",
+      "Arc térébrant (R) part de n'importe où et traverse tout. En lane, ne reste pas à peu de PV quand il l'a : ton Tourbillon le détruit, mais il dure 0,75 s.",
+      "Quand son support roam, avance sur la vague : au corps à corps de toi, il doit reculer ou brûler son blink pour un sbire. Blink parti, tu trades.",
+      "Il farme de loin sous sa tour sans risque. Ne force pas de dive tant qu'il a son blink : récupère les plaques quand son support n'est pas là."
+    ],
+    "late": [
+      "En teamfight il reste à la limite de sa portée et garde son blink pour toi. Monte ton S sur sa frontline au Panache, attends qu'il blinke, puis entre.",
+      "Il ne gagne pas les mêlées groupées : chaque reset que tu prends autour de lui l'oblige à reculer. Ta victoire contre lui vient des fights, pas de la lane."
+    ]
+  },
+  "trading": [
+    "Pas d'échange de poke : sa portée et ses Q relancés gagnent cet échange. Panache sur lui seulement quand il avance pour un sbire.",
+    "Il a utilisé son blink pour un sbire ou un trade : c'est le seul moment où tu peux le punir aux autos sans ton support.",
+    "Un Q raté ne réduit pas ses cooldowns : avance d'un pas pendant ces quelques secondes, Panache, auto, et recule.",
+    "Orbe de Flux essentiel sur toi : ne lui donne pas l'auto qui l'explose. Recule, laisse passer les 4 s, reviens."
+  ],
+  "killWindow": [
+    "Transfert arcanique parti et ton support le contrôle : il n'a plus que Saut éclair. Auto, Charge sauvage, Panache, auto.",
+    "Niveau 6 et plus : blink parti, rang S monté, Gâchette. Garde la Charge sauvage pour suivre son Saut éclair."
+  ],
+  "enemyPlan": "Ezreal ne cherche pas l'all-in. Il veut te poker avec Tir mystique et Flux essentiel depuis la limite de sa portée, farmer de loin et t'empêcher d'avoir assez de vie pour entrer. Quand tu passes ta Charge sauvage, il blinke hors de portée avec Transfert arcanique et continue de tirer. Au 6, son Arc térébrant achève une cible entamée de très loin.",
+  "track": [
+    { "key": "E", "why": "Sa seule fuite. Partie, il ne sort plus de ta Gâchette : c'est ta fenêtre d'all-in." },
+    { "key": "Q", "why": "Son poke, et chaque Q qui touche réduit tous ses cooldowns. Raté, tu as quelques secondes pour avancer." },
+    { "key": "R", "why": "Achève une cible entamée de très loin. Tant qu'il l'a, ne reste pas en lane à peu de PV." }
+  ],
+  "mistakes": [
+    "Farmer sans sbire entre lui et toi : ses Q te mettent à mi-vie avant le niveau 3 et la lane est finie.",
+    "Entrer avec Charge sauvage alors que son blink est disponible : il sort, et tu restes au milieu d'eux sans ruée.",
+    "Forcer la lane pour un kill : contre lui, ta victoire vient des teamfights, pas de l'échange de poke."
+  ],
+  "quiz": [
+    { "q": "Ezreal a encore Transfert arcanique (E). Tu as le rang S. Tu lances la Gâchette ?", "a": "Seulement si tu peux le suivre : Charge sauvage gardée ou Saut éclair. La zone de la Gâchette te suit pendant ta ruée." },
+    { "q": "Comment éviter son poke en lane ?", "a": "Reste derrière tes sbires : Tir mystique s'arrête sur le premier ennemi touché. Flux essentiel les traverse, mais ne fait rien tant qu'il ne l'explose pas." },
+    { "q": "La lane est égale à 14 minutes. Tu forces ?", "a": "Non. Tu farmes et tu prépares les fights d'objectif : ton winrate contre lui est bon et tes resets gagnent les mêlées groupées." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "eneshan-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-ezreal",
+    "wiki-samira-blade-whirl"
+  ]
+}

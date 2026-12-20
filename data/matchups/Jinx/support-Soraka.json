@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Soraka",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Soraka n'engage pas, elle soigne : ton poke lent ne tue pas. Winrate dans ta moyenne (52 %) : poke-la elle, farm, et all-in court quand Souhait est parti.",
+  "keys": [
+    "Poke Soraka plutôt que leur ADC : Infusion astrale (W) lui coûte ses propres PV, elle soigne moins quand elle est basse.",
+    "Équinoxe (E) sous toi : sors de la zone avant qu'elle n'explose, sinon elle t'enracine sous les autos de leur ADC.",
+    "All-in court avec ton support, quand Souhait (R) est parti : dans un trade lent, ses soins gagnent."
+  ],
+  "danger": "Les trades longs : Infusion astrale (W) remet leur ADC sur pied à chaque échange. Et Équinoxe (E) te réduit au silence, puis t'enracine si tu restes dans la zone.",
+  "window": "Soraka basse en PV après ses soins, ou Équinoxe (E) partie (long cooldown) : all-in avec ton support. Souhait (R) parti : leur ADC n'a plus de soin d'urgence.",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Rappel mortel à la place des Salutations de Dominik si personne d'autre n'a d'anti-soin : Infusion astrale et Souhait annulent tes trades."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, tes roquettes à 625. Roquette sur elle quand elle avance pour lancer un sort ou taper : chaque PV qu'elle perd, elle ne peut plus le donner à son ADC.",
+      "Appel de l'étoile (Q) tombe avec un délai qui grandit avec la distance, et ralentit. S'il touche un champion, elle se soigne. Bouge dès qu'elle le lance, au lieu de finir ton auto.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Soraka n'a pas d'engage, c'est leur ADC qui force. Prends le niveau 2 aux roquettes et pousse.",
+      "Équinoxe (E) te réduit au silence dans sa zone pendant 1,5 s, puis enracine qui y reste (1 s au rang 1). Sors par le côté le plus court dès qu'elle tombe."
+    ],
+    "mid": [
+      "Niveau 6 : Souhait (R) soigne toute son équipe, de n'importe où, plus fort sous 40 % de PV. Ton all-in doit tuer d'un coup, ou attendre qu'elle l'ait lancé.",
+      "Souhait a un très long cooldown (150 s au rang 1). Quand elle le lance, ping : pendant ce temps, vos all-in tiennent et ta Super roquette de la mort ! (R) finit leur ADC.",
+      "Ping-la pour ton jungler : elle n'a aucun dash, et sans elle leur ADC perd tous ses soins. Pyromâcheurs ! (E) sur son chemin de fuite.",
+      "Dragon : elle soigne leur groupe depuis l'arrière. Roquettes et Zap ! (W) sur elle dès qu'elle entre à ta portée : chaque coup réduit ses soins."
+    ],
+    "late": [
+      "En teamfight, elle reste derrière et soigne. Roquettes sur elle si elle est à portée sans que tu avances, sinon tape le plus proche : l'anti-soin de Rappel mortel coupe ses soins.",
+      "Équinoxe coupe tes sorts et t'enracine : quand elle tombe à tes pieds, sors de la zone avant de tirer. Garde tes Pyromâcheurs pour ceux qui plongent sur toi."
+    ]
+  },
+  "trading": [
+    "Poke Soraka plutôt que leur ADC : elle paie Infusion astrale de ses PV, et elle soigne moins quand elle est basse.",
+    "Trade court et lourd : roquettes, Zap !, et recule. Dans un trade long, ses soins font la différence.",
+    "Appel de l'étoile qui te touche la soigne : bouge dès qu'elle le lance, le délai grandit avec la distance.",
+    "Trade perdu : rester dans Équinoxe pour finir une auto. L'enracinement à la fin te laisse sous les autos de leur ADC."
+  ],
+  "killWindow": [
+    "Soraka basse en PV après avoir soigné son ADC, Équinoxe partie : all-in sur elle avec ton support, Pyromâcheurs sous elle, Zap !, autos. Sans dash, il ne lui reste que Saut éclair.",
+    "Souhait parti : leur ADC n'a plus de soin d'urgence. Suis l'engage de ton support sur lui, et Super roquette pour finir s'il recule."
+  ],
+  "enemyPlan": "Soraka veut une lane longue : son ADC trade, elle le soigne avec Infusion astrale, et ton poke ne sert à rien. Elle ralentit et poke avec Appel de l'étoile, qui la soigne quand il touche. Quand tu all-in, elle pose Équinoxe sous toi pour couper tes sorts et t'enraciner, puis Souhait remet toute son équipe sur pied.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Prêt dès le 6 : ton all-in doit tuer d'un coup. Parti (150 s au rang 1) : vos all-in tiennent."
+    },
+    {
+      "key": "E",
+      "why": "Prête : elle peut t'enraciner en plein all-in. Partie : avance avec ton support."
+    },
+    {
+      "key": "W",
+      "why": "Soin payé de ses PV. Plus elle est basse, moins elle peut le lancer : poke-la."
+    }
+  ],
+  "mistakes": [
+    "Poke leur ADC toute la lane pendant que Soraka est pleine vie : elle le remet sur pied à chaque fois.",
+    "Rester dans Équinoxe pour finir une auto : silence, puis enracinement juste quand leur ADC arrive.",
+    "All-in sans assez de dégâts pour tuer avec Souhait prêt : elle soigne, et c'est toi qui recules sans sorts."
+  ],
+  "quiz": [
+    {
+      "q": "Soraka vient de soigner leur ADC. Qui poke-tu ?",
+      "a": "Soraka : Infusion astrale lui coûte ses propres PV. Basse, elle soigne moins et devient la cible de ton all-in."
+    },
+    {
+      "q": "Équinoxe tombe sous toi. Que fais-tu ?",
+      "a": "Tu sors de la zone par le côté le plus court : silence tant que tu y es, et enracinement (1 s au rang 1) si tu y es encore quand elle explose."
+    },
+    {
+      "q": "Elle vient de lancer Souhait. Pourquoi ping ?",
+      "a": "Souhait a un très long cooldown (150 s au rang 1) : leur ADC n'a plus de soin d'urgence, et vos all-in tuent."
+    }
+  ],
+  "sources": [
+    "lol-wiki-soraka",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

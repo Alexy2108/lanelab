@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Ashe",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (Wunonn) : 600 de portée et un ralentissement à chaque tir. Sur la partie, l'un de tes meilleurs matchups (55 %) : survis, puis tue-la au 6.",
+  "keys": [
+    "Ne joue pas son jeu à 600 de portée : sors d'Embuscade (Q) à son contact, juste après sa Salve (W), et échange les autos de près.",
+    "Reste derrière tes sbires : chaque flèche de Salve (W) s'arrête sur le premier ennemi touché. Son ralentissement prépare l'engage.",
+    "Flèche de cristal enchantée (R) partie ou ratée, c'est ton all-in : Ashe n'a aucun dash, seulement Saut éclair."
+  ],
+  "danger": "Salve (W) te ralentit fort, son support engage, puis Flèche de cristal enchantée (R) t'étourdit jusqu'à 3,5 s selon la distance. Sans dash, tu ne sors pas de là.",
+  "window": "Salve partie (18 s au rang 1) ou flèche lancée ailleurs : Embuscade, sors au contact par le côté et trade. Elle ne fuit qu'à pied ou avec Saut éclair.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Ashe frappe à 600, toi à 550, et chaque auto de Tir givrant (P) te ralentit. Ne trade pas à distance : sors du camouflage à son contact et profite des 6 s de vitesse d'attaque.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Si ton support a un engage, Ashe sans dash est une bonne cible dès le niveau 2.",
+      "Concentration du ranger (Q) se charge après 4 autos, puis transforme ses tirs en volées pendant 6 s. Ne lance pas ton trade quand elle vient de l'activer : recule, et reviens quand la volée se termine.",
+      "Avec Leona ou Nautilus, chaque Salve qui te touche est suivie de leur engage. Contre ces duos, reste derrière tes sbires et laisse la vague venir à toi jusqu'au 6."
+    ],
+    "mid": [
+      "Niveau 6 : Flèche de cristal enchantée (R) étourdit de 1 à 3,5 s, plus longtemps quand elle vient de loin. À bas PV, ne fuis pas en ligne droite dans le brouillard face à elle.",
+      "Rapace (E) donne de la vision mais ne révèle pas le camouflage. Sous Embuscade, tu peux traverser la zone de son faucon : seuls une balise de contrôle, une tour ou un ennemi proche te voient.",
+      "All-in au 6 : Embuscade par le côté, Panique (R) à 850 de portée, ce qui dépasse ses 600. Ne la poursuis pas à pied dans ses ralentissements : tire de loin et finis avec Contamination (E).",
+      "Dragons et larves du Néant : Ashe garde sa flèche pour le premier qui se montre. Arrive sous Embuscade par un autre chemin et attends qu'elle la tire sur ta frontline avant de sortir."
+    ],
+    "late": [
+      "En teamfight, Ashe reste derrière et ralentit tout ce qu'elle touche. Sans dash, c'est souvent ta meilleure cible : contourne sous Embuscade, sors sur elle après sa flèche, puis enchaîne ton reset.",
+      "Après un reset, ne la chasse pas à pied dans ses ralentissements : recache-toi, change d'angle et reviens à portée de Panique."
+    ]
+  },
+  "trading": [
+    "Bon trade : sa Salve vient de partir sur la vague. Embuscade, sors à son contact, autos pendant les 6 s de vitesse d'attaque, Contamination (E) à 4 ou 5 cumuls, puis recule.",
+    "Mauvais trade : rester à 600 unités à échanger des autos. Elle te touche, toi non, et chaque tir te ralentit pour son support.",
+    "Concentration du ranger active : ses volées gagnent les 6 secondes qui suivent. Recule, puis reviens quand elle se termine : il lui faut 4 autos pour la recharger.",
+    "Dose de venin (W) sur Ashe et son support quand ils se regroupent : le poison prépare Contamination sans que tu entres dans ses 600 de portée."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Salve partie, contrôle de son support utilisé, Ashe sous la moitié de ses PV. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveau 6 : flèche partie sur ton support ou ratée. Embuscade sur le flanc, Panique à 850 de portée : sans dash ni flèche, elle ne peut que marcher sous tes tirs ou utiliser Saut éclair."
+  ],
+  "enemyPlan": "Ashe veut te garder à 600 de portée et te ralentir à chaque auto pour que tu ne l'atteignes jamais. Elle poke avec Salve, et chaque ralentissement prépare l'engage de son support. Au 6, elle garde sa flèche pour ta sortie de camouflage : un stun, et son duo t'achève. Elle sait qu'elle n'a pas de dash, alors elle recule dès que tu disparais.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Son engage et sa protection contre toi. Partie ou ratée, Ashe n'a plus que Saut éclair pour te fuir : c'est le moment de Panique."
+    },
+    {
+      "key": "W",
+      "why": "Poke et fort ralentissement qui prépare l'engage. Partie, avance et trade avant son retour, 18 s au rang 1."
+    },
+    {
+      "key": "Q",
+      "why": "Volées de flèches pendant 6 s après 4 autos. Active, recule. Juste terminée, c'est à toi de trader."
+    }
+  ],
+  "mistakes": [
+    "Échanger des autos à distance avec elle : 600 contre 550, elle gagne l'échange et te ralentit pour son support.",
+    "Sortir d'Embuscade de face, à portée de sa Flèche de cristal enchantée : le stun tombe et tu meurs avant ton premier reset.",
+    "Fuir en ligne droite à bas PV quand sa flèche est prête : tirée de loin, elle t'étourdit plus longtemps."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 3, Ashe lance Salve (W) sur la vague. Que fais-tu ?",
+      "a": "Tu trades : Embuscade, sors à son contact, autos et Contamination, puis tu recules. Salve a 18 s de cooldown au rang 1."
+    },
+    {
+      "q": "Le faucon de Rapace (E) passe au-dessus de toi pendant Embuscade. Te voit-elle ?",
+      "a": "Non. Rapace donne de la vision, pas de détection. Seuls une balise de contrôle, une tour ou un champion proche avec ligne de vue te révèlent."
+    },
+    {
+      "q": "Pourquoi ne pas fuir en ligne droite quand sa Flèche de cristal enchantée (R) est prête ?",
+      "a": "Plus la flèche parcourt de distance, plus le stun dure, jusqu'à 3,5 s. Tirée de loin sur une fuite droite, elle te garde assez longtemps pour mourir."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-ashe",
+    "wiki-stealth"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Draven",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile : 49,2 %, plus de 3 points sous ta moyenne, même si Wunonn le voit équilibré. Ne te bats pas contre deux haches : attends qu'il en perde.",
+  "keys": [
+    "Ne trade jamais quand il fait tourner deux haches avec Hache tournoyante (Q) : attends qu'il en rate une.",
+    "Sa hache retombe loin de lui : avance et trade sous Embuscade (Q). Il choisit entre te suivre et la rattraper.",
+    "Division (E) partie, c'est ton entrée : 16 s au rang 1 sans rien pour te repousser ni te ralentir."
+  ],
+  "danger": "Deux haches en rotation avec Hache tournoyante (Q), Pulsion sanguinaire (W) : il gagne tous les échanges courts. Division (E) te projette et te ralentit 2 s.",
+  "window": "Hache perdue ou Division partie, 16 s au rang 1 : Embuscade, sors au contact, Contamination (E), puis recule si une nouvelle hache tourne.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Draven frappe à 550 comme toi, mais chaque Hache tournoyante (Q) frappe bien plus fort que ton auto. Tant qu'il rattrape ses haches, ne trade pas : farme derrière tes sbires.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Avec Leona ou Nautilus, Draven tue en un engage au niveau 2 : en retard, reste derrière ta vague.",
+      "Chaque hache rattrapée lui rend Pulsion sanguinaire (W) : vitesse d'attaque et de déplacement, il te rattrape à pied. Quand il en rate une, son échange suivant est bien plus faible : c'est ton moment.",
+      "Quand sa hache retombe loin, il doit marcher pour la rattraper. Avance à ce moment, sors d'Embuscade (Q) et trade : s'il te suit, il perd sa hache."
+    ],
+    "mid": [
+      "Niveau 6 : Volée mortelle (R) traverse la carte, à l'aller et au retour, et exécute une cible dont les PV tombent sous ses cumuls d'Adoration. À bas PV, rentre : son ultime lancé de loin te finit.",
+      "Ton 6 : Embuscade sur le flanc, Panique (R) à 850 de portée. Il frappe à 550 et n'a aucun dash, seulement Pulsion sanguinaire : garde ta distance et tire.",
+      "Il perd la moitié de ses cumuls d'Adoration quand il meurt, et ces cumuls sont l'or bonus de ses kills. Un kill sur Draven vaut plus qu'un kill ordinaire : joue-le avec ton jungler.",
+      "Draven pousse fort pour prendre les plaques. Quand il pousse sans son support, prépare le 2v1 avec ton jungler sous Embuscade, loin de son E."
+    ],
+    "late": [
+      "Il gagne les duels, toi les teamfights (LewisTheRat). Ne l'affronte pas de face sans allié : contourne sous Embuscade et sors quand il tape ta frontline.",
+      "Tes tirs perçants sous Panique le touchent derrière sa frontline. Reste avec ton équipe et laisse-le s'avancer : il doit marcher vers ses haches, toi non."
+    ]
+  },
+  "trading": [
+    "Bon trade : il vient de rater une hache, ou il court pour en rattraper une. Embuscade, sors au contact, 6 s de vitesse d'attaque, Contamination (E), puis recule.",
+    "Mauvais trade : échanger des autos contre deux haches en rotation. Chaque hache frappe plus fort que ton auto, il gagne l'échange.",
+    "Division (E) te projette sur le côté et te ralentit 2 s. Lancée pour engager, recule derrière ta vague. Gâchée sur la vague, c'est ton tour."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : haches perdues, Division partie, Draven sous la moitié de ses PV. Embuscade, sors au contact, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveau 6 : Division partie et une seule hache en main. Embuscade sur le flanc, Panique à 850 : tu tires avant d'être à portée de ses haches."
+  ],
+  "enemyPlan": "Draven veut te punir à chaque last-hit avec deux haches en rotation et gagner tous les échanges courts. Avec son support, il cherche le kill dès le niveau 2 : Division te ralentit, Pulsion sanguinaire le colle à toi. Chaque kill le rend plus riche grâce à ses cumuls d'Adoration : il force tôt pour faire boule de neige.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Projection sur le côté et ralentissement de 2 s. Partie, 16 s au rang 1 : il ne peut plus te retenir ni te repousser."
+    },
+    {
+      "key": "R",
+      "why": "Global, exécute sous ses cumuls d'Adoration. Disponible, ne reste pas à bas PV, même loin de lui."
+    },
+    {
+      "key": "W",
+      "why": "Vitesse d'attaque et de déplacement, rendue à chaque hache rattrapée. Partie, il ne peut plus te poursuivre."
+    }
+  ],
+  "mistakes": [
+    "Trader quand il fait tourner deux haches : il gagne l'échange avant ta Contamination.",
+    "Lui donner le premier kill : ses cumuls d'Adoration se changent en or bonus et il te dépasse vite.",
+    "Rester en lane à bas PV au 6 : Volée mortelle t'exécute de n'importe où sous ses cumuls."
+  ],
+  "quiz": [
+    {
+      "q": "Sa Hache tournoyante (Q) retombe loin de lui pendant que tu es à portée. Que fais-tu ?",
+      "a": "Tu avances et tu trades : il doit marcher pour la rattraper. S'il te suit, il la perd. S'il la rattrape, il ne te répond pas."
+    },
+    {
+      "q": "Draven fait tourner deux haches. Tu trades ?",
+      "a": "Non. Chaque hache frappe plus fort que ton auto et lui rend Pulsion sanguinaire. Attends qu'il en rate une ou qu'il doive courir pour la rattraper."
+    },
+    {
+      "q": "Pourquoi un kill sur Draven change la lane ?",
+      "a": "Il perd la moitié de ses cumuls d'Adoration à sa mort, et ces cumuls sont l'or bonus de ses kills. Un kill sur lui freine toute sa partie."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-draven",
+    "mobafire-twitch-lewistherat-13-24"
+  ]
+}

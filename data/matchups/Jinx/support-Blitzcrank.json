@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Blitzcrank",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Tout tient au grappin : il touche, tu meurs. Il rate, Blitzcrank ne menace plus rien pendant près de 20 s. Winrate dans ta moyenne (51,2 %).",
+  "keys": [
+    "Derrière tes sbires, jamais en ligne avec ton support : Grappin propulsé (Q) s'arrête au premier ennemi touché.",
+    "Grappin raté : un peu moins de 20 s au rang 1. Avance, roquettes sur leur ADC, pousse, all-in avec ton support.",
+    "Surcharge (W) : il fonce sur toi pour Poing d'acier (E). Pyromâcheurs ! (E) sur son chemin, puis recule."
+  ],
+  "danger": "Grappin propulsé (Q) : il te tire jusqu'à lui, Poing d'acier (E) te projette en l'air 1 s, leur ADC finit. Sans Saut éclair après le grappin, tu meurs.",
+  "window": "Grappin raté : un peu moins de 20 s au rang 1 sans engage à distance. Roquettes sur leur ADC, pousse, et suis l'engage de ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : s'il prend le grappin, reste derrière ta vague dès la première vague. Il tape à 125 : roquettes sur leur ADC seulement quand une rangée de sbires te couvre.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : grappin plus Poing d'acier ou Surcharge, c'est un all-in. Pousse aux roquettes. S'ils l'ont avant toi, recule hors de ses 1 079 de grappin.",
+      "Le grappin part après un quart de seconde, en ligne droite. Quand Blitzcrank entre dans le buisson ou se place en ligne avec toi, bouge : un ADC qui tire sur place est sa cible.",
+      "Grappin sur toi : dès que tu peux rejouer, Pyromâcheurs à tes pieds, il est collé à toi. Puis Saut éclair vers ta tour, pas vers leur ADC."
+    ],
+    "mid": [
+      "Niveau 6 : Champ de stase (R) réduit au silence 0,5 s et détruit les boucliers proches, ta Barrière comprise. S'il l'a, garde ta Barrière pour après son ultime.",
+      "Quand il quitte la lane pour roam, ping et pousse : leur ADC n'a plus d'engage. Prends les plaques avec ton support.",
+      "Dragon : il cherche un grappin depuis le brouillard sur celui qui entre en premier. Avance derrière ton support et ton jungler : le grappin s'arrête sur le premier de tes alliés qu'il touche.",
+      "Barrière de mana (P) : sous 30 % de ses PV, il prend un bouclier selon son mana, 90 s de cooldown. Ne gaspille pas ta Super roquette de la mort ! (R) sur lui s'il l'a encore."
+    ],
+    "late": [
+      "En teamfight, il attend dans le brouillard d'un flanc pour un grappin sur toi. Garde un allié ou un sbire entre lui et toi, et ne vérifie jamais un buisson toi-même.",
+      "Grappin raté en teamfight : il est au milieu de ton équipe sans engage. Tape-le s'il est le plus proche, l'éclaboussure de tes roquettes touche ceux derrière lui."
+    ]
+  },
+  "trading": [
+    "Grappin parti : poke leur ADC aux roquettes à chaque last-hit et pousse. Blitzcrank tape à 125, il ne te touche plus sans Surcharge.",
+    "Grappin prêt : last-hit au minigun derrière tes sbires. Une roquette sur leur ADC seulement si un sbire reste entre Blitzcrank et toi.",
+    "Surcharge : sa vitesse retombe en moins de 3 s. Pyromâcheurs sur son chemin, Zap ! (W), recule : à la fin de l'effet, il est ralenti.",
+    "Il crochète ton support : ton support atterrit juste devant lui. Pyromâcheurs à cet endroit, Blitzcrank est dedans, puis Zap ! sur leur ADC s'il suit."
+  ],
+  "killWindow": [
+    "Grappin raté et leur ADC sans Saut éclair : suis l'engage de ton support, Pyromâcheurs sur leur ADC, Zap !, autos.",
+    "Blitzcrank avance sans grappin pour placer Poing d'acier : Pyromâcheurs devant lui, Zap !, autos. Sous 30 % de PV, son bouclier de mana absorbe ton premier burst."
+  ],
+  "enemyPlan": "Blitzcrank n'a qu'un plan : un grappin sur toi. Il se cache dans le buisson ou derrière son ADC, attend que tu sortes de ta vague pour un last-hit, puis grappin, Poing d'acier, et son ADC finit. S'il rate, il cherche une Surcharge pour te rattraper au contact. Au niveau 6, son ultime casse ta Barrière.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Prêt : derrière tes sbires. Raté : un peu moins de 20 s au rang 1, leur lane ne menace plus."
+    },
+    {
+      "key": "R",
+      "why": "Détruit ta Barrière et réduit au silence 0,5 s. Prêt : garde ta Barrière pour après."
+    },
+    {
+      "key": "W",
+      "why": "Sa vitesse pour venir placer Poing d'acier. À la fin de l'effet, il est ralenti : recule."
+    }
+  ],
+  "mistakes": [
+    "Last-hit aux roquettes depuis le bord de ta vague pendant que Blitzcrank est hors de vue : il grappine depuis le buisson.",
+    "Lancer Barrière avant son ultime au niveau 6 : Champ de stase la détruit.",
+    "Rester sur la même ligne que ton support face à lui : un grappin qui le rate te touche."
+  ],
+  "quiz": [
+    {
+      "q": "Blitzcrank rate son grappin au niveau 4. Que fais-tu ?",
+      "a": "Tu avances : un peu moins de 20 s au rang 1 sans grappin. Roquettes sur leur ADC, pousse, et suis l'engage de ton support s'il en a un."
+    },
+    {
+      "q": "Niveau 6, il te grappine et il a son ultime. Quand lancer Barrière ?",
+      "a": "Après Champ de stase : l'ultime détruit les boucliers proches, ta Barrière comprise. Le silence bloque tes sorts, pas tes sorts d'invocateur."
+    },
+    {
+      "q": "Il crochète ton support. Où lances-tu tes Pyromâcheurs ?",
+      "a": "Juste devant Blitzcrank, là où ton support atterrit : Blitzcrank est collé à lui. Ils tombent en 0,4 s et s'arment en 0,5 s. Puis Zap ! sur leur ADC s'il suit."
+    }
+  ],
+  "sources": [
+    "lol-wiki-blitzcrank",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-jinx-vs-blitzcrank-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

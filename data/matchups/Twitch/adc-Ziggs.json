@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Ziggs",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (Wunonn), winrate proche de ta moyenne (51 %, plus de 800 parties). Il pousse et poke : survis, puis prends-le par surprise une fois son W parti.",
+  "keys": [
+    "N'entre qu'une fois Charge explosive (W) partie : sinon elle te repousse en plein all-in, ou l'envoie hors de ta portée.",
+    "Sors d'Embuscade (Q) sur lui par surprise, par le côté (Wunonn) : il est lent, et sans W il ne fuit qu'à pied.",
+    "Bombe rebondissante (Q) passe au-dessus des sbires : recule hors de portée quand il l'a, avance quand elle est partie."
+  ],
+  "danger": "Charge explosive (W) : il te repousse en plein all-in ou se projette loin de toi. Avec Bombe rebondissante (Q) et ses mines, son poke te vide la barre avant le 6.",
+  "window": "Charge explosive (W) lancée pour pousser, poker ou fuir : long cooldown. Sans W, il n'a aucune fuite : sors d'Embuscade (Q) à son contact, Panique (R) dès le 6.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Il tape à 550 comme toi, et Mèche courte (P) renforce régulièrement son auto, plus souvent quand il lance des sorts. Ne lui offre pas d'échange aux autos gratuit.",
+      "Bombe rebondissante (Q) rebondit par-dessus les sbires : ta vague ne te protège pas. Recule hors de sa portée quand il a sa bombe, avance pour farmer juste après.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux, entre sur Ziggs sous Embuscade : il est lent, et sans W il ne fuit qu'à pied.",
+      "Mines Hexplosives (E) couvrent une zone et ralentissent : n'y entre pas pour finir un trade. Charge explosive (W) te repousse, parfois dans ses mines : une fois ce W parti, reviens."
+    ],
+    "mid": [
+      "Niveau 6 : Méga bombe infernale (R) part de très loin et met du temps à tomber. À bas PV, ne reste pas immobile en lane : change de direction ou rentre à la base.",
+      "Il pousse et vise tes plaques, et Charge explosive exécute une tour basse. Quand il pousse sous ta tour loin de son support, sors d'Embuscade sur lui après son W.",
+      "Ton 6 : Embuscade par le flanc, Panique (R) à 850 de portée. Sans W, il ne sort pas de ta portée, et Dose de venin (W) le ralentit encore.",
+      "Dragons : il poke ton équipe depuis le fond de la rivière. Arrive sous Embuscade par un autre chemin et cherche-le, lui, avant que le fight commence."
+    ],
+    "late": [
+      "En teamfight, il reste loin derrière et poke. Contourne sa frontline sous Embuscade : il ne te voit pas venir, et il n'a que son W pour te repousser.",
+      "Il garde son W pour se dégager quand on plonge sur lui. Attends qu'il le lance sur un allié qui entre, puis sors d'Embuscade : sans W, il meurt."
+    ]
+  },
+  "trading": [
+    "Bon trade : W parti. Sors d'Embuscade à son contact, autos, Contamination (E), puis recule avant son prochain poke de Q.",
+    "Mauvais trade : entrer quand son W est disponible. Il te repousse dans ses mines ou se projette loin, et tu prends son poke en revenant.",
+    "Ne reste pas derrière tes sbires face à Bombe rebondissante : elle passe au-dessus. Recule hors de portée quand il l'a.",
+    "Il pousse avec ses sorts : farme avec Dose de venin (W) et deux autos plutôt que de lui courir après dans ses mines."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : W parti, Ziggs avancé pour pousser ou poker. Embuscade, sors à son contact, Dose de venin, autos, Contamination : il est lent et sans autre fuite.",
+    "Niveau 6 : W parti, il pousse ta vague loin de son support. Embuscade sur le flanc, Panique à 850 de portée. Vérifie seulement son Saut éclair."
+  ],
+  "enemyPlan": "Ziggs veut pousser et poker : Bombe rebondissante par-dessus les sbires, Mines Hexplosives devant toi, autos renforcées par Mèche courte. Il prend tes plaques et exécute ta tour avec Charge explosive. Il garde ce W pour te repousser quand tu entres, ou pour se projeter hors de ta portée. Au 6, Méga bombe infernale finit les cibles basses de loin.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Te repousse ou le projette loin de toi. Disponible, pas d'all-in. Parti, il n'a plus de fuite."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke, qui passe au-dessus des sbires. Parti, avance pour farmer."
+    },
+    {
+      "key": "R",
+      "why": "Bombe de très loin qui finit les cibles basses. Disponible, à bas PV, bouge ou rentre."
+    }
+  ],
+  "mistakes": [
+    "Entrer sur Ziggs avec son W disponible : il te repousse, et ton entrée sous Embuscade est perdue.",
+    "Rester derrière tes sbires en pensant éviter Bombe rebondissante : elle rebondit par-dessus.",
+    "Rester immobile à bas PV après le 6 : Méga bombe infernale te finit de loin."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi attendre son W avant d'entrer ?",
+      "a": "Charge explosive (W) te repousse loin de lui, ou le projette hors de ta portée. Une fois partie, il n'a plus de fuite : sors d'Embuscade à son contact."
+    },
+    {
+      "q": "Tes sbires te protègent-ils de Bombe rebondissante (Q) ?",
+      "a": "Non, elle rebondit par-dessus les unités. Recule hors de sa portée quand elle est disponible, puis avance pour farmer quand elle part."
+    },
+    {
+      "q": "Niveau 6, tu rentres à bas PV à pied. Que surveiller ?",
+      "a": "Méga bombe infernale (R) : elle part de très loin et met du temps à tomber. Ne reste pas immobile : change de direction, ou rappelle à l'abri, loin de la lane."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-ziggs"
+  ]
+}

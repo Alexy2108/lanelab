@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Karma",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane de poke, mais ton winrate est bon (53,8 %) : Karma n'a rien pour couper ta Gâchette. Encaisse son poke derrière tes sbires, entre après son Mantra.",
+  "keys": [
+    "Reste derrière tes sbires : Flamme intérieure (Q) explose sur la première unité ennemie touchée.",
+    "Entre juste après son Mantra (R) : 40 s au rang 1, moins pour chaque champion qu'elle touche. Sans lui, elle est fragile.",
+    "Volonté concentrée (W) t'enracine si son lien tient 2 s : sors-en. Sa racine bloque ta ruée, pas ta Gâchette."
+  ],
+  "danger": "Flamme intérieure (Q) renforcée par Mantra (R) dès le niveau 1 : à mi-vie, tu ne peux plus entrer. Puis Volonté concentrée (W) t'enracine et bloque ta Charge sauvage (E).",
+  "window": "Mantra utilisé et Volonté concentrée partie (12 s) : plus de racine, et rien chez elle ne coupe ta Gâchette. Entre sur Karma ou sur l'ADC.",
+  "setup": {
+    "runes": "conqueror-inspiration",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Mantra est disponible tout de suite. Sa Flamme intérieure renforcée explose, puis laisse une zone qui ralentit et éclate : sors de la zone au lieu de farmer dedans.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, l'all-in est pour vous. Karma n'a ni projection ni étourdissement, seulement une racine au bout de 2 s de lien.",
+      "Niveau 3 : Tourbillon de lame (W) détruit sa Flamme intérieure. Sers-t'en quand tu dois tenir la vague sous son poke, pas pour un Q que tes sbires prennent à ta place.",
+      "Exaltation (E) donne bouclier et vitesse à son ADC, qui sort de ton entrée avec. 10 s de cooldown au rang 1 : entre juste après qu'elle l'a lancée."
+    ],
+    "mid": [
+      "Niveau 6 : son sort clé reste Mantra. Elle n'a toujours aucun contrôle qui coupe ta Gâchette : une fois le rang S monté, tu tires jusqu'au bout.",
+      "Le lien renforcé par Mantra enracine plus longtemps et la soigne. Quand tu le vois partir sur toi, sors du lien tout de suite.",
+      "Après son Mantra, elle reste fragile plusieurs secondes : Charge sauvage (E) sur Karma, et le kill recharge ta ruée pour aller sur l'ADC.",
+      "Elle pousse vite à la Flamme. Prends tes sbires au Panache (Q) sous ta tour, et reprends la vague quand son Mantra est parti."
+    ],
+    "late": [
+      "En teamfight, elle protège son ADC avec Exaltation et lie le premier qui plonge. Lance ta Charge sauvage avant la fin du lien : même sous la racine, ta Gâchette tire sur tout ce qui t'entoure.",
+      "Karma est une cible facile pour ton premier reset : fragile, sans dash, et rien pour te couper. Si elle est à portée, commence par elle."
+    ]
+  },
+  "trading": [
+    "Pas d'échange de poke à mi-distance : sa Flamme renforcée gagne toujours. Joue derrière tes sbires et laisse-la dépenser son Mantra sur la vague.",
+    "Son Mantra lancé : trade tout de suite, Panache, auto, Panache. Elle a encore son Q et son lien, mais plus son coup fort.",
+    "Son lien sur toi : recule pour le casser avant 2 s, ou Charge sauvage sur elle avant la racine si ton support suit."
+  ],
+  "killWindow": [
+    "Mantra parti et Volonté concentrée en cooldown : Karma n'a plus de racine. Auto, Charge sauvage, Panache, auto sur elle ou sur l'ADC.",
+    "Après le 6 : rang S monté, elle sous mi-vie, Mantra parti. Gâchette sur les deux : rien chez elle ne l'interrompt, garde ta Barrière pour leur ADC."
+  ],
+  "enemyPlan": "Karma veut gagner la lane au poke : Flamme intérieure renforcée par Mantra dès le niveau 1, puis autos et zone qui ralentit. Elle garde Volonté concentrée pour t'enraciner quand tu avances, et Exaltation pour faire fuir son ADC. Elle n'a rien pour couper ta Gâchette : son plan est que tu n'aies jamais assez de vie pour entrer.",
+  "track": [
+    { "key": "R", "why": "Mantra renforce son poke et son lien. Parti, elle n'a plus son coup fort : c'est ta fenêtre." },
+    { "key": "W", "why": "Sa seule racine, qui bloque ta Charge sauvage. Partie, 12 s pour entrer librement." },
+    { "key": "E", "why": "Bouclier et vitesse sur son ADC. Parti, la cible ne peut plus sortir de ta ruée." }
+  ],
+  "mistakes": [
+    "Rester dans la zone de sa Flamme renforcée pour un sbire : ralentissement, éclat, et tu perds ta fenêtre d'all-in.",
+    "Entrer quand elle a son Mantra : lien renforcé, racine plus longue, soin, et elle te survit.",
+    "Garder ta Gâchette par peur de sa racine : elle bloque ta Charge sauvage, pas tes tirs."
+  ],
+  "quiz": [
+    { "q": "Karma peut-elle couper ta Gâchette infernale (R) ?", "a": "Non : elle n'a ni étourdissement, ni projection, ni silence. Sa racine bloque ta Charge sauvage, pas tes tirs." },
+    { "q": "Quand entres-tu sur Karma ?", "a": "Juste après son Mantra : 40 s au rang 1, moins pour chaque champion qu'elle touche. Sans lui, son Q et son lien sont plus faibles, et elle est fragile." },
+    { "q": "Le lien de Volonté concentrée (W) te touche. Que fais-tu ?", "a": "Tu sors du lien avant 2 s, ou tu entres sur elle si ton support suit. S'il tient, la racine bloque ta Charge sauvage." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-karma",
+    "lol-wiki-root",
+    "lol-wiki-channel",
+    "wiki-samira-blade-whirl"
+  ]
+}

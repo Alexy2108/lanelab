@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Bard",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Bard roam beaucoup et n'a qu'un contrôle en lane, son Lien cosmique. Winrate dans ta moyenne (51,6 %) : loin des murs, et chaque roam de Bard est ton moment.",
+  "keys": [
+    "Lien cosmique (Q) étourdit si un mur, un sbire ou ton support est juste derrière toi : jamais au contact de l'un d'eux.",
+    "Bard quitte la lane pour ses carillons : ping, pousse aux roquettes et trade leur ADC avec ton support.",
+    "Destin tempéré (R) en stase sur une cible : rien ne la touche 2,5 s. Garde tes sorts pour la sortie."
+  ],
+  "danger": "Lien cosmique (Q) : 1 s d'étourdissement au rang 1 si un mur, un sbire ou ton support est juste derrière toi. Leur ADC finit, leur jungler arrive par Route magique (E).",
+  "window": "Bard en roam, ou Lien cosmique (Q) raté (un peu moins de 11 s au rang 1) : roquettes sur leur ADC et all-in avec ton support. Sans Bard, leur ADC n'a aucun contrôle.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 500, tes roquettes à 625. Il poke à l'auto avec ses Meeps : roquette sur lui quand il avance pour taper, il est fragile en début de partie.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Bard n'a qu'un contrôle, le Lien cosmique. Prends le niveau 2 aux roquettes et poke leur ADC.",
+      "Lien cosmique (Q) ralentit le premier ennemi touché puis continue : si un mur, un sbire ou ton support est juste derrière, les deux sont étourdis. Écarte-toi des murs et de ton support.",
+      "Il quitte souvent la lane tôt pour ses carillons. Ping, puis pousse aux roquettes : leur ADC seul ne tient pas un 2 contre 1 avec ton support."
+    ],
+    "mid": [
+      "Niveau 6 : Destin tempéré (R) met en stase 2,5 s tout ce qui est dans sa zone, alliés et tours compris. Sur toi, tu ne prends rien, mais leur équipe se place pour ta sortie : Saut éclair prêt.",
+      "Route magique (E) ouvre un passage à sens unique à travers un mur : leur jungler peut l'emprunter. Un portail près de ta lane annonce un gank : recule vers ta tour.",
+      "Il roam mid avec la vitesse de ses carillons. Chaque roam est ton moment : plaques, poke sur leur ADC, all-in avec ton support.",
+      "Dragon : Bard met souvent le dragon ou un de vos joueurs en stase pour gagner du temps. Ne tire pas Super roquette de la mort ! (R) sur une cible en stase : attends la sortie."
+    ],
+    "late": [
+      "En teamfight, il cherche un Destin tempéré sur ta frontline pour la couper de toi, ou sur toi pendant que son équipe se place. Garde de la distance avec ta frontline et garde Pyromâcheurs ! (E) pour ta sortie.",
+      "Il traîne seul sur les flancs pour ses carillons. Zap ! (W) le ralentit, Pyromâcheurs devant lui : il est fragile, et sa mort lance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Bard avance pour une auto avec ses Meeps : roquette sur lui et recule. Il tape à 500, toi à 625 aux roquettes.",
+    "Lien cosmique raté : un peu moins de 11 s sans étourdissement. Avance et poke leur ADC aux roquettes.",
+    "Bard absent : trade long sur leur ADC avec ton support. Sans Bard, il n'a ni contrôle ni soin de sanctuaire.",
+    "Trade perdu : last-hit contre le mur de la lane ou contre un sbire dans la ligne de Bard. Le Lien cosmique t'étourdit et leur ADC finit."
+  ],
+  "killWindow": [
+    "Bard en roam ou Lien cosmique parti : leur ADC n'a plus de contrôle. Suis l'engage de ton support, Pyromâcheurs sur la cible, Zap !, autos.",
+    "Leur ADC recule à bas PV et Destin tempéré est en cooldown : Zap ! pour le ralentir, puis Super roquette de loin."
+  ],
+  "enemyPlan": "Bard veut t'attraper au Lien cosmique contre un mur ou un sbire pour que son ADC te tue, puis partir ramasser ses carillons et créer des kills ailleurs. Avec Route magique, il fait passer son jungler à travers les murs. Au 6, Destin tempéré sauve son ADC de ton all-in ou coupe ton équipe en deux.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Prêt : loin des murs et de ton support. Raté : un peu moins de 11 s au rang 1, avance."
+    },
+    {
+      "key": "R",
+      "why": "Prêt dès le 6 : ton all-in peut finir en stase. Sur une cible : ne tire rien, attends la sortie."
+    },
+    {
+      "key": "E",
+      "why": "Portail près de ta lane : leur jungler arrive par le mur. Recule vers ta tour."
+    }
+  ],
+  "mistakes": [
+    "Last-hit contre le mur de la lane : le Lien cosmique te touche puis le mur, et t'étourdit.",
+    "Rester en ligne avec ton support : un seul Lien cosmique vous étourdit tous les deux.",
+    "Tirer la Super roquette ou Zap ! sur une cible en stase : elle ne prend rien, et ton sort est perdu."
+  ],
+  "quiz": [
+    {
+      "q": "Tu es juste derrière un sbire, Bard lance Lien cosmique sur ce sbire. Tu es à l'abri ?",
+      "a": "Non. Le Lien ralentit le sbire puis continue : s'il te touche juste derrière, il vous étourdit tous les deux. Sors de sa ligne."
+    },
+    {
+      "q": "Bard quitte la lane au niveau 3. Que fais-tu ?",
+      "a": "Tu ping et tu pousses aux roquettes : leur ADC est seul, sans contrôle. Poke-le, prends les plaques, all-in avec ton support s'il reste."
+    },
+    {
+      "q": "Destin tempéré tombe sur leur ADC que vous alliez tuer. Que fais-tu ?",
+      "a": "Rien sur lui pendant 2,5 s : en stase, il ne prend aucun dégât. Garde Super roquette et Zap !, replace-toi, et frappe à la sortie."
+    }
+  ],
+  "sources": [
+    "lol-wiki-bard",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

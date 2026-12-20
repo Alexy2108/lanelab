@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Ashe",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane dure : 600 de portée et chaque auto te ralentit. Survis jusqu'au 3 et au 6, puis all-in : sans dash, elle meurt, et ton winrate est bon (53,9 %).",
+  "keys": [
+    "Ne conteste pas les niveaux 1 et 2 aux autos : farm au Panache (Q), perds un sbire plutôt que des PV, et attends ton Tourbillon.",
+    "Dès le 6, garde Tourbillon de lame (W) pour Flèche de cristal enchantée (R) : son étourdissement coupe ta Gâchette.",
+    "Entre quand Salve (W) vient de partir sur ta vague ou ton support : 18 s au rang 1 sans son cône ralentissant."
+  ],
+  "danger": "Flèche de cristal enchantée (R) : étourdissement de 1 s de près à 3,5 s de loin, qui coupe ta Gâchette infernale (R) et laisse son support engager sur toi.",
+  "window": "Niveau 3 avec ton Tourbillon en main, puis niveau 6. Salve partie ou bloquée, Flèche lancée ailleurs : sans dash, elle ne sort qu'au Saut éclair.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 600, toi à 500, et chaque auto te ralentit (Tir givrant), ses critiques encore plus. Farm au Panache (Q), ne reste jamais à sa portée pour un sbire.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : si son support a un engage, recule derrière ta vague, ses ralentissements t'empêchent de sortir. Si ton support touche le sien, suis-le.",
+      "Niveau 3 : Tourbillon de lame (W) détruit Salve (W), ses autos et les volées de Concentration du ranger (Q). C'est ton premier vrai all-in : attends qu'elle lance Salve, puis Charge sauvage (E) sur elle.",
+      "Rapace (E) lui montre le buisson de lane et la rivière pendant quelques secondes. N'attends pas dans le buisson pour la surprendre : passe par le côté qu'elle n'a pas éclairé."
+    ],
+    "mid": [
+      "Niveau 6 : Flèche de cristal enchantée (R), projectile global, étourdit plus longtemps de loin. Garde ton Tourbillon pour elle : bloquée, elle laisse 100 s au rang 1 sans étourdissement.",
+      "Ton all-in passe devant au 6 : rang S monté au Panache et aux autos, puis Charge sauvage et Gâchette infernale (R) pendant la ruée. Elle n'a ni dash ni bouclier pour sortir.",
+      "Elle utilise souvent la Flèche pour engager avec son jungler ou avant un dragon. Une fois lancée, force les plaques et le dragon : sans elle, Ashe n'a plus d'engage de loin.",
+      "Ses ralentissements ne coupent ni ta Charge sauvage ni ta Gâchette. Ne marche pas vers elle sous ses autos : ruée directe sur elle ou sur un sbire proche, puis tire."
+    ],
+    "late": [
+      "En teamfight, elle reste à 600 derrière sa frontline et garde la Flèche pour toi. Bloque-la avec ton Tourbillon avant d'entrer, ou attends qu'elle parte sur un autre.",
+      "Une fois ta Charge sauvage sur elle, elle ne sort qu'au Saut éclair. Monte ton S sur sa frontline à distance avec Panache, puis entre par le côté, pas par le milieu de leurs ralentissements."
+    ]
+  },
+  "trading": [
+    "Avant le 3, ne trade pas aux autos : elle tape plus loin et te ralentit à chaque coup. Panache sur elle quand elle avance pour un sbire, puis recule.",
+    "Après 4 autos, elle peut lancer Concentration du ranger (Q) : chaque auto devient une volée de flèches pendant 6 s. Activée près de toi, recule ou bloque avec ton Tourbillon.",
+    "Salve lancée sur la vague : 18 s au rang 1 sans son cône. Trade avec Panache et Charge sauvage si ton support suit, puis recule avant son retour.",
+    "Ton Tourbillon détruit ses autos, ses volées et sa Salve pendant 0,75 s. Lance-le quand elle répond à ton entrée, pas avant, et jamais pour farmer après le 6."
+  ],
+  "killWindow": [
+    "Niveau 3 : Salve partie ou bloquée, son support loin ou sans engage. Charge sauvage, Panache, autos : sans dash, elle ne fuit qu'à pied ou au Saut éclair.",
+    "Niveau 6 : rang S monté, Flèche lancée ou bloquée. Gâchette pendant ta ruée, Barrière gardée pour ses volées de Concentration du ranger."
+  ],
+  "enemyPlan": "Ashe veut gagner les niveaux 1 et 2 de loin : 600 de portée, des autos qui ralentissent et Salve pour te garder hors de ta portée. Avec un support d'engage, elle suit son contrôle et te kite jusqu'au kill. Au 6, elle garde la Flèche de cristal enchantée pour couper ta Gâchette ou ouvrir le fight de loin avec son jungler.",
+  "track": [
+    { "key": "R", "why": "Étourdissement qui coupe ta Gâchette. Lancée ou bloquée, 100 s au rang 1 : c'est ta fenêtre d'all-in après le 6." },
+    { "key": "W", "why": "Son cône ralentissant, 18 s au rang 1 et 4 s au rang 5. Parti, elle ne te kite plus qu'aux autos." },
+    { "key": "Q", "why": "Après 4 autos, 6 s de volées de flèches. Activée près de toi sans ton combo prêt : recule." }
+  ],
+  "mistakes": [
+    "Contester le niveau 1 aux autos : elle tape de plus loin, te ralentit et gagne chaque échange.",
+    "Gâcher Tourbillon de lame sur une auto, puis prendre la Flèche de cristal au milieu de ta Gâchette.",
+    "Marcher vers elle sous ses ralentissements au lieu de ta Charge sauvage : elle te tape et te ralentit à chaque pas."
+  ],
+  "quiz": [
+    { "q": "Niveau 6, rang S, Ashe a encore sa Flèche de cristal enchantée (R). Tu lances la Gâchette ?", "a": "Pas encore. Bloque d'abord la Flèche avec ton Tourbillon de lame (W), ou attends qu'elle la lance sur un autre : son étourdissement coupe ta Gâchette." },
+    { "q": "Niveau 3, Ashe lance Salve (W) sur ta vague. Que fais-tu ?", "a": "Tu entres : 18 s au rang 1 sans son cône. Charge sauvage (E), Panache (Q), autos, Tourbillon gardé pour ses autos ou sa volée." },
+    { "q": "Pourquoi ne pas contester le niveau 1 contre Ashe ?", "a": "Elle tape à 600, toi à 500, et chaque auto te ralentit (Tir givrant). Ton all-in arrive au niveau 3 avec ton Tourbillon, puis au 6 avec ta Gâchette." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "lol-wiki-ashe",
+    "wiki-samira-blade-whirl",
+    "wiki-samira-inferno-trigger"
+  ]
+}

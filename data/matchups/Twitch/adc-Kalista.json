@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Kalista",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Matchup favorable (Wunonn), 51 % sur plus de 1200 parties. Elle gagne l'échange long avec ses lances : trade court, puis domine-la après le 6.",
+  "keys": [
+    "Trades courts : sors d'Embuscade (Q), 3 autos pour Attaque soutenue, Contamination (E), et recule avant qu'elle empile ses lances.",
+    "Ses lances tombent 4 s après la dernière : après un échange, recule hors de sa portée le temps qu'elles disparaissent.",
+    "Au 6, attends qu'Appel du destin (R) soit parti, puis Embuscade et Panique (R) : elle ne fuit qu'à petits sauts."
+  ],
+  "danger": "L'échange long : chaque auto plante une lance, et Extirpation (E) les arrache toutes en te ralentissant. Au 6, Appel du destin (R) lance son support sur toi.",
+  "window": "Perforation (Q) partie : 9 s sans poke. Au 6, Appel du destin (R) utilisé : son support ne peut plus te tomber dessus de loin ni être sauvé, et ton all-in passe.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Tu tapes à 550, elle à 525. Quand elle et son support frappent la même cible, Sentinelle (W) ajoute des dégâts sur tes PV max : ne laisse jamais les deux te viser ensemble.",
+      "Course au niveau 2 : elle pousse vite, car Extirpation (E) se relance quand elle tue un sbire. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule.",
+      "Perforation (Q) s'arrête sur le premier ennemi touché, sauf si elle le tue : elle traverse alors et te transfère les lances du sbire. Reste derrière des sbires pleins de vie, pas derrière un sbire presque mort.",
+      "Niveaux 3 à 5 : trade court, jamais long. Elle saute après chaque auto et reste hors de ta portée. Dose de venin (W) la ralentit, et le ralentissement rend ses sauts plus lents."
+    ],
+    "mid": [
+      "Niveau 6 : Appel du destin (R) attire son support à côté d'elle, intouchable jusqu'à 4 s, puis il charge où il veut et projette en l'air à l'arrivée. Avec un support d'engage, c'est une entrée de très loin : garde Saut éclair.",
+      "Le même sort sauve son support d'un mauvais engage : il disparaît, et c'est toi qui restes à découvert. Tant que Kalista a son R, tire sur elle, pas sur lui.",
+      "Après le 6, tu la domines (Wunonn) : Embuscade par le flanc, Panique (R) à 850 de portée. Elle n'a aucun vrai dash, seulement ses sauts après chaque attaque, et Dose de venin les ralentit."
+    ],
+    "late": [
+      "En teamfight, elle saute autour de sa frontline et garde Appel du destin pour lancer ou sauver son engageur. Entre après son R, depuis le flanc : sans dash, elle ne sort pas de ta portée de Panique.",
+      "À trois objets, ton combo la tue avant qu'elle t'empile des lances. Sans Panique, ne la poursuis pas à pied : elle te kite à coups de sauts."
+    ]
+  },
+  "trading": [
+    "Bon trade : Perforation partie, sors d'Embuscade au contact, trois autos pour Attaque soutenue, Contamination (E), puis recule avant qu'elle empile ses lances.",
+    "Mauvais trade : l'échange long aux autos. Elle saute entre chaque attaque, ses lances s'empilent et Extirpation (E) les arrache d'un coup, plus fort à chaque lance.",
+    "Elle t'a planté des lances et tu recules : attends 4 s sans nouvelle lance avant de revenir, sinon son Extirpation part avec tout l'empilement.",
+    "Dose de venin (W) quand elle avance pour ses sauts : ralentie, elle saute moins vite et prend tes autos pendant la vitesse d'attaque d'Embuscade."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Perforation partie, contrôle de son support utilisé, Kalista sous la moitié de sa vie. Embuscade, Attaque soutenue, Dose de venin sur ses sauts, Contamination.",
+    "Niveau 6 : Appel du destin utilisé, pour un sauvetage ou un engage raté. Embuscade sur le flanc, Panique à 850 de portée : elle ne fuit qu'avec ses sauts ou Saut éclair."
+  ],
+  "enemyPlan": "Kalista veut l'échange long avec son support : chaque auto plante une lance, Sentinelle ajoute des dégâts quand ils frappent la même cible, et Extirpation arrache tout en te ralentissant. Elle pousse vite avec Extirpation sur les sbires pour gagner les niveaux. Au 6, elle lance son support sur toi avec Appel du destin, ou le retire d'un engage raté.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Engage ou sauvetage de son support, long cooldown. Parti, son support ne peut plus tomber sur toi de loin ni sortir de ton all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke, 9 s de cooldown. Parti, elle ne t'envoie plus de lance de loin : avance pour farmer et trader."
+    },
+    {
+      "key": "E",
+      "why": "Arrache toutes ses lances et te ralentit, se relance si elle tue. Après chaque échange, recule hors de portée avant qu'elle le lance."
+    }
+  ],
+  "mistakes": [
+    "Rester dans l'échange long : ses sauts la gardent hors de ta portée et ses lances s'empilent jusqu'à l'Extirpation qui te tue.",
+    "Farmer derrière un sbire presque mort : Perforation le tue, le traverse et te transfère ses lances.",
+    "All-in son support au 6 sans regarder Appel du destin : elle le rend intouchable, et tu restes à découvert devant eux deux."
+  ],
+  "quiz": [
+    {
+      "q": "Kalista t'a planté plusieurs lances et tu recules. Quand revenir ?",
+      "a": "Après 4 s sans nouvelle lance : elles tombent. Avant, son Extirpation (E) part avec tout l'empilement et te ralentit."
+    },
+    {
+      "q": "Pourquoi ne pas farmer derrière un sbire presque mort contre Kalista ?",
+      "a": "Perforation (Q) s'arrête sur le premier ennemi touché, sauf si elle le tue : elle le traverse alors et te transfère les lances du sbire."
+    },
+    {
+      "q": "Niveau 6, son support disparaît à côté d'elle. Que se passe-t-il ?",
+      "a": "Appel du destin (R) : il est intouchable jusqu'à 4 s, puis il charge où il veut et projette en l'air à l'arrivée. Recule hors de portée et garde Saut éclair."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-kalista"
+  ]
+}

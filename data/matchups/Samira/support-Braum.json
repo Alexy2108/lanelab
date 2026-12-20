@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Braum",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile : Incassable (E) bloque tes tirs, et son passif comme son ultime coupent ta Gâchette. Passe derrière son bouclier ou attends sa fin. Winrate 49,2 %.",
+  "keys": [
+    "Farm derrière tes sbires : Morsure de l'hiver (Q) s'arrête au premier ennemi touché et te pose un cumul d'étourdissement.",
+    "Incassable (E) levé face à toi : arrête de tirer. Charge sauvage (E) à travers Braum te place derrière son bouclier.",
+    "Un cumul de Coups étourdissants (P) sur toi : plus d'échange avec leur ADC. Au 4e cumul, c'est l'étourdissement."
+  ],
+  "danger": "Coups étourdissants (P) : Morsure de l'hiver (Q) pose le 1er cumul, les autos de leur ADC font le reste. Étourdissement, Gâchette coupée, puis Fissure glaciale (R).",
+  "window": "Morsure de l'hiver partie ou bloquée, Incassable déjà utilisé : plus rien ne te ralentit ni n'avale tes tirs. Après le 6, attends aussi sa Fissure glaciale.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Braum doit poser le premier cumul de Coups étourdissants (P) lui-même, à l'auto ou avec Morsure de l'hiver (Q). Ensuite, chaque auto de son ADC en ajoute un : ne le laisse pas venir au contact.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son engage, c'est Morsure de l'hiver, 70 % de ralentissement qui décroît sur 2 s, puis son ADC qui tape. Reste derrière ta vague jusqu'à ton niveau 3.",
+      "Niveau 3 : Tourbillon de lame (W) détruit Morsure de l'hiver, et les autos à distance de leur ADC : un coup bloqué ne pose pas de cumul. Garde-le pour la Morsure en lane.",
+      "Incassable (E) annule le premier coup venu de face, puis réduit les suivants pendant 3 s au rang 1. Panache (Q) et tes autos à distance s'y écrasent : quand il le lève, arrête de tirer."
+    ],
+    "mid": [
+      "Niveau 6 : Fissure glaciale (R), une ligne de 1200 qui projette en l'air et coupe ta Gâchette infernale (R). Ton Tourbillon la détruit : dès le 6, garde-le pour elle plutôt que pour la Morsure.",
+      "Sur ton all-in, il saute sur son ADC avec Bouclier humain (W) et lève Incassable entre vous. Ruée à travers Braum avec Charge sauvage (E) pour tirer de derrière, ou attends la fin du bouclier.",
+      "Après un étourdissement de son passif, ses cumuls ne marchent plus sur toi pendant quelques secondes. Si sa Fissure est partie, c'est le moment d'entrer.",
+      "Fissure glaciale utilisée : 130 s au rang 1. Il ne lui reste que son passif pour couper ta Gâchette : force l'all-in, les plaques et le dragon."
+    ],
+    "late": [
+      "En teamfight, il se place devant son ADC, Incassable prêt. N'entre pas de face : passe par le côté ou à travers lui avec ta Charge sauvage, Tourbillon gardé pour sa Fissure.",
+      "Sa Fissure glaciale est sa réponse à ta Gâchette. Attends qu'il la lance sur ton engage ou sur ton tank, puis entre sur leur ADC."
+    ]
+  },
+  "trading": [
+    "Derrière tes sbires, sa Morsure les touche à ta place. Trade au Panache quand elle vient de partir : 8 s au rang 1.",
+    "Sous Incassable, ne tire pas de face : le premier coup est annulé, les suivants réduits. Recule le temps du bouclier, ou ruée derrière lui.",
+    "Un cumul sur toi : ne reste pas à portée d'auto de leur ADC. Chaque auto ajoute un cumul, et ton Tourbillon détruit les autos à distance avant qu'elles en posent.",
+    "Sa Morsure est partie et son bouclier aussi : trade long sur leur ADC avec ton support. Braum ne peut plus bloquer tes tirs ni te ralentir avant leur retour."
+  ],
+  "killWindow": [
+    "Morsure et Incassable partis : rien ne bloque tes tirs ni ne te ralentit. Charge sauvage sur l'ADC, Panache, autos, et Gâchette dès le 6 si sa Fissure est partie ou ton Tourbillon prêt.",
+    "Juste après l'étourdissement de son passif : quelques secondes sans nouveau cumul possible sur toi. Fissure partie, c'est ta meilleure entrée."
+  ],
+  "enemyPlan": "Braum veut toucher Morsure de l'hiver pour poser le premier cumul, puis laisser son ADC finir les autos jusqu'à l'étourdissement. Quand tu entres, il saute sur son ADC avec Bouclier humain et lève Incassable entre vous pour avaler tes tirs. Au 6, il garde Fissure glaciale pour couper ta Gâchette.",
+  "track": [
+    { "key": "E", "why": "Bloque ton premier coup de face et réduit les suivants. Tant qu'il l'a, n'entre pas de face sur son ADC." },
+    { "key": "Q", "why": "Ralentissement et premier cumul d'étourdissement. Partie ou bloquée, il ne peut plus lancer l'étourdissement à distance." },
+    { "key": "R", "why": "Projection qui coupe ta Gâchette, bloquée par ton Tourbillon. Partie, il ne reste que son passif pour te couper." }
+  ],
+  "mistakes": [
+    "Vider Panache et tes autos dans Incassable : le premier coup est annulé, les suivants réduits, et tu perds ton trade.",
+    "Rester à portée de leur ADC avec un cumul de Coups étourdissants : trois autos et tu prends l'étourdissement.",
+    "Lancer la Gâchette quand sa Fissure glaciale est prête et ton Tourbillon parti."
+  ],
+  "quiz": [
+    { "q": "Braum lève Incassable (E) face à toi pendant ton all-in. Que fais-tu ?", "a": "Arrête de tirer de face : le premier coup est annulé, les suivants réduits. Charge sauvage (E) à travers lui pour tirer de derrière, ou attends la fin du bouclier." },
+    { "q": "Comment son passif t'étourdit-il ?", "a": "Coups étourdissants (P) : Braum pose le premier cumul (auto ou Morsure de l'hiver), puis les autos de son ADC en ajoutent. Au 4e, étourdissement. Ensuite, quelques secondes sans cumul possible." },
+    { "q": "Quels sorts de Braum coupent ta Gâchette infernale (R) ?", "a": "L'étourdissement de son passif et la projection de Fissure glaciale (R). Ton Tourbillon de lame (W) détruit la Fissure : garde-le pour elle avant d'entrer." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "lol-wiki-braum",
+    "wiki-samira-blade-whirl",
+    "wiki-projectile"
+  ]
+}

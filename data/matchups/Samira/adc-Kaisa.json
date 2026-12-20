@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Kaisa",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile, et ton winrate suit (54 %) : elle n'a aucun contrôle dur et ton Tourbillon détruit ses sorts. Tu gagnes l'all-in dès le niveau 3, elle veut te poker.",
+  "keys": [
+    "Reste près de tes sbires : Pluie d'Icathia (Q) répartit ses missiles entre les ennemis proches. Loin d'eux, tout est pour toi.",
+    "Niveau 3 : all-in dès que Surpresseur (E) est parti. Sans lui, elle n'a rien pour te distancer avant son ultime.",
+    "Elle saute sur toi avec Instinct meurtrier (R) ? Reste et combats : elle a gâché sa seule ruée."
+  ],
+  "danger": "Pluie d'Icathia (Q) loin de tes sbires, puis Rayon du Néant (W) et le contrôle de son support : la 5e marque de plasma explose selon ta vie manquante.",
+  "window": "Niveau 3 avec ton Tourbillon, dès que Surpresseur (un peu moins de 16 s au rang 1) est parti. Au 6, juste après son ultime : elle est à ta portée, sans fuite.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 525, toi à 500. Farm au Panache (Q) près de ta vague. Ses missiles se répartissent entre les ennemis visibles proches : tes sbires en absorbent une partie.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, entre sur son contrôle. Kai'Sa n'a aucun contrôle dur pour couper ta ruée, seulement sa vitesse pour fuir.",
+      "Niveau 3 : Tourbillon de lame (W) détruit sa Pluie d'Icathia et son Rayon du Néant (W). Auto, Charge sauvage (E), Q, auto, Tourbillon sur ses missiles : l'all-in est pour toi.",
+      "Surpresseur (E) lui donne une grosse vitesse en fantôme pendant la charge, puis de la vitesse d'attaque. Attends qu'elle l'ait utilisé pour fuir ou pour trader avant de passer ta ruée."
+    ],
+    "mid": [
+      "Niveau 6 : Instinct meurtrier (R) la fait sauter sur un champion touché par son plasma dans les 4 dernières secondes, avec un bouclier de 2 s. Avec un Nautilus ou une Leona, chaque contrôle sur toi lui ouvre ce saut.",
+      "Elle saute sur toi : monte ton rang S pendant son bouclier (auto, Charge sauvage, Panache, auto, Tourbillon, auto), puis Gâchette. Elle n'a plus de ruée pour repartir.",
+      "Son ultime a 130 s de cooldown au rang 1. Pendant ce temps, elle n'a que Surpresseur pour sortir : c'est le moment des dives et des plaques avec ton support.",
+      "Ses sorts évoluent avec ses objets : la Pluie évoluée tire 12 missiles. À partir de là, ne te montre plus sans sbire ni allié autour de toi."
+    ],
+    "late": [
+      "En teamfight, elle attend qu'un contrôle de son équipe te marque pour sauter sur toi ou sur un carry. Quand elle saute au milieu de ton équipe, c'est ta cible : premier reset facile.",
+      "Avec Surpresseur évolué, elle devient invisible un instant au lancement. Garde ta Charge sauvage jusqu'à ce qu'elle réapparaisse, sinon tu dashes dans le vide."
+    ]
+  },
+  "trading": [
+    "Trade juste après sa Pluie lancée sur la vague (10 s au rang 1) : Panache, auto, Panache, et tu recules avant son retour.",
+    "Pas de trade loin de tes sbires : sans eux autour, toute sa Pluie est pour toi et elle gagne l'échange.",
+    "Trades courts : ses marques de plasma durent 4 s. Un trade long t'amène à la 5e, qui brûle ta vie manquante.",
+    "Son Rayon du Néant part de 3000 de loin et s'arrête sur le premier ennemi : reste derrière un sbire, ou détruis-le avec ton Tourbillon s'il n'est pas gardé pour sa Pluie."
+  ],
+  "killWindow": [
+    "Niveau 3 et plus, Surpresseur parti : elle n'a ni dash ni contrôle avant le 6. Charge sauvage, puis tu la suis au contact aux autos.",
+    "Niveau 6 : juste après son ultime, sur toi ou pour entrer. Monte le S pendant son bouclier, Gâchette, Barrière gardée pour son retour de dégâts."
+  ],
+  "enemyPlan": "Kai'Sa veut te poker de loin avec Rayon du Néant et une Pluie d'Icathia que tu prends sans tes sbires, puis empiler ses marques de plasma jusqu'à l'explosion. Elle compte sur le contrôle de son support, qui ajoute une marque, pour arriver sur toi avec son ultime au niveau 6. Quand tu entres, elle fuit avec Surpresseur.",
+  "track": [
+    { "key": "R", "why": "Sa seule ruée, avec bouclier. Utilisée pour entrer, elle ne peut plus sortir : tu la chasses jusqu'au kill." },
+    { "key": "E", "why": "Sa vitesse pour fuir ou te rattraper. Partie, elle ne peut plus te distancer : c'est ton all-in." },
+    { "key": "Q", "why": "Ses dégâts de trade. Lancée sur la vague, elle te laisse quelques secondes pour Panache et autos." }
+  ],
+  "mistakes": [
+    "Trader loin de tes sbires : tous ses missiles sont pour toi et tu perds l'échange avant même d'entrer.",
+    "Fuir quand elle saute sur toi avec son ultime : c'est elle qui vient dans ta zone, tu dois rester et combattre.",
+    "Entrer pendant son Surpresseur : elle sort de ta portée en fantôme et revient avec la vitesse d'attaque."
+  ],
+  "quiz": [
+    { "q": "Kai'Sa saute sur toi avec Instinct meurtrier (R). Que fais-tu ?", "a": "Tu restes. Elle a utilisé sa seule ruée et son bouclier ne dure que 2 s : monte ton rang S pendant le bouclier, puis Gâchette." },
+    { "q": "Pourquoi rester près de tes sbires contre elle ?", "a": "Pluie d'Icathia répartit ses missiles entre les ennemis visibles proches. Loin de tes sbires, ils sont tous pour toi." },
+    { "q": "Sans support d'engage, à quel moment fais-tu l'all-in ?", "a": "Niveau 3, quand Surpresseur est parti. Ton Tourbillon détruit sa Pluie et son Rayon, et elle n'a ni dash ni contrôle dur avant le 6." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-kaisa",
+    "wiki-samira-blade-whirl"
+  ]
+}

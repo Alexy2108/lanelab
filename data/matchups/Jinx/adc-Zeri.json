@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Zeri",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Avant son 6, tes roquettes la dominent : sa Rafale s'arrête sur tes sbires. Au 6, son all-in en Surcharge fait mal. Winrate proche de ta moyenne (51,2 %).",
+  "keys": [
+    "Avant le 6, roquette sur un sbire collé à elle à chaque last-hit : l'éclaboussure la touche, sa Rafale (Q) bute sur tes sbires.",
+    "Charge ionique (E) lancée : sa Rafale perce pendant 5 s, tes sbires ne te couvrent plus. Recule jusqu'à la fin.",
+    "Au 6, Éruption électrique (R) prête : jamais au contact. Pyromâcheurs ! (E) entre elle et toi, puis recule."
+  ],
+  "danger": "Au 6 : Charge ionique (E) puis Éruption électrique (R) au contact : vitesse d'attaque, vitesse et Rafale (Q) en éclairs. Sans Pyromâcheurs ! (E), tu ne la sèmes pas.",
+  "window": "Avant son 6, à chaque last-hit : ses balles butent sur tes sbires. Charge ionique (E) partie (24 s au rang 1, moins à chaque tir qui touche) : Zap ! (W) et all-in.",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son auto non chargée fait peu de dégâts, tout passe par Rafale (Q), dont chaque balle s'arrête au premier ennemi touché. Reste derrière tes sbires et roquettes sur la vague près d'elle : l'éclaboussure la touche.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : tes roquettes nettoient plus vite, prends-le. Elle veut juste farmer jusqu'au 6 : pousse-la hors de sa vague à chaque last-hit.",
+      "Laser électrocuteur (W) ralentit fort 2 s et s'arrête au premier ennemi touché. S'il touche un mur, il devient un laser bien plus long : près des murs de la lane, ne reste pas en ligne avec elle.",
+      "Charge ionique (E) : courte ruée qui traverse les murs, puis 5 s de Rafale qui perce. Chaque tir qui touche, même un sbire, réduit son cooldown : elle la récupère plus vite qu'elle n'en a l'air."
+    ],
+    "mid": [
+      "Niveau 6 : Éruption électrique (R) frappe tout autour d'elle (825) et la surcharge : vitesse d'attaque, vitesse, Rafale en triple tir qui rebondit. Chaque champion touché prolonge l'effet.",
+      "Elle cherche l'all-in au 6 en pleine santé. Quand elle arrive, Pyromâcheurs ! (E) entre elle et toi, recule, Zap ! (W) sur elle. Ne lui offre pas un trade long au contact.",
+      "Avec Lulu ou Yuumi, son all-in au 6 dure plus longtemps grâce aux boucliers et aux soins. Recule dès qu'elle lance l'ultime et reviens quand la surcharge retombe.",
+      "Dragon : elle passe les murs de la rivière à la Charge ionique pour te prendre de flanc. Entre derrière ton support et garde Pyromâcheurs et Saut éclair pour elle."
+    ],
+    "late": [
+      "En teamfight, elle tourne autour du combat en sautant les murs et tire de loin en Surcharge. Pyromâcheurs à tes pieds quand elle plonge, et tape le plus proche : tes roquettes touchent son groupe.",
+      "Elle est mobile : ta Super roquette de la mort ! (R) la finit surtout quand sa Charge ionique est partie ou que Zap ! l'a ralentie."
+    ]
+  },
+  "trading": [
+    "Roquette sur un sbire collé à elle quand elle last-hit : l'éclaboussure la touche. Ses balles, elles, s'arrêtent sur tes sbires tant qu'elle n'a pas lancé sa ruée.",
+    "Batterie vivante (P) : en se déplaçant, elle charge une auto bien plus forte. Quand elle avance pour la placer, recule d'un pas, puis réponds aux roquettes.",
+    "Charge ionique lancée : 5 s de balles qui percent, recule. Ensuite elle n'a plus de ruée : roquettes et Zap ! sur elle.",
+    "Trade perdu : rester au contact au minigun après son 6. En Surcharge, elle gagne tout trade qui dure."
+  ],
+  "killWindow": [
+    "Avant le 6, Charge ionique partie : elle n'a plus de ruée. Si ton support la contrôle, Pyromâcheurs sur elle, Zap !, autos.",
+    "Après le 6, elle a lancé l'ultime et recule sans Charge ionique : Zap ! pour la ralentir, puis Super roquette de loin."
+  ],
+  "enemyPlan": "Zeri veut atteindre le 6 sans perdre trop de PV : elle farme, tire Rafale quand tu sors de tes sbires et te ralentit au Laser électrocuteur. Au 6, en pleine santé, elle saute sur toi avec Charge ionique, lance Éruption électrique et gagne le trade long. Avec un enchanteur, elle compte sur ses boucliers pour survivre à ta riposte.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Prête : sa ruée et 5 s de Rafale qui perce. Partie : elle n'a plus de ruée, all-in possible."
+    },
+    {
+      "key": "R",
+      "why": "Prête dès le 6 : elle cherche l'all-in, garde la distance. Partie : plus de Surcharge, à toi de trader."
+    },
+    {
+      "key": "W",
+      "why": "Ralentit 2 s. Prêt : derrière tes sbires et jamais en ligne avec elle près d'un mur."
+    }
+  ],
+  "mistakes": [
+    "Trader long au minigun au contact après son 6 : en Surcharge, elle gagne tout combat qui dure.",
+    "Sortir de tes sbires pour un last-hit juste après sa Charge ionique : sa Rafale perce pendant 5 s.",
+    "Jouer passif avant le 6 : c'est la phase où tu la domines, poke-la à chaque last-hit."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 3, Zeri last-hit derrière ses sbires. Ta roquette peut la toucher ?",
+      "a": "Oui, sur un sbire collé à elle : l'éclaboussure la touche. Sa Rafale, elle, s'arrête au premier ennemi touché, donc tes sbires te couvrent."
+    },
+    {
+      "q": "Zeri lance Charge ionique près de toi. Que change-t-elle ?",
+      "a": "Pendant 5 s, sa Rafale perce : tes sbires ne te protègent plus. Recule hors de portée, et reviens quand la ruée est en cooldown."
+    },
+    {
+      "q": "Niveau 6, elle arrive au contact avec Éruption électrique prête. Que fais-tu ?",
+      "a": "Pyromâcheurs entre elle et toi, recule, Zap ! sur elle. Pas de trade long : chaque champion qu'elle touche prolonge sa Surcharge."
+    }
+  ],
+  "sources": [
+    "sazuone-mobafire-zeri-26-24",
+    "lol-wiki-zeri",
+    "wiki-jinx-switcheroo",
+    "lolalytics-emerald-plus"
+  ]
+}

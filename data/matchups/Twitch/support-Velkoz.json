@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Velkoz",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Matchup équilibré (51,6 % sur près de 1500 parties). Son poke gagne la distance, mais il est fragile et sans dash : esquive son E, puis tue-le.",
+  "keys": [
+    "Dislocation tectonique (E) tombe après un court délai : dès qu'il la lance, change de direction. Partie, c'est ton entrée.",
+    "E parti : sors d'Embuscade (Q) sur Vel'Koz, autos, Contamination (E). Sans dash, il ne fuit qu'à pied ou avec Saut éclair.",
+    "Deux de ses sorts sur toi en 7 s : le troisième déclenche Décomposition organique (P), des dégâts bruts. Recule au lieu de trader."
+  ],
+  "danger": "Dislocation tectonique (E) te projette et t'étourdit, puis ses sorts déclenchent ses dégâts bruts. Au 6, Désintégrateur de formes de vie (R) finit le travail.",
+  "window": "Dislocation tectonique (E) partie ou ratée : un peu moins de 12 s au rang 1 sans contrôle dur. Sors d'Embuscade (Q) sur lui : il frappe à 525, toi à 550.",
+  "setup": {
+    "runes": "lethal-tempo-domination",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Il tape à 525, toi à 550. Fission du plasma (Q) s'arrête sur le premier ennemi touché, puis se divise à angle droit : reste juste derrière tes sbires, pas à côté d'eux.",
+      "Ouverture de faille (W) frappe en ligne, puis s'effondre un instant après. Il a deux charges pour pousser et poker : sors de la ligne dès qu'elle s'ouvre.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux, entre sur Vel'Koz sous Embuscade : Ruée offensive ajoute des dégâts bruts à ta sortie.",
+      "Décomposition organique (P) : chaque sort qui te touche pose une marque pendant 7 s, et la troisième explose en dégâts bruts. Deux marques sur toi : recule avant son prochain sort."
+    ],
+    "mid": [
+      "Niveau 6 : Désintégrateur de formes de vie (R), un rayon d'environ 2,5 s qui suit son curseur et te ralentit. Sur une cible marquée par son passif, ses dégâts deviennent bruts : sors de l'axe dès qu'il part.",
+      "Seul un contrôle qui interrompt coupe son rayon, et tu n'en as pas. Si ton support en a un, ping-le, et sors d'Embuscade sur Vel'Koz pendant qu'il canalise.",
+      "Au 6, quand son E est parti, Embuscade par le flanc, Panique (R) à 850 de portée : tes carreaux le traversent et touchent son ADC derrière.",
+      "Dragons : il poke ton équipe de loin. Arrive sous Embuscade par un autre chemin, laisse partir son E sur ta frontline, puis sors sur lui."
+    ],
+    "late": [
+      "En teamfight, il cherche E puis R sur un groupe. Ne sors d'Embuscade qu'après son E, et jamais dans l'axe de son rayon.",
+      "Il est fragile et sans dash : par le flanc, depuis le camouflage, c'est souvent ton premier reset."
+    ]
+  },
+  "trading": [
+    "Bon trade : E parti. Sors d'Embuscade au contact, autos avec Ruée offensive, Contamination (E), puis recule hors de portée de son Q.",
+    "Mauvais trade : rester à mi-distance face à ses sorts. Son poke de Q et W gagne l'échange long, et la troisième touche ajoute des dégâts bruts.",
+    "Fission du plasma qui te touche ralentit fort, et son E suit souvent : n'essaie pas d'entrer juste après, recule.",
+    "Dose de venin (W) sur lui et son ADC quand ils se regroupent, puis Contamination quand ils reculent empoisonnés."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : E parti ou raté, Vel'Koz avancé pour poker. Embuscade, autos avec Ruée offensive, Dose de venin, Contamination : sans dash, il ne fuit qu'à pied.",
+    "Niveau 6 : E parti, ou rayon lancé sur ton support. Embuscade sur le flanc, Panique à 850 de portée sur lui."
+  ],
+  "enemyPlan": "Vel'Koz veut te poker de loin avec Fission du plasma et Ouverture de faille, et chaque troisième touche explose en dégâts bruts. Quand tu t'approches, Dislocation tectonique te projette, puis son ADC et ses sorts suivent. Au 6, il ajoute Désintégrateur de formes de vie, un rayon qui finit les cibles basses. Sans dash, il compte sur son E pour te garder loin.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Projection et étourdissement après un court délai. Partie, il n'a plus de contrôle dur : entre sur lui."
+    },
+    {
+      "key": "R",
+      "why": "Rayon qui te ralentit, dégâts bruts sur une cible marquée. Disponible, ne reste pas dans son axe à bas PV."
+    },
+    {
+      "key": "Q",
+      "why": "Poke qui ralentit fort. Partie, ton approche sous Embuscade n'est plus gênée."
+    }
+  ],
+  "mistakes": [
+    "Entrer sur lui avec son E disponible : il te projette, et ses sorts te tuent avant ton combo.",
+    "Rester dans l'axe de son rayon à bas PV après le 6 : sur une cible marquée, ses dégâts deviennent bruts.",
+    "Prendre son poke de Q et W gratuitement : la troisième touche explose en dégâts bruts, et ta barre de vie fond."
+  ],
+  "quiz": [
+    {
+      "q": "Tu portes deux marques de Décomposition organique (P). Que fais-tu ?",
+      "a": "Tu recules : le prochain sort qui te touche les fait exploser en dégâts bruts. Les marques tombent après 7 s sans nouvelle touche."
+    },
+    {
+      "q": "Vel'Koz rate Dislocation tectonique (E). Que fais-tu ?",
+      "a": "Tu entres : un peu moins de 12 s au rang 1 sans contrôle dur. Embuscade, autos avec Ruée offensive, Contamination, puis recule."
+    },
+    {
+      "q": "Pourquoi la page Tempo mortel (Domination) contre lui ?",
+      "a": "Le guide la prend contre les supports mages fragiles, dont Vel'Koz : Ruée offensive ajoute des dégâts bruts à chaque sortie de camouflage."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-velkoz"
+  ]
+}

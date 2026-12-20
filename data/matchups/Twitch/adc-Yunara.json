@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Yunara",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (Wunonn, 53 % sur plus de 4000 parties). Sans aide, elle perd le duel contre ton camouflage : le vrai danger, c'est l'enchanteur à côté d'elle.",
+  "keys": [
+    "Esquive Arc du jugement, son W : un ralentissement presque total qui s'estompe sur 1,5 s. Raté, trade.",
+    "Pendant Transe (R), 15 s de sorts renforcés et un dash : recule, puis reviens quand elle s'arrête.",
+    "Avec un enchanteur à côté d'elle, pas de duel long : trade court sous Embuscade (Q), puis recule."
+  ],
+  "danger": "Arc du jugement (son W) qui te touche : ralentissement de 99 % qui s'estompe sur 1,5 s. Son support te contrôle, puis Déchaînement spirituel (Q) actif te découpe.",
+  "window": "Arc du jugement raté : un peu moins de 10 s sans ralentissement. Après le 6, Transe terminée : plus de dash ni d'Arc de la ruine pendant un long cooldown.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle a 575 de portée, toi 550. Chaque auto sur un champion lui donne 2 cumuls, et à 8 elle active Déchaînement spirituel (Q) : 5 s de vitesse d'attaque, et ses autos touchent tous les ennemis proches.",
+      "Quand elle l'active, recule 5 s. Ses autos frappent aussi ce qui entoure sa cible : garde tes distances avec ton support et les sbires qu'elle tape.",
+      "Course au niveau 2 avec ton support : première vague et les trois premiers sbires de mêlée de la deuxième. S'ils arrivent 2 avant vous, recule hors de portée de son W.",
+      "Célérité des kanmei, son E, la rend fantomatique et plus rapide pendant 1,5 s, surtout face à toi. Ce n'est pas un dash : Dose de venin (W) la ralentit quand même."
+    ],
+    "mid": [
+      "Niveau 6 : Transe (R) dure 15 s. Son Q reste actif tout du long, son W devient Arc de la ruine, plus fort, et son E devient un dash. Recule et laisse passer les 15 s.",
+      "À la fin de Transe, son E revient tout de suite et son W presque. Fais-lui lancer le W sur ta vague ou sur ton support avant d'entrer.",
+      "Dragons : elle veut le fight pendant sa Transe. Arrive sous Embuscade, laisse les 15 s s'écouler sur ta frontline, puis sors sur elle avec Panique (R).",
+      "Avec Lulu, Milio ou Nami, elle gagne les trades longs (Wunonn). Quand son enchanteur roam, elle perd le duel contre ton camouflage : punis-la tout de suite."
+    ],
+    "late": [
+      "En teamfight, elle tape longtemps et sa Transe lui donne un dash pour se replacer. Entre en deuxième, après sa Transe, par un flanc : Panique à 850 la touche bien au-delà de ses 575.",
+      "En Transe, ses autos touchent tous les ennemis proches de sa cible. Quand elle tape ta frontline, écarte-toi d'elle au lieu de tirer depuis le même endroit."
+    ]
+  },
+  "trading": [
+    "Trade après son W raté : Embuscade, sors au contact, autos, Contamination (E), et recule avant qu'elle active son Q.",
+    "Dose de venin quand elle lance son E : fantôme et vitesse, mais pas de dash. Ton ralentissement la garde à portée de tes autos.",
+    "Avec 25 de portée de moins qu'elle, n'échange pas d'autos de loin. Tes trades se font quand son W est parti."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : W raté, son support loin ou sans contrôle. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls.",
+    "Après le 6 : Transe terminée et son W lancé. Embuscade, Panique à 850 de portée : elle n'a que son E et Saut éclair pour fuir."
+  ],
+  "enemyPlan": "Yunara veut te ralentir avec Arc du jugement, puis laisser son support te contrôler pendant qu'elle empile ses cumuls. Avec Déchaînement spirituel actif, ses autos accélèrent et touchent tout autour de sa cible. Au 6, elle lance Transe pour 15 s de gros W et de dashs, et cherche le fight pendant ce temps-là.",
+  "track": [
+    { "key": "W", "why": "Ralentissement presque total, sa mise en place pour son support. Raté, un peu moins de 10 s pour trader." },
+    { "key": "R", "why": "15 s de Q permanent, d'Arc de la ruine et de dashs. Pendant, recule. Après, long cooldown : c'est ton moment." },
+    { "key": "Q", "why": "5 s de vitesse d'attaque et d'autos qui touchent autour de sa cible. Actif, ne trade pas." }
+  ],
+  "mistakes": [
+    "Prendre le fight pendant sa Transe : 15 s de dégâts renforcés et un dash pour te suivre ou te fuir.",
+    "Trader long contre elle et son enchanteur : soins, boucliers et vitesse d'attaque gagnent l'échange (Wunonn).",
+    "Avancer dans l'axe de son W : ralentissement presque total, et son support n'a plus qu'à te contrôler."
+  ],
+  "quiz": [
+    {
+      "q": "Yunara active Transe (R). Que fais-tu ?",
+      "a": "Tu recules et tu laisses passer les 15 s : son Q reste actif, son W devient Arc de la ruine et son E devient un dash. Ensuite, son ultime a un long cooldown."
+    },
+    {
+      "q": "Hors Transe, pourquoi Dose de venin (W) marche-t-elle contre son E ?",
+      "a": "Célérité des kanmei la rend fantomatique et rapide, mais ce n'est pas un dash. Ton ralentissement s'applique quand même et la garde à portée."
+    },
+    {
+      "q": "Elle joue avec un enchanteur. Comment trader ?",
+      "a": "Court : Embuscade après son W raté, autos, Contamination, puis tu recules. Le duel long, avec soins et boucliers, est pour elle."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-yunara"
+  ]
+}

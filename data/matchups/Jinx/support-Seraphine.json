@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Seraphine",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Elle poke de plus loin que tes roquettes, mais ton winrate est proche de ta moyenne (50,9 %) : esquive Battement et Bis, punis-la quand elle avance.",
+  "keys": [
+    "Compte ses sorts : le troisième part en double (Présence sur scène, P). Un Battement (E) doublé ralentit puis enracine.",
+    "Bis (R) s'allonge à chaque champion touché : ne te place jamais en ligne derrière ton support face à elle.",
+    "Elle avance pour une auto renforcée : roquette sur elle, puis recule hors des 900 de Note aiguë (Q). Elle n'a aucun dash."
+  ],
+  "danger": "Battement (E) doublé, ou sur une cible déjà ralentie : enracinement (1,1 s au rang 1), Note aiguë (Q) et leur ADC suivent. Au 6, Bis (R) te charme de très loin.",
+  "window": "Battement (E) lancé : 11 s sans ralentissement ni racine. Bis (R) parti, 160 s au rang 1 : roquettes sur leur ADC et all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Note aiguë (Q) porte à 900 et frappe plus fort sur une cible blessée. Last-hit au minigun hors de sa zone, et roquette sur elle quand elle avance pour une auto renforcée.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : elle n'a ni dash ni engage dur. Si ton support a un engage et que vous y arrivez en premier, suis-le : Pyromâcheurs ! (E), Zap ! (W), autos.",
+      "Présence sur scène (P) : chaque troisième sort part en double. Après deux sorts, elle a un Battement (E) doublé qui ralentit puis enracine, ou un Son ambiophonique (W) doublé qui soigne. Compte avant d'avancer.",
+      "Son ambiophonique (W) donne bouclier et vitesse à elle et à son ADC, 22 s de cooldown. Lancé pour un trade ou une fuite, leur botlane n'a plus de protection : poke leur ADC."
+    ],
+    "mid": [
+      "Niveau 6 : Bis (R) charme (1,25 s au rang 1) et s'allonge à chaque champion touché, allié ou ennemi. En ligne derrière ton support ou un ennemi, elle te charme de très loin : décale-toi.",
+      "Bis parti : 160 s au rang 1. Il ne lui reste que Battement pour te retenir : poke aux roquettes, prends les plaques, et all-in avec ton support dès que Battement part aussi.",
+      "Quand elle quitte la lane pour roam, ping et pousse aux roquettes : leur ADC perd son bouclier et sa racine. Recule dès que la vague arrive à leur tour.",
+      "Dragon : elle poke à Note aiguë depuis l'arrière, puis cherche un Bis sur votre groupe. Avance à distance de ton support et de ton jungler, jamais en file derrière eux."
+    ],
+    "late": [
+      "En teamfight, elle reste derrière et attend un Bis qui traverse ta frontline jusqu'à toi. Place-toi de côté par rapport à tes alliés, pas derrière eux en ligne face à elle.",
+      "Elle n'a aucun dash : si elle est la cible la plus proche, roquettes sur elle, l'éclaboussure touche ceux qui l'entourent. Après Bis, elle n'a plus de quoi arrêter ton reset."
+    ]
+  },
+  "trading": [
+    "Elle avance pour une auto renforcée par ses notes : roquette sur elle et recule d'un pas. Elle tape à 525, tes roquettes portent plus loin.",
+    "Battement raté : un peu moins de 11 s sans racine. Avance pour farmer et poke leur ADC, c'est son seul contrôle avant le 6.",
+    "Si leur ADC a un ralentissement, Battement t'enracine sans être doublé. Après chaque ralentissement, sors de la ligne entre Seraphine et toi.",
+    "Pas de trade contre leur ADC pendant Son ambiophonique : bouclier et vitesse pendant 2,5 s. Attends la fin, puis roquettes."
+  ],
+  "killWindow": [
+    "Battement et Bis partis : plus de racine ni de charme. All-in leur ADC avec ton support : contrôle, Pyromâcheurs sur la cible, Zap !, autos.",
+    "Seraphine avance sans son ADC pour poke, Son ambiophonique en cooldown : Zap ! puis roquettes. Sans dash, elle ne sort qu'au Saut éclair."
+  ],
+  "enemyPlan": "Seraphine veut gagner la lane au poke : Note aiguë depuis 900, plus forte sur une cible blessée, et autos renforcées par ses notes. Elle compte ses sorts pour un Battement doublé qui t'enracine, puis son ADC tape. Au 6, elle cherche un Bis qui traverse ton support jusqu'à toi. Son ambiophonique protège son ADC quand tu all-in.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Ralentit, ou enracine une cible déjà ralentie. Doublé, il enracine à lui seul. Lancé : 11 s sans racine, avance."
+    },
+    {
+      "key": "R",
+      "why": "Charme qui s'allonge à chaque champion touché. Prêt : jamais en ligne derrière un allié. Utilisé : 160 s au rang 1."
+    },
+    {
+      "key": "W",
+      "why": "Bouclier et vitesse pour elle et son ADC. Lancé : 22 s sans protection, c'est ton all-in."
+    }
+  ],
+  "mistakes": [
+    "Suivre ton support en ligne face à elle au niveau 6 : Bis le traverse et te charme aussi.",
+    "Avancer pour un last-hit après deux sorts de Seraphine : le troisième part en double, et un Battement doublé t'enracine.",
+    "Rester à mi-vie dans sa portée : Note aiguë fait plus de dégâts sur une cible blessée."
+  ],
+  "quiz": [
+    {
+      "q": "Seraphine vient de lancer deux sorts. Pourquoi te méfier du suivant ?",
+      "a": "Le troisième part en double (Présence sur scène). Un Battement doublé ralentit puis enracine : reste hors de sa ligne jusqu'à ce qu'il parte."
+    },
+    {
+      "q": "Niveau 6, ton support avance devant toi face à Seraphine. Où te places-tu ?",
+      "a": "De côté, pas en ligne derrière lui. Bis s'allonge à chaque champion touché : il traverse ton support et te charme aussi."
+    },
+    {
+      "q": "Battement vient de partir sur ton support. Que fais-tu ?",
+      "a": "Tu avances : 11 s sans ralentissement ni racine. Roquettes sur leur ADC, et all-in avec ton support si Bis est parti aussi."
+    }
+  ],
+  "sources": [
+    "lol-wiki-seraphine",
+    "lolalytics-emerald-plus"
+  ]
+}

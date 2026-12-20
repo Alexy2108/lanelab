@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Aphelios",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile (Wunonn) et 54,9 % : il n'a aucun dash. All-in quand il n'a pas Crescendum en main, et sors vite du ralentissement de Gravitum.",
+  "keys": [
+    "Il n'a aucun dash : sous Embuscade (Q), sors au contact et all-in. Seul le Q de Severum lui donne de la vitesse dans son kit.",
+    "Gravitum (canon) ralentit à chaque auto, et son Q immobilise 1 s tout ennemi ralenti par Gravitum : recule dès le ralentissement.",
+    "Pas de duel au contact quand il a Crescendum (chakram) en main : il gagne de près. Entre quand il ne l'a pas (Wunonn)."
+  ],
+  "danger": "Gravitum (canon) : ses autos te ralentissent, puis son Q t'immobilise 1 s, quelle que soit la distance. Sans dash, son support et lui te finissent ensuite.",
+  "window": "Ni Crescendum ni Gravitum en main, ou Q de Gravitum déjà lancé : sors d'Embuscade (Q) au contact, autos, Contamination (E). Il ne peut que marcher.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il commence avec Calibrum (fusil) en main et Severum (pistolet-faux) en second. Viennent ensuite Gravitum, Infernum, puis Crescendum : regarde l'arme qu'il a en main avant chaque trade.",
+      "Le Q de Calibrum touche le premier ennemi et le marque 4,5 s : sa prochaine attaque sur la cible marquée part de très loin. Garde un sbire devant toi, et ce poke ne passe pas.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : atteins-le en premier, puis sors d'Embuscade au contact. Sans dash, il ne recule pas plus vite que toi, sauf sous le Q de Severum.",
+      "Le Q de Severum lui donne de la vitesse et une rafale d'attaques qui le soignent : n'entre pas juste quand il l'a, il gagne le trade court et repart."
+    ],
+    "mid": [
+      "Niveau 6 : Veille au clair de lune (R) explose sur le premier champion touché et applique l'effet de son arme en main : gros ralentissement avec Gravitum, soin avec Severum. Sors de sa ligne.",
+      "Ton 6 : Embuscade, approche, Panique (R) à 850, Dose de venin (W) sur sa fuite. Sans dash, il ne sort qu'avec Saut éclair.",
+      "Dragons et larves : il tient les fights de loin avec Calibrum et Infernum. Arrive par un flanc sous Embuscade et vise-le en premier : tes carreaux perçants traversent sa frontline."
+    ],
+    "late": [
+      "Il scale fort : ne lui laisse pas une lane calme. En teamfight, il reste derrière sans dash pour fuir. Il devient ta première cible dès que Gravitum ou son ultime sont partis.",
+      "Avec Crescendum, la tourelle de son Q l'aide au contact : tire-lui dessus à distance sous Panique plutôt que de venir au corps à corps."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : ni Gravitum ni Crescendum en main, sors d'Embuscade, autos sous vitesse d'attaque, Contamination à 4 ou 5 cumuls. Il ne peut que marcher.",
+    "Trade perdant : rester dans le ralentissement de Gravitum. Recule dès que ses tirs te ralentissent, son Q peut t'immobiliser à toute distance.",
+    "Calibrum en main : ne te fais pas marquer. Son Q touche le premier ennemi, garde un sbire entre vous et trade quand il l'a lancé."
+  ],
+  "killWindow": [
+    "Niveau 2 ou 3 avec ton support, le Q de Gravitum ou de Severum déjà lancé : Embuscade, autos, Dose de venin, Contamination. Sans dash, il ne sort qu'avec Saut éclair.",
+    "Niveau 6 : son ultime parti et pas de Crescendum en main, Panique sur lui. Il ne peut pas sortir de ta portée de 850 à pied."
+  ],
+  "enemyPlan": "Aphelios veut te poker de loin avec Calibrum et sa marque, te ralentir puis t'immobiliser avec Gravitum pour que son support t'engage, et gagner les duels de près avec Severum ou Crescendum. Il a besoin de farmer pour scaler, mais il n'a aucun dash : il craint ton all-in sorti du camouflage.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Change avec son arme : Gravitum immobilise, Severum soigne et accélère, Calibrum marque. Parti, il n'a plus de quoi te répondre."
+    },
+    {
+      "key": "R",
+      "why": "Explose sur le premier champion touché avec l'effet de son arme. Disponible, pas d'all-in dans sa ligne."
+    }
+  ],
+  "mistakes": [
+    "Rester dans le ralentissement de Gravitum : son Q t'immobilise depuis n'importe où.",
+    "Entrer au contact quand il a Crescendum en main ou le Q de Severum disponible : il gagne le duel court.",
+    "Lui laisser une lane calme : il scale fort, et ton avance doit arriver avant ses objets."
+  ],
+  "quiz": [
+    {
+      "q": "Quel est le danger de Gravitum, son canon ?",
+      "a": "Ses autos te ralentissent, et son Q immobilise 1 s tous les ennemis ralentis par Gravitum, sans limite de portée. Recule dès que ses tirs te ralentissent."
+    },
+    {
+      "q": "Quand lancer ton all-in sur Aphelios ?",
+      "a": "Quand il n'a pas Crescendum en main (Wunonn) et que son Q dangereux est parti. Il n'a aucun dash : sous Embuscade, sors au contact, il ne fait que marcher."
+    },
+    {
+      "q": "Le matchup est facile. Pourquoi ne pas farmer tranquillement ?",
+      "a": "Parce qu'il scale fort. Ta lane gagnée doit se transformer en kills et en plaques avant ses objets, sinon il te rattrape."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "lol-wiki-aphelios"
+  ]
+}

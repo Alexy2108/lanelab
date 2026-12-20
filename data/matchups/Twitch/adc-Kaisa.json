@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Kaisa",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (Wunonn) : elle fait plus de dégâts que toi avant tes deux premiers objets. Sur la partie, matchup dans ta moyenne (53 %) : survis, puis gagne.",
+  "keys": [
+    "Trades courts seulement : 3 ou 4 autos sous Embuscade (Q), Contamination (E), et recule avant sa 5e marque.",
+    "Farme près de tes sbires : Pluie d'Icathia (Q) partage ses missiles entre les ennemis visibles autour d'elle.",
+    "Marque de Plasma sur toi et Instinct meurtrier (R) prêt : recule hors de sa vue pendant 4 s."
+  ],
+  "danger": "Instinct meurtrier (R) : elle fonce sur un champion visible qui porte une marque de Plasma depuis moins de 4 s, de 2000 unités au rang 1, avec un bouclier.",
+  "window": "Pluie d'Icathia (Q) et Surpresseur (E) partis : trade court sous Embuscade. Après le 6, son ultime utilisé : plus de deux minutes au rang 1 sans plongeon.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : tu as 550 de portée, elle 525. Poke-la à la limite quand elle avance pour un last-hit, sans la suivre. Chaque auto de Kai'Sa te pose une marque de Plasma, la 5e explose sur tes PV manquants.",
+      "Course au niveau 2 avec ton support : première vague et les trois premiers sbires de mêlée de la deuxième. Son Q de niveau 2 ou 3 fait très mal si tu es loin de tes sbires : reste au milieu de la vague.",
+      "Ses marques durent 4 s. Après un trade, reste hors de portée ce temps-là pour qu'elles retombent, puis reviens : elle doit tout recommencer.",
+      "Avant tes deux premiers objets, elle gagne les échanges longs (Wunonn). Premier retour : Dague dentelée ou Pioche vers le Percepteur, et farme sans forcer."
+    ],
+    "mid": [
+      "Niveau 6 : un Rayon du Néant (W) qui te touche ou un contrôle de son support te pose une marque. Pendant 4 s, si elle te voit, son ultime l'amène sur toi : recule derrière ta vague ou hors de vue.",
+      "Rayon du Néant s'arrête sur le premier ennemi et te révèle 4 s, camouflage compris. Avant un flanc sous Embuscade, garde un sbire entre elle et toi.",
+      "Avec Nautilus ou Leona, chaque contrôle de leur support marque ta cible pour son ultime. Contre ces duos, joue plus loin et attends que l'engage parte avant d'avancer.",
+      "Dragons : son W de très loin cherche à te révéler avant le fight. Arrive sous Embuscade par le côté opposé à sa position, pas par la rivière en face d'elle."
+    ],
+    "late": [
+      "En teamfight, elle attend qu'un contrôle allié te marque pour plonger avec son bouclier. Ne te montre qu'après le contrôle de son support, et garde Saut éclair pour son arrivée.",
+      "Quand elle plonge sur ton équipe, son ultime est parti et il ne lui reste que Surpresseur et Saut éclair pour sortir : Panique (R) et Dose de venin (W) sur elle pendant qu'elle est au milieu de vous."
+    ]
+  },
+  "trading": [
+    "Son Q vient de partir sur la vague : un peu moins de 10 s au rang 1. Embuscade, sors sur elle, 3 ou 4 autos, Contamination, recule.",
+    "Ne reste pas au contact : après un Rayon du Néant réussi (2 marques), 3 autos suffisent pour que Seconde peau (P) explose sur tes PV manquants.",
+    "Surpresseur lui donne de la vitesse d'attaque pendant 4 s après sa charge. Quand elle le lance, recule et laisse passer l'effet au lieu de trade.",
+    "Sa portée est plus courte que la tienne : tes autos à la limite sont gratuites tant qu'elle ne lance ni Q ni E."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Q et E partis, contrôle de son support utilisé, Kai'Sa sous les deux tiers de sa vie. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls.",
+    "Après le 6 : Instinct meurtrier utilisé ailleurs. Elle n'a plus que Surpresseur et Saut éclair pour fuir : Embuscade sur le flanc, Panique à 850 de portée, W pour la ralentir."
+  ],
+  "enemyPlan": "Kai'Sa veut te descendre avec Pluie d'Icathia dès que tu t'éloignes de tes sbires, et empiler ses marques de Plasma jusqu'à l'explosion. Avec un support d'engage, elle attend que son contrôle te marque pour plonger avec son ultime. Son Rayon du Néant cherche à te révéler sous camouflage avant que tu sortes.",
+  "track": [
+    { "key": "R", "why": "Plongeon de loin sur une cible visible marquée, avec bouclier. Tant qu'elle l'a, une marque sur toi veut dire : recule hors de vue." },
+    { "key": "W", "why": "Te révèle 4 s malgré le camouflage et pose 2 marques. Raté ou lancé ailleurs, ton flanc sous Embuscade redevient possible." },
+    { "key": "Q", "why": "Son burst en lane. Parti, tu as un peu moins de 10 s au rang 1 pour ton trade court." }
+  ],
+  "mistakes": [
+    "Rester au contact pour un long trade avant deux objets : la 5e marque explose et elle gagne l'échange.",
+    "Farmer loin de tes sbires : tous les missiles de Pluie d'Icathia tombent sur toi.",
+    "Sortir d'Embuscade juste après son W réussi ou un contrôle de son support : elle te voit avec une marque fraîche, et son ultime arrive."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi farmer près de tes sbires contre Kai'Sa ?",
+      "a": "Pluie d'Icathia (Q) répartit ses 6 missiles entre les ennemis visibles autour d'elle, sbires compris. Sans sbire à côté de toi, tout tombe sur toi."
+    },
+    {
+      "q": "Niveau 6, le support de Kai'Sa vient de t'étourdir. Pourquoi reculer tout de suite ?",
+      "a": "Un contrôle de son allié te pose une marque de Plasma. Pendant 4 s, si elle te voit, Instinct meurtrier (R) l'amène sur toi avec un bouclier."
+    },
+    {
+      "q": "Comment trader contre elle avant tes deux premiers objets ?",
+      "a": "Court : Embuscade quand son Q est parti, 3 ou 4 autos, Contamination, puis tu recules. Ses marques retombent après 4 s : ne la laisse pas poser la 5e."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-kaisa"
+  ]
+}

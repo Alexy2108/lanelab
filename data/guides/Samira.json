@@ -9,7 +9,7 @@
     "Gâchette infernale (R) : se débloque au rang S (6 rangs). Environ 2 secondes de tirs sur les ennemis autour de toi, jusqu'à 10 par cible, qui critiquent et volent de la vie. Un contrôle dur ou un désarmement l'arrête.",
     "Charge sauvage (E) se recharge après un kill ou une assistance sur un champion que tu as touché dans les 3 dernières secondes. C'est ta chaîne de resets, comme sur Katarina, avec une Gâchette qui n'a que 5 secondes de cooldown.",
     "Ton passif transforme les contrôles de ton équipe en kills : une auto sur une cible immobilisée te fait sauter dessus et tire 6 balles, et une cible projetée reste en l'air un instant de plus. Une fois toutes les 10 secondes par cible.",
-    "Tourbillon de lame (W) détruit les projectiles ennemis pendant 0,75 seconde : grappins, la plupart des ultimes d'ADC et des autos à distance. Portée d'attaque de 500 et dash qui vise un ennemi : ta lane se joue avec ton support."
+    "Tourbillon de lame (W) détruit les projectiles ennemis pendant 0,75 seconde : grappins, la plupart des ultimes d'ADC et des autos à distance (pas les rayons). Portée de 500, dash qui vise un ennemi : ta lane se joue avec ton support."
   ],
   "winConditions": [
     "Gagner le 2v2 au niveau 2 ou au niveau 6 avec un support d'engage : ton passif te colle sur chaque cible qu'il immobilise. Un kill en lane, c'est un Percepteur plus tôt.",
@@ -132,7 +132,7 @@
     {
       "id": "conqueror-inspiration",
       "name": "Conquérant Inspiration",
-      "when": "Enchanteurs (Nami, Lulu, Milio, Janna, Sona, Soraka, Yuumi, Karma) : lane de farm sans all-in avant le 6. Biscuits pour tenir sous le poke, Remise immédiate pour l'or.",
+      "when": "Enchanteurs (Nami, Lulu, Milio, Janna, Sona, Soraka, Yuumi, Karma) : peu d'all-in avant le 6, sauf une fois leur sort clé parti. Biscuits pour tenir sous le poke, Remise immédiate pour l'or.",
       "primaryTree": "Précision",
       "keystone": "Conquérant",
       "primary": ["Triomphe", "Légende : sangsue", "Baroud d'honneur"],
@@ -186,7 +186,7 @@
   ],
   "summoners": {
     "default": ["flash", "barrier"],
-    "note": "Barrière par défaut (74 %) : elle te garde en vie pendant ta Gâchette. Fatigue (17 %) contre un all-in que tu perds (Draven, Nilah, Pyke). Purge contre étourdissements, racines et charmes (Leona, Morgana, Lux, Zyra), pas contre projections ni suppressions."
+    "note": "Barrière par défaut (74 %) : elle te garde en vie pendant ta Gâchette. Fatigue (17 %) contre un all-in que tu perds (Draven, Nilah). Purge contre étourdissements, racines et charmes (Leona, Morgana, Lux, Zyra), pas contre projections ni suppressions."
   },
   "gameplan": {
     "early": [

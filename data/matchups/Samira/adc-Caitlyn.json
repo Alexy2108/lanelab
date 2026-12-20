@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Caitlyn",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane dure avant le 3 : elle te poke à 650 et ses pièges bloquent ta ruée. Mais elle perd l'all-in, winrate bon (54,9 %) : survis, puis entre après son filet.",
+  "keys": [
+    "Niveaux 1 et 2 : perds des sbires plutôt que des PV. Elle tape à 650, toi à 500, et ses autos chargent son Tir dans la tête (P).",
+    "Filet de calibre 90 (E) est sa fuite : 16 s au rang 1. Parti, all-in dès le niveau 3, elle ne peut plus te distancer.",
+    "Ne finis jamais une ruée ou une poursuite sur un Piège-yordle (W) : 1,5 s de racine, et plus de Charge sauvage."
+  ],
+  "danger": "Piège-yordle (W) sur ta route ou sous le contrôle de son support : racine de 1,5 s, Tir dans la tête de très loin, et sous la racine ta Charge sauvage (E) ne part plus.",
+  "window": "Niveau 3, Filet de calibre 90 parti (16 s au rang 1) et aucun piège entre vous : Charge sauvage, Tourbillon pour son Q. Au contact, elle perd l'échange.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Coques en acier à la place des Jambières gloutonnes : le guide les prévoit contre Caitlyn, qui fait l'essentiel de ses dégâts aux autos et au Tir dans la tête."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 650, toi à 500. Ne dispute pas les sbires sous ses autos : last-hit au Panache (Q) de loin, et perds une vague plutôt que la moitié de ta vie.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, l'all-in est jouable, elle n'a que filet et pièges pour sortir. Avec un support à racine à côté d'elle, chaque racine reçoit un piège dessous.",
+      "Niveau 3 : ton moment. Tourbillon de lame (W) détruit Pacificateur de Piltover (Q), le filet et son ultime. Auto, Charge sauvage (E), Q, auto : filet parti, elle ne peut plus fuir.",
+      "Ses pièges s'arment en 1 s et restent longtemps. Elle les pose dans le buisson et devant elle quand tu avances : regarde le sol entre vous avant chaque ruée."
+    ],
+    "mid": [
+      "Niveau 6 : monte le rang S sur elle ou son support, puis Charge sauvage sur Caitlyn juste après son filet. Sans recul, elle reste dans ta Gâchette.",
+      "Tir chirurgical (R) part après 1 s de canalisation, et un champion de ton équipe peut prendre la balle à ta place. À peu de PV, garde ton Tourbillon pour elle.",
+      "Elle pousse et prend les plaques avec sa portée. Ne dispute pas la vague sous ses autos : farm sous ta tour et arrive au 6 avec toute ta vie.",
+      "Quand son support roam, avance sur la vague : sans lui, elle n'a que son filet contre ta Charge sauvage, et tu gagnes le 1v1 au contact."
+    ],
+    "late": [
+      "En teamfight, elle tire de 650 derrière sa frontline, ses pièges devant elle. Monte ton S sur la frontline, attends son filet, puis entre par le côté, hors des pièges.",
+      "Elle recule au filet pendant ta Gâchette ? Saut éclair sur elle : la zone de tir se déplace avec toi. Garde ce Saut éclair pour elle, pas pour entrer."
+    ]
+  },
+  "trading": [
+    "Pas de trade aux autos à distance : 150 de portée d'écart, tu perds toujours. Contre elle, c'est l'all-in ou le farm.",
+    "Pacificateur de Piltover se charge un instant puis traverse tout : fais un pas de côté quand elle épaule, tes sbires n'arrêtent pas le tir.",
+    "Filet sur toi : ralentissement d'1 s et Tir dans la tête de loin. Encaisse, puis avance : elle n'a plus de fuite pendant 16 s au rang 1.",
+    "Filet utilisé pour reculer ou pour un sbire : avance tout de suite, même sans ton support. C'est ta fenêtre la plus fréquente : elle ne peut plus te tenir à distance."
+  ],
+  "killWindow": [
+    "Niveau 3 et plus : filet parti, pas de piège entre vous, elle à portée de ta Charge sauvage (600). Auto, E, Q, auto, puis tes autos au contact.",
+    "Avec un support d'engage : son contrôle touche Caitlyn, ton passif te fait sauter sur elle, et elle ne peut pas lancer son filet tant qu'elle est contrôlée."
+  ],
+  "enemyPlan": "Caitlyn veut gagner la lane avant ton niveau 3 : autos à 650, Pacificateur de loin, Tir dans la tête dès que tu avances pour un sbire. Elle pose ses pièges dans le buisson et sur ta route, et garde son filet pour reculer quand tu passes ta Charge sauvage. Elle pousse pour prendre les plaques et te garder sous ta tour, à mi-vie, sans fenêtre.",
+  "track": [
+    { "key": "E", "why": "Sa fuite et son Tir dans la tête de loin. Parti, 16 s au rang 1 : elle ne peut plus te distancer." },
+    { "key": "W", "why": "Un piège sous toi bloque ta Charge sauvage 1,5 s. Avant chaque ruée, regarde le sol entre vous." },
+    { "key": "R", "why": "Achève une cible basse de très loin. Ton Tourbillon ou un allié devant toi arrête la balle." }
+  ],
+  "mistakes": [
+    "Disputer chaque sbire aux niveaux 1 et 2 : tu arrives au 3 à mi-vie et ton all-in n'existe plus.",
+    "Charge sauvage sur elle avec le filet disponible : elle recule, te ralentit et te tire dans la tête.",
+    "Poursuivre à travers ses pièges : racine, plus de ruée, et son Tir dans la tête de loin."
+  ],
+  "quiz": [
+    { "q": "Caitlyn vient d'utiliser Filet de calibre 90 (E) pour reculer. Que fais-tu ?", "a": "Tu avances : 16 s sans fuite au rang 1. Charge sauvage dès qu'elle est à 600, en évitant ses pièges." },
+    { "q": "Pourquoi attendre le niveau 3 contre elle ?", "a": "Il te faut Tourbillon de lame pour son Pacificateur et son filet, et Charge sauvage pour l'atteindre. Avant, elle gagne chaque échange à distance." },
+    { "q": "Quel ajustement de build le guide prévoit contre Caitlyn ?", "a": "Coques en acier à la place des Jambières gloutonnes : elle fait l'essentiel de ses dégâts aux autos et au Tir dans la tête." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "lol-wiki-caitlyn",
+    "wiki-samira-blade-whirl",
+    "lol-wiki-dash",
+    "wiki-caitlyn-yordle-snap-trap"
+  ]
+}

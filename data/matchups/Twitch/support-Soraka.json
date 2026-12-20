@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Soraka",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (52,2 % sur plus de 2000 parties, ta moyenne). Soraka gagne les trades longs au soin mais meurt vite : tue en un combo, ou ne trade pas.",
+  "keys": [
+    "Esquive Appel de l'étoile (Q) : chaque étoile qui te touche la soigne et lui rend Infusion astrale (W) presque gratuite.",
+    "Équinoxe (E) sur toi : sors du cercle à pied avant qu'il éclate. Le silence bloque Embuscade (Q), l'éclatement immobilise.",
+    "Vise Soraka quand elle est à portée : chaque soin lui coûte des PV, et basse en PV, chaque Infusion la met en danger."
+  ],
+  "danger": "Équinoxe (E) : 1,5 s de silence, ni Embuscade ni Contamination, puis une racine si tu restes dans le cercle. Son ADC te tape, et Souhait (R) annule ton all-in.",
+  "window": "Équinoxe partie, environ 20 s au rang 1 : Embuscade, sors sur Soraka par le côté, et tue en un combo avant ses soins.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector",
+    "buildNote": "Rappel mortel à la place des Salutations de Dominik, comme le prévoit le guide contre les soins : Soraka remet son équipe en forme à chaque fight."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Soraka frappe à 550 comme toi, et Appel de l'étoile (Q) tombe après un court délai. Ne reste pas immobile pour un last-hit : chaque étoile qui te touche la soigne.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Soraka n'a pas d'engage : niveau 2 avant eux, sors d'Embuscade (Q) sur elle.",
+      "Infusion astrale (W) coûte 10 % de ses PV max, sauf juste après une étoile qui touche. Poke Soraka plutôt que l'ADC : basse en PV, elle ne peut plus soigner sans risquer sa vie.",
+      "Pas de trade long : chaque Infusion remet son ADC en forme, et tu perds l'usure. Un combo court qui fait mal, ou rien."
+    ],
+    "mid": [
+      "Niveau 6 : Souhait (R) soigne toute son équipe partout sur la carte, plus fort sous 40 % des PV, 150 s de cooldown au rang 1. Parti, ton all-in suivant ne sera pas annulé : force-le.",
+      "Embuscade, Panique (R) à 850 de portée : tes tirs perçants traversent l'ADC et touchent Soraka derrière lui. Plus elle est basse, plus chaque soin la met en danger.",
+      "Dragons et larves du Néant : elle pose Équinoxe dans le passage de la rivière. Contourne le cercle, ne lance pas ton entrée dedans."
+    ],
+    "late": [
+      "En teamfight, Soraka reste derrière et soigne son carry. Sors d'Embuscade sur elle par le flanc : sans elle, leur équipe perd ses soins, et ton premier reset arrive vite.",
+      "Équinoxe couvre souvent le couloir où tu dois passer. Fais le tour : dans la zone, tu ne peux plus lancer Embuscade pour te recacher."
+    ]
+  },
+  "trading": [
+    "Bon trade : Équinoxe partie. Embuscade, sors sur Soraka, autos pendant les 6 s de vitesse d'attaque, Contamination (E), puis recule. Les PV qu'elle perd, elle ne peut plus les donner.",
+    "Mauvais trade : poke l'ADC de loin pendant des minutes. Infusion astrale le remet en forme, et tu perds l'usure.",
+    "Dans le cercle d'Équinoxe, tu peux encore tirer et marcher, mais plus lancer de sort : marche hors de la zone avant qu'elle éclate, l'éclatement immobilise."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Équinoxe partie, Soraka sous la moitié de ses PV. Embuscade, sors sur elle, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls : elle meurt avant de soigner.",
+    "Niveau 6 : Souhait et Équinoxe partis. Embuscade sur le flanc, Panique à 850 : sans soin d'urgence, leur ADC ne tient pas ton combo."
+  ],
+  "enemyPlan": "Soraka veut une lane longue : elle te poke avec Appel de l'étoile, se soigne quand l'étoile touche, et remet son ADC en forme avec Infusion astrale. Quand tu entres, Équinoxe te réduit au silence pour que tu ne puisses ni te cacher ni lancer Contamination. Au 6, Souhait sauve son ADC de ton all-in.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Silence puis racine. Partie, environ 20 s au rang 1 : tu peux entrer, et te recacher si besoin."
+    },
+    {
+      "key": "R",
+      "why": "Soin global, plus fort sous 40 % des PV. Parti, 150 s au rang 1 : ton all-in suivant tient."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke et la clé de ses soins. Ratée, ses Infusions lui coûtent des PV."
+    }
+  ],
+  "mistakes": [
+    "Prendre des trades longs contre son ADC : Infusion astrale le remet en forme et tu perds l'usure.",
+    "Rester dans le cercle d'Équinoxe pour finir un trade : le silence bloque tes sorts et l'éclatement t'immobilise.",
+    "All-in sans compter Souhait : son soin global sauve l'ADC, et ton combo est perdu."
+  ],
+  "quiz": [
+    {
+      "q": "Soraka lance Équinoxe (E) sur toi. Que fais-tu ?",
+      "a": "Tu sors du cercle à pied avant qu'il éclate. Le silence de 1,5 s bloque Embuscade et Contamination, et l'éclatement immobilise ceux qui sont encore dedans."
+    },
+    {
+      "q": "Pourquoi viser Soraka plutôt que son ADC ?",
+      "a": "Infusion astrale (W) lui coûte 10 % de ses PV max, sauf juste après une étoile qui touche. Basse en PV, elle ne peut plus soigner sans risquer sa vie."
+    },
+    {
+      "q": "Quel objet change contre Soraka ?",
+      "a": "Rappel mortel à la place des Salutations de Dominik, comme le prévoit le guide : ses blessures graves réduisent les soins qu'elle donne à sa cible."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-soraka",
+    "mobafire-twitch-lewistherat-13-24"
+  ]
+}

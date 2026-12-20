@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "MissFortune",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée (53 %) : elle gagne les échanges courts tôt avec Doublé, toi les all-in dès le 6. Trade après son Q, sors du cône de son ultime.",
+  "keys": [
+    "Ne farme pas derrière un sbire bas : Doublé (Q) rebondit derrière sa cible, et le rebond critique si le sbire meurt.",
+    "Trade court juste après son Q (7 s au rang 1) : sors d'Embuscade (Q), autos, Contamination (E), et recule (Wunonn).",
+    "Barrage de plomb (R) se canalise 3 s dans un cône étroit : sors par le côté. Tu ne peux pas l'interrompre."
+  ],
+  "danger": "Doublé (Q) qui rebondit sur toi depuis un sbire qui meurt : coup critique garanti. Pluie de balles (E) te ralentit, puis Barrage de plomb (R) au 6.",
+  "window": "Doublé (Q) parti : trade court sous Embuscade (Q). Pluie de balles (E) partie aussi (18 s au rang 1) : plus de ralentissement, l'all-in est possible.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son Q rebondit sur ce qui se trouve derrière sa cible, jusqu'à 500 unités dans un cône. Ne te place jamais dans l'axe elle, sbire bas, toi : si son Q tue le sbire, le rebond critique.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : son trade Doublé plus autos fait mal dès le 2. Si elle y arrive avant toi, recule hors de portée de son Q.",
+      "Cœur volage (P) : chaque nouvelle cible prend des dégâts en plus, et Fanfaronne (W) lui donne 4 s de vitesse d'attaque. Sur un échange long au niveau 2 ou 3, elle te bat.",
+      "Pluie de balles (E) ralentit dans une zone pendant 2 s : sors du cercle par le plus court chemin. Sans E (18 s au rang 1), elle ne peut plus te garder à portée."
+    ],
+    "mid": [
+      "Niveau 6 : Barrage de plomb se canalise 3 s, et elle ne peut pas bouger sans l'arrêter. Tu ne peux pas l'interrompre : marche de côté hors du cône, ou Saut éclair si tu es au centre.",
+      "Avec Leona ou Nautilus, son ultime part juste après leur contrôle. Contre ce duo, garde Barrière pour ce moment.",
+      "Ton 6 gagne le 2v2 : sous Panique (R), tu tires à 850, elle à 550, et elle n'a aucun dash. Entre quand son E est parti, Dose de venin (W) sur sa fuite.",
+      "Dragons et larves : elle attend que ton équipe se groupe dans le puits pour son ultime. Arrive par un flanc sous Embuscade, jamais dans la même ligne que tes alliés."
+    ],
+    "late": [
+      "En teamfight, elle cherche un ultime sur une équipe groupée ou immobilisée. Tant qu'elle l'a, ne te place pas derrière ta frontline dans son axe.",
+      "Elle n'a pas de dash : sors d'Embuscade sur son flanc pendant sa canalisation. Pour te répondre, elle doit arrêter son ultime."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : son Q parti, sors d'Embuscade, Attaque soutenue en trois autos, Contamination, puis recule avant le retour du Q.",
+    "Trade perdant : l'échange d'autos long près de sa vague pendant Fanfaronne. Recule ou passe sous camouflage jusqu'à la fin des 4 s.",
+    "Elle s'avance pour un Doublé sur un sbire : c'est elle qui entre dans ta portée. Dose de venin sur elle et trade tout de suite."
+  ],
+  "killWindow": [
+    "Niveau 6, son E et son R partis : Embuscade, approche, Panique, Dose de venin, Contamination. Sans dash, elle ne sort qu'avec Saut éclair.",
+    "Elle canalise Barrage de plomb vers ton support : sors d'Embuscade sur son flanc. Elle doit arrêter son ultime pour te répondre, et ton all-in passe."
+  ],
+  "enemyPlan": "Miss Fortune veut te poker avec Doublé, surtout par rebond sur un sbire qui meurt, et gagner les échanges courts avec Cœur volage et Fanfaronne. Pluie de balles te ralentit pour que son support te touche. Au 6, elle cherche un Barrage de plomb juste après un contrôle de son support, ou sur ton duo aligné. Elle n'a aucun dash et craint ton all-in.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Son poke par rebond. Parti, 7 s au rang 1 : c'est ton trade court."
+    },
+    {
+      "key": "E",
+      "why": "Son seul ralentissement. Parti, elle ne peut plus te garder à portée ni t'empêcher de partir."
+    },
+    {
+      "key": "R",
+      "why": "Gros burst en cône dès le 6. Tant qu'elle l'a, pas d'alignement avec ton support."
+    }
+  ],
+  "mistakes": [
+    "Farmer dans l'axe derrière un sbire bas : le rebond de Doublé critique.",
+    "Reculer en ligne droite dans le cône de Barrage de plomb : sors de côté.",
+    "Trader long au niveau 2 ou 3 contre Fanfaronne activée : elle gagne l'échange d'autos."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi éviter de te placer derrière un sbire bas contre Miss Fortune ?",
+      "a": "Doublé (Q) rebondit sur ce qui se trouve derrière sa cible, et si le sbire meurt, le rebond critique. Place-toi hors de l'axe elle, sbire, toi."
+    },
+    {
+      "q": "Elle lance Barrage de plomb (R) vers toi. Que fais-tu ?",
+      "a": "Sors du cône par le côté : tu ne peux pas l'interrompre, et reculer dans l'axe te laisse dedans. Saut éclair si tu es au centre."
+    },
+    {
+      "q": "Quand lancer ton trade court avant le 6 ?",
+      "a": "Juste après son Doublé : 7 s au rang 1 sans son poke. Embuscade, autos, Contamination, puis recule avant son retour."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "lol-wiki-miss-fortune"
+  ]
+}

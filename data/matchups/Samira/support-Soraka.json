@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Soraka",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : ses soins gagnent les trades longs et son silence coupe ta ruée. Sans Équinoxe (E), Soraka est fragile : c'est là que tu gagnes. Winrate 49,8 %.",
+  "keys": [
+    "Pas de trade long : Infusion astrale (W) remet son ADC sur pied. Trade court, ou all-in qui tue en un seul combo.",
+    "N'entre pas tant qu'elle a Équinoxe (E) : son silence bloque Charge sauvage (E) et ta Gâchette. Attends qu'elle la lance.",
+    "Équinoxe partie, vise Soraka : son W ne peut pas la soigner elle-même et elle n'a aucun dash. Le kill recharge ta ruée."
+  ],
+  "danger": "Équinoxe (E) sur ton entrée : 1,5 s de silence, plus de Charge sauvage (E) ni de Gâchette infernale (R), puis une racine si tu restes dans la zone.",
+  "window": "Équinoxe lancée ou ratée (20 s au rang 1) : plus rien ne coupe ton all-in. Va sur Soraka si elle est à portée, sur l'ADC si ton combo le tue d'un coup.",
+  "setup": {
+    "runes": "conqueror-inspiration",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Rappel mortel en 3e à la place des Salutations de Dominik : ses blessures graves coupent ses soins. Marque du bourreau dès un retour si ses soins gagnent la lane."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle poke avec Appel de l'étoile (Q), qui ralentit 1,5 s et la soigne si l'étoile touche un champion. L'impact arrive avec un délai visible : reste en mouvement.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Soraka n'a pas d'engage. Si ton support a un contrôle, suis-le sur elle : auto, Charge sauvage (E), Panache (Q), auto.",
+      "Niveau 3 : Tourbillon de lame (W) ne bloque pas Équinoxe (E), qui n'est pas un projectile. Ta seule réponse est d'attendre : lance ta Charge sauvage après sa zone, pas avant.",
+      "Infusion astrale (W) lui coûte 10 % de ses PV max, presque rien juste après une étoile qui touche. Esquiver ses étoiles l'oblige à payer ses soins : regarde aussi sa barre de vie."
+    ],
+    "mid": [
+      "Niveau 6 : Souhait (R) soigne toute son équipe, n'importe où sur la carte, plus fort sous 40 % de PV. Ton kill doit tomber d'un coup : rang S monté avant, puis Charge sauvage et Gâchette infernale (R).",
+      "Son silence coupe aussi ta Gâchette en cours. Si Équinoxe tombe sous toi, sors à pied ou au Saut éclair avant la fin de la zone : sinon la racine suit.",
+      "Elle reste près de son ADC pour le soigner. Un contrôle de ton support sur Soraka, et ton passif te colle à elle : elle meurt vite, et le kill recharge ta Charge sauvage.",
+      "Si ses soins gagnent chaque trade, passe par Marque du bourreau puis Rappel mortel : les blessures graves réduisent Infusion astrale et Souhait."
+    ],
+    "late": [
+      "En teamfight, elle garde Équinoxe pour ta ruée et Souhait pour retourner le fight. N'entre qu'après sa zone, et tue ta cible avant que Souhait la remette sur pied.",
+      "Elle se place derrière son équipe, sans dash. Si ton équipe l'engage, finis-la en premier : sans ses soins, leur frontline et leur ADC tombent plus vite."
+    ]
+  },
+  "trading": [
+    "Trade court au Panache (Q) quand elle avance pour lancer une étoile, puis recule. Un trade long, c'est son soin qui gagne.",
+    "Esquive Appel de l'étoile : une étoile qui touche la soigne et rend son Infusion astrale presque gratuite. Ratée, chaque soin lui coûte des PV.",
+    "Elle a lancé Équinoxe sur ton support ou ta vague : 20 s au rang 1 sans silence. All-in tout de suite, sur elle si elle est à portée de ta Charge sauvage.",
+    "Ne reste pas dans la zone d'Équinoxe : silence 1,5 s, puis racine pour tout ce qui est encore dedans à la fin. Sors-en à pied tout de suite."
+  ],
+  "killWindow": [
+    "Équinoxe partie, Soraka à portée de Charge sauvage : aucun dash, et son W ne la soigne pas. Ton combo la tue, puis ta ruée rechargée part sur l'ADC.",
+    "Niveau 6 : rang S monté, Équinoxe partie, et Souhait déjà utilisé ou ta cible tuée d'un coup. Sinon son ultime remet l'ADC sur pied au milieu de ta Gâchette."
+  ],
+  "enemyPlan": "Soraka veut gagner la lane à l'usure : étoiles pour te poker et se soigner, Infusion astrale sur son ADC après chaque trade. Elle garde Équinoxe pour ton entrée : le silence coupe ta Charge sauvage et ta Gâchette, et son ADC te tape pendant ce temps. Au 6, Souhait sauve son ADC de ton all-in, même de loin.",
+  "track": [
+    { "key": "E", "why": "Silence qui coupe ta ruée et ta Gâchette. Partie (20 s au rang 1), rien ne t'empêche d'entrer." },
+    { "key": "R", "why": "Soin global, plus fort sous 40 % de PV. Disponible, ton kill doit tomber en un seul combo." },
+    { "key": "Q", "why": "Son poke, son ralentissement, et l'étoile qui rend ses soins presque gratuits. Ratée, elle paie ses soins en PV." }
+  ],
+  "mistakes": [
+    "Trader long avec leur ADC : Infusion astrale le remet à niveau et tu perds l'échange.",
+    "Lancer Charge sauvage quand Équinoxe est disponible : silence, plus de Gâchette, et leur ADC te tape dans la zone.",
+    "Ignorer Soraka pour taper l'ADC : c'est elle, fragile et sans dash, qui garde leur lane en vie."
+  ],
+  "quiz": [
+    { "q": "Tourbillon de lame (W) bloque-t-il Équinoxe (E) ?", "a": "Non : Équinoxe est une zone, pas un projectile. Ta réponse est d'attendre qu'elle la lance, puis d'entrer pendant son cooldown, 20 s au rang 1." },
+    { "q": "Soraka ou son ADC : qui vises-tu sur ton all-in ?", "a": "Soraka si elle est à portée : Infusion astrale (W) ne peut pas la soigner et elle n'a aucun dash. Le kill recharge ta Charge sauvage (E) pour l'ADC." },
+    { "q": "Ses soins gagnent tous tes trades. Quel objet ?", "a": "Rappel mortel, en 3e à la place des Salutations de Dominik : ses blessures graves réduisent Infusion astrale et Souhait. Passe par Marque du bourreau plus tôt si la lane est perdue." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "lol-wiki-soraka",
+    "mobalytics-counter-samira",
+    "wiki-samira-blade-whirl"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Blitzcrank",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (50,5 % sur 3000 parties, un peu sous ta moyenne). Tout tient à Grappin propulsé (Q) : derrière tes sbires, il n'a plus d'engage à distance.",
+  "keys": [
+    "Garde un sbire entre Blitzcrank et toi : Grappin propulsé (Q) s'arrête sur le premier ennemi touché.",
+    "Grappin raté : avance tout de suite, Embuscade (Q) et trade sur son ADC avant son retour.",
+    "Au 6, garde Barrière pour après Champ de stase (R) : son activation détruit les boucliers autour de lui."
+  ],
+  "danger": "Grappin propulsé (Q) te tire jusqu'à lui, Poing d'acier (E) te projette 1 s et son ADC frappe. Sans dash, un grappin réussi au niveau 2 ou 3 est souvent un kill.",
+  "window": "Grappin raté ou parti sur un sbire : un peu moins de 20 s au rang 1. Trade sous Embuscade, loin de lui : sans grappin, il doit marcher jusqu'à toi.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son auto porte à 125, la tienne à 550. Pose tes autos sur son ADC et garde tes distances avec Blitzcrank : au contact, Poing d'acier te projette 1 s.",
+      "Course au niveau 2 : à ce niveau, il a grappin et Poing d'acier. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent 2 avant vous, recule derrière la vague.",
+      "Surcharge (W) lui donne une grosse vitesse qui retombe en 3 s, puis le ralentit à la fin. Quand il l'active, recule tout de suite : il veut arriver au contact pour Poing d'acier.",
+      "Un Blitzcrank caché dans le buisson de lane te grappine sans préavis. Sans vision de lui, reste derrière tes sbires et loin du buisson, ou demande une balise à ton support."
+    ],
+    "mid": [
+      "Niveau 6 : Champ de stase (R) actif réduit au silence 0,5 s les ennemis à moins de 600 et détruit leurs boucliers, Barrière comprise. Garde ta Barrière pour après son ultime.",
+      "Sous Panique (R), tu tires à 850, hors de la zone de son ultime, mais toujours à portée de son grappin. Garde un sbire devant toi même sous ultime.",
+      "Dragons : il cherche un grappin depuis le brouillard de la rivière. Arrive sous Embuscade par un autre chemin, et ne sors qu'après avoir vu son grappin partir.",
+      "Quand Blitzcrank roam, son ADC n'a plus d'engage ni de silence pour le protéger. Embuscade, Panique, et prends les plaques de tour avec ton support."
+    ],
+    "late": [
+      "En teamfight, il cherche le carry qui se montre pour un grappin. Reste sous Embuscade jusqu'à ce qu'il l'ait lancé sur quelqu'un d'autre.",
+      "Son grappin parti, il doit marcher jusqu'à toi avec Surcharge. Recule d'un pas quand il arrive, puis reprends tes tirs à 850 sous Panique."
+    ]
+  },
+  "trading": [
+    "Trade seulement quand le grappin est en cooldown ou qu'un sbire te couvre : Embuscade, sors sur l'ADC, autos, Contamination (E), puis recule derrière la vague.",
+    "Ne trade jamais à portée d'auto de Blitzcrank : Poing d'acier remet son auto à zéro et te projette 1 s.",
+    "Poke son ADC quand Blitzcrank est loin de toi, jamais quand il avance avec Surcharge active."
+  ],
+  "killWindow": [
+    "Grappin raté, son ADC sous les deux tiers de sa vie : Embuscade, sors au contact de l'ADC, W sur sa fuite, E à 5 ou 6 cumuls. Blitzcrank doit marcher pour le protéger.",
+    "Niveau 6 : grappin et Champ de stase partis. Embuscade, Panique à 850 : il ne peut plus te réduire au silence ni te ramener vers lui."
+  ],
+  "enemyPlan": "Blitzcrank attend que tu quittes l'abri de tes sbires pour lancer Grappin propulsé. Un grappin réussi : il te tire au contact, Poing d'acier te projette, et son ADC te finit. Sans grappin, il marche sur toi avec Surcharge pour placer son Poing d'acier. Au 6, Champ de stase coupe tes sorts et détruit ta Barrière.",
+  "track": [
+    { "key": "Q", "why": "Son engage. Raté, un peu moins de 20 s au rang 1 : avance et trade sur l'ADC." },
+    { "key": "R", "why": "Silence de 0,5 s et destruction des boucliers autour de lui. Prêt, garde Barrière pour après." },
+    { "key": "E", "why": "Projection de 1 s au contact. Prêt, ne reste jamais à portée d'auto de lui." }
+  ],
+  "mistakes": [
+    "Sortir de derrière la vague pour un last-hit avec le grappin disponible : au niveau 2 ou 3, un grappin réussi est souvent un kill.",
+    "Lancer Barrière quand il est à côté avec son ultime prêt : son activation détruit le bouclier.",
+    "Ne pas reculer quand il active Surcharge : il arrive au contact et Poing d'acier te projette."
+  ],
+  "quiz": [
+    {
+      "q": "Blitzcrank rate Grappin propulsé (Q). Que fais-tu ?",
+      "a": "Un peu moins de 20 s au rang 1 sans grappin. Avance, trade sous Embuscade sur l'ADC, et recule derrière la vague avant son retour."
+    },
+    {
+      "q": "Pourquoi ne pas lancer Barrière au début de son combo, après son niveau 6 ?",
+      "a": "Champ de stase (R) actif détruit les boucliers autour de lui, Barrière comprise, et réduit au silence 0,5 s. Garde-la pour après son ultime."
+    },
+    {
+      "q": "Il active Surcharge (W) et marche vers toi. Que fais-tu ?",
+      "a": "Tu recules tout de suite : sa vitesse retombe en 3 s et le ralentit à la fin. Il veut arriver au contact pour Poing d'acier, qui te projette 1 s."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "mobafire-twitch-lewistherat-13-24",
+    "lol-wiki-blitzcrank"
+  ]
+}

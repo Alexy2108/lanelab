@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Sivir",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile (Wunonn) et 55,3 % : tu frappes à 550, elle à 500, et elle n'a aucun dash. Garde Contamination pour après son Bouclier magique.",
+  "keys": [
+    "Garde Contamination (E) pour après Bouclier magique (E) : son bouclier l'annule et la soigne.",
+    "Tu frappes à 550, elle à 500 : poke-la à la limite de ta portée, elle doit avancer pour te répondre.",
+    "Reste derrière tes sbires : Lame boomerang (Q) perd des dégâts à chaque sbire traversé, à l'aller comme au retour."
+  ],
+  "danger": "En chasse (R) accélère Sivir et son support pendant 8 s au rang 1 : leur engage te rattrape, même de loin. Sans dash, seul Saut éclair t'en sort.",
+  "window": "Bouclier magique parti, environ 24 s au rang 1 : Embuscade (Q), sors au contact, autos, Contamination. Elle ne fuit qu'à pied ou avec Saut éclair.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Tu frappes à 550, elle à 500 : poke-la à la limite de ta portée quand elle farme, et sors du camouflage au contact pour les trades plus longs.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Ricochet (W) pousse vite : ne la laisse pas prendre le niveau 2 avant toi.",
+      "Bouclier magique (E) bloque un sort pendant 1,5 s et la soigne s'il bloque. Ouvre tes trades par les autos, et lance Contamination entre deux autos ou après son bouclier, jamais en premier.",
+      "Lame boomerang (Q) frappe à l'aller et au retour, moins fort après chaque sbire traversé. Reste derrière ta vague, et sors de la ligne de retour de la lame."
+    ],
+    "mid": [
+      "Niveau 6 : En chasse (R) accélère Sivir et ses alliés proches, et ses autos réduisent ses cooldowns. Elle s'en sert pour engager avec son support ou pour fuir : recule quand ils foncent sur toi.",
+      "Ton all-in au 6 : Embuscade, Panique (R) à 850, bien au-delà de ses 500. Panique renforce tes attaques de base, et Bouclier magique ne bloque que les sorts.",
+      "Ricochet nettoie vite les vagues : elle pousse et prend les plaques. Quand sa vague arrive sous ta tour sans son support, sors d'Embuscade avec ton jungler, elle n'a aucun dash.",
+      "Dragons et larves du Néant : elle lance En chasse pour arriver avec son équipe. Ne te montre pas sur leur chemin, attends sous Embuscade qu'ils engagent ta frontline."
+    ],
+    "late": [
+      "En teamfight, Sivir reste derrière et nettoie avec Ricochet. Contourne sous Embuscade et sors sur elle : sans dash, elle n'a que Bouclier magique, qui ne bloque pas tes autos.",
+      "Ne poursuis pas une équipe accélérée par En chasse : recache-toi, change d'angle et attends la fin de l'effet."
+    ]
+  },
+  "trading": [
+    "Bon trade : autos à la limite de ta portée, elle doit avancer pour répondre. Sous Embuscade, sors au contact, 6 s de vitesse d'attaque, Contamination entre deux autos, puis recule.",
+    "Mauvais trade : ouvrir par Contamination. Bouclier magique l'annule, la soigne et l'accélère.",
+    "Bouclier magique parti : environ 24 s au rang 1 sans protection contre tes sorts. Reviens tout de suite pour un trade complet."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Bouclier magique parti, Sivir sous la moitié de ses PV. Embuscade, sors au contact, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveau 6 : En chasse parti, ou lancé trop tôt pour fuir. Embuscade, Panique à 850 de portée : elle ne fuit qu'à pied ou avec Saut éclair."
+  ],
+  "enemyPlan": "Sivir veut pousser vite avec Ricochet et te poke avec Lame boomerang dès que tu sors de ta vague. Elle garde Bouclier magique pour ton sort clé, Contamination ou le contrôle de ton support, et se soigne s'il bloque. Au 6, En chasse lance l'engage de son support ou leur fuite.",
+  "track": [
+    { "key": "E", "why": "Bloque un sort, dont Contamination, et la soigne. Parti, environ 24 s au rang 1 : lance ton combo complet." },
+    { "key": "R", "why": "Vitesse pour toute son équipe proche. Actif, recule. Utilisé, elle ne peut plus fuir ton all-in." },
+    { "key": "Q", "why": "Son poke, à l'aller et au retour. Partie, avance pour trader à 550." }
+  ],
+  "mistakes": [
+    "Ouvrir le trade par Contamination : Bouclier magique l'annule et la soigne.",
+    "Respecter sa portée : elle frappe à 500, toi à 550. Joue à la limite et poke-la.",
+    "Poursuivre son équipe sous En chasse : ils vont plus vite que toi, et le fight se retourne."
+  ],
+  "quiz": [
+    {
+      "q": "Sivir a Bouclier magique (E). Quand lancer Contamination (E) ?",
+      "a": "Après son bouclier, ou entre deux autos en plein trade, quand elle n'a plus le temps de réagir. Sinon, le bouclier annule ton sort et la soigne."
+    },
+    {
+      "q": "Qui a le plus de portée, Sivir ou toi ?",
+      "a": "Toi : 550 contre 500. Poke-la à la limite de ta portée, elle doit avancer pour répondre. Sous Panique, tu tires à 850."
+    },
+    {
+      "q": "Bouclier magique bloque-t-il les tirs de Panique (R) ?",
+      "a": "Non. Panique renforce tes attaques de base, et le bouclier bloque une compétence. Seule Contamination doit attendre qu'il parte."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-sivir",
+    "wiki-twitch-contaminate-data",
+    "mobafire-twitch-lewistherat-13-24"
+  ]
+}

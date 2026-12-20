@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Milio",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée (51,5 %) : boucliers, soins, et un Q qui te repousse dès que tu entres. Attends son Q pour l'all-in, et tue vite avant ses soins.",
+  "keys": [
+    "N'entre pas tant que Milio a Ultra méga boule de feu (Q) : elle te repousse et t'étourdit 1 s. Partie, 10 s pour ton all-in.",
+    "Feu de camp (W) donne plus de portée à son ADC pendant 6 s : recule hors de sa nouvelle portée, ne trade pas dedans.",
+    "Burst court : sors d'Embuscade (Q), Contamination (E) dès 4 ou 5 cumuls, avant que ses boucliers et ses soins arrivent."
+  ],
+  "danger": "Ultra méga boule de feu (Q) : elle repousse et étourdit 1 s le premier ennemi touché, puis ralentit autour. Ton all-in s'arrête net et son ADC te tape.",
+  "window": "Ultra méga boule de feu (Q) lancée : 10 s sans contrôle. Les deux charges de Chaud devant ! (E) parties aussi : sors d'Embuscade (Q), autos, Contamination (E).",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector",
+    "buildNote": "Rappel mortel à la place des Salutations de Dominik, comme le prévoit le guide contre Milio : il réduit ses soins et ceux de Flammes vitales."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son Q frappe le premier ennemi touché. Garde un sbire entre Milio et toi : la boule s'arrête sur lui, et ton trade reste possible.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : leur duo n'a pas d'engage dur, Milio ne fait que repousser. Atteins-le en premier, puis trade dès que son Q est parti.",
+      "Chaud devant ! a deux charges de bouclier et de vitesse, rechargées en 17 s au rang 1. Un trade lancé quand les deux charges sont disponibles se fait absorber.",
+      "Feu de camp soigne et allonge la portée de son ADC pendant 6 s, 29 s de cooldown au rang 1. Recule pendant ces 6 s, reviens après."
+    ],
+    "mid": [
+      "Niveau 6 : Flammes vitales (R) soigne ses alliés proches, leur retire les contrôles sauf les projections et leur donne de la ténacité. Tue en un seul burst avant, ou lance ton all-in après.",
+      "Ton 6 : Embuscade, approche, Panique (R) à 850 sur l'ADC. Son Q parti, Milio ne peut plus te repousser : il n'a que des soins et des boucliers.",
+      "Dragons et larves : leur duo gagne les fights longs. Cherche un pick court sur l'ADC, Q de Milio parti, et ne reste pas dans un échange qui dure."
+    ],
+    "late": [
+      "En teamfight, Milio garde son Q pour repousser celui qui plonge sur son carry. Attends qu'il le lance sur ta frontline, puis sors avec Panique.",
+      "Flammes vitales sauve son équipe d'un burst moyen. Rappel mortel coupe une partie de ces soins, et ta Contamination doit tomber après son R, pas avant."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : Q de Milio parti, sors d'Embuscade sur l'ADC, autos sous vitesse d'attaque, Contamination à 4 ou 5 cumuls, puis recule.",
+    "Trade perdant : sortir d'Embuscade alors que Milio a son Q. Il te repousse loin de ta cible et t'étourdit 1 s pendant que l'ADC tape.",
+    "Son ADC sous Feu de camp tape de plus loin et se soigne : recule pendant les 6 s, puis reviens trader quand la zone disparaît."
+  ],
+  "killWindow": [
+    "Q de Milio et Chaud devant ! partis, ADC à mi-vie : Embuscade, autos, Dose de venin (W), Contamination. Plus rien pour te repousser ni le protéger.",
+    "Niveau 6, Flammes vitales déjà utilisée : Panique sur l'ADC. Sans son ultime, Milio ne le remonte plus d'un coup."
+  ],
+  "enemyPlan": "Milio veut rendre son ADC intouchable : boucliers et vitesse de Chaud devant !, soins et portée de Feu de camp pour gagner les échanges. Il garde Ultra méga boule de feu pour te repousser au moment où tu sors d'Embuscade. Au 6, Flammes vitales soigne leur duo et retire les contrôles de ton support.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Son seul contrôle : repousse et étourdit 1 s. Parti, 10 s où ton all-in passe."
+    },
+    {
+      "key": "R",
+      "why": "Soin de zone et purge des contrôles. Disponible, ton all-in doit tuer d'un coup."
+    },
+    {
+      "key": "E",
+      "why": "Deux charges de bouclier pour son ADC. Toutes les deux parties : ton burst passe en entier."
+    }
+  ],
+  "mistakes": [
+    "Sortir d'Embuscade alors que Milio a son Q : il te repousse loin de ta cible et tout ton trade tombe.",
+    "Trader contre son ADC pendant Feu de camp : il a plus de portée et se soigne.",
+    "Lancer ton burst en deux fois : ses boucliers et ses soins remontent l'ADC entre les deux."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi attendre le Q de Milio avant de sortir d'Embuscade ?",
+      "a": "Ultra méga boule de feu (Q) repousse et étourdit 1 s le premier ennemi touché : ton all-in s'arrête. Une fois lancée, 10 s sans contrôle."
+    },
+    {
+      "q": "Que change Feu de camp (W) pendant un trade ?",
+      "a": "Son ADC gagne de la portée et se soigne pendant 6 s. Recule hors de sa nouvelle portée et reviens quand la zone disparaît."
+    },
+    {
+      "q": "Quel objet change contre Milio ?",
+      "a": "Rappel mortel, à la place des Salutations de Dominik : il réduit ses soins sur son ADC."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "lol-wiki-milio"
+  ]
+}

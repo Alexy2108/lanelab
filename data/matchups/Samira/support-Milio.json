@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Milio",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (51,8 %) : peu de poke, mais Ultra méga boule de feu (Q) te repousse et coupe ta Gâchette, et Flammes vitales (R) annule le contrôle de ton support.",
+  "keys": [
+    "Garde Tourbillon de lame (W) pour Ultra méga boule de feu (Q) : bloquée, Milio n'a plus rien pour te repousser.",
+    "Pas de Gâchette infernale (R) tant que son Q est disponible : il te repousse et ton ultime s'arrête.",
+    "Engage après Flammes vitales (R), ou avec une projection : son ultime retire étourdissements et racines, pas les projections."
+  ],
+  "danger": "Ultra méga boule de feu (Q) : le premier ennemi touché est repoussé et étourdi. Lancée quand tu arrives sur son ADC avec Charge sauvage (E), elle coupe ta Gâchette.",
+  "window": "Son Q bloqué par ton W ou lancé sur la vague : un peu moins de 10 s sans repoussement. Charge sauvage sur l'ADC, combo, et Gâchette si son ultime est aussi parti.",
+  "setup": {
+    "runes": "conqueror-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Ultra méga boule de feu (Q) s'arrête sur le premier ennemi touché. Derrière tes sbires, elle frappe un sbire et tu ne prends que l'explosion qui ralentit. À découvert, elle te repousse et t'étourdit.",
+      "Course au niveau 2 : il n'a qu'un contrôle, son Q. Si vous arrivez au 2 en premier avec un support d'engage, entre sur l'ADC dès que la boule part ailleurs : Milio n'a plus rien pour t'arrêter.",
+      "Ses boucliers, Chaud devant !, ont 2 charges et donnent de la vitesse à son ADC. Ne lance pas tout ton combo dans le premier bouclier : compte les deux.",
+      "Niveau 3 : prends Tourbillon de lame (W) et garde-le pour sa boule. Bloquée, son engage et sa peel sont partis pour un peu moins de 10 s."
+    ],
+    "mid": [
+      "Niveau 6 : Flammes vitales (R) soigne son équipe autour de lui et retire étourdissements, racines et ralentissements. Le contrôle de ton support peut sauter en plein combo : regarde son ultime avant d'entrer.",
+      "Son ultime ne retire pas les projections. Si ton support projette (Alistar, Rell, Rakan), c'est le moment d'entrer : ton passif garde la cible en l'air et Milio ne peut rien enlever.",
+      "Feu de camp (W) donne de la portée d'attaque et du soin à son ADC dans la zone. Ne trade pas aux autos dedans : recule et attends qu'il se termine, ou entre sur l'ADC hors de la zone.",
+      "Après son ultime, il ne lui reste que des boucliers et un Q. Le prochain fight est à toi, surtout si sa boule est aussi partie."
+    ],
+    "late": [
+      "En teamfight, il garde sa boule pour celui qui plonge sur son carry, et son ultime pour annuler vos contrôles. Laisse ton équipe les faire sortir, puis entre en deuxième.",
+      "Il n'a aucun dash : s'il est à portée de ta Charge sauvage quand sa boule est partie, il meurt vite, et ta Charge rechargée t'emmène sur l'ADC."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : sa boule partie sur la vague ou bloquée par ton W. Charge sauvage sur l'ADC, Panache (Q), auto, et recule avant qu'elle revienne.",
+    "Trade perdant : les petits échanges aux autos contre un ADC soigné et protégé. Ses soins et ses boucliers effacent tes dégâts, ne prends que des trades complets.",
+    "Pas de trade dans son Feu de camp : son ADC y gagne de la portée et du soin. Attends qu'il tombe ou force-le à bouger.",
+    "Panache porte à 950 : touche Milio quand il s'avance pour son Q ou son W. Il n'a pas de dash pour s'éloigner."
+  ],
+  "killWindow": [
+    "Sa boule partie, l'ADC à portée de Charge sauvage (600) et ses boucliers utilisés : auto, E, Q, auto. Milio n'a plus rien pour te repousser.",
+    "Niveau 6 : son Q et son ultime partis, ton rang S monté. Gâchette sur l'ADC : sans repoussement ni nettoyage, Milio n'a plus que ses boucliers et son soin."
+  ],
+  "enemyPlan": "Milio veut une lane calme : son ADC farme avec ses boucliers, son soin et la portée en plus de son Feu de camp. Il garde Ultra méga boule de feu pour te repousser quand tu fonces sur son ADC et couper ta Gâchette. Au 6, il attend le contrôle de ton support pour l'annuler avec Flammes vitales et soigner tout le monde.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Repoussement et étourdissement qui coupent ta Gâchette, 10 s de cooldown. Parti ou bloqué, il n'a plus rien pour t'arrêter : entre."
+    },
+    {
+      "key": "R",
+      "why": "Retire étourdissements et racines, soigne en zone. Partie, le contrôle de ton support tient jusqu'au bout : force le fight."
+    },
+    {
+      "key": "W",
+      "why": "Zone de soin et de portée pour son ADC. Active, ne trade pas dedans, recule quelques secondes."
+    }
+  ],
+  "mistakes": [
+    "Charge sauvage sur son ADC alors que la boule de Milio est disponible : il te renvoie, ta Gâchette s'arrête et tu restes sans dash.",
+    "Engager sur un étourdissement de ton support quand son ultime est disponible : il le retire et soigne tout le monde.",
+    "Lancer Tourbillon de lame sur des autos ou un poke : sa boule arrive juste après."
+  ],
+  "quiz": [
+    {
+      "q": "Milio lance Ultra méga boule de feu (Q) vers toi. Que fais-tu ?",
+      "a": "Tourbillon de lame (W) : c'est un projectile, ton W le détruit. Il n'a plus de repoussement pendant presque 10 s : entre sur l'ADC. Sinon, reste derrière tes sbires, la boule s'arrête sur le premier ennemi touché."
+    },
+    {
+      "q": "Son ultime, Flammes vitales (R), retire-t-il tous les contrôles ?",
+      "a": "Non : il retire les étourdissements, les racines et les ralentissements, pas les projections. Avec un support qui projette, tu peux entrer même s'il l'a encore."
+    },
+    {
+      "q": "Pourquoi ne pas lancer ta Gâchette dès le rang S contre Milio ?",
+      "a": "Si sa boule est disponible, il te repousse et t'étourdit : ton ultime s'arrête. Attends qu'elle parte sur toi, sur ton support ou dans ton W."
+    }
+  ],
+  "sources": [
+    "mobafire-saiyan-samira",
+    "lolalytics-emerald-plus",
+    "lol-wiki-milio",
+    "lol-wiki-samira"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Yuumi",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée (51,6 %) : soins et poke au Q, mais aucun engage. Gagne par des all-in courts sur son ADC, pas par des trades longs qu'elle soigne.",
+  "keys": [
+    "Attends que Zouuu ! (E) parte, 10 s de cooldown : sans bouclier sur son ADC, ton burst passe. Sors alors d'Embuscade (Q).",
+    "All-in court, jamais de trade long : ses soins effacent l'usure. Contamination (E) dès 4 ou 5 cumuls, tout d'un coup.",
+    "Garde un sbire entre toi et Tête chat-sseuse (Q) : le projectile touche le premier ennemi et ralentit fort."
+  ],
+  "danger": "Le trade long contre son ADC : Zouuu ! (E) lui donne bouclier et vitesse d'attaque, ses soins le remontent, et Tête chat-sseuse (Q) te ralentit pour qu'il finisse.",
+  "window": "Zouuu ! (E) utilisé : 10 s sans bouclier sur son ADC. Sors d'Embuscade (Q) sur lui, autos sous vitesse d'attaque, Contamination (E) à 4 ou 5 cumuls, puis recule.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector",
+    "buildNote": "Rappel mortel à la place des Salutations de Dominik, comme le prévoit le guide contre Yuumi : il réduit les soins qu'elle donne à son ADC."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Yuumi est attachée à son ADC, et seules les tours peuvent la cibler. Tout se joue sur lui : farme, et sors d'Embuscade quand il avance pour last-hit.",
+      "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : leur duo n'a pas d'engage. Si ton support en a un, suis-le dès qu'il touche : ton all-in tue avant les soins.",
+      "Tête chat-sseuse (Q) touche le premier ennemi, et dirigée par Yuumi, elle ralentit fort pendant 2 s. Garde un sbire entre vous et ne reste pas dans sa trajectoire.",
+      "Si la lane traîne, ses soins gagnent l'usure. Au premier retour, Dague dentelée ou Pioche, et cherche des all-in courts plutôt que du poke."
+    ],
+    "mid": [
+      "Niveau 6 : Chat-pitre final (R) envoie cinq vagues qui soignent leur duo et te ralentissent de plus en plus. Sors de la zone au lieu de finir un trade dedans.",
+      "Ton 6 : Embuscade, Panique (R) sur l'ADC à 850 de portée. Ton burst doit le tuer avant les vagues de soin : lance l'all-in quand Zouuu ! et son ultime sont partis.",
+      "Quand son ADC canalise un rappel, Yuumi se détache et devient une cible. Si tu es à portée, tire sur elle.",
+      "Dragons et larves : Yuumi rend son ADC dur à tuer dans les fights longs. Cherche le pick court, Zouuu ! parti, et finis avec Contamination."
+    ],
+    "late": [
+      "En teamfight, elle s'attache à leur carry ou à leur plongeur. Vise ce champion avec Panique, et garde Contamination pour le faire tomber d'un coup.",
+      "Quand elle se détache pour changer d'allié, elle est visible et fragile : tes carreaux perçants sous Panique la touchent derrière sa frontline."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : Zouuu ! parti, sors d'Embuscade sur l'ADC, autos sous vitesse d'attaque, Contamination à 4 ou 5 cumuls, puis recule.",
+    "Trade perdant : un échange d'autos long. Le bouclier et la vitesse d'attaque de Zouuu ! plus ses soins le font gagner.",
+    "Son passif soigne par à-coups, avec un cooldown : fais tes dégâts d'un coup plutôt qu'en deux trades, sinon il remonte entre les deux."
+  ],
+  "killWindow": [
+    "Zouuu ! parti et ADC à mi-vie : Embuscade, autos, Dose de venin (W), Contamination. Ton burst passe avant le soin suivant.",
+    "Niveau 6, Chat-pitre final utilisé : Panique sur l'ADC. Sans son ultime, Yuumi ne le sauve plus d'un burst.",
+    "Avec un support d'engage, suis son contrôle : un ADC immobilisé meurt avant que Yuumi le soigne."
+  ],
+  "enemyPlan": "Le duo Yuumi veut une lane longue : poke avec Tête chat-sseuse et les autos de l'ADC, bouclier et vitesse d'attaque de Zouuu ! pour gagner les échanges, soins pour effacer les tiens. Attachée, Yuumi ne peut pas être ciblée. Au 6, Chat-pitre final soigne leur duo et te ralentit pour gagner le fight long.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Bouclier et vitesse d'attaque sur son ADC. Parti, 10 s où ton burst passe en entier."
+    },
+    {
+      "key": "R",
+      "why": "Cinq vagues de soin et de ralentissement. Disponible, ton all-in sur l'ADC peut échouer."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke et son ralentissement. En cooldown, tu peux avancer sur la vague."
+    }
+  ],
+  "mistakes": [
+    "Poker l'ADC en trades longs : ses soins effacent tout, et tu perds tes PV pour rien.",
+    "Lancer ton burst dans le bouclier de Zouuu ! au lieu d'attendre qu'il parte.",
+    "Rester dans les vagues de Chat-pitre final : le ralentissement s'empile et l'ADC te rattrape."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi attendre Zouuu ! (E) avant d'entrer sur son ADC ?",
+      "a": "Il donne bouclier et vitesse d'attaque à son ADC pendant ton trade. 10 s de cooldown : une fois parti, ton burst passe en entier."
+    },
+    {
+      "q": "Tu ne peux pas cibler Yuumi attachée. Quand devient-elle une cible ?",
+      "a": "Quand elle se détache : pour changer d'allié, ou quand son ADC canalise un rappel. Attachée, seules les tours peuvent la viser."
+    },
+    {
+      "q": "Quel objet change contre Yuumi ?",
+      "a": "Rappel mortel, à la place des Salutations de Dominik : il réduit les soins qu'elle donne à son ADC."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-twitch",
+    "lol-wiki-yuumi"
+  ]
+}

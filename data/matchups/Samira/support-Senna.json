@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Senna",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : elle poke de loin mais n'a ni dash ni contrôle qui coupe ta Gâchette infernale (R). Son poke tient la lane à 49,6 % : survis, puis saute-lui dessus.",
+  "keys": [
+    "Garde Tourbillon de lame (W) pour Dernière étreinte (W) : bloquée, elle n'a plus aucun contrôle.",
+    "Entre sur elle quand elle s'avance pour tirer ou ramasser une âme : 600 de portée, ta Charge sauvage (E) aussi.",
+    "Ton W ne bloque ni ses autos ni Ombre perforante (Q) : ce sont des rayons. Ne le gaspille pas dessus."
+  ],
+  "danger": "Dernière étreinte (W) : 1 s après l'impact, elle t'enracine et enracine les alliés autour de toi. Son ADC tape pendant que tu ne peux pas utiliser Charge sauvage.",
+  "window": "Dernière étreinte partie ou bloquée : un peu moins de 11 s sans racine. Charge sauvage sur elle ou l'ADC : pour fuir, elle n'a que sa Brume noire et Saut éclair.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : sa portée d'attaque est de 600, la tienne de 500, et ses autos sont des rayons que ton W ne bloque pas. Farm au Panache (Q) et ne reste pas à 600 d'elle sans raison.",
+      "Ses autos rechargent Ombre perforante (Q) d'1 s chacune : plus tu la laisses taper, plus son Q revient vite. Le rayon traverse sa cible, sors de sa ligne derrière ton sbire.",
+      "Course au niveau 2 : elle a peu de PV et aucun dash. Si vous arrivez au 2 en premier avec un support d'engage, Charge sauvage (E) sur elle, Panache, autos : son ADC doit la sauver ou perdre la vague.",
+      "Elle avance pour ramasser les âmes de la Brume noire tombées près des sbires. Chaque fois qu'elle sort de sa ligne de sbires pour ça, c'est un trade gratuit au Panache ou à la Charge."
+    ],
+    "mid": [
+      "Niveau 6 : Ténèbres aveuglantes (R) traverse toute la carte après 1 s de préparation, protège ses alliés et blesse au centre. Ton Tourbillon de lame (W) la détruit : garde-le si tu fuis à faible vie.",
+      "Si Dernière étreinte (W) te touche, éloigne-toi de ton support pendant la seconde avant la racine : elle enracine aussi les alliés autour de toi.",
+      "Malédiction de la Brume noire (E) camoufle Senna et ses alliés dans la zone, avec de la vitesse. Ne les poursuis pas dans le brouillard : sans cible visible, ta Charge ne part pas.",
+      "Sa Brume la fait monter en portée toute la partie. Prends ton avance maintenant, en lane et aux premiers dragons, avant qu'elle te poke de beaucoup plus loin."
+    ],
+    "late": [
+      "En teamfight, elle reste derrière et soigne au Q. Elle n'a pas de dash : une Charge sauvage sur elle, deux secondes de Gâchette, et ta Charge rechargée t'emmène sur l'ADC.",
+      "Garde une Balise de contrôle pour les fights autour de sa Brume noire : elle révèle les unités camouflées et te rend tes cibles."
+    ]
+  },
+  "trading": [
+    "Trade perdant : rester à 550-600 d'elle à échanger des autos. Ses tirs portent plus loin que les tiens et chacun recharge son Q.",
+    "Trade gagnant : son W raté ou bloqué. Charge sauvage sur elle, Panache, auto : sans racine ni dash, elle prend tout le combo.",
+    "Elle lance son W sur toi depuis loin : Tourbillon quand la brume arrive. Ton W ne bloque que le W, pas les rayons de ses autos et de son Q.",
+    "Sa racine ne coupe pas ta Gâchette et ne t'empêche pas de la lancer, mais tu ne peux plus dasher. Quand sa brume est sur toi, ne compte pas sur ta Charge pour sortir."
+  ],
+  "killWindow": [
+    "Son W parti, elle à portée de Charge sauvage (600) : auto, E, Q, auto. Elle ne peut fuir qu'avec la vitesse de sa Brume noire ou au Saut éclair.",
+    "Niveau 6 : son W parti et ton rang S monté. Gâchette sur elle et son ADC : Senna n'a aucun étourdissement, aucune projection pour t'arrêter."
+  ],
+  "enemyPlan": "Senna veut te poker de loin avec ses autos et Ombre perforante, en restant hors de ta Charge sauvage. Elle garde Dernière étreinte pour t'enraciner quand tu entres, puis son ADC tape. Si tu la rattrapes, elle se camoufle avec Malédiction de la Brume noire et fuit avec la vitesse. Au 6, son ultime finit ta fuite de n'importe où sur la carte.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa seule racine, et ton W la bloque. Partie, un peu moins de 11 s sans contrôle : entre."
+    },
+    {
+      "key": "E",
+      "why": "Camouflage et vitesse pour fuir ou ré-engager. Actif, ta Charge n'a plus de cible : ne poursuis pas."
+    },
+    {
+      "key": "R",
+      "why": "Rayon global qui finit une cible basse. Disponible, garde ton Tourbillon quand tu fuis à faible vie."
+    }
+  ],
+  "mistakes": [
+    "Utiliser Tourbillon de lame contre ses autos ou son Q : ce sont des rayons, ils passent, et sa racine arrive ensuite.",
+    "Rester collé à ton support quand sa brume te touche : la racine prend aussi ton support, et le 2v2 est perdu.",
+    "Laisser Senna poker sans jamais la punir : elle n'a pas de dash, chaque pas qu'elle fait vers une âme est une ouverture."
+  ],
+  "quiz": [
+    {
+      "q": "Ton Tourbillon de lame (W) bloque-t-il les autos de Senna ?",
+      "a": "Non. Ses autos et son Ombre perforante (Q) sont des rayons, pas des projectiles. Ton W bloque sa Dernière étreinte (W) et son ultime : garde-le pour eux."
+    },
+    {
+      "q": "Dernière étreinte (W) te touche. Que fais-tu pendant la seconde avant la racine ?",
+      "a": "Éloigne-toi de ton support : la racine prend aussi les alliés autour de toi. Si ton combo est disponible et l'ADC à portée, Charge sauvage maintenant, avant que la racine te tienne sur place."
+    },
+    {
+      "q": "Elle lance Malédiction de la Brume noire (E) et disparaît. Tu la poursuis ?",
+      "a": "Non. Camouflée, elle ne peut pas être visée par ta Charge sauvage, et elle a de la vitesse. Reviens sur ta vague, ou pose une Balise de contrôle si le fight continue."
+    }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "mobafire-saiyan-samira",
+    "lolalytics-emerald-plus",
+    "lol-wiki-senna",
+    "lol-wiki-samira"
+  ]
+}

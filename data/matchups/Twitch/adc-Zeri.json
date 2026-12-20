@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Zeri",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Lane favorable (Wunonn) : sans Charge ionique, elle n'a aucune fuite. Mais 50,4 %, sous ta moyenne : prends l'avance tôt, elle devient dure à attraper.",
+  "keys": [
+    "Reste derrière tes sbires : Rafale (Q) tire à 750 sur le premier ennemi touché, et la vague prend ses balles.",
+    "All-in seulement après Charge ionique (E) : sans son dash, sors d'Embuscade (Q) à son contact et finis-la.",
+    "Elle touche un champion avec Éruption électrique (R) : recule 5 s, ne combats pas pendant sa vitesse."
+  ],
+  "danger": "Charge ionique (E) : elle bondit hors de ton all-in, plus loin près d'un mur, et sa Rafale (Q) perce la vague 5 s. Laser électrocuteur (W) te ralentit pour son support.",
+  "window": "Charge ionique partie, 24 s au rang 1, un peu moins à chaque Rafale qui touche : Embuscade, sors au contact loin des murs, et all-in.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Zeri frappe à 550 comme toi, mais Rafale (Q) tire à 750 sur le premier ennemi touché. Farme derrière tes sbires : ils prennent ses balles tant que Charge ionique (E) ne la rend pas perforante.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant elle, sors d'Embuscade (Q) et trade au contact avec Contamination (E).",
+      "Batterie vivante (P) se charge quand elle marche et quand elle lance Rafale : chargée à bloc, sa prochaine auto frappe plus fort. Trade juste après qu'elle l'a déchargée.",
+      "Niveau 3 : si Zeri dépense Charge ionique pour une vague ou pour revenir en lane, elle n'a plus de dash. Reviens tout de suite sous Embuscade et force le trade."
+    ],
+    "mid": [
+      "Niveau 6 : Éruption électrique (R) frappe à 825 autour d'elle. Si elle touche un champion, elle gagne 5 s de vitesse de déplacement et d'attaque, prolongées à chaque coup : ne lance pas ton all-in pendant ce temps.",
+      "Panique (R) te fait tirer à 850 : reste à cette distance, juste hors du rayon de son ultime, et laisse ton support se montrer avant toi.",
+      "Charge ionique va plus loin quand elle la lance près d'un mur, et passe par-dessus. Cherche-la au milieu de la lane, pas contre le mur de la rivière ou de la jungle.",
+      "Dragons et larves du Néant : elle tourne autour de l'objectif en bondissant d'un mur à l'autre. Arrive sous Embuscade et ne sors qu'après son E."
+    ],
+    "late": [
+      "En teamfight, Zeri tourne autour du fight à grande vitesse sous ultime. Garde Panique pour après son E : sans dash, elle reste sur la ligne de tes tirs perçants.",
+      "Son ultime doit toucher un champion pour l'accélérer. Ne te montre pas à moins de 825 d'elle tant qu'il est prêt : sors du camouflage à la limite de Panique."
+    ]
+  },
+  "trading": [
+    "Bon trade : Charge ionique partie. Embuscade, sors à son contact, autos pendant les 6 s de vitesse d'attaque, Contamination (E), puis recule derrière la vague.",
+    "Mauvais trade : sortir de ta vague pour un last-hit. Rafale te touche à 750 dès qu'aucun sbire n'est dans l'axe, et tu ne peux pas répondre à 550.",
+    "Quand Laser électrocuteur (W) te touche, son ralentissement dure 2 s : recule derrière tes sbires au lieu de continuer, son support arrive.",
+    "Dose de venin (W) sur Zeri au début du trade : le ralentissement l'empêche de te kiter, et le poison prépare Contamination."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Charge ionique partie, Zeri sous la moitié de ses PV, contrôle de son support utilisé. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveau 6 : E et ultime partis. Embuscade, Panique à 850 de portée : sans dash ni vitesse d'ultime, elle ne fuit qu'à pied ou avec Saut éclair."
+  ],
+  "enemyPlan": "Zeri veut te poke à 750 avec Rafale dès qu'un trou s'ouvre dans ta vague, et te ralentir avec son Laser pour que son support t'attrape. Elle garde Charge ionique pour fuir ton entrée, souvent par-dessus un mur. Au 6, elle cherche un fight long sous Éruption électrique, où sa vitesse la rend dure à toucher.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa seule fuite, plus longue près d'un mur. Partie, elle ne peut plus sortir de ton all-in qu'à pied ou avec Saut éclair."
+    },
+    {
+      "key": "R",
+      "why": "Vitesse de déplacement et d'attaque 5 s si elle touche un champion. Active, recule. Partie, ton 6 gagne le duel."
+    },
+    {
+      "key": "W",
+      "why": "Ralentissement de 2 s qui prépare l'engage de son support. Parti, avance et trade : elle ne peut plus te retenir."
+    }
+  ],
+  "mistakes": [
+    "All-in avec Charge ionique disponible : elle bondit hors de portée, souvent par-dessus un mur, et ton combo tombe dans le vide.",
+    "Combattre pendant Éruption électrique : sa vitesse est prolongée à chaque coup, elle gagne l'échange long.",
+    "Farmer sans sbire dans l'axe : Rafale te touche à 750, et pendant son E ses balles traversent toute la vague."
+  ],
+  "quiz": [
+    {
+      "q": "Zeri utilise Charge ionique (E) pour revenir en lane. Que fais-tu ?",
+      "a": "Tu trades : son dash a 24 s de cooldown au rang 1, un peu moins à chaque Rafale qui touche. Embuscade, sors au contact, autos et Contamination."
+    },
+    {
+      "q": "Pourquoi farmer derrière tes sbires contre Zeri ?",
+      "a": "Rafale (Q) tire 7 balles sur le premier ennemi touché à 750 de portée : la vague les prend. Sauf pendant les 5 s où Charge ionique la rend perforante."
+    },
+    {
+      "q": "Niveau 6 : son Éruption électrique (R) touche ton support. All-in ?",
+      "a": "Non. Elle gagne vitesse de déplacement et d'attaque pendant 5 s, prolongées à chaque coup. Recule, laisse passer l'effet, puis reviens sous Embuscade."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-zeri"
+  ]
+}

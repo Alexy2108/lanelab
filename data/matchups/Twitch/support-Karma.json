@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Karma",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : 56 % sur près de 2700 parties, plus de 3 points au-dessus de ta moyenne. Karma poke fort tôt mais n'a pas d'engage : punis-la sous camouflage.",
+  "keys": [
+    "Farme derrière tes sbires : Flamme intérieure (Q) explose sur le premier ennemi touché et ralentit.",
+    "Volonté concentrée (W) sur toi : éloigne-toi d'elle tout de suite pour briser le lien avant 2 s.",
+    "Trade quand Mantra (R) vient de partir : son poke, sa racine et ses boucliers redeviennent faibles."
+  ],
+  "danger": "Volonté concentrée (W) : 2 s de lien qui te révèle malgré le camouflage, puis 1,6 s d'immobilisation au rang 1, 0,5 s de plus avec Mantra (R). Son ADC frappe.",
+  "window": "Mantra utilisé, ou son W lancé ailleurs : Embuscade (Q), sors au contact de sa cible, trade court. Au 6, Panique te place hors de portée de son W (675).",
+  "setup": {
+    "runes": "lethal-tempo-domination",
+    "runesNote": "Le guide classe Karma parmi les supports mages fragiles : Ruée offensive punit chaque sortie d'Embuscade sur elle.",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Mantra est disponible dès le début. Flamme intérieure renforcée laisse une zone qui ralentit de 50 % puis explose : sors de la zone tout de suite, sinon tu prends tout.",
+      "Course au niveau 2 avec ton support : première vague et les trois premiers sbires de mêlée de la deuxième. Karma n'a pas d'engage dur : passer 2 avant eux te donne le trade.",
+      "Exaltation (E) donne à son ADC un bouclier de 2,5 s et 40 % de vitesse. Quand elle le lance sur lui, ne lance pas Contamination (E) : attends la fin du bouclier.",
+      "Quand elle s'avance pour poke, sors d'Embuscade sur elle : Ruée offensive ajoute des dégâts bruts à ta sortie. Sans dash, elle fuit avec la vitesse d'Exaltation : Dose de venin (W) la ralentit."
+    ],
+    "mid": [
+      "Niveau 6 : sous Panique (R), tu tires à 850, plus loin que la portée de son W (675). Reste à distance : pour te lier, elle doit s'avancer vers toi.",
+      "Dragons : elle poke la rivière avec Flamme intérieure renforcée. Arrive sous Embuscade par le côté et sors quand Mantra est parti.",
+      "Mantra sur Exaltation protège et accélère toute son équipe proche. En fight, ne lance pas Contamination dans ces boucliers : attends 2,5 s.",
+      "Quand Karma roam, son ADC perd bouclier, vitesse et poke. Embuscade, Panique, et prends les plaques de tour avec ton support."
+    ],
+    "late": [
+      "En teamfight, elle protège son carry avec Exaltation renforcée et ralentit ta frontline. Sors après ses boucliers, sur un flanc hors de portée de son W.",
+      "Si Karma reste sur le flanc de son équipe, elle est souvent ton premier kill. Empoisonnée, sa mort te rend Embuscade pour le carry suivant."
+    ]
+  },
+  "trading": [
+    "Trade quand Mantra vient de partir : Embuscade, sors sur l'ADC, ou sur Karma si elle s'avance, autos, Contamination, puis recule.",
+    "Son lien te révèle malgré le camouflage. Ne compte pas sur Embuscade : marche tout de suite loin d'elle pour briser le lien.",
+    "Flamme intérieure s'arrête sur le premier ennemi : derrière tes sbires, son poke principal ne passe pas."
+  ],
+  "killWindow": [
+    "Mantra parti, son W lancé ailleurs, Karma ou son ADC sous la moitié de sa vie : Embuscade, sors au contact, W sur la fuite, E à 5 ou 6 cumuls.",
+    "Niveau 6 : Panique à 850 depuis le camouflage. Sans son W, elle n'a plus que des ralentissements et des boucliers pour sauver son ADC."
+  ],
+  "enemyPlan": "Karma veut gagner la lane au poke dès le niveau 1, avec Flamme intérieure renforcée par Mantra. Elle accélère et protège son ADC avec Exaltation pour gagner les trades, et garde Volonté concentrée pour ta sortie de camouflage : le lien te révèle, puis t'immobilise pendant que son ADC frappe.",
+  "track": [
+    { "key": "R", "why": "Mantra renforce son prochain sort : gros poke, racine plus longue ou boucliers pour toute l'équipe. Parti, ses sorts redeviennent faibles." },
+    { "key": "W", "why": "Lien qui te révèle, puis t'immobilise après 2 s. Lancé ailleurs, ta sortie d'Embuscade ne risque plus la racine." },
+    { "key": "Q", "why": "Son poke, qui s'arrête sur le premier ennemi. Garde un sbire entre elle et toi." }
+  ],
+  "mistakes": [
+    "Rester sur place quand son W te lie : après 2 s, tu restes immobile 1,6 s au rang 1 sous les autos de son ADC.",
+    "Lancer Contamination dans le bouclier d'Exaltation : attends les 2,5 s du bouclier.",
+    "Farmer devant tes sbires au niveau 1 : son Q renforcé par Mantra te ralentit et son ADC prend le trade."
+  ],
+  "quiz": [
+    {
+      "q": "Volonté concentrée (W) te lie à Karma. Que fais-tu ?",
+      "a": "Tu t'éloignes d'elle tout de suite pour briser le lien avant 2 s. Embuscade ne sert à rien : le lien te révèle malgré le camouflage."
+    },
+    {
+      "q": "Quand trader contre Karma ?",
+      "a": "Juste après son Mantra (R) : jusqu'à 40 s au rang 1, moins 4 s par champion que ses sorts touchent. Sans lui, son poke et ses boucliers sont bien plus faibles."
+    },
+    {
+      "q": "Pourquoi la page Tempo mortel (Domination) contre Karma ?",
+      "a": "Le guide la classe parmi les supports mages fragiles. Ruée offensive ajoute des dégâts bruts à chaque sortie d'Embuscade, et Chasseur de trésors paie ta lane gagnée."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-karma",
+    "wiki-stealth",
+    "wiki-sudden-impact"
+  ]
+}

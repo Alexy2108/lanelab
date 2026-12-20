@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "MissFortune",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Skill matchup (51,1 %) : elle te poke avec Doublé (Q) mais n'a aucun dash. Tiens la lane à distance, puis gagne l'all-in quand Pluie de balles (E) est partie.",
+  "keys": [
+    "Ne reste jamais derrière un sbire bas en vie près d'elle : Doublé (Q) le tue et rebondit sur toi en coup critique.",
+    "Entre quand Pluie de balles (E) est partie : sans dash, elle ne fuit qu'au Saut éclair ou avec la vitesse de Fanfaronne (W).",
+    "Contre Barrage de plomb (R), sors du cône par le côté ou Charge sauvage (E) sur elle : ton W ne couvre que 0,75 s."
+  ],
+  "danger": "Pluie de balles (E) te ralentit, puis Barrage de plomb (R) : 3 s de rafales en cône. Sous le ralentissement de sa zone, tu ne sors plus du cône à pied.",
+  "window": "Pluie de balles partie : 18 s au rang 1 sans ralentissement. Elle n'a aucun dash : Charge sauvage (E) sur elle à 600, Panache, autos, avec ton support.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : sa portée est de 550, la tienne de 500. Doublé (Q) rebondit sur la cible juste derrière la première, et critique si le premier coup tue. Place-toi en biais par rapport à tes sbires bas en vie, jamais dans leur axe.",
+      "Course au niveau 2 : si ton support a un engage et que vous arrivez au 2 en premier, suis son contrôle : auto, Charge sauvage (E), Panache (Q), auto. Elle n'a aucun dash pour sortir de ce 2v2.",
+      "Fanfaronne (W) lui donne de la vitesse quand elle ne prend pas de dégâts depuis quelques secondes. Un Panache sur elle coupe ce bonus : pose-le avant de l'engager pour qu'elle ne puisse pas fuir à pied.",
+      "Niveau 3 : Pluie de balles (E) ralentit dans une grande zone pendant 2 s. Si elle la lance sur la vague, c'est ta fenêtre. Si elle la garde, elle attend ton entrée pour te ralentir à la sortie."
+    ],
+    "mid": [
+      "Niveau 6 : Barrage de plomb (R) dure jusqu'à 3 s et elle ne peut pas bouger pendant. Tourbillon de lame (W) sur la première vague, puis sors du cône par le côté ou Charge sauvage sur elle si elle est à 600.",
+      "Un étourdissement, une projection ou une attraction de ton support coupe son ultime. S'il en a un, gardez-le pour le moment où elle commence à tirer : immobile, elle ne peut pas l'esquiver.",
+      "Avec Leona ou Nautilus, elle enchaîne leur contrôle et son ultime sur toi. Garde ton W pour l'engage du support, et sors du cône dès que ses balles partent.",
+      "Elle pousse vite avec Doublé et sa zone. Ne te laisse pas user sous ta tour : last-hit en biais par rapport aux sbires, et garde ta vie pour son E parti."
+    ],
+    "late": [
+      "En teamfight, elle attend que ton équipe soit contrôlée ou groupée pour lancer son ultime depuis l'arrière. Si elle est à portée de Charge sauvage, ruée sur elle et Gâchette infernale (R) : elle ne peut pas bouger en tirant.",
+      "Ne te place pas dans l'axe de ton tank face à elle : son cône prend toute ton équipe. Reste sur le côté, et entre quand son ultime est parti ou coupé."
+    ]
+  },
+  "trading": [
+    "Trade perdant : rester derrière tes sbires bas en vie ou échanger des autos à 550. Son Doublé rebondit sur toi, et sa portée est plus grande que la tienne.",
+    "Trade gagnant : son E lancé sur la vague. Charge sauvage sur elle, Panache, auto : sans ralentissement ni dash, elle prend tout le combo.",
+    "Ton Tourbillon bloque Doublé, ses autos et les balles de son ultime, pas sa Pluie de balles. Garde-le pour le Doublé critique ou pour l'ultime.",
+    "Panache porte à 950 : touche-la dès qu'elle avance pour last-hit. Chaque dégât coupe sa vitesse de Fanfaronne et la rend plus facile à rattraper."
+  ],
+  "killWindow": [
+    "Son E parti, elle à portée de Charge sauvage (600) et sans la vitesse de Fanfaronne : auto, E, Q, auto. Elle ne fuit qu'au Saut éclair.",
+    "Niveau 6 : elle lance son ultime sur toi depuis 600 ou moins. Charge sauvage sur elle, elle doit arrêter de tirer ou prendre tout ton combo, puis Gâchette."
+  ],
+  "enemyPlan": "Miss Fortune veut te poker à chaque last-hit avec Doublé rebondi sur un sbire, et garder sa vitesse de Fanfaronne pour te refuser les all-in. Elle garde Pluie de balles pour te ralentir quand tu entres ou quand tu fuis. Au 6, elle attend un contrôle de son support ou ton ralentissement pour lancer Barrage de plomb et tout tuer dans son cône.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son ralentissement de zone, 18 s au rang 1. Parti, elle n'a plus rien pour te freiner ni pour fuir : entre."
+    },
+    {
+      "key": "R",
+      "why": "Cône de 3 s qui tue une cible ralentie. Prêt, ne reste pas dans sa ligne, et garde ton W ou ta Charge pour en sortir."
+    },
+    {
+      "key": "Q",
+      "why": "Rebond critique sur un sbire bas en vie. Lancé, son poke est parti pour quelques secondes : avance au Panache."
+    }
+  ],
+  "mistakes": [
+    "Farmer derrière un sbire bas en vie aligné avec elle : son Doublé le tue et te frappe en critique.",
+    "Compter sur Tourbillon de lame contre son ultime : il ne bloque que 0,75 s d'un tir de 3 s. Sors du cône ou va sur elle.",
+    "Entrer alors que sa Pluie de balles est disponible : elle te ralentit dans la zone et tu ne peux plus sortir après ton combo."
+  ],
+  "quiz": [
+    {
+      "q": "Miss Fortune lance Barrage de plomb (R) sur toi depuis 500 unités. Que fais-tu ?",
+      "a": "Tourbillon de lame sur la première vague, puis Charge sauvage (E) sur elle : elle ne peut pas bouger en tirant, et tu arrives sur elle avec ton combo. Plus loin, sors du cône par le côté."
+    },
+    {
+      "q": "Pourquoi ne jamais rester derrière un sbire bas en vie près d'elle ?",
+      "a": "Doublé (Q) rebondit sur la cible juste derrière la première. Si le premier coup tue le sbire, le rebond est un coup critique : c'est son poke le plus fort."
+    },
+    {
+      "q": "Elle a sa vitesse de Fanfaronne (W). Comment l'empêcher de fuir ton all-in ?",
+      "a": "Touche-la d'abord au Panache : tout dégât direct coupe ce bonus de vitesse. Puis Charge sauvage quand sa Pluie de balles est partie."
+    }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "mobafire-saiyan-samira",
+    "lolalytics-emerald-plus",
+    "lol-wiki-miss-fortune",
+    "lol-wiki-samira"
+  ]
+}

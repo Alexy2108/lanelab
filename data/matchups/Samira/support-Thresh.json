@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Thresh",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : bloque son grappin et Thresh n'a plus que Fauchage pour couper ta Gâchette. Il est fragile. Le danger, c'est le niveau 2, avant ton Tourbillon.",
+  "keys": [
+    "Avant le niveau 3, tu n'as pas de Tourbillon : reste derrière tes sbires, le grappin attrape le premier ennemi touché.",
+    "Tourbillon de lame (W) quand la faux est en vol, pas à l'incantation. Grappin détruit : 19 s au rang 1 pour jouer devant.",
+    "N'entre et ne lance la Gâchette qu'après Fauchage (E) : sa projection coupe ta ruée et tes tirs."
+  ],
+  "danger": "Peine capitale (Q) avant ton niveau 3 : étourdissement, deux tractions, puis Fauchage (E) vers son ADC. Sans Tourbillon de lame (W), rien ne l'arrête.",
+  "window": "Grappin détruit ou raté (19 s au rang 1) et Fauchage parti : leur bot n'a plus de contrôle contre ton entrée. Thresh est fragile, tue-le s'il est devant.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : ses autos ne sont pas des projectiles et son passif de Fauchage les charge s'il attend entre deux coups. Quand il avance au contact pour cette auto, il entre dans ta portée : Panache (Q) et auto sur lui.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est grappin puis Fauchage. S'ils l'ont avant vous, recule derrière ta vague jusqu'au niveau 3.",
+      "Niveau 3 : Tourbillon de lame (W) détruit la faux. Il ne peut ni bouger ni attaquer pendant qu'elle vole : un grappin raté le laisse un instant immobile devant vous.",
+      "Il lance souvent depuis le buisson de lane. Sans vision, ne te place jamais en ligne droite de ce buisson. Balise de contrôle dedans dès ton premier retour."
+    ],
+    "mid": [
+      "Niveau 6 : La cage (R) ralentit très fort au premier mur traversé, mais un ralentissement ne coupe pas ta Gâchette. En plein rang S dedans, continue de tirer au lieu de forcer un mur.",
+      "Lien des ténèbres (W) : sa lanterne sort leur ADC de ton all-in, ou amène son jungler sur toi. Elle est inutile si l'ADC est immobilisé ou réduit au silence : entre sur le contrôle de ton support.",
+      "Si ton support se fait attraper, n'entre pas tant que Fauchage est disponible. Attends qu'il le lance sur ton support, puis Charge sauvage (E) et Gâchette sur le groupe.",
+      "Grappin raté près d'un dragon ou d'une plaque : 19 s au rang 1, moins aux rangs suivants. C'est le moment de pousser et de prendre l'objectif."
+    ],
+    "late": [
+      "En teamfight, il garde le grappin pour toi et la lanterne pour son ADC. Bloque le grappin avec ton Tourbillon avant d'entrer, ou attends qu'il parte sur un autre.",
+      "Peine capitale et Fauchage coupent ta Gâchette, La cage non. Entre par le côté opposé à Thresh, sur l'ADC, quand sa lanterne vient d'être utilisée."
+    ]
+  },
+  "trading": [
+    "Il avance pour son auto chargée ou pour aligner un grappin : Panache et autos sur lui. Il est fragile et ton Conquérant monte vite sur lui.",
+    "Grappin raté : c'est ton trade. Il lui reste Fauchage, alors attends qu'il le lance sur ton support avant de passer ta Charge sauvage.",
+    "Pas de trade long sans Tourbillon contre un Thresh qui a son grappin : chaque grappin te tire vers son ADC.",
+    "Un grappin qui touche réduit son cooldown de 2 s, un grappin détruit ou raté non. Chaque grappin bloqué te donne la plus longue fenêtre de la lane."
+  ],
+  "killWindow": [
+    "Grappin et Fauchage partis, Thresh devant ton support : il meurt vite, et le kill recharge ta Charge sauvage pour aller sur l'ADC.",
+    "Ton support contrôle leur ADC : la lanterne ne peut plus le sauver. Entre tout de suite, avant la fin du contrôle, Gâchette au rang S dès le niveau 6."
+  ],
+  "enemyPlan": "Thresh cherche un grappin depuis le buisson ou entre tes sbires, surtout au niveau 2, avant ton Tourbillon. S'il touche, il saute sur toi et Fauchage te renvoie vers son ADC. Quand tu entres, il garde Fauchage pour couper ta ruée ou ta Gâchette, et sa lanterne pour sortir son ADC ou faire venir son jungler.",
+  "track": [
+    { "key": "Q", "why": "Détruit ou raté : 19 s au rang 1 sans grappin, et pas de réduction. Ton support et toi pouvez jouer devant." },
+    { "key": "E", "why": "Sa projection coupe ta Charge sauvage et ta Gâchette. Tant qu'il l'a, n'entre pas à sa portée." },
+    { "key": "W", "why": "Sa lanterne sort leur ADC de ton all-in. Partie, la cible ne peut plus fuir vers lui." }
+  ],
+  "mistakes": [
+    "Rester dans l'axe du buisson sans Tourbillon avant le niveau 3 : un grappin et ta lane est perdue.",
+    "Lancer Tourbillon dès qu'il lève le bras : il ne dure que 0,75 s et peut finir avant l'arrivée de la faux.",
+    "Lancer la Gâchette alors que Fauchage est disponible : il te repousse et coupe tes tirs."
+  ],
+  "quiz": [
+    { "q": "Niveau 2, leur bot y arrive avant vous. Que fais-tu ?", "a": "Tu recules derrière tes sbires. Sans Tourbillon, rien n'arrête son grappin, et il enchaîne avec Fauchage. Tu attends le niveau 3." },
+    { "q": "Quels sorts de Thresh coupent ta Gâchette infernale (R) ?", "a": "Peine capitale (étourdissement puis traction) et Fauchage (projection). La cage ne fait que ralentir : elle ne la coupe pas." },
+    { "q": "Ton support contrôle leur ADC, Thresh a sa lanterne. Tu entres ?", "a": "Oui, tout de suite : un allié immobilisé ou réduit au silence ne peut pas cliquer la lanterne. Attends juste que Fauchage soit parti ou loin de toi." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-thresh",
+    "wiki-thresh-death-sentence",
+    "wiki-thresh-flay",
+    "lol-wiki-dash",
+    "lol-wiki-channel",
+    "wiki-projectile",
+    "wiki-samira-blade-whirl"
+  ]
+}

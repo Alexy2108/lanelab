@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Senna",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Elle poke de plus loin que ton minigun, mais ton winrate reste proche de ta moyenne (51 %) : sa racine se bloque derrière tes sbires, et elle n'a aucun dash.",
+  "keys": [
+    "Dernière étreinte (W) s'arrête au premier ennemi touché : reste derrière tes sbires. Accrochée près de toi, écarte-toi.",
+    "Pas d'échange d'autos : elle tape à 600. Roquette sur elle quand elle avance pour poke, juste après son auto.",
+    "Dernière étreinte partie : 11 s au rang 1 sans racine. All-in avec ton support, sur Senna si elle est devant."
+  ],
+  "danger": "Dernière étreinte (W) qui te touche : 1 s plus tard, enracinement (1,25 s au rang 1) pour toi et ceux qui t'entourent. Ses autos et Ombre perforante (Q) suivent.",
+  "window": "Dernière étreinte (W) lancée : 11 s au rang 1 sans racine. Senna n'a aucun dash : roquettes sur elle, et all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 600, plus loin que ton minigun, et chaque coup qui suit une marque prend un pourcentage de tes PV actuels (Absolution, P). Last-hit au minigun, roquette sur elle quand elle avance pour taper.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : elle n'a aucun engage dur. Pousse aux roquettes, et avec un support d'engage, vise Senna : elle n'a aucun dash pour sortir.",
+      "Dernière étreinte (W) s'arrête au premier ennemi touché, s'accroche 1 s, puis enracine la cible et les ennemis autour. Accrochée à ton support ou à un sbire proche, éloigne-toi d'eux tout de suite.",
+      "Ombre perforante (Q) traverse sa cible en ligne : tirée sur un sbire, elle te touche derrière et ralentit. Chaque auto de Senna réduit son cooldown d'1 s : il revient vite quand elle tape."
+    ],
+    "mid": [
+      "Niveau 6 : Ténèbres aveuglantes (R) traverse la carte après 1 s d'incantation, blesse au centre et donne un bouclier à ses alliés. Leur ADC bas peut encore être sauvé de n'importe où.",
+      "Malédiction de la Brume noire (E) la camoufle, avec les alliés qui entrent dans la brume, et les rend plus rapides. Senna disparaît en lane : recule vers tes sbires, un gank peut suivre.",
+      "Elle s'avance pour ramasser une âme de la Brume ou pour poke ton support : elle s'éloigne de son ADC. Roquette sur elle, et Zap ! (W) si elle recule.",
+      "Dragon : Dernière étreinte enracine tous les ennemis autour de sa cible. Avance derrière ton support mais à distance de lui, pour ne pas prendre la racine avec lui."
+    ],
+    "late": [
+      "En teamfight, elle reste derrière, soigne avec Ombre perforante et pose Dernière étreinte sur ta frontline pour enraciner tout le groupe. Garde de l'espace entre ta frontline et toi.",
+      "Ses cumuls d'Absolution lui donnent portée et dégâts au fil de la partie, mais elle n'a toujours aucun dash. Si elle est la cible la plus proche, roquettes, Pyromâcheurs ! (E) devant elle, minigun."
+    ]
+  },
+  "trading": [
+    "Pas d'échange d'autos : 600 de portée, et une partie de ses coups prend un pourcentage de tes PV actuels. Roquette sur elle quand elle avance, puis recule.",
+    "Son auto part lentement en début de partie : juste après son tir, elle reste sur place un instant. C'est le moment de ta roquette.",
+    "Dernière étreinte partie : 11 s au rang 1 sans racine. Avance, poke, et suis l'engage de ton support.",
+    "Ombre perforante soigne leur ADC à travers la ligne : ton trade court sur lui se fait rembourser. Trade quand elle vient de la lancer, 15 s de cooldown au rang 1 moins ses autos."
+  ],
+  "killWindow": [
+    "Dernière étreinte partie et Senna devant son ADC : contrôle de ton support, Pyromâcheurs sur elle, Zap !, minigun. Sans dash, elle ne sort qu'au Saut éclair ou en Brume.",
+    "Ténèbres aveuglantes en cooldown (140 s au rang 1) : leur ADC n'a plus de bouclier de secours. Finis-le à la Super roquette de la mort ! (R) s'il recule bas."
+  ],
+  "enemyPlan": "Senna veut te poke de loin : autos à 600 qui prennent un pourcentage de tes PV actuels, Ombre perforante à travers un sbire, et Dernière étreinte pour t'enraciner avec ton support. Elle ramasse ses âmes de la Brume pour gagner portée et dégâts. Au 6, Ténèbres aveuglantes sauve son ADC ou achève le tien de n'importe où.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa racine, arrêtée par le premier ennemi touché. Partie : 11 s au rang 1, avance et all-in avec ton support."
+    },
+    {
+      "key": "R",
+      "why": "Bouclier global pour ses alliés, dégâts au centre. Prête : ne plonge pas pour finir leur ADC bas. Partie : 140 s au rang 1."
+    },
+    {
+      "key": "E",
+      "why": "Camouflage et vitesse pour elle et ses alliés dans la brume. Senna disparaît : recule vers ta tour, un gank peut suivre."
+    }
+  ],
+  "mistakes": [
+    "Rester au contact de ton support quand Dernière étreinte s'accroche à lui : la racine prend aussi les ennemis autour.",
+    "Échanger des autos avec elle : 600 de portée, et ses coups prennent un pourcentage de tes PV actuels.",
+    "Plonger sur leur ADC bas quand Ténèbres aveuglantes est prête : le bouclier arrive de n'importe où, et tu restes en avant sans dash."
+  ],
+  "quiz": [
+    {
+      "q": "Dernière étreinte s'accroche à ton support, juste à côté de toi. Que fais-tu ?",
+      "a": "Tu t'éloignes de lui tout de suite : 1 s plus tard, elle enracine ton support et tous les ennemis autour de lui."
+    },
+    {
+      "q": "Senna avance pour poke ton support depuis 600. Que fais-tu ?",
+      "a": "Roquette sur elle juste après son auto, puis tu recules. Elle n'a aucun dash, et son auto part lentement en début de partie."
+    },
+    {
+      "q": "Leur ADC est bas en PV et Ténèbres aveuglantes est prête. Tu plonges ?",
+      "a": "Non : elle lui donne un bouclier de n'importe où. Finis-le de loin à la Super roquette, ou attends que l'ultime de Senna soit parti."
+    }
+  ],
+  "sources": [
+    "lol-wiki-senna",
+    "lolalytics-emerald-plus"
+  ]
+}

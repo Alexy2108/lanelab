@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Pantheon",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Matchup équilibré (54,3 % sur plus de 1300 parties). Il domine les niveaux 2 à 5 avec son étourdissement : survis à son W, la suite est pour toi.",
+  "keys": [
+    "Reste à plus de 600 unités de Pantheon tant qu'Assaut martial (W) est disponible : il se rue sur toi et t'étourdit 1 s.",
+    "Égide impénétrable (E) levée face à toi : n'attaque pas de face pendant 1,5 s. Recule, ou tape l'ADC.",
+    "W parti : un peu moins de 13 s au rang 1. Sors d'Embuscade (Q) sur l'ADC et trade avant son retour."
+  ],
+  "danger": "Assaut martial (W) : il se rue sur toi et t'étourdit 1 s, puis Lance astrale (Q) et ses autos, triples avec son passif. Avec celles de son ADC, tu meurs dès le niveau 2.",
+  "window": "Assaut martial (W) lancé sur ton support ou pour roam : un peu moins de 13 s au rang 1 sans étourdissement. Trade sur l'ADC, hors de portée de Pantheon.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il frappe à 175. Lance astrale (Q) chargée part en ligne et traverse les sbires, plus faible après le premier touché : ta vague réduit son poke sans l'arrêter. Tape l'ADC, pas lui.",
+      "Course au niveau 2 : c'est son pic, Assaut martial et Lance astrale ensemble. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule à plus de 600 unités.",
+      "Ardeur mortelle (P) : après plusieurs attaques ou sorts, son prochain sort est renforcé. Un W renforcé fait frapper sa prochaine auto trois fois : juste après son W, ne reste pas au contact.",
+      "Niveaux 3 à 5 : Égide impénétrable (E) bloque les dégâts venant de face pendant 1,5 s. Ne vide pas tes autos dedans : recule et reviens quand elle tombe, ou prends-le de côté."
+    ],
+    "mid": [
+      "Niveau 6 : Météore (R) le fait disparaître puis retomber sur une zone, souvent pour roam vers le mid. S'il quitte la lane, ping ton mid, et garde en tête qu'il peut retomber sur toi.",
+      "Quand il roam, son ADC n'a plus d'étourdissement à côté de lui. Embuscade, Panique (R) à 850 de portée, et prends les plaques avec ton support.",
+      "Plus la partie avance, plus les stats parlent pour toi (54 %). Dès ton premier objet, joue les escarmouches 2v2 une fois son W parti.",
+      "Dragons : il engage avec Assaut martial ou retombe avec Météore. Arrive sous Embuscade par un autre chemin, et ne sors qu'après son W sur ta frontline."
+    ],
+    "late": [
+      "En teamfight, il plonge sur ta ligne arrière avec Météore ou Assaut martial. Reste sous Embuscade loin de leur entrée, et sors quand son W est parti.",
+      "Son Égide bloque tes tirs venant de face : lance Panique d'un flanc, pas dans la direction de son bouclier."
+    ]
+  },
+  "trading": [
+    "Bon trade : W parti. Sors d'Embuscade au contact de l'ADC, autos, Contamination (E), puis recule avant le retour du W.",
+    "Mauvais trade : t'avancer à moins de 600 unités de lui pour un sbire. Assaut martial, étourdissement, et l'ADC finit.",
+    "Égide impénétrable levée : n'attaque pas de face, elle bloque tout. Recule 1,5 s, ou tape l'ADC sur le côté.",
+    "Ne gaspille pas tes autos sur Pantheon : vise l'ADC, et Dose de venin (W) empoisonne les deux quand ils se regroupent."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : W parti, l'ADC sous la moitié de sa vie. Embuscade, autos, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
+    "Niveau 6 : Pantheon parti en roam avec Météore, ou W en cooldown. Embuscade sur le flanc, Panique à 850 de portée : l'ADC n'a plus d'aide."
+  ],
+  "enemyPlan": "Pantheon veut t'all-in aux niveaux 2 et 3 : Assaut martial t'étourdit, Lance astrale et ses coups renforcés t'entament, et son ADC finit. Il lève Égide impénétrable pour encaisser ta riposte. Au 6, il roam avec Météore vers le mid, ou retombe sur toi pour un 2v1.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son engage ciblé, 1 s d'étourdissement. Disponible, reste à plus de 600 unités. Parti, trade sur l'ADC."
+    },
+    {
+      "key": "E",
+      "why": "Bloque les dégâts venant de face pendant 1,5 s. Levée, n'attaque pas de face."
+    },
+    {
+      "key": "R",
+      "why": "Saut de très loin. Disponible et Pantheon hors de vue : il peut roam ou retomber sur toi."
+    }
+  ],
+  "mistakes": [
+    "Faire tes last-hits à moins de 600 unités de lui avec son W disponible : étourdissement, puis tout le combo des deux.",
+    "Vider tes autos dans Égide impénétrable : elles ne passent pas, et sa riposte arrive à la fin.",
+    "Oublier Pantheon quand il disparaît après le 6 : Météore peut retomber sur toi, ou sur ton mid."
+  ],
+  "quiz": [
+    {
+      "q": "Pantheon lève Égide impénétrable (E) face à toi. Que fais-tu ?",
+      "a": "Tu arrêtes d'attaquer de face : elle bloque les dégâts venant de sa direction pendant 1,5 s. Recule ou tape l'ADC, puis reprends quand elle tombe."
+    },
+    {
+      "q": "À quelle distance de lui rester tant qu'Assaut martial (W) est disponible ?",
+      "a": "Plus de 600 unités, sa portée. Tu tapes à 550 : tu ne peux pas le frapper sans entrer dans sa zone, alors tape l'ADC."
+    },
+    {
+      "q": "Niveau 6, Pantheon disparaît de la lane. Que fais-tu ?",
+      "a": "Ping ton mid : Météore (R) le fait retomber de très loin. Puis Embuscade et trade sur l'ADC, qui n'a plus d'étourdissement à côté de lui."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-pantheon"
+  ]
+}

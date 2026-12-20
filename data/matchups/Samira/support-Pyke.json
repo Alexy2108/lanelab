@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Pyke",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile : ses deux contrôles durs se bloquent avec ton Tourbillon et Pyke n'a aucun PV bonus. Seul risque, son engage avant ton niveau 3. Winrate de 55,3 %.",
+  "keys": [
+    "Au niveau 2, garde ton point de compétence : s'il engage, mets-le dans Tourbillon de lame (W). Sinon, prends Charge sauvage (E).",
+    "Tourbillon sur Harponnage (Q) chargé ou sur le retour du fantôme de Ressac fantôme (E) : ce sont ses deux seuls contrôles durs.",
+    "Les deux partis ou bloqués, il ne peut plus couper ton all-in. Tue-le en premier : le kill recharge ta Charge sauvage pour l'ADC."
+  ],
+  "danger": "Harponnage (Q) chargé puis Ressac fantôme (E) avant ton niveau 3 : traction, 1,25 s d'étourdissement, et leur ADC te tue. Dès le 6, Exécution abyssale (R).",
+  "window": "Harpon bloqué ou raté (10 s au rang 1, comptées après le harpon) et fantôme parti : il n'a plus de contrôle dur. All-in sur lui ou sur l'ADC.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il charge Harponnage (Q) en marchant ralenti, et le harpon s'arrête au premier ennemi touché. Pendant la charge, Panache (Q) sur lui, puis reste derrière un sbire.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est harpon puis Ressac fantôme (E). Garde ton point : Tourbillon de lame (W) s'il entre, Charge sauvage (E) sinon.",
+      "Niveau 3 : ton Tourbillon détruit le harpon chargé et le fantôme. Le fantôme revient vers Pyke 1 s après sa ruée : lance ton W à ce moment, pas pendant la ruée.",
+      "Plongée spectrale (W) le camoufle et l'accélère. Une alerte s'affiche quand il est camouflé à moins de 1500 de toi : recule derrière ta vague jusqu'à ce qu'il réapparaisse."
+    ],
+    "mid": [
+      "Niveau 6 : Exécution abyssale (R) achève tout champion sous un seuil de PV qui monte avec son niveau. L'alerte de sa Plongée te dit si tu es exécutable : si oui, recule.",
+      "Un kill dans son X lui permet de relancer l'ultime gratuitement et donne de l'or à son ADC. À bas PV avec son R disponible, rentre à la base plutôt que de rester en lane.",
+      "Ton support immobilise Pyke : ton passif te colle à lui, et sans PV bonus, il meurt vite. Le kill recharge Charge sauvage : ruée sur leur ADC dans la foulée.",
+      "Il roam souvent sous Plongée spectrale après le 6. Il disparaît de ta lane : ping ton mid, puis all-in sur leur ADC avec ton support."
+    ],
+    "late": [
+      "En teamfight, il cherche le harpon ou le fantôme sur toi pour couper ta Gâchette infernale (R). Bloque-le avec ton Tourbillon avant d'entrer, puis Gâchette : il n'a plus d'autre contrôle.",
+      "Son ultime te finit sous le seuil, même au milieu de ta Gâchette. N'entre pas à bas PV s'il a encore son R : attends qu'il le lance sur un autre."
+    ]
+  },
+  "trading": [
+    "Il charge son harpon : il est ralenti et à découvert. Panache sur lui, puis recule derrière un sbire avant le lancer.",
+    "Son coup de harpon rapide, au contact, ralentit et ne se bloque pas : seul le harpon chargé est intercepté. Ne le laisse pas marcher jusqu'à toi aux niveaux 1 et 2.",
+    "Harpon raté ou bloqué : c'est ton trade. Il lui reste Ressac fantôme, alors garde ton Tourbillon pour le retour du fantôme ou attends sa ruée.",
+    "Don des noyés (P) le soigne quand tu ne le vois plus. Après un trade gagné, garde-le en vue : s'il se camoufle ou recule dans le brouillard, il récupère ses PV."
+  ],
+  "killWindow": [
+    "Harpon et fantôme partis ou bloqués : plus de contrôle dur et aucun PV bonus. Charge sauvage, Panache, autos sur Pyke, puis ruée sur l'ADC avec la Charge rechargée.",
+    "Niveau 6 : rang S monté, ses deux contrôles partis. Gâchette au milieu des deux : rien dans son kit ne peut plus la couper."
+  ],
+  "enemyPlan": "Pyke veut un harpon avant ton niveau 3, depuis le buisson ou entre tes sbires, puis Ressac fantôme pour l'étourdissement et le kill de son ADC. Il se camoufle avec Plongée spectrale pour revenir par le côté ou roam. Dès le 6, il attend que tu passes sous le seuil d'Exécution abyssale pour t'achever et relancer son ultime.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Harpon chargé bloqué ou raté : 10 s au rang 1, comptées depuis la fin du harpon. Ta meilleure fenêtre d'all-in."
+    },
+    {
+      "key": "E",
+      "why": "Le retour du fantôme étourdit 1,25 s et coupe ta Gâchette. Parti ou bloqué, il n'a plus de contrôle dur."
+    },
+    {
+      "key": "R",
+      "why": "Exécution sous un seuil de PV, relançable après un kill. Disponible, ne reste pas à bas PV à sa portée."
+    }
+  ],
+  "mistakes": [
+    "Dépenser ton point du niveau 2 dans Charge sauvage alors qu'il prépare son engage, puis prendre harpon et fantôme sans réponse.",
+    "Lancer Tourbillon de lame pendant sa ruée : le fantôme revient 1 s plus tard, après la fin de ton W.",
+    "Rester en lane à bas PV au 6 alors que l'alerte de sa Plongée spectrale t'annonce l'exécution."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 2, Pyke et son ADC avancent pour engager. Où mets-tu ton point de compétence ?",
+      "a": "Dans Tourbillon de lame (W) : il détruit le harpon chargé et le fantôme de Ressac fantôme (E). S'il n'engage pas, prends Charge sauvage (E) comme d'habitude."
+    },
+    {
+      "q": "Pyke fonce à travers toi avec Ressac fantôme (E). Quand lancer ton Tourbillon ?",
+      "a": "Au retour du fantôme, 1 s après la ruée. Ton W ne dure que 0,75 s : lancé pendant la ruée, il finit avant le passage du fantôme."
+    },
+    {
+      "q": "Tu bloques son harpon avec ton Tourbillon. Tu entres tout de suite ?",
+      "a": "Pas encore : il garde Ressac fantôme et ton W est parti. Entre quand il a lancé sa ruée, ou sur un contrôle de ton support. Le harpon revient 10 s au rang 1 après."
+    }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "lol-wiki-pyke",
+    "wiki-pyke-bone-skewer",
+    "wiki-pyke-phantom-undertow",
+    "wiki-pyke-death-from-below",
+    "wiki-samira-blade-whirl"
+  ]
+}

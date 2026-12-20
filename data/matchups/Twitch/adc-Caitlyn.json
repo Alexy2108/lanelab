@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Caitlyn",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (Wunonn) : 650 de portée contre 550, pièges et filet. Sur la partie, matchup légèrement gagnant (54 %) : appâte son E, puis all-in.",
+  "keys": [
+    "Appâte Filet de calibre 90 (E) : avance, recule, et all-in quand il est parti. Sans lui, elle n'a que Saut éclair pour fuir.",
+    "Contourne chaque Piège-yordle (W) : il te révèle malgré le camouflage et te tient 1,5 s sous son Tir dans la tête (P).",
+    "Ne marche jamais en ligne droite vers elle : change d'angle pour que pièges et filet tombent dans le vide."
+  ],
+  "danger": "Un Piège-yordle (W) sous tes pieds : 1,5 s sur place, révélation malgré le camouflage, puis Tir dans la tête à 1300 de portée et Pacificateur de Piltover (Q).",
+  "window": "Filet de calibre 90 (E) utilisé : un peu moins de 16 s au rang 1 sans recul. Embuscade, sors à côté d'elle hors de ses pièges, all-in avec ton support.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle a 650 de portée, toi 550, et ses attaques depuis un buisson chargent son Tir dans la tête deux fois plus vite. Farme à la limite, ne lui offre aucun échange d'autos.",
+      "Course au niveau 2 : avec sa portée, elle pousse plus vite. S'ils arrivent 2 avant vous, recule hors de portée de son Q et ne conteste pas la vague.",
+      "Elle pousse fort jusqu'à ta tour (Wunonn). Farme sous la tour sans perdre de PV et ping ton jungler : une Caitlyn avancée, filet parti, est une cible de gank.",
+      "Elle pose ses pièges devant elle et dans les buissons. Avant de lancer Embuscade (Q), repère-les : un piège te révèle quand même et te tient 1,5 s."
+    ],
+    "mid": [
+      "Niveau 6 : Panique (R) te donne 850 de portée, 200 de plus que ses autos. Pour la première fois, tu gagnes un échange contre elle : attends son E, Embuscade, et tire de loin.",
+      "Tir chirurgical (R) part de 3500 unités après 1 s de canalisation, et te révèle. À bas PV, rentre : un allié placé sur la trajectoire peut prendre la balle à ta place.",
+      "Dragons : elle piège l'entrée de la rivière et les buissons. Arrive sous Embuscade par un autre chemin, et laisse ta frontline déclencher les pièges.",
+      "Quand son support roam, Caitlyn garde son E pour fuir. N'entre que si le filet est parti : sinon elle recule de 390 unités et te poke pendant que tu reviens."
+    ],
+    "late": [
+      "En teamfight, elle tire de loin derrière ses pièges. Contourne-les sous Embuscade et sors sur elle après son E : à 850 sous Panique, tu la touches avant qu'elle t'atteigne.",
+      "Sans bouclier, elle n'a que le recul de son filet et Saut éclair contre ton entrée de flanc. En fin de partie, c'est une de tes cibles de reset les plus faciles."
+    ]
+  },
+  "trading": [
+    "Pas d'échange d'autos à distance : 650 contre 550, tu perds. Tes trades se font au contact, sous Embuscade, quand son E est parti.",
+    "Avec Attaque soutenue, tes 3 premières autos sous Embuscade posent la marque. Contamination (E) derrière, puis recule avant son Q.",
+    "Si son filet te touche : ralentissement de 50 % pendant 1 s et Tir dans la tête à 1300 de portée. Recule, et retente plus tard (Wunonn)."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : E parti, Caitlyn avancée loin de sa tour, ton support ou ton jungler à côté. Embuscade, sors hors de ses pièges, W sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveau 6 : E parti. Embuscade, Panique à 850 de portée : tu la touches de 200 unités plus loin que ses autos, et elle n'a que Saut éclair pour fuir."
+  ],
+  "enemyPlan": "Caitlyn veut te punir avec sa portée : autos et Tir dans la tête à chaque last-hit, Pacificateur de Piltover de loin, puis pousser jusqu'à ta tour pour prendre les plaques. Elle pose ses pièges sur ton chemin et dans les buissons pour te tenir sur place et t'achever. Elle garde Filet de calibre 90 pour sortir de ton entrée.",
+  "track": [
+    { "key": "E", "why": "Son recul pour fuir ton all-in, avec un ralentissement. Parti, un peu moins de 16 s au rang 1 : c'est ton moment." },
+    { "key": "W", "why": "Pièges : 1,5 s sur place et révélation malgré le camouflage. Repère-les et contourne-les avant d'entrer." },
+    { "key": "R", "why": "Tir de 3500 unités après 1 s de canalisation. À bas PV, rentre ou demande à un allié de bloquer la balle." }
+  ],
+  "mistakes": [
+    "Échanger des autos à distance : elle a 100 de portée de plus et son Tir dans la tête, tu perds chaque échange.",
+    "Lancer Embuscade et marcher droit sur elle : un piège sur ton chemin te révèle et te tient sur place.",
+    "All-in alors que son filet est disponible : elle recule de 390 unités, te ralentit, et ton Embuscade est gâchée."
+  ],
+  "quiz": [
+    {
+      "q": "Sous Embuscade, tu marches sur un Piège-yordle (W). Que se passe-t-il ?",
+      "a": "Le piège te révèle malgré le camouflage et te tient 1,5 s. Elle gagne un Tir dans la tête à 1300 de portée. Repère ses pièges avant d'entrer."
+    },
+    {
+      "q": "Quand faire ton all-in contre Caitlyn ?",
+      "a": "Après Filet de calibre 90 (E) : un peu moins de 16 s au rang 1 sans recul. Appâte-le en avançant puis en reculant, et entre dès qu'il est parti."
+    },
+    {
+      "q": "Pourquoi le niveau 6 change-t-il la lane ?",
+      "a": "Panique (R) te donne 850 de portée, 200 de plus que ses autos. Pour la première fois, c'est toi qui tires de plus loin."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-caitlyn",
+    "wiki-stealth"
+  ]
+}

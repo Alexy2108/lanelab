@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Lux",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : 58,3 % sur près de 2500 parties, ton meilleur winrate parmi les supports courants. Lux poke de loin mais meurt en un combo.",
+  "keys": [
+    "Garde deux sbires entre Lux et toi : Entrave de lumière (Q) traverse le premier ennemi et immobilise aussi le second.",
+    "Entrave ratée : 10 s sans racine. Sors d'Embuscade (Q) sur Lux, fragile et sans dash, ou sur son ADC.",
+    "Sors de la zone d'Anomalie radieuse (E) avant l'explosion : son ralentissement prépare l'Entrave."
+  ],
+  "danger": "Entrave de lumière (Q) : 2 s de racine, puis son ADC, ses autos chargées d'Illumination (P) et Éclat final (R) au 6. Sans dash, une seule Entrave peut te tuer.",
+  "window": "Entrave partie sur ton support ou un sbire : 10 s sans racine. Embuscade, sors sur Lux par le côté : elle ne fuit qu'à pied ou avec Saut éclair.",
+  "setup": {
+    "runes": "lethal-tempo-domination",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Lux frappe à 550 comme toi, et chaque sort qui te touche charge Illumination (P) : sa prochaine auto fait plus mal. Après un sort reçu, recule d'un pas plutôt que d'avancer pour un last-hit.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Lux n'a qu'Entrave pour engager : niveau 2 avant elle, trade dès qu'elle la lance ailleurs.",
+      "Elle reste loin derrière son ADC et poke avec Anomalie radieuse (E). Ne farme pas dans la zone : sors-en avant l'explosion, sinon le ralentissement te livre à son Entrave.",
+      "Niveau 3 : Embuscade, approche par le côté de Lux plutôt que par la vague. Elle ne peut pas viser ce qu'elle ne voit pas : sors au contact, autos, Contamination (E), puis recule."
+    ],
+    "mid": [
+      "Niveau 6 : Éclat final (R) porte à 3400 après 1 s de charge, 60 s de cooldown au rang 1. À bas PV, ne fuis pas en ligne droite dans son axe : un pas de côté pendant la charge suffit.",
+      "Barrière prismatique (W) protège son ADC à l'aller et au retour du bâton. Ton all-in sur l'ADC prend un bouclier : vise plutôt Lux si elle est à portée de Panique (R), elle n'a aucune fuite.",
+      "Quand Lux quitte la lane pour roam, son ADC n'a plus ni racine ni bouclier. Embuscade, Panique à 850 de portée, et prends les plaques avec ton support.",
+      "Dragons et larves du Néant : elle lance ses sorts dans le brouillard de la rivière pour trouver une cible. Arrive sous Embuscade et laisse partir son Entrave sur ta frontline avant de sortir."
+    ],
+    "late": [
+      "En teamfight, Lux reste loin et cherche une Entrave sur le premier qui se montre. Sors du camouflage après sa racine, sur elle si elle est dans ta portée : fragile et sans dash, c'est un reset rapide.",
+      "Éclat final traverse tout sur une ligne : quand elle charge son rayon, ne te place pas dans l'axe derrière ta frontline, décale-toi sur un flanc."
+    ]
+  },
+  "trading": [
+    "Bon trade : Entrave partie sur ton support ou un sbire. Embuscade, sors sur Lux, autos pendant les 6 s de vitesse d'attaque, Contamination (E), puis recule avant le retour de sa racine.",
+    "Mauvais trade : avancer pour un last-hit avec un seul sbire devant toi. Entrave le traverse et t'immobilise 2 s, son ADC arrive.",
+    "Dose de venin (W) sur Lux quand elle s'avance pour poke : le poison prépare une Contamination à 1200 unités sans entrer dans sa zone.",
+    "Barrière prismatique arrive sur l'ADC pendant ton trade : le bouclier dure 2,5 s et absorbe ton burst. Recule ou change de cible, puis reviens."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Entrave partie, Lux sous la moitié de ses PV. Embuscade, sors sur elle, W sur sa fuite, E à 5 ou 6 cumuls. Ruée offensive renforce ta sortie de camouflage.",
+    "Niveau 6 : Entrave en cooldown, Lux derrière son ADC à portée de Panique. Tes tirs perçants traversent l'ADC et la touchent : vise une ligne qui passe par les deux."
+  ],
+  "enemyPlan": "Lux veut te poke de loin avec Anomalie radieuse et ses autos chargées d'Illumination, sans jamais entrer dans ta portée. Elle attend que tu avances avec un seul sbire devant toi pour lancer Entrave : 2 s de racine, son ADC arrive, et au 6 Éclat final achève. Elle sait qu'un combo la tue : elle reste derrière son ADC.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Sa seule racine et son engage. Ratée ou partie ailleurs, tu as 10 s pour sortir d'Embuscade sur elle ou son ADC."
+    },
+    {
+      "key": "W",
+      "why": "Bouclier sur son ADC à l'aller et au retour. Parti, ton burst sur l'ADC passe en entier."
+    },
+    {
+      "key": "R",
+      "why": "Rayon à 3400 de portée après 1 s de charge. Prêt, ne fuis pas en ligne droite à bas PV."
+    }
+  ],
+  "mistakes": [
+    "Farmer avec un seul sbire entre Lux et toi : Entrave traverse le premier ennemi touché et immobilise le second.",
+    "Rester dans la zone d'Anomalie radieuse pour un last-hit : l'explosion et le ralentissement préparent l'Entrave.",
+    "Fuir en ligne droite à bas PV au 6 : Éclat final te touche à 3400 unités."
+  ],
+  "quiz": [
+    {
+      "q": "Un seul sbire est entre Lux et toi. Entrave de lumière (Q) peut-elle te toucher ?",
+      "a": "Oui. Elle touche les deux premiers ennemis sur sa ligne, le sbire puis toi, et immobilise les deux 2 s. Il te faut deux sbires devant toi."
+    },
+    {
+      "q": "Lux rate Entrave au niveau 3. Que fais-tu ?",
+      "a": "Tu as 10 s sans racine. Embuscade, sors sur Lux par le côté, autos et Contamination : fragile et sans dash, elle perd l'échange."
+    },
+    {
+      "q": "Quelle page de runes contre Lux support ?",
+      "a": "Tempo mortel (Domination) : le guide la prend contre les supports mages fragiles. Ruée offensive renforce ta sortie de camouflage, Chasseur de trésors paie tes kills."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-lux",
+    "mobafire-twitch-lewistherat-13-24"
+  ]
+}

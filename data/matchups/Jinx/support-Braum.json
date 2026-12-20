@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Braum",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Braum tue peu mais bloque tout : Incassable arrête tes roquettes et ton all-in. Winrate dans ta moyenne (52,3 %) : poke quand le bouclier est en cooldown.",
+  "keys": [
+    "Derrière tes sbires contre Morsure de l'hiver (Q) : elle s'arrête au premier ennemi touché et lance son étourdissement.",
+    "Incassable (E) levé : ne tire ni Zap ! (W) ni Super roquette de la mort ! (R) dedans. Attends la fin ou contourne-le.",
+    "Après une Q sur toi, sors de la portée de leur ADC : 4 cumuls de Coups étourdissants (P) t'étourdissent."
+  ],
+  "danger": "Morsure de l'hiver (Q) ralentit et pose un cumul de Coups étourdissants (P) : les autos de leur ADC font le reste, 4 cumuls t'étourdissent. Au 6, Fissure glaciale (R).",
+  "window": "Incassable (E) fini : 16 s de cooldown au rang 1, qui ne démarre qu'à la fin du bouclier. Roquettes et Zap ! (W) passent. Avec sa Q partie aussi, all-in leur ADC.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Si leur équipe aligne un autre tank en plus de Braum, pense au build yuntal (Flèches des Yun Tal, Ouragan de Runaan, Lame d'infini) : plus de dégâts sur la durée."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape au corps à corps et pose ses cumuls à chaque auto. Roquette sur lui ou leur ADC quand ils avancent, mais ne reste pas à portée d'auto de Braum : son 4e cumul t'étourdit.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : prends-le aux roquettes. Au 2, il a Morsure de l'hiver (Q) et Bouclier humain (W) ou Incassable (E), assez pour un trade avec leur ADC.",
+      "Morsure de l'hiver part de loin et s'arrête au premier ennemi touché. Garde un sbire entre lui et toi. Si elle te touche, recule tout de suite : chaque auto de leur ADC ajoute un cumul.",
+      "Bouclier humain (W) le fait bondir sur un allié, sbire compris, à 650. Un sbire près de toi suffit pour qu'il arrive au contact : surveille la vague, pas seulement Braum."
+    ],
+    "mid": [
+      "Niveau 6 : Fissure glaciale (R) projette en l'air le premier champion touché, jusqu'à 1 s au rang 1, puis laisse une zone qui ralentit. Ne reste pas en ligne avec ton support quand il l'a.",
+      "Fissure glaciale a un long cooldown (130 s au rang 1). Partie, leur botlane n'a plus d'engage de groupe : joue en avant avec ton support.",
+      "Incassable bloque tes tirs venant de face pendant 3 s au rang 1, puis repart en cooldown. Pendant ce temps, last-hit au minigun et garde ta mana pour la fin du bouclier.",
+      "Dragon : Braum tient l'entrée de la rivière devant leur ADC avec son bouclier. Vise ce qui est hors de son bouclier, ou attends qu'il le baisse avant de lancer tes sorts."
+    ],
+    "late": [
+      "En teamfight, il se place devant leur carry, Incassable levé. Ne tire pas Super roquette ou Zap ! dans le bouclier : change d'angle, ou tape une autre cible pendant ces quelques secondes.",
+      "Sa Fissure glaciale soulève plusieurs alliés en ligne. Écarte-toi de ta frontline, et garde Pyromâcheurs ! (E) pour celui qui suit sa Fissure, pas pour Braum."
+    ]
+  },
+  "trading": [
+    "Bouclier en cooldown : poke leur ADC aux roquettes à chaque last-hit. Braum ne peut plus te répondre de loin si sa Q est partie aussi.",
+    "Bouclier levé : arrête de tirer vers lui, last-hit sur le côté de la vague. Ta mana te sert à la fin du bouclier.",
+    "Morsure de l'hiver te touche : recule hors de portée de leur ADC. Chaque auto ajoute un cumul, et 4 cumuls t'étourdissent.",
+    "Trade perdu : all-in leur ADC pendant qu'Incassable est prêt. Il bondit devant lui et bloque ton burst."
+  ],
+  "killWindow": [
+    "Incassable et Morsure de l'hiver partis : leur ADC n'a plus de protection. Suis l'engage de ton support, Pyromâcheurs sur la cible, Zap !, autos.",
+    "Fissure glaciale partie après le 6 : leur botlane n'a plus de quoi te retourner un all-in. Joue l'engage avec ton support."
+  ],
+  "enemyPlan": "Braum veut une Morsure de l'hiver sur toi pour que son ADC termine les cumuls et t'étourdisse. Il bondit sur un sbire proche pour arriver au contact. Quand tu poke ou all-in, il lève Incassable devant son ADC et tes tirs s'écrasent dessus. Au 6, il cherche une Fissure glaciale sur toi et ton support alignés.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Levé : tes roquettes, Zap ! et ta Super roquette s'arrêtent dessus. Fini : 16 s au rang 1, à toi de jouer."
+    },
+    {
+      "key": "Q",
+      "why": "Ralentit et lance l'étourdissement. Prête : derrière tes sbires. Partie : poke."
+    },
+    {
+      "key": "R",
+      "why": "Prête dès le 6 : jamais en ligne avec ton support. Long cooldown : partie, joue en avant."
+    }
+  ],
+  "mistakes": [
+    "Tirer Zap ! ou la Super roquette dans Incassable : le sort s'arrête sur le bouclier.",
+    "Rester à portée de leur ADC après une Morsure de l'hiver : leurs autos complètent les 4 cumuls et t'étourdissent.",
+    "Croire qu'un sbire te protège de son bond : Bouclier humain le fait sauter sur ses sbires aussi."
+  ],
+  "quiz": [
+    {
+      "q": "Braum lève Incassable devant leur ADC à bas PV. Tu tires la Super roquette ?",
+      "a": "Non : le bouclier intercepte tes tirs venus de face. Attends la fin (3 s au rang 1) ou change d'angle."
+    },
+    {
+      "q": "Morsure de l'hiver te touche. Pourquoi reculer tout de suite ?",
+      "a": "Elle pose un cumul de Coups étourdissants : les autos de leur ADC ajoutent les autres, et le 4e t'étourdit jusqu'à 1,75 s."
+    },
+    {
+      "q": "Quand jouer en avant contre Braum ?",
+      "a": "Quand Incassable est fini (16 s de cooldown au rang 1 après le bouclier) et sa Q partie : roquettes et Zap ! passent, et leur ADC n'a plus de protection."
+    }
+  ],
+  "sources": [
+    "lol-wiki-braum",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

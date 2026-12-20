@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Leona",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Sa Lame du zénith te tue si elle touche, mais ton winrate est dans ta moyenne (52,8 %) : esquive-la, bloque son arrivée aux Pyromâcheurs, et la lane se joue.",
+  "keys": [
+    "Prends Pyromâcheurs ! (E) au niveau 2, garde-les pour elle : quand sa Lame te touche, lance-les à tes pieds, là où elle arrive.",
+    "Lame du zénith (E) traverse les sbires : bouge en last-hit et ne reste jamais en ligne derrière ton support.",
+    "Lame ratée : un peu moins de 12 s au rang 1 sans engage. Avance, roquettes sur leur ADC, pousse la vague."
+  ],
+  "danger": "Lame du zénith (E) qui touche : elle fonce sur toi, Bouclier de l'aube (Q) t'étourdit 1 s et leur ADC tape. Au 6, Éruption solaire (R) étourdit 1,75 s au centre.",
+  "window": "Lame du zénith (E) ratée : un peu moins de 12 s au rang 1. Roquettes sur leur ADC, et all-in avec ton support si Éruption solaire (R) est partie aussi.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "ghost"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : avec Bouclier de l'aube (Q), elle doit marcher jusqu'à toi, roquette sur elle quand elle avance. Avec Lame du zénith (E), tes sbires ne te couvrent pas : la lame les traverse, sors de sa ligne.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : c'est son all-in, Lame puis Bouclier. Pousse aux roquettes et prends Pyromâcheurs ! (E). S'ils l'ont avant vous, recule hors de portée.",
+      "La Lame t'enracine pendant qu'elle fonce, mais tu peux encore lancer un sort. Pyromâcheurs à tes pieds : elle atterrit dedans. Puis Fantôme ou Saut éclair vers ta tour, pas vers leur ADC.",
+      "Niveau 3 : Éclipse (W) lui donne 3 s d'armure, de résistance magique et de réduction de dégâts, puis explose autour d'elle. Ne vide pas tes autos sur elle pendant ce temps : vise leur ADC ou recule."
+    ],
+    "mid": [
+      "Niveau 6 : Éruption solaire (R) porte à 1 200 et tombe 0,625 s après le lancer, étourdissement au centre, ralentissement au bord. Elle engage de plus loin que sa Lame : ne reste pas immobile à cette portée.",
+      "Éruption solaire utilisée : 90 s au rang 1. Il ne lui reste que la Lame pour engager : poke leur ADC aux roquettes et prends les plaques avec ton support.",
+      "Quand elle quitte la lane pour roam, ping et pousse aux roquettes : leur ADC n'a plus d'engage ni d'étourdissement pour te punir. Recule dès que la vague arrive à leur tour.",
+      "Dragon : elle cherche une Lame dans ton flanc depuis le brouillard. Ne te cache pas derrière ton support ou ton jungler : la lame les traverse et enracine le dernier champion touché. Décale-toi de côté."
+    ],
+    "late": [
+      "En teamfight, elle ouvre à la Lame ou à Éruption solaire sur le champion qui dépasse. Reste derrière ta frontline mais hors de sa ligne, et garde Pyromâcheurs pour son arrivée.",
+      "Sous Éclipse, elle encaisse : ne la vise pas si une autre cible est à portée. Si elle est la plus proche, tape-la aux roquettes, l'éclaboussure touche ceux qui sont derrière elle."
+    ]
+  },
+  "trading": [
+    "Lame partie : roquettes sur leur ADC à chaque last-hit, et pousse. Sans Lame, elle doit marcher jusqu'à toi pour placer Bouclier de l'aube.",
+    "Elle marche vers toi avec son Bouclier prêt : Pyromâcheurs sur son chemin, Zap ! (W) et recule. Son auto chargée n'a que 50 de portée en plus.",
+    "Lame prête : last-hit au minigun en bougeant entre deux autos. Une Jinx qui tire sur place au bord de sa vague est exactement la cible qu'elle attend.",
+    "Elle engage ton support : elle est au contact de lui, à portée de tes roquettes. Pyromâcheurs sous elle, puis autos sur leur ADC s'il suit, pas sur Leona sous Éclipse."
+  ],
+  "killWindow": [
+    "Lame ratée et Éruption solaire en cooldown : leur botlane n'a plus d'engage. All-in leur ADC avec ton support : contrôle, Pyromâcheurs sur la cible, Zap !, autos.",
+    "Leona prise dans tes Pyromâcheurs loin de son ADC : 1,5 s sans elle. Tourne tes autos vers leur ADC s'il est à portée, elle encaisse trop pour mourir."
+  ],
+  "enemyPlan": "Leona veut un engage sur toi : Lame du zénith à travers tes sbires dès le niveau 2, Bouclier de l'aube pour t'étourdir, puis son ADC tape avec les dégâts de Rayon de soleil. Elle attend que tu sois immobile pour un last-hit ou que tes Pyromâcheurs soient partis. Au 6, Éruption solaire lui donne un engage de plus loin.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son engage, à travers les sbires. Ratée : un peu moins de 12 s au rang 1 pour poke et pousser. Prête : bouge en last-hit, jamais derrière ton support."
+    },
+    {
+      "key": "R",
+      "why": "Étourdissement de 1,75 s au centre, 1 200 de portée. Utilisée, 90 s au rang 1 : poke et pousse, il ne lui reste que la Lame."
+    },
+    {
+      "key": "Q",
+      "why": "L'étourdissement d'1 s qui suit la Lame. Parti, son engage n'est plus qu'un enracinement bref : Fantôme ou Saut éclair te sortent."
+    }
+  ],
+  "mistakes": [
+    "Lancer les Pyromâcheurs pour poke au niveau 3, puis subir Lame et Bouclier sans rien pour l'arrêter : 24 s de cooldown au rang 1.",
+    "Te cacher derrière tes sbires ou ton support contre la Lame : elle traverse tout et enracine le dernier champion touché.",
+    "Vider tes autos sur Leona sous Éclipse pendant que leur ADC te tape : 3 s de résistances, tu perds l'échange."
+  ],
+  "quiz": [
+    {
+      "q": "La Lame du zénith te touche au niveau 3. Que fais-tu pendant l'enracinement ?",
+      "a": "Pyromâcheurs à tes pieds : Leona atterrit dedans. Après son Bouclier de l'aube, elle reste enracinée 1,5 s, et tu recules vers ta tour, au Fantôme si besoin."
+    },
+    {
+      "q": "Leona est à portée de Lame et ton support se tient devant toi. Tu te places derrière lui ?",
+      "a": "Pas en ligne. La Lame traverse les ennemis et enracine le dernier champion touché : derrière ton support, c'est toi. Décale-toi sur le côté."
+    },
+    {
+      "q": "Leona rate sa Lame au niveau 4. Que fais-tu ?",
+      "a": "Tu avances : un peu moins de 12 s sans engage au rang 1. Roquettes sur leur ADC, pousse, et all-in avec ton support si son Bouclier de l'aube est parti aussi."
+    }
+  ],
+  "sources": [
+    "lol-wiki-leona",
+    "wiki-leona-zenith-blade",
+    "yunfang-mobafire-jinx-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-jinx-vs-leona-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

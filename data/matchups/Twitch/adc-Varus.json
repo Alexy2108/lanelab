@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Varus",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane difficile (Wunonn), mais l'un de tes meilleurs winrates (57,2 % sur plus de 1300 parties) : survis à son poke, puis tue-le, il n'a aucun dash.",
+  "keys": [
+    "Ne prends pas trois autos puis un sort : Carquois meurtri (W) empile 3 marques sur toi, et ses sorts les font exploser.",
+    "Pendant qu'il charge Flèche perforante (Q), il est ralenti : écarte-toi de l'axe, puis avance quand elle est partie.",
+    "Chaîne corruptrice (R) partie, il n'a plus de contrôle dur : Embuscade (Q), flanc, Panique (R). Il n'a aucun dash."
+  ],
+  "danger": "Chaîne corruptrice (R) : racine de 2 s, qui se propage à ton support s'il est près de toi. Derrière, Flèche perforante (Q) fait exploser ses marques sur tes PV max.",
+  "window": "Flèche perforante (Q) lancée, ou Chaîne corruptrice (R) partie après le 6 : il n'a plus que ses autos. Dès ton premier objet, sors d'Embuscade sur lui (Wunonn).",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Il tape à 575, toi à 550 : tu perds l'échange aux autos à distance. Ses autos posent jusqu'à 3 marques de Carquois meurtri (W) pendant 6 s, et ses sorts les font exploser.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux, trade court sous Embuscade sur Varus : sans dash, il ne recule qu'à pied.",
+      "Flèche perforante (Q) traverse les sbires et perd des dégâts à chaque ennemi touché : ta vague réduit son poke sans l'arrêter. Pendant la charge, il est ralenti : écarte-toi de son axe.",
+      "Niveaux 3 à 5 : trades courts seulement (Wunonn). Pluie de flèches (E) ralentit dans sa zone et réduit tes soins : sors-en tout de suite, et n'accepte pas d'échange dedans."
+    ],
+    "mid": [
+      "Niveau 6 : Chaîne corruptrice (R) t'immobilise 2 s, puis se propage aux champions proches qui ne sortent pas de la zone. Écarte-toi de ton support dès qu'il est touché.",
+      "Ton 6 et ton premier objet changent la lane : Embuscade par le flanc, Panique (R) à 850 de portée. Varus n'a aucun dash : il ne fuit qu'à pied ou avec Saut éclair.",
+      "Dragons : il poke ton équipe avec Flèche perforante avant le fight. Arrive sous Embuscade par un autre chemin et sors sur lui quand son R est parti."
+    ],
+    "late": [
+      "En teamfight, il poke de loin, puis cherche une Chaîne corruptrice sur un groupe. Tant que son R est disponible, sors d'Embuscade sur un flanc, loin de tes alliés.",
+      "Il est immobile : depuis le camouflage, par son flanc, tu le tues avant qu'il recule. C'est souvent ton premier reset."
+    ]
+  },
+  "trading": [
+    "Bon trade : Flèche perforante partie. Sors d'Embuscade à son contact, autos, Contamination (E), puis recule avant le retour de la flèche.",
+    "Mauvais trade : l'échange aux autos à distance. Il tape de plus loin, et chaque auto pose une marque que ses sorts font exploser.",
+    "Il charge Flèche perforante : il est ralenti de 20 %. Dose de venin (W) sur lui pour le garder lent, ou recule hors de portée, mais jamais dans l'axe.",
+    "Trois marques sur toi : recule 6 s, le temps qu'elles tombent, avant de reprendre un échange."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Q et E partis, Varus sous la moitié de sa vie, contrôle de ton support sur lui. Embuscade, autos, Dose de venin, Contamination : sans dash, il ne fuit pas.",
+    "Niveau 6 : Chaîne corruptrice partie. Embuscade sur le flanc, Panique à 850 de portée, Dose de venin sur sa fuite. Vérifie seulement son Saut éclair."
+  ],
+  "enemyPlan": "Varus veut te poker de loin : Flèche perforante chargée et autos à 575, qui posent des marques que ses sorts font exploser. Il te ralentit avec Pluie de flèches, puis au 6, Chaîne corruptrice t'immobilise 2 s pour le combo de son support. Il sait qu'il n'a aucun dash : il garde son support entre vous deux.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Racine de 2 s qui se propage aux champions proches. Partie, il n'a plus de contrôle dur : ton all-in passe."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke principal. Partie, avance pour farmer et trader avant son retour."
+    },
+    {
+      "key": "E",
+      "why": "Zone qui ralentit et réduit tes soins. Partie, il ne peut plus te ralentir pendant ton entrée ou ta fuite."
+    }
+  ],
+  "mistakes": [
+    "Trader aux autos à distance : il tape plus loin que toi, et ses marques explosent sur tes PV max.",
+    "Rester à côté de ton support quand Chaîne corruptrice le touche : elle se propage, et elle vous immobilise d'un coup.",
+    "Fuir en ligne droite pendant qu'il charge Flèche perforante : elle porte de plus en plus loin. Écarte-toi de l'axe."
+  ],
+  "quiz": [
+    {
+      "q": "Chaîne corruptrice (R) touche ton support à côté de toi. Que fais-tu ?",
+      "a": "Tu t'écartes tout de suite : la chaîne se propage aux champions proches qui ne sortent pas de la zone dans les 2 s. Sinon, elle vous immobilise d'un coup."
+    },
+    {
+      "q": "Varus charge Flèche perforante (Q). Qu'est-ce que ça change ?",
+      "a": "Il est ralenti de 20 % pendant la charge, et la portée grandit avec elle. Écarte-toi de l'axe, puis avance quand la flèche est partie."
+    },
+    {
+      "q": "Pourquoi la lane tourne-t-elle après ton 6 et ton premier objet ?",
+      "a": "Varus vit sur ses dégâts du début (Wunonn). Ensuite, sors d'Embuscade sur son flanc : sans dash, il ne fuit qu'à pied ou avec Saut éclair."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-varus"
+  ]
+}

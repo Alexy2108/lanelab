@@ -116,7 +116,7 @@
     {
       "id": "lethal-tempo-domination",
       "name": "Tempo mortel (Domination)",
-      "when": "Contre un support mage fragile : Lux, Xerath, Brand, Zyra, Vel'Koz, Seraphine. Ruée offensive ajoute des dégâts bruts à chaque sortie de camouflage, Chasseur de trésors paie ta lane gagnée.",
+      "when": "Contre un support mage fragile : Lux, Xerath, Brand, Zyra, Vel'Koz, Seraphine, Karma. Ruée offensive ajoute des dégâts bruts à chaque sortie de camouflage, Chasseur de trésors paie ta lane gagnée.",
       "primaryTree": "Précision",
       "keystone": "Tempo mortel",
       "primary": ["Triomphe", "Légende : alacrité", "Coup de grâce"],
@@ -242,7 +242,7 @@
       { "champion": "Braum", "why": "46,5 % sur plus de 2000 parties, ton pire support courant, extrême pour Wunonn. Incassable intercepte tes attaques et ses Coups étourdissants t'étourdissent vite." },
       { "champion": "Alistar", "why": "48,3 % sur plus de 2000 parties, et l'un des supports les plus joués. Coup de tête est ciblé : il te charge et te projette sans skillshot à esquiver, et tu n'as aucun dash." },
       { "champion": "Rakan", "why": "48,1 % sur près de 1500 parties. Entrée triomphale le fait foncer de loin sur toi, Danse ultime charme, et son bouclier protège son ADC de ton entrée." },
-      { "champion": "Corki", "why": "49,2 % sur 3000 parties, ton ADC courant le plus dur selon Skill-Capped (47,4 %) et Wunonn. Son poke gagne la lane et Valkyrie le sort de ton all-in." },
+      { "champion": "Corki", "why": "49,2 % sur 3000 parties, ton ADC courant le plus dur selon Skill-Capped et Wunonn. Son poke gagne la lane et Valkyrie le sort de ton all-in." },
       { "champion": "Nilah", "why": "45,2 %, ton pire ADC dans les stats, extrême pour Wunonn. Voile de liesse esquive tes attaques de base pendant son all-in. Rare : à bannir si tu la crains." }
     ]
   },

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Seraphine",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile (54,6 %) : ton Tourbillon de lame (W) bloque son Battement (E) et son Bis (R), et elle n'a aucun dash. Esquive son poke, puis saute-lui dessus.",
+  "keys": [
+    "Garde Tourbillon de lame (W) pour Battement (E) ou Bis (R) : bloqués, elle n'a plus aucun contrôle.",
+    "Son E parti (11 s de cooldown), elle est à toi : Charge sauvage (E) sur elle, Panache (Q), autos. Elle n'a qu'un bouclier.",
+    "Ne te mets jamais dans l'axe d'un champion entre elle et toi : Bis repart de chaque champion touché, même de ton support."
+  ],
+  "danger": "Battement (E) doublé par Présence sur scène (P) : le premier te ralentit, le second t'enracine. Au 6, son Bis (R) te charme et coupe ta Gâchette infernale (R).",
+  "window": "Battement parti : un peu moins de 11 s sans contrôle hors de son ultime. Après le 6, son Bis parti (160 s au rang 1) : plus rien chez elle ne coupe ta Gâchette.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle poke avec Note aiguë (Q), une zone qui tombe après un court délai. Bouge dès que tu vois le sort partir et farm au Panache (Q). Ne gaspille pas ton W sur ce poke.",
+      "Regarde son passif : tous les trois sorts, le suivant part deux fois, et son premier sort de la partie aussi. Battement (E) doublé te ralentit puis t'enracine plus d'une seconde. Passif chargé, reste hors de sa ligne.",
+      "Course au niveau 2 : elle n'a aucun dash et peu de PV. Si vous arrivez au 2 en premier, Charge sauvage (E) sur elle quand son E est parti, Panache, autos : son ADC doit choisir entre la sauver et perdre la vague.",
+      "Niveau 3 : avec Tourbillon de lame (W), avance plus franchement. Son E et son Q sont des projectiles : ton W les détruit, il couvre ton entrée."
+    ],
+    "mid": [
+      "Niveau 6 : Bis (R) part à 1300 et repart de chaque champion qu'il touche, allié comme ennemi. Si ton support ou son ADC est devant toi, le charme peut arriver de très loin. Tourbillon quand il passe.",
+      "Son ambiophonique (W) donne bouclier et vitesse à son équipe, 22 s de cooldown. Si elle l'active quand tu entres, recule 2 ou 3 s le temps que le bouclier tombe, puis reviens.",
+      "Elle reste derrière sa vague pour poker. Si ton support a un engage, c'est elle qu'il doit viser : ton passif te fait sauter dessus, et elle n'a ni dash ni contrôle pour s'en sortir.",
+      "Avant un dragon, elle pose sa zone et son Battement à travers le mur. Passe par le côté, et garde ton W pour le moment où son ultime part sur ton équipe."
+    ],
+    "late": [
+      "En teamfight, son Bis traverse tout le monde et peut charmer cinq personnes. Garde ton W pour lui tant qu'elle l'a, et ne te place pas derrière ton tank dans son axe.",
+      "Elle est la cible la plus facile de leur backline : aucun dash, peu de PV. Si son ultime est parti, Charge sauvage sur elle, kill, et ta Charge rechargée t'emmène sur la suivante."
+    ]
+  },
+  "trading": [
+    "Trade gagnant : elle vient de lancer son E sur la vague ou dans le vide. Charge sauvage sur elle, Panache, auto. Elle n'a ni dash ni contrôle de base pendant un peu moins de 11 s.",
+    "Trade perdant : rester dans la zone de Note aiguë et dans la ligne de Battement pour un last-hit. Recule d'un pas quand elle lance un sort sur la vague.",
+    "Son bouclier dure 2,5 s : ne lance pas ton combo dedans. Attends qu'il tombe, ou force-le d'abord avec un Panache, puis entre.",
+    "Panache porte à 950, son Q à 900 : tu peux la toucher depuis le bord de sa zone. Pose-le quand elle avance pour lancer sa note."
+  ],
+  "killWindow": [
+    "Son E parti et elle à portée de Charge sauvage (600) : auto, E, Q, auto. Sans dash ni contrôle de base, seul son bouclier la protège, et il ne dure que 2,5 s.",
+    "Niveau 6 : son Bis lancé ou bloqué par ton W, ton rang S monté. Gâchette sur elle et son ADC : elle n'a plus de charme pour t'arrêter."
+  ],
+  "enemyPlan": "Séraphine veut te poker à distance avec Note aiguë, puis doubler son Battement grâce à son passif pour t'enraciner et laisser son ADC te tuer. Elle garde Son ambiophonique pour couper ton all-in avec un bouclier. Au 6, elle attend ta Charge sauvage pour te charmer avec Bis et arrêter ta Gâchette.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle de base : ralentissement, puis racine s'il est doublé. Parti ou bloqué, il revient en 11 s : entre sur elle."
+    },
+    {
+      "key": "R",
+      "why": "Charme à longue portée qui coupe ta Gâchette. Tant qu'elle l'a, garde ton Tourbillon pour lui."
+    },
+    {
+      "key": "W",
+      "why": "Bouclier et vitesse pour son équipe. Actif, recule 2 à 3 s : ton combo part dans le bouclier."
+    }
+  ],
+  "mistakes": [
+    "Lancer Tourbillon de lame sur Note aiguë : son Battement arrive juste après, et tu n'as plus rien pour le bloquer.",
+    "Entrer sur son ADC alors que Bis est disponible : elle te charme en pleine Gâchette, et ton ultime s'arrête.",
+    "La laisser poker sans jamais la punir : elle n'a aucun dash, chaque E raté doit te donner un trade."
+  ],
+  "quiz": [
+    {
+      "q": "Séraphine lance Battement (E) avec son passif chargé. Que se passe-t-il si tu ne fais rien ?",
+      "a": "Le sort part deux fois : le premier te ralentit, et le second t'enracine parce que le premier t'a ralenti. Bloque-le avec Tourbillon de lame (W) ou sors de la ligne."
+    },
+    {
+      "q": "Ton support est entre Séraphine et toi au niveau 6. Pourquoi c'est dangereux ?",
+      "a": "Bis (R) repart de chaque champion touché, allié comme ennemi. Il touche ton support puis continue jusqu'à toi. Sors de l'axe ou garde ton W pour lui."
+    },
+    {
+      "q": "Elle vient de rater son E. Quelle est ta cible ?",
+      "a": "Elle. Pendant un peu moins de 11 s, elle n'a ni contrôle de base ni dash, seulement un bouclier de 2,5 s. Charge sauvage sur elle, Panache, autos."
+    }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "mobafire-saiyan-samira",
+    "lolalytics-emerald-plus",
+    "lol-wiki-seraphine",
+    "lol-wiki-samira"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Xayah",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Ton pire matchup ADC courant (46,6 %). Ses plumes rappelées t'enracinent, son ultime esquive ta Gâchette : joue autour de son E et de son R.",
+  "keys": [
+    "Ne te place jamais entre Xayah et ses plumes au sol : Appel des lames (E) les rappelle et 3 plumes t'enracinent.",
+    "Garde Tourbillon de lame (W) pour son rappel : il détruit les plumes qui passent sur toi, pas de racine.",
+    "Pas de Gâchette infernale (R) tant qu'elle a Rafale de plumes (R) : elle devient impossible à cibler pendant 1,5 s."
+  ],
+  "danger": "Appel des lames (E) après ta Charge sauvage : 3 plumes qui te traversent t'enracinent 1,25 s, sans dash pour sortir. Avec Rafale de plumes (R), elle esquive ta Gâchette.",
+  "window": "Plumes rappelées (un peu moins de 12 s au rang 1) ou disparues du sol (6 s), et Rafale de plumes partie : ni racine ni esquive. Entre avec ton support.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : sa portée d'attaque est de 525, la tienne de 500. Ses Dagues jumelles (Q) et ses autos renforcées par Plumes perçantes (P) plantent des plumes au sol. Regarde où elles tombent avant chaque pas.",
+      "Course au niveau 2 : si ton support a un engage et que vous arrivez au 2 en premier, suis son contrôle tant qu'elle n'a pas de plumes derrière toi. Avec son E et 3 plumes alignées, elle enracine ton support ou toi.",
+      "Ses plumes restent 6 s au sol. Quand elles disparaissent sans être rappelées, elle n'a plus de racine : c'est le moment d'avancer et de poser ton Panache (Q).",
+      "Niveau 3 : prends Tourbillon de lame (W) et garde-le pour son Appel des lames (E). Si tu le bloques, elle reste sans racine pendant tout son cooldown."
+    ],
+    "mid": [
+      "Niveau 6 : Rafale de plumes (R) la rend impossible à cibler 1,5 s, elle peut bouger pendant ce temps, puis 5 plumes tombent en cône devant elle. Elle la garde pour ta Gâchette, ne la lance pas avant.",
+      "Monte ton rang S sans ultime : chaque coup rafraîchit tes rangs pour 6 s. S'il faut, laisse-la utiliser son R sur ton combo, attends qu'elle retombe, puis Gâchette.",
+      "Avec Rakan, son engage te projette et coupe ta Gâchette, et il la rejoint d'un saut pour la protéger. Compte ses deux sorts de contrôle avant d'entrer.",
+      "Après son ultime, elle n'a plus d'esquive pendant plus de deux minutes au rang 1. C'est ta lane : force chaque fight dès que son E est parti."
+    ],
+    "late": [
+      "En teamfight, elle kite derrière sa frontline avec Plumage mortel (W) et laisse des lignes de plumes au sol. Entre par le côté, pas en traversant ces lignes.",
+      "Si tu entres sur elle, attends son Rafale de plumes : lance ta Charge sauvage et ton combo sans ultime, regarde-la sauter, puis Gâchette quand elle retombe, ou passe sur une autre cible."
+    ]
+  },
+  "trading": [
+    "Trade perdant : la suivre en passant au-dessus de ses plumes. Elle les rappelle, la racine te tient 1,25 s, et son support tape sans que tu puisses répondre.",
+    "Trade gagnant : son E vient de partir, sur la vague ou dans le vide. Avance, Panache, auto, Charge sauvage si ton support suit : pendant un peu moins de 12 s au rang 1, elle n'a plus de racine.",
+    "Ton Tourbillon détruit ses Dagues jumelles, ses autos et les plumes rappelées. Ne le gaspille pas sur les dagues : la vraie menace, c'est le rappel.",
+    "Elle a plus de portée que toi. Ne reste pas à 500-525 à échanger des autos : tu entres sur un E parti, ou tu restes à distance de Panache."
+  ],
+  "killWindow": [
+    "Son E en cooldown et peu de plumes au sol, son ultime parti, un contrôle de ton support : auto, Charge sauvage, Panache, auto, Gâchette. Elle n'a plus d'esquive.",
+    "Elle utilise Rafale de plumes pour esquiver ton support et retombe à mi-vie : son ultime est en cooldown pour plus de deux minutes au rang 1, c'est le moment de l'all-in complet."
+  ],
+  "enemyPlan": "Xayah sème des plumes avec ses dagues et ses autos, puis attend que tu passes entre elle et ses plumes, ou que tu dashes sur elle. Appel des lames t'enracine sans fuite possible. Quand tu lances ta Gâchette, elle saute avec Rafale de plumes, intouchable, et retombe avec 5 plumes de plus à rappeler sur toi.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Son esquive : impossible à cibler pendant 1,5 s. Tant qu'elle l'a, pas de Gâchette sur elle."
+    },
+    {
+      "key": "E",
+      "why": "Sa seule racine, 3 plumes minimum. Partie, elle n'a plus de contrôle pendant un peu moins de 12 s au rang 1 : avance."
+    },
+    {
+      "key": "W",
+      "why": "Vitesse d'attaque et de déplacement. Active, elle gagne le duel aux autos et te kite : recule jusqu'à la fin."
+    }
+  ],
+  "mistakes": [
+    "Lancer la Gâchette alors que Rafale de plumes est disponible : elle saute, ta Gâchette part dans le vide et elle te rappelle ses plumes dessus.",
+    "Charge sauvage sur elle au milieu de ses plumes : tu te fais enraciner sans dash pour sortir.",
+    "Utiliser Tourbillon de lame contre ses dagues au niveau 3 : il te manque quand elle rappelle ses plumes."
+  ],
+  "quiz": [
+    {
+      "q": "Xayah rappelle ses plumes avec Appel des lames (E) et elles vont te traverser. Que fais-tu ?",
+      "a": "Tourbillon de lame (W) au moment du rappel. Les plumes rappelées sont des projectiles : ton W les détruit, et sans 3 plumes qui te touchent, pas de racine."
+    },
+    {
+      "q": "Tu as le rang S et elle a encore Rafale de plumes (R). Tu lances la Gâchette ?",
+      "a": "Non. Elle devient impossible à cibler pendant 1,5 s et peut bouger. Continue ton combo sans ultime, laisse-la sauter, puis lance la Gâchette quand elle retombe. Chaque coup garde tes rangs 6 s."
+    },
+    {
+      "q": "Combien de temps ses plumes restent-elles au sol, et pourquoi c'est utile ?",
+      "a": "6 secondes. Quand elles disparaissent sans rappel, elle n'a plus de racine possible jusqu'à ses prochaines plumes : avance à ce moment-là."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "eneshan-mobafire-samira-s16",
+    "mobafire-saiyan-samira",
+    "lol-wiki-xayah",
+    "lol-wiki-samira"
+  ]
+}

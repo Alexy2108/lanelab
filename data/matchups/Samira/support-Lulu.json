@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Lulu",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré, winrate un peu sous ta moyenne (50 %) : sa métamorphose et son ultime coupent ta Gâchette. Bloque ou attends la métamorphose, puis entre.",
+  "keys": [
+    "Fantaisie (W) te désarme et coupe ta Gâchette : pas de ruée sur eux tant qu'elle l'a, ou Tourbillon de lame (W) en entrant.",
+    "Elle lance Fantaisie sur son ADC pour la vitesse ? Recule le temps du buff, puis entre : 18 s sans métamorphose.",
+    "Au 6, Croissance prodigieuse (R) sur ta cible te projette. Attends qu'elle parte avant ta Gâchette."
+  ],
+  "danger": "Fantaisie (W) quand tu passes ta Charge sauvage (E) : 1,2 s de métamorphose au rang 1, Gâchette coupée, au milieu d'eux. Au 6, Croissance prodigieuse (R) la coupe aussi.",
+  "window": "Métamorphose utilisée (18 s), sur toi, ton support ou son ADC : entre avant son retour. À partir du 6, attends aussi son ultime (120 s au rang 1).",
+  "setup": {
+    "runes": "conqueror-inspiration",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Lulu et Pix tapent fort aux autos, et Duo éclatant (Q) ralentit de 80 % en déclin. Ne reste pas à sa portée d'auto (550) pour un sbire : farm au Panache (Q).",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, entre en deuxième, une fois que Lulu a lancé sa métamorphose ou son bouclier.",
+      "Niveau 3 : Tourbillon de lame (W) détruit la métamorphose et le Duo éclatant. La métamorphose part très vite : lance le Tourbillon juste avant d'arriver sur eux, pas en réaction.",
+      "Pix à la rescousse ! (E) met un bouclier de 2,5 s sur son ADC : il absorbe ton premier burst. Entre quand il est parti, ou garde tes coups pour après."
+    ],
+    "mid": [
+      "Niveau 6 : Croissance prodigieuse (R) donne des PV bonus à son ADC pendant 7 s et projette 1 s tous les ennemis autour de lui. Pendant ta Gâchette, c'est la fin de tes tirs.",
+      "Tant qu'elle a métamorphose et ultime, ne force pas : monte le S au Panache sur elle et attends qu'elle dépense un des deux sur ton support.",
+      "Elle n'a aucun dash. Quand elle avance pour un Q ou pour suivre son ADC, c'est la cible la plus fragile : tue-la d'abord, le reset de Charge sauvage (E) t'amène sur l'ADC.",
+      "Son ADC boosté par vitesse, bouclier et ultime gagne les dragons pris de face. Joue l'objectif quand son ultime est en cooldown."
+    ],
+    "late": [
+      "En teamfight, Lulu reste à côté de son ADC et garde métamorphose et ultime pour toi. Laisse ton engage ou ton tank les attirer, puis entre.",
+      "Son ADC est sous son ultime ? Change de cible : ses PV bonus ne durent que 7 s. Va sur le mid ou sur Lulu, puis reviens sur l'ADC."
+    ]
+  },
+  "trading": [
+    "Trade quand la métamorphose est partie : Panache, auto, Panache, recule. Avec la métamorphose disponible, pas de Charge sauvage sur eux.",
+    "Duo éclatant ralentit de 80 % sur 2 s en déclin : s'il te touche, ne commence pas de trade, recule.",
+    "Fantaisie sur son ADC lui donne vitesse d'attaque et de déplacement pendant 3 à 4 s : il gagne ce trade. Recule, puis reviens, la métamorphose est partie."
+  ],
+  "killWindow": [
+    "Avant le 6 : métamorphose partie et ton support contrôle l'un des deux. Lulu n'a aucun autre contrôle dur.",
+    "Après le 6 : métamorphose et ultime partis. Tue Lulu si elle est la plus proche, puis Charge sauvage rechargée sur l'ADC et nouvelle Gâchette."
+  ],
+  "enemyPlan": "Lulu veut user ta vie aux niveaux 1 à 3 avec ses autos, Pix et Duo éclatant, puis rendre son ADC intouchable : bouclier, vitesse, ultime. Elle garde Fantaisie pour ta Charge sauvage : la métamorphose te désarme et coupe ta Gâchette. Au 6, Croissance prodigieuse sur son ADC projette tout ce qui l'entoure, et tu es la première cible.",
+  "track": [
+    { "key": "W", "why": "Sa métamorphose coupe ta Gâchette. Partie (18 s), sur qui que ce soit, tu peux entrer." },
+    { "key": "R", "why": "Projette tout autour de son ADC. Tant qu'elle l'a, ne lance pas la Gâchette au contact de sa cible." },
+    { "key": "E", "why": "Bouclier de 2,5 s sur son ADC. Parti, ton burst le touche vraiment." }
+  ],
+  "mistakes": [
+    "Charge sauvage sur l'ADC alors qu'elle a sa métamorphose : 1,2 s sans attaquer ni lancer de sort, au milieu d'eux.",
+    "Lancer la Gâchette au contact d'une cible qui peut recevoir son ultime : projection, et tes tirs s'arrêtent.",
+    "Trader contre un ADC sous Fantaisie : il a la vitesse pour 3 à 4 s. Recule d'abord, entre après."
+  ],
+  "quiz": [
+    { "q": "Lulu lance Fantaisie (W) sur son ADC pour trader. Que fais-tu ?", "a": "Tu recules le temps du buff, puis tu entres : elle n'a plus de métamorphose pendant 18 s." },
+    { "q": "Pourquoi sa métamorphose coupe-t-elle ta Gâchette infernale (R) ?", "a": "Elle te désarme et t'empêche de lancer des sorts. Le désarmement arrête la Gâchette, comme un étourdissement." },
+    { "q": "Niveau 9, tu vas entrer sur l'ADC et Lulu a encore son ultime. Que fais-tu ?", "a": "Tu attends qu'elle le lance, ou tu vises une autre cible. Sur ta cible, il te projette et coupe la Gâchette, et ses PV bonus durent 7 s." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "eneshan-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-lulu",
+    "wiki-samira-inferno-trigger",
+    "wiki-samira-blade-whirl"
+  ]
+}

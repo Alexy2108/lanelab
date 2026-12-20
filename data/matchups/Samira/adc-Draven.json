@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Draven",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : Draven gagne les trades et la lane avec ses haches, toi le fight long et la suite (52,6 %). Survis aux niveaux 1 à 3, entre après sa Division (E).",
+  "keys": [
+    "Niveaux 1 à 3 : ne réponds pas à ses haches aux autos. Farm au Panache (Q) et laisse-lui des sbires plutôt que tes PV.",
+    "Garde Tourbillon de lame (W) pour Division (E) : ses haches de côté te repoussent et coupent ta ruée comme ta Gâchette.",
+    "Entre quand Division est partie (16 s au rang 1) et que ton support a un contrôle : sans dash, il ne fuit qu'à pied."
+  ],
+  "danger": "Division (E) pendant ta Charge sauvage (E) ou ta Gâchette infernale (R) : elle te repousse, coupe les deux, et ses haches te finissent au contact.",
+  "window": "Division partie (16 s au rang 1) ou hache ratée : il perd ses dégâts et le reset de Pulsion sanguinaire (W). Avec un contrôle de ton support, c'est l'all-in.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": [
+      "flash",
+      "exhaust"
+    ],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Coques en acier à la place des Jambières gloutonnes si tu perds la lane : le guide les prévoit contre Draven, dont les haches sont des autos."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550 avec Hache tournoyante (Q), toi à 500, et ses haches font bien plus mal que tes autos. Last-hit au Panache (Q, 950 de portée) et recule quand il avance.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : ses haches poussent vite, il y arrive souvent avant vous. Avec Leona, Nautilus ou Thresh à côté de lui, recule derrière ta vague.",
+      "Il doit marcher sur l'endroit où retombe sa hache pour la rattraper : sa route devient prévisible. C'est le moment de ton Panache, pas quand il t'attend à portée d'auto.",
+      "Niveau 3 : Tourbillon de lame (W) détruit ses haches et Division (E) au contact. Avec lui en main et sa Division partie, l'all-in avec ton support devient jouable."
+    ],
+    "mid": [
+      "Niveau 6 : Volée mortelle (R) traverse la carte, revient vers lui après avoir touché un champion, et exécute selon ses effets Adoration. À bas PV, rentre au lieu de farmer sous ta tour.",
+      "Tant qu'il a Division, monte le rang S à distance (Panache, auto, Panache) sans Charge sauvage. Elle partie, Charge sauvage puis Gâchette : il ne fuit qu'avec Pulsion sanguinaire (W) ou Saut éclair.",
+      "Il pousse fort pour prendre les plaques : appelle ton jungler. Sans dash, il sort mal d'un gank, et chaque mort lui coûte la moitié de ses effets Adoration.",
+      "Tourbillon détruit aussi Volée mortelle. Garde-le pour elle quand tu fuis à bas PV, pour Division quand tu entres : il ne couvre pas les deux."
+    ],
+    "late": [
+      "En teamfight, il reste derrière sa frontline et garde Division pour ta ruée. Attends qu'elle parte sur un autre, ou détruis-la avec ton Tourbillon juste avant d'entrer.",
+      "Ses haches le forcent à se placer là où elles retombent. Entre par le côté quand il marche vers une hache, Division partie : tu sais où il sera au moment de ta ruée."
+    ]
+  },
+  "trading": [
+    "Trade perdant : auto contre auto quand il a ses haches. Ses dégâts de base dépassent les tiens en début de lane, chaque échange court lui profite.",
+    "Trade correct : Panache quand il avance pour rattraper une hache ou prendre un sbire, puis recule avant d'entrer dans sa portée d'auto.",
+    "Échange long à partir du niveau 3, Division partie : ton vol de vie et Conquérant tiennent, et ton Tourbillon détruit ses haches au milieu du fight.",
+    "Fatigue sur lui dès qu'il lance Pulsion sanguinaire pour t'engager : ralenti et privé d'une partie de ses dégâts, il perd l'échange qu'il croyait gagné."
+  ],
+  "killWindow": [
+    "Division partie, ton support contrôle Draven : auto (ton passif saute sur lui), Charge sauvage, Panache, auto. Sans dash, il ne fuit qu'avec Pulsion sanguinaire ou Saut éclair.",
+    "Niveau 6 : rang S monté, Division partie ou détruite, lui sous mi-vie. Gâchette pendant ta ruée, Fatigue s'il se retourne pour l'échange.",
+    "Il rate une hache en plein fight : moins de dégâts et pas de reset de Pulsion sanguinaire. Si sa Division est partie, insiste."
+  ],
+  "enemyPlan": "Draven veut gagner la lane tout de suite : haches aux niveaux 1 à 3, vague poussée, plaques, et un all-in au niveau 2 avec un support d'engage. Il garde Division pour te repousser quand tu entres et couper ta ruée ou ta Gâchette. Chaque kill lui rapporte de l'or selon ses effets Adoration : il veut te tuer tôt, puis te finir de loin avec Volée mortelle.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Repousse, ralentit, coupe ta ruée et ta Gâchette. Partie, 16 s au rang 1 sans rien pour stopper ton entrée : c'est ta fenêtre."
+    },
+    {
+      "key": "Q",
+      "why": "Ses haches font ses dégâts. Une hache ratée le laisse plus faible et sans reset de Pulsion sanguinaire : avance."
+    },
+    {
+      "key": "R",
+      "why": "Exécute selon ses effets Adoration, de n'importe où. Prête, ne reste pas en lane à bas PV et garde ton Tourbillon pour elle."
+    }
+  ],
+  "mistakes": [
+    "Répondre à ses haches aux autos aux niveaux 1 à 3 : il gagne chaque échange et tu arrives au 6 sans PV.",
+    "Entrer avec Charge sauvage quand Division est disponible : elle te repousse au milieu de la ruée et ta Gâchette ne part jamais.",
+    "Rester en lane à bas PV après son 6 : Volée mortelle t'exécute de loin dès que tes PV passent sous son seuil d'Adoration."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6, tu as le rang S, Draven a encore Division (E). Tu entres ?",
+      "a": "Non. Division te repousse et coupe ta Charge sauvage comme ta Gâchette. Attends qu'elle parte, ou garde ton Tourbillon de lame pour la détruire juste avant d'entrer."
+    },
+    {
+      "q": "Quels sorts de Draven ton Tourbillon de lame (W) détruit-il ?",
+      "a": "Ses haches (ses autos), Division et Volée mortelle : ce sont des projectiles. Il ne dure que 0,75 s, donc choisis : Division quand tu entres, Volée mortelle quand tu fuis."
+    },
+    {
+      "q": "Niveau 2, Draven et Leona y arrivent avant vous. Que fais-tu ?",
+      "a": "Tu recules derrière ta vague. Sans Tourbillon, rien n'arrête la Lame du zénith, et ses haches tuent vite. Ton combat commence au niveau 3, Tourbillon en main."
+    }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "sheriff-mobafire-samira-25-11",
+    "lolalytics-emerald-plus",
+    "mobalytics-samira-vs-draven-26-24",
+    "lol-wiki-draven",
+    "lol-wiki-dash",
+    "wiki-samira-blade-whirl"
+  ]
+}
