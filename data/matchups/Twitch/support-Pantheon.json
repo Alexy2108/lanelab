@@ -11,7 +11,7 @@
     "Égide impénétrable (E) levée face à toi : n'attaque pas de face pendant 1,5 s. Recule, ou tape l'ADC.",
     "W parti : un peu moins de 13 s au rang 1. Sors d'Embuscade (Q) sur l'ADC et trade avant son retour."
   ],
-  "danger": "Assaut martial (W) : il se rue sur toi et t'étourdit 1 s, puis Lance astrale (Q) et ses autos, triples avec son passif. Avec celles de son ADC, tu meurs dès le niveau 2.",
+  "danger": "Assaut martial (W) : il se rue sur toi et t'étourdit 1 s, puis Lance astrale (Q) et une auto triple si son passif est chargé. Avec son ADC, tu meurs dès le niveau 2.",
   "window": "Assaut martial (W) lancé sur ton support ou pour roam : un peu moins de 13 s au rang 1 sans étourdissement. Trade sur l'ADC, hors de portée de Pantheon.",
   "setup": {
     "runes": "lethal-tempo",
@@ -32,7 +32,7 @@
     "mid": [
       "Niveau 6 : Météore (R) le fait disparaître puis retomber sur une zone, souvent pour roam vers le mid. S'il quitte la lane, ping ton mid, et garde en tête qu'il peut retomber sur toi.",
       "Quand il roam, son ADC n'a plus d'étourdissement à côté de lui. Embuscade, Panique (R) à 850 de portée, et prends les plaques avec ton support.",
-      "Plus la partie avance, plus les stats parlent pour toi (54 %). Dès ton premier objet, joue les escarmouches 2v2 une fois son W parti.",
+      "Les stats sont pour toi (54 %) malgré sa lane : dès ton premier objet, joue les escarmouches 2v2 une fois son W parti.",
       "Dragons : il engage avec Assaut martial ou retombe avec Météore. Arrive sous Embuscade par un autre chemin, et ne sors qu'après son W sur ta frontline."
     ],
     "late": [
@@ -76,8 +76,8 @@
       "a": "Tu arrêtes d'attaquer de face : elle bloque les dégâts venant de sa direction pendant 1,5 s. Recule ou tape l'ADC, puis reprends quand elle tombe."
     },
     {
-      "q": "À quelle distance de lui rester tant qu'Assaut martial (W) est disponible ?",
-      "a": "Plus de 600 unités, sa portée. Tu tapes à 550 : tu ne peux pas le frapper sans entrer dans sa zone, alors tape l'ADC."
+      "q": "Assaut martial (W) est prêt et un sbire à last-hit meurt à 500 de Pantheon. Tu y vas ?",
+      "a": "Non. Reste à plus de 600 unités, sa portée : un sbire ne vaut pas l'étourdissement et le combo des deux. Tape l'ADC de loin, ou attends que son W parte."
     },
     {
       "q": "Niveau 6, Pantheon disparaît de la lane. Que fais-tu ?",

@@ -7,11 +7,11 @@
   "difficulty": 1,
   "verdict": "Facile en lane : aucun dash, et son camouflage n'est pas une fuite. Winrate moyen (51 %) : après le 6, il te kite de loin. Tue-le avant.",
   "keys": [
-    "Dès son niveau 3, garde Tourbillon de lame (W) pour Dose de venin (W) : sans son ralentissement, il ne peut ni te kiter ni fuir.",
+    "Dès son niveau 3, garde Tourbillon de lame (W) pour Dose de venin (W) : sans son ralentissement, il ne te tient plus à distance.",
     "Il sort du camouflage pour taper : Embuscade (Q) est en cooldown 16 s à partir de là. Sans dash, il ne fuit qu'avec Saut éclair.",
     "Balise de contrôle dans le buisson de lane dès ton premier retour : elle révèle son camouflage et coupe ses entrées de flanc."
   ],
-  "danger": "Panique (R) dès le 6 : +300 de portée pendant 6 s, des carreaux qui traversent tout. Avec Dose de venin (W) qui te ralentit, il te tient à 850 et te finit.",
+  "danger": "Panique (R) dès le 6 : +300 de portée pendant 6 s, des carreaux qui traversent tes sbires. Avec Dose de venin (W) qui te ralentit, il te tient à 850 et te finit.",
   "window": "Niveaux 2 à 5, juste après sa sortie de camouflage ou sa Dose de venin bloquée. Après le 6, entre une fois Panique partie ou sur un contrôle de ton support.",
   "setup": {
     "runes": "conqueror",
@@ -22,9 +22,9 @@
   "phases": {
     "early": [
       "Niveau 1 : il prend souvent Embuscade (Q) pour la vitesse d'attaque qu'elle donne pendant 6 s à la sortie. Il se camoufle après 1 s de délai : s'il disparaît dans le buisson, recule hors de sa portée de 550.",
-      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il est faible et sans dash. Si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Panache (Q), auto.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il est faible et sans dash. Si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Panache (Q), auto.",
       "Niveau 3 : il prend Dose de venin (W), toi Tourbillon de lame (W). Le Tourbillon détruit la fiole en vol : pas de ralentissement, pas de cumuls. Dès qu'elle est bloquée ou gâchée, all-in.",
-      "Son camouflage ne le cache pas d'un champion ennemi à moins de 500 avec ligne de vue. Une Balise de contrôle le révèle aussi : pose-la dans le buisson de lane au premier retour."
+      "Son camouflage ne le cache pas de toi ni de tes alliés à moins de 500, avec ligne de vue. Une Balise de contrôle le révèle aussi : pose-la dans le buisson de lane au premier retour."
     ],
     "mid": [
       "Niveau 6 : Panique (R) le fait tirer à 850 pendant 6 s, et chaque carreau traverse tous les ennemis de la ligne. Ne te place pas dans l'axe de tes sbires ou de ton support quand il la lance.",
@@ -33,25 +33,25 @@
       "Avant chaque dragon, il arrive camouflé par le flanc. Une Balise de contrôle à l'entrée de la rivière le révèle : avance derrière elle, pas devant."
     ],
     "late": [
-      "En teamfight, il ouvre Panique depuis le camouflage, sur le flanc. Garde Charge sauvage pour lui : sans dash ni bouclier, il meurt dans ta Gâchette infernale (R) dès que tu l'atteins.",
+      "En teamfight, il ouvre Panique depuis le camouflage, sur le flanc. Garde Charge sauvage pour lui : sans dash ni bouclier dans son kit, il fond dans ta Gâchette infernale (R) une fois atteint.",
       "Il tire de plus loin que ta ruée (600) pendant son ultime. Monte ton rang S sur sa frontline, attends qu'un allié le révèle ou le force à reculer, puis entre par le côté."
     ]
   },
   "trading": [
     "Trade court au Panache (Q, 950 de portée) quand il avance pour un sbire : il tape à 550, toi à 500, et Panache te laisse taper puis reculer sans prendre ses autos.",
     "Pas de trade long aux autos : chaque auto pose un cumul de Venin mortel (P), des dégâts bruts, et Contamination (E) les fait exploser. Trade court, ou all-in jusqu'au kill.",
-    "Contamination ne se bloque pas. Ton Tourbillon de lame (W) détruit ses autos et sa fiole, pas les cumuls déjà posés : avec 4 ou 5 cumuls sur toi, recule avant l'explosion.",
-    "Twitch AP est plus dur : sa Dose de venin (W) devient sa vraie source de dégâts. Garde ton Tourbillon pour elle et rien d'autre."
+    "Contamination ne se bloque pas et touche jusqu'à 1200. Ton Tourbillon de lame (W) détruit ses autos et sa fiole, pas les cumuls déjà posés : avec 4 ou 5 cumuls sur toi, ne prends plus d'autos, chaque cumul grossit l'explosion.",
+    "Dose de venin (W) pose jusqu'à 4 cumuls par lancer, à l'impact puis par sa flaque de 3 s. Détruite par ton Tourbillon avant de tomber, elle ne pose rien : garde-le pour elle."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : Embuscade en cooldown ou Dose de venin bloquée. Charge sauvage, Panache, autos : il n'a aucun dash, seul Saut éclair le sauve.",
+    "Niveaux 2 à 5 : Embuscade en cooldown ou Dose de venin bloquée. Charge sauvage, Panache, autos : il n'a aucun dash, et sans son support, seul Saut éclair le sauve.",
     "Niveau 6 et plus : rang S monté, Panique partie ou finie. Il ne peut plus te tenir à 850 : Gâchette infernale pendant ta Charge sauvage, Barrière gardée pour Contamination."
   ],
   "enemyPlan": "Twitch veut survivre jusqu'au 6 en suivant ton farm. Il trade avec la vitesse d'attaque de sa sortie d'Embuscade, pose ses cumuls de poison et les fait exploser avec Contamination. Il garde Dose de venin pour ralentir ton engage. Au 6, il lance Panique depuis le camouflage pour te tirer à 850 à travers tes sbires, ou roam au mid.",
   "track": [
-    { "key": "W", "why": "Son seul ralentissement. Bloquée ou en cooldown, il ne peut plus te kiter ni t'empêcher de le rattraper." },
+    { "key": "W", "why": "Son seul ralentissement. Bloquée ou en cooldown, il ne peut plus te ralentir pour t'empêcher de le rattraper." },
     { "key": "Q", "why": "Son cooldown de 16 s démarre à la fin du camouflage. Juste après sa sortie, il ne peut ni se cacher ni accélérer : all-in." },
-    { "key": "R", "why": "850 de portée pendant 6 s, carreaux qui traversent tout. En cooldown, il ne peut plus te tenir à distance après le 6." }
+    { "key": "R", "why": "850 de portée pendant 6 s, carreaux qui traversent tes sbires. En cooldown, il ne peut plus te tenir à distance après le 6." }
   ],
   "mistakes": [
     "Gâcher Tourbillon de lame sur une auto, puis prendre Dose de venin et te faire kiter jusqu'à ta tour.",
@@ -60,8 +60,8 @@
   ],
   "quiz": [
     { "q": "Niveau 3, Twitch lance Dose de venin (W) vers toi. Que fais-tu ?", "a": "Tourbillon de lame (W) quand la fiole arrive : elle est détruite, sans ralentissement ni cumuls. Il n'a plus de quoi te tenir à distance : all-in." },
-    { "q": "Twitch sort du camouflage pour taper. Quand peut-il relancer Embuscade (Q) ?", "a": "Pas avant 16 s : son cooldown démarre à la fin du camouflage. C'est ta fenêtre d'all-in, il n'a aucun dash." },
-    { "q": "Peux-tu lancer Charge sauvage (E) sur un Twitch camouflé ?", "a": "Seulement s'il est révélé : un champion ennemi à moins de 500 avec ligne de vue, ou une Balise de contrôle. Sinon ta ruée n'a pas de cible." }
+    { "q": "Niveau 4, Twitch sort d'Embuscade (Q) sur toi et tape. Ta Charge sauvage est prête. Tu recules ?", "a": "Non, entre : les 16 s de cooldown d'Embuscade ne font que démarrer, il ne peut plus se cacher et n'a aucun dash. Garde ton Tourbillon pour sa Dose de venin. Seule exception : le contrôle de son support t'attend." },
+    { "q": "Twitch disparaît sous Embuscade à 700 de toi. Tu lances Charge sauvage (E) vers lui ?", "a": "Impossible tant qu'il n'est pas révélé : il faut toi ou un allié à moins de 500 avec ligne de vue, ou une Balise de contrôle. Recule vers tes sbires et garde ta Charge pour sa sortie." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",

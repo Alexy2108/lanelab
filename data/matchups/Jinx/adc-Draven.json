@@ -26,7 +26,7 @@
     "early": [
       "Niveau 1 : il est au plus fort, une hache renforcée à chaque auto. Ne cherche pas le trade : roquette seulement quand il avance pour rattraper une hache, puis recule hors de ses 550.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : avec Leona, Thresh ou Blitzcrank, il force dès qu'il l'a. Prends Pyromâcheurs ! (E) au 2, comme le dit ton guide, et recule vers ta tour s'il passe 2 avant toi.",
-      "Ses haches retombent près de lui, selon ses déplacements. Quand il marche vers une hache de ton côté, il entre dans ta portée : roquette et recule. S'il la rate, ses dégâts chutent jusqu'à sa prochaine Q.",
+      "Ses haches retombent près de lui, selon ses déplacements. Quand il marche vers une hache de ton côté, il entre dans ta portée : roquette et recule. S'il la rate, ses dégâts chutent jusqu'à sa prochaine Hache tournoyante.",
       "Laisse la vague venir à ta tour et last-hit au minigun. Perdre des sbires coûte moins qu'une mort : chaque kill lui donne un bonus de PO selon ses cumuls d'Adoration."
     ],
     "mid": [
@@ -43,7 +43,7 @@
   "trading": [
     "Pas de trade long avant tes objets : ses haches gagnent tout échange au contact, même quand il est plus bas que toi.",
     "Roquette sur lui quand il marche vers une hache tombée de ton côté, puis recule. Il doit choisir entre sa hache et rester hors de ta portée.",
-    "Il a raté une hache : ses dégâts chutent jusqu'à sa prochaine Q. C'est le seul moment pour un poke plus long aux roquettes.",
+    "Il a raté une hache : ses dégâts chutent jusqu'à sa prochaine Hache tournoyante. C'est le seul moment pour un poke plus long aux roquettes.",
     "Trade perdu : répondre à ses autos au minigun quand il a deux haches en main. Tu perds l'échange en quelques coups."
   ],
   "killWindow": [
@@ -66,14 +66,14 @@
     }
   ],
   "mistakes": [
-    "Trader au niveau 1 ou 2 parce qu'il n'a qu'une auto à placer : ses haches renforcées gagnent tout échange au contact.",
+    "Trader au niveau 1 ou 2 en pensant échanger auto contre auto : chaque hache renforcée frappe bien plus fort que ton tir.",
     "Mourir en lane pour sauver une vague : il encaisse ses cumuls d'Adoration en PO et prend l'avance qu'il cherche.",
     "Rester en lane à bas PV après son 6 : Volée mortelle t'exécute depuis très loin."
   ],
   "quiz": [
     {
       "q": "Draven rate une de ses haches. Que fais-tu ?",
-      "a": "Tu poke : sans hache en main, ses autos font bien moins mal jusqu'à sa prochaine Hache tournoyante. Roquettes sur lui, puis recule."
+      "a": "Tu poke : avec une hache en moins, ses autos font moins mal jusqu'à sa prochaine Hache tournoyante. Roquettes sur lui, puis recule."
     },
     {
       "q": "Pourquoi éviter de mourir contre Draven, même pour une vague ?",

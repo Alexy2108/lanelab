@@ -12,7 +12,7 @@
     "Marque de Retour temporel (R) sur ta cible : change de cible ou attends 5 s. Sinon elle revit, et ta Panique (R) est perdue."
   ],
   "danger": "Dès le niveau 2, une deuxième Bombe à retardement (Q) relancée par Retour rapide (W) fait exploser la première sur toi et t'étourdit. Son ADC enchaîne.",
-  "window": "Bombes et Retour rapide (W) partis : sors d'Embuscade (Q) sur Zilean, fragile et sans dash. Distorsion temporelle (E) partie aussi : plus rien ne te ralentit.",
+  "window": "Bombes et Retour rapide (W) partis : sors d'Embuscade (Q) sur Zilean, fragile et sans dash. Distorsion temporelle (E) partie aussi : Zilean n'a plus de ralentissement.",
   "setup": {
     "runes": "lethal-tempo-domination",
     "runesNote": "Zilean est un support mage fragile, sans dash : Ruée offensive ajoute des dégâts bruts à ta sortie d'Embuscade et le punit dès qu'il se place mal.",
@@ -78,8 +78,8 @@
       "a": "Non. S'il prend des dégâts mortels, il passe 3 s invulnérable puis revit, et il ne meurt pas : pas de reset. Change de cible ou attends la fin des 5 s."
     },
     {
-      "q": "Pourquoi la page Tempo mortel (Domination) contre Zilean ?",
-      "a": "C'est un support mage fragile et sans dash : Ruée offensive ajoute des dégâts bruts à chaque sortie d'Embuscade, et le punit dès qu'il se place mal."
+      "q": "Niveau 1 : Zilean lance sa bombe dans ta vague. Comment joues-tu ?",
+      "a": "En avant : il ne peut pas apprendre Retour rapide (W) au niveau 1, donc pas de double bombe ni d'étourdissement. Écarte-toi de la bombe, et sors d'Embuscade sur lui s'il s'avance."
     }
   ],
   "sources": ["lolalytics-emerald-plus", "lol-wiki-zilean"]

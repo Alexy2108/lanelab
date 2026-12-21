@@ -8,7 +8,7 @@
   "verdict": "Matchup favorable (56,7 % sur plus de 1500 parties). Tout dépend d'Entrave sombre (Q) : ratée, Morgana est fragile, et ton physique passe son bouclier.",
   "keys": [
     "Reste derrière tes sbires : Entrave sombre (Q) s'arrête sur le premier ennemi touché et t'immobilise 2 s au rang 1.",
-    "Q ratée : un peu moins de 10 s. Sors d'Embuscade (Q) sur Morgana ou l'ADC, Contamination (E), puis recule avant son retour.",
+    "Entrave ratée : un peu moins de 10 s. Sors d'Embuscade (Q) sur Morgana ou l'ADC, Contamination (E), puis recule avant son retour.",
     "Purge enlève sa racine et l'étourdissement de Chaînes spirituelles (R). Garde-la pour Entrave sombre, pas pour un ralentissement."
   ],
   "danger": "Entrave sombre (Q) : 2 s de racine au rang 1, 3 s au rang 5, puis tout le combo de son ADC. Sans dash, une seule entrave et tu meurs, sauf avec Purge.",
@@ -24,36 +24,36 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Entrave sombre (Q) t'immobilise 2 s, assez pour un all-in de son ADC. Reste derrière tes sbires, qui arrêtent la Q, et attends de la voir partir avant un last-hit hors de ta vague.",
+      "Niveau 1 : Entrave sombre (Q) t'immobilise 2 s, assez pour un all-in de son ADC. Reste derrière tes sbires, qui arrêtent l'entrave, et attends de la voir partir avant un last-hit hors de ta vague.",
       "Course au niveau 2 : Tourment ténébreux (W) l'aide à pousser. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support, et sors de sa zone d'ombre : ses dégâts montent avec tes PV manquants.",
-      "Q ratée : Morgana frappe à 450, toi à 550, et elle est fragile. Sors d'Embuscade sur elle ou sur l'ADC, autos, Contamination (E). Bouclier noir (E) n'absorbe que les dégâts magiques : tes autos et ton poison passent.",
+      "Entrave ratée : Morgana frappe à 450, toi à 550, et elle est fragile. Sors d'Embuscade sur elle ou sur l'ADC, autos, Contamination (E). Bouclier noir (E) n'absorbe que les dégâts magiques : tes autos et ton poison passent.",
       "Si ton support a un engage, attendez que Bouclier noir parte : tant qu'il tient, l'allié protégé ignore les contrôles. Engagez sur la cible sans bouclier."
     ],
     "mid": [
       "Niveau 6 : Chaînes spirituelles (R) relie les ennemis autour d'elle, les ralentit, puis les étourdit après 3 s si la chaîne tient. Sors de la zone à pied ou avec Saut éclair, ou enlève l'étourdissement avec Purge.",
       "Avant les dragons, elle cherche Entrave sombre depuis le brouillard de la rivière. Arrive sous Embuscade par un autre chemin, et garde Purge pour cette entrave.",
-      "Quand elle roam, son ADC perd son seul contrôle. Embuscade, Panique (R) à 850 de portée, et prends les plaques avec ton support."
+      "Quand elle roam, son ADC perd l'entrave qui le protège. Embuscade, Panique (R) à 850 de portée, et prends les plaques avec ton support."
     ],
     "late": [
-      "En teamfight, elle garde Entrave sombre pour le premier qui se montre et Bouclier noir pour son carry. Sors d'Embuscade une fois sa Q partie, et vise une cible sans bouclier.",
+      "En teamfight, elle garde Entrave sombre pour le premier qui se montre et Bouclier noir pour son carry. Sors d'Embuscade une fois son entrave partie, et vise une cible sans bouclier.",
       "Ses Chaînes spirituelles attrapent ceux qui l'entourent : tire avec Panique à 850 de portée, hors de portée de ses chaînes, et tes carreaux la traversent."
     ]
   },
   "trading": [
-    "Bon trade : Q ratée. Embuscade, sors sur Morgana ou l'ADC, autos, Contamination, puis recule derrière ta vague avant le retour de l'entrave.",
-    "Mauvais trade : avancer avec sa Q disponible et sans sbire devant toi. Une entrave, et l'ADC te frappe pendant 2 s sans réponse.",
+    "Bon trade : entrave ratée. Embuscade, sors sur Morgana ou l'ADC, autos, Contamination, puis recule derrière ta vague avant le retour de l'entrave.",
+    "Mauvais trade : avancer avec son entrave disponible et sans sbire devant toi. Une entrave, et l'ADC te frappe pendant 2 s sans réponse.",
     "Tourment ténébreux sous tes pieds : sors-en, ses dégâts augmentent avec tes PV manquants. Ne finis jamais un échange dedans.",
     "Bouclier noir sur elle ne la sauve pas de ton combo : il n'absorbe que les dégâts magiques. Si elle avance pour pousser, tape-la."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : Q ratée, Morgana avancée pour pousser avec son W. Embuscade, sors sur elle, Dose de venin (W), autos, Contamination : sans dash, elle ne fuit qu'à pied ou avec Saut éclair.",
+    "Niveaux 2 à 5 : entrave ratée, Morgana avancée pour pousser avec son W. Embuscade, sors sur elle, Dose de venin (W), autos, Contamination : sans dash, elle ne fuit qu'à pied ou avec Saut éclair.",
     "Niveau 6 : Q et R partis. Embuscade sur le flanc, Panique à 850 de portée : tes carreaux traversent Morgana et touchent l'ADC derrière."
   ],
-  "enemyPlan": "Morgana veut t'immobiliser avec Entrave sombre pour que son ADC te tue pendant la racine. Elle pousse avec Tourment ténébreux, protège son ADC du contrôle de ton support avec Bouclier noir, et au 6, Chaînes spirituelles étourdit tous ceux qui restent près d'elle. Sans sa Q, elle n'a plus rien contre toi.",
+  "enemyPlan": "Morgana veut t'immobiliser avec Entrave sombre pour que son ADC te tue pendant la racine. Elle pousse avec Tourment ténébreux, protège son ADC du contrôle de ton support avec Bouclier noir, et au 6, Chaînes spirituelles étourdit tous ceux qui restent près d'elle. Sans son entrave, elle n'a plus de contrôle avant son 6.",
   "track": [
     {
       "key": "Q",
-      "why": "Sa racine, 2 s au rang 1. Ratée, un peu moins de 10 s sans contrôle : c'est le moment de trader."
+      "why": "Sa racine, 2 s au rang 1. Ratée, un peu moins de 10 s sans racine : c'est le moment de trader."
     },
     {
       "key": "E",
@@ -65,18 +65,18 @@
     }
   ],
   "mistakes": [
-    "Faire un last-hit sans sbire entre Morgana et toi, sa Q disponible : 2 s de racine, et l'ADC te tue.",
+    "Faire un last-hit sans sbire entre Morgana et toi, son entrave disponible : 2 s de racine, et l'ADC te tue.",
     "Gâcher Purge sur un ralentissement ou un trade mineur : son danger, c'est la racine. Garde Purge pour Entrave sombre.",
     "Rester dans Tourment ténébreux pendant un échange : ses dégâts montent à mesure que tes PV baissent."
   ],
   "quiz": [
     {
-      "q": "Pourquoi Purge plutôt que Barrière contre Morgana ?",
-      "a": "Purge enlève la racine d'Entrave sombre (Q) et l'étourdissement de Chaînes spirituelles (R). Le guide la conseille contre elle : c'est la racine qui te tue, pas le burst."
+      "q": "Champ select contre Morgana : Barrière ou Purge ?",
+      "a": "Purge : elle enlève la racine d'Entrave sombre (Q) et l'étourdissement de Chaînes spirituelles (R). Le guide la conseille contre elle : c'est la racine qui te tue, pas le burst. Garde-la pour l'entrave."
     },
     {
-      "q": "Morgana pose Bouclier noir (E) sur son ADC. Tes autos passent-elles ?",
-      "a": "Oui : le bouclier n'absorbe que les dégâts magiques. Il bloque surtout les contrôles de ton support tant qu'il tient."
+      "q": "Ton support engage sur leur ADC et Morgana lui pose Bouclier noir (E). Que fais-tu ?",
+      "a": "Tape-le s'il est à ta portée : le bouclier n'absorbe que les dégâts magiques, tes autos et ton poison passent. Mais il ignore les contrôles pendant 5 s : ne le poursuis pas hors de ta portée."
     },
     {
       "q": "Elle rate Entrave sombre au niveau 3. Que fais-tu ?",
@@ -86,6 +86,7 @@
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-morgana",
-    "wiki-cleanse"
+    "wiki-cleanse",
+    "lol-wiki-root"
   ]
 }

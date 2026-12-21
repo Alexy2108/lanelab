@@ -23,11 +23,11 @@
     "early": [
       "Niveau 1 : son auto porte à 175, la tienne à 550. Sa première auto sur toi t'immobilise : ne le laisse jamais venir au contact, recule de deux pas quand il avance.",
       "Course au niveau 2 : c'est là qu'il engage, Abordage puis Répliques. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent 2 avant vous, recule derrière la vague.",
-      "Près du mur de la rivière ou de ta tour, il accroche le terrain pour arriver sur toi et récupère la moitié du cooldown. Farme au milieu de la lane, pas contre les murs.",
+      "Près d'un mur, côté rivière ou à côté de ta tour, il accroche le terrain pour arriver sur toi et récupère la moitié du cooldown. Farme au milieu de la lane, pas contre les murs.",
       "Colère du titan (W) lui donne un bouclier pendant 6 s et des dégâts de zone sur ses autos. Quand il l'active à côté de toi, recule : ses autos touchent tout ce qui entoure sa cible."
     ],
     "mid": [
-      "Niveau 6 : Grenade ASM (R) poursuit sa cible à 825 de portée, la projette puis l'étourdit. Tant qu'il l'a, reste à plus de 825 de lui ou derrière ta frontline.",
+      "Niveau 6 : Grenade ASM (R) poursuit sa cible à 825 de portée, la projette puis l'étourdit. Tant qu'il l'a, reste à plus de 825 de lui : ta frontline n'arrête pas l'onde.",
       "L'onde projette aussi tout ce qu'elle traverse sur son chemin. Quand il vise ton support, ne te place pas entre eux deux.",
       "Dragons et larves du Néant : il arrive par le brouillard de la rivière pour accrocher un mur près de toi. Viens sous Embuscade, loin des murs, et sors après son engage sur ta frontline.",
       "Quand Nautilus roam, son ADC perd tout son engage et sa protection. Embuscade, Panique (R), et prends les plaques de tour avec ton support."
@@ -39,7 +39,7 @@
   },
   "trading": [
     "Tes autos portent à 550, les siennes à 175 : poke son ADC quand Nautilus est loin, jamais quand il avance sur toi avec son hook disponible.",
-    "Hook raté : Embuscade, sors sur l'ADC, autos, Contamination (E), puis recule. Sans son Q, il ne peut pas te rattraper.",
+    "Hook raté : Embuscade, sors sur l'ADC, autos, Contamination (E), puis recule. Sans son Q, il doit marcher jusqu'à toi.",
     "Ne trade pas à côté de lui : sa première auto t'immobilise, Répliques te ralentit, et son ADC te frappe pendant ce temps."
   ],
   "killWindow": [

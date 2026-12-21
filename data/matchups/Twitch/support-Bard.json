@@ -12,7 +12,7 @@
     "Destin tempéré (R) : sors du cercle doré avant qu'il tombe. Il fige et révèle tout ce qui est dedans pendant 2,5 s."
   ],
   "danger": "Lien cosmique (Q) : un sbire ou un mur derrière toi, et l'étourdissement tombe, 1 s au rang 1. Son ADC tape, et au 6 Destin tempéré (R) prépare leur engage.",
-  "window": "Lien cosmique parti, 11 s au rang 1, ou Bard hors de la lane : Embuscade, sors sur son ADC et trade sans craindre l'étourdissement.",
+  "window": "Lien cosmique parti (un peu moins de 11 s au rang 1) ou Bard hors de la lane : Embuscade, sors sur son ADC et trade sans craindre l'étourdissement.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": [
@@ -43,11 +43,11 @@
   "trading": [
     "Bon trade : Lien cosmique parti. Embuscade, sors sur son ADC, autos pendant les 6 s de vitesse d'attaque, Contamination (E), puis recule.",
     "Mauvais trade : poursuivre son ADC le long du mur de la lane. Un Lien cosmique qui touche le mur derrière toi, et l'étourdissement tombe.",
-    "Bard frappe à 500, toi à 550 : quand il vient poke ton support, punis-le à la limite de ta portée, il ne peut pas te répondre de là."
+    "Bard frappe à 500, toi à 550 : quand il vient poke ton support, punis-le à la limite de ta portée : ses autos ne t'atteignent pas de là, seul son Lien cosmique le peut."
   ],
   "killWindow": [
     "Niveaux 2 à 5 : Lien cosmique parti ou Bard hors de la lane, ADC sous la moitié de ses PV. Embuscade, sors au contact, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls.",
-    "Niveau 6 : Destin tempéré et Lien cosmique partis. Embuscade sur le flanc, Panique à 850 : plus rien ne sauve son ADC."
+    "Niveau 6 : Destin tempéré et Lien cosmique partis. Embuscade sur le flanc, Panique à 850 : Bard n'a plus ni stase ni étourdissement pour sauver son ADC."
   ],
   "enemyPlan": "Bard veut t'étourdir avec Lien cosmique en se servant d'un sbire ou d'un mur derrière toi, puis laisser son ADC frapper. Il part souvent ramasser des carillons ou roamer, et revient par un angle inattendu. Au 6, Destin tempéré fige ta cible au milieu de ton all-in, ou te fige pour l'engage de son équipe.",
   "track": [

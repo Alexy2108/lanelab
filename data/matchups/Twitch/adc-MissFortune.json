@@ -29,7 +29,7 @@
     "mid": [
       "Niveau 6 : Barrage de plomb se canalise 3 s, et elle ne peut pas bouger sans l'arrêter. Tu ne peux pas l'interrompre : marche de côté hors du cône, ou Saut éclair si tu es au centre.",
       "Avec Leona ou Nautilus, son ultime part juste après leur contrôle. Contre ce duo, garde Barrière pour ce moment.",
-      "Ton 6 gagne le 2v2 : sous Panique (R), tu tires à 850, elle à 550, et elle n'a aucun dash. Entre quand son E est parti, Dose de venin (W) sur sa fuite.",
+      "Ton 6 gagne le 2v2 : sous Panique (R), tu tires à 850, ses autos à 550, et elle n'a aucun dash. Entre quand son E est parti, Dose de venin (W) sur sa fuite.",
       "Dragons et larves : elle attend que ton équipe se groupe dans le puits pour son ultime. Arrive par un flanc sous Embuscade, jamais dans la même ligne que tes alliés."
     ],
     "late": [
@@ -39,11 +39,11 @@
   },
   "trading": [
     "Trade gagnant : son Q parti, sors d'Embuscade, Attaque soutenue en trois autos, Contamination, puis recule avant le retour du Q.",
-    "Trade perdant : l'échange d'autos long près de sa vague pendant Fanfaronne. Recule ou passe sous camouflage jusqu'à la fin des 4 s.",
+    "Trade perdant : l'échange d'autos long près de sa vague pendant Fanfaronne. Recule hors de ses 550 jusqu'à la fin des 4 s.",
     "Elle s'avance pour un Doublé sur un sbire : c'est elle qui entre dans ta portée. Dose de venin sur elle et trade tout de suite."
   ],
   "killWindow": [
-    "Niveau 6, son E et son R partis : Embuscade, approche, Panique, Dose de venin, Contamination. Sans dash, elle ne sort qu'avec Saut éclair.",
+    "Niveau 6, son E et son R partis : Embuscade, approche, Panique, Dose de venin, Contamination. Sans dash, elle n'a que Saut éclair et son support pour sortir.",
     "Elle canalise Barrage de plomb vers ton support : sors d'Embuscade sur son flanc. Elle doit arrêter son ultime pour te répondre, et ton all-in passe."
   ],
   "enemyPlan": "Miss Fortune veut te poker avec Doublé, surtout par rebond sur un sbire qui meurt, et gagner les échanges courts avec Cœur volage et Fanfaronne. Pluie de balles te ralentit pour que son support te touche. Au 6, elle cherche un Barrage de plomb juste après un contrôle de son support, ou sur ton duo aligné. Elle n'a aucun dash et craint ton all-in.",
@@ -77,7 +77,7 @@
     },
     {
       "q": "Quand lancer ton trade court avant le 6 ?",
-      "a": "Juste après son Doublé : 7 s au rang 1 sans son poke. Embuscade, autos, Contamination, puis recule avant son retour."
+      "a": "Juste après son Doublé : 7 s au rang 1 sans son poke. Sors d'Embuscade, autos, Contamination, puis recule avant son retour."
     }
   ],
   "sources": [

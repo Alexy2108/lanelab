@@ -8,7 +8,7 @@
   "verdict": "Équilibré, winrate un peu sous ta moyenne (50 %) : sa métamorphose et son ultime coupent ta Gâchette. Bloque ou attends la métamorphose, puis entre.",
   "keys": [
     "Fantaisie (W) te désarme et coupe ta Gâchette : pas de ruée sur eux tant qu'elle l'a, ou Tourbillon de lame (W) en entrant.",
-    "Elle lance Fantaisie sur son ADC pour la vitesse ? Recule le temps du buff, puis entre : 18 s sans métamorphose.",
+    "Elle lance Fantaisie sur son ADC pour la vitesse ? Recule le temps du buff, puis entre : sa métamorphose a 18 s de cooldown.",
     "Au 6, Croissance prodigieuse (R) sur ta cible te projette. Attends qu'elle parte avant ta Gâchette."
   ],
   "danger": "Fantaisie (W) quand tu passes ta Charge sauvage (E) : 1,2 s de métamorphose au rang 1, Gâchette coupée, au milieu d'eux. Au 6, Croissance prodigieuse (R) la coupe aussi.",
@@ -58,7 +58,7 @@
     "Trader contre un ADC sous Fantaisie : il a la vitesse pour 3 à 4 s. Recule d'abord, entre après."
   ],
   "quiz": [
-    { "q": "Lulu lance Fantaisie (W) sur son ADC pour trader. Que fais-tu ?", "a": "Tu recules le temps du buff, puis tu entres : elle n'a plus de métamorphose pendant 18 s." },
+    { "q": "Lulu lance Fantaisie (W) sur son ADC pour trader. Que fais-tu ?", "a": "Tu recules le temps du buff (3 s au rang 1), puis tu entres : sa métamorphose est en cooldown, 18 s au total." },
     { "q": "Pourquoi sa métamorphose coupe-t-elle ta Gâchette infernale (R) ?", "a": "Elle te désarme et t'empêche de lancer des sorts. Le désarmement arrête la Gâchette, comme un étourdissement." },
     { "q": "Niveau 9, tu vas entrer sur l'ADC et Lulu a encore son ultime. Que fais-tu ?", "a": "Tu attends qu'elle le lance, ou tu vises une autre cible. Sur ta cible, il te projette et coupe la Gâchette, et ses PV bonus durent 7 s." }
   ],

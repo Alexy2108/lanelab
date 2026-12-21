@@ -27,7 +27,7 @@
     "early": [
       "Niveau 1 : Soraka frappe à 550 comme toi, et Appel de l'étoile (Q) tombe après un court délai. Ne reste pas immobile pour un last-hit : chaque étoile qui te touche la soigne.",
       "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Soraka n'a pas d'engage : niveau 2 avant eux, sors d'Embuscade (Q) sur elle.",
-      "Infusion astrale (W) coûte 10 % de ses PV max, sauf juste après une étoile qui touche. Poke Soraka plutôt que l'ADC : basse en PV, elle ne peut plus soigner sans risquer sa vie.",
+      "Infusion astrale (W) coûte 10 % de ses PV max, presque rien juste après une étoile qui touche. Tape Soraka plutôt que l'ADC : basse en PV, elle ne peut plus soigner sans risquer sa vie.",
       "Pas de trade long : chaque Infusion remet son ADC en forme, et tu perds l'usure. Un combo court qui fait mal, ou rien."
     ],
     "mid": [
@@ -46,7 +46,7 @@
     "Dans le cercle d'Équinoxe, tu peux encore tirer et marcher, mais plus lancer de sort : marche hors de la zone avant qu'elle éclate, l'éclatement immobilise."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : Équinoxe partie, Soraka sous la moitié de ses PV. Embuscade, sors sur elle, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls : elle meurt avant de soigner.",
+    "Niveaux 2 à 5 : Équinoxe partie, Soraka sous la moitié de ses PV. Embuscade, sors sur elle, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls : son Infusion ne la soigne pas elle-même.",
     "Niveau 6 : Souhait et Équinoxe partis. Embuscade sur le flanc, Panique à 850 : sans soin d'urgence, leur ADC ne tient pas ton combo."
   ],
   "enemyPlan": "Soraka veut une lane longue : elle te poke avec Appel de l'étoile, se soigne quand l'étoile touche, et remet son ADC en forme avec Infusion astrale. Quand tu entres, Équinoxe te réduit au silence pour que tu ne puisses ni te cacher ni lancer Contamination. Au 6, Souhait sauve son ADC de ton all-in.",
@@ -76,7 +76,7 @@
     },
     {
       "q": "Pourquoi viser Soraka plutôt que son ADC ?",
-      "a": "Infusion astrale (W) lui coûte 10 % de ses PV max, sauf juste après une étoile qui touche. Basse en PV, elle ne peut plus soigner sans risquer sa vie."
+      "a": "Infusion astrale (W) lui coûte 10 % de ses PV max, presque rien juste après une étoile qui touche. Basse en PV, elle ne peut plus soigner sans risquer sa vie."
     },
     {
       "q": "Quel objet change contre Soraka ?",

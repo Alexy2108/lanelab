@@ -9,10 +9,10 @@
   "keys": [
     "Lame du zénith (E) traverse tes sbires : ne t'abrite pas derrière eux. Reste hors de sa portée ou bouge de côté.",
     "Purge, pas Barrière : garde-la pour l'étourdissement de Bouclier de l'aube (Q) ou d'Éruption solaire (R).",
-    "E ratée : 12 s au rang 1 sans engage. Avance sous Embuscade (Q) et trade sur son ADC, jamais sur elle."
+    "E ratée : un peu moins de 12 s au rang 1 sans sa Lame. Avance sous Embuscade (Q) et trade sur son ADC, jamais sur elle."
   ],
   "danger": "Lame du zénith (E) : elle traverse les sbires, t'immobilise et Leona arrive sur toi. Bouclier de l'aube (Q) suit avec 1 s d'étourdissement, et son ADC te finit.",
-  "window": "Lame du zénith partie, ratée ou sur ton support : 12 s au rang 1 sans engage. Sors d'Embuscade (Q) sur son ADC, autos, Contamination (E), et recule avant son retour.",
+  "window": "Lame du zénith partie, ratée ou sur ton support : un peu moins de 12 s au rang 1. Sors d'Embuscade (Q) sur son ADC, autos, Contamination (E), et recule avant son retour.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": ["flash", "cleanse"],
@@ -23,12 +23,12 @@
     "early": [
       "Niveau 1 : ne farme pas à côté du buisson de lane tant que tu ne vois pas Leona. Elle y attend pour lancer sa Lame du zénith sans que tu la voies partir.",
       "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : au 2, elle a Lame du zénith et Bouclier de l'aube, son combo complet. Si leur vague arrive avant la tienne, recule tout de suite.",
-      "La Lame du zénith se lance jusqu'à 875 unités et part en ligne droite : bouge de côté en permanence quand elle est à portée, et last-hit sur les sbires les plus éloignés d'elle.",
+      "La Lame du zénith se lance jusqu'à environ 900 unités et part en ligne droite : bouge de côté en permanence quand elle est à portée, et last-hit sur les sbires les plus éloignés d'elle.",
       "Niveaux 3 à 5 : elle cherche le kill au premier niveau d'avance. Ne meurs pas et reste proche au farm (Wunonn). Chaque E ratée est ton créneau : trade son ADC, pas elle."
     ],
     "mid": [
       "Niveau 6 : Éruption solaire (R) se lance de loin et frappe après un court délai, étourdissement au centre et gros ralentissement au bord. Dès que tu vois le cercle, sors du centre en priorité.",
-      "Purge enlève l'étourdissement et l'immobilisation, puis tu marches ou utilises Saut éclair. Lance-la sur l'étourdissement du Q ou du R, plus long que la courte immobilisation de la Lame.",
+      "Purge enlève l'étourdissement et l'immobilisation, et donne 3 s de forte ténacité contre le contrôle suivant. Lance-la sur l'étourdissement du Q ou du R, puis marche ou utilise Saut éclair.",
       "Elle disparaît de la lane : buisson ou roam, tu ne sais pas. Ne passe pas devant ta vague sans vision, une Balise de contrôle dans le buisson de lane te sauve la vie.",
       "Dragons et larves : elle engage en premier. Arrive par la rivière sous Embuscade et sors sur son ADC une fois sa Lame et son ultime lancés sur ton équipe."
     ],
@@ -38,20 +38,20 @@
     ]
   },
   "trading": [
-    "Pas de trade tant qu'elle a sa Lame du zénith et qu'elle est à portée : tu n'as aucun moyen de sortir de son combo.",
+    "Pas de trade tant qu'elle a sa Lame du zénith et qu'elle est à portée : sans dash, seuls Purge et Saut éclair te sortent de son combo.",
     "Lame ratée : sors d'Embuscade sur son ADC, autos sous vitesse d'attaque, Contamination à 4 ou 5 cumuls, puis recule avant le retour de l'E.",
     "Éclipse (W) : 3 s de réduction de dégâts, puis une explosion autour d'elle, et la protection repart si elle touche quelqu'un. Ne tape pas Leona pendant ce temps, recule.",
     "Elle engage ton support : ne viens pas au contact. Dose de venin (W) sur les deux, autos sur l'ADC à portée, Contamination quand les cumuls sont hauts."
   ],
   "killWindow": [
     "Lame ratée et ADC à mi-vie : Embuscade, autos sur lui, Dose de venin sur sa fuite, Contamination. Sans E, elle ne t'atteint pas avant que tu repartes.",
-    "Niveau 6, Lame et ultime lancés sur ton support : Panique sur l'ADC à travers Leona, tes carreaux touchent les deux. Son équipe n'a plus d'engage."
+    "Niveau 6, Lame et ultime lancés sur ton support : Panique sur l'ADC à travers Leona, tes carreaux touchent les deux. Leona n'a plus d'engage."
   ],
   "enemyPlan": "Leona veut te toucher avec Lame du zénith dès le niveau 2, depuis le buisson ou par-dessus tes sbires : immobilisation, Bouclier de l'aube, et son ADC te finit. Tu n'as pas de dash, une seule E qui touche suffit. Au 6, elle ajoute Éruption solaire de loin. Elle encaisse sous Éclipse pendant que son ADC tape.",
   "track": [
     {
       "key": "E",
-      "why": "Son engage. Raté ou lancé ailleurs : 12 s au rang 1 sans moyen de t'atteindre, tu peux avancer et trade."
+      "why": "Son engage. Raté ou lancé ailleurs : un peu moins de 12 s au rang 1 sans sa Lame, tu peux avancer et trade."
     },
     {
       "key": "R",
@@ -65,7 +65,7 @@
   "mistakes": [
     "Farmer à côté du buisson de lane sans le voir : Leona en sort avec sa Lame, et tu n'as aucun dash pour sortir de son combo.",
     "Se croire à l'abri derrière ses sbires : la Lame du zénith touche tous les ennemis sur sa ligne.",
-    "Lancer Purge sur l'immobilisation de la Lame : l'étourdissement de Bouclier de l'aube arrive juste après et te tient plus longtemps."
+    "Garder Purge une fois dans son combo : lance-la dès l'étourdissement de Bouclier de l'aube, puis sors à pied ou au Saut éclair."
   ],
   "quiz": [
     {
@@ -74,7 +74,7 @@
     },
     {
       "q": "Leona rate sa Lame du zénith. Combien de temps as-tu, et que fais-tu ?",
-      "a": "12 s au rang 1 sans engage. Embuscade, sors sur son ADC, autos et Contamination, puis recule avant le retour de sa Lame."
+      "a": "Un peu moins de 12 s au rang 1 sans sa Lame. Embuscade, sors sur son ADC, autos et Contamination, puis recule avant le retour de sa Lame."
     },
     {
       "q": "Pourquoi Purge plutôt que Barrière contre Leona ?",
@@ -82,6 +82,7 @@
     }
   ],
   "sources": [
+    "wunonn-mobafire-twitch-26-06",
     "mobafire-twitch-lewistherat-13-24",
     "champbop-adc-matchup-guide",
     "lolalytics-emerald-plus",

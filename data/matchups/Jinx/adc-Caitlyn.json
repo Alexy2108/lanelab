@@ -7,7 +7,7 @@
   "difficulty": 3,
   "verdict": "Elle tape plus loin que tes roquettes jusqu'au niveau 4 et pousse fort. Tu gagnes la partie (54,5 %) : garde tes sbires, au niveau 5 la portée s'inverse.",
   "keys": [
-    "Niveaux 1 à 4, ne trade pas : ses 650 dépassent tes roquettes. Last-hit aux roquettes pour ne pas te faire pousser sous ta tour.",
+    "Niveaux 1 à 4, pas de trade : tes roquettes ne dépassent pas ses 650. Last-hit aux roquettes pour ne pas finir sous ta tour.",
     "Reste derrière tes sbires : Pacificateur de Piltover (Q) les traverse mais ne fait que 60 % de ses dégâts après le premier.",
     "Filet de calibre 90 (E) utilisé : elle n'a plus de recul pour fuir. Zap ! (W), Pyromâcheurs ! (E) devant elle, autos."
   ],
@@ -36,7 +36,7 @@
       "Dragon : elle piège l'entrée de la rivière avant le fight. Ne marche pas dans un passage étroit qu'elle a pu préparer, passe derrière ton support."
     ],
     "late": [
-      "En teamfight, elle tape de 650 et ses pièges couvrent sa backline. Reste à portée max de tes roquettes : tu la touches sans entrer dans sa portée, même avec ses objets.",
+      "En teamfight, elle tape de 650 et ses pièges couvrent sa backline. Reste à portée max de tes roquettes (725, Flip flap ! maxé) : tu la touches sans entrer dans ses 650.",
       "Hors Saut éclair, elle n'a qu'un recul pour fuir : le Filet de calibre 90. Quand ton équipe la plonge et qu'elle l'utilise, Zap ! et Pyromâcheurs sur son point d'arrivée."
     ]
   },

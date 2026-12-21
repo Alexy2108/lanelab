@@ -8,11 +8,11 @@
   "verdict": "Matchup équilibré (50,8 % sur près de 1500 parties). Elle te poke et soigne, mais elle est fragile et sans dash : punis-la quand elle avance.",
   "keys": [
     "Elle avance pour Hymne à la bravoure (Q) : sors d'Embuscade (Q) sur elle, autos, Contamination (E). Sans dash, elle meurt vite.",
-    "Trade juste après Aria de persévérance (W) : avant, son soin et son bouclier effacent ton échange.",
+    "Trade juste après Aria de persévérance (W) : son soin et son bouclier, qui amortissent ton trade, reviennent dans près de 10 s.",
     "Dès son 6, ne t'aligne pas avec ton support face à elle : Crescendo (R) étourdit 1,5 s sur toute une ligne."
   ],
   "danger": "Crescendo (R) dès le 6 : 1,5 s d'étourdissement sur une ligne, puis le combo de son ADC. Avant, Hymne à la bravoure (Q) et ses autos renforcées te vident la barre.",
-  "window": "Elle avance pour toucher avec son Q ou son auto renforcée : sors d'Embuscade (Q) sur elle. Après le 6, Crescendo (R) parti ou raté : long cooldown, ton all-in passe.",
+  "window": "Elle avance pour toucher avec son Q ou son auto renforcée : sors d'Embuscade (Q) sur elle. Après le 6, Crescendo (R) parti ou raté : Sona n'a plus de contrôle dur.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": [
@@ -38,7 +38,7 @@
     ],
     "late": [
       "En teamfight, elle reste derrière et cherche un Crescendo sur plusieurs ennemis. Entre par un flanc, hors de l'axe de ton équipe, et tue-la si elle est à portée : sans elle, plus de soins ni de boucliers.",
-      "Ses soins rallongent les fights : Rappel mortel coupe Aria de persévérance, et chaque kill te rend Embuscade pour la suite."
+      "Ses soins rallongent les fights : Rappel mortel réduit les soins d'Aria de persévérance, et chaque kill te rend Embuscade pour la suite."
     ]
   },
   "trading": [
@@ -59,7 +59,7 @@
     },
     {
       "key": "W",
-      "why": "Soin et bouclier sur son ADC. Parti, ton trade sur l'ADC n'est plus effacé."
+      "why": "Soin et bouclier sur son ADC. Parti, ton trade sur l'ADC n'est plus amorti."
     },
     {
       "key": "Q",
@@ -73,16 +73,16 @@
   ],
   "quiz": [
     {
-      "q": "Pourquoi tes sbires ne te protègent-ils pas d'Hymne à la bravoure (Q) ?",
-      "a": "Le sort vise de lui-même les deux ennemis visibles les plus proches, champions d'abord. Recule hors de portée, ou punis-la quand elle avance pour le lancer."
+      "q": "Derrière tes sbires, Sona avance pour te lancer Hymne à la bravoure (Q). Que fais-tu ?",
+      "a": "Tes sbires ne te couvrent pas : le sort vise de lui-même les deux ennemis visibles les plus proches, champions d'abord. Recule hors de ses 825, ou punis-la sous Embuscade quand elle s'avance."
     },
     {
-      "q": "Sona est niveau 6 et ton support se tient devant toi, dans son axe. Quel risque ?",
-      "a": "Crescendo (R) étourdit 1,5 s sur toute la ligne : vous deux d'un coup. Décale-toi pour sortir de son axe."
+      "q": "Sona est niveau 6 et ton support se tient devant toi, dans son axe. Que fais-tu ?",
+      "a": "Décale-toi pour sortir de son axe : Crescendo (R) étourdit 1,5 s sur toute la ligne, vous deux d'un coup."
     },
     {
-      "q": "Pourquoi son poke devient-il plus dangereux au fil de la lane ?",
-      "a": "Chaque Hymne qui touche un champion lui donne de l'accélération de compétence, puis réduit le cooldown de Crescendo. La punir tôt casse tout son plan."
+      "q": "Sona te touche à chaque Hymne depuis le début de la lane. Que fais-tu ?",
+      "a": "Punis-la tôt ou sors de sa portée : chaque Hymne qui touche un champion lui donne de l'accélération de compétence, puis réduit le cooldown de Crescendo. Embuscade sur elle quand elle avance."
     }
   ],
   "sources": [

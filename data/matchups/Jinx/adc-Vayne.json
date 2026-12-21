@@ -24,7 +24,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle tape à 550, ton minigun à 525, tes roquettes à 625. Farm au minigun quand elle est loin, et roquette sur elle quand elle avance pour last-hit. Elle nettoie mal la vague au début : pousse.",
+      "Niveau 1 : elle tape à 550, ton minigun à 525, tes roquettes à 625. Farme au minigun quand elle est loin, et roquette sur elle quand elle avance pour last-hit. Elle nettoie mal la vague au début : pousse.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : prends-le aux roquettes. Au 2, elle a Roulade et une auto renforcée, toi Zap ! (W) pour la ralentir quand elle s'avance.",
       "Roulade (Q) : 300 de ruée, puis une auto renforcée dans les 3 s. Quand elle roule vers toi, recule hors de ses 550 : sans 3e coup, pas de Carreaux d'argent (W).",
       "Condamnation (E) te repousse de loin, et un mur derrière toi t'étourdit 1,5 s. Reste au milieu de la lane, pas contre les murs du buisson ou de la rivière."
@@ -36,7 +36,7 @@
       "Dragon : elle cherche une Condamnation contre les murs de la rivière. Entre par le milieu de l'entrée, derrière ton support, jamais en longeant un mur."
     ],
     "late": [
-      "En teamfight, elle contourne et roule invisible sur la cible la plus fragile, souvent toi. Reste derrière ta frontline, Pyromâcheurs à tes pieds quand elle arrive, Saut éclair pour sortir du mur.",
+      "En teamfight, elle contourne et roule invisible sur la cible la plus fragile, souvent toi. Reste derrière ta frontline, Pyromâcheurs à tes pieds quand elle arrive, Saut éclair pour t'écarter du mur avant sa Condamnation.",
       "Ses Carreaux d'argent font des dégâts bruts selon les PV max : elle tue aussi les tanks. C'est elle qui doit venir à toi : tape-la dès qu'elle entre dans ta portée, Pyromâcheurs sur son chemin."
     ]
   },
@@ -48,7 +48,7 @@
   ],
   "killWindow": [
     "Condamnation et Saut éclair partis, ton support la contrôle : Pyromâcheurs sur elle, Zap !, autos. Sans E, elle ne te repousse plus.",
-    "Avant son 6, elle recule à bas PV : Zap ! pour la ralentir, puis Super roquette de la mort ! (R). Sa Roulade ne fait que 300 de ruée."
+    "Dès ton 6, quand elle recule à bas PV : Zap ! pour la ralentir, puis Super roquette de la mort ! (R). Sa Roulade ne fait que 300 de ruée."
   ],
   "enemyPlan": "Vayne veut survivre à la lane et finir ses objets : elle sait qu'elle tue tout le monde plus tard. En attendant, elle cherche une Roulade suivie de deux autos pour placer Carreaux d'argent, et une Condamnation quand tu longes un mur. Dès le 6, elle tente le duel en Combat ultime, invisible à chaque Roulade.",
   "track": [
@@ -62,7 +62,7 @@
     },
     {
       "key": "Q",
-      "why": "Sa ruée pour t'atteindre. Lancée sur un sbire : elle ne peut plus venir à toi, roquettes."
+      "why": "Sa ruée pour t'atteindre. Lancée sur un sbire : quelques secondes sans pouvoir venir à toi, roquettes."
     }
   ],
   "mistakes": [

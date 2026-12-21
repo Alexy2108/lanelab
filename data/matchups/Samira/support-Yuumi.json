@@ -49,7 +49,7 @@
   ],
   "killWindow": [
     "Son E parti, l'ADC sous les deux tiers de sa vie, un contrôle de ton support : auto, E, Q, auto, puis Gâchette dès le 6. Yuumi n'a aucun moyen de couper ton ultime.",
-    "Yuumi détachée près de toi : elle n'a ni dash ni contrôle dur, juste son Q pour te ralentir. Combo sur elle, et ta Charge rechargée te ramène sur l'ADC."
+    "Yuumi détachée près de toi : aucun contrôle dur, juste son Q pour te ralentir, mais elle peut se rattacher. Combo sur elle tout de suite, et ta Charge rechargée te ramène sur l'ADC."
   ],
   "enemyPlan": "Yuumi veut un 2v2 sans fight : son ADC farme, elle le soigne après chaque trade et te ralentit au Q quand tu avances. Elle garde Zouuu ! pour ton all-in, bouclier et vitesse d'attaque, pour que son ADC te gagne le duel. Au 6, son ultime ralentit et soigne pendant que son ADC te kite.",
   "track": [
@@ -74,7 +74,7 @@
   "quiz": [
     {
       "q": "Yuumi est attachée à son ADC. Peux-tu la cibler avec Charge sauvage (E) ?",
-      "a": "Non : attachée, seules les tourelles peuvent la cibler. Vise l'ADC. Si elle se détache, elle devient ciblable et n'a ni dash ni contrôle dur."
+      "a": "Non : attachée, seules les tourelles peuvent la cibler. Vise l'ADC. Si elle se détache, elle devient ciblable, sans contrôle dur, jusqu'à ce qu'elle se rattache."
     },
     {
       "q": "Son ADC a Zouuu ! (E) actif. Tu entres ?",

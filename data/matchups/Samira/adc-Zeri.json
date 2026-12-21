@@ -7,9 +7,9 @@
   "difficulty": 1,
   "verdict": "Lane facile : elle est fragile et sa Rafale (Q) s'arrête sur tes sbires. Mais ton winrate est sous ta moyenne (49,9 %) : elle scale, gagne avant le 6.",
   "keys": [
-    "Farm derrière tes sbires : Rafale (Q) touche le premier ennemi de sa ligne, sauf 5 s après Charge ionique (E).",
-    "Garde Tourbillon de lame (W) pour Laser électrocuteur (W) : sans son ralentissement, elle ne peut plus te kiter.",
-    "Elle fuit avec Charge ionique : suis-la aussitôt avec Charge sauvage (E). Avant le 6, elle ne sort ensuite qu'au Saut éclair."
+    "Farme derrière tes sbires : Rafale (Q) touche le premier ennemi de sa ligne, sauf 5 s après Charge ionique (E).",
+    "Garde Tourbillon de lame (W) pour Laser électrocuteur (W) : sans son ralentissement, elle a du mal à te kiter.",
+    "Elle fuit avec Charge ionique : suis-la aussitôt avec Charge sauvage (E). Avant le 6, il lui reste Saut éclair et son Laser."
   ],
   "danger": "Éruption électrique (R) dès le 6 : nova autour d'elle, puis vitesse de déplacement et d'attaque. Si ton combo ne la tue pas, elle te kite et revient te finir.",
   "window": "Avant le 6 : Charge ionique (E) partie ou Laser bloqué. Après le 6 : son ultime parti (80 s au rang 1), ou ton rang S prêt pour la tuer d'un seul combo.",
@@ -21,13 +21,13 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle farm et trade avec Rafale (Q), qui s'arrête au premier ennemi touché. Reste derrière tes sbires : pour te viser, elle doit avancer, et Panache (Q) la punit.",
+      "Niveau 1 : elle farme et trade avec Rafale (Q), qui s'arrête au premier ennemi touché. Reste derrière tes sbires : pour te viser, elle doit avancer, et Panache (Q) la punit.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : elle est fragile et sa ruée est courte. Si ton support engage et touche, suis-le : auto, Charge sauvage (E), Panache, auto.",
       "Niveau 3 : Tourbillon de lame (W) détruit Laser électrocuteur (W) tant que c'est une impulsion. Si elle vise un mur, il devient un laser que ton W ne bloque pas : sors de la ligne, il tire 0,85 s après.",
       "Charge ionique (E) : ruée courte, plus longue par-dessus un mur. Sans mur, ta Charge sauvage (600) la rattrape après sa ruée. Une fois partie, elle a un long cooldown, réduit à chaque tir qui touche."
     ],
     "mid": [
-      "Niveau 6 : Éruption électrique (R) touche tout autour d'elle (825), puis la surcharge : vitesse, vitesse d'attaque et Rafale qui rebondit en éclairs sur les ennemis proches.",
+      "Niveau 6 : Éruption électrique (R) touche tout autour d'elle (825). Si elle touche un champion, elle se surcharge : vitesse, vitesse d'attaque et Rafale qui rebondit en éclairs sur les ennemis proches.",
       "Tue-la d'un combo ou n'entre pas : rang S monté au Panache avant, puis Charge sauvage et Gâchette infernale (R). Si elle survit sous ultime, elle repart et revient te finir.",
       "Son ultime parti (80 s au rang 1), elle redevient fragile. C'est le moment de forcer l'all-in, les plaques et le dragon.",
       "Pendant sa surcharge, ses éclairs passent d'un ennemi à l'autre : ne reste pas au contact de tes sbires ou de ton support quand elle l'active."
@@ -39,18 +39,18 @@
   },
   "trading": [
     "Derrière tes sbires, sa Rafale ne te touche pas. Elle doit avancer pour te viser : Panache et auto sur elle, puis retour derrière ta vague.",
-    "Laser électrocuteur te touche : 2 s de ralentissement. N'entre pas à ce moment, recule hors de sa portée d'auto (550) et reviens quand il est en cooldown (12 s au rang 1).",
-    "Elle lance Charge ionique pour trade : sa Rafale perce pendant 5 s, mais elle n'a plus de fuite. Réponds avec Charge sauvage et ton combo au lieu de reculer en ligne droite.",
+    "Laser électrocuteur te touche : 2 s de ralentissement. N'entre pas sous le ralentissement, recule hors de sa portée d'auto (550), puis reviens : le Laser reste en cooldown près de 10 s au rang 1.",
+    "Elle lance Charge ionique pour trade : sa Rafale perce pendant 5 s, mais elle n'a plus de dash. Réponds avec Charge sauvage et ton combo au lieu de reculer en ligne droite.",
     "Laser électrocuteur en impulsion : Tourbillon. En laser à travers un mur : pas de Tourbillon, pas de face-à-face, sors de la ligne."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : Charge ionique partie ou Laser bloqué. Charge sauvage, Panache, autos : elle est fragile et ne sort plus qu'au Saut éclair.",
+    "Niveaux 2 à 5 : Charge ionique partie ou Laser bloqué. Charge sauvage, Panache, autos : elle est fragile. Sans sa ruée, il ne lui reste que Saut éclair.",
     "Niveau 6 et plus : Éruption électrique en cooldown, ou rang S monté pour la tuer d'un combo. Gâchette pendant ta ruée, avant qu'elle puisse s'enfuir."
   ],
   "enemyPlan": "Zeri veut farmer en sécurité jusqu'à ses objets. Elle te touche avec Rafale dès que tu sors de derrière tes sbires et te ralentit avec Laser électrocuteur. Elle garde Charge ionique pour fuir ton engage. Au 6, elle lance Éruption électrique au milieu du fight, te kite sous surcharge et revient te finir.",
   "track": [
-    { "key": "E", "why": "Sa seule ruée. Partie, elle ne fuit ton all-in qu'au Saut éclair. Son cooldown baisse à chaque tir qui touche : ne la laisse pas trade gratuitement." },
-    { "key": "R", "why": "Nova, vitesse et éclairs en chaîne. En cooldown (80 s au rang 1), elle ne peut plus te kiter ni te poursuivre." },
+    { "key": "E", "why": "Sa seule ruée. Partie, elle ne fuit ton all-in qu'au Saut éclair ou sous ultime. Son cooldown baisse à chaque tir qui touche : punis chacun de ses trades." },
+    { "key": "R", "why": "Nova, vitesse et éclairs en chaîne. En cooldown (80 s au rang 1), elle n'a plus sa vitesse pour te kiter ou te poursuivre." },
     { "key": "W", "why": "Son ralentissement. Bloqué en impulsion par ton Tourbillon, elle n'a plus de quoi te garder à distance." }
   ],
   "mistakes": [
@@ -59,9 +59,9 @@
     "Finir la lane à égalité : elle scale mieux que toi, il fallait la tuer avant le 6."
   ],
   "quiz": [
-    { "q": "Pourquoi farmer derrière tes sbires contre Zeri ?", "a": "Rafale (Q) s'arrête au premier ennemi touché : tes sbires prennent ses tirs. Elle ne perce que pendant 5 s après sa Charge ionique (E)." },
+    { "q": "Zeri vient de lancer Charge ionique (E) près de toi, ta vague entre vous. Tu restes derrière tes sbires ?", "a": "Non : pendant 5 s, Rafale (Q) perce et traverse tes sbires. Réponds avec Charge sauvage et ton combo, ou recule. Ensuite, retourne derrière ta vague : ses balles s'y arrêtent." },
     { "q": "Niveau 6, Zeri à mi-vie avec Éruption électrique (R). Tu entres ?", "a": "Seulement si ton combo la tue d'un coup. Sinon elle se surcharge, te kite et revient : attends que son ultime parte ou que ton support la contrôle." },
-    { "q": "Avant le 6, Zeri fuit ton all-in avec Charge ionique (E). Que fais-tu ?", "a": "Charge sauvage (E) sur elle : sa ruée est courte, tu la rattrapes. Ensuite, elle ne peut plus sortir qu'au Saut éclair." }
+    { "q": "Avant le 6, Zeri fuit ton all-in avec Charge ionique (E). Que fais-tu ?", "a": "Charge sauvage (E) sur elle : sa ruée est courte, tu la rattrapes. Ensuite, il ne lui reste que Saut éclair et son Laser." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",

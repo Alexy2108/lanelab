@@ -5,7 +5,7 @@
   "role": "adc",
   "patch": "26.24",
   "difficulty": 2,
-  "verdict": "Favorable : tu gagnes les all-in contre elle avant ses objets (54,9 %). Tout tient à Condamnation (E), son seul contrôle : bloque-la et rien ne te coupe.",
+  "verdict": "Favorable : tu gagnes les all-in contre elle avant ses objets (54,9 %). Tout tient à Condamnation (E), son seul contrôle : bloque-la et elle ne te coupe plus.",
   "keys": [
     "Ne trade jamais dos à un mur : Condamnation (E) te repousse et t'étourdit 1,5 s si tu touches le décor.",
     "Garde Tourbillon de lame (W) pour Condamnation : bloquée, elle n'a plus de contrôle pendant 20 s au rang 1. All-in à ce moment.",
@@ -38,18 +38,18 @@
     ]
   },
   "trading": [
-    "Carreaux d'argent (W) frappe au 3e coup de suite sur toi, en dégâts bruts. Coupe sa série : recule après son 2e coup, ou bloque le 3e avec ton Tourbillon.",
+    "Carreaux d'argent (W) frappe au 3e coup de suite sur toi, en dégâts bruts. Coupe sa série : recule après son 2e coup. Ton Tourbillon bloque aussi le 3e, mais seulement si Condamnation est déjà partie.",
     "Roulade (Q) renforce son auto suivante : quand elle roule vers toi, elle cherche un trade. Si Condamnation est partie, réponds avec Charge sauvage et ton combo.",
     "Condamnation bloquée ou ratée : 20 s au rang 1 sans contrôle. C'est le moment du trade long ou de l'all-in, pas du farm.",
     "Garde la lane ouverte derrière toi quand tu trades. Elle cherche l'angle qui te pousse dans le mur."
   ],
   "killWindow": [
-    "Niveaux 2 à 6 : Condamnation partie ou bloquée. Charge sauvage, Panache, autos : sa Roulade est courte, seul Saut éclair la sauve.",
+    "Niveaux 2 à 6 : Condamnation partie ou bloquée. Charge sauvage, Panache, autos : sa Roulade est courte, il ne lui reste que Saut éclair et son support.",
     "Après le 6 : Condamnation partie, rang S monté. Gâchette pendant ta ruée, avant qu'elle roule invisible hors de ta portée."
   ],
   "enemyPlan": "Vayne veut survivre à la lane et arriver à ses objets. Elle garde Condamnation pour toi : te coller à un mur, couper ta ruée ou ta Gâchette. Elle trade par séries de trois coups pour les dégâts bruts de Carreaux d'argent. Au 6, elle roule invisible sous Combat ultime pour que ta Charge sauvage n'ait plus de cible.",
   "track": [
-    { "key": "E", "why": "Son seul contrôle : projection, étourdissement contre un mur. Partie ou bloquée (20 s au rang 1), rien ne coupe ton all-in." },
+    { "key": "E", "why": "Son seul contrôle : projection, étourdissement contre un mur. Partie ou bloquée (20 s au rang 1), Vayne ne peut plus couper ton all-in." },
     { "key": "R", "why": "AD bonus et 1 s d'invisibilité après chaque Roulade. Actif, ta Charge sauvage peut perdre sa cible." }
   ],
   "mistakes": [

@@ -30,7 +30,7 @@
       "Charge ionique (E) : courte ruée qui traverse les murs, puis 5 s de Rafale qui perce. Chaque tir qui touche, même un sbire, réduit son cooldown : elle la récupère plus vite qu'elle n'en a l'air."
     ],
     "mid": [
-      "Niveau 6 : Éruption électrique (R) frappe tout autour d'elle (825) et la surcharge : vitesse d'attaque, vitesse, Rafale en triple tir qui rebondit. Chaque champion touché prolonge l'effet.",
+      "Niveau 6 : Éruption électrique (R) frappe tout autour d'elle (825) et, si elle touche un champion, la surcharge : vitesse d'attaque, vitesse, Rafale en triple tir qui rebondit. Chaque champion touché prolonge l'effet.",
       "Elle cherche l'all-in au 6 en pleine santé. Quand elle arrive, Pyromâcheurs ! (E) entre elle et toi, recule, Zap ! (W) sur elle. Ne lui offre pas un trade long au contact.",
       "Avec Lulu ou Yuumi, son all-in au 6 dure plus longtemps grâce aux boucliers et aux soins. Recule dès qu'elle lance l'ultime et reviens quand la surcharge retombe.",
       "Dragon : elle passe les murs de la rivière à la Charge ionique pour te prendre de flanc. Entre derrière ton support et garde Pyromâcheurs et Saut éclair pour elle."
@@ -77,7 +77,7 @@
     },
     {
       "q": "Zeri lance Charge ionique près de toi. Que change-t-elle ?",
-      "a": "Pendant 5 s, sa Rafale perce : tes sbires ne te protègent plus. Recule hors de portée, et reviens quand la ruée est en cooldown."
+      "a": "Pendant 5 s, sa Rafale perce : tes sbires ne te protègent plus. Recule hors de portée, et reviens après ces 5 s : sa ruée est alors en cooldown."
     },
     {
       "q": "Niveau 6, elle arrive au contact avec Éruption électrique prête. Que fais-tu ?",

@@ -47,7 +47,7 @@
     "Avant le 6 : ancre détruite ou ratée, ton support contrôle l'ADC. Auto, Charge sauvage, Panache, auto : il ne reste à Nautilus que sa racine d'auto et un ralentissement.",
     "Après le 6 : Grenade ASM partie et ancre en cooldown. Monte le S, Gâchette sur l'ADC, Barrière pour encaisser l'auto qui racine."
   ],
-  "enemyPlan": "Nautilus veut t'attraper avant ton Tourbillon : ancre depuis le buisson ou entre tes sbires au niveau 2, auto qui racine, Répliques, et son ADC finit. Ensuite, il garde l'ancre pour ta ruée et Grenade ASM pour ta Gâchette, parce que ton Tourbillon ne l'arrête pas. Avec un mid à contrôle, il prépare les ganks de son jungler sur toi.",
+  "enemyPlan": "Nautilus veut t'attraper avant ton Tourbillon : ancre depuis le buisson ou entre tes sbires au niveau 2, auto qui racine, Répliques, et son ADC finit. Ensuite, il garde l'ancre pour ta ruée et Grenade ASM pour ta Gâchette, parce que ton Tourbillon ne l'arrête pas. Il prépare aussi les ganks de son jungler : une ancre sur toi, et le jungler arrive.",
   "track": [
     { "key": "R", "why": "Impossible à bloquer, elle coupe ta Gâchette. Partie, 120 s au rang 1 : c'est ton moment." },
     { "key": "Q", "why": "Ton Tourbillon la détruit. Ratée dans le vide ou détruite, 14 s au rang 1 sans engage. Sur un mur, moitié moins." },

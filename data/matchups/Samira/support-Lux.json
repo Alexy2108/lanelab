@@ -5,9 +5,9 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 2,
-  "verdict": "Favorable : Lux te poke de loin mais n'a ni dash ni engage dur. Bloque ou esquive son Entrave de lumière (Q), et ton all-in la tue (54,6 % de victoires).",
+  "verdict": "Favorable : Lux te poke de loin mais n'a aucun dash. Bloque ou esquive son Entrave de lumière (Q), et ton all-in la tue (54,6 % de victoires).",
   "keys": [
-    "Un sbire ne suffit pas : Entrave de lumière (Q) racine les deux premiers ennemis touchés. Garde deux sbires entre elle et toi.",
+    "Un sbire ne suffit pas : Entrave de lumière (Q) immobilise les deux premiers ennemis touchés. Garde deux sbires entre elle et toi.",
     "Garde Tourbillon de lame (W) pour l'Entrave, pas pour Anomalie radieuse (E) : c'est la racine qui décide de chaque all-in.",
     "Entrave ratée, bloquée ou lancée sur ton support : près de 10 s sans racine. Avance et all-in sur elle ou sur son ADC."
   ],
@@ -24,7 +24,7 @@
   "phases": {
     "early": [
       "Niveau 1 : elle tape à 550, toi à 500. Après chaque sort qui te touche, sa prochaine auto inflige des dégâts en plus (Illumination) : quand elle avance pour cette auto, Panache (Q) et auto sur elle.",
-      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est Entrave de lumière (Q) puis Anomalie radieuse (E). S'ils l'ont avant vous, recule derrière deux sbires.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est Entrave de lumière (Q) et Anomalie radieuse (E). S'ils l'ont avant vous, recule derrière deux sbires.",
       "Niveau 3 : Tourbillon de lame (W) détruit l'Entrave et aussi la sphère d'Anomalie radieuse en vol. Garde-le pour l'Entrave : une Anomalie ne fait que ralentir, une racine te livre à leur ADC.",
       "Elle n'a aucun dash. Dès que l'Entrave est partie, ton support et toi pouvez la viser elle plutôt que leur ADC : elle est fragile et ne sort qu'avec Saut éclair."
     ],
@@ -56,14 +56,14 @@
     { "key": "E", "why": "Son poke et son ralentissement. En cooldown, elle ne peut plus te punir quand tu avances pour farmer." }
   ],
   "mistakes": [
-    "Croire qu'un sbire te couvre : l'Entrave traverse le premier et racine le second, toi.",
+    "Croire qu'un sbire te couvre : l'Entrave traverse le premier et immobilise le second, toi.",
     "Gâcher Tourbillon de lame sur Anomalie radieuse, puis prendre l'Entrave quelques secondes plus tard.",
     "Rester dans la ligne après une racine au niveau 6 au lieu d'utiliser Purge ou Saut éclair : l'Éclat final arrive 1 s plus tard."
   ],
   "quiz": [
     { "q": "Lux lance Entrave de lumière (Q), un seul sbire entre elle et toi. Ce sbire te couvre-t-il ?", "a": "Non : l'Entrave touche les deux premiers ennemis. Le sbire est le premier, toi le second : racine de 2 s. Il faut deux unités devant toi, ou ton Tourbillon de lame (W)." },
     { "q": "Tu prends sa racine au rang S, leur ADC juste à côté. Peux-tu lancer la Gâchette infernale (R) ?", "a": "Oui : une racine ne coupe pas la Gâchette. Elle t'empêche seulement de lancer Charge sauvage. Tire sur place, puis Purge ou Saut éclair si l'Éclat final arrive." },
-    { "q": "Que détruit ton Tourbillon de lame contre Lux ?", "a": "Entrave de lumière, la sphère d'Anomalie radieuse et ses autos. Pas l'Éclat final (R), qui n'est pas un projectile." }
+    { "q": "Lux lance Anomalie radieuse (E) sur toi et garde son Entrave. Tu lances Tourbillon de lame (W) ?", "a": "Non. Sors de la zone à pied et garde-le pour l'Entrave : c'est la racine qui te livre à leur ADC. Il détruit aussi l'Anomalie en vol et ses autos, mais pas l'Éclat final (R)." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",

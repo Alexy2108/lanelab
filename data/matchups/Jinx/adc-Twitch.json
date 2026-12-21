@@ -7,9 +7,9 @@
   "difficulty": 4,
   "verdict": "Le plus joué de tes matchups ADC perdants (47,7 %) : il gagne les trades longs au poison et arrive camouflé par ton flanc. Poke de loin, vision sur tes flancs.",
   "keys": [
-    "Roquette sur lui à chaque last-hit, puis recule : tu tapes plus loin que ses 550. Trade court, jamais long.",
+    "Roquette sur lui quand il vient last-hit, puis recule : tu tapes plus loin que ses 550. Trade court, jamais long.",
     "Embuscade (Q) : il disparaît 1 s après. Recule vers tes sbires, et Balise de contrôle au buisson : elle le révèle.",
-    "Dès son 6, Panique (R) lui donne 850 de portée pendant 6 s : recule hors de portée au lieu de rester trade."
+    "Dès son 6, Panique (R) lui donne 850 de portée pendant 6 s : recule hors de portée au lieu de rester dans le trade."
   ],
   "danger": "Embuscade (Q) : camouflé, il arrive par ton flanc, sort avec de la vitesse d'attaque, et Contamination (E) fait exploser son poison. Au 6, Panique (R) tire à 850.",
   "window": "Embuscade (Q) utilisée et Twitch visible : 16 s sans camouflage. Contamination (E) partie aussi : roquettes sur lui, et all-in avec ton support.",
@@ -21,14 +21,14 @@
     ],
     "start": "doran-bow",
     "build": "hexoptics",
-    "buildNote": "Une Balise de contrôle à chaque retour, posée sur le flanc de ta lane ou au buisson de rivière : elle révèle Twitch camouflé dans un rayon de 900."
+    "buildNote": "Une Balise de contrôle à chaque retour, posée sur le flanc de ta lane ou au buisson de rivière : elle révèle Twitch camouflé dans sa zone."
   },
   "phases": {
     "early": [
       "Niveau 1 : il tape à 550, ton minigun à 525. Roquettes sur lui quand il avance pour last-hit, minigun pour farmer. S'il lance Embuscade (Q), recule derrière tes sbires : il en sort avec de la vitesse d'attaque.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, Contamination (E) fait exploser les cumuls de Venin mortel (P) : ne prends pas ses autos sans répondre.",
       "Trade court seulement : chaque auto ajoute un cumul de poison, et Contamination les fait exploser. Une roquette, un pas en arrière, et sors de sa portée avant qu'il ait 4 ou 5 cumuls sur toi.",
-      "Il disparaît de la lane : ping et recule vers ta tour. Camouflé, il n'est révélé qu'à 500 unités d'un champion ennemi qui le voit, ou par une Balise de contrôle à 900."
+      "Il disparaît de la lane : ping et recule vers ta tour. Camouflé, il n'est révélé qu'à moins de 500 de toi ou d'un allié avec ligne de vue, ou dans la zone d'une Balise de contrôle."
     ],
     "mid": [
       "Niveau 6 : Panique (R), 6 s avec 300 de portée en plus et des tirs qui traversent tous les ennemis. À 850, il tape plus loin que tes roquettes : recule de sa ligne, pas en file derrière ton support.",
@@ -38,7 +38,7 @@
     ],
     "late": [
       "En teamfight, il entre camouflé par un flanc et ouvre avec Panique. Joue derrière ta frontline, et garde Pyromâcheurs et Saut éclair pour son arrivée, pas pour le premier poke.",
-      "Chaque mort d'un ennemi empoisonné lui rend Embuscade : il enchaîne les resets comme toi. Garde des Balises de contrôle près des objectifs pour le voir arriver."
+      "Chaque champion de ton équipe qui meurt empoisonné lui rend Embuscade : il enchaîne les resets comme toi. Garde des Balises de contrôle près des objectifs pour le voir arriver."
     ]
   },
   "trading": [
@@ -59,7 +59,7 @@
     },
     {
       "key": "R",
-      "why": "6 s à 850 de portée, tirs qui traversent tout. Prête : recule de sa ligne. Partie : 90 s pour forcer."
+      "why": "6 s à 850 de portée, tirs qui traversent tes sbires. Prête : recule de sa ligne. Partie : 90 s pour forcer."
     },
     {
       "key": "E",
@@ -81,8 +81,8 @@
       "a": "Non : pendant 6 s, il tire à 850, plus loin que tes roquettes, à travers tous les ennemis. Recule hors de portée et reviens après."
     },
     {
-      "q": "Pourquoi des trades courts seulement contre Twitch ?",
-      "a": "Chaque auto ajoute un cumul de poison et Contamination les fait exploser. Une roquette, un pas en arrière : tu gagnes le poke sans le laisser cumuler."
+      "q": "Ta roquette touche Twitch, il avance et répond aux autos. Tu restes dans l'échange ?",
+      "a": "Non, recule. Chaque auto ajoute un cumul de poison et Contamination les fait exploser. Une roquette, un pas en arrière : tu gagnes le poke sans le laisser cumuler."
     }
   ],
   "sources": [

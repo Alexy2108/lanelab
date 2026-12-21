@@ -26,7 +26,7 @@
     "early": [
       "Niveau 1 : elle tape à 525 comme ton minigun, et sa Pluie d'Icathia porte à 600. Passe aux roquettes pour la toucher quand elle vient last-hit : elle doit entrer dans ta portée pour te rendre les dégâts.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : roquettes sur la vague. Si ta vague fond et qu'il ne te reste plus de sbires, recule : sa Pluie d'Icathia met alors tous ses projectiles sur toi.",
-      "Niveau 3 : elle entre au Surpresseur (E), ghostée et rapide, mais sans pouvoir attaquer pendant la charge. Lance Pyromâcheurs ! (E) entre elle et toi, puis Zap ! (W) et recule.",
+      "Niveau 3 : elle entre au Surpresseur (E), très rapide, mais sans pouvoir attaquer pendant la charge. Lance Pyromâcheurs ! (E) entre elle et toi, puis Zap ! (W) et recule.",
       "Rayon du Néant part après 0,4 s, de très loin, et touche le premier ennemi sur sa route. Derrière tes sbires, il frappe un sbire. À découvert, il te révèle et pose 2 marques Plasma."
     ],
     "mid": [
@@ -62,7 +62,7 @@
     },
     {
       "key": "E",
-      "why": "Sa vitesse pour entrer et pour fuir. Utilisé : elle ne sort plus de tes Pyromâcheurs."
+      "why": "Sa vitesse pour entrer et pour fuir. Utilisé : elle n'a plus de quoi contourner tes Pyromâcheurs."
     }
   ],
   "mistakes": [
@@ -89,6 +89,7 @@
     "riot-patch-26-24",
     "kingamazin-challenger-jinx-guide",
     "emiru-jinx-to-diamond-guide",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
   ]
 }

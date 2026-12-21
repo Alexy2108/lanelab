@@ -4,15 +4,15 @@
   "enemy": "Jhin",
   "role": "adc",
   "patch": "26.24",
-  "difficulty": 1,
-  "verdict": "Facile à l'all-in : il n'a aucun dash. Mais ton winrate contre lui reste moyen (52 %), car il te poke à 550 et sa W t'immobilise. Entre pendant sa recharge.",
+  "difficulty": 2,
+  "verdict": "Favorable : il n'a aucun dash, tu gagnes l'all-in (facile pour V1gorous1). Mais ton winrate reste moyen (52 %) : il te poke à 550 et son W t'immobilise.",
   "keys": [
     "Compte ses balles : après la 4e, il recharge 2,5 s sans pouvoir auto. C'est là que tu avances, pour farmer ou pour entrer.",
     "Garde Tourbillon de lame (W) pour Floraison mortelle (W) : elle t'enracine si tu as pris un coup de son duo dans les 4 s.",
-    "All-in quand sa W est partie (12 s) : sans dash, il ne fuit qu'avec la vitesse de ses critiques, ses pièges et Saut éclair."
+    "All-in quand son W est parti (12 s) : sans dash, il ne fuit qu'avec la vitesse de ses critiques, ses pièges et Saut éclair."
   ],
   "danger": "Floraison mortelle (W) juste après un coup de son duo : racine de 1,25 s au rang 1, puis 4e balle critique. Sous la racine, ta Charge sauvage (E) ne part plus.",
-  "window": "Juste après sa 4e balle (2,5 s sans auto) ou dès que sa W est partie (12 s). Niveau 2 si ton support engage, sinon niveau 3 avec ton Tourbillon en main.",
+  "window": "Juste après sa 4e balle (2,5 s sans auto) ou dès que son W est parti (12 s). Niveau 2 si ton support engage, sinon niveau 3 avec ton Tourbillon en main.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "barrier"],
@@ -21,41 +21,41 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il tape à 550, toi à 500. Farm au Panache (Q) et ne reste pas à sa portée quand il a encore des balles. Sa 4e critique toujours : ne la prends pas pour un sbire.",
+      "Niveau 1 : il tape à 550, toi à 500. Farme au Panache (Q) et ne reste pas à sa portée quand il a encore des balles. Sa 4e critique toujours : ne la prends pas pour un sbire.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto. Sans contrôle allié, tu farmes.",
-      "Grenade dansante (Q) rebondit sur 4 cibles et tape plus fort à chaque cible qui meurt : ne reste pas au contact de tes sbires bas en vie quand il la lance.",
-      "Niveau 3 : Tourbillon de lame (W) détruit sa Floraison mortelle, sa grenade et ses autos. Avec lui en main, sa W partie ou pendant sa recharge, tu gagnes l'all-in."
+      "Grenade dansante (Q) rebondit sur 4 cibles et tape plus fort à chaque cible qui meurt : ne reste pas au contact de tes sbires à bas PV quand il la lance.",
+      "Niveau 3 : Tourbillon de lame (W) détruit sa Floraison mortelle, sa grenade et ses autos. Avec lui en main, son W parti ou pendant sa recharge, tu gagnes l'all-in."
     ],
     "mid": [
       "Niveau 6 : Rappel de rideau (R), quatre tirs de très loin, le 4e critique toujours et tape plus fort sur une cible entamée. Garde ton Tourbillon pour cette 4e balle ou sors du cône par le côté.",
       "S'il canalise son ultime à portée de Charge sauvage, il est planté : bouger annule le sort. Entre, monte le rang S, il doit choisir entre fuir et finir ses tirs.",
-      "Sa racine ne coupe pas ta Gâchette, elle bloque ta Charge sauvage. Donc entre d'abord, puis lance la Gâchette : une fois sur lui, sa W ne te sauve plus de rien.",
+      "Sa racine ne coupe pas ta Gâchette, elle bloque ta Charge sauvage. Donc entre d'abord, puis lance la Gâchette : une fois sur lui, son W ne le sauve plus.",
       "Avant chaque dragon, il pose ses pièges-lotus dans la rivière et les buissons. Une Balise de contrôle les révèle : avance derrière elle ou derrière ton support."
     ],
     "late": [
-      "En teamfight, il reste loin et garde sa W pour toi : le moindre dégât de son équipe te marque. Attends de la voir partir sur un autre, puis entre sur lui.",
+      "En teamfight, il reste loin et garde son W pour toi : le moindre dégât de son équipe te marque. Attends de le voir partir sur un autre, puis entre sur lui.",
       "Ta Charge sauvage (600) dépasse sa portée d'auto (550). Sans W ni Saut éclair, il ne peut plus te tenir à distance. N'entre jamais à peu de PV s'il a encore son ultime."
     ]
   },
   "trading": [
-    "Trade court pendant sa recharge : Q, auto, Q, puis recule avant qu'il ait rechargé. Tu évites sa 4e balle à chaque fois.",
-    "Pas de trade quand il a ses 4 balles et sa W : il te tape, la marque est posée, et sa W t'enracine pour la balle critique.",
-    "Son support te touche : tu as 4 s de marque. Recule hors de l'axe de sa W pendant ce temps, ou garde ton Tourbillon prêt.",
-    "Sa W a un temps d'incantation visible (il lève sa canne) : c'est le moment du Tourbillon ou d'un pas de côté. Ratée, elle laisse 12 s sans racine."
+    "Trade court pendant sa recharge : Panache, auto, puis recule avant qu'il ait rechargé. Tu évites sa 4e balle à chaque fois.",
+    "Pas de trade quand il a ses 4 balles et son W : il te tape, la marque est posée, et son W t'enracine pour la balle critique.",
+    "Son support te touche : tu as 4 s de marque. Recule hors de l'axe de son W pendant ce temps, ou garde ton Tourbillon prêt.",
+    "Son W a un temps d'incantation visible (il lève sa canne) : fais un pas de côté, ou lance le Tourbillon à la fin de son geste, pas au début. Raté, il laisse 12 s sans racine."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : ton support le contrôle, sa W est partie ou il recharge. Auto, Charge sauvage, Panache, auto : il n'a aucun dash pour sortir.",
-    "Niveau 6 : rang S monté, lui sous mi-vie, sa W partie ou ratée. Gâchette pendant ta Charge sauvage, Barrière gardée pour sa 4e balle."
+    "Niveaux 2 à 5 : ton support le contrôle, son W est parti ou il recharge. Auto, Charge sauvage, Panache, auto : il n'a aucun dash pour sortir.",
+    "Niveau 6 : rang S monté, lui sous mi-vie, son W parti ou raté. Gâchette pendant ta Charge sauvage, Barrière gardée pour sa 4e balle."
   ],
   "enemyPlan": "Jhin veut te garder à 550 et te poker à la grenade et aux balles. Dès que son support te touche, il lance Floraison mortelle pour t'enraciner et finir avec sa 4e balle. Il pose ses pièges dans le buisson et sur ta route pour te ralentir et te marquer. Au 6, il cherche ta vie manquante de très loin avec son ultime.",
   "track": [
     { "key": "W", "why": "Sa seule racine. Partie, il ne peut plus bloquer ta Charge sauvage pendant 12 s : c'est ta fenêtre d'all-in." },
-    { "key": "P", "why": "Après sa 4e balle, il recharge 2,5 s sans auto. Pendant ce temps, tu farmes et tu trades sans risque." },
+    { "key": "P", "why": "Après sa 4e balle, il recharge 2,5 s sans auto. Pendant ce temps, tu farmes et tu trades sans prendre d'auto." },
     { "key": "R", "why": "Quatre tirs de loin qui achèvent une cible entamée. En cooldown, tu peux rester en lane avec moins de PV." }
   ],
   "mistakes": [
-    "Entrer quand il a encore sa 4e balle et sa W : racine, critique, et ta Charge sauvage ne part plus.",
-    "Gâcher Tourbillon de lame sur une grenade ou une auto, puis prendre sa W ou la 4e balle de son ultime.",
+    "Entrer quand il a encore sa 4e balle et son W : racine, critique, et ta Charge sauvage ne part plus.",
+    "Gâcher Tourbillon de lame sur une grenade ou une auto, puis prendre son W ou la 4e balle de son ultime.",
     "Suivre un Jhin qui recule dans un buisson sans vision : piège, ralentissement, marque, racine."
   ],
   "quiz": [

@@ -4,12 +4,12 @@
   "enemy": "Nautilus",
   "role": "support",
   "patch": "26.24",
-  "difficulty": 5,
-  "verdict": "Lane très dure : une ancre qui touche et tu meurs. Pourtant ton winrate est bon (54,6 %) : bloque son engage aux Pyromâcheurs, survis, la partie se gagne après.",
+  "difficulty": 4,
+  "verdict": "Lane difficile : une ancre qui touche et tu meurs. Pourtant ton winrate est bon (54,6 %) : bloque son engage aux Pyromâcheurs, survis, la partie se gagne après.",
   "keys": [
     "Derrière tes sbires, toujours : Abordage (Q) s'arrête au premier ennemi touché. Pas un pas devant ta vague.",
     "Prends Pyromâcheurs ! (E) au niveau 2 et garde-les pour lui : lancés sur son chemin, ils l'arrêtent 1,5 s.",
-    "Niveau 6 : Grenade ASM (R) te suit jusqu'à toi, 825 de portée. Tant qu'elle est prête, reste plus loin que ça."
+    "Niveau 6 : Grenade ASM (R) te poursuit, 825 de portée. Tant qu'elle est prête, reste plus loin que ça."
   ],
   "danger": "Abordage (Q) qui touche : il vous tire l'un vers l'autre, Coup écrasant (P) t'immobilise, Répliques (E) te ralentit, leur ADC finit. Grenade ASM (R) ne s'esquive pas.",
   "window": "Ancre ratée : un peu moins de 14 s au rang 1, moitié moins si elle a accroché un mur. Roquettes sur leur ADC et avance avec ton support.",
@@ -25,8 +25,8 @@
   "phases": {
     "early": [
       "Niveau 1 : s'il a pris Abordage, il peut déjà t'engager. Reste derrière tes sbires et last-hit au minigun. Roquettes sur leur ADC seulement quand une rangée de sbires te couvre.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : c'est leur all-in. Pousse aux roquettes, prends Pyromâcheurs, et s'ils l'ont avant toi, recule hors de ses 1 150 d'ancre.",
-      "Si l'ancre te touche : Pyromâcheurs à tes pieds dès la fin de la traction, il y arrive pour son Coup écrasant. Puis Fantôme ou Saut éclair vers ta tour, pas vers leur ADC.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : c'est leur all-in. Pousse aux roquettes, prends Pyromâcheurs, et s'ils l'ont avant toi, recule hors de portée de son ancre.",
+      "Si l'ancre te touche : Pyromâcheurs à tes pieds dès la fin de la traction, il est au contact pour son Coup écrasant. Puis Fantôme ou Saut éclair vers ta tour, pas vers leur ADC.",
       "L'ancre qui accroche un mur lui rend la moitié de son cooldown : une ancre ratée dans un mur revient deux fois plus vite. Reste derrière tes sbires même après."
     ],
     "mid": [
@@ -42,7 +42,7 @@
   },
   "trading": [
     "Ancre partie : roquettes sur leur ADC à chaque last-hit, et pousse. Sans ancre, il doit marcher jusqu'à toi pour placer Coup écrasant.",
-    "Il marche vers toi : Pyromâcheurs sur son chemin, Zap ! (W) et recule. Il ne t'atteint qu'en passant par le piège.",
+    "Il marche vers toi : Pyromâcheurs sur son chemin, Zap ! (W) et recule. À pied, il doit passer dans le piège ou le contourner.",
     "Ancre prête : last-hit au minigun derrière tes sbires, jamais aux roquettes depuis le bord de ta vague.",
     "L'ancre accroche ton support : Nautilus et lui se rejoignent à mi-chemin. Pyromâcheurs à cet endroit, puis Zap ! sur leur ADC s'il suit."
   ],
@@ -50,7 +50,7 @@
     "Ancre ratée et Grenade ASM en cooldown : leur botlane n'a plus d'engage. All-in sur leur ADC avec ton support, Pyromâcheurs sur la cible, Zap !, autos.",
     "Nautilus pris dans tes Pyromâcheurs loin de son ADC : il encaisse trop pour mourir. Tourne-toi vers leur ADC s'il est à portée, sinon recule."
   ],
-  "enemyPlan": "Nautilus veut une ancre sur toi : il attend derrière son ADC ou dans le buisson que tu sortes de ta vague, puis ancre, Coup écrasant, Répliques, et leur ADC finit. Au niveau 6, il n'a plus besoin de viser : Grenade ASM te suit jusqu'à toi. Il sait que tes Pyromâcheurs l'arrêtent : il attend que tu les lances pour engager.",
+  "enemyPlan": "Nautilus veut une ancre sur toi : il attend derrière son ADC ou dans le buisson que tu sortes de ta vague, puis ancre, Coup écrasant, Répliques, et leur ADC finit. Au niveau 6, il n'a plus besoin de viser : Grenade ASM te poursuit. Il sait que tes Pyromâcheurs l'arrêtent : il attend que tu les lances pour engager.",
   "track": [
     {
       "key": "Q",
@@ -77,7 +77,7 @@
     },
     {
       "q": "L'ancre de Nautilus te touche. Que fais-tu ?",
-      "a": "Pyromâcheurs à tes pieds dès la fin de la traction : il arrive dessus pour son Coup écrasant. Puis Fantôme ou Saut éclair vers ta tour, pas vers leur ADC."
+      "a": "Pyromâcheurs à tes pieds dès la fin de la traction : il est au contact pour son Coup écrasant. Puis Fantôme ou Saut éclair vers ta tour, pas vers leur ADC."
     }
   ],
   "sources": [

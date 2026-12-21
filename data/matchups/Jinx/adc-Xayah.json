@@ -30,7 +30,7 @@
       "Niveau 3 : son trade, c'est Plumage mortel (W), autos qui plantent des plumes derrière toi, puis rappel. Garde Pyromâcheurs ! (E) : quand elle avance sous Plumage, lance-les sur son chemin et recule de côté."
     ],
     "mid": [
-      "Niveau 6 : Rafale de plumes (R) la rend impossible à cibler 1,5 s, elle bouge pendant ce temps, puis des plumes tombent devant elle. Ni Zap ! (W) ni Super roquette tant qu'elle peut sauter.",
+      "Niveau 6 : Rafale de plumes (R) la rend impossible à cibler 1,5 s, elle bouge pendant ce temps, puis des plumes tombent devant elle. Pas de Super roquette tant qu'elle peut sauter, et sors de la ligne de ces plumes.",
       "Rafale de plumes utilisée : 140 s au rang 1 sans esquive. Avec Appel des lames parti aussi, c'est ton all-in avec ton support, et ta Super roquette la finit quand elle recule.",
       "Avec Rakan, la lane devient une lane d'engage : son entrée te projette, puis les plumes t'enracinent. Dès qu'il est à portée de toi, recule derrière ta vague et garde les Pyromâcheurs pour lui.",
       "Dragon et larves : ses plumes au sol tiennent l'entrée de la rivière. Entre derrière ton support par un angle qui ne passe pas entre elle et ses plumes."
@@ -44,7 +44,7 @@
     "Roquettes sur elle à chaque last-hit : elles portent plus loin que ses 525. Trois autos au minigun sur la vague puis roquette, et recule avant qu'elle réponde.",
     "Plumage mortel (W) actif : 4 s de vitesse d'attaque, et de vitesse de déplacement si elle touche un champion. Recule. Fini, c'est ton tour : roquettes sur elle.",
     "Ses plumes rappelées sur la vague ou disparues : plus de racine pendant 12 s au rang 1. Avance et poke, ou suis l'engage de ton support.",
-    "Dagues jumelles (Q) laissent leurs plumes au bout de leur trajet. Regarde où elles tombent : derrière elles ou sur le côté, jamais entre elles et Xayah, le rappel ne te touche pas."
+    "Dagues jumelles (Q) laissent leurs plumes au bout de leur trajet. Regarde où elles tombent et place-toi derrière elles ou sur le côté, jamais entre elles et Xayah : le rappel ne te touche pas."
   ],
   "killWindow": [
     "Appel des lames et Rafale de plumes partis : ni racine ni esquive. Sur un contrôle de ton support : Pyromâcheurs sur elle, Zap !, minigun.",
@@ -58,7 +58,7 @@
     },
     {
       "key": "R",
-      "why": "Impossible à cibler 1,5 s. Prête : garde Zap ! et ta Super roquette. Utilisée (140 s au rang 1) : elle n'a plus d'esquive."
+      "why": "Impossible à cibler 1,5 s. Prête : garde ta Super roquette. Utilisée (140 s au rang 1) : elle n'a plus d'esquive."
     },
     {
       "key": "W",

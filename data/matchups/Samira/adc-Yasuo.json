@@ -8,7 +8,7 @@
   "verdict": "Équilibré (49,2 %) : tu gagnes souvent l'or de lane, lui la suite. Son Mur de vent (W) bloque tes balles et ta Gâchette, ton Tourbillon détruit sa tornade.",
   "keys": [
     "Garde Tourbillon de lame (W) pour la tornade de Tempête d'acier (Q) : détruite, pas de projection ni de Dernier soupir.",
-    "Mur de vent posé : bats-toi au contact. À moins de 200, tes autos et ton Panache sont des coups d'épée, il ne les bloque pas.",
+    "Mur de vent posé : bats-toi au contact. Là, tes autos et ton Panache sont des coups d'épée, il ne les bloque pas.",
     "Gâchette seulement quand sa tornade vient de partir et que son mur n'est pas entre ta cible et toi."
   ],
   "danger": "Tornade de Tempête d'acier (Q) ou projection de son support, puis Dernier soupir (R) : tu restes en l'air, Gâchette coupée. Et Mur de vent (W) bloque tes tirs 4 s.",
@@ -61,8 +61,8 @@
   ],
   "quiz": [
     { "q": "Rang S monté, Yasuo a deux cumuls de Tempête d'acier (Q). Tu lances la Gâchette ?", "a": "Non : sa tornade te projette, coupe tes tirs et ouvre Dernier soupir. Fais-la partir d'abord, détruite par ton Tourbillon ou esquivée, puis tire : il lui faut deux nouveaux coups touchés pour la recharger." },
-    { "q": "Il pose Mur de vent (W) entre vous. Comment continuer à faire des dégâts ?", "a": "Au contact : à moins de 200, tes autos sont des coups d'épée, et ton Panache aussi. Ou traverse le mur avec Charge sauvage : il ne bloque que les projectiles qui le traversent, pas toi." },
-    { "q": "Que détruit ton Tourbillon de lame (W) chez Yasuo ?", "a": "Sa tornade, la troisième Tempête d'acier : c'est un projectile. Sans elle, pas de projection, donc pas de Dernier soupir, sauf si son support te projette." }
+    { "q": "Il pose Mur de vent (W) entre vous. Comment continuer à faire des dégâts ?", "a": "Au contact : à moins de 200, tes autos sont des coups d'épée, et ton Panache au corps à corps aussi. Ou traverse le mur avec Charge sauvage : il ne bloque que les projectiles qui le traversent, pas toi." },
+    { "q": "Sa tornade part vers toi et Tourbillon de lame (W) est prêt. Que fais-tu ?", "a": "Tourbillon à l'impact : la tornade est un projectile, il la détruit. Sans projection, pas de Dernier soupir, sauf si son support te projette." }
   ],
   "sources": [
     "lolalytics-emerald-plus",
@@ -72,6 +72,7 @@
     "wiki-samira-inferno-trigger",
     "wiki-samira-daredevil-impulse",
     "wiki-samira-flair",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "lol-wiki-samira"
   ]
 }

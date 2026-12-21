@@ -12,7 +12,7 @@
     "Au 6, attends qu'Appel du destin (R) soit parti, puis Embuscade et Panique (R) : elle ne fuit qu'à petits sauts."
   ],
   "danger": "L'échange long : chaque auto plante une lance, et Extirpation (E) les arrache toutes en te ralentissant. Au 6, Appel du destin (R) lance son support sur toi.",
-  "window": "Perforation (Q) partie : 9 s sans poke. Au 6, Appel du destin (R) utilisé : son support ne peut plus te tomber dessus de loin ni être sauvé, et ton all-in passe.",
+  "window": "Perforation (Q) partie : 9 s sans poke de loin. Au 6, Appel du destin (R) utilisé : elle ne peut plus lancer ni sauver son support, et ton all-in passe.",
   "setup": {
     "runes": "press-the-attack",
     "summoners": [
@@ -24,7 +24,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Embuscade (Q). Tu tapes à 550, elle à 525. Quand elle et son support frappent la même cible, Sentinelle (W) ajoute des dégâts sur tes PV max : ne laisse jamais les deux te viser ensemble.",
+      "Niveau 1 : Embuscade (Q). Tu tapes à 550, elle à 525. Dès qu'elle a Sentinelle (W), elle et son support ajoutent des dégâts selon tes PV max en frappant la même cible : ne laisse jamais les deux te viser ensemble.",
       "Course au niveau 2 : elle pousse vite, car Extirpation (E) se relance quand elle tue un sbire. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule.",
       "Perforation (Q) s'arrête sur le premier ennemi touché, sauf si elle le tue : elle traverse alors et te transfère les lances du sbire. Reste derrière des sbires pleins de vie, pas derrière un sbire presque mort.",
       "Niveaux 3 à 5 : trade court, jamais long. Elle saute après chaque auto et reste hors de ta portée. Dose de venin (W) la ralentit, et le ralentissement rend ses sauts plus lents."
@@ -35,14 +35,14 @@
       "Après le 6, tu la domines (Wunonn) : Embuscade par le flanc, Panique (R) à 850 de portée. Elle n'a aucun vrai dash, seulement ses sauts après chaque attaque, et Dose de venin les ralentit."
     ],
     "late": [
-      "En teamfight, elle saute autour de sa frontline et garde Appel du destin pour lancer ou sauver son engageur. Entre après son R, depuis le flanc : sans dash, elle ne sort pas de ta portée de Panique.",
+      "En teamfight, elle saute autour de sa frontline et garde Appel du destin pour lancer ou sauver son engageur. Entre après son R, depuis le flanc : sans vrai dash, elle sort mal de ta portée de Panique.",
       "À trois objets, ton combo la tue avant qu'elle t'empile des lances. Sans Panique, ne la poursuis pas à pied : elle te kite à coups de sauts."
     ]
   },
   "trading": [
     "Bon trade : Perforation partie, sors d'Embuscade au contact, trois autos pour Attaque soutenue, Contamination (E), puis recule avant qu'elle empile ses lances.",
     "Mauvais trade : l'échange long aux autos. Elle saute entre chaque attaque, ses lances s'empilent et Extirpation (E) les arrache d'un coup, plus fort à chaque lance.",
-    "Elle t'a planté des lances et tu recules : attends 4 s sans nouvelle lance avant de revenir, sinon son Extirpation part avec tout l'empilement.",
+    "Elle t'a planté des lances et tu recules : 4 s sans nouvelle lance et elles tombent. Si tu reviens avant, chaque auto relance le compteur et grossit son Extirpation.",
     "Dose de venin (W) quand elle avance pour ses sauts : ralentie, elle saute moins vite et prend tes autos pendant la vitesse d'attaque d'Embuscade."
   ],
   "killWindow": [
@@ -53,7 +53,7 @@
   "track": [
     {
       "key": "R",
-      "why": "Engage ou sauvetage de son support, long cooldown. Parti, son support ne peut plus tomber sur toi de loin ni sortir de ton all-in."
+      "why": "Engage ou sauvetage de son support, long cooldown. Parti, elle ne peut plus le lancer sur toi ni le sortir de ton all-in."
     },
     {
       "key": "Q",
@@ -61,7 +61,7 @@
     },
     {
       "key": "E",
-      "why": "Arrache toutes ses lances et te ralentit, se relance si elle tue. Après chaque échange, recule hors de portée avant qu'elle le lance."
+      "why": "Arrache toutes ses lances de loin et te ralentit, se relance si elle tue. Garde tes échanges courts : avec une ou deux lances, il fait peu."
     }
   ],
   "mistakes": [
@@ -75,12 +75,12 @@
       "a": "Après 4 s sans nouvelle lance : elles tombent. Avant, son Extirpation (E) part avec tout l'empilement et te ralentit."
     },
     {
-      "q": "Pourquoi ne pas farmer derrière un sbire presque mort contre Kalista ?",
-      "a": "Perforation (Q) s'arrête sur le premier ennemi touché, sauf si elle le tue : elle le traverse alors et te transfère les lances du sbire."
+      "q": "Tu farmes derrière un sbire presque mort et Kalista a Perforation (Q). Que fais-tu ?",
+      "a": "Tu te décales derrière un sbire plein de vie, qui arrête la lance. Si elle tue le sbire, elle le traverse et te transfère ses lances."
     },
     {
-      "q": "Niveau 6, son support disparaît à côté d'elle. Que se passe-t-il ?",
-      "a": "Appel du destin (R) : il est intouchable jusqu'à 4 s, puis il charge où il veut et projette en l'air à l'arrivée. Recule hors de portée et garde Saut éclair."
+      "q": "Niveau 6, son support disparaît à côté d'elle. Que fais-tu ?",
+      "a": "Tu recules et tu gardes Saut éclair. C'est Appel du destin (R) : il est intouchable jusqu'à 4 s, puis il charge où il veut et projette en l'air à l'arrivée."
     }
   ],
   "sources": [

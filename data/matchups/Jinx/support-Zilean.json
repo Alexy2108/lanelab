@@ -5,7 +5,7 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Lane équilibrée (49,9 %) : sa double bombe t'étourdit dès le niveau 2, mais sans Retour rapide il ne fait que poke. Au 6, Retour temporel sauve leur ADC.",
+  "verdict": "Lane équilibrée (49,9 %) : sa double bombe t'étourdit dès le niveau 2, mais sans Retour rapide il ne fait que poker. Au 6, Retour temporel sauve leur ADC.",
   "keys": [
     "Une Bombe à retardement (Q) se colle sur toi : écarte-toi de ton support et sors de la portée de leur ADC avant la 2e bombe.",
     "Retour rapide (W) lancé : plus de double bombe avant son retour (14 s au rang 1). Avance aux roquettes et trade sur leur ADC.",
@@ -24,7 +24,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il ne peut pas apprendre Retour rapide (W). Une seule bombe ne t'étourdit pas : farm, roquettes sur leur ADC, et si elle se colle sur toi, éloigne-toi de ton support pour qu'elle ne vous touche pas tous les deux.",
+      "Niveau 1 : il ne peut pas apprendre Retour rapide (W). Une seule bombe ne t'étourdit pas : farme, roquettes sur leur ADC, et si elle se colle sur toi, éloigne-toi de ton support pour qu'elle ne vous touche pas tous les deux.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, il a la double bombe. Pousse aux roquettes pour l'avoir en premier, et ne reste jamais au contact de leur ADC avec une bombe sur toi.",
       "Tes sbires ne te protègent pas : à l'atterrissage, la bombe choisit un champion avant un sbire. Elle reste ensuite au sol et se colle à qui passe dessus : contourne-la, ne la traverse pas.",
       "Il pose ses bombes de 900 de loin, mais Distorsion temporelle (E) ne porte qu'à 550. S'il avance pour te ralentir, il entre dans tes roquettes (625) : tape-le et recule."
@@ -47,11 +47,11 @@
     "Il ralentit de 40 % au rang 1 avec Distorsion temporelle, mais à 550 seulement : garde cette distance et poke-le aux roquettes s'il la franchit."
   ],
   "killWindow": [
-    "Bombe et Retour rapide partis, pas de Retour temporel : leur ADC n'a plus que la vitesse de Distorsion temporelle. Suis le contrôle de ton support, Pyromâcheurs sur lui, Zap !, autos.",
+    "Bombe et Retour rapide partis, pas de Retour temporel : Zilean n'a plus que la vitesse de Distorsion temporelle pour sauver leur ADC. Suis le contrôle de ton support, Pyromâcheurs sur lui, Zap !, autos.",
     "Retour temporel lancé sur leur ADC : attends la fin de la rune ou la fin de sa réanimation, puis finis-le. Il revient avec une partie de ses PV, pas tous.",
     "Zilean avance à 550 pour te ralentir sans Saut éclair : ton support le contrôle, Pyromâcheurs sous lui, et il meurt avant que son ADC réponde."
   ],
-  "enemyPlan": "Zilean veut te poke de loin avec ses bombes et garder Retour rapide pour la double bombe : étourdissement, puis les autos de son ADC. Distorsion temporelle ralentit ta fuite ou accélère son ADC. Au 6, Retour temporel rend ton all-in inutile. Faible avant ses objets, il préfère poke de loin plutôt que subir l'all-in de ton support.",
+  "enemyPlan": "Zilean veut te poker de loin avec ses bombes et garder Retour rapide pour la double bombe : étourdissement, puis les autos de son ADC. Distorsion temporelle ralentit ta fuite ou accélère son ADC. Au 6, Retour temporel rend ton all-in inutile. Faible avant ses objets, il préfère poker de loin plutôt que subir l'all-in de ton support.",
   "track": [
     {
       "key": "W",
@@ -81,8 +81,8 @@
       "a": "Non. La rune dure 5 s : s'il meurt, il revient 3 s plus tard avec des PV. Attends la fin de la rune ou la réanimation, puis finis-le."
     },
     {
-      "q": "Pourquoi le niveau 1 est-il ton meilleur moment contre Zilean ?",
-      "a": "Il ne peut pas apprendre Retour rapide au niveau 1 : pas de double bombe, donc pas d'étourdissement. Ses bombes ne font que poke."
+      "q": "Niveau 1, Zilean lance sa bombe dans ta vague. Comment joues-tu ?",
+      "a": "En avant : il ne peut pas apprendre Retour rapide (W) au niveau 1, donc pas de double bombe ni d'étourdissement. Écarte-toi de la bombe et roquettes sur leur ADC."
     }
   ],
   "sources": [

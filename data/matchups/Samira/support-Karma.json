@@ -7,7 +7,7 @@
   "difficulty": 3,
   "verdict": "Lane de poke, mais ton winrate est bon (53,8 %) : Karma n'a rien pour couper ta Gâchette. Encaisse son poke derrière tes sbires, entre après son Mantra.",
   "keys": [
-    "Reste derrière tes sbires : Flamme intérieure (Q) explose sur la première unité ennemie touchée.",
+    "Derrière tes sbires, sans te coller à eux : Flamme intérieure (Q) explose en zone sur le premier ennemi touché.",
     "Entre juste après son Mantra (R) : 40 s au rang 1, moins pour chaque champion qu'elle touche. Sans lui, elle est fragile.",
     "Volonté concentrée (W) t'enracine si son lien tient 2 s : sors-en. Sa racine bloque ta ruée, pas ta Gâchette."
   ],
@@ -24,7 +24,7 @@
       "Niveau 1 : Mantra est disponible tout de suite. Sa Flamme intérieure renforcée explose, puis laisse une zone qui ralentit et éclate : sors de la zone au lieu de farmer dedans.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, l'all-in est pour vous. Karma n'a ni projection ni étourdissement, seulement une racine au bout de 2 s de lien.",
       "Niveau 3 : Tourbillon de lame (W) détruit sa Flamme intérieure. Sers-t'en quand tu dois tenir la vague sous son poke, pas pour un Q que tes sbires prennent à ta place.",
-      "Exaltation (E) donne bouclier et vitesse à son ADC, qui sort de ton entrée avec. 10 s de cooldown au rang 1 : entre juste après qu'elle l'a lancée."
+      "Exaltation (E) donne bouclier et vitesse à son ADC, qui sort de ton entrée avec. 10 s de cooldown au rang 1 : entre quand le bouclier (2,5 s) est retombé, avant le suivant."
     ],
     "mid": [
       "Niveau 6 : son sort clé reste Mantra. Elle n'a toujours aucun contrôle qui coupe ta Gâchette : une fois le rang S monté, tu tires jusqu'au bout.",
@@ -39,7 +39,7 @@
   },
   "trading": [
     "Pas d'échange de poke à mi-distance : sa Flamme renforcée gagne toujours. Joue derrière tes sbires et laisse-la dépenser son Mantra sur la vague.",
-    "Son Mantra lancé : trade tout de suite, Panache, auto, Panache. Elle a encore son Q et son lien, mais plus son coup fort.",
+    "Son Mantra lancé : trade tout de suite, auto, Panache, auto. Elle a encore son Q et son lien, mais plus son coup fort.",
     "Son lien sur toi : recule pour le casser avant 2 s, ou Charge sauvage sur elle avant la racine si ton support suit."
   ],
   "killWindow": [
@@ -49,8 +49,8 @@
   "enemyPlan": "Karma veut gagner la lane au poke : Flamme intérieure renforcée par Mantra dès le niveau 1, puis autos et zone qui ralentit. Elle garde Volonté concentrée pour t'enraciner quand tu avances, et Exaltation pour faire fuir son ADC. Elle n'a rien pour couper ta Gâchette : son plan est que tu n'aies jamais assez de vie pour entrer.",
   "track": [
     { "key": "R", "why": "Mantra renforce son poke et son lien. Parti, elle n'a plus son coup fort : c'est ta fenêtre." },
-    { "key": "W", "why": "Sa seule racine, qui bloque ta Charge sauvage. Partie, 12 s pour entrer librement." },
-    { "key": "E", "why": "Bouclier et vitesse sur son ADC. Parti, la cible ne peut plus sortir de ta ruée." }
+    { "key": "W", "why": "Sa seule racine, qui bloque ta Charge sauvage. Partie, un peu moins de 12 s pour entrer sans la risquer." },
+    { "key": "E", "why": "Bouclier et vitesse sur son ADC. Parti, il n'a plus ce bouclier ni cette vitesse pour sortir de ton entrée." }
   ],
   "mistakes": [
     "Rester dans la zone de sa Flamme renforcée pour un sbire : ralentissement, éclat, et tu perds ta fenêtre d'all-in.",

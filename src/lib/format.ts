@@ -26,7 +26,9 @@ export function formatCooldown(burn: string | undefined | null): string | null {
   if (!burn) return null
   const parts = burn.split('/').map((p) => p.trim()).filter((p) => p.length > 0)
   if (parts.length === 0 || parts.some((p) => !/^\d+(\.\d+)?$/.test(p))) return null
-  if (parts.every((p) => Number(p) === 0)) return null
+  // Data Dragon donne 0 ou une fraction de seconde pour les sorts à charges ou à munitions
+  // (Piège-yordle, Torrent, Extirpation…) : un chiffre pareil induirait en erreur, on le tait.
+  if (parts.every((p) => Number(p) < 3)) return null
   return `${parts.map((p) => p.replace('.', ',')).join(' / ')}${NBSP}s`
 }
 

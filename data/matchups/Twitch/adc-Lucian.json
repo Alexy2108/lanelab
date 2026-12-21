@@ -11,7 +11,7 @@
     "Ne farme jamais derrière un sbire aligné avec lui : Lumière perforante (Q) traverse sa cible et te touche derrière.",
     "Trade seulement quand son E est parti : sors d'Embuscade (Q) sur lui, autos, Contamination (E), puis recule."
   ],
-  "danger": "Poursuite inlassable (E), Lumière perforante (Q) et ses double-tirs : un burst très court. Ses double-tirs sur toi raccourcissent son dash, il revient vite.",
+  "danger": "Poursuite inlassable (E), Lumière perforante (Q) et ses double-tirs : un burst très court. Chaque double-tir sur toi réduit le cooldown de son dash.",
   "window": "Poursuite inlassable (E) partie sur la vague ou dans un trade : 16 s au rang 1, moins après ses double-tirs. Sors d'Embuscade (Q) sur lui à ce moment, pas avant.",
   "setup": {
     "runes": "press-the-attack",
@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Embuscade et farm. Ta portée d'attaque (550) dépasse la sienne (500) de peu : last-hit au bord de la vague, jamais collé à ses sbires où son Q et son double-tir te touchent ensemble.",
+      "Niveau 1 : Embuscade et farm. Ta portée d'attaque (550) dépasse la sienne (500) de peu : last-hit au bord de la vague, jamais au contact de ses sbires, où son Q et son double-tir te touchent ensemble.",
       "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : s'ils l'atteignent avant toi, recule hors de portée de son dash. Lucian niveau 2 avec un support d'engage, c'est leur kill.",
       "Niveaux 3 à 5 : laisse-le pousser et farme sous ta tour s'il le faut. Ton but est de rester proche de lui au farm, pas de gagner la lane (Wunonn).",
       "Il te pousse sous ta tour pour te priver de rappel : Embuscade puis rappel dans la seconde, le rappel se canalise sous camouflage. Premier retour : Dague dentelée ou Pioche."
@@ -47,15 +47,15 @@
     "Il a plongé sur ton support avec son E et perdu la moitié de sa vie : sors d'Embuscade derrière lui. Sans dash, il ne quitte pas ta portée de 850 sous Panique.",
     "Avant le 6 : kill seulement s'il a gaspillé son E sous ta tour et que son support n'a plus son contrôle."
   ],
-  "enemyPlan": "Lucian veut gagner la lane avant ton niveau 6 : niveau 2 avant toi, puis dash, Lumière perforante et double-tirs, et il ressort avant ta riposte. Ses double-tirs raccourcissent son dash, donc il recommence vite. Avec un support d'engage, il cherche le kill au niveau 2 ou 3. Ensuite il pousse et prend tes plaques pour retarder ton Percepteur.",
+  "enemyPlan": "Lucian veut gagner la lane avant ton niveau 6 : niveau 2 avant toi, puis dash, Lumière perforante et double-tirs, et il ressort avant ta riposte. Ses double-tirs réduisent le cooldown de son dash, donc il recommence vite. Avec un support d'engage, il cherche le kill au niveau 2 ou 3. Ensuite il pousse et prend tes plaques pour retarder ton Percepteur.",
   "track": [
     {
       "key": "E",
-      "why": "Son dash d'entrée et de sortie. Parti, il ne peut ni te rattraper ni fuir : c'est le moment de trade avant le 6."
+      "why": "Son dash d'entrée et de sortie. Parti, il ne te rattrape et ne fuit plus qu'à pied ou au Saut éclair : trade à ce moment avant le 6."
     },
     {
       "key": "Q",
-      "why": "Son burst, qui traverse ses sbires. En cooldown, tu peux te rapprocher de la vague pour farmer."
+      "why": "Son burst, qui te touche à travers tes propres sbires. En cooldown, tu peux te rapprocher de la vague pour farmer."
     },
     {
       "key": "R",

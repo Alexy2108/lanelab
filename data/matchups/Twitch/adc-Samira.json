@@ -12,7 +12,7 @@
     "Charge sauvage (E) sur toi : Fatigue, Dose de venin (W) sous ses pieds, recule en tirant. Ne la laisse pas monter son style."
   ],
   "danger": "Contrôle de son support, puis Charge sauvage (E) et Gâchette infernale (R) au rang S. Aucun contrôle dur pour couper sa Gâchette : Fatigue sur elle, et sors de sa zone.",
-  "window": "Tourbillon de lame (W) lancé : 30 s au rang 1, cooldown au lancement. Charge sauvage (E) partie aussi : elle ne t'atteint plus et ne fuit plus. Trade sous Embuscade (Q).",
+  "window": "Tourbillon de lame (W) lancé (30 s au rang 1) et Charge sauvage (E) partie : sans contrôle de son support, elle ne t'atteint plus. Trade sous Embuscade (Q).",
   "setup": {
     "runes": "press-the-attack",
     "summoners": [
@@ -27,7 +27,7 @@
     "early": [
       "Niveau 1 : Embuscade (Q). Tu tapes à 550, elle à 500. De loin, Panache (Q) tire une balle qui s'arrête sur le premier ennemi touché : reste derrière tes sbires et ne prends pas ce poke gratuit.",
       "Course au niveau 2 : avec Panache et Charge sauvage, elle all-in dès le niveau 2. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule.",
-      "Avec Leona, Nautilus ou Rell, chaque contrôle du support lui ouvre un all-in : ses autos sur une cible immobilisée la font bondir sur toi. Contre ces duos, reste derrière ta vague, sous ta tour s'il le faut.",
+      "Avec Leona, Nautilus ou Rell, chaque contrôle du support lui ouvre un all-in : ses autos sur une cible immobilisée la font bondir sur toi. Contre ces duos, reste hors de portée de leur engage, sous ta tour s'il le faut.",
       "Niveaux 3 à 5 : feins un trade pour lui faire lancer Tourbillon de lame (W). Il détruit tes autos et ta Dose de venin (W) pendant 0,75 s, mais pas Contamination (E). Une fois parti, trade."
     ],
     "mid": [
@@ -37,7 +37,7 @@
       "Dragons : elle entre derrière le contrôle de son support. Arrive sous Embuscade par un autre chemin, laisse son E partir sur ta frontline, puis sors avec Panique."
     ],
     "late": [
-      "En teamfight, elle plonge sur la ligne arrière. Reste sous Embuscade jusqu'à ce qu'elle entre sur un autre et lance son W, puis Panique sur elle : sans E, elle ne sort plus de ta portée.",
+      "En teamfight, elle plonge sur la ligne arrière. Reste sous Embuscade jusqu'à ce qu'elle entre sur un autre et lance son W, puis Panique sur elle : sans E, elle ne sort de ta portée qu'au Saut éclair.",
       "Elle te vise à chaque fight : garde Saut éclair et Fatigue pour elle, et tue-la avant son premier reset de Charge sauvage."
     ]
   },
@@ -49,7 +49,7 @@
   ],
   "killWindow": [
     "Niveaux 3 à 5 : W et E partis, son support loin ou son contrôle utilisé. Embuscade, autos, Dose de venin, Contamination : sans dash, elle ne fuit qu'à pied ou avec Saut éclair.",
-    "Niveau 6 : elle a dépensé E et W pour entrer sur ton support. Panique à 850 de portée, Fatigue si elle se retourne vers toi : elle ne peut plus bloquer ni te rejoindre."
+    "Niveau 6 : elle a dépensé E et W pour entrer sur ton support. Panique à 850 de portée avant qu'un kill lui rende son E, Fatigue si elle se retourne : elle ne bloque plus tes carreaux et ne bondit plus sur toi."
   ],
   "enemyPlan": "Samira veut t'all-in derrière le contrôle de son support : ses autos sur une cible immobilisée la font bondir sur toi, Charge sauvage la colle à toi, et six coups différents lui donnent le rang S pour sa Gâchette. Elle garde Tourbillon de lame pour détruire tes autos et ta Panique au moment où tu ripostes.",
   "track": [
@@ -59,7 +59,7 @@
     },
     {
       "key": "E",
-      "why": "Son entrée et sa seule fuite. Partie, elle ne t'atteint plus de loin et ne sort plus de ton all-in. Revient si elle participe à un kill."
+      "why": "Son entrée et sa seule fuite, hors Saut éclair. Partie, elle ne bondit plus sur toi sans le contrôle de son support. Revient si elle participe à un kill."
     },
     {
       "key": "R",
@@ -77,12 +77,12 @@
       "a": "Fatigue sur elle, Dose de venin sous ses pieds, et recule en tirant. Tu n'as aucun contrôle pour couper sa Gâchette : ne reste pas dans sa zone."
     },
     {
-      "q": "Pourquoi feindre une entrée avant ton vrai trade ?",
-      "a": "Pour lui faire lancer Tourbillon de lame (W), qui détruit tes autos et tes carreaux. Ensuite, 30 s au rang 1, cooldown au lancement : ton trade et ta Panique passent."
+      "q": "Niveau 6, tu veux lancer Panique (R) sur Samira et son Tourbillon de lame (W) est prêt. Que fais-tu ?",
+      "a": "Feins une entrée pour lui faire lancer le Tourbillon, qui détruit tes autos et tes carreaux pendant 0,75 s. Ensuite, 30 s au rang 1, cooldown au lancement : ton trade et ta Panique passent."
     },
     {
-      "q": "Son Tourbillon bloque tes autos. Quel sort passe quand même ?",
-      "a": "Contamination (E) : ce n'est pas un projectile. Finis le trade au E, puis recule hors de portée de Charge sauvage."
+      "q": "Tu trades sous Embuscade et Samira lance Tourbillon de lame sur tes autos. Que fais-tu ?",
+      "a": "Contamination (E) tout de suite : ce n'est pas un projectile, le Tourbillon ne la détruit pas. Puis recule hors de portée de Charge sauvage (600)."
     }
   ],
   "sources": [
@@ -92,6 +92,7 @@
     "lol-wiki-samira",
     "wiki-samira-blade-whirl",
     "wiki-samira-wild-rush",
-    "wiki-samira-flair"
+    "wiki-samira-flair",
+    "lol-wiki-twitch"
   ]
 }

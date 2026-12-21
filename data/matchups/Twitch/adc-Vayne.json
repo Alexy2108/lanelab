@@ -11,8 +11,8 @@
     "Ne trade jamais le dos à un mur : Condamnation (E) te projette et t'étourdit si un mur t'arrête.",
     "Condamnation partie, c'est ton all-in : 20 s au rang 1 sans contrôle, et Roulade (Q) est trop courte pour fuir Panique (R)."
   ],
-  "danger": "Condamnation (E) près d'un mur : 1,5 à 2 s d'étourdissement, puis ses Carreaux d'argent (W) et son support. Sans dash, seul Saut éclair t'en sort.",
-  "window": "Condamnation partie : 20 s au rang 1 sans contrôle. Embuscade, sors au contact au milieu de la lane, Contamination à 4 ou 5 cumuls, et all-in.",
+  "danger": "Condamnation (E) près d'un mur : 1,5 s d'étourdissement, puis ses Carreaux d'argent (W) et son support. Elle est ciblée : tu ne l'évites qu'en restant loin des murs.",
+  "window": "Condamnation partie : Vayne n'a plus de contrôle pendant 20 s au rang 1. Embuscade, sors au contact au milieu de la lane, Contamination à 4 ou 5 cumuls, et all-in.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": [
@@ -24,9 +24,9 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Vayne frappe à 550 comme toi et doit te toucher 3 fois de suite pour les dégâts bruts de Carreaux d'argent (W). Ses cumuls retombent après 3,5 s : trade court, puis recule avant le 3e coup.",
+      "Niveaux 1 et 2 : Vayne frappe à 550 comme toi. Dès qu'elle a Carreaux d'argent (W), son 3e coup de suite sur toi fait des dégâts bruts. Ses cumuls retombent après 3,5 s : trade court, puis recule avant le 3e coup.",
       "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Vayne est faible tôt (Wunonn) : niveau 2 avant elle, trade sous Embuscade (Q).",
-      "Condamnation (E) te projette de 475 unités, et contre un mur elle t'étourdit 1,5 à 2 s. Quand elle l'a, reste au centre de la lane, loin du mur de la jungle et des buissons.",
+      "Condamnation (E) te projette de 475 unités, et contre un mur elle t'étourdit 1,5 s. Quand elle l'a, reste au centre de la lane, loin des murs qui la bordent.",
       "Elle n'a pas de vrai poke : chaque trade réussi la force à rentrer ou à perdre des sbires. Pousse-la sous sa tour pour qu'elle ne farme pas tranquille."
     ],
     "mid": [
@@ -37,7 +37,7 @@
     ],
     "late": [
       "Vayne te dépasse en duel avec ses objets : plus de duel sans allié en sidelane. En teamfight, tire-la sous Panique quand elle s'avance sur ta frontline.",
-      "Elle cherche le carry exposé, invisible entre deux roulades. Sors d'Embuscade après son engage, jamais avant, et garde Saut éclair pour une Condamnation contre un mur."
+      "Elle cherche le carry exposé, invisible entre deux roulades. Sors d'Embuscade une fois qu'elle s'est montrée sur ta frontline, jamais avant, et garde Saut éclair pour t'écarter du mur quand elle roule vers toi."
     ]
   },
   "trading": [
@@ -61,14 +61,14 @@
     }
   ],
   "mistakes": [
-    "Trader le dos au mur avec Condamnation disponible : 1,5 à 2 s d'étourdissement, et son support arrive.",
+    "Trader le dos au mur avec Condamnation disponible : 1,5 s d'étourdissement, et son support arrive.",
     "Prendre des échanges longs : son 3e coup de Carreaux d'argent ajoute des dégâts bruts à chaque série.",
     "La chercher en duel après ses objets : elle te dépasse. Joue-la en teamfight sous Panique, à 850 de portée."
   ],
   "quiz": [
     {
       "q": "Vayne a Condamnation (E) et tu farmes près du mur de la jungle. Que fais-tu ?",
-      "a": "Tu te replaces au centre de la lane avant de trader. Contre un mur, son E t'étourdit de 1,5 à 2 s, assez pour que son support arrive."
+      "a": "Tu te replaces au centre de la lane avant de trader. Contre un mur, son E t'étourdit 1,5 s, assez pour que son support arrive."
     },
     {
       "q": "Pourquoi trader court contre Vayne ?",

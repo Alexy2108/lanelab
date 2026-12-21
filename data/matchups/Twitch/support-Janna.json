@@ -12,7 +12,7 @@
     "Au 6, sors à 850 sous Panique (R), sur le côté : Mousson (R) repousse tout ce qui est près de Janna."
   ],
   "danger": "Vent hurlant (Q) te projette en l'air jusqu'à 1,25 s, puis Mousson (R) te renvoie loin et soigne son équipe : ton all-in tombe dans le vide sous les coups de son ADC.",
-  "window": "Vent hurlant parti, environ 14 s au rang 1 : Embuscade, sors sur l'ADC ou sur Janna, fragile. Au 6, attends aussi Mousson, 130 s au rang 1.",
+  "window": "Vent hurlant parti, un peu moins de 14 s sans tornade : Embuscade, sors sur l'ADC ou sur Janna, fragile. Au 6, attends aussi Mousson, 130 s au rang 1.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": ["flash", "barrier"],
@@ -44,11 +44,11 @@
   ],
   "killWindow": [
     "Niveaux 2 à 5 : Vent hurlant et Œil du cyclone partis, cible sous la moitié de ses PV. Embuscade, sors au contact, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls.",
-    "Niveau 6 : Mousson et Vent hurlant partis. Embuscade sur le flanc, Panique à 850 de portée : plus rien ne te repousse."
+    "Niveau 6 : Mousson et Vent hurlant partis. Embuscade sur le flanc, Panique à 850 de portée : Janna ne peut plus te repousser."
   ],
   "enemyPlan": "Janna veut te poke avec ses autos et Alizé, protéger son ADC avec Œil du cyclone, et garder Vent hurlant pour ta sortie de camouflage. Quand tu all-in, la tornade te projette en l'air, puis Mousson repousse tout le monde et soigne son équipe : ton combo tombe dans le vide.",
   "track": [
-    { "key": "Q", "why": "Projection en l'air, jusqu'à 1,25 s si elle est chargée. Partie, environ 14 s au rang 1 : c'est ton entrée." },
+    { "key": "Q", "why": "Projection en l'air, jusqu'à 1,25 s si elle est chargée. Partie, un peu moins de 14 s sans elle : c'est ton entrée." },
     { "key": "R", "why": "Repousse tout autour d'elle, puis soigne. Partie, 130 s au rang 1 : ton all-in au 6 tient." },
     { "key": "E", "why": "Bouclier de 4 s sur son ADC. Parti, ton burst passe en entier." }
   ],

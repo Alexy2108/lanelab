@@ -29,11 +29,11 @@
     "mid": [
       "Niveau 6 : MAMAAAN ! (R) part de derrière lui, porte très loin, ralentit au centre et le soigne au passage. Ne lance pas ton all-in pour finir un Smolder bas qui a encore son R.",
       "Ton 6 te donne l'all-in : Embuscade, approche, Panique (R) à 850 de portée. Son E parti, il ne sort qu'avec Saut éclair.",
-      "Dragons et larves : sa Q explose en zone dès 25 cumuls, et son R balaie les fights serrés. Entre par un flanc sous Embuscade, pas au milieu du puits avec ton équipe."
+      "Dragons et larves : son Q explose en zone dès 25 cumuls, et son R balaie les fights serrés. Entre par un flanc sous Embuscade, pas au milieu du puits avec ton équipe."
     ],
     "late": [
       "À 225 cumuls, il devient l'hypercarry de son équipe. En teamfight, il est ta cible dès qu'il a lancé son E : Panique sur lui depuis le camouflage.",
-      "Ses tirs de E visent l'ennemi visible le plus proche et le plus blessé : sous camouflage, ils ne te ciblent pas. Approche-le sous Embuscade et sors à son contact."
+      "Ses tirs de E visent l'ennemi visible le plus proche et le plus blessé : sous camouflage, tant qu'il ne te voit pas, ils ne te ciblent pas. Approche-le sous Embuscade et sors à son contact."
     ]
   },
   "trading": [
@@ -63,20 +63,20 @@
   "mistakes": [
     "Le laisser farmer tranquille : chaque sbire tué au Q lui donne un cumul, et à 225 il te dépasse.",
     "Lancer ton all-in alors qu'il a son E : il s'envole hors de ta portée, même par-dessus un mur.",
-    "Finir un kill à côté de lui quand il a MAMAAAN ! : il se soigne, te ralentit, et le trade se retourne."
+    "Plonger pour finir un Smolder à bas PV quand il a MAMAAAN ! : il se soigne, te ralentit au centre, et le trade se retourne."
   ],
   "quiz": [
     {
       "q": "Pourquoi mettre la pression à Smolder dès le niveau 1 ?",
-      "a": "Ses dégâts viennent de ses cumuls : chaque sbire tué par Boule de feu draconique (Q) en donne un. Moins il en a, plus il reste faible. À 225, sa Q brûle et exécute."
+      "a": "Ses dégâts viennent de ses cumuls : chaque sbire tué par Boule de feu draconique (Q) en donne un. Moins il en a, plus il reste faible. À 225, son Q brûle et exécute."
     },
     {
       "q": "Smolder vient de s'envoler avec Flap, flap, flap ! (E). Que fais-tu ?",
       "a": "24 s au rang 1 sans dash : c'est ton all-in. Embuscade, sors au contact, Dose de venin sur sa fuite, Contamination."
     },
     {
-      "q": "Les tirs de son E peuvent-ils te viser sous Embuscade ?",
-      "a": "Non : ils ciblent un ennemi visible, le plus proche et le plus blessé. Approche sous camouflage et sors à son contact."
+      "q": "Niveau 6, Smolder recule à bas PV avec MAMAAAN ! (R) disponible. Tu avances pour le finir ?",
+      "a": "Pas au contact : son R le soigne et te ralentit au centre. Finis-le de loin : Contamination le touche jusqu'à 1200 unités s'il est encore empoisonné, et Panique tire à 850."
     }
   ],
   "sources": [

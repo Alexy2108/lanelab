@@ -8,7 +8,7 @@
   "verdict": "Difficile (48,3 %) : Coup de tête puis Atomisation, un combo ciblé impossible à esquiver. Joue loin tant qu'il a son W et son Q.",
   "keys": [
     "Reste à plus de 650 unités d'Alistar tant qu'il a Coup de tête (W) et Atomisation (Q) : le combo est ciblé.",
-    "Barrière, pas Purge : elle n'enlève pas la projection en l'air. Lame de Doran pour encaisser le premier engage.",
+    "Barrière, pas Purge : Purge n'enlève pas la projection en l'air. Lame de Doran pour encaisser le premier engage.",
     "W ou Q parti : plus de combo pendant 14 s au rang 1. Avance et trade son ADC sous Embuscade (Q)."
   ],
   "danger": "Coup de tête (W) puis Atomisation (Q) : il te charge, te projette 1 s en l'air, puis Piétinement (E) prépare une attaque qui étourdit. Ciblé, rien à esquiver.",
@@ -28,7 +28,7 @@
     ],
     "mid": [
       "Niveau 6 : Volonté de fer (R) le libère des contrôles au lancement et réduit ses dégâts subis pendant 7 s. Ne tire pas sur lui pendant ce temps, vise son ADC.",
-      "Ton 6 change la lane : sous camouflage, il ne peut pas te cibler. Attends qu'il charge quelqu'un d'autre, puis sors avec Panique (R) : tes carreaux le traversent et touchent son ADC.",
+      "Ton 6 change la lane : sous camouflage, à plus de 500 unités d'eux, il ne peut pas te cibler. Attends qu'il charge quelqu'un d'autre, puis sors avec Panique (R) : tes carreaux le traversent et touchent son ADC.",
       "Il quitte la lane pour roam : son ADC n'a plus d'engage. Pousse, prends les plaques et ping ton mid ou ton jungler.",
       "Dragons et larves : il cherche une cible à l'entrée de la rivière. Arrive sous Embuscade et ne sors qu'après son combo."
     ],
@@ -70,7 +70,7 @@
   "quiz": [
     {
       "q": "Peux-tu esquiver Coup de tête (W) d'Alistar ?",
-      "a": "Non, il est ciblé. Reste hors de sa portée (650) tant qu'il l'a. Sous camouflage, il ne peut pas te cibler : c'est pour ça que tu sors d'Embuscade seulement après son combo."
+      "a": "Non, il est ciblé. Reste hors de sa portée (650) tant qu'il l'a. Sous camouflage, tant qu'aucun ennemi ne te voit, il ne peut pas te cibler : c'est pour ça que tu sors d'Embuscade seulement après son combo."
     },
     {
       "q": "Pourquoi Barrière plutôt que Purge contre Alistar ?",

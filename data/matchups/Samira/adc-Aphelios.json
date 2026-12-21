@@ -7,12 +7,12 @@
   "difficulty": 2,
   "verdict": "Favorable (54,4 %) : Aphelios n'a aucun dash et perd les all-in tôt. Évite son poke au Calibrum, puis colle-le avec Charge sauvage (E) et ton support.",
   "keys": [
-    "Compétences d'arme (Q) au fusil : esquive le tir de Calibrum. S'il touche, il te marque et te retire de très loin.",
-    "Entre quand la compétence de son arme principale est partie : il n'a aucun dash pour fuir ta Charge sauvage (E).",
+    "Compétences d'arme (Q) au fusil : esquive le tir de Calibrum. S'il touche, il te marque et sa prochaine auto part de très loin.",
+    "Entre quand il n'a ni la rafale de Severum ni la racine de Gravitum : sans dash, il ne fuit pas ta Charge sauvage (E).",
     "Ton Tourbillon de lame (W) ne bloque pas Severum, l'arme rouge : ses tirs ne sont pas des projectiles."
   ],
   "danger": "Gravitum (arme violette) : ses autos te ralentissent, puis sa compétence t'enracine 1 s. Plus de Charge sauvage pour entrer ou sortir, et son support te finit.",
-  "window": "La compétence de son arme principale vient de partir, surtout la racine de Gravitum ou la ruée de Severum. Il n'a aucun dash : Charge sauvage, Panache (Q), autos.",
+  "window": "La racine de Gravitum et la rafale de Severum sont parties, ou absentes de ses deux armes. Il n'a aucun dash : Charge sauvage, Panache (Q), autos.",
   "setup": {
     "runes": "conqueror",
     "summoners": [
@@ -24,37 +24,37 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il commence avec Calibrum (fusil, 650 de portée) en main et Severum (rouge) en secours. Le tir de Calibrum porte à 1450 et le marque pour un second tir de très loin : écarte-toi de sa ligne.",
+      "Niveau 1 : il commence avec Calibrum (fusil, 650 de portée) en main et Severum (rouge) en secours. Le tir de Calibrum porte à 1450 et te marque pour un second tir de très loin : écarte-toi de sa ligne.",
       "Course au niveau 2 : c'est ton moment. Il n'a aucun dash. Si ton support a un engage et que vous arrivez au 2 en premier, suis son contrôle : auto, Charge sauvage (E), Panache (Q), auto.",
-      "Avec Severum en main, sa compétence le fait courir en tirant des deux armes et le soigne pendant 1,75 s. Recule pendant cette ruée, puis reviens : elle est partie pour plusieurs secondes.",
+      "Avec Severum en main, sa compétence le fait courir en tirant des deux armes et le soigne pendant 1,75 s. Recule pendant cette rafale, puis reviens : elle est partie pour plusieurs secondes.",
       "Ton Tourbillon de lame (W) bloque le tir de Calibrum. Garde-le pour lui quand tu prépares ton entrée, pas pour les autos de Severum, qui passent au travers."
     ],
     "mid": [
       "Niveau 6 : Veille au clair de lune (R) explose sur le premier champion touché et frappe la zone, avec l'effet de son arme principale : dégâts avec Infernum, ralentissement avec Gravitum, soin avec Severum.",
       "Quand il tient Gravitum, ne lance pas ta Charge sauvage sous ralentissement : il active sa racine et tu restes sur place. Attends qu'il l'utilise, puis entre.",
-      "Il change d'arme quand ses munitions sont vides. Chaque nouvelle paire d'armes change ses outils : regarde son arme principale avant chaque trade.",
+      "Il échange ses deux armes à volonté avec Phase (W), et chaque arme garde son propre cooldown de compétence. Munitions vides, une nouvelle arme arrive : regarde les deux avant chaque trade.",
       "Il scale bien en teamfight. Pousse ton avance maintenant : plaques, dragons et all-in à chaque compétence d'arme gaspillée."
     ],
     "late": [
       "En teamfight, il reste derrière sa frontline avec Infernum ou Crescendum et nettoie tout de loin. Il n'a aucun dash : une Charge sauvage par le côté et ta Gâchette infernale (R) le tuent.",
-      "Avant d'entrer, regarde son arme : Gravitum peut t'enraciner, Severum le soigne. Sur ces armes, attends que la compétence parte sur ton tank."
+      "Avant d'entrer, regarde ses deux armes : Gravitum peut t'enraciner, Severum le soigne. Sur ces armes, attends que la compétence parte sur ton tank."
     ]
   },
   "trading": [
-    "Trade gagnant : sa compétence d'arme vient de partir. Charge sauvage sur lui, Panache, auto : il n'a aucun dash pour reculer.",
+    "Trade gagnant : la rafale de Severum ou la racine de Gravitum vient de partir. Charge sauvage sur lui, Panache, auto : il n'a aucun dash pour reculer.",
     "Trade perdant : rester à distance de Calibrum. Il a plus de portée et son tir te marque pour un second tir de très loin.",
-    "Contre Severum, ne réponds pas pendant sa ruée : il se soigne à chaque tir. Recule les 1,75 s, puis entre.",
+    "Contre Severum, ne réponds pas pendant sa rafale : il se soigne à chaque tir. Recule les 1,75 s, puis entre.",
     "Panache porte à 950 : pose-le quand il avance pour last-hit, surtout quand il n'a plus Calibrum en main et a perdu sa portée bonus."
   ],
   "killWindow": [
-    "Sa compétence d'arme partie, lui à portée de Charge sauvage (600) : auto, E, Q, auto. Sans dash, il ne fuit qu'à pied ou au Saut éclair.",
+    "Ni rafale de Severum ni racine de Gravitum disponibles, lui à portée de Charge sauvage (600) : auto, E, Q, auto. Sans dash, il ne fuit qu'à pied ou au Saut éclair.",
     "Niveau 6 : son ultime parti ou raté, ton rang S monté. Gâchette : il n'a aucun contrôle qui la coupe, seule la racine de Gravitum peut te tenir sur place."
   ],
-  "enemyPlan": "Aphelios veut survivre à ta lane en te pokant avec Calibrum, puis te ralentir et t'enraciner avec Gravitum si tu entres. Il garde la ruée de Severum pour gagner un trade court en se soignant. Il attend le milieu de partie et ses bonnes paires d'armes pour nettoyer les teamfights de loin.",
+  "enemyPlan": "Aphelios veut survivre à ta lane en te pokant avec Calibrum, puis te ralentir et t'enraciner avec Gravitum si tu entres. Il garde la rafale de Severum pour gagner un trade court en se soignant. Il attend le milieu de partie et ses bonnes paires d'armes pour nettoyer les teamfights de loin.",
   "track": [
     {
       "key": "Q",
-      "why": "Sa compétence change avec l'arme principale : racine (Gravitum), poke (Calibrum), ruée et soin (Severum). Partie, il n'a plus d'outil : entre."
+      "why": "Sa compétence change avec l'arme principale : racine (Gravitum), poke (Calibrum), rafale et soin (Severum). Chaque arme a son cooldown : compte les deux."
     },
     {
       "key": "R",
@@ -76,8 +76,8 @@
       "a": "Non. Sa compétence avec Gravitum enracine 1 s les cibles ralenties par cette arme : tu resterais sur place. Attends qu'elle parte, puis entre."
     },
     {
-      "q": "Pourquoi l'all-in tôt marche-t-il contre lui ?",
-      "a": "Il n'a aucun dash. Une fois ta Charge sauvage sur lui, il ne fuit qu'à pied ou au Saut éclair, et ses armes de départ sont faites pour poker, pas pour un duel long."
+      "q": "Niveau 2 en premier, et ton support touche son contrôle sur Aphelios. Tu entres ?",
+      "a": "Oui : auto, Charge sauvage, Panache, auto. Il n'a aucun dash, il ne fuit qu'à pied ou au Saut éclair. Recule seulement le temps de la rafale de Severum, puis reviens."
     }
   ],
   "sources": [

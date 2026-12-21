@@ -22,7 +22,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle tape à 525, toi à 500, et saute après chaque auto. Ne réponds pas auto pour auto : farm au Panache (Q, 950 de portée) et recule dès qu'une lance est plantée sur toi.",
+      "Niveau 1 : elle tape à 525, toi à 500, et saute après chaque auto. Ne réponds pas auto pour auto : farme au Panache (Q, 950 de portée) et recule dès qu'une lance est plantée sur toi.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Extirpation (E) se recharge quand elle tue un sbire avec, donc elle pousse vite. S'ils y arrivent avant vous, recule derrière ta vague.",
       "Perforation (Q) s'arrête au premier ennemi touché, sauf si elle le tue : la lance continue et te transfère les lances du sbire. Ne reste pas derrière un sbire presque mort.",
       "Niveau 3 : Tourbillon de lame (W) détruit ses autos et sa Perforation en vol. Pendant 0,75 s, aucune lance ne se plante : lance-le au milieu de l'all-in, jamais pour farmer."
@@ -41,7 +41,7 @@
   "trading": [
     "Bon trade : elle avance pour un sbire, Panache puis auto, et tu recules. Avec une ou deux lances, son Extirpation fait peu : c'est l'empilement qui tue.",
     "Mauvais trade : rester à échanger des autos. Elle saute hors de tes 500 de portée entre deux attaques, ses lances s'empilent, et Extirpation part quand tu recules.",
-    "Des lances sur toi : sors de sa portée 4 s, elles disparaissent sans nouvelle auto. Si tu reviens avant, l'Extirpation part avec tout l'empilement.",
+    "Des lances sur toi : sors de sa portée 4 s, elles disparaissent sans nouvelle auto. Si tu reviens avant, chaque auto relance le compteur et grossit son Extirpation.",
     "Sentinelle (W) ajoute des dégâts magiques quand Kalista et son support frappent la même cible : ne prends jamais un coup des deux dans le même échange."
   ],
   "killWindow": [
@@ -63,7 +63,7 @@
   "quiz": [
     { "q": "Tu as trois lances de Kalista sur toi et elle continue de taper. Que fais-tu ?", "a": "Tu sors de sa portée. Les lances disparaissent 4 s après sa dernière auto. Rester, c'est lui offrir une Extirpation (E) plus forte à chaque lance, avec un ralentissement." },
     { "q": "Niveau 6, rang S monté sur Kalista, son support disparaît d'un coup. Tu lances la Gâchette ?", "a": "Non. C'est Appel du destin (R) : il revient en chargeant et projette à l'arrivée, ce qui coupe tes tirs. Attends son atterrissage, puis lance la Gâchette." },
-    { "q": "Que détruit ton Tourbillon de lame (W) contre Kalista ?", "a": "Ses autos et sa Perforation (Q) en vol : pendant 0,75 s, aucune lance ne se plante. Il ne retire pas les lances déjà plantées et n'arrête pas son support lancé par Appel du destin." }
+    { "q": "All-in sur Kalista, Tourbillon de lame (W) disponible. Quand le lances-tu ?", "a": "Au milieu de l'échange, sur ses autos et sa Perforation (Q) : pendant 0,75 s, aucune lance ne se plante. Il ne retire pas les lances déjà plantées et n'arrête pas son support lancé par Appel du destin." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",

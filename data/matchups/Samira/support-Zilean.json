@@ -12,7 +12,7 @@
     "Rune de Retour temporel (R) sur leur ADC : change de cible ou attends 5 s. Zilean, fragile, passe avant."
   ],
   "danger": "La double bombe : Bombe à retardement (Q), Retour rapide (W), deuxième bombe. Étourdissement de 1,1 s au rang 1 qui coupe ta Gâchette, puis Distorsion temporelle (E).",
-  "window": "Sa double bombe lancée, ou ta W a détruit la bombe décisive : Q et W en cooldown, il ne lui reste que son ralentissement. Zilean tape à 550 et meurt vite au contact.",
+  "window": "Sa double bombe lancée, ou ton W a détruit la bombe décisive : Q et W en cooldown, il ne lui reste que son ralentissement. Zilean tape à 550 et meurt vite au contact.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "barrier"],
@@ -23,7 +23,7 @@
     "early": [
       "Niveau 1 : il lance ses bombes dans ta vague. Une bombe se colle à la première unité qui s'en approche, champions en priorité : écarte-toi du point d'impact et laisse-la prendre un sbire.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Retour rapide (W), il relance une bombe aussitôt. Avant ton Tourbillon au niveau 3, ne reste pas près de leur ADC avec une bombe sur toi.",
-      "Niveau 3 : Tourbillon de lame (W) détruit la bombe en vol. Une bombe déjà collée ne se détruit pas : éloigne-toi de ton support pour qu'elle ne touche que toi, et garde ta W pour la suivante.",
+      "Niveau 3 : Tourbillon de lame (W) détruit la bombe en vol. Une bombe déjà collée ne se détruit pas : éloigne-toi de ton support pour qu'elle ne touche que toi, et garde ton W pour la suivante.",
       "Sa bombe porte à 900, ses autos et Distorsion temporelle (E) à 550 : dès qu'il avance pour taper ou ralentir, Panache (Q) et auto sur lui. Si ton support a un engage, Zilean est une meilleure cible que leur ADC."
     ],
     "mid": [
@@ -40,7 +40,7 @@
   "trading": [
     "Il vient de lancer une bombe sur un sbire : Q, auto, Q sur lui ou sur l'ADC, puis recule avant que Retour rapide lui rende sa bombe.",
     "Bombe collée sur toi : sors de la vague et éloigne-toi de ton support. Elle explose après 3 s, en zone autour de toi.",
-    "Pas d'all-in avec une bombe sur toi et sa W disponible : la deuxième bombe t'étourdit au milieu de ta Gâchette.",
+    "Pas d'all-in avec une bombe sur toi et son W disponible : la deuxième bombe t'étourdit au milieu de ta Gâchette.",
     "Sa rune ne dure que 5 s : un trade court sur la cible protégée la force à partir, puis tu reviens pour l'all-in."
   ],
   "killWindow": [
@@ -49,19 +49,19 @@
   ],
   "enemyPlan": "Zilean veut te poker de loin avec ses bombes dans ta vague et t'en coller une pour te faire reculer. Quand tu entres, il relance aussitôt une deuxième bombe grâce à Retour rapide pour t'étourdir, puis te ralentit avec Distorsion temporelle. Au 6, il pose sa rune sur la cible que tu plonges pour que ton all-in ne rapporte rien.",
   "track": [
-    { "key": "W", "why": "Retire 10 s au cooldown de sa bombe et de sa E. Parti, plus de double bombe immédiate : c'est ton entrée." },
+    { "key": "W", "why": "Retire 10 s au cooldown de sa bombe et de son E. Parti, plus de double bombe immédiate : c'est ton entrée." },
     { "key": "Q", "why": "Une bombe collée sur toi plus une deuxième, c'est l'étourdissement qui coupe ta Gâchette. Lancée sur un sbire, tu peux trade." },
     { "key": "R", "why": "Rune de résurrection sur la cible que tu plonges. En cooldown, 120 s au rang 1, leur ADC ne peut plus être sauvé." }
   ],
   "mistakes": [
-    "Entrer avec une bombe déjà collée sur toi et ta W partie : la suivante t'étourdit et coupe ta Gâchette.",
+    "Entrer avec une bombe déjà collée sur toi et ton W parti : la suivante t'étourdit et coupe ta Gâchette.",
     "Plonger leur ADC sous la rune de Retour temporel : il revient, ta Gâchette est partie et Zilean te bombarde.",
     "Rester au contact de ton support avec une bombe sur toi : l'explosion vous touche tous les deux."
   ],
   "quiz": [
     { "q": "Une bombe de Zilean est collée sur toi. Que fais-tu ?", "a": "Tu t'éloignes de ton support et tu gardes Tourbillon de lame (W) pour la bombe suivante : une deuxième bombe sur toi t'étourdit et coupe ta Gâchette." },
     { "q": "Leur ADC est sous Retour temporel (R) et presque mort. Tu lances la Gâchette ?", "a": "Non. Il revient 3 s après le coup fatal, avec des PV. Va sur Zilean ou attends la fin de la rune (5 s), puis entre." },
-    { "q": "Quand Zilean n'a-t-il plus de double bombe ?", "a": "Quand Bombe à retardement (Q) et Retour rapide (W) sont tous les deux en cooldown. Retour rapide retire 10 s au cooldown de la bombe : tant qu'il l'a, une bombe ratée revient vite." }
+    { "q": "Zilean vient de rater sa deuxième bombe, lancée grâce à Retour rapide (W). Que fais-tu ?", "a": "Tu entres : Bombe à retardement (Q) et Retour rapide sont en cooldown, plus de double bombe. Charge sauvage sur Zilean, fragile, ou sur leur ADC s'il n'a pas de rune." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",

@@ -7,12 +7,12 @@
   "difficulty": 4,
   "verdict": "Difficile : Incassable (E) bloque tes tirs, et son passif comme son ultime coupent ta Gâchette. Passe derrière son bouclier ou attends sa fin. Winrate 49,2 %.",
   "keys": [
-    "Farm derrière tes sbires : Morsure de l'hiver (Q) s'arrête au premier ennemi touché et te pose un cumul d'étourdissement.",
+    "Farme derrière tes sbires : Morsure de l'hiver (Q) s'arrête au premier ennemi touché et te pose un cumul d'étourdissement.",
     "Incassable (E) levé face à toi : arrête de tirer. Charge sauvage (E) à travers Braum te place derrière son bouclier.",
     "Un cumul de Coups étourdissants (P) sur toi : plus d'échange avec leur ADC. Au 4e cumul, c'est l'étourdissement."
   ],
   "danger": "Coups étourdissants (P) : Morsure de l'hiver (Q) pose le 1er cumul, les autos de leur ADC font le reste. Étourdissement, Gâchette coupée, puis Fissure glaciale (R).",
-  "window": "Morsure de l'hiver partie ou bloquée, Incassable déjà utilisé : plus rien ne te ralentit ni n'avale tes tirs. Après le 6, attends aussi sa Fissure glaciale.",
+  "window": "Morsure de l'hiver partie ou bloquée, Incassable déjà utilisé : Braum ne peut plus te ralentir ni avaler tes tirs. Après le 6, attends aussi sa Fissure glaciale.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "barrier"],
@@ -44,7 +44,7 @@
     "Sa Morsure est partie et son bouclier aussi : trade long sur leur ADC avec ton support. Braum ne peut plus bloquer tes tirs ni te ralentir avant leur retour."
   ],
   "killWindow": [
-    "Morsure et Incassable partis : rien ne bloque tes tirs ni ne te ralentit. Charge sauvage sur l'ADC, Panache, autos, et Gâchette dès le 6 si sa Fissure est partie ou ton Tourbillon prêt.",
+    "Morsure et Incassable partis : Braum ne bloque plus tes tirs et ne te ralentit plus. Charge sauvage sur l'ADC, Panache, autos, et Gâchette dès le 6 si sa Fissure est partie ou détruite par ton Tourbillon.",
     "Juste après l'étourdissement de son passif : quelques secondes sans nouveau cumul possible sur toi. Fissure partie, c'est ta meilleure entrée."
   ],
   "enemyPlan": "Braum veut toucher Morsure de l'hiver pour poser le premier cumul, puis laisser son ADC finir les autos jusqu'à l'étourdissement. Quand tu entres, il saute sur son ADC avec Bouclier humain et lève Incassable entre vous pour avaler tes tirs. Au 6, il garde Fissure glaciale pour couper ta Gâchette.",
@@ -56,12 +56,12 @@
   "mistakes": [
     "Vider Panache et tes autos dans Incassable : le premier coup est annulé, les suivants réduits, et tu perds ton trade.",
     "Rester à portée de leur ADC avec un cumul de Coups étourdissants : trois autos et tu prends l'étourdissement.",
-    "Lancer la Gâchette quand sa Fissure glaciale est prête et ton Tourbillon parti."
+    "Lancer la Gâchette quand sa Fissure glaciale est prête : pendant la Gâchette, tu ne peux plus lancer Tourbillon pour la détruire, et sa projection la coupe."
   ],
   "quiz": [
     { "q": "Braum lève Incassable (E) face à toi pendant ton all-in. Que fais-tu ?", "a": "Arrête de tirer de face : le premier coup est annulé, les suivants réduits. Charge sauvage (E) à travers lui pour tirer de derrière, ou attends la fin du bouclier." },
-    { "q": "Comment son passif t'étourdit-il ?", "a": "Coups étourdissants (P) : Braum pose le premier cumul (auto ou Morsure de l'hiver), puis les autos de son ADC en ajoutent. Au 4e, étourdissement. Ensuite, quelques secondes sans cumul possible." },
-    { "q": "Quels sorts de Braum coupent ta Gâchette infernale (R) ?", "a": "L'étourdissement de son passif et la projection de Fissure glaciale (R). Ton Tourbillon de lame (W) détruit la Fissure : garde-le pour elle avant d'entrer." }
+    { "q": "Morsure de l'hiver (Q) te touche en lane. Que fais-tu ?", "a": "Recule hors de portée de leur ADC : elle pose le premier cumul de Coups étourdissants (P), et chaque auto de l'ADC en ajoute un. Au 4e, c'est l'étourdissement." },
+    { "q": "Niveau 6, rang S, Braum garde Fissure glaciale (R). Tu lances la Gâchette infernale (R) ?", "a": "Pas encore : sa projection coupe la Gâchette, et tu ne peux pas lancer Tourbillon de lame (W) pendant. Attends qu'il gâche la Fissure, ou détruis-la au Tourbillon, puis entre." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",

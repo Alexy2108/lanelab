@@ -21,19 +21,19 @@
     ],
     "start": "doran-bow",
     "build": "hexoptics",
-    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te garde à mi-vie : l'omnivampirisme te rend les PV perdus aux bombes et aux missiles."
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te garde à mi-vie : l'omnivampirisme te rend une partie des PV perdus aux bombes et aux missiles."
   },
   "phases": {
     "early": [
       "Niveau 1 : il tape à 550, ton minigun à 525, et ses autos ajoutent des dégâts bruts (Munitions Hextech, P). Ne fais pas l'échange d'autos : minigun pour last-hit, roquettes seulement quand il avance sur un sbire.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. S'il l'a en premier, recule d'un pas : Valkyrie (W) le pose au contact, Gatling (E) suit.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. S'il l'a en premier, recule d'un pas : il ajoute Valkyrie (W) ou Gatling (E) à sa bombe et gagne le trade.",
       "Niveaux 3 à 5 : son meilleur moment, Bombe au phosphore (Q) toutes les 9 s au rang 1. Garde Pyromâcheurs ! (E) pour sa Valkyrie, jamais pour poke : lancés, plus rien ne l'arrête au contact.",
       "Il gagne la lane aux PV, pas forcément aux sbires. À mi-vie, laisse la vague venir vers ta tour et last-hit au minigun : son jungler vient pour une Jinx sans PV."
     ],
     "mid": [
       "Niveau 6 : Barrage de projectiles (R), 2 s de cooldown, jusqu'à 4 missiles en réserve. Chacun revient en 20 s, plus vite quand ses autos te touchent. Un sur trois, la grosse Bertha, frappe plus fort et plus large.",
       "Chaque missile explose sur le premier ennemi touché et éclabousse autour. Reste derrière ta vague mais à un pas de tes sbires, surtout pour la grosse Bertha. Missiles vidés : avance et poke aux roquettes.",
-      "Ta Super roquette de la mort ! (R) finit un Corki qui recule à bas PV après avoir utilisé Valkyrie : sans dash, il ne l'évite qu'au Saut éclair. Zap ! d'abord pour le ralentir et le révéler.",
+      "Ta Super roquette de la mort ! (R) finit un Corki qui recule à bas PV après avoir utilisé Valkyrie : ralenti par Zap ! et sans dash, il l'évite mal. Zap ! d'abord, il le révèle aussi.",
       "Dragon et larves : il poke votre groupe aux missiles avant le fight. Entre derrière ton support et ton jungler, et garde les Pyromâcheurs pour l'endroit où sa Valkyrie atterrit."
     ],
     "late": [
@@ -49,7 +49,7 @@
   ],
   "killWindow": [
     "Valkyrie partie, Corki à mi-vie, ton support a un contrôle : contrôle, Pyromâcheurs sur lui, Zap !, minigun. Sans dash, il ne sort qu'au Saut éclair.",
-    "Il plonge ton support avec Valkyrie : il atterrit dans ta portée. Pyromâcheurs sous lui, Zap !, autos, il n'a plus de sortie pendant 20 s au rang 1.",
+    "Il plonge ton support avec Valkyrie : il atterrit dans ta portée. Pyromâcheurs sous lui, Zap !, autos, il n'a plus de dash pendant 20 s au rang 1.",
     "Niveau 6 : il recule vers sa tour à bas PV, Valkyrie en cooldown. Zap ! puis Super roquette de loin."
   ],
   "enemyPlan": "Corki veut gagner la lane aux PV : Bombe au phosphore et autos à dégâts bruts dès le niveau 1, Gatling si tu restes au contact, missiles de Barrage dès le 6. Il pousse et te garde à mi-vie pour son jungler. Quand tes PV sont assez bas, il saute sur toi avec Valkyrie, sinon il la garde pour fuir l'engage de ton support.",

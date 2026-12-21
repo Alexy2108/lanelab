@@ -7,12 +7,12 @@
   "difficulty": 4,
   "verdict": "Lane difficile (48,7 % sur près de 1500 parties). Son saut porte court, mais elle accélère pour l'atteindre : quand elle fonce sur toi, recule.",
   "keys": [
-    "Joute endiablée (E) l'accélère vers toi : recule aussitôt. Ferromancie : Descendre en piqué (W) ne porte qu'à 400 unités.",
+    "Joute endiablée (E) l'accélère : recule aussitôt. Ferromancie : Descendre en piqué (W) porte à 400, plus sa zone d'impact.",
     "Frappe dislocatrice (Q) détruit les boucliers : garde Barrière pour après son Q, sinon elle disparaît au premier coup.",
     "W et Q partis sur ton support ou ratés : sors d'Embuscade (Q) sur l'ADC, loin d'elle, et trade avant leur retour."
   ],
   "danger": "Joute endiablée (E) l'accélère, Ferromancie : Descendre en piqué (W) t'étourdit et te projette, puis Frappe dislocatrice (Q) t'étourdit encore. Sans dash, tu prends tout.",
-  "window": "Ses deux contrôles partis : Descendre en piqué lancé, Frappe dislocatrice aussi, un peu moins de 11 s au rang 1. Trade sur l'ADC, hors de portée de Rell.",
+  "window": "Ses deux contrôles partis : Descendre en piqué lancé, Frappe dislocatrice aussi. Un peu moins de 10 s avant son retour à cheval. Trade sur l'ADC, hors de portée de Rell.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": [
@@ -31,13 +31,13 @@
     ],
     "mid": [
       "Niveau 6 : Tempête magnétique (R) attire les ennemis proches vers elle, puis les tire vers elle pendant 2 s. Ne reste pas au contact de ton support quand elle arrive : elle vous attraperait d'un coup.",
-      "Après son saut, elle peut remonter à cheval : sa prochaine attaque charge avec 100 de portée en plus et t'étourdit. Juste après son W, ne t'avance pas à côté d'elle.",
-      "Une fois W, Q et R partis, elle n'a plus de contrôle. Embuscade, Panique (R) à 850 de portée sur l'ADC, loin d'elle : tes carreaux la traversent et touchent ce qui est derrière.",
+      "Son W revenu, environ 10 s après le saut, elle remonte à cheval : sa prochaine attaque charge avec 100 de portée en plus, t'étourdit et te projette par-dessus elle. Quand son W revient, recule d'abord.",
+      "Une fois W, Q et R partis, Rell n'a plus de contrôle. Embuscade, Panique (R) à 850 de portée sur l'ADC, loin d'elle : tes carreaux la traversent et touchent ce qui est derrière.",
       "Dragons : elle arrive par la rivière, accélérée. Arrive sous Embuscade par un autre chemin et ne sors qu'après son engage sur ta frontline."
     ],
     "late": [
       "En teamfight, elle plonge sur la ligne arrière avec E, W et R. Reste sous Embuscade loin de leur entrée, laisse-la s'engager sur un autre, puis Panique à 850 de portée.",
-      "Elle est très résistante : ne la frappe pas. Tes tirs perçants la traversent et touchent leurs carries derrière elle, c'est là que viennent tes resets."
+      "Elle est très résistante : ne la vise pas en priorité. Tes tirs perçants la traversent et touchent leurs carries derrière elle, c'est là que viennent tes resets."
     ]
   },
   "trading": [
@@ -54,7 +54,7 @@
   "track": [
     {
       "key": "W",
-      "why": "Son saut d'engage, 400 de portée. Disponible, reste loin d'elle. Parti, elle ne peut plus t'atteindre vite : trade sur l'ADC."
+      "why": "Son saut d'engage : 400 unités, plus la zone d'impact. Disponible, reste loin d'elle. Parti, plus de saut avant son retour : trade sur l'ADC."
     },
     {
       "key": "Q",
@@ -73,15 +73,15 @@
   "quiz": [
     {
       "q": "Rell lance Joute endiablée (E) et accélère vers toi. Que fais-tu ?",
-      "a": "Tu recules aussitôt, Dose de venin sur son chemin. Son saut ne porte qu'à 400 unités : hors de portée, son engage tombe à vide."
+      "a": "Tu recules aussitôt, Dose de venin sur son chemin. Son saut porte à 400 unités, plus la zone d'impact : hors de cette portée, il lui faut Saut éclair pour t'atteindre."
     },
     {
-      "q": "Pourquoi garder ta Barrière jusqu'après son Q ?",
-      "a": "Frappe dislocatrice (Q) détruit les boucliers des ennemis touchés. Lancée avant, ta Barrière disparaît au premier coup."
+      "q": "Rell vient de sauter sur toi et son Q est encore prêt. Tu lances Barrière tout de suite ?",
+      "a": "Non. Frappe dislocatrice (Q) détruit les boucliers des ennemis touchés : attends qu'elle l'ait lancée, puis Barrière."
     },
     {
-      "q": "Niveau 6, elle saute entre ton support et toi. Que fait Tempête magnétique (R) ?",
-      "a": "Elle attire les ennemis proches vers elle, puis les tire vers elle pendant 2 s. Écarte-toi de ton support avant son saut pour qu'elle ne vous attrape pas d'un coup."
+      "q": "Niveau 6, Rell est à cheval et tu marches au contact de ton support. Que fais-tu ?",
+      "a": "Écarte-toi de lui. Son saut puis Tempête magnétique (R) attirent les ennemis proches vers elle et les tirent encore pendant 2 s : à deux, vous êtes pris d'un coup."
     }
   ],
   "sources": [

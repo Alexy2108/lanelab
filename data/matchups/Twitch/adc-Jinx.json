@@ -8,11 +8,11 @@
   "verdict": "Facile (Wunonn) et ton 2e meilleur winrate parmi les ADC courants (55,7 %). Jinx n'a aucun dash : évite son poke tôt, puis entre sous camouflage.",
   "keys": [
     "Avant ton 6, évite son poke : avec Flip flap ! (Q), ses roquettes portent plus loin que tes autos.",
-    "Pyromâcheurs ! (E) protège Jinx du plongeon : appâte-les, puis sors d'Embuscade (Q) quand ils sont partis.",
+    "Pyromâcheurs ! (E) protègent Jinx du plongeon : appâte-les, puis sors d'Embuscade (Q) quand ils sont partis.",
     "Une fois au contact, reste sur elle : Dose de venin (W) la ralentit et elle n'a aucun dash pour sortir."
   ],
   "danger": "Pyromâcheurs ! (E) sous tes pieds à ta sortie de camouflage : 1,5 s sur place sous ses autos au minigun. Avec un support d'engage, ils suivent chaque contrôle.",
-  "window": "Pyromâcheurs partis : jusqu'à 24 s au rang 1 sans défense. Embuscade, sors au contact et reste sur elle : sans dash, elle ne fuit qu'à pied ou avec Saut éclair.",
+  "window": "Pyromâcheurs partis : jusqu'à 24 s au rang 1 sans racine. Embuscade, sors au contact et reste sur elle : sans dash, elle ne fuit qu'à pied ou avec Saut éclair.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": ["flash", "barrier"],
@@ -40,7 +40,7 @@
   "trading": [
     "Pas d'échange d'autos à distance contre ses roquettes : elle porte plus loin. Tes trades se font au contact, sous Embuscade, quand ses Pyromâcheurs sont partis.",
     "Au contact, elle repasse au minigun pour la vitesse d'attaque. Reste sur elle quand même : Dose de venin la ralentit, Contamination (E) à 5 ou 6 cumuls la finit.",
-    "Laisse-la poke les sbires en roquettes : à court de mana, elle ne peut plus lancer Pyromâcheurs ni Zap pour se défendre."
+    "Laisse-la poke les sbires en roquettes : à court de mana, elle ne peut plus lancer ni Pyromâcheurs ni Zap ! pour se défendre."
   ],
   "killWindow": [
     "Niveaux 2 à 5 : Pyromâcheurs partis, son support loin ou sans contrôle. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls : elle n'a aucun dash pour sortir.",
@@ -60,7 +60,7 @@
   "quiz": [
     {
       "q": "Jinx a ses Pyromâcheurs ! (E) disponibles et tu es sous Embuscade. Que fais-tu ?",
-      "a": "Tu attends qu'elle les lance, sur ton support ou sur ta vague. Ensuite, jusqu'à 24 s au rang 1 sans défense : sors au contact et reste sur elle."
+      "a": "Tu attends qu'elle les lance, sur ton support ou sur ta vague. Ensuite, jusqu'à 24 s au rang 1 sans racine : sors au contact et reste sur elle."
     },
     {
       "q": "Pourquoi ne pas échanger des autos avec elle avant ton 6 ?",

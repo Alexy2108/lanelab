@@ -18,7 +18,7 @@
     "summoners": ["flash", "barrier"],
     "start": "doran-blade",
     "build": "crit-shieldbow",
-    "buildNote": "Garde l'Arc-bouclier immortel en 3e : son passif et son rayon sur une cible marquée font des dégâts bruts, que la résistance magique ne réduit pas."
+    "buildNote": "Garde l'Arc-bouclier immortel en 3e : son passif, et son rayon après trois marques, font des dégâts bruts, que la résistance magique ne réduit pas."
   },
   "phases": {
     "early": [
@@ -29,8 +29,8 @@
     ],
     "mid": [
       "Niveau 6 : Désintégrateur de formes de vie (R), un rayon d'environ 2,5 s qui suit son curseur et ralentit. Avec trois marques sur toi, ses dégâts deviennent bruts. Ton Tourbillon ne bloque pas un rayon : sors de l'axe.",
-      "Pendant qu'il canalise, il ne peut ni bouger ni lancer un autre sort, et il ne peut arrêter son rayon qu'après 1 s. S'il vise ton support et que son E est parti, Charge sauvage (E) sur lui : rien ne coupe ta Gâchette.",
-      "Son combo commence par Dislocation tectonique. Détruis-la ou esquive-la, et tout s'arrête : pas de marques, pas de dégâts bruts, et un peu moins de 12 s pour le tuer.",
+      "Pendant qu'il canalise, il ne peut ni bouger ni lancer un autre sort, et il ne peut arrêter son rayon qu'après 1 s. S'il vise ton support et que son E est parti, Charge sauvage (E) sur lui : il ne peut plus couper ta Gâchette.",
+      "Son combo commence souvent par Dislocation tectonique. Détruis-la ou esquive-la : sans projection, ses autres sorts s'esquivent, et tu as un peu moins de 12 s pour le tuer.",
       "Avant un dragon, il poke ton équipe de loin dans la rivière. N'attends pas à mi-vie dans sa portée : c'est leur cible la plus fragile, cherche-le dès que son E est parti."
     ],
     "late": [
@@ -40,7 +40,7 @@
   },
   "trading": [
     "Bon trade : son E vient de partir ou d'être détruit. Charge sauvage sur lui, Panache (Q), auto : il recule à pied, et tu restes sur lui.",
-    "Mauvais trade : rester à mi-distance. Fission du plasma (1050) porte plus loin que ton Panache (950), ses failles s'ajoutent, et la troisième marque explose.",
+    "Mauvais trade : rester à mi-distance. Fission du plasma (1100) porte plus loin que ton Panache (950), ses failles s'ajoutent, et la troisième marque explose.",
     "Fission du plasma ralentit très fort, et son E suit. S'il te ralentit, garde ton Tourbillon pour ce E : c'est là qu'il sert, pas sur le Q.",
     "Il avance pour ses autos (525) ou pour pousser avec ses failles : il entre à portée de ta Charge sauvage (600). S'il n'a plus son E, entre."
   ],
@@ -52,7 +52,7 @@
   "enemyPlan": "Vel'Koz veut te poker de plus loin que ton Panache avec Fission du plasma et Ouverture de faille, et poser trois marques pour ses dégâts bruts. Quand tu approches, Dislocation tectonique te projette, puis son ADC et ses sorts suivent. Au 6, il ajoute son rayon pour finir une cible marquée. Sans dash, il compte sur son E pour te garder loin.",
   "track": [
     { "key": "E", "why": "Projection qui coupe ta ruée et ta Gâchette. Ton Tourbillon la détruit en vol. Partie : un peu moins de 12 s au rang 1 pour entrer." },
-    { "key": "R", "why": "Rayon de 2,5 s, dégâts bruts sur une cible à trois marques. Il reste immobile en le canalisant. Utilisé : 100 s au rang 1." },
+    { "key": "R", "why": "Rayon d'environ 2,5 s, dégâts bruts sur une cible à trois marques. Il reste immobile en le canalisant. Utilisé : 100 s au rang 1." },
     { "key": "Q", "why": "Poke qui ralentit très fort et prépare son E. Parti (7 s), avance pour farmer." }
   ],
   "mistakes": [

@@ -24,7 +24,7 @@
       "Niveau 1 : il frappe à 450 de portée, toi à 550, et ses autos se chargent quand il ne tape pas pendant un moment. Ne le laisse pas venir au contact gratuitement : pose tes autos sur l'ADC quand il avance.",
       "Course au niveau 2 : c'est son pic, Peine capitale et Fauchage ensemble. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule derrière la vague.",
       "Thresh caché dans le buisson de lane, c'est un hook sans préavis. Sans vision de lui, reste derrière tes sbires et loin du buisson, ou demande à ton support d'y poser une balise.",
-      "Si ton support a un engage, suivez chaque hook raté : en 2v2 sans sa chaîne, il ne lui reste que Fauchage pour protéger son ADC."
+      "Si ton support a un engage, suivez chaque hook raté : en 2v2 sans sa chaîne, il ne lui reste que Fauchage et la lanterne pour protéger son ADC."
     ],
     "mid": [
       "Niveau 6 : La cage (R) pose des murs autour de lui. Le premier mur que tu brises te ralentit presque totalement pendant 2 s : ne traverse pas, tire de l'extérieur avec Panique (R) à 850 de portée.",
@@ -40,7 +40,7 @@
   "trading": [
     "Trade seulement quand le hook est en cooldown ou qu'un sbire te couvre. Sors d'Embuscade sur l'ADC, autos, Contamination (E), puis recule derrière la vague avant le retour de la chaîne.",
     "Fauchage (E) te repousse ou te tire vers lui selon la direction, puis te ralentit 1 s. Prêt, et Thresh collé à son ADC : ton trade au contact se termine sous ses autos chargées.",
-    "Ne gaspille pas tes autos sur Thresh, il encaisse. Tes autos vont sur l'ADC, et Dose de venin (W) empoisonne les deux quand ils se regroupent."
+    "Quand les deux sont à portée, tes autos vont sur l'ADC, pas sur Thresh. Dose de venin (W) empoisonne les deux quand ils se regroupent."
   ],
   "killWindow": [
     "Hook raté et lanterne partie : son ADC n'a plus d'aide. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls. Avec ton support, le kill est possible dès le niveau 3.",
@@ -75,6 +75,7 @@
     "lolalytics-emerald-plus",
     "mobafire-twitch-lewistherat-13-24",
     "lol-wiki-thresh",
-    "wiki-stealth"
+    "wiki-stealth",
+    "wiki-thresh-death-sentence"
   ]
 }

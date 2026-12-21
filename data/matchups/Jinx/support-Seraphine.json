@@ -24,7 +24,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Note aiguë (Q) porte à 900 et frappe plus fort sur une cible blessée. Last-hit au minigun hors de sa zone, et roquette sur elle quand elle avance pour une auto renforcée.",
+      "Niveau 1 : Note aiguë (Q) porte à 900, frappe plus fort sur une cible blessée, et son premier sort de la partie part en double. Last-hit au minigun hors de sa zone, et roquette sur elle quand elle avance pour une auto renforcée.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : elle n'a ni dash ni engage dur. Si ton support a un engage et que vous y arrivez en premier, suis-le : Pyromâcheurs ! (E), Zap ! (W), autos.",
       "Présence sur scène (P) : chaque troisième sort part en double. Après deux sorts, elle a un Battement (E) doublé qui ralentit puis enracine, ou un Son ambiophonique (W) doublé qui soigne. Compte avant d'avancer.",
       "Son ambiophonique (W) donne bouclier et vitesse à elle et à son ADC, 22 s de cooldown. Lancé pour un trade ou une fuite, leur botlane n'a plus de protection : poke leur ADC."
@@ -41,16 +41,16 @@
     ]
   },
   "trading": [
-    "Elle avance pour une auto renforcée par ses notes : roquette sur elle et recule d'un pas. Elle tape à 525, tes roquettes portent plus loin.",
+    "Elle avance pour une auto renforcée par ses notes : roquette sur elle et recule d'un pas. Sa portée de base est de 525, mais chaque note l'allonge un peu : garde ta distance maximale.",
     "Battement raté : un peu moins de 11 s sans racine. Avance pour farmer et poke leur ADC, c'est son seul contrôle avant le 6.",
-    "Si leur ADC a un ralentissement, Battement t'enracine sans être doublé. Après chaque ralentissement, sors de la ligne entre Seraphine et toi.",
+    "Si leur ADC a un ralentissement, Battement t'enracine sans être doublé. Après chaque ralentissement, sors de la ligne entre Séraphine et toi.",
     "Pas de trade contre leur ADC pendant Son ambiophonique : bouclier et vitesse pendant 2,5 s. Attends la fin, puis roquettes."
   ],
   "killWindow": [
     "Battement et Bis partis : plus de racine ni de charme. All-in leur ADC avec ton support : contrôle, Pyromâcheurs sur la cible, Zap !, autos.",
-    "Seraphine avance sans son ADC pour poke, Son ambiophonique en cooldown : Zap ! puis roquettes. Sans dash, elle ne sort qu'au Saut éclair."
+    "Séraphine avance sans son ADC pour poke, Son ambiophonique en cooldown : Zap ! puis roquettes. Sans dash, elle ne sort qu'au Saut éclair."
   ],
-  "enemyPlan": "Seraphine veut gagner la lane au poke : Note aiguë depuis 900, plus forte sur une cible blessée, et autos renforcées par ses notes. Elle compte ses sorts pour un Battement doublé qui t'enracine, puis son ADC tape. Au 6, elle cherche un Bis qui traverse ton support jusqu'à toi. Son ambiophonique protège son ADC quand tu all-in.",
+  "enemyPlan": "Séraphine veut gagner la lane au poke : Note aiguë depuis 900, plus forte sur une cible blessée, et autos renforcées par ses notes. Elle compte ses sorts pour un Battement doublé qui t'enracine, puis son ADC tape. Au 6, elle cherche un Bis qui traverse ton support jusqu'à toi. Son ambiophonique protège son ADC quand tu all-in.",
   "track": [
     {
       "key": "E",
@@ -67,16 +67,16 @@
   ],
   "mistakes": [
     "Suivre ton support en ligne face à elle au niveau 6 : Bis le traverse et te charme aussi.",
-    "Avancer pour un last-hit après deux sorts de Seraphine : le troisième part en double, et un Battement doublé t'enracine.",
+    "Avancer pour un last-hit après deux sorts de Séraphine : le troisième part en double, et un Battement doublé t'enracine.",
     "Rester à mi-vie dans sa portée : Note aiguë fait plus de dégâts sur une cible blessée."
   ],
   "quiz": [
     {
-      "q": "Seraphine vient de lancer deux sorts. Pourquoi te méfier du suivant ?",
+      "q": "Séraphine vient de lancer deux sorts. Pourquoi te méfier du suivant ?",
       "a": "Le troisième part en double (Présence sur scène). Un Battement doublé ralentit puis enracine : reste hors de sa ligne jusqu'à ce qu'il parte."
     },
     {
-      "q": "Niveau 6, ton support avance devant toi face à Seraphine. Où te places-tu ?",
+      "q": "Niveau 6, ton support avance devant toi face à Séraphine. Où te places-tu ?",
       "a": "De côté, pas en ligne derrière lui. Bis s'allonge à chaque champion touché : il traverse ton support et te charme aussi."
     },
     {

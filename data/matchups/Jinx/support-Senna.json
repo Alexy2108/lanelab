@@ -9,10 +9,10 @@
   "keys": [
     "Dernière étreinte (W) s'arrête au premier ennemi touché : reste derrière tes sbires. Accrochée près de toi, écarte-toi.",
     "Pas d'échange d'autos : elle tape à 600. Roquette sur elle quand elle avance pour poke, juste après son auto.",
-    "Dernière étreinte partie : 11 s au rang 1 sans racine. All-in avec ton support, sur Senna si elle est devant."
+    "Dernière étreinte partie : 11 s sans racine. All-in avec ton support, sur Senna si elle est devant."
   ],
   "danger": "Dernière étreinte (W) qui te touche : 1 s plus tard, enracinement (1,25 s au rang 1) pour toi et ceux qui t'entourent. Ses autos et Ombre perforante (Q) suivent.",
-  "window": "Dernière étreinte (W) lancée : 11 s au rang 1 sans racine. Senna n'a aucun dash : roquettes sur elle, et all-in avec ton support.",
+  "window": "Dernière étreinte (W) lancée : 11 s sans racine. Senna n'a aucun dash : roquettes sur elle, et all-in avec ton support.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -26,7 +26,7 @@
     "early": [
       "Niveau 1 : elle tape à 600, plus loin que ton minigun, et chaque coup qui suit une marque prend un pourcentage de tes PV actuels (Absolution, P). Last-hit au minigun, roquette sur elle quand elle avance pour taper.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : elle n'a aucun engage dur. Pousse aux roquettes, et avec un support d'engage, vise Senna : elle n'a aucun dash pour sortir.",
-      "Dernière étreinte (W) s'arrête au premier ennemi touché, s'accroche 1 s, puis enracine la cible et les ennemis autour. Accrochée à ton support ou à un sbire proche, éloigne-toi d'eux tout de suite.",
+      "Dernière étreinte (W) s'arrête au premier ennemi touché, s'accroche 1 s, puis enracine la cible et ceux de ton équipe autour. Accrochée à ton support ou à un sbire proche, éloigne-toi d'eux tout de suite.",
       "Ombre perforante (Q) traverse sa cible en ligne : tirée sur un sbire, elle te touche derrière et ralentit. Chaque auto de Senna réduit son cooldown d'1 s : il revient vite quand elle tape."
     ],
     "mid": [
@@ -42,19 +42,19 @@
   },
   "trading": [
     "Pas d'échange d'autos : 600 de portée, et une partie de ses coups prend un pourcentage de tes PV actuels. Roquette sur elle quand elle avance, puis recule.",
-    "Son auto part lentement en début de partie : juste après son tir, elle reste sur place un instant. C'est le moment de ta roquette.",
-    "Dernière étreinte partie : 11 s au rang 1 sans racine. Avance, poke, et suis l'engage de ton support.",
-    "Ombre perforante soigne leur ADC à travers la ligne : ton trade court sur lui se fait rembourser. Trade quand elle vient de la lancer, 15 s de cooldown au rang 1 moins ses autos."
+    "Son auto part lentement en début de partie : pendant qu'elle arme son tir, elle reste sur place. C'est le moment de ta roquette.",
+    "Dernière étreinte partie : 11 s sans racine. Avance, poke, et suis l'engage de ton support.",
+    "Ombre perforante soigne leur ADC à travers la ligne : ton trade court sur lui se fait rembourser. Trade quand elle vient de la lancer : 15 s de cooldown, moins 1 s par auto de Senna."
   ],
   "killWindow": [
     "Dernière étreinte partie et Senna devant son ADC : contrôle de ton support, Pyromâcheurs sur elle, Zap !, minigun. Sans dash, elle ne sort qu'au Saut éclair ou en Brume.",
-    "Ténèbres aveuglantes en cooldown (140 s au rang 1) : leur ADC n'a plus de bouclier de secours. Finis-le à la Super roquette de la mort ! (R) s'il recule bas."
+    "Ténèbres aveuglantes en cooldown (140 s au rang 1) : leur ADC n'a plus ce bouclier de secours. Finis-le à la Super roquette de la mort ! (R) s'il recule bas."
   ],
   "enemyPlan": "Senna veut te poke de loin : autos à 600 qui prennent un pourcentage de tes PV actuels, Ombre perforante à travers un sbire, et Dernière étreinte pour t'enraciner avec ton support. Elle ramasse ses âmes de la Brume pour gagner portée et dégâts. Au 6, Ténèbres aveuglantes sauve son ADC ou achève le tien de n'importe où.",
   "track": [
     {
       "key": "W",
-      "why": "Sa racine, arrêtée par le premier ennemi touché. Partie : 11 s au rang 1, avance et all-in avec ton support."
+      "why": "Sa racine, arrêtée par le premier ennemi touché. Partie : 11 s, avance et all-in avec ton support."
     },
     {
       "key": "R",
@@ -66,14 +66,14 @@
     }
   ],
   "mistakes": [
-    "Rester au contact de ton support quand Dernière étreinte s'accroche à lui : la racine prend aussi les ennemis autour.",
+    "Rester au contact de ton support quand Dernière étreinte s'accroche à lui : la racine te prend avec lui.",
     "Échanger des autos avec elle : 600 de portée, et ses coups prennent un pourcentage de tes PV actuels.",
     "Plonger sur leur ADC bas quand Ténèbres aveuglantes est prête : le bouclier arrive de n'importe où, et tu restes en avant sans dash."
   ],
   "quiz": [
     {
       "q": "Dernière étreinte s'accroche à ton support, juste à côté de toi. Que fais-tu ?",
-      "a": "Tu t'éloignes de lui tout de suite : 1 s plus tard, elle enracine ton support et tous les ennemis autour de lui."
+      "a": "Tu t'éloignes de lui tout de suite : 1 s plus tard, elle enracine ton support et ceux de ton équipe autour de lui, toi aussi."
     },
     {
       "q": "Senna avance pour poke ton support depuis 600. Que fais-tu ?",

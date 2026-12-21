@@ -25,7 +25,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle tape à 550, ton minigun à 525, et elle pose ses autos sur toi à chaque last-hit. Réponds aux roquettes : tu la touches de plus loin qu'elle ne te touche.",
+      "Niveau 1 : elle tape à 550, ton minigun à 525, et elle pose ses autos sur toi à chaque last-hit. Réponds aux roquettes : tu la touches de plus loin que ses autos.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : bulle plus Bénédiction ou W, c'est déjà un all-in. Pousse aux roquettes. S'ils l'ont avant toi, recule hors de portée de la bulle.",
       "Flux et reflux rebondit sur deux champions de plus, en alternant ennemis et alliés. Quand elle soigne leur ADC collé à toi, le flux rebondit sur toi : ne trade pas au contact de leur ADC.",
       "Elle gagne les échanges qui durent grâce au soin. Un trade court gagné vaut mieux qu'un long trade égal : roquette, recule, recommence au prochain last-hit."
@@ -33,7 +33,7 @@
     "mid": [
       "Niveau 6 : Raz-de-marée (R) avance lentement sur une grande largeur. Il projette 0,5 s et ralentit fort, plus longtemps s'il a parcouru une longue distance. Écarte-toi dès que tu le vois partir.",
       "Avec un ADC de lane (Lucian, Draven), bulle et Bénédiction rendent leur all-in très dur. Contre ce duo, joue plus loin derrière tes sbires et attends que la bulle parte.",
-      "Quand tu all-in leur ADC, elle garde Raz-de-marée ou la bulle pour le sortir. Lance Pyromâcheurs ! (E) seulement quand ces deux sorts sont partis, sinon il s'échappe.",
+      "Quand tu all-in leur ADC, elle garde la bulle ou Raz-de-marée pour le sortir. N'avance pour le finir que si la bulle est partie : sinon elle t'attrape en avant, sans dash, et Pyromâcheurs ! (E) ne te sauve pas.",
       "Dragon : elle cherche une bulle depuis le brouillard sur celui qui avance en premier. Laisse ton support ou ton jungler entrer avant toi."
     ],
     "late": [

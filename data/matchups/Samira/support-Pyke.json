@@ -12,7 +12,7 @@
     "Les deux partis ou bloqués, il ne peut plus couper ton all-in. Tue-le en premier : le kill recharge ta Charge sauvage pour l'ADC."
   ],
   "danger": "Harponnage (Q) chargé puis Ressac fantôme (E) avant ton niveau 3 : traction, 1,25 s d'étourdissement, et leur ADC te tue. Dès le 6, Exécution abyssale (R).",
-  "window": "Harpon bloqué ou raté (10 s au rang 1, comptées après le harpon) et fantôme parti : il n'a plus de contrôle dur. All-in sur lui ou sur l'ADC.",
+  "window": "Harpon bloqué ou raté (environ 10 s au rang 1) et fantôme parti : il n'a plus de contrôle dur. All-in sur lui ou sur l'ADC.",
   "setup": {
     "runes": "conqueror",
     "summoners": [
@@ -36,7 +36,7 @@
       "Il roam souvent sous Plongée spectrale après le 6. Il disparaît de ta lane : ping ton mid, puis all-in sur leur ADC avec ton support."
     ],
     "late": [
-      "En teamfight, il cherche le harpon ou le fantôme sur toi pour couper ta Gâchette infernale (R). Bloque-le avec ton Tourbillon avant d'entrer, puis Gâchette : il n'a plus d'autre contrôle.",
+      "En teamfight, il cherche le harpon ou le fantôme sur toi pour couper ta Gâchette infernale (R). Ton Tourbillon n'en bloque qu'un : entre quand l'autre est déjà parti, puis Gâchette.",
       "Son ultime te finit sous le seuil, même au milieu de ta Gâchette. N'entre pas à bas PV s'il a encore son R : attends qu'il le lance sur un autre."
     ]
   },
@@ -54,11 +54,11 @@
   "track": [
     {
       "key": "Q",
-      "why": "Harpon chargé bloqué ou raté : 10 s au rang 1, comptées depuis la fin du harpon. Ta meilleure fenêtre d'all-in."
+      "why": "Harpon chargé bloqué ou raté : environ 10 s au rang 1. Ta meilleure fenêtre d'all-in."
     },
     {
       "key": "E",
-      "why": "Le retour du fantôme étourdit 1,25 s et coupe ta Gâchette. Parti ou bloqué, il n'a plus de contrôle dur."
+      "why": "Le retour du fantôme étourdit 1,25 s et coupe ta Gâchette. Parti ou bloqué, il ne lui reste que le harpon."
     },
     {
       "key": "R",
@@ -81,7 +81,7 @@
     },
     {
       "q": "Tu bloques son harpon avec ton Tourbillon. Tu entres tout de suite ?",
-      "a": "Pas encore : il garde Ressac fantôme et ton W est parti. Entre quand il a lancé sa ruée, ou sur un contrôle de ton support. Le harpon revient 10 s au rang 1 après."
+      "a": "Pas encore : il garde Ressac fantôme et ton W est parti. Entre quand il a lancé sa ruée, ou sur un contrôle de ton support. Le harpon revient environ 10 s plus tard au rang 1."
     }
   ],
   "sources": [

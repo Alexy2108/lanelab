@@ -70,7 +70,7 @@
   "mistakes": [
     "Tirer Zap ! ou la Super roquette dans son Mur de vent : 4 s où rien ne passe. Attends qu'il soit parti, ou décale-toi.",
     "Farmer juste derrière ta vague : chaque sbire est un dash pour lui. Mets-toi sur le côté, loin de tes sbires.",
-    "Lancer les Pyromâcheurs à travers son mur ou pour poke : garde-les pour tes pieds, au moment où il saute sur toi."
+    "Lancer les Pyromâcheurs à travers son mur ou pour poker : garde-les pour tes pieds, au moment où il saute sur toi."
   ],
   "quiz": [
     {
@@ -78,8 +78,8 @@
       "a": "Tu ne tires pas dedans : autos, Zap ! et Super roquette sont détruits. Recule, ou décale-toi pour que tes tirs ne traversent pas le mur. Ensuite, long cooldown : 25 s au rang 1."
     },
     {
-      "q": "Il a chargé sa tornade et avance vers toi. Quel est le danger ?",
-      "a": "Sa prochaine Tempête d'acier porte loin et projette en l'air. Au 6, Dernier soupir suit et te garde en l'air. Sors de sa ligne, et Saut éclair si elle part de près."
+      "q": "Il a chargé sa tornade et avance vers toi. Que fais-tu ?",
+      "a": "Tu sors de sa ligne : sa prochaine Tempête d'acier porte loin et projette en l'air, et au 6 Dernier soupir suit. Saut éclair si elle part de près."
     },
     {
       "q": "Il dashe sur toi à travers un sbire. Quelle est ta réponse ?",

@@ -22,7 +22,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il tape à 575, toi à 500, et chaque auto pose une Meurtrissure. Farm au Panache (Q, 950 de portée) et laisse un sbire plutôt que de prendre trois autos de suite.",
+      "Niveau 1 : il tape à 575, toi à 500, et chaque auto pose une Meurtrissure. Farme au Panache (Q, 950 de portée) et laisse un sbire plutôt que de prendre trois autos de suite.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il pousse avec Pluie de flèches (E) et sa flèche qui traverse la vague. Si ton support a un engage, suis-le dès votre niveau 2 : Varus n'a aucun dash.",
       "Flèche perforante (Q) : il ralentit pendant qu'il la charge, et elle perd des dégâts à chaque ennemi traversé. Décale-toi sur le côté dès qu'il bande son arc, ou reste derrière toute ta vague.",
       "Niveau 3 : Tourbillon de lame (W) détruit sa flèche, ses autos et sa Pluie de flèches avant qu'elle retombe. Avec lui disponible et son Q parti, tu gagnes l'all-in."
@@ -34,13 +34,13 @@
       "Pluie de flèches ralentit et réduit tes soins tant que tu restes dans la zone. Ne lance pas la Gâchette dedans si tu comptes sur ton vol de vie : sors-en d'abord, ou entre par l'autre côté."
     ],
     "late": [
-      "En teamfight, il garde Chaîne corruptrice (1300 de portée) pour le premier qui plonge. Laisse-la partir sur ton tank, ou détruis-la avec ton Tourbillon juste avant d'entrer.",
+      "En teamfight, il garde Chaîne corruptrice (1370 de portée) pour le premier qui plonge. Laisse-la partir sur ton tank, ou détruis-la avec ton Tourbillon juste avant d'entrer.",
       "Un allié enchaîné près de toi : éloigne-toi de lui dans les 2 s, sinon la vrille te rejoint et t'immobilise aussi.",
       "Sans son ultime, il n'a que le ralentissement de Pluie de flèches et Saut éclair pour te fuir. À portée de Charge sauvage (600), c'est une cible idéale pour ton premier reset."
     ]
   },
   "trading": [
-    "Bon trade : sa Flèche perforante vient de partir. Panache, auto, Panache sur lui, puis recule avant que trois Meurtrissures soient posées sur toi.",
+    "Bon trade : sa Flèche perforante vient de partir. Panache et auto sur lui, puis recule avant que trois Meurtrissures soient posées sur toi.",
     "Mauvais trade : auto contre auto. Il tape de plus loin (575 contre 500), ses Meurtrissures s'empilent, et son Q ou son E les fait exploser.",
     "Il charge sa flèche à portée de Charge sauvage (600) : il est ralenti et sans dash. Si ton support suit, c'est le moment d'entrer, Tourbillon sur la flèche.",
     "Compte tes Meurtrissures (3 au maximum, 6 s) : à trois, sors de la portée de ses sorts le temps qu'elles tombent, puis reviens farmer."
@@ -51,7 +51,7 @@
   ],
   "enemyPlan": "Varus veut te tenir à 575 et te poker : trois autos pour trois Meurtrissures, puis Flèche perforante ou Pluie de flèches pour les faire exploser. Il pousse la vague et t'use avant ton niveau 3. Au 6, il lance Chaîne corruptrice dès que tu avances ou que son support engage : 2 s de racine, ta Charge sauvage bloquée, et son duo te finit de loin.",
   "track": [
-    { "key": "R", "why": "Racine de 2 s qui bloque ta Charge sauvage et se propage. Détruite ou utilisée, 100 s au rang 1 : il n'a plus rien contre ton all-in." },
+    { "key": "R", "why": "Racine de 2 s qui bloque ta Charge sauvage et se propage. Détruite ou utilisée, 100 s au rang 1 : il n'a plus de contrôle dur contre ton all-in." },
     { "key": "Q", "why": "Son poke et son coup de grâce. Son cooldown ne démarre qu'après le tir : une fois partie, avance pour trader." },
     { "key": "E", "why": "Ralentit et réduit tes soins dans la zone. Utilisée, ta Gâchette te soigne normalement et il ne te ralentit plus." }
   ],
@@ -63,7 +63,7 @@
   "quiz": [
     { "q": "Varus lance Chaîne corruptrice (R) sur toi. Que fais-tu ?", "a": "Tourbillon de lame à l'impact : il détruit le projectile. Sinon, un pas de côté. Ensuite all-in : sans racine ni dash, il ne lui reste que Saut éclair et le ralentissement de Pluie de flèches." },
     { "q": "Rang S monté, au contact de Varus, sa racine t'immobilise. Peux-tu lancer la Gâchette ?", "a": "Oui. Une racine ne coupe pas la Gâchette, elle empêche seulement Charge sauvage. Tire tant qu'il est dans ta zone, et garde Barrière pour l'explosion des Meurtrissures." },
-    { "q": "Pourquoi éviter de prendre trois autos de Varus à la suite ?", "a": "Chaque auto pose une Meurtrissure (3 au maximum). Sa Flèche perforante, sa Pluie de flèches ou son ultime les font exploser en dégâts magiques selon tes PV max." }
+    { "q": "Varus t'a déjà mis deux autos et sa Flèche perforante est prête. Que fais-tu ?", "a": "Recule hors de ses 575 : une troisième auto pose la troisième Meurtrissure, et sa flèche, sa pluie ou son ultime les fait exploser selon tes PV max. Reviens quand elles sont tombées (6 s)." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",

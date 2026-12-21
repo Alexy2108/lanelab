@@ -9,7 +9,7 @@
   "keys": [
     "Roquettes sur leur ADC et sur Lulu quand ils avancent : elle tape à 550 et n'a ni grappin ni saut.",
     "All-in leur ADC seulement quand Fantaisie (W) est partie : sur toi, elle t'empêche d'attaquer et de lancer tes sorts.",
-    "Esquive Duo éclatant (Q), son ralentissement ouvre leurs trades. Pix sur toi, la lance part de lui : recule."
+    "Esquive Duo éclatant (Q), son ralentissement ouvre leurs trades. Pix sur toi, le tir de Duo éclatant part de lui : recule."
   ],
   "danger": "Fantaisie (W) sur toi : ni auto ni sort pendant 1,2 s au rang 1, pendant que leur ADC, accéléré et protégé par Pix, te tape. Puis Duo éclatant (Q) te ralentit.",
   "window": "Fantaisie partie (18 s) et, après le niveau 6, Croissance prodigieuse (R) en cooldown : leur ADC n'a plus de sauvetage. All-in avec ton support.",
@@ -26,8 +26,8 @@
     "early": [
       "Niveau 1 : elle tape à 550, et Pix ajoute ses tirs à chacune de ses autos. Roquettes sur elle quand elle avance pour poke : tu la touches avant d'être à sa portée.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pas de gros all-in chez elle, plutôt Duo éclatant et le bouclier de Pix sur son ADC. Pousse aux roquettes pour trader en premier.",
-      "Niveau 3 : Fantaisie arrive. Sur leur ADC, elle lui donne vitesse et vitesse d'attaque pour 3 s au rang 1 : recule pendant ce temps, il va forcer le trade.",
-      "Pix à la rescousse ! (E) sur toi : Pix te suit 4 s, te révèle, et sa lance de Duo éclatant part de lui, collée à toi. Recule hors de portée de Lulu tant qu'il est là."
+      "Vers le niveau 3, elle a Fantaisie. Sur leur ADC, elle lui donne vitesse et vitesse d'attaque pour 3 s au rang 1 : recule pendant ce temps, il va forcer le trade.",
+      "Pix à la rescousse ! (E) sur toi : Pix te suit 4 s, te révèle, et son tir de Duo éclatant part de lui, à bout portant. Recule hors de portée de Lulu tant qu'il est là."
     ],
     "mid": [
       "Niveau 6 : Croissance prodigieuse projette en l'air pendant 1 s les ennemis autour de son allié et lui donne des PV. Ne reste pas au contact de leur ADC ou de leur plongeur, garde ta portée max.",
@@ -77,7 +77,7 @@
     },
     {
       "q": "Lulu envoie Pix à la rescousse sur toi. Pourquoi reculer ?",
-      "a": "Pix te suit 4 s et te révèle, et sa lance de Duo éclatant part de lui : collée à toi, elle est très dure à esquiver."
+      "a": "Pix te suit 4 s et te révèle, et son tir de Duo éclatant part de lui : à bout portant, il est très dur à esquiver."
     },
     {
       "q": "Pourquoi garder tes Pyromâcheurs en teamfight contre Lulu ?",
@@ -86,6 +86,7 @@
   ],
   "sources": [
     "lol-wiki-lulu",
+    "lol-wiki-jinx",
     "kingamazin-challenger-jinx-guide",
     "lolalytics-emerald-plus"
   ]

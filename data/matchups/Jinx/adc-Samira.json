@@ -12,7 +12,7 @@
     "Fais sortir Tourbillon de lame (W) avant Zap ! (W) ou ta Super roquette : il détruit tes tirs. 30 s de cooldown au rang 1."
   ],
   "danger": "Le contrôle de son support sur toi : son auto la fait sauter sur une cible immobilisée, puis Charge sauvage (E), Panache (Q) et, au 6, Gâchette infernale (R).",
-  "window": "Charge sauvage partie (près de 20 s au rang 1) : elle ne t'atteint plus, roquettes à chaque last-hit. Tourbillon parti aussi et pas de Saut éclair : all-in.",
+  "window": "Charge sauvage partie (près de 20 s au rang 1) : sans contrôle de son support, elle ne t'atteint plus. Tourbillon parti aussi et pas de Saut éclair : all-in.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -43,7 +43,7 @@
   },
   "trading": [
     "Bon trade : elle avance pour last-hit à 500, roquette sur elle puis recule. Elle ne répond qu'avec Panache, que tes sbires arrêtent, ou en dépensant Charge sauvage.",
-    "Charge sauvage dépensée sur la vague ou sur ton support : près de 20 s au rang 1 où elle ne t'atteint plus. Avance, roquettes à chaque last-hit, pousse.",
+    "Charge sauvage dépensée sur la vague ou sur ton support : près de 20 s au rang 1 où elle ne t'atteint plus sans contrôle de son support. Avance, roquettes à chaque last-hit, pousse.",
     "Mauvais trade : tirer au minigun à 525 quand leur support a son contrôle. Tu restes à un pas de ses 500, et son passif la fait sauter sur toi dès que le contrôle te touche.",
     "Elle saute sur toi sans contrôle de son support : Pyromâcheurs à tes pieds, recule, Zap ! puis autos pendant l'enracinement. De près, ses autos font des dégâts magiques en plus : ne tape pas à côté d'elle."
   ],
@@ -60,7 +60,7 @@
     },
     {
       "key": "E",
-      "why": "Sa ruée, rechargée par chaque kill. Partie : sans contrôle de son support sur toi, elle ne t'atteint plus."
+      "why": "Sa ruée, rechargée par chaque kill ou assistance. Partie : sans contrôle de son support sur toi, elle ne t'atteint plus."
     },
     {
       "key": "R",
@@ -82,8 +82,8 @@
       "a": "Son Tourbillon de lame (W) : prêt, il détruit ta roquette. Il a 30 s de cooldown au rang 1 : tire juste après qu'il a servi."
     },
     {
-      "q": "Elle lance Gâchette infernale à côté de toi. Tes Pyromâcheurs l'arrêtent-ils ?",
-      "a": "Non, un enracinement ne coupe pas son ultime. Sors de ses 600 de portée, Fatigue sur elle, roquettes de l'extérieur. Enracinée, elle ne peut plus te suivre à la Charge sauvage."
+      "q": "Elle lance Gâchette infernale (R) à côté de toi et tes Pyromâcheurs sont prêts. Que fais-tu ?",
+      "a": "Recule hors de ses 600 de portée et Fatigue sur elle. Les Pyromâcheurs ne coupent pas son ultime, mais sous ses pieds, ils l'empêchent de te suivre à la Charge sauvage. Puis roquettes de l'extérieur."
     }
   ],
   "sources": [
@@ -94,6 +94,8 @@
     "wiki-samira-blade-whirl",
     "wiki-samira-wild-rush",
     "lol-wiki-jinx",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-crowd-control-types",
+    "wiki-samira-inferno-trigger"
   ]
 }

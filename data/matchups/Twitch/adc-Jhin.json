@@ -7,7 +7,7 @@
   "difficulty": 2,
   "verdict": "Lane pénible avant le 6, matchup favorable sur la partie (Wunonn, 53 % sur plus de 7000 parties). Jhin n'a aucun dash : punis ses rechargements.",
   "keys": [
-    "Trade sous Embuscade (Q) juste après sa 4e balle : Murmure (P) recharge 2,5 s, il ne peut plus attaquer.",
+    "Sous Embuscade (Q), sors juste après sa 4e balle : Murmure (P) recharge 2,5 s, il ne peut plus attaquer.",
     "Un dégât de Jhin, de son support ou d'un piège te marque 4 s : sors de l'axe de Floraison mortelle (W).",
     "Au 6, flanque-le pendant Rappel de rideau (R) : s'il bouge, son ultime s'arrête. Panique (R) le punit."
   ],
@@ -21,13 +21,13 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Embuscade (Q), puis compte ses balles. Il en a 4, et la 4e crit toujours, plus fort sur une cible entamée. Avance pour last-hit quand il vient de la tirer, recule quand elle est chargée.",
+      "Niveau 1 : Embuscade (Q), puis compte ses balles. Il en a 4, et la 4e critique toujours, plus fort sur une cible entamée. Avance pour last-hit quand il vient de la tirer, recule quand elle est chargée.",
       "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Grenade dansante (Q) frappe plus fort après chaque sbire qu'elle tue : écarte-toi des sbires bas de vie.",
-      "Dès qu'il a Public captif (E), ses pièges-lotus sont invisibles dans les buissons. Un piège déclenché te ralentit 2 s et te marque pour sa racine : n'entre jamais dans un buisson de lane sans vision.",
-      "Avec Nautilus, Leona ou Thresh à côté de lui, chaque contrôle du support est suivi du W. Contre ces duos, reste derrière tes sbires et laisse-les pousser jusqu'au niveau 6."
+      "Dès qu'il a Public captif (E), ses pièges-lotus sont invisibles, souvent dans les buissons. Un piège déclenché te ralentit 2 s et te marque pour sa racine. Une balise de contrôle les révèle : pose-la avant d'entrer dans un buisson de lane.",
+      "Avec Nautilus, Leona ou Thresh à côté de lui, chaque contrôle du support est suivi du W. Contre ces duos, reste hors de portée de leur engage et laisse-les pousser jusqu'au niveau 6."
     ],
     "mid": [
-      "Niveau 6 : Rappel de rideau (R) tire 4 balles de très loin, chacune te ralentit fortement et la 4e crit. À bas PV, ne fuis pas en ligne droite dans son champ de tir : change de direction entre deux balles.",
+      "Niveau 6 : Rappel de rideau (R) tire 4 balles de très loin, chacune te ralentit fortement et la 4e critique. À bas PV, ne fuis pas en ligne droite dans son champ de tir : change de direction entre deux balles.",
       "Pendant qu'il canalise, il ne peut pas bouger sans couper son ultime. S'il le lance près du fight, contourne-le sous Embuscade et sors à 850 de portée avec Panique : il n'a aucun dash.",
       "Avant chaque dragon, il pose des pièges dans les buissons de rivière. Arrive sous Embuscade par un autre chemin, et laisse ton support ou une balise de contrôle passer devant toi.",
       "Quand son support roam, Jhin reste sans allié et sans dash en lane. Embuscade, approche par le côté, Panique : il ne peut fuir qu'à pied ou avec Saut éclair."
@@ -38,8 +38,8 @@
     ]
   },
   "trading": [
-    "Bon trade : sa 4e balle part sur un sbire ou sur ton support. Embuscade, sors au contact, autos pendant les 2,5 s de rechargement, Contamination (E), puis recule.",
-    "Mauvais trade : avancer quand sa 4e balle est chargée. Elle crit toujours et frappe plus fort sur une cible entamée, il gagne l'échange.",
+    "Bon trade : sous Embuscade, attends que sa 4e balle parte sur un sbire ou sur ton support. Sors au contact, autos pendant les 2,5 s de rechargement, Contamination (E), puis recule.",
+    "Mauvais trade : avancer quand sa 4e balle est chargée. Elle critique toujours et frappe plus fort sur une cible entamée, il gagne l'échange.",
     "Après un critique, il gagne de la vitesse pendant 2 s. Ne le poursuis pas à pied : Dose de venin (W) sur sa fuite, puis Contamination quand il sort de portée.",
     "W de Jhin raté ou lancé sur la vague : il ne peut plus te tenir pendant un peu moins de 12 s. Avance, prends tes sbires et cherche le trade."
   ],
@@ -56,12 +56,12 @@
   "mistakes": [
     "Trade quand sa 4e balle est chargée : le critique et ses dégâts sur PV manquants gagnent l'échange pour lui.",
     "Rester dans l'axe de son W après un sort de son support ou un piège : racine, 4e balle, et tout le combo du support derrière.",
-    "Traverser un buisson de lane ou de rivière sans vision : un piège-lotus invisible te ralentit et prépare sa racine."
+    "Traverser le buisson où Jhin vient de passer, en lane ou en rivière : un piège-lotus invisible te ralentit et prépare sa racine."
   ],
   "quiz": [
     {
       "q": "Jhin vient de tirer sa 4e balle sur un sbire. Que fais-tu ?",
-      "a": "Tu trades : Murmure recharge pendant 2,5 s et il ne peut plus attaquer. Embuscade, autos, Contamination, puis tu recules avant la fin du rechargement."
+      "a": "Tu trades : Murmure recharge 2,5 s et il ne peut plus attaquer. Déjà sous Embuscade, sors au contact : autos, Contamination, puis recule avant la fin du rechargement. Sans camouflage, prends au moins tes sbires."
     },
     {
       "q": "Sa Floraison mortelle (W) te tient sur place alors que Jhin n'a pas encore tiré sur toi. Pourquoi ?",
@@ -76,6 +76,7 @@
     "wunonn-mobafire-twitch-26-06",
     "mobafire-twitch-lewistherat-13-24",
     "lolalytics-emerald-plus",
-    "lol-wiki-jhin"
+    "lol-wiki-jhin",
+    "wiki-control-ward"
   ]
 }

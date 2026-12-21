@@ -22,7 +22,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il frappe à 175. Lance astrale (Q) maintenue part en ligne et traverse les sbires, moins forte après la première cible : ta vague réduit son poke sans l'arrêter. Farm au Panache (Q, 950 de portée).",
+      "Niveau 1 : il frappe à 175. Lance astrale (Q) maintenue part en ligne et traverse les sbires, moins forte après la première cible : ta vague réduit son poke sans l'arrêter. Farme au Panache (Q, 950 de portée).",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : c'est son pic. Assaut martial (W) à 600 de portée, étourdissement, Lance astrale, et son ADC finit. S'ils y arrivent avant vous, recule tout de suite.",
       "Ardeur mortelle (P) : toutes les cinq attaques ou sorts, son prochain sort est renforcé. Un Assaut martial renforcé fait frapper son auto suivante trois fois. Il arrive en lane, et revient de la base, avec ce passif déjà chargé.",
       "Niveau 3 : Tourbillon de lame (W) détruit sa lance jetée, pas sa ruée ni son coup d'estoc. Garde-le plutôt pour le sort clé de leur ADC, et joue la distance contre Pantheon."
@@ -35,7 +35,7 @@
     ],
     "late": [
       "En teamfight, il plonge sur ta ligne arrière avec Météore ou Assaut martial. Reste à plus de 600 de lui tant qu'il ne l'a pas utilisé sur un autre, puis entre.",
-      "Ton winrate (54,9 %) se construit après la lane : ne lui donne aucun kill avant le 6, puis joue chaque fight d'objectif une fois son W parti."
+      "Ton winrate (54,9 %) est bon malgré cette lane : ne lui donne aucun kill avant le 6, puis joue chaque fight d'objectif une fois son W parti."
     ]
   },
   "trading": [

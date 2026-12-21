@@ -37,6 +37,11 @@ describe('formats', () => {
     expect(formatCooldown('12')).toBe(`12${NBSP}s`)
     expect(formatCooldown('9/8/7/6/5')).toBe(`9 / 8 / 7 / 6 / 5${NBSP}s`)
     expect(formatCooldown(undefined)).toBeNull()
+    // sorts à charges : Data Dragon ne donne que le délai entre deux lancers
+    expect(formatCooldown('0')).toBeNull()
+    expect(formatCooldown('0.5')).toBeNull()
+    expect(formatCooldown('2/1.5/1')).toBeNull()
+    expect(formatCooldown('3/2/1')).toBe(`3 / 2 / 1${NBSP}s`)
     expect(formatClock(875)).toBe('14:35')
   })
 

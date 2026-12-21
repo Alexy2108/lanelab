@@ -7,7 +7,7 @@
   "difficulty": 3,
   "verdict": "Skill matchup (51,1 %) : elle te poke avec Doublé (Q) mais n'a aucun dash. Tiens la lane à distance, puis gagne l'all-in quand Pluie de balles (E) est partie.",
   "keys": [
-    "Ne reste jamais derrière un sbire bas en vie près d'elle : Doublé (Q) le tue et rebondit sur toi en coup critique.",
+    "Ne reste jamais derrière un sbire à bas PV près d'elle : Doublé (Q) le tue et rebondit sur toi en coup critique.",
     "Entre quand Pluie de balles (E) est partie : sans dash, elle ne fuit qu'au Saut éclair ou avec la vitesse de Fanfaronne (W).",
     "Contre Barrage de plomb (R), sors du cône par le côté ou Charge sauvage (E) sur elle : ton W ne couvre que 0,75 s."
   ],
@@ -24,16 +24,16 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : sa portée est de 550, la tienne de 500. Doublé (Q) rebondit sur la cible juste derrière la première, et critique si le premier coup tue. Place-toi en biais par rapport à tes sbires bas en vie, jamais dans leur axe.",
+      "Niveau 1 : sa portée est de 550, la tienne de 500. Doublé (Q) rebondit sur la cible juste derrière la première, et critique si le premier coup tue. Place-toi en biais par rapport à tes sbires à bas PV, jamais dans leur axe.",
       "Course au niveau 2 : si ton support a un engage et que vous arrivez au 2 en premier, suis son contrôle : auto, Charge sauvage (E), Panache (Q), auto. Elle n'a aucun dash pour sortir de ce 2v2.",
-      "Fanfaronne (W) lui donne de la vitesse quand elle ne prend pas de dégâts depuis quelques secondes. Un Panache sur elle coupe ce bonus : pose-le avant de l'engager pour qu'elle ne puisse pas fuir à pied.",
+      "Fanfaronne (W) lui donne de la vitesse quand elle ne prend pas de dégâts depuis quelques secondes. Un Panache sur elle coupe ce bonus : pose-le avant de l'engager pour qu'elle fuie moins vite à pied.",
       "Niveau 3 : Pluie de balles (E) ralentit dans une grande zone pendant 2 s. Si elle la lance sur la vague, c'est ta fenêtre. Si elle la garde, elle attend ton entrée pour te ralentir à la sortie."
     ],
     "mid": [
       "Niveau 6 : Barrage de plomb (R) dure jusqu'à 3 s et elle ne peut pas bouger pendant. Tourbillon de lame (W) sur la première vague, puis sors du cône par le côté ou Charge sauvage sur elle si elle est à 600.",
       "Un étourdissement, une projection ou une attraction de ton support coupe son ultime. S'il en a un, gardez-le pour le moment où elle commence à tirer : immobile, elle ne peut pas l'esquiver.",
       "Avec Leona ou Nautilus, elle enchaîne leur contrôle et son ultime sur toi. Garde ton W pour l'engage du support, et sors du cône dès que ses balles partent.",
-      "Elle pousse vite avec Doublé et sa zone. Ne te laisse pas user sous ta tour : last-hit en biais par rapport aux sbires, et garde ta vie pour son E parti."
+      "Elle pousse vite avec Doublé et sa zone. Ne te laisse pas user sous ta tour : last-hit en biais par rapport aux sbires, et garde tes PV pour le moment où son E est parti."
     ],
     "late": [
       "En teamfight, elle attend que ton équipe soit contrôlée ou groupée pour lancer son ultime depuis l'arrière. Si elle est à portée de Charge sauvage, ruée sur elle et Gâchette infernale (R) : elle ne peut pas bouger en tirant.",
@@ -41,7 +41,7 @@
     ]
   },
   "trading": [
-    "Trade perdant : rester derrière tes sbires bas en vie ou échanger des autos à 550. Son Doublé rebondit sur toi, et sa portée est plus grande que la tienne.",
+    "Trade perdant : rester derrière tes sbires à bas PV ou échanger des autos à 550. Son Doublé rebondit sur toi, et sa portée est plus grande que la tienne.",
     "Trade gagnant : son E lancé sur la vague. Charge sauvage sur elle, Panache, auto : sans ralentissement ni dash, elle prend tout le combo.",
     "Ton Tourbillon bloque Doublé, ses autos et les balles de son ultime, pas sa Pluie de balles. Garde-le pour le Doublé critique ou pour l'ultime.",
     "Panache porte à 950 : touche-la dès qu'elle avance pour last-hit. Chaque dégât coupe sa vitesse de Fanfaronne et la rend plus facile à rattraper."
@@ -54,7 +54,7 @@
   "track": [
     {
       "key": "E",
-      "why": "Son ralentissement de zone, 18 s au rang 1. Parti, elle n'a plus rien pour te freiner ni pour fuir : entre."
+      "why": "Son ralentissement de zone, 18 s au rang 1. Parti, elle n'a plus rien pour te ralentir : entre."
     },
     {
       "key": "R",
@@ -62,11 +62,11 @@
     },
     {
       "key": "Q",
-      "why": "Rebond critique sur un sbire bas en vie. Lancé, son poke est parti pour quelques secondes : avance au Panache."
+      "why": "Rebond critique sur un sbire à bas PV. Lancé, son poke est parti pour quelques secondes : avance au Panache."
     }
   ],
   "mistakes": [
-    "Farmer derrière un sbire bas en vie aligné avec elle : son Doublé le tue et te frappe en critique.",
+    "Farmer derrière un sbire à bas PV aligné avec elle : son Doublé le tue et te frappe en critique.",
     "Compter sur Tourbillon de lame contre son ultime : il ne bloque que 0,75 s d'un tir de 3 s. Sors du cône ou va sur elle.",
     "Entrer alors que sa Pluie de balles est disponible : elle te ralentit dans la zone et tu ne peux plus sortir après ton combo."
   ],
@@ -76,7 +76,7 @@
       "a": "Tourbillon de lame sur la première vague, puis Charge sauvage (E) sur elle : elle ne peut pas bouger en tirant, et tu arrives sur elle avec ton combo. Plus loin, sors du cône par le côté."
     },
     {
-      "q": "Pourquoi ne jamais rester derrière un sbire bas en vie près d'elle ?",
+      "q": "Pourquoi ne jamais rester derrière un sbire à bas PV près d'elle ?",
       "a": "Doublé (Q) rebondit sur la cible juste derrière la première. Si le premier coup tue le sbire, le rebond est un coup critique : c'est son poke le plus fort."
     },
     {

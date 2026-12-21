@@ -30,7 +30,7 @@
       "Décomposition organique (P) : chaque sort qui te touche pose une marque pendant 7 s, et la troisième explose en dégâts bruts. Deux marques sur toi : recule avant son prochain sort."
     ],
     "mid": [
-      "Niveau 6 : Désintégrateur de formes de vie (R), un rayon d'environ 2,5 s qui suit son curseur et te ralentit. Sur une cible marquée par son passif, ses dégâts deviennent bruts : sors de l'axe dès qu'il part.",
+      "Niveau 6 : Désintégrateur de formes de vie (R), un rayon d'environ 2,5 s qui suit son curseur et te ralentit. Sur une cible où son passif vient d'exploser (trois marques), ses dégâts deviennent bruts : sors de l'axe dès qu'il part.",
       "Seul un contrôle qui interrompt coupe son rayon, et tu n'en as pas. Si ton support en a un, ping-le, et sors d'Embuscade sur Vel'Koz pendant qu'il canalise.",
       "Au 6, quand son E est parti, Embuscade par le flanc, Panique (R) à 850 de portée : tes carreaux le traversent et touchent son ADC derrière.",
       "Dragons : il poke ton équipe de loin. Arrive sous Embuscade par un autre chemin, laisse partir son E sur ta frontline, puis sors sur lui."
@@ -58,7 +58,7 @@
     },
     {
       "key": "R",
-      "why": "Rayon qui te ralentit, dégâts bruts sur une cible marquée. Disponible, ne reste pas dans son axe à bas PV."
+      "why": "Rayon qui te ralentit, dégâts bruts après trois marques de son passif. Disponible, ne reste pas dans son axe à bas PV."
     },
     {
       "key": "Q",
@@ -67,7 +67,7 @@
   ],
   "mistakes": [
     "Entrer sur lui avec son E disponible : il te projette, et ses sorts te tuent avant ton combo.",
-    "Rester dans l'axe de son rayon à bas PV après le 6 : sur une cible marquée, ses dégâts deviennent bruts.",
+    "Rester dans l'axe de son rayon à bas PV après le 6 : après trois marques de son passif, ses dégâts deviennent bruts.",
     "Prendre son poke de Q et W gratuitement : la troisième touche explose en dégâts bruts, et ta barre de vie fond."
   ],
   "quiz": [
@@ -80,8 +80,8 @@
       "a": "Tu entres : un peu moins de 12 s au rang 1 sans contrôle dur. Embuscade, autos avec Ruée offensive, Contamination, puis recule."
     },
     {
-      "q": "Pourquoi la page Tempo mortel (Domination) contre lui ?",
-      "a": "Le guide la prend contre les supports mages fragiles, dont Vel'Koz : Ruée offensive ajoute des dégâts bruts à chaque sortie de camouflage."
+      "q": "Niveau 6 : Vel'Koz canalise son rayon sur ton support, son E est parti. Que fais-tu ?",
+      "a": "Tu sors d'Embuscade sur son flanc, hors de l'axe du rayon : il ne bouge pas tant qu'il canalise. Autos, Contamination, et Panique si son ADC est derrière lui."
     }
   ],
   "sources": [

@@ -8,7 +8,7 @@
   "verdict": "Difficile : 49,2 %, plus de 3 points sous ta moyenne, même si Wunonn le voit équilibré. Ne te bats pas contre deux haches : attends qu'il en perde.",
   "keys": [
     "Ne trade jamais quand il fait tourner deux haches avec Hache tournoyante (Q) : attends qu'il en rate une.",
-    "Sa hache retombe loin de lui : avance et trade sous Embuscade (Q). Il choisit entre te suivre et la rattraper.",
+    "Déjà sous Embuscade (Q), sors quand il marche vers sa hache : il choisit entre te répondre et la rattraper.",
     "Division (E) partie, c'est ton entrée : 16 s au rang 1 sans rien pour te repousser ni te ralentir."
   ],
   "danger": "Deux haches en rotation avec Hache tournoyante (Q), Pulsion sanguinaire (W) : il gagne tous les échanges courts. Division (E) te projette et te ralentit 2 s.",
@@ -25,9 +25,9 @@
   "phases": {
     "early": [
       "Niveau 1 : Draven frappe à 550 comme toi, mais chaque Hache tournoyante (Q) frappe bien plus fort que ton auto. Tant qu'il rattrape ses haches, ne trade pas : farme derrière tes sbires.",
-      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Avec Leona ou Nautilus, Draven tue en un engage au niveau 2 : en retard, reste derrière ta vague.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Avec Leona ou Nautilus, Draven tue en un engage au niveau 2 : en retard, recule vers ta tour.",
       "Chaque hache rattrapée lui rend Pulsion sanguinaire (W) : vitesse d'attaque et de déplacement, il te rattrape à pied. Quand il en rate une, son échange suivant est bien plus faible : c'est ton moment.",
-      "Quand sa hache retombe loin, il doit marcher pour la rattraper. Avance à ce moment, sors d'Embuscade (Q) et trade : s'il te suit, il perd sa hache."
+      "Quand sa hache retombe loin, il doit marcher pour la rattraper. Si tu es déjà sous Embuscade (Q), sors à ce moment et trade : s'il te suit, il perd sa hache."
     ],
     "mid": [
       "Niveau 6 : Volée mortelle (R) traverse la carte, à l'aller et au retour, et exécute une cible dont les PV tombent sous ses cumuls d'Adoration. À bas PV, rentre : son ultime lancé de loin te finit.",
@@ -41,7 +41,7 @@
     ]
   },
   "trading": [
-    "Bon trade : il vient de rater une hache, ou il court pour en rattraper une. Embuscade, sors au contact, 6 s de vitesse d'attaque, Contamination (E), puis recule.",
+    "Bon trade : il vient de rater une hache. Embuscade, sors au contact, 6 s de vitesse d'attaque, Contamination (E), puis recule. Déjà sous camouflage, sors aussi quand il court en rattraper une.",
     "Mauvais trade : échanger des autos contre deux haches en rotation. Chaque hache frappe plus fort que ton auto, il gagne l'échange.",
     "Division (E) te projette sur le côté et te ralentit 2 s. Lancée pour engager, recule derrière ta vague. Gâchée sur la vague, c'est ton tour."
   ],
@@ -61,7 +61,7 @@
     },
     {
       "key": "W",
-      "why": "Vitesse d'attaque et de déplacement, rendue à chaque hache rattrapée. Partie, il ne peut plus te poursuivre."
+      "why": "Vitesse d'attaque et de déplacement, rendue à chaque hache rattrapée. Hache ratée, pas de reset : il te suit moins bien."
     }
   ],
   "mistakes": [
@@ -79,8 +79,8 @@
       "a": "Non. Chaque hache frappe plus fort que ton auto et lui rend Pulsion sanguinaire. Attends qu'il en rate une ou qu'il doive courir pour la rattraper."
     },
     {
-      "q": "Pourquoi un kill sur Draven change la lane ?",
-      "a": "Il perd la moitié de ses cumuls d'Adoration à sa mort, et ces cumuls sont l'or bonus de ses kills. Un kill sur lui freine toute sa partie."
+      "q": "Draven pousse sans son support, Division (E) partie, et ton jungler arrive. Que fais-tu ?",
+      "a": "Tu joues le kill : Embuscade, sors sur lui avec ton jungler. À sa mort, il perd la moitié de ses cumuls d'Adoration, l'or bonus de ses kills : toute sa partie ralentit."
     }
   ],
   "sources": [

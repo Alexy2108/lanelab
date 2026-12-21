@@ -21,10 +21,10 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle tape à 525, toi à 500. Farm au Panache (Q) près de ta vague. Ses missiles se répartissent entre les ennemis visibles proches : tes sbires en absorbent une partie.",
+      "Niveau 1 : elle tape à 525, toi à 500. Farme au Panache (Q) près de ta vague. Ses missiles se répartissent entre les ennemis visibles proches : tes sbires en absorbent une partie.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, entre sur son contrôle. Kai'Sa n'a aucun contrôle dur pour couper ta ruée, seulement sa vitesse pour fuir.",
       "Niveau 3 : Tourbillon de lame (W) détruit sa Pluie d'Icathia et son Rayon du Néant (W). Auto, Charge sauvage (E), Q, auto, Tourbillon sur ses missiles : l'all-in est pour toi.",
-      "Surpresseur (E) lui donne une grosse vitesse en fantôme pendant la charge, puis de la vitesse d'attaque. Attends qu'elle l'ait utilisé pour fuir ou pour trader avant de passer ta ruée."
+      "Surpresseur (E) lui donne une grosse vitesse pendant la charge, où elle ne peut pas attaquer, puis de la vitesse d'attaque. Attends qu'elle l'ait utilisé pour fuir ou pour trader avant de passer ta ruée."
     ],
     "mid": [
       "Niveau 6 : Instinct meurtrier (R) la fait sauter sur un champion touché par son plasma dans les 4 dernières secondes, avec un bouclier de 2 s. Avec un Nautilus ou une Leona, chaque contrôle sur toi lui ouvre ce saut.",
@@ -34,14 +34,14 @@
     ],
     "late": [
       "En teamfight, elle attend qu'un contrôle de son équipe te marque pour sauter sur toi ou sur un carry. Quand elle saute au milieu de ton équipe, c'est ta cible : premier reset facile.",
-      "Avec Surpresseur évolué, elle devient invisible un instant au lancement. Garde ta Charge sauvage jusqu'à ce qu'elle réapparaisse, sinon tu dashes dans le vide."
+      "Avec Surpresseur évolué, elle devient invisible un instant au lancement : tu ne peux plus la cibler. Garde ta Charge sauvage pour le moment où elle réapparaît."
     ]
   },
   "trading": [
-    "Trade juste après sa Pluie lancée sur la vague (10 s au rang 1) : Panache, auto, Panache, et tu recules avant son retour.",
+    "Trade juste après sa Pluie lancée sur la vague (10 s au rang 1) : Panache et autos, et tu recules avant son retour.",
     "Pas de trade loin de tes sbires : sans eux autour, toute sa Pluie est pour toi et elle gagne l'échange.",
     "Trades courts : ses marques de plasma durent 4 s. Un trade long t'amène à la 5e, qui brûle ta vie manquante.",
-    "Son Rayon du Néant part de 3000 de loin et s'arrête sur le premier ennemi : reste derrière un sbire, ou détruis-le avec ton Tourbillon s'il n'est pas gardé pour sa Pluie."
+    "Son Rayon du Néant porte très loin et s'arrête sur le premier ennemi : reste derrière un sbire, ou détruis-le avec ton Tourbillon s'il n'est pas gardé pour sa Pluie."
   ],
   "killWindow": [
     "Niveau 3 et plus, Surpresseur parti : elle n'a ni dash ni contrôle avant le 6. Charge sauvage, puis tu la suis au contact aux autos.",
@@ -50,13 +50,13 @@
   "enemyPlan": "Kai'Sa veut te poker de loin avec Rayon du Néant et une Pluie d'Icathia que tu prends sans tes sbires, puis empiler ses marques de plasma jusqu'à l'explosion. Elle compte sur le contrôle de son support, qui ajoute une marque, pour arriver sur toi avec son ultime au niveau 6. Quand tu entres, elle fuit avec Surpresseur.",
   "track": [
     { "key": "R", "why": "Sa seule ruée, avec bouclier. Utilisée pour entrer, elle ne peut plus sortir : tu la chasses jusqu'au kill." },
-    { "key": "E", "why": "Sa vitesse pour fuir ou te rattraper. Partie, elle ne peut plus te distancer : c'est ton all-in." },
+    { "key": "E", "why": "Sa vitesse pour fuir ou te rattraper. Utilisé, elle ne peut plus te distancer : c'est ton all-in." },
     { "key": "Q", "why": "Ses dégâts de trade. Lancée sur la vague, elle te laisse quelques secondes pour Panache et autos." }
   ],
   "mistakes": [
     "Trader loin de tes sbires : tous ses missiles sont pour toi et tu perds l'échange avant même d'entrer.",
     "Fuir quand elle saute sur toi avec son ultime : c'est elle qui vient dans ta zone, tu dois rester et combattre.",
-    "Entrer pendant son Surpresseur : elle sort de ta portée en fantôme et revient avec la vitesse d'attaque."
+    "Entrer pendant son Surpresseur : elle sort de ta portée à pleine vitesse et revient avec la vitesse d'attaque."
   ],
   "quiz": [
     { "q": "Kai'Sa saute sur toi avec Instinct meurtrier (R). Que fais-tu ?", "a": "Tu restes. Elle a utilisé sa seule ruée et son bouclier ne dure que 2 s : monte ton rang S pendant le bouclier, puis Gâchette." },

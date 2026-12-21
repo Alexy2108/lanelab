@@ -12,7 +12,7 @@
     "Engage après Flammes vitales (R), ou avec une projection : son ultime retire étourdissements et racines, pas les projections."
   ],
   "danger": "Ultra méga boule de feu (Q) : le premier ennemi touché est repoussé et étourdi. Lancée quand tu arrives sur son ADC avec Charge sauvage (E), elle coupe ta Gâchette.",
-  "window": "Son Q bloqué par ton W ou lancé sur la vague : un peu moins de 10 s sans repoussement. Charge sauvage sur l'ADC, combo, et Gâchette si son ultime est aussi parti.",
+  "window": "Son Q bloqué par ton W ou lancé sur la vague : un peu moins de 10 s sans repoussement. Charge sauvage sur l'ADC, combo, et Gâchette dès le rang S.",
   "setup": {
     "runes": "conqueror-inspiration",
     "summoners": [
@@ -24,16 +24,16 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Ultra méga boule de feu (Q) s'arrête sur le premier ennemi touché. Derrière tes sbires, elle frappe un sbire et tu ne prends que l'explosion qui ralentit. À découvert, elle te repousse et t'étourdit.",
-      "Course au niveau 2 : il n'a qu'un contrôle, son Q. Si vous arrivez au 2 en premier avec un support d'engage, entre sur l'ADC dès que la boule part ailleurs : Milio n'a plus rien pour t'arrêter.",
-      "Ses boucliers, Chaud devant !, ont 2 charges et donnent de la vitesse à son ADC. Ne lance pas tout ton combo dans le premier bouclier : compte les deux.",
-      "Niveau 3 : prends Tourbillon de lame (W) et garde-le pour sa boule. Bloquée, son engage et sa peel sont partis pour un peu moins de 10 s."
+      "La plupart des Milio prennent leur Q au niveau 3. Ultra méga boule de feu (Q) s'arrête sur le premier ennemi touché : derrière tes sbires, à un pas d'eux, seule son explosion te ralentit. À découvert, elle te repousse et t'étourdit.",
+      "Course au niveau 2 : son seul contrôle est son Q, qu'il n'a souvent pas encore. Si vous arrivez au 2 en premier avec un support d'engage, suis son contrôle sur l'ADC : sans Q, Milio n'a que ses boucliers et son soin pour l'aider.",
+      "Ses boucliers, Chaud devant ! (E), ont 2 charges et donnent de la vitesse à son ADC. Ne lance pas tout ton combo dans le premier bouclier : compte les deux.",
+      "Niveau 3 : prends Tourbillon de lame (W) et garde-le pour sa boule. Bloquée, il n'a plus de repoussement pendant un peu moins de 10 s."
     ],
     "mid": [
       "Niveau 6 : Flammes vitales (R) soigne son équipe autour de lui et retire étourdissements, racines et ralentissements. Le contrôle de ton support peut sauter en plein combo : regarde son ultime avant d'entrer.",
       "Son ultime ne retire pas les projections. Si ton support projette (Alistar, Rell, Rakan), c'est le moment d'entrer : ton passif garde la cible en l'air et Milio ne peut rien enlever.",
-      "Feu de camp (W) donne de la portée d'attaque et du soin à son ADC dans la zone. Ne trade pas aux autos dedans : recule et attends qu'il se termine, ou entre sur l'ADC hors de la zone.",
-      "Après son ultime, il ne lui reste que des boucliers et un Q. Le prochain fight est à toi, surtout si sa boule est aussi partie."
+      "Feu de camp (W) donne de la portée d'attaque et du soin à son ADC dans la zone. Ne trade pas aux autos dedans : recule et attends la fin. La zone suit son ADC, tu ne l'en sors pas.",
+      "Après son ultime, il ne lui reste que ses boucliers, son Feu de camp et un Q. Le prochain fight est à toi, surtout si sa boule est aussi partie."
     ],
     "late": [
       "En teamfight, il garde sa boule pour celui qui plonge sur son carry, et son ultime pour annuler vos contrôles. Laisse ton équipe les faire sortir, puis entre en deuxième.",
@@ -43,8 +43,8 @@
   "trading": [
     "Trade gagnant : sa boule partie sur la vague ou bloquée par ton W. Charge sauvage sur l'ADC, Panache (Q), auto, et recule avant qu'elle revienne.",
     "Trade perdant : les petits échanges aux autos contre un ADC soigné et protégé. Ses soins et ses boucliers effacent tes dégâts, ne prends que des trades complets.",
-    "Pas de trade dans son Feu de camp : son ADC y gagne de la portée et du soin. Attends qu'il tombe ou force-le à bouger.",
-    "Panache porte à 950 : touche Milio quand il s'avance pour son Q ou son W. Il n'a pas de dash pour s'éloigner."
+    "Pas de trade dans son Feu de camp : son ADC y gagne de la portée et du soin. Attends qu'il tombe : la zone suit son ADC.",
+    "Panache porte à 950 et s'arrête au premier ennemi touché : touche Milio quand il sort de derrière ses sbires. Il n'a pas de dash pour s'éloigner."
   ],
   "killWindow": [
     "Sa boule partie, l'ADC à portée de Charge sauvage (600) et ses boucliers utilisés : auto, E, Q, auto. Milio n'a plus rien pour te repousser.",
@@ -76,12 +76,12 @@
       "a": "Tourbillon de lame (W) : c'est un projectile, ton W le détruit. Il n'a plus de repoussement pendant presque 10 s : entre sur l'ADC. Sinon, reste derrière tes sbires, la boule s'arrête sur le premier ennemi touché."
     },
     {
-      "q": "Son ultime, Flammes vitales (R), retire-t-il tous les contrôles ?",
-      "a": "Non : il retire les étourdissements, les racines et les ralentissements, pas les projections. Avec un support qui projette, tu peux entrer même s'il l'a encore."
+      "q": "Milio a Flammes vitales (R) disponible. Sur quel contrôle de ton support peux-tu quand même entrer ?",
+      "a": "Sur une projection : son ultime retire les étourdissements, les racines et les ralentissements, pas les projections. Sur un autre contrôle, attends qu'il l'ait utilisé."
     },
     {
-      "q": "Pourquoi ne pas lancer ta Gâchette dès le rang S contre Milio ?",
-      "a": "Si sa boule est disponible, il te repousse et t'étourdit : ton ultime s'arrête. Attends qu'elle parte sur toi, sur ton support ou dans ton W."
+      "q": "Tu viens de monter le rang S sur leur ADC, et la boule de Milio est prête. Tu lances ta Gâchette ?",
+      "a": "Non. Sa boule te repousse et t'étourdit : ton ultime s'arrête. Attends qu'elle parte sur ton support ou dans ton W, puis lance-la."
     }
   ],
   "sources": [

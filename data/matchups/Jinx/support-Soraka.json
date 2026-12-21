@@ -5,7 +5,7 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Soraka n'engage pas, elle soigne : ton poke lent ne tue pas. Winrate dans ta moyenne (52 %) : poke-la elle, farm, et all-in court quand Souhait est parti.",
+  "verdict": "Soraka n'engage pas, elle soigne : ton poke lent ne tue pas. Winrate dans ta moyenne (52 %) : poke-la elle, farme, et all-in court quand Souhait est parti.",
   "keys": [
     "Poke Soraka plutôt que leur ADC : Infusion astrale (W) lui coûte ses propres PV, elle soigne moins quand elle est basse.",
     "Équinoxe (E) sous toi : sors de la zone avant qu'elle n'explose, sinon elle t'enracine sous les autos de leur ADC.",
@@ -34,10 +34,10 @@
       "Niveau 6 : Souhait (R) soigne toute son équipe, de n'importe où, plus fort sous 40 % de PV. Ton all-in doit tuer d'un coup, ou attendre qu'elle l'ait lancé.",
       "Souhait a un très long cooldown (150 s au rang 1). Quand elle le lance, ping : pendant ce temps, vos all-in tiennent et ta Super roquette de la mort ! (R) finit leur ADC.",
       "Ping-la pour ton jungler : elle n'a aucun dash, et sans elle leur ADC perd tous ses soins. Pyromâcheurs ! (E) sur son chemin de fuite.",
-      "Dragon : elle soigne leur groupe depuis l'arrière. Roquettes et Zap ! (W) sur elle dès qu'elle entre à ta portée : chaque coup réduit ses soins."
+      "Dragon : elle soigne leur groupe depuis l'arrière. Roquettes et Zap ! (W) sur elle dès qu'elle entre à ta portée : chaque PV qu'elle perd, c'est un soin de moins."
     ],
     "late": [
-      "En teamfight, elle reste derrière et soigne. Roquettes sur elle si elle est à portée sans que tu avances, sinon tape le plus proche : l'anti-soin de Rappel mortel coupe ses soins.",
+      "En teamfight, elle reste derrière et soigne. Roquettes sur elle si elle est à portée sans que tu avances, sinon tape le plus proche : l'anti-soin de Rappel mortel réduit ses soins.",
       "Équinoxe coupe tes sorts et t'enracine : quand elle tombe à tes pieds, sors de la zone avant de tirer. Garde tes Pyromâcheurs pour ceux qui plongent sur toi."
     ]
   },
@@ -67,7 +67,7 @@
     }
   ],
   "mistakes": [
-    "Poke leur ADC toute la lane pendant que Soraka est pleine vie : elle le remet sur pied à chaque fois.",
+    "Poker leur ADC toute la lane pendant que Soraka est pleine vie : elle le remet sur pied à chaque fois.",
     "Rester dans Équinoxe pour finir une auto : silence, puis enracinement juste quand leur ADC arrive.",
     "All-in sans assez de dégâts pour tuer avec Souhait prêt : elle soigne, et c'est toi qui recules sans sorts."
   ],

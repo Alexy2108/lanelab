@@ -12,7 +12,7 @@
     "N'entre et ne lance la Gâchette qu'après Fauchage (E) : sa projection coupe ta ruée et tes tirs."
   ],
   "danger": "Peine capitale (Q) avant ton niveau 3 : étourdissement, deux tractions, puis Fauchage (E) vers son ADC. Sans Tourbillon de lame (W), rien ne l'arrête.",
-  "window": "Grappin détruit ou raté (19 s au rang 1) et Fauchage parti : leur bot n'a plus de contrôle contre ton entrée. Thresh est fragile, tue-le s'il est devant.",
+  "window": "Grappin détruit ou raté (19 s au rang 1) et Fauchage parti : Thresh n'a plus rien pour couper ton entrée. Thresh est fragile, tue-le s'il est devant.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "barrier"],

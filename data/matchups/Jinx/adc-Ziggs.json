@@ -8,11 +8,11 @@
   "verdict": "Lane pénible : il pousse ta vague sous ta tour et poke de plus loin que tes roquettes. Winrate un peu sous ta moyenne (49,8 %). Sans son W, il n'a aucun dash.",
   "keys": [
     "Bombe rebondissante (Q) passe par-dessus tes sbires : un pas de côté à chaque lancer, elle suit une ligne droite.",
-    "Farm sous ta tour sans mourir pour une plaque : Charge explosive (W) achève une tour sous 25 % de PV au rang 1.",
+    "Farme sous ta tour sans mourir pour une plaque : Charge explosive (W) achève une tour sous 25 % de PV au rang 1.",
     "Charge explosive partie : un peu moins de 20 s sans dash. Zap ! (W), Pyromâcheurs ! (E), all-in avec ton support."
   ],
   "danger": "Son poke avant le 6 : Bombe rebondissante (Q) toutes les 6 s au rang 1 et Mines Hexplosives (E). À mi-vie sous ta tour, Méga bombe infernale (R) te finit de très loin.",
-  "window": "Charge explosive (W) utilisée pour pousser, poke ou taper ta tour : un peu moins de 20 s au rang 1 sans dash ni contrôle dur. Zap ! sur lui, puis all-in.",
+  "window": "Charge explosive (W) utilisée pour pousser, poker ou taper ta tour : un peu moins de 20 s au rang 1 sans dash ni contrôle dur. Zap ! sur lui, puis all-in.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -32,7 +32,7 @@
     ],
     "mid": [
       "Niveau 6 : Méga bombe infernale (R) part de très loin et met plus d'une seconde à tomber, avec plus de dégâts au centre. À bas PV sous ta tour, ne reste pas immobile : sors de la zone ou rentre à la base.",
-      "Charge explosive (W) achève une tour sous 25 % de ses PV au rang 1, plus ensuite. Tu ne sauveras pas toutes les plaques : garde tes PV, farm sous la tour et ne meurs pas pour l'une d'elles.",
+      "Charge explosive (W) achève une tour sous 25 % de ses PV au rang 1, plus ensuite. Tu ne sauveras pas toutes les plaques : garde tes PV, farme sous la tour et ne meurs pas pour l'une d'elles.",
       "Quand il pousse jusqu'à ta tour, il est loin de la sienne, et sans dash si son W est parti. Ping ton jungler. Sur le gank, Zap ! (W) d'abord, puis Pyromâcheurs ! (E) derrière lui, sur son chemin de retraite.",
       "Niveau 9 : tes roquettes portent à 725, toujours moins que sa bombe. Tu ne gagnes pas le poke : nettoie les vagues aux roquettes pour ne plus rester sous ta tour, et joue les dragons avec ton équipe."
     ],
@@ -50,7 +50,7 @@
   ],
   "killWindow": [
     "Charge explosive partie et pas de Saut éclair : Zap !, Pyromâcheurs sur son chemin de retraite, autos. Avec un support d'engage, suis son contrôle : Ziggs est fragile et n'a pas d'autre dash.",
-    "Il vient de vider ses sorts sur la vague et sa barre de mana est basse : avance avec ton support, il n'a plus de quoi te repousser ni te poke.",
+    "Il vient de vider ses sorts sur la vague et sa barre de mana est basse : avance avec ton support, il n'a plus de quoi te repousser ni te poker.",
     "Au 6 : il recule à bas PV. Zap ! puis Super roquette de loin : sans son W, il ne l'évite qu'au Saut éclair."
   ],
   "enemyPlan": "Ziggs veut pousser chaque vague sous ta tour et te poke pendant que tu last-hit : bombe, mines, auto renforcée. Il vise les plaques, puis achève ta tour avec Charge explosive dès qu'elle passe sous un quart de ses PV. Il garde ce W pour repousser un engage ou fuir. Au 6, sa Méga bombe finit ce que le poke a entamé, puis il part prendre les autres tours.",
@@ -79,8 +79,8 @@
       "a": "C'est ta fenêtre : un peu moins de 20 s au rang 1 sans dash. Zap ! sur lui, Pyromâcheurs sur son chemin de retraite, et all-in avec ton support ou ton jungler."
     },
     {
-      "q": "Pourquoi ta vague ne te protège-t-elle pas de sa Bombe rebondissante ?",
-      "a": "Elle rebondit par-dessus les sbires et explose en zone. Elle suit une ligne droite : fais un pas de côté à chaque lancer, loin de tes sbires."
+      "q": "Ziggs lance Bombe rebondissante (Q) pendant ton last-hit. Où vas-tu ?",
+      "a": "Pas derrière ta vague : la bombe rebondit par-dessus les sbires et explose en zone. Elle suit une ligne droite : un pas de côté, loin de tes sbires."
     },
     {
       "q": "Tu farmes sous ta tour avec 40 % de PV, Ziggs est niveau 6. Quel est le risque ?",

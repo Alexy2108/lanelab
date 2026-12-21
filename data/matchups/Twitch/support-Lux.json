@@ -8,11 +8,11 @@
   "verdict": "Favorable : 58,3 % sur près de 2500 parties, ton meilleur winrate parmi les supports courants. Lux poke de loin mais meurt en un combo.",
   "keys": [
     "Garde deux sbires entre Lux et toi : Entrave de lumière (Q) traverse le premier ennemi et immobilise aussi le second.",
-    "Entrave ratée : 10 s sans racine. Sors d'Embuscade (Q) sur Lux, fragile et sans dash, ou sur son ADC.",
+    "Entrave ratée : près de 10 s sans racine. Sors d'Embuscade (Q) sur Lux, fragile et sans dash, ou sur son ADC.",
     "Sors de la zone d'Anomalie radieuse (E) avant l'explosion : son ralentissement prépare l'Entrave."
   ],
   "danger": "Entrave de lumière (Q) : 2 s de racine, puis son ADC, ses autos chargées d'Illumination (P) et Éclat final (R) au 6. Sans dash, une seule Entrave peut te tuer.",
-  "window": "Entrave partie sur ton support ou un sbire : 10 s sans racine. Embuscade, sors sur Lux par le côté : elle ne fuit qu'à pied ou avec Saut éclair.",
+  "window": "Entrave partie sur ton support ou un sbire : près de 10 s sans racine. Embuscade, sors sur Lux par le côté : elle ne fuit qu'à pied ou avec Saut éclair.",
   "setup": {
     "runes": "lethal-tempo-domination",
     "summoners": [
@@ -31,8 +31,8 @@
     ],
     "mid": [
       "Niveau 6 : Éclat final (R) porte à 3400 après 1 s de charge, 60 s de cooldown au rang 1. À bas PV, ne fuis pas en ligne droite dans son axe : un pas de côté pendant la charge suffit.",
-      "Barrière prismatique (W) protège son ADC à l'aller et au retour du bâton. Ton all-in sur l'ADC prend un bouclier : vise plutôt Lux si elle est à portée de Panique (R), elle n'a aucune fuite.",
-      "Quand Lux quitte la lane pour roam, son ADC n'a plus ni racine ni bouclier. Embuscade, Panique à 850 de portée, et prends les plaques avec ton support.",
+      "Barrière prismatique (W) protège son ADC à l'aller et au retour du bâton. Ton all-in sur l'ADC prend un bouclier : vise plutôt Lux si elle est à portée de Panique (R), elle n'a aucun dash.",
+      "Quand Lux quitte la lane pour roam, son ADC perd la racine et le bouclier de Lux. Embuscade, Panique à 850 de portée, et prends les plaques avec ton support.",
       "Dragons et larves du Néant : elle lance ses sorts dans le brouillard de la rivière pour trouver une cible. Arrive sous Embuscade et laisse partir son Entrave sur ta frontline avant de sortir."
     ],
     "late": [
@@ -54,7 +54,7 @@
   "track": [
     {
       "key": "Q",
-      "why": "Sa seule racine et son engage. Ratée ou partie ailleurs, tu as 10 s pour sortir d'Embuscade sur elle ou son ADC."
+      "why": "Sa seule racine et son engage. Ratée ou partie ailleurs, tu as près de 10 s pour sortir d'Embuscade sur elle ou son ADC."
     },
     {
       "key": "W",
@@ -77,7 +77,7 @@
     },
     {
       "q": "Lux rate Entrave au niveau 3. Que fais-tu ?",
-      "a": "Tu as 10 s sans racine. Embuscade, sors sur Lux par le côté, autos et Contamination : fragile et sans dash, elle perd l'échange."
+      "a": "Tu as près de 10 s sans racine. Embuscade, sors sur Lux par le côté, autos et Contamination : fragile et sans dash, elle perd l'échange."
     },
     {
       "q": "Quelle page de runes contre Lux support ?",

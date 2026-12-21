@@ -21,14 +21,14 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Flux et reflux (W) rebondit entre vous et eux, il soigne ses alliés et blesse les ennemis. Ne reste pas au contact de ton support quand elle le lance sur lui, le rebond suivant est pour toi.",
+      "Niveau 1 : Flux et reflux (W) rebondit entre vous et eux, il soigne ses alliés et blesse les ennemis. Ne reste pas à côté de ton support quand elle le lance sur lui : après avoir soigné l'un des leurs, le flux revient sur toi.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, le 2v2 est pour vous. Entre en deuxième, quand la bulle est partie sur ton support ou dans le vide.",
       "Niveau 3 : Tourbillon de lame (W) détruit la bulle, Flux et reflux et la vague. La bulle tombe environ 1 s après son lancer : attends qu'elle arrive sur toi pour tourner.",
       "Bénédiction de l'Aquamancienne (E) renforce les 3 prochains coups de leur ADC avec un ralentissement. Quand il la porte, recule : il gagne le trade court."
     ],
     "mid": [
       "Niveau 6 : Raz-de-marée (R) part de très loin, projette et ralentit fort tous ceux qu'il touche. Il coupe ta Gâchette : bulle déjà partie, garde ton Tourbillon pour la vague.",
-      "Bulle et vague parties, leur bot n'a plus rien contre ta Gâchette : monte le rang S, Charge sauvage sur l'ADC ou sur Nami, Gâchette sur les deux.",
+      "Bulle et vague parties, Nami n'a plus rien contre ta Gâchette : monte le rang S, Charge sauvage sur l'ADC ou sur Nami, Gâchette sur les deux.",
       "Nami n'a aucun dash. Si elle est la plus proche, tue-la d'abord : le kill recharge ta Charge sauvage pour aller chercher l'ADC.",
       "Avant chaque dragon, sa vague ouvre leur engage ou coupe le tien. Ne lance pas ta Gâchette avant de l'avoir vue partir."
     ],
@@ -38,7 +38,7 @@
     ]
   },
   "trading": [
-    "Trade quand la bulle est partie : Panache (Q), auto, Panache, recule. Sans bulle, elle ne punit pas ton avancée.",
+    "Trade quand la bulle est partie : Panache (Q) et autos, puis recule. Sans bulle, elle ne punit pas ton avancée.",
     "Pas de trade contre un ADC qui porte sa Bénédiction : 3 coups qui ralentissent et ajoutent des dégâts magiques. Recule le temps du buff.",
     "Ses soins de Flux et reflux effacent les petits pokes : cherche un all-in court sur une bulle ratée plutôt qu'un échange de poke qu'elle soigne."
   ],

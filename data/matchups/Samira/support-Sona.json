@@ -7,7 +7,7 @@
   "difficulty": 2,
   "verdict": "Lane favorable : fragile, sans dash, et ton Tourbillon détruit Crescendo (R). Mais winrate bas (48,4 %) : son poke et ses soins usent la lane, punis-la tôt.",
   "keys": [
-    "Elle avance pour Hymne à la bravoure (Q) : elle entre à portée de ta Charge sauvage (E). Entre sur elle, pas sur l'ADC.",
+    "Elle avance pour Hymne à la bravoure (Q) : à portée de Charge sauvage (E), entre sur elle, pas sur l'ADC.",
     "Après son 6, garde Tourbillon de lame (W) pour Crescendo : c'est un projectile, tu le détruis.",
     "Ne lance pas la Gâchette avant Crescendo : pendant tes tirs, plus de Tourbillon, et son étourdissement les coupe."
   ],
@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle tape à 550, toi à 500, et Hymne à la bravoure (Q) vise de lui-même les deux ennemis les plus proches, champions d'abord. Tes sbires ne te couvrent pas : farm au Panache (Q, 950) hors de ses 825 de portée.",
+      "Niveau 1 : elle tape à 550, toi à 500, et Hymne à la bravoure (Q) vise de lui-même les deux ennemis les plus proches, champions d'abord. Tes sbires ne te couvrent pas : farme au Panache (Q, 950) hors de ses 825 de portée.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : elle n'a aucun contrôle dur avant le 6. Avec un support d'engage, le niveau 2 est à vous : entre sur Sona dès qu'elle avance pour son Q.",
       "Accord de puissance (P) : après trois sorts, sa prochaine auto est renforcée. Après Aria de persévérance (W), elle réduit tes dégâts 3 s. Après Mélodie de vélocité (E), elle te ralentit 2 s. N'engage pas juste après ce coup.",
       "Tes Biscuits servent à tenir sous son poke jusqu'à ton entrée. Avant son 6, ton Tourbillon de lame (W) va sur le sort clé de son ADC. Après, il est réservé à Crescendo."
@@ -34,24 +34,24 @@
     ],
     "late": [
       "En teamfight, elle garde Crescendo pour ton entrée. Arrive par le côté, hors de la ligne de ta frontline, et ne lance la Gâchette qu'une fois Crescendo utilisé ou détruit par ton Tourbillon.",
-      "C'est la cible la plus fragile de leur équipe, sans dash. À portée de Charge sauvage (600), tue-la d'abord : plus de soins ni de vitesse pour leurs carries, et le kill recharge ta Charge."
+      "Souvent la cible la plus fragile de leur équipe, et sans dash. À portée de Charge sauvage (600), tue-la d'abord : plus de soins ni de vitesse pour leurs carries, et le kill recharge ta Charge."
     ]
   },
   "trading": [
     "Bon trade : pour te toucher avec son Q (825 de portée), elle entre dans les 950 de ton Panache. Panache dès qu'elle avance, auto si elle vient taper à 550.",
     "Mauvais trade : rester à sa portée sans répondre. Chaque Hymne te coûte des PV et charge son Accord de puissance, et Aria de persévérance efface ce que tu lui as fait.",
-    "Trade juste après Aria de persévérance : son soin et son bouclier ne reviennent pas tout de suite. Avant, ton échange est effacé.",
+    "Trade juste après Aria de persévérance : son soin et son bouclier ne reviennent pas tout de suite. Avant, ils amortissent ton échange.",
     "Son auto renforcée après Aria réduit tes dégâts pendant 3 s : attends la fin de l'effet avant de lancer ton all-in ou ta Gâchette."
   ],
   "killWindow": [
     "Niveaux 2 à 5 : Sona avancée, Aria de persévérance partie. Charge sauvage sur elle, Panache, auto, Tourbillon sur la riposte de son ADC : elle n'a ni contrôle dur ni dash.",
-    "Niveau 6 : Crescendo détruit par ton Tourbillon, raté ou en cooldown. Rang S, Gâchette sur Sona et son ADC : il ne lui reste que Saut éclair.",
-    "Tu es niveau 6 avant elle : elle n'a encore rien pour couper ta Gâchette. Monte le rang S sur elle et entre tout de suite."
+    "Niveau 6 : Crescendo détruit par ton Tourbillon, raté ou en cooldown. Rang S, Gâchette sur Sona et son ADC : il ne lui reste que Saut éclair et sa Mélodie de vélocité.",
+    "Tu es niveau 6 avant elle : Sona n'a encore rien pour couper ta Gâchette. Si leur ADC n'a pas de contrôle prêt, monte le rang S sur elle et entre tout de suite."
   ],
   "enemyPlan": "Sona veut gagner la lane à l'usure : Hymne à la bravoure te touche à chaque vague, ses autos renforcées te ralentissent ou réduisent tes dégâts, Aria de persévérance soigne son ADC. Elle reste derrière lui et accélère leur fuite avec Mélodie de vélocité. Au 6, elle garde Crescendo pour ton entrée : étourdissement, Gâchette coupée, et son ADC te finit.",
   "track": [
-    { "key": "R", "why": "Étourdit 1,5 s et coupe ta Gâchette, mais ton Tourbillon le détruit. Parti : 140 s au rang 1, elle n'a plus de réponse à ton all-in." },
-    { "key": "W", "why": "Soin, bouclier, puis auto qui réduit tes dégâts 3 s. Parti : ton trade n'est plus effacé tout de suite." },
+    { "key": "R", "why": "Étourdit 1,5 s et coupe ta Gâchette, mais ton Tourbillon le détruit. Parti : 140 s au rang 1, elle n'a plus de contrôle dur contre ton all-in." },
+    { "key": "W", "why": "Soin, bouclier, puis auto qui réduit tes dégâts 3 s. Parti : ton trade n'est plus amorti tout de suite." },
     { "key": "Q", "why": "Son poke, qui vise les champions sans se bloquer sur les sbires. Elle doit avancer pour le lancer : c'est ton moment pour entrer." }
   ],
   "mistakes": [
@@ -61,8 +61,8 @@
   ],
   "quiz": [
     { "q": "Niveau 6 des deux côtés, tu veux all-in Sona. Dans quel ordre joues-tu ?", "a": "Charge sauvage sur elle, Tourbillon de lame pour détruire Crescendo, puis le reste du combo et la Gâchette. Si tu tires avant son ultime, tu ne peux plus lancer Tourbillon, et l'étourdissement coupe tout." },
-    { "q": "Pourquoi entrer sur Sona plutôt que sur son ADC ?", "a": "Elle est fragile, sans dash, et sans contrôle dur avant le 6. Une fois Sona tuée, plus de soins, de bouclier ni de vitesse pour l'ADC, et ton kill recharge Charge sauvage pour aller sur lui." },
-    { "q": "Tes sbires te protègent-ils d'Hymne à la bravoure (Q) ?", "a": "Non : le sort vise de lui-même les deux ennemis les plus proches, en donnant la priorité aux champions. Pour ne pas le prendre, reste hors de sa portée (825)." }
+    { "q": "Niveaux 2 à 5, Sona et son ADC sont à portée de Charge sauvage. Sur qui entres-tu ?", "a": "Sur Sona : fragile, sans dash, et sans contrôle dur avant le 6. Une fois Sona tuée, plus de soins, de bouclier ni de vitesse pour l'ADC, et ton kill recharge Charge sauvage pour aller sur lui." },
+    { "q": "Derrière tes sbires, tu vois Sona avancer pour son Hymne à la bravoure (Q). Que fais-tu ?", "a": "Tes sbires ne te couvrent pas : le sort vise seul les deux ennemis les plus proches, champions d'abord. Sors de sa portée (825), ou entre sur elle si elle passe à portée de Charge sauvage." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",

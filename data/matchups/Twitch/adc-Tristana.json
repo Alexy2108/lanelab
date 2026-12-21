@@ -8,11 +8,11 @@
   "verdict": "Lane très dure (Wunonn : extrême) : son saut revient à chaque kill. Mais 51,4 %, près de ta moyenne : survis, tu la bats à 3 ou 4 objets.",
   "keys": [
     "Charge explosive (E) collée sur toi : recule hors de sa portée pendant 4 s. Chaque coup ajoute un cumul, et à 4 elle explose.",
-    "Garde Fatigue pour son Saut roquette (W) : elle atterrit sur toi, Fatigue tout de suite, et son all-in perd ses dégâts.",
+    "Garde Fatigue pour son Saut roquette (W) : dès qu'elle atterrit sur toi, Fatigue, et son all-in perd une partie de ses dégâts.",
     "Survis, ne cherche pas à gagner la lane : trade seulement quand son saut est parti, sous Embuscade (Q)."
   ],
   "danger": "Saut roquette (W) sur toi, ralentissement de 2 s, puis Charge explosive (E) à 4 cumuls : l'explosion lui rend son saut et elle te suit. Sans dash, tu ne la sèmes pas.",
-  "window": "Saut roquette parti sans kill ni charge à 4 cumuls : environ 22 s au rang 1 sans fuite. Embuscade, sors au contact, Fatigue sur elle, all-in.",
+  "window": "Saut roquette parti sans kill ni charge à 4 cumuls : environ 22 s au rang 1 sans saut. Embuscade, sors au contact, Fatigue sur elle, all-in.",
   "setup": {
     "runes": "press-the-attack",
     "summoners": ["flash", "exhaust"],
@@ -21,14 +21,14 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Tristana frappe à 550 comme toi, mais Tir rapide (Q) lui donne 7 s de vitesse d'attaque. Ne trade pas quand elle l'active : recule, et reviens quand il retombe.",
+      "Niveau 1 : Tristana frappe à 550 comme toi. Elle commence par Charge explosive (E) ou par Tir rapide (Q), 7 s de vitesse d'attaque : dans les deux cas, recule quand elle l'utilise et reviens quand l'effet retombe.",
       "Course au niveau 2 : c'est son premier pic, Saut roquette (W) et Charge explosive (E). Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. En retard, recule derrière ta vague.",
       "Tir de précision (P) allonge sa portée à chaque niveau, jusqu'à 700 au niveau 18. Plus la partie avance, plus elle te poke de loin : prends tes trades tôt, à portée égale.",
-      "Avec Leona ou Nautilus, son saut suit chaque engage du support. Contre ces duos, reste derrière tes sbires et garde Saut éclair et Fatigue jusqu'au 6."
+      "Avec Leona ou Nautilus, son saut suit chaque engage du support. Contre ces duos, reste hors de portée de leur engage tant qu'il est disponible, et garde Saut éclair et Fatigue pour ce moment."
     ],
     "mid": [
       "Niveau 6 : Tir à impact (R) te repousse loin et t'étourdit un instant. Il porte à sa portée d'attaque : sous Panique (R), à 850, tu tires hors de sa portée.",
-      "Elle peut sauter derrière toi, puis Tir à impact te renvoie vers son support ou sous sa tour. Quand son saut est prêt, ne te place jamais entre elle et ton côté de la map.",
+      "Elle peut sauter derrière toi, puis Tir à impact te renvoie vers son support ou sous sa tour. Quand saut et ultime sont prêts, ne t'avance pas au-delà de ta vague : plus tu es loin de ta tour, plus le renvoi te coûte.",
       "Charge explosive détruit vite les tours : elle prend les plaques dès que tu rentres. Synchronise tes retours avec ton support, et reviens sous Embuscade quand elle est sur ta tour sans son saut.",
       "Dragons et larves du Néant : elle saute sur le premier carry exposé. Arrive sous Embuscade et ne sors qu'après son saut, sans lui elle reste dans ta ligne de tir."
     ],
@@ -40,7 +40,7 @@
   "trading": [
     "Bon trade : Saut roquette et Tir rapide partis. Embuscade, sors au contact, autos pendant les 6 s de vitesse d'attaque, Contamination (E), puis recule.",
     "Mauvais trade : rester à portée avec Charge explosive sur toi. Recule 4 s hors de sa portée : sans les cumuls de ses coups, l'explosion fait moins mal et ne lui rend pas son saut.",
-    "Elle saute sur toi : Fatigue tout de suite, Dose de venin (W) sous elle, puis recule vers ton support. Son saut est parti, c'est maintenant à toi de jouer."
+    "Elle saute sur toi : Fatigue tout de suite, Dose de venin (W) sous elle, puis recule vers ton support. Sans bombe à 4 cumuls, son saut est parti : c'est à toi de jouer."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : son saut parti sur la vague ou pour fuir, Tristana sous la moitié de ses PV. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls.",
@@ -63,8 +63,8 @@
       "a": "Tu recules hors de sa portée pendant 4 s. Chaque coup ajoute un cumul, et à 4 la bombe explose tout de suite et lui rend Saut roquette."
     },
     {
-      "q": "Qu'est-ce qui rend Saut roquette (W) à Tristana ?",
-      "a": "Un kill ou un assist sur un champion, ou une Charge explosive qui explose à 4 cumuls sur un champion. Sinon, environ 22 s de cooldown au rang 1."
+      "q": "Tristana saute sur ton support sans le tuer, et sa bombe n'atteint pas 4 cumuls. Que fais-tu ?",
+      "a": "Tu entres : seuls un kill, une assistance ou une bombe à 4 cumuls sur un champion lui rendent Saut roquette (W). Environ 22 s au rang 1 sans saut : Embuscade, sors au contact, Fatigue, all-in."
     },
     {
       "q": "Pourquoi Fatigue plutôt que Barrière contre Tristana ?",

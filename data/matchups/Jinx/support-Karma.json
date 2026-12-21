@@ -21,7 +21,7 @@
     ],
     "start": "doran-bow",
     "build": "hexoptics",
-    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te use : l'omnivampirisme te rend les PV perdus à chaque Flamme intérieure."
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te use : l'omnivampirisme te rend une partie des PV que ses Flammes intérieures te prennent."
   },
   "phases": {
     "early": [
@@ -63,7 +63,7 @@
     },
     {
       "key": "W",
-      "why": "Lien de 2 s : sors de 825 pour le casser. Prêt : ne reste pas à 675 d'elle sans sbires devant toi."
+      "why": "Lien ciblé de 2 s, les sbires ne le bloquent pas : sors de 825 pour le casser. Prêt : reste à plus de 675 d'elle."
     }
   ],
   "mistakes": [

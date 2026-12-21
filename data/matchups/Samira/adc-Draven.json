@@ -7,12 +7,12 @@
   "difficulty": 3,
   "verdict": "Équilibré : Draven gagne les trades et l'or de lane avec ses haches, toi la suite de la partie (52,6 %). Survis aux niveaux 1 à 3, entre après sa Division (E).",
   "keys": [
-    "Niveaux 1 à 3 : ne réponds pas à ses haches aux autos. Farm au Panache (Q) et laisse-lui des sbires plutôt que tes PV.",
+    "Niveaux 1 à 3 : ne réponds pas à ses haches aux autos. Farme au Panache (Q) et laisse-lui des sbires plutôt que tes PV.",
     "Garde Tourbillon de lame (W) pour Division (E) : ses haches de côté te repoussent et coupent ta ruée comme ta Gâchette.",
     "Entre quand Division est partie (16 s au rang 1) et que ton support a un contrôle : sans dash, il ne fuit qu'à pied."
   ],
   "danger": "Division (E) pendant ta Charge sauvage (E) ou ta Gâchette infernale (R) : elle te repousse, coupe les deux, et ses haches te finissent au contact.",
-  "window": "Division partie (16 s au rang 1) ou hache ratée : il perd ses dégâts et le reset de Pulsion sanguinaire (W). Avec un contrôle de ton support, c'est l'all-in.",
+  "window": "Division partie (16 s au rang 1), ou hache ratée : moins de dégâts et pas de reset de Pulsion sanguinaire (W). Avec un contrôle de ton support, c'est l'all-in.",
   "setup": {
     "runes": "conqueror",
     "summoners": [
@@ -26,13 +26,13 @@
   "phases": {
     "early": [
       "Niveau 1 : il tape à 550 avec Hache tournoyante (Q), toi à 500, et ses haches font bien plus mal que tes autos. Last-hit au Panache (Q, 950 de portée) et recule quand il avance.",
-      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : ses haches poussent vite, il y arrive souvent avant vous. Avec Leona, Nautilus ou Thresh à côté de lui, recule derrière ta vague.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : ses haches poussent vite, il y arrive souvent avant vous. Avec Leona, Nautilus ou Thresh à côté de lui, recule vers ta tour.",
       "Il doit marcher sur l'endroit où retombe sa hache pour la rattraper : sa route devient prévisible. C'est le moment de ton Panache, pas quand il t'attend à portée d'auto.",
       "Niveau 3 : Tourbillon de lame (W) détruit ses haches et Division (E) au contact. Avec lui en main et sa Division partie, l'all-in avec ton support devient jouable."
     ],
     "mid": [
       "Niveau 6 : Volée mortelle (R) traverse la carte, revient vers lui après avoir touché un champion, et exécute selon ses effets Adoration. À bas PV, rentre au lieu de farmer sous ta tour.",
-      "Tant qu'il a Division, monte le rang S à distance (Panache, auto, Panache) sans Charge sauvage. Elle partie, Charge sauvage puis Gâchette : il ne fuit qu'avec Pulsion sanguinaire (W) ou Saut éclair.",
+      "Tant qu'il a Division, monte le rang S à distance (Panache et autos en alternance) sans Charge sauvage. Elle partie, Charge sauvage puis Gâchette : il ne fuit qu'avec Pulsion sanguinaire (W) ou Saut éclair.",
       "Il pousse fort pour prendre les plaques : appelle ton jungler. Sans dash, il sort mal d'un gank, et chaque mort lui coûte la moitié de ses effets Adoration.",
       "Tourbillon détruit aussi Volée mortelle. Garde-le pour elle quand tu fuis à bas PV, pour Division quand tu entres : il ne couvre pas les deux."
     ],
@@ -69,7 +69,7 @@
   ],
   "mistakes": [
     "Répondre à ses haches aux autos aux niveaux 1 à 3 : il gagne chaque échange et tu arrives au 6 sans PV.",
-    "Entrer avec Charge sauvage quand Division est disponible : elle te repousse au milieu de la ruée et ta Gâchette ne part jamais.",
+    "Entrer avec Charge sauvage quand Division est disponible : elle te repousse au milieu de la ruée, ou coupe ta Gâchette à peine lancée.",
     "Rester en lane à bas PV après son 6 : Volée mortelle t'exécute de loin dès que tes PV passent sous son seuil d'Adoration."
   ],
   "quiz": [
@@ -83,7 +83,7 @@
     },
     {
       "q": "Niveau 2, Draven et Leona y arrivent avant vous. Que fais-tu ?",
-      "a": "Tu recules derrière ta vague. Sans Tourbillon, rien n'arrête la Lame du zénith, et ses haches tuent vite. Ton combat commence au niveau 3, Tourbillon en main."
+      "a": "Tu recules vers ta tour, hors de portée de la Lame du zénith, qui traverse les sbires. Sans Tourbillon, rien ne l'arrête, et ses haches tuent vite. Ton combat commence au niveau 3."
     }
   ],
   "sources": [

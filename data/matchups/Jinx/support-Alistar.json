@@ -37,7 +37,7 @@
     ],
     "late": [
       "En teamfight, il entre sur la première cible qu'il atteint avec Coup de tête et Atomisation, puis Volonté de fer pour encaisser. Reste derrière ta frontline à plus de 650 de lui, Saut éclair prêt.",
-      "Sous Volonté de fer, il encaisse 55 % de dégâts en moins au rang 1 : ne vide pas tes roquettes sur lui. Tape la cible derrière lui, l'éclaboussure le fait pour toi."
+      "Sous Volonté de fer, il subit 55 à 75 % de dégâts en moins selon le rang, pendant 7 s : ne vide pas tes roquettes sur lui. Tape une autre cible à ta portée, sans avancer, ou attends la fin de l'effet."
     ]
   },
   "trading": [
@@ -62,7 +62,7 @@
     },
     {
       "key": "R",
-      "why": "Retire ses contrôles et réduit ses dégâts 7 s. Prête : il se libère de tes Pyromâcheurs. Partie : 120 s au rang 1."
+      "why": "Retire ses contrôles et réduit ses dégâts subis 7 s. Prête : il se libère de tes Pyromâcheurs. Partie : 120 s au rang 1."
     }
   ],
   "mistakes": [

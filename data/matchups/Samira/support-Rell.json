@@ -9,13 +9,16 @@
   "keys": [
     "Elle accélère vers toi avec Joute endiablée (E) : recule tout de suite, son saut ne porte pas loin.",
     "Barrière seulement après Frappe dislocatrice (Q) : ce sort détruit les boucliers des ennemis qu'il touche.",
-    "Saut et Q partis sur ton support : entre sur l'ADC, plus rien ne coupe ta Gâchette avant son niveau 6."
+    "Saut et Q de Rell partis sur ton support : entre sur l'ADC avant le retour de son W. Après le 6, attends aussi son R."
   ],
   "danger": "Ferromancie : Descendre en piqué (W) puis Frappe dislocatrice (Q) : projection et étourdissements à la suite. Ton Tourbillon de lame (W) ne bloque aucun des deux.",
   "window": "Son saut et son Q utilisés : un peu moins de 10 s sans contrôle avant le 6. Après le 6, attends aussi Tempête magnétique (R), 120 s au rang 1.",
   "setup": {
     "runes": "conqueror",
-    "summoners": ["flash", "barrier"],
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
     "start": "doran-blade",
     "build": "crit-dominik",
     "buildNote": "Sandales de Mercure si leur équipe ajoute d'autres contrôles : elles raccourcissent ses étourdissements, pas ses projections."
@@ -24,8 +27,8 @@
     "early": [
       "Niveau 1 : elle tape à 175 de portée et Frappe dislocatrice (Q) étourdit sur une ligne courte devant elle, sbires compris. Quand elle avance, Panache (Q) de loin sur elle, sans entrer dans cette ligne.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son saut projette et étourdit, puis son Q étourdit encore. S'ils y arrivent avant vous, recule et laisse la vague venir près de ta tour.",
-      "Ferromancie : Descendre en piqué (W) met un peu plus d'une demi-seconde à retomber. Sors de la zone d'un pas, ou par Charge sauvage (E) à travers un sbire si tu la vois partir. Ton Tourbillon de lame (W) n'y change rien.",
-      "Après son saut, elle est à pied, plus lente, sans saut jusqu'au retour de son W. Son Q parti aussi, monte ton style sur elle (auto, Panache, auto) tant que son ADC reste loin."
+      "Ferromancie : Descendre en piqué (W) met un peu plus d'une demi-seconde à retomber. Recule hors de la zone dès qu'elle part, ou sors-en par Charge sauvage (E) à travers un sbire. Ton Tourbillon de lame (W) n'y change rien.",
+      "Après son saut, elle est à pied, plus lente, sans saut jusqu'au retour de son W. Son Q parti aussi, monte ton rang sur elle (auto, Panache, auto) tant que son ADC reste loin."
     ],
     "mid": [
       "Niveau 6 : Tempête magnétique (R) attire d'un coup les ennemis proches, puis les traîne vers elle pendant 2 s. L'attraction du départ coupe ta Gâchette, la traîne qui suit non : garde tes tirs pour après.",
@@ -36,7 +39,7 @@
     "late": [
       "En teamfight, elle plonge sur ta ligne arrière avec E, saut, Q et ultime. Tiens-toi loin de tes autres carries : Tempête magnétique regroupe tout le monde pour leurs dégâts de zone.",
       "Son engage vide tout son kit d'un coup. Si ce n'est pas toi qu'elle attrape, c'est ton signal : rang S monté sur elle, puis Charge sauvage et Gâchette sur leurs carries qui suivent.",
-      "Elle vole de l'armure et de la résistance magique à chaque coup et encaisse très bien : tape-la pour monter ton style, pas pour la tuer."
+      "Elle vole de l'armure et de la résistance magique à chaque coup et encaisse très bien : tape-la pour monter ton rang, pas pour la tuer."
     ]
   },
   "trading": [
@@ -46,31 +49,50 @@
     "Une fois remontée à cheval, sa prochaine auto charge sur sa cible et l'étourdit. Quand son W revient, recule d'abord, trade ensuite."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : son saut et son Q viennent de partir, leur ADC est sous mi-vie. Charge sauvage, Panache, auto, Tourbillon sur sa riposte : un peu moins de 10 s sans contrôle en face.",
+    "Niveaux 2 à 5 : son saut et son Q viennent de partir, leur ADC est sous mi-vie. Charge sauvage, Panache, auto, Tourbillon sur sa riposte : un peu moins de 10 s sans contrôle de Rell.",
     "Niveau 6 : Tempête magnétique utilisée (120 s au rang 1), saut et Q partis. Rang S, Charge sauvage sur l'ADC, Gâchette : Rell n'a plus rien pour couper tes tirs.",
     "Rell en roam : leur ADC reste sans protection. Si ton support a un contrôle, suis-le tout de suite, avant qu'elle revienne par la rivière."
   ],
   "enemyPlan": "Rell veut te tomber dessus sans préavis : Joute endiablée l'accélère depuis le buisson, son saut projette et étourdit, Frappe dislocatrice étourdit encore et brise ta Barrière, et son ADC finit. Elle vole tes résistances à chaque coup. Au 6, Tempête magnétique vous attire, ton support et toi, pour gagner le 2v2 d'un seul engage. Vague poussée, elle roame.",
   "track": [
-    { "key": "W", "why": "Son engage, que ton Tourbillon ne bloque pas. Utilisé, elle est à pied et sans saut : c'est là que tu peux avancer." },
-    { "key": "Q", "why": "Étourdit et détruit les boucliers, dont ta Barrière. Utilisé : ta Barrière tient et tu peux entrer sur l'ADC." },
-    { "key": "R", "why": "Son attraction coupe ta Gâchette. Utilisée, 120 s au rang 1 : après son saut et son Q, plus rien n'arrête tes tirs." }
+    {
+      "key": "W",
+      "why": "Son engage, que ton Tourbillon ne bloque pas. Utilisé, elle est à pied et sans saut : c'est là que tu peux avancer."
+    },
+    {
+      "key": "Q",
+      "why": "Étourdit et détruit les boucliers, dont ta Barrière. Utilisé : ta Barrière tient et tu peux entrer sur l'ADC."
+    },
+    {
+      "key": "R",
+      "why": "Son attraction coupe ta Gâchette. Utilisée, 120 s au rang 1 : après son saut et son Q, Rell n'a plus rien pour arrêter tes tirs."
+    }
   ],
   "mistakes": [
     "Lancer Tourbillon de lame sur son saut ou son Q : ce ne sont pas des projectiles, et il te manque ensuite pour l'ADC.",
     "Lancer Barrière avant Frappe dislocatrice : elle la détruit, et tu prends tout le combo sans bouclier.",
-    "Rester à côté de ton support après son 6 : saut et Tempête magnétique vous attrapent ensemble, et ta Gâchette ne part jamais."
+    "Rester à côté de ton support après son 6 : saut et Tempête magnétique vous attrapent ensemble, et leur ADC n'a plus qu'à taper."
   ],
   "quiz": [
-    { "q": "Rell saute sur ton support et lance son Q sur lui. Que fais-tu ?", "a": "Tu entres en deuxième : ses deux contrôles sont partis. Charge sauvage sur l'ADC qui s'avance, monte le rang S. Après le 6, garde la Gâchette tant que Tempête magnétique (R) n'est pas utilisée." },
-    { "q": "Ton Tourbillon de lame (W) bloque-t-il un sort de Rell ?", "a": "Non, aucun : son saut, Frappe dislocatrice et Tempête magnétique ne sont pas des projectiles. Garde-le pour le sort clé de leur ADC." },
-    { "q": "Quand lances-tu ta Barrière contre Rell ?", "a": "Après Frappe dislocatrice (Q) : ce sort détruit les boucliers des ennemis qu'il touche. Lancée avant, ta Barrière disparaît au premier coup." }
+    {
+      "q": "Rell saute sur ton support et lance son Q sur lui. Que fais-tu ?",
+      "a": "Tu entres en deuxième : ses deux contrôles sont partis. Charge sauvage sur l'ADC qui s'avance, monte le rang S. Après le 6, garde la Gâchette tant que Tempête magnétique (R) n'est pas utilisée."
+    },
+    {
+      "q": "Rell saute sur toi et ton Tourbillon de lame (W) est prêt. Tu le lances ?",
+      "a": "Non : son saut, Frappe dislocatrice et Tempête magnétique ne sont pas des projectiles, il ne bloque rien. Recule ou sors par Charge sauvage, et garde-le pour le sort clé de leur ADC."
+    },
+    {
+      "q": "Quand lances-tu ta Barrière contre Rell ?",
+      "a": "Après Frappe dislocatrice (Q) : ce sort détruit les boucliers des ennemis qu'il touche. Lancée avant, ta Barrière disparaît au premier coup."
+    }
   ],
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-rell",
     "mobalytics-counter-rell",
     "wiki-samira-blade-whirl",
-    "wiki-airborne"
+    "wiki-airborne",
+    "wiki-samira-inferno-trigger"
   ]
 }

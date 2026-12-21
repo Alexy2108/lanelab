@@ -53,7 +53,7 @@
     },
     {
       "key": "R",
-      "why": "Son esquive : impossible à cibler 1,5 s. Tant qu'elle l'a, garde Panique."
+      "why": "Son esquive : impossible à cibler 1,5 s, puis des plumes à rappeler sur toi. Partie, plus rien n'esquive ton all-in sous Panique."
     },
     {
       "key": "W",
@@ -63,7 +63,7 @@
   "mistakes": [
     "Reculer en ligne droite vers ses plumes au sol : le rappel te traverse et t'immobilise. Sors de côté.",
     "Trader au contact pendant Plumage mortel : elle gagne l'échange d'autos.",
-    "Lancer Panique alors qu'elle a encore Rafale de plumes : elle saute, tes tirs passent dans le vide, et 90 s de cooldown partent."
+    "Ouvrir avec Panique alors qu'elle a encore Rafale de plumes : elle saute 1,5 s, tes tirs ne la touchent plus, et elle retombe avec des plumes à rappeler sur toi."
   ],
   "quiz": [
     {
@@ -76,7 +76,7 @@
     },
     {
       "q": "Niveau 6, elle a encore Rafale de plumes (R). Tu lances Panique ?",
-      "a": "Non : elle devient impossible à cibler 1,5 s et tes tirs passent dans le vide. Attends qu'elle saute, puis Panique quand elle retombe."
+      "a": "Pas en premier. Ouvre aux autos sous Embuscade : si elle saute, elle est impossible à cibler 1,5 s. Sors de la ligne de ses plumes, puis Panique quand elle retombe."
     }
   ],
   "sources": [

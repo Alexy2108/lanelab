@@ -9,7 +9,7 @@
   "keys": [
     "Lame de Doran. Farme loin de lui et ne prends pas son poke gratuit : Bombe au phosphore (Q) a 9 s de cooldown au rang 1.",
     "Ton créneau : Valkyrie (W) utilisée, 20 s au rang 1 sans dash. Sors d'Embuscade (Q) sur lui à ce moment-là.",
-    "Dès son 6, garde un sbire entre vous : Barrage de projectiles (R) explose sur le premier ennemi touché."
+    "Dès son 6, reste derrière tes sbires, à un pas d'eux : Barrage de projectiles (R) explose en zone sur le premier ennemi."
   ],
   "danger": "Son poke : Bombe au phosphore (Q) dès le niveau 1, puis Barrage de projectiles (R) au 6, jusqu'à 4 missiles en réserve. À mi-vie, tu n'as plus de lane.",
   "window": "Valkyrie (W) utilisée pour attaquer ou fuir : 20 s au rang 1 sans dash. Sors d'Embuscade (Q) au contact, autos, Contamination (E), et recule avant sa Gatling (E).",
@@ -27,12 +27,12 @@
       "Niveaux 3 à 5 : son meilleur moment. Il pousse et te poke à chaque vague. Farme sous ta tour et ne donne pas de kill : rester proche au farm suffit (Wunonn)."
     ],
     "mid": [
-      "Niveau 6 : Barrage de projectiles, jusqu'à 4 missiles stockés, un sur trois plus gros et plus long. Chaque missile explose sur le premier ennemi : reste derrière ta vague.",
+      "Niveau 6 : Barrage de projectiles, jusqu'à 4 missiles stockés, un sur trois (la grosse Bertha) plus gros et de plus longue portée. Chaque missile explose en zone sur le premier ennemi : reste derrière ta vague, à un pas de tes sbires.",
       "Ton 6 te donne enfin l'all-in : Embuscade, approche, Panique (R) à 850 de portée. Lance-le quand Valkyrie est partie, sinon il dashe hors de ta ligne.",
       "Dragons et larves : il poke ton équipe avant le fight. Arrive par la rivière sous Embuscade, il ne te voit pas venir, et sors sur lui quand il a utilisé Valkyrie."
     ],
     "late": [
-      "En teamfight, il poke de loin puis entre avec Valkyrie et Gatling sur une cible basse. Garde Panique pour ce moment : il vient de dasher et n'a plus de sortie.",
+      "En teamfight, il poke de loin puis entre avec Valkyrie et Gatling sur une cible basse. Garde Panique pour ce moment : il vient de dasher et n'a plus que Saut éclair pour sortir.",
       "Il poke à tous les stades de la partie, mais il n'a qu'un dash. Depuis le camouflage, par son flanc, tu le tues avant qu'il recule si son W est parti."
     ]
   },
@@ -73,7 +73,7 @@
     },
     {
       "q": "Comment réduire le poke de Barrage de projectiles (R) ?",
-      "a": "Garde un sbire entre vous : chaque missile explose sur le premier ennemi qu'il touche. Reste derrière ta vague, pas sur son côté."
+      "a": "Garde un sbire entre vous : chaque missile explose sur le premier ennemi qu'il touche et éclabousse autour. Reste derrière ta vague, à un pas de tes sbires."
     },
     {
       "q": "Niveau 4, Corki te poke à chaque vague et tu es à mi-vie. Que fais-tu ?",

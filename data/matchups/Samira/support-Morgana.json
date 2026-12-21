@@ -24,7 +24,7 @@
   "phases": {
     "early": [
       "Niveau 1 : tu n'as pas encore ton Tourbillon. Entrave sombre (Q) s'arrête au premier ennemi touché : last-hit avec un sbire entre elle et toi, ou juste après l'avoir vue partir.",
-      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Tourment ténébreux (W) l'aide à pousser, mais elle n'a aucun engage. Si ton support en a un, suivez-le dès votre niveau 2 sur la cible sans Bouclier noir (E).",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Tourment ténébreux (W) l'aide à pousser, et son seul engage est l'entrave. Si ton support en a un, suivez-le dès votre niveau 2 sur la cible sans Bouclier noir (E).",
       "Niveau 3 : Tourbillon de lame (W) détruit l'entrave. Elle vole lentement : lance-le quand elle arrive sur toi, pas quand Morgana lève le bras. Il ne dure que 0,75 s.",
       "Tourment ténébreux sous tes pieds : sors-en tout de suite, ses dégâts montent avec tes PV manquants. Ne finis jamais un échange dedans."
     ],
@@ -40,7 +40,7 @@
     ]
   },
   "trading": [
-    "Bon trade : son entrave vient de partir. Panache (Q), auto, Panache sur Morgana ou sur l'ADC : elle tape à 450, toi à 500, et ton Panache porte à 950.",
+    "Bon trade : son entrave vient de partir. Panache (Q) et auto sur Morgana ou sur l'ADC : elle tape à 450, toi à 500, et ton Panache porte à 950.",
     "Mauvais trade : avancer sans sbire devant toi, ton Tourbillon en cooldown (30 s au rang 1) et ta Purge aussi. Une entrave, et l'ADC te frappe 2 s sans réponse.",
     "Elle avance pour poser Tourment ténébreux sur ta vague : à ce moment, elle entre dans ta portée. Panache et auto sur elle, elle est fragile.",
     "Racine pendant ta Gâchette : tes tirs continuent, c'est ta Charge sauvage qui est bloquée. Tire jusqu'au bout tant qu'une cible reste dans ta zone."

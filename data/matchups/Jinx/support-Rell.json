@@ -5,13 +5,13 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Rell n'a aucun poke mais un engage brutal : saut, étourdissement, puis elle te jette vers son ADC. Winrate un peu sous ta moyenne (50,1 %) : garde la distance.",
+  "verdict": "Rell n'a aucun poke mais un engage brutal : saut, projection, puis l'étourdissement de son Q. Winrate un peu sous ta moyenne (50,1 %) : garde la distance.",
   "keys": [
     "Elle doit marcher jusqu'à toi avant de sauter : roquettes sur elle dès qu'elle avance, et recule quand elle accélère.",
     "Pyromâcheurs ! (E) sur son chemin quand elle court vers toi avec Joute endiablée (E) : enracinée, elle ne saute pas.",
     "Saut raté : elle est à pied et plus lente. Sors de portée de Frappe dislocatrice (Q), puis poke leur ADC."
   ],
-  "danger": "Ferromancie : Descendre en piqué (W) : saut, projection et étourdissement, puis Frappe dislocatrice (Q). Remontée en selle, son auto te jette derrière elle, vers son ADC.",
+  "danger": "Ferromancie : Descendre en piqué (W) : saut, projection et étourdissement, puis Frappe dislocatrice (Q). Son W revenu, elle remonte en selle et son auto te jette.",
   "window": "Piqué raté : elle est à pied et plus lente. Sors de portée de son Q, puis roquettes sur leur ADC. Piqué et Q ratés : all-in avec ton support avant sa remise en selle.",
   "setup": {
     "runes": "tempo-inspiration",
@@ -24,7 +24,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Rell tape au corps à corps et n'a aucun sort de poke, ni soin dans son kit. Chaque fois qu'elle avance vers la vague, roquette sur elle : entamée, elle ne peut plus engager au niveau 2 sans risquer sa vie.",
+      "Niveau 1 : Rell tape au corps à corps et n'a aucun sort de poke, ni soin dans son kit. Chaque fois qu'elle avance vers la vague, roquette sur elle : entamée, elle hésite à engager au niveau 2.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : avec le piqué et Frappe dislocatrice (Q), elle a un vrai all-in. Pousse aux roquettes. S'ils l'ont avant vous, recule : son saut est court, mais il suffit.",
       "Niveau 2 : prends Pyromâcheurs ! (E). Quand elle court vers toi, lance-les sur son chemin, pas sur elle : si elle marche dedans, elle reste enracinée 1,5 s avant d'avoir sauté, et tu recules.",
       "Joute endiablée (E) accélère Rell et son ADC, encore plus quand ils vont vers toi. S'ils accélèrent tous les deux d'un coup, l'engage arrive : recule vers ta tour tout de suite."
@@ -32,7 +32,7 @@
     "mid": [
       "Niveau 6 : Tempête magnétique (R) attire vers elle tout ce qui l'entoure, puis continue à tirer pendant 2 s. Avec Saut éclair et le piqué, elle te garde au milieu d'eux : ton Saut éclair sert à en sortir, pas à poursuivre.",
       "Ne reste pas à côté de ton support quand elle est à cheval : un piqué puis Tempête magnétique vous prend tous les deux, et Frappe dislocatrice détruit vos boucliers.",
-      "Elle roam beaucoup : hors combat, Joute endiablée lui donne de la vitesse. Si elle disparaît, ping ton mid et pousse aux roquettes. Leur ADC n'a plus d'engage : prends les plaques avec ton support.",
+      "Elle roame beaucoup : hors combat, Joute endiablée lui donne de la vitesse. Si elle disparaît, ping ton mid et pousse aux roquettes. Sans elle, leur ADC perd son engage : prends les plaques avec ton support.",
       "Dragon : elle arrive à cheval depuis le brouillard de la rivière. Entre derrière ton support et ton jungler, sans te serrer contre eux, et garde les Pyromâcheurs pour sa course."
     ],
     "late": [
@@ -41,17 +41,17 @@
     ]
   },
   "trading": [
-    "Bon trade : Rell avance à cheval sans accélérer. Roquette sur elle, recule de deux pas, recommence. À 625 de portée, tu la touches bien avant qu'elle puisse sauter.",
+    "Bon trade : Rell avance à cheval sans accélérer. Roquette sur elle, recule de deux pas, recommence. À 625 de portée au rang 1, tu la touches juste hors de portée de son saut (400, plus sa zone d'impact).",
     "Piqué lancé et raté : elle est à pied, plus lente, sans saut. Sors de portée de sa Frappe dislocatrice, puis roquettes sur leur ADC tant qu'elle n'est pas remontée en selle.",
-    "Mauvais trade : poke leur ADC au minigun alors que Rell est à cheval à côté de lui. À 525 de portée, quelques pas la séparent de toi, et un seul saut suffit.",
+    "Mauvais trade : poke leur ADC au minigun alors que Rell est à cheval à côté de lui. À 525 de portée, tu es déjà à portée de son saut.",
     "Elle engage sur ton support : Pyromâcheurs sur Rell, qui reste sur place à pied, Zap ! (W) sur leur ADC s'il suit, puis autos sur le plus proche."
   ],
   "killWindow": [
     "Rell à pied après un engage raté, loin de son ADC : il n'a plus personne pour le couvrir. Avec un support d'engage, suis son contrôle : Pyromâcheurs sur la cible, Zap !, autos.",
     "Rell à pied, entamée par ton poke et sans Saut éclair : elle ne fuit plus vite. Zap !, Pyromâcheurs devant elle, autos avec ton support.",
-    "Au 6 : leur ADC recule à bas PV après un engage raté. Zap ! puis Super roquette de la mort ! (R) : Rell n'a rien pour arrêter le tir."
+    "Au 6 : leur ADC recule à bas PV après un engage raté. Zap ! puis Super roquette de la mort ! (R) sur une ligne où Rell ne se trouve pas : la roquette explose sur le premier champion touché."
   ],
-  "enemyPlan": "Rell attend que tu avances pour un last-hit. Elle accélère avec Joute endiablée, saute avec le piqué, enchaîne Frappe dislocatrice, puis remonte en selle : son auto suivante te jette derrière elle, vers son ADC. Au 6, Tempête magnétique te garde au milieu d'eux. Entre deux engages, elle quitte la lane pour aider son jungler ou son mid.",
+  "enemyPlan": "Rell attend que tu avances pour un last-hit. Elle accélère avec Joute endiablée, saute avec le piqué et enchaîne Frappe dislocatrice. Son W revenu, elle remonte en selle : son auto suivante t'étourdit et te jette derrière elle. Au 6, Tempête magnétique te garde au milieu d'eux. Entre deux engages, elle quitte la lane pour aider son jungler ou son mid.",
   "track": [
     {
       "key": "W",
@@ -67,7 +67,7 @@
     }
   ],
   "mistakes": [
-    "Poke leur ADC au minigun quand Rell est à cheval à côté de lui : à 525 de portée, quelques pas et un saut lui suffisent.",
+    "Poke leur ADC au minigun quand Rell est à cheval à côté de lui : à 525 de portée, son saut t'atteint déjà.",
     "Garder les Pyromâcheurs pour après son saut : elle t'étourdit avant qu'ils s'arment. Lance-les sur son chemin, pendant sa course.",
     "Activer une Barrière juste avant sa Frappe dislocatrice : elle détruit les boucliers. Contre Rell, Fantôme te sert plus."
   ],
@@ -77,12 +77,12 @@
       "a": "Pyromâcheurs ! (E) sur son chemin, entre elle et toi, puis recule vers ta tour. Si elle marche dedans, elle reste enracinée 1,5 s sans pouvoir sauter. Zap ! (W) sur celui qui suit."
     },
     {
-      "q": "Elle vient de rater son piqué. Qu'est-ce qui a changé ?",
-      "a": "Elle est à pied : plus de saut, moins de vitesse. Il lui reste Frappe dislocatrice (Q) et sa remise en selle. Sors de portée du Q, puis poke leur ADC aux roquettes."
+      "q": "Elle vient de rater son piqué. Que fais-tu ?",
+      "a": "Elle est à pied jusqu'au retour de son W : plus de saut, moins de vitesse. Il lui reste Frappe dislocatrice (Q) : sors de sa portée, puis poke leur ADC aux roquettes."
     },
     {
-      "q": "Pourquoi Fantôme plutôt que Barrière contre Rell ?",
-      "a": "Frappe dislocatrice (Q) détruit les boucliers de tous ceux qu'elle touche. Fantôme te donne la vitesse pour garder la distance avant son engage et pour en sortir après."
+      "q": "Champ select contre Rell : Barrière ou Fantôme ?",
+      "a": "Fantôme. Frappe dislocatrice (Q) détruit les boucliers de tous ceux qu'elle touche. Fantôme te donne la vitesse pour garder la distance avant son engage et pour en sortir après."
     }
   ],
   "sources": [

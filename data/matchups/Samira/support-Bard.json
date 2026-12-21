@@ -5,14 +5,14 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 1,
-  "verdict": "Facile : son seul contrôle de lane, Lien cosmique (Q), se bloque avec ton Tourbillon, et Bard quitte la lane pour ses carillons. Winrate 53,6 %.",
+  "verdict": "Facile : son seul contrôle dur avant le 6, Lien cosmique (Q), se bloque avec ton Tourbillon, et Bard quitte la lane pour ses carillons. Winrate 53,6 %.",
   "keys": [
     "Aucun mur, sbire ni allié dans son axe près de toi : Lien cosmique (Q) étourdit s'il touche une 2e cible ou le décor.",
-    "Garde Tourbillon de lame (W) pour Lien cosmique : bloqué, Bard n'a plus de contrôle avant le 6 et ton all-in passe.",
+    "Garde Tourbillon de lame (W) pour Lien cosmique : avant le 6, c'est son seul contrôle dur. Bloqué, ton all-in passe.",
     "Il part chercher ses carillons : ping, puis force leur ADC à 2 contre 1 avec ton support."
   ],
   "danger": "Lien cosmique (Q) avec un mur ou une 2e cible derrière toi : 1 s d'étourdissement au rang 1. Dès le 6, Destin tempéré (R) te fige et coupe ta Gâchette.",
-  "window": "Lien cosmique bloqué ou raté (près de 11 s au rang 1), ou Bard loin de la lane : leur bot n'a plus de contrôle contre ton all-in.",
+  "window": "Lien cosmique bloqué ou raté (près de 11 s au rang 1), ou Bard loin de la lane : avant le 6, Bard n'a plus rien pour couper ton all-in.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "barrier"],
@@ -27,41 +27,41 @@
       "Il quitte souvent la lane pour ses carillons. Quand il disparaît, ping ton support et force leur ADC : personne n'est là pour le protéger."
     ],
     "mid": [
-      "Niveau 6 : Destin tempéré (R) met tout en stase 2,5 s dans sa zone, alliés et tours compris, et étourdit les ennemis. Ta Gâchette infernale (R) s'arrête, et ton Tourbillon ne le bloque pas.",
+      "Niveau 6 : Destin tempéré (R) met tout en stase 2,5 s dans sa zone, alliés et tours compris. Si tu es dans la zone, ta Gâchette infernale (R) s'arrête, et ton Tourbillon ne le bloque pas.",
       "Destin tempéré tombe avec 1 à 2 s de délai. Quand la zone apparaît sous toi, sors-en avec Charge sauvage (E) sur un ennemi hors de la zone, ou au Saut éclair.",
       "Route magique (E) marche aussi pour toi, sans sa vitesse bonus. S'il fuit à travers un mur par son portail, tu peux le suivre.",
       "Après le 6, il roam au mid par sa Route magique. Ping son départ et punis son ADC : à 2 contre 1, ton all-in passe."
     ],
     "late": [
       "En teamfight, il garde Destin tempéré pour ton entrée ou pour mettre son ADC en stase. Une cible en stase est intouchable : ne lance pas ta Gâchette sur elle, change de cible.",
-      "Son Lien cosmique est son seul contrôle à distance. Bloqué ou parti, entre par le côté opposé aux murs et loin de ton support."
+      "Destin tempéré utilisé, il ne lui reste que Lien cosmique pour t'arrêter. Bloqué ou parti, entre par le côté opposé aux murs et loin de ton support."
     ]
   },
   "trading": [
     "Trade quand il avance pour une auto avec ses Meeps : Panache et auto sur lui, il est fragile.",
     "Ne te place pas dans l'axe de ton support : Lien cosmique ralentit le premier, continue, et étourdit les deux cibles.",
-    "Ses autels Don du gardien (W) le soignent et l'accélèrent : marche dessus pour les détruire avant qu'il les prenne.",
+    "Ses sanctuaires de Don du gardien (W) soignent et accélèrent le premier allié qui les touche : marche dessus pour les détruire avant.",
     "Lien cosmique bloqué ou raté : all-in tout de suite, sur Bard s'il est devant, sinon sur l'ADC."
   ],
   "killWindow": [
-    "Lien cosmique parti ou bloqué : Bard n'a plus de contrôle avant le 6. Charge sauvage, Panache, autos sur lui ou sur l'ADC.",
+    "Avant le 6, Lien cosmique parti ou bloqué : Bard n'a plus de contrôle dur jusqu'à son retour. Charge sauvage, Panache, autos sur lui ou sur l'ADC.",
     "Niveau 6 : rang S monté, Q parti et Destin tempéré utilisé, ou Bard loin de la lane. Gâchette pendant ta ruée."
   ],
   "enemyPlan": "Bard veut te coller un Lien cosmique contre un mur, ton support ou un sbire pour l'étourdissement, puis laisser son ADC taper. Il roam pour ses carillons et revient par le côté avec Route magique. Au 6, il fige ta zone avec Destin tempéré pour arrêter ta Gâchette ou met son ADC en stase pour le sauver.",
   "track": [
-    { "key": "Q", "why": "Son seul contrôle de lane, détruit par ton Tourbillon. Parti, près de 11 s au rang 1 pour ton all-in." },
+    { "key": "Q", "why": "Son seul contrôle dur avant le 6, détruit par ton Tourbillon. Parti, près de 11 s au rang 1 pour ton all-in." },
     { "key": "R", "why": "Stase de 2,5 s qui coupe ta Gâchette, ou qui rend son ADC intouchable. Lancée, long cooldown." },
     { "key": "E", "why": "Son portail pour roam ou fuir à travers un mur. Tu peux l'emprunter aussi." }
   ],
   "mistakes": [
     "Farmer contre le mur de la lane ou derrière ton support : un seul Lien cosmique suffit à t'étourdir.",
     "Lancer ta Gâchette sur un ADC en stase : il est intouchable 2,5 s et tes tirs partent dans le vide.",
-    "Rester passif quand Bard roam : leur ADC est sans support, c'est le moment du 2 contre 1."
+    "Ne rien tenter quand Bard roam : leur ADC est sans support, c'est le moment du 2 contre 1."
   ],
   "quiz": [
     { "q": "Bard lance Lien cosmique (Q), ton support juste derrière toi. Que se passe-t-il ?", "a": "Le projectile te ralentit, continue et touche ton support : les deux cibles sont étourdies. Écarte-toi de l'axe, ou détruis-le avec Tourbillon de lame (W)." },
     { "q": "Destin tempéré (R) apparaît sous toi pendant ta Gâchette. Que fais-tu ?", "a": "Sors de la zone avant l'impact : Charge sauvage (E) sur un ennemi hors de la zone, ou Saut éclair. Ton Tourbillon ne la bloque pas, et la stase coupe ta Gâchette." },
-    { "q": "Bard disparaît de la lane avant le 6. Que fais-tu ?", "a": "Ping, puis force leur ADC avec ton support : sans Bard, il n'a plus de contrôle pour arrêter ton all-in." }
+    { "q": "Bard disparaît de la lane avant le 6. Que fais-tu ?", "a": "Ping, puis force leur ADC avec ton support : sans Bard, ni Lien cosmique ni stase pour le sauver de ton all-in." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",

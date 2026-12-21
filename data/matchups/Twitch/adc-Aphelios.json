@@ -12,7 +12,7 @@
     "Pas de duel au contact quand il a Crescendum (chakram) en main : il gagne de près. Entre quand il ne l'a pas (Wunonn)."
   ],
   "danger": "Gravitum (canon) : ses autos te ralentissent, puis son Q t'immobilise 1 s, quelle que soit la distance. Sans dash, son support et lui te finissent ensuite.",
-  "window": "Ni Crescendum ni Gravitum en main, ou Q de Gravitum déjà lancé : sors d'Embuscade (Q) au contact, autos, Contamination (E). Il ne peut que marcher.",
+  "window": "Ni Crescendum ni Gravitum dans ses deux armes, ou Q de Gravitum déjà lancé : sors d'Embuscade (Q) au contact, autos, Contamination (E). Il n'a aucun dash.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": [
@@ -24,7 +24,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il commence avec Calibrum (fusil) en main et Severum (pistolet-faux) en second. Viennent ensuite Gravitum, Infernum, puis Crescendum : regarde l'arme qu'il a en main avant chaque trade.",
+      "Niveau 1 : il commence avec Calibrum (fusil) en main et Severum (pistolet-faux) en second. Viennent ensuite Gravitum, Infernum, puis Crescendum. Il échange ses deux armes avec Phase (W) : regarde les deux avant chaque trade.",
       "Le Q de Calibrum touche le premier ennemi et le marque 4,5 s : sa prochaine attaque sur la cible marquée part de très loin. Garde un sbire devant toi, et ce poke ne passe pas.",
       "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : atteins-le en premier, puis sors d'Embuscade au contact. Sans dash, il ne recule pas plus vite que toi, sauf sous le Q de Severum.",
       "Le Q de Severum lui donne de la vitesse et une rafale d'attaques qui le soignent : n'entre pas juste quand il l'a, il gagne le trade court et repart."
@@ -40,7 +40,7 @@
     ]
   },
   "trading": [
-    "Trade gagnant : ni Gravitum ni Crescendum en main, sors d'Embuscade, autos sous vitesse d'attaque, Contamination à 4 ou 5 cumuls. Il ne peut que marcher.",
+    "Trade gagnant : ni Gravitum ni Crescendum dans ses deux armes, sors d'Embuscade, autos sous vitesse d'attaque, Contamination à 4 ou 5 cumuls. Sans dash, il ne repart qu'à pied.",
     "Trade perdant : rester dans le ralentissement de Gravitum. Recule dès que ses tirs te ralentissent, son Q peut t'immobiliser à toute distance.",
     "Calibrum en main : ne te fais pas marquer. Son Q touche le premier ennemi, garde un sbire entre vous et trade quand il l'a lancé."
   ],
@@ -52,7 +52,7 @@
   "track": [
     {
       "key": "Q",
-      "why": "Change avec son arme : Gravitum immobilise, Severum soigne et accélère, Calibrum marque. Parti, il n'a plus de quoi te répondre."
+      "why": "Change avec son arme : Gravitum immobilise, Severum soigne et accélère, Calibrum marque. Chaque arme a son propre cooldown : compte aussi sa seconde arme."
     },
     {
       "key": "R",
@@ -66,12 +66,12 @@
   ],
   "quiz": [
     {
-      "q": "Quel est le danger de Gravitum, son canon ?",
-      "a": "Ses autos te ralentissent, et son Q immobilise 1 s tous les ennemis ralentis par Gravitum, sans limite de portée. Recule dès que ses tirs te ralentissent."
+      "q": "Un tir de Gravitum, son canon, vient de te ralentir. Que fais-tu ?",
+      "a": "Tu recules tout de suite, hors de portée de son duo : tant que tu es sous ce ralentissement, son Q t'immobilise 1 s, sans limite de portée."
     },
     {
       "q": "Quand lancer ton all-in sur Aphelios ?",
-      "a": "Quand il n'a pas Crescendum en main (Wunonn) et que son Q dangereux est parti. Il n'a aucun dash : sous Embuscade, sors au contact, il ne fait que marcher."
+      "a": "Quand Crescendum n'est dans aucune de ses deux armes (Wunonn) et que le Q de Gravitum est parti ou absent. Il n'a aucun dash : sous Embuscade, sors au contact, il ne fait que marcher."
     },
     {
       "q": "Le matchup est facile. Pourquoi ne pas farmer tranquillement ?",

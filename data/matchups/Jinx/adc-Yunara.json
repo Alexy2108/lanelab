@@ -5,7 +5,7 @@
   "role": "adc",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Lane égale (52,7 %) : avant son niveau 6, tes roquettes la dominent. Pendant sa Transe, recule. En teamfight à cinq, tu la dépasses.",
+  "verdict": "Lane égale (52,7 %) : avant son niveau 6, poke-la aux roquettes. Pendant sa Transe, recule. En teamfight à cinq, tu la dépasses.",
   "keys": [
     "Niveaux 1 à 5, poke aux roquettes : tu portes plus loin que ses 575, et elle supporte mal le poke avant son ultime.",
     "Transe (R) activée : recule 15 s. Son W devient un rayon qui ralentit, son E un dash.",
@@ -37,7 +37,7 @@
     ],
     "late": [
       "En teamfight, elle active Transe puis entre au dash. Pyromâcheurs sur son chemin, Zap ! (W) et recule : au début de sa Transe, tu ne gagnes pas le duel.",
-      "En teamfight à cinq, tu scales mieux qu'elle. Ne prends pas de duel en sidelane pendant sa Transe : joue groupé, et tape-la aux roquettes quand elle entre."
+      "En teamfight à cinq, tu scales mieux qu'elle. Ne prends pas de duel en sidelane pendant sa Transe : joue avec ton équipe, et tape-la aux roquettes quand elle entre."
     ]
   },
   "trading": [
@@ -87,6 +87,7 @@
   "sources": [
     "infinem-mobafire-yunara-26-24",
     "lol-wiki-yunara",
+    "lol-wiki-jinx",
     "lolalytics-emerald-plus"
   ]
 }

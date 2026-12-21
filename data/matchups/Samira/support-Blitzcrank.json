@@ -28,7 +28,7 @@
     ],
     "mid": [
       "Niveau 6 : Champ de stase (R) réduit au silence tout ce qui est à 600 de lui et détruit les boucliers. Garde ta Barrière pour après son R, sinon elle saute.",
-      "Son R a 60 s de cooldown au rang 1. Utilisé, il ne lui reste que le Poing pour couper ta Gâchette : reste hors de sa portée de marche et tire.",
+      "Son R a 60 s de cooldown au rang 1. Utilisé, il ne lui reste que le grappin et le Poing pour couper ta Gâchette : attends le grappin, puis tire hors de sa portée de marche.",
       "Ton support se fait attraper : n'entre pas tant que le Poing est prêt. Attends qu'il le mette sur ton support, puis Charge sauvage (E) sur l'ADC qui avance pour finir.",
       "Avant chaque dragon, il cherche un grappin dans la rivière. Avance derrière ton support ou une Balise de contrôle, jamais en premier dans un buisson."
     ],
@@ -40,7 +40,7 @@
   "trading": [
     "Grappin raté : c'est ton trade sur l'ADC. Blitzcrank n'a plus rien pour t'atteindre à distance pendant 20 s au rang 1.",
     "Pas de trade long avec son grappin prêt et ton Tourbillon en cooldown : chaque grappin te ramène sous l'ADC adverse.",
-    "Sa Surcharge finie et son Poing raté, il est ralenti 1,5 s devant toi : Panache et autos sur lui, puis recule."
+    "Sa Surcharge finie et son Poing utilisé, il est ralenti 1,5 s devant toi : Panache et autos sur lui, puis recule."
   ],
   "killWindow": [
     "Grappin détruit ou raté et ton support contrôle l'ADC : auto, Charge sauvage, Panache, auto. Blitzcrank doit marcher jusqu'à toi pour te projeter.",
@@ -48,7 +48,7 @@
   ],
   "enemyPlan": "Blitzcrank n'a qu'un plan en lane : un grappin qui touche. Il le lance depuis le buisson ou entre tes sbires, surtout au niveau 2 avant ton Tourbillon, puis Poing d'acier et son ADC finit. Plus tard, il garde le Poing et Champ de stase pour toi : la projection et le silence coupent ta Gâchette.",
   "track": [
-    { "key": "Q", "why": "Son seul engage. Détruit ou raté, 20 s au rang 1 : ton support et toi jouez devant." },
+    { "key": "Q", "why": "Son seul engage à distance. Détruit ou raté, 20 s au rang 1 : ton support et toi jouez devant." },
     { "key": "R", "why": "Silence à 600 et boucliers détruits. Tant qu'il l'a, pas de Gâchette près de lui, pas de Barrière avant." },
     { "key": "E", "why": "Projection au contact qui coupe ta ruée et ta Gâchette. Utilisé, il lui faut quelques secondes pour le recharger." }
   ],
@@ -58,7 +58,7 @@
     "Lancer Barrière avant son Champ de stase : il détruit les boucliers, elle ne sert plus à rien."
   ],
   "quiz": [
-    { "q": "Quels sorts de Blitzcrank coupent ta Gâchette infernale (R) ?", "a": "Grappin propulsé (étourdissement et traction), Poing d'acier (projection) et Champ de stase (silence). Trois sorts, dont deux au contact." },
+    { "q": "Quels sorts de Blitzcrank coupent ta Gâchette infernale (R) ?", "a": "Grappin propulsé (étourdissement et traction), Poing d'acier (projection) et Champ de stase (silence). Trois sorts, dont deux de près : le Poing au contact, le Champ de stase à 600." },
     { "q": "Il active Champ de stase (R) près de toi. Que deviennent tes boucliers ?", "a": "Ils sont détruits, ta Barrière comme celui de l'Arc-bouclier immortel. Lance ta Barrière après son R." },
     { "q": "Ton Tourbillon détruit son grappin au niveau 4. Que fais-tu ?", "a": "Tu avances avec ton support : 20 s au rang 1 sans grappin. Il doit marcher jusqu'à vous pour son Poing, l'ADC est à toi." }
   ],
@@ -68,6 +68,7 @@
     "lol-wiki-blitzcrank",
     "lol-wiki-dash",
     "lol-wiki-channel",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "wiki-samira-inferno-trigger"
   ]
 }

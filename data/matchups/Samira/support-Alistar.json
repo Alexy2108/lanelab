@@ -9,7 +9,7 @@
   "keys": [
     "Reste à plus de 650 de lui tant qu'il a Coup de tête (W) et Atomisation (Q) : c'est la portée de son engage.",
     "Entre sur son ADC seulement quand son W et son Q sont partis, sur toi ou sur ton support : un peu moins de 14 s au rang 1.",
-    "Ne tape jamais Alistar. Volonté de fer (R) réduit ses dégâts subis et il soigne son équipe : ta cible, c'est l'ADC."
+    "Pas de Gâchette sur Alistar : Volonté de fer (R) réduit ses dégâts subis et il soigne son équipe. Ta cible, c'est l'ADC."
   ],
   "danger": "Coup de tête (W) puis Atomisation (Q) : il fonce sur toi, te garde près de lui et te projette en l'air. Ta Gâchette infernale (R) s'arrête et son ADC tape tout ce temps.",
   "window": "Son W et son Q utilisés ensemble, sur toi ou sur ton support : un peu moins de 14 s au rang 1 sans contrôle de loin. Charge sauvage (E) sur son ADC à ce moment-là.",
@@ -25,7 +25,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il n'a qu'un sort, mais Saut éclair puis Atomisation (Q) est déjà un engage. Garde de la distance avec lui, farm au Panache (Q) et ne reste pas collé à son buisson.",
+      "Niveau 1 : il n'a qu'un sort, mais Saut éclair puis Atomisation (Q) est déjà un engage. Garde de la distance avec lui, farm au Panache (Q) et ne farme pas contre son buisson.",
       "Course au niveau 2 : c'est son pic, Coup de tête (W) et Atomisation ensemble. S'il l'atteint avant vous, recule à plus de 650 de lui jusqu'à ce que ton support ait aussi deux sorts.",
       "Ton Tourbillon de lame (W) ne l'arrête pas : son engage est un dash ciblé, pas un projectile. Garde ton W pour les autos et les sorts de son ADC pendant le fight.",
       "S'il t'engage et que tu survis avec Barrière, c'est ton tour : ses deux contrôles sont en cooldown. Charge sauvage (E) sur son ADC s'il est à 600, Panache, autos, avec ton support."
@@ -34,11 +34,11 @@
       "Niveau 6 : Volonté de fer (R) le libère des contrôles et réduit fortement ses dégâts subis pendant 7 s. Quand il l'active, ne gaspille rien sur lui, recule ou passe sur son ADC.",
       "Il te pousse vers son équipe : il marche dans ton dos, puis Coup de tête te renvoie à 700 unités vers son ADC. Reste entre ton support et ta tour, jamais avec lui derrière toi.",
       "Piétinement (E) le prépare à étourdir à sa prochaine auto s'il reste quelques secondes près de toi. Quand tu vois la zone autour de lui, sors-en au lieu de trade dedans.",
-      "Il roam au mid avec son ultime. Ping dès qu'il disparaît : son ADC sans Alistar n'a plus de contrôle, c'est le moment de l'all-in avec ton support."
+      "Il roam au mid avec son ultime. Ping dès qu'il disparaît : son ADC n'a plus Alistar pour couper ton entrée, c'est le moment de l'all-in avec ton support."
     ],
     "late": [
       "En teamfight, il ouvre avec Coup de tête et Atomisation, ou il garde ses deux sorts pour renvoyer celui qui plonge sur son ADC. Ne lance pas ta Charge sauvage tant que tu ne les as pas vus partir.",
-      "Sous Volonté de fer, il est intuable. Contourne-le : ta Gâchette sert sur l'ADC et le mid, et Charge sauvage passe à travers lui si tu dois sortir de son côté."
+      "Sous Volonté de fer, il encaisse presque tout. Contourne-le : ta Gâchette sert sur l'ADC et le mid, et Charge sauvage passe à travers lui si tu dois sortir de son côté."
     ]
   },
   "trading": [
@@ -51,7 +51,7 @@
     "Son W et son Q partis sur ton support, son ADC à portée de Charge sauvage (600) : auto, E, Q, auto. Sans ses deux sorts, Alistar ne peut plus couper ton combo.",
     "Niveau 6 : W et Q en cooldown, ton rang S monté. Gâchette sur l'ADC, Piétinement est son dernier outil et il lui faut quelques secondes près de toi."
   ],
-  "enemyPlan": "Alistar veut le niveau 2 en premier, puis Coup de tête et Atomisation sur toi, son ADC qui tape pendant que tu es en l'air. Il cherche aussi à passer dans ton dos pour te renvoyer vers son équipe. Si tu plonges sur son ADC, il garde ses deux sorts pour te renvoyer et couper ta Gâchette, puis Volonté de fer le rend intuable.",
+  "enemyPlan": "Alistar veut le niveau 2 en premier, puis Coup de tête et Atomisation sur toi, son ADC qui tape pendant que tu es en l'air. Il cherche aussi à passer dans ton dos pour te renvoyer vers son équipe. Si tu plonges sur son ADC, il garde ses deux sorts pour te renvoyer et couper ta Gâchette, puis Volonté de fer le rend très dur à tuer.",
   "track": [
     {
       "key": "W",
@@ -63,7 +63,7 @@
     },
     {
       "key": "R",
-      "why": "Il ignore les contrôles et encaisse très peu pendant 7 s. Actif, ne frappe que son ADC ou recule."
+      "why": "Elle retire ses contrôles au lancement et réduit ses dégâts subis pendant 7 s. Active, ne frappe que son ADC ou recule."
     }
   ],
   "mistakes": [
@@ -78,7 +78,7 @@
     },
     {
       "q": "Il vient d'utiliser Coup de tête et Atomisation sur ton support. Que fais-tu ?",
-      "a": "Tu entres sur son ADC. Ses deux contrôles ont un peu moins de 14 s de cooldown au rang 1 : Alistar ne peut plus couper ton combo ni ta Gâchette pendant ce temps."
+      "a": "Tu entres sur son ADC. Il reste un peu moins de 14 s de cooldown au rang 1 sur ses deux contrôles : Alistar ne peut plus couper ton combo ni ta Gâchette pendant ce temps."
     },
     {
       "q": "Tu prends Purge contre Alistar ?",

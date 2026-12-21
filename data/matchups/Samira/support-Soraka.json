@@ -12,13 +12,13 @@
     "Équinoxe partie, vise Soraka : son W ne peut pas la soigner elle-même et elle n'a aucun dash. Le kill recharge ta ruée."
   ],
   "danger": "Équinoxe (E) sur ton entrée : 1,5 s de silence, plus de Charge sauvage (E) ni de Gâchette infernale (R), puis une racine si tu restes dans la zone.",
-  "window": "Équinoxe lancée ou ratée (20 s au rang 1) : plus rien ne coupe ton all-in. Va sur Soraka si elle est à portée, sur l'ADC si ton combo le tue d'un coup.",
+  "window": "Équinoxe lancée ou ratée (20 s au rang 1) : Soraka ne peut plus couper ton all-in. Va sur Soraka si elle est à portée, sur l'ADC si ton combo le tue d'un coup.",
   "setup": {
     "runes": "conqueror-inspiration",
     "summoners": ["flash", "barrier"],
     "start": "doran-blade",
     "build": "crit-dominik",
-    "buildNote": "Rappel mortel en 3e à la place des Salutations de Dominik : ses blessures graves coupent ses soins. Marque du bourreau dès un retour si ses soins gagnent la lane."
+    "buildNote": "Rappel mortel en 3e à la place des Salutations de Dominik : ses blessures graves réduisent ses soins. Marque du bourreau dès un retour si ses soins gagnent la lane."
   },
   "phases": {
     "early": [
@@ -50,7 +50,7 @@
   ],
   "enemyPlan": "Soraka veut gagner la lane à l'usure : étoiles pour te poker et se soigner, Infusion astrale sur son ADC après chaque trade. Elle garde Équinoxe pour ton entrée : le silence coupe ta Charge sauvage et ta Gâchette, et son ADC te tape pendant ce temps. Au 6, Souhait sauve son ADC de ton all-in, même de loin.",
   "track": [
-    { "key": "E", "why": "Silence qui coupe ta ruée et ta Gâchette. Partie (20 s au rang 1), rien ne t'empêche d'entrer." },
+    { "key": "E", "why": "Silence qui coupe ta ruée et ta Gâchette. Partie (20 s au rang 1), Soraka ne peut plus couper ton entrée." },
     { "key": "R", "why": "Soin global, plus fort sous 40 % de PV. Disponible, ton kill doit tomber en un seul combo." },
     { "key": "Q", "why": "Son poke, son ralentissement, et l'étoile qui rend ses soins presque gratuits. Ratée, elle paie ses soins en PV." }
   ],

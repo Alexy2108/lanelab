@@ -63,7 +63,7 @@
     },
     {
       "key": "E",
-      "why": "Arrache toutes les lances et te ralentit, revient quand elle tue. Après chaque échange, sors de sa portée avant qu'elle l'active."
+      "why": "Arrache toutes les lances de loin et te ralentit, revient quand elle tue. Garde tes échanges courts : avec une ou deux lances, il fait peu."
     }
   ],
   "mistakes": [
@@ -77,8 +77,8 @@
       "a": "Zap ! (W) pour la ralentir, puis Pyromâcheurs ! (E) là où elle atterrit. Enracinée, elle ne peut plus sauter : tu la tapes, puis tu recules avant que ses lances s'empilent."
     },
     {
-      "q": "Pourquoi la poke aux roquettes et pas au minigun ?",
-      "a": "Ton minigun tape à 525, comme elle : chaque tir t'expose à ses lances. Les roquettes portent plus loin, et 200 de plus quand Flip flap ! est maxé au niveau 9."
+      "q": "Kalista avance sur un sbire. Minigun ou roquettes pour la toucher ?",
+      "a": "Roquettes. Ton minigun tape à 525, comme elle : chaque tir t'expose à ses lances. Les roquettes portent plus loin, 200 de plus que le minigun quand Flip flap ! est maxé au niveau 9."
     },
     {
       "q": "Niveau 6, son support a un engage et Appel du destin est prêt. Que gardes-tu ?",

@@ -12,7 +12,7 @@
     "Après le 6, Danse ultime (R) charme et coupe ta Gâchette : n'entre pas tant qu'il ne l'a pas lancée."
   ],
   "danger": "Danse ultime (R) puis Entrée triomphale (W) dès son 6 : charme et projection à la suite. Ton Tourbillon de lame (W) n'arrête aucun des deux, ta Gâchette est coupée.",
-  "window": "W parti (14 s au rang 1) : plus aucun contrôle avant son 6. Entre quand il a aussi utilisé Valse guerrière (E) pour revenir : il n'a plus de dash pour fuir.",
+  "window": "W parti (14 s au rang 1) : avant son 6, c'était son seul contrôle. Entre quand il a aussi utilisé Valse guerrière (E) pour revenir : il n'a plus de dash pour fuir.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "barrier"],
@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il prend souvent Rémige rayonnante (Q). Elle s'arrête au premier ennemi touché et soigne leur bot si elle touche un champion : reste derrière tes sbires. Il tape au corps à corps, quand il avance, Panache (Q) et auto sur lui.",
+      "Niveau 1 : Rémige rayonnante (Q) s'arrête au premier ennemi touché et soigne leur bot si elle touche un champion : reste derrière tes sbires. Il tape à 300 de portée : quand il avance, Panache (Q) et auto sur lui.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est Valse guerrière (E) sur son ADC puis Entrée triomphale (W) sur toi. S'ils y arrivent avant vous, recule : ce double dash couvre toute ta vague.",
       "Son W se voit : il fonce, atterrit, et la projection part 0,35 s plus tard. Ce délai est ton esquive : marche hors de la zone ou Charge sauvage (E) à travers un sbire.",
       "Niveau 3 : ton Tourbillon de lame (W) détruit sa Rémige et les autos de son ADC, pas son dash ni sa projection. Garde-le pour le sort clé de leur ADC, pas pour Rakan."
@@ -49,7 +49,7 @@
   ],
   "enemyPlan": "Rakan veut engager au niveau 2 ou 3 : Valse guerrière sur son ADC, Entrée triomphale sur toi, autos et Rémige, puis Valse retour avant ta réponse. Il garde souvent son W pour te contre-engager quand tu passes ta Charge sauvage. Au 6, Danse ultime plus W : charme et projection qui coupent ta Gâchette et te livrent à son ADC.",
   "track": [
-    { "key": "W", "why": "Son seul contrôle avant le 6. Parti, 14 s au rang 1 : leur bot ne peut plus te projeter pendant ton all-in." },
+    { "key": "W", "why": "Son seul contrôle avant le 6. Parti, 14 s au rang 1 : Rakan ne peut plus te projeter pendant ton all-in." },
     { "key": "R", "why": "Charme qui coupe ta Gâchette, avec une grosse vitesse. Tant qu'il l'a, n'entre pas à portée de sa course." },
     { "key": "E", "why": "Son entrée et sa fuite vers son ADC. Déjà utilisée deux fois, il n'a plus de dash pour sortir après un W raté." }
   ],
@@ -60,7 +60,7 @@
   ],
   "quiz": [
     { "q": "Rakan atterrit à côté de toi avec Entrée triomphale (W). Que fais-tu ?", "a": "Tu sors de la zone tout de suite : la projection part 0,35 s après son arrivée. À pied si tu es au bord, sinon Charge sauvage à travers un sbire. Ensuite il est devant vous sans contrôle." },
-    { "q": "Ton Tourbillon de lame bloque-t-il les contrôles de Rakan ?", "a": "Non : Entrée triomphale est un dash et Danse ultime une course qui charme, pas des projectiles. Il ne détruit que sa Rémige rayonnante (Q)." },
+    { "q": "Rakan fonce sur toi avec Entrée triomphale (W). Tu lances Tourbillon de lame ?", "a": "Non : c'est un dash, pas un projectile, comme la course de Danse ultime. Sors de la zone à pied ou par Charge sauvage. Le Tourbillon ne détruit que sa Rémige rayonnante (Q)." },
     { "q": "Niveau 6, rang S monté, Rakan a encore Danse ultime (R). Tu lances la Gâchette ?", "a": "Non : son charme coupe tes tirs. Attends qu'il lance son ultime sur ton support ou dans le vide, puis Charge sauvage et Gâchette." }
   ],
   "sources": [

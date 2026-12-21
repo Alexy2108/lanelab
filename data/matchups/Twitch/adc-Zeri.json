@@ -5,14 +5,14 @@
   "role": "adc",
   "patch": "26.24",
   "difficulty": 2,
-  "verdict": "Lane favorable (Wunonn) : sans Charge ionique, elle n'a aucune fuite. Mais 50,4 %, sous ta moyenne : prends l'avance tôt, elle devient dure à attraper.",
+  "verdict": "Lane favorable (Wunonn) : sans Charge ionique, elle n'a aucun dash. Mais 50,4 %, sous ta moyenne : prends l'avance tôt, elle devient dure à attraper.",
   "keys": [
     "Reste derrière tes sbires : Rafale (Q) tire à 750 sur le premier ennemi touché, et la vague prend ses balles.",
     "All-in seulement après Charge ionique (E) : sans son dash, sors d'Embuscade (Q) à son contact et finis-la.",
-    "Elle touche un champion avec Éruption électrique (R) : recule 5 s, ne combats pas pendant sa vitesse."
+    "Elle touche un champion avec Éruption électrique (R) : recule tant que dure sa surcharge, ne combats pas sa vitesse."
   ],
   "danger": "Charge ionique (E) : elle bondit hors de ton all-in, plus loin près d'un mur, et sa Rafale (Q) perce la vague 5 s. Laser électrocuteur (W) te ralentit pour son support.",
-  "window": "Charge ionique partie, 24 s au rang 1, un peu moins à chaque Rafale qui touche : Embuscade, sors au contact loin des murs, et all-in.",
+  "window": "Charge ionique partie, 24 s au rang 1, un peu moins à chaque tir qui touche : Embuscade, sors au contact loin des murs, et all-in.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": [
@@ -47,14 +47,14 @@
     "Dose de venin (W) sur Zeri au début du trade : le ralentissement l'empêche de te kiter, et le poison prépare Contamination."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : Charge ionique partie, Zeri sous la moitié de ses PV, contrôle de son support utilisé. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveaux 3 à 5 : Charge ionique partie, Zeri déjà entamée, contrôle de son support utilisé. Embuscade, sors au contact, W sur sa fuite, E à 5 ou 6 cumuls.",
     "Niveau 6 : E et ultime partis. Embuscade, Panique à 850 de portée : sans dash ni vitesse d'ultime, elle ne fuit qu'à pied ou avec Saut éclair."
   ],
   "enemyPlan": "Zeri veut te poke à 750 avec Rafale dès qu'un trou s'ouvre dans ta vague, et te ralentir avec son Laser pour que son support t'attrape. Elle garde Charge ionique pour fuir ton entrée, souvent par-dessus un mur. Au 6, elle cherche un fight long sous Éruption électrique, où sa vitesse la rend dure à toucher.",
   "track": [
     {
       "key": "E",
-      "why": "Sa seule fuite, plus longue près d'un mur. Partie, elle ne peut plus sortir de ton all-in qu'à pied ou avec Saut éclair."
+      "why": "Son seul dash, plus long près d'un mur. Parti, elle ne sort de ton all-in qu'à pied, avec Saut éclair ou sous la vitesse de son ultime."
     },
     {
       "key": "R",
@@ -73,11 +73,11 @@
   "quiz": [
     {
       "q": "Zeri utilise Charge ionique (E) pour revenir en lane. Que fais-tu ?",
-      "a": "Tu trades : son dash a 24 s de cooldown au rang 1, un peu moins à chaque Rafale qui touche. Embuscade, sors au contact, autos et Contamination."
+      "a": "Tu trades : son dash a 24 s de cooldown au rang 1, un peu moins à chaque tir qui touche. Embuscade, sors au contact, autos et Contamination."
     },
     {
-      "q": "Pourquoi farmer derrière tes sbires contre Zeri ?",
-      "a": "Rafale (Q) tire 7 balles sur le premier ennemi touché à 750 de portée : la vague les prend. Sauf pendant les 5 s où Charge ionique la rend perforante."
+      "q": "Un sbire meurt hors de ta vague, sans sbire entre Zeri et toi. Tu vas le chercher ?",
+      "a": "Non. Rafale (Q) te touche à 750 dès qu'aucun sbire n'est dans l'axe, et tu ne réponds qu'à 550. Laisse-le, ou prends-le quand elle est hors de portée."
     },
     {
       "q": "Niveau 6 : son Éruption électrique (R) touche ton support. All-in ?",

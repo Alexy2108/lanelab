@@ -38,7 +38,7 @@
     "late": [
       "En teamfight, il fait le même métier que toi : pendant ses 8 s de Barrage, il fait fondre ta frontline. Tes roquettes portent un peu plus loin et touchent en zone : tape le plus proche et laisse-le venir à ta portée.",
       "Quand il meurt, Surprise d'Icathia (P) le fait courir vers vous pendant 4 s, puis il explose en dégâts bruts. Écarte-toi de lui : si tu as participé au kill, Enthousiasme te donne la vitesse pour ça.",
-      "Avant un objectif, il poke à l'Artillerie de loin. Ne reste pas à bas PV dans la rivière. Garde ta Super roquette de la mort ! (R) pour lui : sans dash, il ne l'esquive qu'au Saut éclair."
+      "Avant un objectif, il poke à l'Artillerie de loin. Ne reste pas à bas PV dans la rivière. Garde ta Super roquette de la mort ! (R) pour lui : sans dash, il l'esquive difficilement."
     ]
   },
   "trading": [
@@ -49,7 +49,7 @@
   ],
   "killWindow": [
     "Barrage en cooldown et Saut éclair absent : Zap !, Pyromâcheurs sur son chemin de retraite, autos au minigun. Il n'a pas de dash pour fuir, et tu tapes de plus loin que lui.",
-    "Avec un support d'engage : suis son contrôle dès le niveau 2 ou 3. Pyromâcheurs sur Kog'Maw, Zap !, autos. Il n'a aucun sort pour se dégager.",
+    "Avec un support d'engage : suis son contrôle dès le niveau 2 ou 3. Pyromâcheurs sur Kog'Maw, Zap !, autos. Il n'a aucun dash pour se dégager, seulement le ralentissement de son limon.",
     "Au 6 : il recule à bas PV vers sa tour. Zap ! pour le ralentir, puis Super roquette de loin. Après le kill, ne reste pas près de son corps : il explose 4 s plus tard."
   ],
   "enemyPlan": "Kog'Maw veut farmer sans mourir jusqu'à ses objets. En lane, il active Barrage bio-arcanique quand tu avances, te ralentit avec Limon du Néant et vide ses autos pendant 8 s. Bave caustique baisse ton armure avant le trade. Au 6, il te finit ou te chasse de la lane à l'Artillerie vivante. Plus tard, il reste derrière sa frontline et fait fondre tes tanks.",
@@ -78,12 +78,12 @@
       "a": "Tu recules hors de sa portée pendant 8 s. Ensuite il reste environ 9 s de cooldown : il retombe à 500 de portée, et c'est toi qui trades."
     },
     {
-      "q": "Tu as 30 % de PV en lane après son niveau 6. Quel est le risque ?",
-      "a": "Artillerie vivante frappe bien plus fort sous 40 % de PV, de très loin. Change de direction à chaque tir, ou rentre à la base hors de sa vue."
+      "q": "Tu as 30 % de PV en lane après son niveau 6. Que fais-tu ?",
+      "a": "Change de direction à chaque tir, ou rentre à la base hors de sa vue : Artillerie vivante frappe bien plus fort sous 40 % de PV, et de très loin."
     },
     {
-      "q": "Vous venez de tuer Kog'Maw. Pourquoi t'éloigner ?",
-      "a": "Surprise d'Icathia : il court vers vous pendant 4 s puis explose en dégâts bruts. Avec la vitesse d'Enthousiasme, écarte-toi, puis reviens taper le suivant."
+      "q": "Vous venez de tuer Kog'Maw au milieu du fight. Que fais-tu ?",
+      "a": "Écarte-toi de son corps avec la vitesse d'Enthousiasme : Surprise d'Icathia le fait courir vers vous 4 s, puis il explose en dégâts bruts. Ensuite, reviens taper le suivant."
     }
   ],
   "sources": [

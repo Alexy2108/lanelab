@@ -7,7 +7,7 @@
   "difficulty": 5,
   "verdict": "Très dur : 46,5 % sur plus de 2000 parties, ton pire support courant, extrême pour Wunonn. Incassable arrête tes tirs : appâte-le, puis entre.",
   "keys": [
-    "Appâte Incassable (E) : avance comme pour un all-in, recule, et n'entre qu'après la fin du bouclier, 16 s au rang 1.",
+    "Appâte Incassable (E) : avance comme pour un all-in, recule, et entre quand le bouclier retombe : 16 s de cooldown au rang 1.",
     "Morsure de l'hiver (Q) te touche : recule. Les autos de son ADC ajoutent des cumuls, et au 4e l'étourdissement tombe.",
     "Contamination (E) n'est pas un projectile : le bouclier ne l'arrête pas. Lance-la sur l'ADC empoisonné derrière Braum."
   ],
@@ -29,7 +29,7 @@
     "mid": [
       "Niveau 6 : Fissure glaciale (R) projette en l'air la première cible touchée, plus longtemps quand elle est loin, puis laisse une zone qui ralentit 4 s. Disponible, ne sors pas d'Embuscade dans sa ligne.",
       "Les tirs perçants de Panique (R) s'arrêtent sur Incassable. Sors du camouflage sur un angle où Braum n'est pas entre l'ADC et toi : son mur ne couvre que l'avant.",
-      "Si ton support a un engage, suivez quand Incassable est parti : Braum n'a plus rien pour arrêter tes tirs, Bouclier humain ne donne que des résistances.",
+      "Si ton support a un engage, suis-le quand Incassable est parti : Braum n'a plus rien pour arrêter tes tirs, Bouclier humain ne donne que des résistances.",
       "Dragons et larves du Néant : Braum se place devant son équipe, mur prêt. Arrive sous Embuscade par le flanc et tire sur les cibles hors de son bouclier."
     ],
     "late": [
@@ -44,7 +44,7 @@
     "Après une Morsure de l'hiver reçue, recule au lieu de trader : tu portes un cumul, et chaque auto de leur ADC te rapproche de l'étourdissement."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : Incassable et Morsure de l'hiver partis, ADC sous la moitié de ses PV. Embuscade, sors au contact, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls.",
+    "Niveaux 3 à 5 : Incassable et Morsure de l'hiver partis, ADC déjà entamé. Embuscade, sors au contact, Dose de venin (W) sur sa fuite, E à 5 ou 6 cumuls.",
     "Niveau 6 : mur et Fissure glaciale partis. Embuscade sur le flanc, Panique à 850 de portée : sans Incassable, tes tirs traversent Braum et touchent l'ADC."
   ],
   "enemyPlan": "Braum veut toucher sa Morsure de l'hiver pour poser le premier cumul, puis laisser son ADC t'étourdir à coups d'autos. Quand tu entres, il bondit devant son ADC avec Bouclier humain et lève Incassable : tes tirs s'écrasent sur son mur. Au 6, Fissure glaciale te projette dès que tu sors du camouflage.",
@@ -60,12 +60,12 @@
   ],
   "quiz": [
     {
-      "q": "Braum lève Incassable (E) devant son ADC empoisonné. Contamination passe-t-elle ?",
-      "a": "Oui. Contamination n'est pas un projectile, le mur ne l'intercepte pas. Tes autos et les tirs de Panique, eux, s'y arrêtent."
+      "q": "Braum lève Incassable (E) devant son ADC empoisonné, à bas PV. Que fais-tu ?",
+      "a": "Contamination (E) : ce n'est pas un projectile, le mur ne l'intercepte pas. Ne tire pas dedans : tes autos et les tirs de Panique, eux, s'y arrêtent."
     },
     {
-      "q": "Quand Incassable revient-il ?",
-      "a": "Son cooldown démarre à la fin du bouclier : 16 s au rang 1 après qu'il retombe. Appâte-le, attends qu'il tombe, puis entre."
+      "q": "Tu avances pour un trade et Braum lève Incassable (E). Que fais-tu ?",
+      "a": "Recule sans tirer pendant ses 3 s au rang 1. Son cooldown, 16 s au rang 1, ne démarre qu'à la fin du bouclier : quand il retombe, Embuscade, sors sur l'ADC et trade."
     },
     {
       "q": "Morsure de l'hiver (Q) te touche au niveau 2. Que fais-tu ?",

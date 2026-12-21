@@ -12,7 +12,7 @@
     "Il n'a aucun dash : sur le contrôle de ton support, Pyromâcheurs ! (E), Zap ! (W), minigun. Il ne sort qu'au Saut éclair."
   ],
   "danger": "Gravitum en main : ses autos ralentissent, puis Compétences d'arme (Q) t'enracine 1 s à toute distance. Au 6, Veille au clair de lune (R) prépare l'all-in de son support.",
-  "window": "Veille au clair de lune (R) partie (120 s au rang 1), ni Gravitum ni Crescendum en main : all-in avec ton support. Sans dash, il ne fuit qu'au Saut éclair.",
+  "window": "Veille au clair de lune (R) partie (120 s au rang 1), ni Gravitum ni Crescendum dans ses deux armes : all-in avec ton support. Sans dash, il ne fuit qu'au Saut éclair.",
   "setup": {
     "runes": "tempo-sorcery",
     "summoners": [
@@ -27,7 +27,7 @@
       "Niveau 1 : il commence avec Calibrum (fusil) et Severum (pistolet-faux). Calibrum lui donne 650 de portée, plus que ton minigun et que tes roquettes au rang 1 : last-hit au minigun, roquette seulement quand il avance.",
       "Calibrum : Compétences d'arme (Q) tire à 1 450, s'arrête au premier ennemi touché et te marque. Sa prochaine auto t'atteint alors de très loin. Reste derrière tes sbires tant qu'il tient le fusil.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il n'a aucun dash. Pousse aux roquettes, et avec un support d'engage, suis son contrôle : Pyromâcheurs ! (E), Zap ! (W), autos.",
-      "Chaque arme a 50 munitions, puis la suivante arrive en 1 s. Gravitum (canon) ralentit à chaque auto, Crescendum (chakram) gagne les combats rapprochés : recule quand l'une des deux arrive en main."
+      "Chaque arme a 50 munitions, puis la suivante arrive. Gravitum (canon) ralentit à chaque auto, Crescendum (chakram) gagne les combats rapprochés : recule quand l'une des deux arrive, il échange ses armes en un instant avec Phase (W)."
     ],
     "mid": [
       "Niveau 6 : Veille au clair de lune (R) porte à 1 300, explose sur le premier champion touché puis applique son arme : marque, soin, gros ralentissement, dégâts en zone ou chakrams. Pas au contact de ton support : l'explosion touche autour.",
@@ -48,7 +48,7 @@
   ],
   "killWindow": [
     "Niveaux 2 à 5, un contrôle de ton support sur lui : Pyromâcheurs, Zap !, minigun. Sans dash, il ne sort qu'au Saut éclair.",
-    "Veille au clair de lune utilisée (120 s au rang 1) et Severum pas en main : ni soin ni vitesse pour fuir. All-in avec ton support."
+    "Veille au clair de lune utilisée (120 s au rang 1) et Severum absent de ses deux armes : ni soin ni vitesse pour fuir. All-in avec ton support."
   ],
   "enemyPlan": "Aphelios veut te poke de loin avec Calibrum pendant les premiers niveaux, puis jouer ses meilleures armes : Gravitum pour t'enraciner sur le contrôle de son support, Crescendum et Infernum pour gagner de près. Au 6, Veille au clair de lune sur votre botlane prépare l'all-in. Sans dash, il reste derrière son support.",
   "track": [

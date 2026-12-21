@@ -5,13 +5,13 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Lane équilibrée : poke et Battement de loin, mais elle est fragile et sans dash. 55,2 %, au-dessus de ta moyenne : punis chaque E lancée.",
+  "verdict": "Lane équilibrée : poke et Battement de loin, mais elle est fragile et sans dash. 55,2 %, au-dessus de ta moyenne : punis chaque E lancé.",
   "keys": [
     "Compte ses sorts : après deux sorts de base, le troisième part deux fois. Un Battement (E) doublé t'immobilise.",
     "Battement parti : 11 s sans immobilisation. Sors d'Embuscade (Q) sur elle, pas sur l'ADC : elle meurt vite.",
     "Dès son 6, ne te place pas derrière ton support dans son axe : Bis (R) s'allonge à chaque champion touché."
   ],
-  "danger": "Battement (E) immobilise une cible déjà ralentie, et son passif le lance parfois deux fois. Au 6, Bis (R) charme et s'allonge à chaque champion touché.",
+  "danger": "Battement (E) immobilise une cible déjà ralentie, et son passif le double un sort sur trois. Au 6, Bis (R) charme et s'allonge à chaque champion touché.",
   "window": "Battement (E) lancé : 11 s sans immobilisation. Son ambiophonique (W) parti aussi (22 s) : sors d'Embuscade (Q) sur elle, autos, Contamination (E).",
   "setup": {
     "runes": "lethal-tempo-domination",
@@ -21,10 +21,10 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle poke avec Note aiguë (Q), qui tape plus fort sur une cible blessée. Farme hors de sa zone et garde tes PV hauts : à mi-vie, chaque Q te coûte davantage.",
+      "Niveau 1 : elle poke avec Note aiguë (Q), qui tape plus fort sur une cible blessée, et son premier sort de la partie part deux fois. Farme hors de sa zone et garde tes PV hauts : à mi-vie, chaque Q te coûte davantage.",
       "Course au niveau 2 (première vague plus les trois sbires de mêlée de la deuxième) : elle n'a pas d'engage dur, c'est toi qui menaces. Atteins-le en premier, puis Embuscade sur elle dès que son E part.",
-      "Son ambiophonique (W) donne un bouclier à elle et à son ADC, et soigne si elle en avait déjà un. Lance ton trade juste après son W, jamais avant.",
-      "Avec un ADC qui ralentit (Ashe, Varus), son Battement immobilise du premier coup. Contre ce duo, reste hors de portée du E (1300 unités) tant qu'il est disponible."
+      "Son ambiophonique (W) donne un bouclier à elle et à son ADC, et soigne si elle en avait déjà un. Lance ton trade une fois son W parti et le bouclier retombé (2,5 s), jamais avant.",
+      "Avec un ADC qui ralentit (Ashe, Varus), son Battement immobilise du premier coup. Contre ce duo, sors de la ligne entre elle et toi dès que tu subis un ralentissement : son E porte à 1300 unités."
     ],
     "mid": [
       "Niveau 6 : Bis (R) charme 1,25 s au rang 1 et s'allonge à chaque champion touché, allié ou ennemi. Ne te mets jamais derrière ton support dans son axe.",

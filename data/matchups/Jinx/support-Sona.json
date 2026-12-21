@@ -7,12 +7,12 @@
   "difficulty": 3,
   "verdict": "Lane calme : Sona te poke à l'Hymne sans pouvoir te tuer, et elle est fragile. Winrate dans ta moyenne (51,8 %) : punis-la quand elle avance.",
   "keys": [
-    "Hymne à la bravoure (Q) vise seul les deux ennemis les plus proches, à 825 : tes sbires ne le bloquent pas.",
+    "Rien à last-hit : recule hors des 825 d'Hymne à la bravoure (Q). Il vise seul les champions, tes sbires ne le bloquent pas.",
     "Elle doit venir à 550 pour son auto renforcée : roquette sur elle à ce moment. Elle est fragile et sans dash.",
     "Au 6, jamais en ligne avec ton support : Crescendo (R) étourdit 1,5 s tous les champions sur sa ligne."
   ],
-  "danger": "Crescendo (R) : 1,5 s d'étourdissement sur toute une ligne, très rapide. Sans dash, tu ne l'esquives qu'au Saut éclair, et leur ADC a le temps de te finir.",
-  "window": "Crescendo parti : long cooldown (140 s au rang 1), plus de contrôle dur. Sona sans mana ou avancée pour son auto : roquettes sur elle, all-in avec ton support.",
+  "danger": "Crescendo (R) : 1,5 s d'étourdissement sur toute une ligne, très rapide. Sans dash, de près, tu ne l'esquives qu'au Saut éclair, et leur ADC a le temps de te finir.",
+  "window": "Crescendo parti : long cooldown (140 s au rang 1), Sona n'a plus de contrôle dur. Sona sans mana ou avancée pour son auto : roquettes sur elle, all-in avec ton support.",
   "setup": {
     "runes": "tempo-sorcery",
     "summoners": [
@@ -49,7 +49,7 @@
   ],
   "killWindow": [
     "Avant le 6 : Sona avancée pour poke, sans Saut éclair. Zap ! (W) sur elle, Pyromâcheurs ! (E) sur son chemin de retraite, autos. Avec un support d'engage, elle meurt pendant le contrôle.",
-    "Crescendo parti : leur lane n'a plus de contrôle dur. Suis l'engage de ton support sur la cible la plus proche, Sona de préférence.",
+    "Crescendo parti : Sona n'a plus de contrôle dur. Suis l'engage de ton support sur la cible la plus proche, Sona de préférence.",
     "Sona sans mana : leur ADC n'a plus ni soin ni bouclier. All-in sur lui avec ton support."
   ],
   "enemyPlan": "Sona veut gagner la lane à l'usure : Hymne à chaque cooldown sur toi et ton support, auto renforcée dès que tu avances, soins pour effacer ton poke. Chaque sort réussi accélère les suivants. Au 6, elle garde Crescendo pour l'all-in de son ADC ou le gank de son jungler : 1,5 s d'étourdissement suffisent pour tuer une Jinx sans dash.",
@@ -74,16 +74,16 @@
   ],
   "quiz": [
     {
-      "q": "Pourquoi tes sbires ne te protègent-ils pas de l'Hymne à la bravoure ?",
-      "a": "Le sort ne se vise pas : il part tout seul sur les deux ennemis les plus proches à 825, champions d'abord. Pour l'éviter, il faut sortir de cette distance."
+      "q": "Sona avance, tu n'as rien à last-hit et tu restes derrière tes sbires. Que fais-tu ?",
+      "a": "Recule au-delà de 825 : l'Hymne à la bravoure ne se vise pas, il part seul sur les deux ennemis les plus proches, champions d'abord, et tes sbires ne t'en protègent pas."
     },
     {
       "q": "Sona a lancé trois sorts et avance vers toi. Que se passe-t-il, et que fais-tu ?",
       "a": "Sa prochaine auto est renforcée, mais elle doit venir à 550. Roquette sur elle à 625 quand elle approche, puis recule : elle est fragile et n'a aucun dash."
     },
     {
-      "q": "Niveau 6, ton support est juste devant toi, face à Sona. Quel est le problème ?",
-      "a": "Crescendo étourdit 1,5 s tous les champions sur sa ligne : il vous touche tous les deux. Décale-toi sur le côté et garde Saut éclair."
+      "q": "Niveau 6, ton support est juste devant toi, face à Sona. Que fais-tu ?",
+      "a": "Décale-toi sur le côté et garde Saut éclair : Crescendo étourdit 1,5 s tous les champions sur sa ligne, il vous toucherait tous les deux."
     }
   ],
   "sources": [

@@ -24,7 +24,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle tape à 550, tes roquettes portent à 625. Roquette sur elle quand elle avance pour last-hit, minigun pour farmer. Ses sbires tués à l'auto explosent : ne reste pas au contact de sa vague basse en PV.",
+      "Niveau 1 : elle tape à 550, tes roquettes portent à 625. Roquette sur elle quand elle avance pour last-hit, minigun pour farmer. Les sbires qu'elle tue à l'auto explosent : ne reste pas au contact de tes sbires bas en PV.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, elle a sa bombe et souvent son saut. Prends le niveau 2 aux roquettes. Avec Leona ou Nautilus à côté d'elle, prends Pyromâcheurs ! (E) au 2.",
       "Saut roquette (W) : elle atterrit au contact et ralentit de 40 % pendant 2 s. Le saut se voit : lance les Pyromâcheurs là où elle va tomber, pas sur elle, puis recule et Zap ! (W).",
       "Charge explosive (E) colle une bombe 4 s. Chaque auto ou sort ajoute 25 % de dégâts, au 4e cumul elle explose et lui rend son saut. Dès que la bombe est sur toi, sors de ses 550."
@@ -37,7 +37,7 @@
     ],
     "late": [
       "En teamfight, elle saute sur la cible la plus fragile dès qu'un kill est proche : chaque élimination lui rend son saut. Pyromâcheurs à tes pieds quand elle arrive, et Saut éclair pour sortir de son ralentissement.",
-      "Son Tir à impact te repousse si tu avances : reste à ta portée maximale. Sans saut, elle est immobile : Zap !, Pyromâcheurs devant elle, et Super roquette de la mort ! (R) si elle fuit."
+      "Son Tir à impact te repousse si tu avances : reste à ta portée maximale. Sans saut, elle n'a plus de dash : Zap !, Pyromâcheurs devant elle, et Super roquette de la mort ! (R) si elle fuit."
     ]
   },
   "trading": [
@@ -68,7 +68,7 @@
   "mistakes": [
     "Lancer les Pyromâcheurs sur elle quand elle saute : ils s'arment trop tard. Vise l'endroit où elle atterrit.",
     "Rester dans sa portée avec la bombe sur toi : le 4e cumul explose et lui rend Saut roquette.",
-    "Jouer passif alors que tes roquettes portent plus loin : elle prend les plaques seule et arrive au 6 avant toi."
+    "Rester en retrait alors que tes roquettes portent plus loin : elle prend les plaques seule et arrive au 6 avant toi."
   ],
   "quiz": [
     {

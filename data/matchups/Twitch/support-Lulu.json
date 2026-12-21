@@ -12,7 +12,7 @@
     "Tire à ta portée max : 550 en auto, 850 sous Panique (R). Fantaisie porte à 650, la projection de son ultime à 400."
   ],
   "danger": "Fantaisie (W) au moment où tu sors du camouflage : 1,2 s au rang 1 sans attaque ni sort, ta vitesse réduite, et son ADC te frappe. Ton Embuscade est gâchée.",
-  "window": "Fantaisie lancée sur son ADC ou sur ton support : un peu moins de 18 s au rang 1 sans polymorph. Au 6, son ultime parti : plus de projection autour de son ADC.",
+  "window": "Fantaisie lancée sur son ADC ou sur ton support : un peu moins de 18 s sans polymorph. Au 6, son ultime parti : plus de projection autour de son ADC.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": ["flash", "barrier"],

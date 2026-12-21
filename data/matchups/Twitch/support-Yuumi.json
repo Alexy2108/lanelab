@@ -30,7 +30,7 @@
     "mid": [
       "Niveau 6 : Chat-pitre final (R) envoie cinq vagues qui soignent leur duo et te ralentissent de plus en plus. Sors de la zone au lieu de finir un trade dedans.",
       "Ton 6 : Embuscade, Panique (R) sur l'ADC à 850 de portée. Ton burst doit le tuer avant les vagues de soin : lance l'all-in quand Zouuu ! et son ultime sont partis.",
-      "Quand son ADC canalise un rappel, Yuumi se détache et devient une cible. Si tu es à portée, tire sur elle.",
+      "Yuumi détachée, pour une auto, pour changer d'allié ou parce que son ADC a fini son rappel sans elle, devient une cible fragile. Si tu es à portée, tire sur elle avant qu'elle se rattache.",
       "Dragons et larves : Yuumi rend son ADC dur à tuer dans les fights longs. Cherche le pick court, Zouuu ! parti, et finis avec Contamination."
     ],
     "late": [
@@ -75,7 +75,7 @@
     },
     {
       "q": "Tu ne peux pas cibler Yuumi attachée. Quand devient-elle une cible ?",
-      "a": "Quand elle se détache : pour changer d'allié, ou quand son ADC canalise un rappel. Attachée, seules les tours peuvent la viser."
+      "a": "Quand elle se détache : pour une auto, pour changer d'allié, ou si son ADC finit son rappel sans elle. Attachée, seules les tours peuvent la viser."
     },
     {
       "q": "Quel objet change contre Yuumi ?",

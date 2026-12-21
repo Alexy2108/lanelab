@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : aux roquettes, elle te tape de plus loin que ses 525 de base. Ne dispute pas les sbires sous ses roquettes, farm au Panache (Q) : chaque roquette lui coûte du mana.",
+      "Niveau 1 : aux roquettes, elle te tape de plus loin que ses 525 de base. Ne dispute pas les sbires sous ses roquettes, farme au Panache (Q) : chaque roquette lui coûte du mana.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec un support d'engage, suis son contrôle. Si les Pyromâcheurs tombent devant elle, n'y entre pas : ils explosent seuls au bout de 5 s.",
       "Niveau 3 : Tourbillon de lame (W) détruit Zap ! (W), ses roquettes et ses autos. Zap ! part après une courte incantation : lance le Tourbillon quand elle lève le pistolet.",
       "Zap ! s'arrête sur le premier ennemi touché et ralentit 2 s. Derrière tes sbires, il ne te touche pas et ton support garde son engage."
@@ -38,7 +38,7 @@
     ]
   },
   "trading": [
-    "Trade court quand elle passe aux roquettes pour poke : elles tirent plus lentement. Panache, auto, Panache, recule.",
+    "Trade court quand elle passe aux roquettes pour poke : elles tirent plus lentement. Panache, auto, recule.",
     "Pas d'échange long contre le minigun : ses charges montent à chaque auto et durent 2,5 s. Recule, laisse-les retomber, reviens.",
     "Zap ! raté : 8 s au rang 1 sans ralentissement. Avance pour les sbires et pour ton trade."
   ],
@@ -48,7 +48,7 @@
   ],
   "enemyPlan": "Jinx veut te garder à distance aux roquettes et au Zap !, qui te ralentit et ouvre l'engage de son support. Elle garde ses Pyromâcheurs pour ta Charge sauvage : la ruée s'arrête dessus, la racine te tient sur place, et son minigun chargé gagne l'échange. Au moindre kill, Enthousiasme ! la rend insaisissable à la course.",
   "track": [
-    { "key": "E", "why": "Arrêtent ta ruée et t'enracinent 1,5 s. Partis, 24 s au rang 1 : elle n'a plus rien contre ton entrée." },
+    { "key": "E", "why": "Arrêtent ta ruée et t'enracinent 1,5 s. Partis, 24 s au rang 1 : elle n'a plus de racine contre ton entrée." },
     { "key": "W", "why": "Ralentit 2 s et ouvre l'engage de son support. Raté, tu avances pour les sbires." },
     { "key": "R", "why": "Achève une cible entamée de très loin. Ton Tourbillon détruit la roquette : garde-le quand ta vie est basse." }
   ],

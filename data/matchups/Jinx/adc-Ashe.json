@@ -12,7 +12,7 @@
     "Derrière tes sbires contre Salve (W). Dès le 6, garde un allié entre toi et Flèche de cristal enchantée (R)."
   ],
   "danger": "Tir givrant (P) : chaque auto et chaque Salve (W) te ralentissent, tu ne sors plus de l'engage de son support. Au 6, Flèche de cristal enchantée (R) étourdit 1 à 3,5 s.",
-  "window": "Salve (W) lancée (18 s au rang 1) ou Concentration du ranger (Q) dépensée : roquettes sur elle. Sans dash, seul Saut éclair la sort de Zap ! (W) et de Pyromâcheurs ! (E).",
+  "window": "Salve (W) lancée (18 s au rang 1) ou Concentration du ranger (Q) dépensée : roquettes sur elle. Sans dash, elle n'esquive Zap ! (W) et Pyromâcheurs ! (E) qu'à pied.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -24,7 +24,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle tape à 600, ton minigun à 525, tes roquettes à 625. Farm au minigun hors de sa portée, et roquette sur elle quand elle s'avance sur un sbire. Dans ses 600, chaque auto te ralentit.",
+      "Niveau 1 : elle tape à 600, ton minigun à 525, tes roquettes à 625. Farme au minigun hors de sa portée, et roquette sur elle quand elle s'avance sur un sbire. Dans ses 600, chaque auto te ralentit.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Avec Leona ou Nautilus à côté d'elle, son ralentissement te garde sous leur engage : s'ils passent 2 avant toi, recule.",
       "Salve (W) tire un cône de flèches jusqu'à 1 200 de portée, chacune s'arrête au premier ennemi touché. Reste derrière une rangée de sbires. Lancée sur la vague, elle ne revient que 18 s plus tard au rang 1 : avance et poke.",
       "Elle n'a ni dash ni soin. Quand ton jungler arrive bot, ping-la : Zap ! (W) puis Pyromâcheurs ! (E) sur son chemin de fuite, il ne lui reste que Saut éclair."
@@ -36,13 +36,13 @@
       "Dragon : son Rapace (E) révèle la rivière et ton buisson. Entre derrière ton support et ton jungler, jamais en premier : la Flèche part depuis le brouillard."
     ],
     "late": [
-      "En teamfight, ses autos ralentissent tout ton groupe et elle garde la Flèche pour ouvrir ou pour toi. Reste derrière ta frontline : un tank sur la ligne de tir prend la Flèche à ta place.",
-      "Sans dash, elle meurt dès qu'on l'atteint. Ton équipe arrive sur elle : Zap !, puis Pyromâcheurs devant elle. Si elle recule à bas PV, Super roquette de la mort ! (R) : seul Saut éclair la sauve."
+      "En teamfight, elle ralentit tout ce qu'elle touche et garde la Flèche pour ouvrir ou pour toi. Reste derrière ta frontline : un tank sur la ligne de tir prend la Flèche à ta place.",
+      "Sans dash, elle meurt dès qu'on l'atteint. Ton équipe arrive sur elle : Zap !, puis Pyromâcheurs devant elle. Si elle recule à bas PV, Super roquette de la mort ! (R) : elle n'a aucun dash pour l'esquiver."
     ]
   },
   "trading": [
-    "Trade court : une roquette, ou trois autos au minigun puis une roquette, et recule. Un trade long tourne pour elle : chaque auto te ralentit et tu ne repars plus.",
-    "Compte ses autos : 4 cumuls de Concentration et sa Q est prête, avec vitesse d'attaque et volées de flèches pendant 6 s. Trade avant, et recule hors de ses 600 pendant ces 6 s.",
+    "Trade court : une roquette, ou trois autos au minigun sur la vague puis une roquette sur elle, et recule. Un trade long tourne pour elle : chaque auto te ralentit et tu ne repars plus.",
+    "Compte ses autos : 4 cumuls de Concentration et son Q est prêt, avec vitesse d'attaque et volées de flèches pendant 6 s. Trade avant, et recule hors de ses 600 pendant ces 6 s.",
     "Salve lancée : avance et poke aux roquettes. Salve prête : last-hit derrière tes sbires, une flèche s'arrête au premier ennemi touché.",
     "Trade perdu : poursuivre une Ashe qui recule. Elle te ralentit en reculant, tu restes dans sa portée et son support te contrôle."
   ],
@@ -69,7 +69,7 @@
   "mistakes": [
     "Trader long au minigun dans ses 600 : chaque auto te ralentit et tu ne repars plus avant l'engage de son support.",
     "Reculer en ligne droite à bas PV après son 6 : la Flèche de cristal étourdit plus longtemps quand elle vient de loin, et son équipe suit.",
-    "Entrer dans le buisson de lane pour la surprendre : son Rapace le révèle, elle te voit arriver et te ralentit."
+    "Entrer dans le buisson de lane pour la surprendre : son Rapace peut l'éclairer : elle te voit arriver et te ralentit."
   ],
   "quiz": [
     {
@@ -78,7 +78,7 @@
     },
     {
       "q": "Ashe a 4 cumuls de Concentration. Tu trades ?",
-      "a": "Non. Concentration du ranger (Q) lui donne vitesse d'attaque et volées de flèches pendant 6 s. Recule hors de ses 600 et trade une fois la Q dépensée."
+      "a": "Non. Concentration du ranger (Q) lui donne vitesse d'attaque et volées de flèches pendant 6 s. Recule hors de ses 600 et trade une fois le Q dépensé."
     },
     {
       "q": "Niveau 6, Ashe a disparu de ton champ de vision. Où te places-tu ?",

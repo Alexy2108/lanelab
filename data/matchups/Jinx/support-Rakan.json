@@ -5,7 +5,7 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Rakan engage de loin avec Entrée triomphale, puis repart vers son ADC. Winrate dans ta moyenne (53,3 %) : hors de portée de son W, tu poke sans risque.",
+  "verdict": "Rakan engage de loin avec Entrée triomphale, puis repart vers son ADC. Winrate dans ta moyenne (53,3 %) : hors de portée de son W, poke leur ADC aux roquettes.",
   "keys": [
     "Entrée triomphale (W) prête : reste hors de sa portée, derrière ton support. Partie, 14 s au rang 1 : roquettes sur leur ADC.",
     "Il atterrit près de toi sans te projeter : Pyromâcheurs ! (E) à ses pieds. Enraciné, il ne repart pas avec Valse guerrière (E).",
@@ -32,12 +32,12 @@
     "mid": [
       "Niveau 6 : Danse ultime (R) dure 4 s, il accélère et charme chaque ennemi qu'il touche (1 s au rang 1), puis enchaîne son W. Dès qu'il accélère vers toi, recule de côté et garde Saut éclair.",
       "Son ultime est une course : des Pyromâcheurs entre lui et toi l'enracinent s'il marche dedans, pendant que sa vitesse s'écoule. Jette-les dès qu'il sort du brouillard en accélérant.",
-      "Il quitte souvent la lane après le 6. S'il disparaît, ping ton mid et pousse aux roquettes : leur ADC n'a plus ni bouclier ni engage pour te punir.",
+      "Il quitte souvent la lane après le 6. S'il disparaît, ping ton mid et pousse aux roquettes : leur ADC n'a plus Rakan pour le couvrir ni pour engager sur toi.",
       "Dragon : il entre depuis le brouillard de la rivière avec R puis W. Laisse ton support et ton jungler passer devant, et tape le monstre aux roquettes derrière eux."
     ],
     "late": [
       "En teamfight, il vise ta ligne arrière avec Danse ultime, Saut éclair puis Entrée triomphale. Reste derrière ta frontline et garde les Pyromâcheurs pour lui, pas pour poke.",
-      "Valse guerrière met un bouclier sur leur carry et ramène Rakan à côté de lui. Une fois son E et son W partis, leur ADC n'a plus de protection : c'est le moment de ta Super roquette de la mort ! (R)."
+      "Valse guerrière met un bouclier sur leur carry et ramène Rakan à côté de lui. Une fois son E et son W partis, leur ADC n'a plus Rakan pour le protéger : tape-le s'il est à ta portée, et Super roquette de la mort ! (R) s'il recule à bas PV."
     ]
   },
   "trading": [
@@ -58,7 +58,7 @@
     },
     {
       "key": "R",
-      "why": "Course et charme sur chaque ennemi touché. Prêt : garde Pyromâcheurs et Saut éclair. Parti : il ne t'atteint plus de loin."
+      "why": "Course et charme sur chaque ennemi touché. Prêt : garde Pyromâcheurs et Saut éclair. Parti : plus de charme ni de course pour t'atteindre."
     },
     {
       "key": "E",
@@ -80,8 +80,8 @@
       "a": "C'est une course, pas un dash : jette les Pyromâcheurs entre lui et toi et recule de côté. S'il marche dedans, il reste enraciné 1,5 s. Sinon, Saut éclair."
     },
     {
-      "q": "Son W vient de partir sur ton support. Combien de temps as-tu ?",
-      "a": "14 s au rang 1, comptées dès le lancement. Avance, roquettes sur leur ADC, pousse, puis recule avant son retour."
+      "q": "Son W vient de partir sur ton support. Que fais-tu ?",
+      "a": "Tu avances : 14 s au rang 1 sans projection, comptées dès le lancement. Roquettes sur leur ADC, pousse, puis recule avant son retour."
     }
   ],
   "sources": [

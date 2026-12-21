@@ -33,12 +33,12 @@
       "Dragons et larves du Néant : il attend dans le brouillard de la rivière pour harponner le premier qui passe. Arrive sous Embuscade par un autre chemin et sors après son harpon."
     ],
     "late": [
-      "En teamfight, Pyke cherche les cibles basses pour enchaîner ses exécutions. Sous la moitié de tes PV, recache-toi et recule : ta prime paie aussi son ADC.",
+      "En teamfight, Pyke cherche les cibles basses pour enchaîner ses exécutions. À bas PV, recache-toi et recule : ta prime paie aussi son ADC.",
       "Il plonge depuis le camouflage sur la cible la plus fragile. Sors d'Embuscade seulement après son engage sur ta frontline, et garde Saut éclair pour son Ressac fantôme."
     ]
   },
   "trading": [
-    "Bon trade : harpon raté. Embuscade, sors sur l'ADC, autos pendant les 6 s de vitesse d'attaque, Contamination (E), puis recule derrière la vague avant le retour du harpon.",
+    "Bon trade : harpon raté. Embuscade, sors sur l'ADC, autos sous la vitesse d'attaque, Contamination (E) à 4 ou 5 cumuls, puis recule derrière la vague avant le retour du harpon.",
     "Pyke s'avance au corps à corps pour zoner : tes autos le punissent, il ne peut pas augmenter ses PV max. Ne le poursuis pas hors de ta vague, c'est là qu'il te veut.",
     "Venin mortel (P) sur Pyke : il se soigne quand vous ne le voyez plus, mais Contamination le touche à 1200 unités même dans le brouillard. Lance-la quand il disparaît."
   ],
@@ -48,8 +48,8 @@
   ],
   "enemyPlan": "Pyke veut te harponner depuis le buisson ou par un trou dans ta vague, puis enchaîner Ressac fantôme pour l'étourdissement pendant que son ADC tape. Il disparaît sous Plongée spectrale pour revenir par un angle mort. Au 6, il attend que tu passes sous son seuil : Exécution abyssale te tue et paie son ADC.",
   "track": [
-    { "key": "Q", "why": "Son harpon, son engage. Raté, tu as environ 10 s au rang 1, le cooldown démarre à la fin de sa course : avance et trade." },
-    { "key": "E", "why": "Dash puis étourdissement de 1,25 s au retour du fantôme. Parti, il ne peut plus te garder sur place." },
+    { "key": "Q", "why": "Son harpon, son engage. Raté ou parti sur un sbire, tu as environ 10 s au rang 1 : avance et trade." },
+    { "key": "E", "why": "Dash puis étourdissement de 1,25 s au retour du fantôme. Parti, il n'a plus d'étourdissement." },
     { "key": "R", "why": "Exécution sous un seuil, relançable sur un kill. Disponible, rentre à bas PV au lieu de rester en lane." }
   ],
   "mistakes": [
@@ -59,8 +59,8 @@
   ],
   "quiz": [
     {
-      "q": "Pyke rate son harpon au niveau 3. Combien de temps as-tu ?",
-      "a": "Environ 10 s au rang 1 : le cooldown démarre quand le harpon a fini sa course. Avance, trade sur l'ADC sous Embuscade, puis recule."
+      "q": "Pyke rate son harpon au niveau 3. Que fais-tu ?",
+      "a": "Tu avances : environ 10 s au rang 1 sans harpon. Trade sur l'ADC sous Embuscade, hors de la ligne de son Ressac fantôme, puis recule derrière ta vague."
     },
     {
       "q": "Pyke fonce à travers toi avec Ressac fantôme (E). Que fais-tu ?",

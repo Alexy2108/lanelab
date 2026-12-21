@@ -25,7 +25,7 @@
   "phases": {
     "early": [
       "Niveau 1 : Embuscade (Q). Tu tapes à 550, lui à 500 : trade aux autos (Wunonn), surtout quand il avance pour un last-hit. Bave caustique (Q) s'arrête sur le premier ennemi touché : reste derrière tes sbires.",
-      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux, trade sous Embuscade avec Contamination (E) : sans dash, il ne recule qu'à pied.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux, trade sous Embuscade avec Contamination (E) : sans dash, il ne recule qu'à pied ou au Saut éclair.",
       "Dès qu'il a Barrage bio-arcanique (W), il tape de plus loin que toi pendant 8 s, 130 de portée en plus au rang 1. Recule, ou camoufle-toi et attends qu'il retombe.",
       "Limon du Néant (E) laisse une traînée qui ralentit pendant 3 s. Ne la traverse pas pour finir un trade : contourne-la par le côté."
     ],
@@ -47,7 +47,7 @@
     "Il lance son W : Embuscade et attends 8 s sous camouflage (Wunonn), puis sors sur lui avec la vitesse d'attaque."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : W terminé, Kog'Maw sous la moitié de sa vie, contrôle de ton support sur lui. Embuscade, autos, Dose de venin (W) sur sa fuite, Contamination : sans dash, il ne fuit qu'à pied.",
+    "Niveaux 3 à 5 : W terminé, Kog'Maw sous la moitié de sa vie, contrôle de ton support sur lui. Embuscade, autos, Dose de venin (W) sur sa fuite, Contamination : sans dash, il ne fuit qu'à pied ou au Saut éclair.",
     "Niveau 6 : W terminé et son support loin. Embuscade sur le flanc, Panique à 850 de portée. Recule ensuite de son corps : il explose 4 s après sa mort."
   ],
   "enemyPlan": "Kog'Maw veut trader pendant son Barrage bio-arcanique : 8 s où il tape de plus loin que toi, avec des dégâts sur tes PV max. Il réduit ton armure avec Bave caustique et te ralentit avec Limon du Néant. Au 6, il finit les cibles basses de très loin avec Artillerie vivante. Il n'a aucun dash et compte sur son support pour le protéger.",
@@ -76,12 +76,12 @@
       "a": "Tu recules, ou Embuscade et tu attends 8 s sous camouflage qu'il retombe (Wunonn). Ensuite, sors sur lui : sans W, il tape de moins loin que toi."
     },
     {
-      "q": "Tu viens de le tuer. Pourquoi reculer ?",
-      "a": "Surprise d'Icathia (P) : il reste 4 s actif après sa mort, puis explose en dégâts bruts autour de lui."
+      "q": "Tu viens de tuer Kog'Maw et une cible basse reste à côté de son corps. Que fais-tu ?",
+      "a": "Recule d'abord de son corps : Surprise d'Icathia (P) le garde actif 4 s après sa mort, puis il explose en dégâts bruts autour de lui. Reviens sur la cible ensuite, sous Embuscade si le kill te l'a rendue."
     },
     {
-      "q": "Niveau 6, tu es sous 40 % de tes PV max et tu farmes. Quel danger ?",
-      "a": "Artillerie vivante (R) : elle tire de très loin, et ses dégâts doublent sous 40 % des PV max. Recule hors de portée avant de reprendre le farm."
+      "q": "Niveau 6, tu es sous 40 % de tes PV max et tu farmes. Que fais-tu ?",
+      "a": "Recule hors de portée d'Artillerie vivante (R) avant de reprendre le farm : elle tire de très loin, et ses dégâts doublent sous 40 % des PV max."
     }
   ],
   "sources": [

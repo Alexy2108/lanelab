@@ -11,7 +11,7 @@
     "Barrage de plomb (R) : sors du cône par le côté. Un étourdissement de ton support le coupe, tes Pyromâcheurs non.",
     "Pluie de balles (E) partie, 18 s au rang 1 : plus de ralentissement. Trade au minigun, l'échange long est pour toi."
   ],
-  "danger": "Doublé (Q) sur un sbire bas à côté de toi : le rebond te touche en coup critique. Au 6, Barrage de plomb (R) canalise 3 s en cône et vide ta barre si tu restes dedans.",
+  "danger": "Doublé (Q) qui tue un sbire bas devant toi : le rebond te touche en coup critique. Au 6, Barrage de plomb (R) canalise 3 s en cône et vide ta barre si tu restes dedans.",
   "window": "Pluie de balles (E) partie : 18 s au rang 1 sans ralentissement. Barrage de plomb (R) lancé ou coupé : 120 s au rang 1. Minigun sur elle, l'échange long est pour toi.",
   "setup": {
     "runes": "tempo-inspiration",
@@ -43,7 +43,7 @@
   "trading": [
     "Échange court perdant : elle place une auto sur une nouvelle cible (Cœur volage, P) avec Doublé, puis recule. Ne la poursuis pas au minigun, tu n'atteins pas ses 550.",
     "Échange long gagnant : le bonus de Cœur volage ne revient que quand elle change de cible. Quand ton support engage, reste sur elle au minigun : ta vitesse d'attaque monte, ses dégâts non.",
-    "Pluie de balles partie (18 s au rang 1) : son support n'a plus de ralentissement pour engager. Avance et roquettes sur elle à chaque last-hit.",
+    "Pluie de balles partie (18 s au rang 1) : elle n'a plus de ralentissement pour préparer l'engage de son support. Avance et roquettes sur elle à chaque last-hit.",
     "Doublé a un cooldown court (7 s au rang 1). Avant chaque last-hit, regarde quels sbires bas sont entre elle et toi, et décale-toi hors de leur axe."
   ],
   "killWindow": [

@@ -23,7 +23,7 @@
     "early": [
       "Niveau 1 : Œil du cyclone (E) protège son ADC et lui donne de l'AD pendant 4 s. Ne trade pas contre lui sous ce bouclier : Panache (Q) quand il est tombé.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Janna n'a pas d'engage, mais Vent hurlant (Q) coupe le tien. Si ton support engage, suis-le seulement après la tornade.",
-      "Niveau 3 : Tourbillon de lame (W) détruit la tornade de Vent hurlant. Garde-le pour elle : tornade bloquée, plus de projection jusqu'à son cooldown, et Janna est fragile.",
+      "Niveau 3 : Tourbillon de lame (W) détruit la tornade de Vent hurlant. Garde-le pour elle : tornade bloquée, plus de projection jusqu'à la fin de son cooldown, et Janna est fragile.",
       "Elle peut charger sa tornade jusqu'à 3 s pour une projection plus longue. Quand tu la vois grossir, sors de son axe ou garde ton W pour le moment où elle part."
     ],
     "mid": [
@@ -33,14 +33,14 @@
       "Œil du cyclone peut aussi protéger sa tour et lui donner de l'AD. Pas de plongée sous tour quand son bouclier est disponible."
     ],
     "late": [
-      "En teamfight, elle garde Mousson pour ta Gâchette. Attends qu'elle la lance sur ton engage, ou entre par un côté éloigné d'elle, à plus de 875.",
+      "En teamfight, elle garde Mousson pour ta Gâchette. Attends qu'elle la lance sur ton engage, ou entre par un côté éloigné d'elle, hors de la zone de Mousson (700 autour d'elle).",
       "Tant qu'elle a sa tornade et son ultime, le fight se joue à distance : monte ton S au Panache sur leur frontline et attends qu'elle utilise ses sorts."
     ]
   },
   "trading": [
     "Trade court au Panache sur l'ADC quand Œil du cyclone est parti. Sous bouclier, il gagne de l'AD : ne lui offre pas un échange d'autos.",
     "Alizé (W) est ciblé et ralentit 2 s. Pas d'all-in pendant ce ralentissement : sa tornade peut te cueillir avant que tu l'atteignes.",
-    "Tornade bloquée par ton Tourbillon : plus de projection avant son cooldown. All-in sur Janna, plus fragile que son ADC.",
+    "Tornade bloquée par ton Tourbillon : plus de projection avant la fin de son cooldown. All-in sur Janna, plus fragile que son ADC.",
     "Si elle lance sa tornade sur la vague pour pousser, c'est ta fenêtre de trade avant son retour."
   ],
   "killWindow": [
@@ -60,7 +60,7 @@
   ],
   "quiz": [
     { "q": "Niveau 6, rang S, Janna a encore Mousson (R). Tu lances la Gâchette ?", "a": "Non : Mousson te repousse jusqu'à 875 et coupe tes tirs, et ton Tourbillon ne la bloque pas. Laisse ton support engager, puis entre quand elle a utilisé son ultime." },
-    { "q": "Avant le 6, comment rendre Janna vulnérable ?", "a": "Bloque Vent hurlant (Q) avec Tourbillon de lame (W). Sans tornade, elle n'a plus de projection avant son cooldown : all-in sur elle ou sur son ADC." },
+    { "q": "Avant le 6, comment rendre Janna vulnérable ?", "a": "Bloque Vent hurlant (Q) avec Tourbillon de lame (W). Sans tornade, elle n'a plus de projection avant la fin de son cooldown : all-in sur elle ou sur son ADC." },
     { "q": "Ton support engage, Janna répond avec Mousson (R). Que fais-tu ?", "a": "Tu entres : 130 s au rang 1 sans ultime. Charge sauvage (E) sur leur ADC, Gâchette pendant la ruée, Tourbillon gardé pour sa tornade." }
   ],
   "sources": [

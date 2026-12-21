@@ -8,11 +8,11 @@
   "verdict": "Lux te poke de loin et une Entrave qui touche te coûte 2 s sur place. Bon winrate (53,2 %) : derrière deux sbires elle rate, et chaque raté ouvre ton all-in.",
   "keys": [
     "Garde deux sbires entre Lux et toi : Entrave de lumière (Q) immobilise les deux premiers ennemis touchés, sbires compris.",
-    "Entrave ratée : un peu moins de 10 s sans contrôle dur. Avance, roquettes sur leur ADC, all-in avec ton support.",
+    "Entrave ratée : un peu moins de 10 s sans racine. Avance, roquettes sur leur ADC, all-in avec ton support.",
     "Dès le 6, à bas PV, rentre ou recule hors de sa ligne : Éclat final (R) part de très loin et finit."
   ],
   "danger": "Entrave de lumière (Q) : 2 s sur place, puis Anomalie radieuse (E), les autos de leur ADC et, au 6, Éclat final (R). Sans Saut éclair, une Entrave est souvent un kill.",
-  "window": "Entrave de lumière (Q) ratée : un peu moins de 10 s sans contrôle dur. Roquettes et Zap ! (W) sur leur ADC, all-in si Barrière prismatique (W) est partie.",
+  "window": "Entrave de lumière (Q) ratée : un peu moins de 10 s sans racine. Roquettes et Zap ! (W) sur leur ADC, all-in si Barrière prismatique (W) est partie.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -37,26 +37,26 @@
       "Elle quitte la lane pour poke mid : ping, pousse aux roquettes et prends les plaques. Leur ADC n'a plus de bouclier ni d'Entrave pour te punir."
     ],
     "late": [
-      "En teamfight, elle poke depuis l'arrière avec Entrave, Anomalie et Éclat final. Ta frontline devant toi bloque l'Entrave, qui s'arrête après deux cibles touchées. À bas PV, ne reste pas en ligne derrière tes alliés.",
+      "En teamfight, elle poke depuis l'arrière avec Entrave, Anomalie et Éclat final. Deux alliés devant toi arrêtent l'Entrave, un seul ne suffit pas. À bas PV, ne reste pas en ligne derrière eux : Éclat final les traverse.",
       "Elle n'a aucun dash. Si elle se montre seule sur un flanc, Zap ! (W) puis Pyromâcheurs ! (E) sur son chemin : elle tombe vite, et sa mort relance Enthousiasme ! (P)."
     ]
   },
   "trading": [
     "Elle avance pour une auto après un sort (Illumination) : roquette sur elle et recule. Lux tape à 550, toi à 625 aux roquettes.",
     "Entrave prête : last-hit au minigun derrière deux sbires, et poke leur ADC aux roquettes seulement quand une rangée de sbires te couvre.",
-    "Entrave ratée : trade sur leur ADC pendant un peu moins de 10 s. Si Barrière prismatique est prête, elle le protège : vise d'abord la vague et force-la à lancer son bouclier.",
+    "Entrave ratée : trade sur leur ADC pendant un peu moins de 10 s. Si Barrière prismatique est prête, elle le protège : une roquette d'abord pour faire partir le bouclier (2,5 s), puis ton vrai trade.",
     "Trade perdu : finir un last-hit dans l'Anomalie radieuse. Le ralentissement te garde au milieu de la zone, l'Entrave suivante est facile."
   ],
   "killWindow": [
     "Entrave et Barrière prismatique parties : leur ADC n'a plus de bouclier ni Lux de contrôle dur. Suis l'engage de ton support, Pyromâcheurs sur la cible, Zap !, autos.",
     "Lux avance pour une Anomalie et ton support la contrôle : Pyromâcheurs sous elle, puis toutes tes autos sur elle. Sans dash et fragile, elle meurt avant que son ADC réponde.",
-    "Niveau 6 : elle recule à bas PV. Zap ! pour la ralentir, puis Super roquette de la mort ! (R) de loin : seul Saut éclair la sauve."
+    "Niveau 6 : elle recule à bas PV. Zap ! pour la ralentir, puis Super roquette de la mort ! (R) de loin : elle n'a aucun dash pour l'esquiver."
   ],
   "enemyPlan": "Lux veut t'user avant le premier retour : Anomalie radieuse sur ta position de last-hit, auto pour déclencher Illumination, puis Entrave dès que tu sors de derrière tes sbires. Une Entrave qui touche donne 2 s à son ADC, et dès le 6 Éclat final finit le travail de loin. Contre ton all-in, elle protège son ADC avec Barrière prismatique.",
   "track": [
     {
       "key": "Q",
-      "why": "Prête : deux sbires entre elle et toi. Ratée : un peu moins de 10 s sans contrôle dur, avance et poke."
+      "why": "Prête : deux sbires entre elle et toi. Ratée : un peu moins de 10 s sans racine, avance et poke."
     },
     {
       "key": "R",
@@ -79,7 +79,7 @@
     },
     {
       "q": "Lux rate son Entrave au niveau 3. Que fais-tu ?",
-      "a": "Tu avances : un peu moins de 10 s sans contrôle dur. Roquettes et Zap ! sur leur ADC, all-in avec ton support si Barrière prismatique est déjà partie."
+      "a": "Tu avances : un peu moins de 10 s sans racine. Roquettes et Zap ! sur leur ADC, all-in avec ton support si Barrière prismatique est déjà partie."
     },
     {
       "q": "Niveau 6, tu es à 30 % de PV et Lux n'est plus en vue. Que fais-tu ?",

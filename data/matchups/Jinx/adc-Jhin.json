@@ -27,7 +27,7 @@
       "Niveau 1 : il tire à 550, ton minigun à 525. Passe aux roquettes pour le toucher quand il avance sur un sbire, puis reviens au minigun pour last-hit sans vider ta mana.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : roquettes sur la vague. Sa Grenade dansante (Q) frappe plus fort à chaque ennemi qu'elle tue en rebondissant : ne reste pas au contact de sbires bas en PV.",
       "Niveau 3 : Floraison mortelle n'enracine qu'une cible abîmée par eux depuis moins de 4 s. Après une auto de Jhin ou un sort de son support, change de direction : le tir part après un temps de charge visible.",
-      "Ses pièges-lotus (Public captif, E) deviennent invisibles et ralentissent. Une Balise de contrôle les révèle : pose-la au buisson de lane avant d'y entrer."
+      "Ses pièges-lotus, posés avec Public captif (E), deviennent invisibles et ralentissent. Une Balise de contrôle les révèle : pose-la au buisson de lane avant d'y entrer."
     ],
     "mid": [
       "Niveau 6 : Rappel de rideau (R) tire 4 balles de très loin, chacune ralentit et la 4e est un coup critique. À bas PV, ne recule pas en ligne droite : la balle s'arrête au premier champion, reste derrière un allié.",
@@ -41,7 +41,7 @@
     ]
   },
   "trading": [
-    "Compte ses balles : après la 4e, il recharge 2,5 s. Roquettes ou trois autos au minigun puis roquette pendant ce temps, et recule avant la fin du rechargement.",
+    "Compte ses balles : après la 4e, il recharge 2,5 s. Une ou deux roquettes sur lui pendant ce temps, puis recule avant la fin du rechargement.",
     "4e balle chargée, il avance pour la placer. Reste à portée de roquettes, hors de ses 550, et touche-le quand il vient last-hit.",
     "Floraison mortelle en cooldown (12 s) : c'est le moment de pousser la vague aux roquettes et de lui refuser des sbires.",
     "Trade perdu : rester au milieu de tes sbires bas en PV pendant qu'il lance Grenade dansante. Elle rebondit sur jusqu'à trois autres ennemis et grossit à chaque mort."
@@ -81,7 +81,7 @@
     },
     {
       "q": "Jhin canalise Rappel de rideau loin derrière son équipe. Quelle chance as-tu ?",
-      "a": "Il ne peut pas bouger sans arrêter son ultime. S'il est déjà entamé, Zap ! et Super roquette de la mort le touchent sans qu'il puisse l'éviter, sauf au Saut éclair."
+      "a": "Il ne peut pas bouger sans arrêter son ultime. S'il est déjà entamé, Zap ! puis Super roquette de la mort : soit il les prend, soit il coupe son ultime pour les esquiver."
     }
   ],
   "sources": [
@@ -90,6 +90,7 @@
     "emiru-jinx-to-diamond-guide",
     "lol-wiki-jhin",
     "lol-wiki-control-ward",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
   ]
 }

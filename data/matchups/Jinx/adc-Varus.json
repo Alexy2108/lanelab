@@ -32,7 +32,7 @@
     "mid": [
       "Niveau 6 : Chaîne corruptrice (R) part de loin, traverse les sbires et enracine 2 s le premier champion touché. À distance, tu as le temps de partir de côté. De près, c'est Saut éclair.",
       "La chaîne se propage : un allié qui reste 2 s près du champion enraciné l'est à son tour. Si ton support se fait prendre, écarte-toi tout de suite, puis roquettes sur Varus s'il avance.",
-      "Si leur support a aussi un contrôle dur, prends Purge à la place de Barrière : elle enlève l'enracinement de la chaîne, et les Meurtrissures qu'elle pose pendant ce temps ne viennent pas.",
+      "Si leur support a aussi un contrôle dur, prends Purge à la place de Barrière dès la sélection, comme le dit le guide : elle enlève l'enracinement de la chaîne.",
       "Niveau 9 : Flip flap ! est maxé, tes roquettes portent à 725, bien plus que ses 575. Il ne lui reste que sa flèche et sa pluie pour répondre : poke-le à chaque last-hit et prends les plaques."
     ],
     "late": [
@@ -78,8 +78,8 @@
       "a": "Tu pars de côté, pas en arrière : la flèche traverse les sbires et porte plus loin en chargeant. Pendant la charge, il est ralenti et ne peut pas attaquer."
     },
     {
-      "q": "Tu as deux Meurtrissures sur toi. Pourquoi reculer ?",
-      "a": "À 3, sa flèche, sa pluie ou sa chaîne les fait exploser selon tes PV max. Elles durent 6 s : recule hors de ses 575 le temps qu'elles tombent."
+      "q": "Varus t'a posé deux Meurtrissures et sa flèche est prête. Que fais-tu ?",
+      "a": "Recule hors de ses 575 : une auto de plus fait 3, et sa flèche, sa pluie ou sa chaîne les fait exploser selon tes PV max. Elles durent 6 s : reviens quand elles sont tombées."
     },
     {
       "q": "Ton support vient de prendre Chaîne corruptrice à côté de toi. Que fais-tu ?",

@@ -4131,6 +4131,19 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "ugg-milio-support-26-24",
+    "title": "U.GG : Milio support, build et ordre des sorts (Émeraude+, patch 26.24)",
+    "url": "https://u.gg/lol/champions/Milio/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-patch-26-22-notes",
     "title": "Patch 26.22 Notes – League of Legends (U.GG)",
     "url": "https://u.gg/lol/news/patch-26-22-official-notes-league-of-legends",
@@ -4348,6 +4361,29 @@
     "kind": "wiki",
     "champions": [
       "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-braum-glacial-fissure-data",
+    "title": "Template:Data Braum/Glacial Fissure (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Braum/Glacial_Fissure",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-braum-unbreakable-data",
+    "title": "Template:Data Braum/Unbreakable (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Braum/Unbreakable",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -4673,6 +4709,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "wiki-leona-shield-of-daybreak",
+    "title": "Template:Data Leona/Shield of Daybreak (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Leona/Shield_of_Daybreak",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-leona-zenith-blade",
     "title": "Template:Data Leona/Zenith Blade (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Leona/Zenith_Blade",
@@ -4944,6 +4991,32 @@
     "note": "2026-10, patch 26.24"
   },
   {
+    "id": "wiki-rell-crash-down",
+    "title": "Template:Data Rell/Ferromancy: Crash Down (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Rell/Ferromancy:_Crash_Down",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-rell-mount-up",
+    "title": "Template:Data Rell/Ferromancy: Mount Up (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Rell/Ferromancy:_Mount_Up",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-10, patch 26.24"
+  },
+  {
     "id": "wiki-renata-bailout",
     "title": "Template:Data Renata Glasc/Bailout (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Renata_Glasc/Bailout",
@@ -5132,6 +5205,19 @@
     "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Shen/Stand_United",
     "kind": "wiki",
     "champions": [
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-shield",
+    "title": "Shield (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Shield",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
       "Samira",
       "Jinx"
     ],
@@ -5415,6 +5501,19 @@
     "kind": "wiki",
     "champions": [
       "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-zeri-patch-history",
+    "title": "Zeri/Patch history (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Zeri/Patch_history",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"

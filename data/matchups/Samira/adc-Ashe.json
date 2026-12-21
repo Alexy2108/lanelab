@@ -7,7 +7,7 @@
   "difficulty": 4,
   "verdict": "Lane dure : 600 de portée et chaque auto te ralentit. Survis jusqu'au 3 et au 6, puis all-in : sans dash, elle meurt, et ton winrate est bon (53,9 %).",
   "keys": [
-    "Ne conteste pas les niveaux 1 et 2 aux autos : farm au Panache (Q), perds un sbire plutôt que des PV, et attends ton Tourbillon.",
+    "Ne conteste pas les niveaux 1 et 2 aux autos : farme au Panache (Q), perds un sbire plutôt que des PV, et attends ton Tourbillon.",
     "Dès le 6, garde Tourbillon de lame (W) pour Flèche de cristal enchantée (R) : son étourdissement coupe ta Gâchette.",
     "Entre quand Salve (W) vient de partir sur ta vague ou ton support : 18 s au rang 1 sans son cône ralentissant."
   ],
@@ -21,13 +21,13 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle tape à 600, toi à 500, et chaque auto te ralentit (Tir givrant), ses critiques encore plus. Farm au Panache (Q), ne reste jamais à sa portée pour un sbire.",
+      "Niveau 1 : elle tape à 600, toi à 500, et chaque auto te ralentit (Tir givrant), ses critiques encore plus. Farme au Panache (Q), ne reste jamais à sa portée pour un sbire.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : si son support a un engage, recule derrière ta vague, ses ralentissements t'empêchent de sortir. Si ton support touche le sien, suis-le.",
       "Niveau 3 : Tourbillon de lame (W) détruit Salve (W), ses autos et les volées de Concentration du ranger (Q). C'est ton premier vrai all-in : attends qu'elle lance Salve, puis Charge sauvage (E) sur elle.",
       "Rapace (E) lui montre le buisson de lane et la rivière pendant quelques secondes. N'attends pas dans le buisson pour la surprendre : passe par le côté qu'elle n'a pas éclairé."
     ],
     "mid": [
-      "Niveau 6 : Flèche de cristal enchantée (R), projectile global, étourdit plus longtemps de loin. Garde ton Tourbillon pour elle : bloquée, elle laisse 100 s au rang 1 sans étourdissement.",
+      "Niveau 6 : Flèche de cristal enchantée (R), projectile global, étourdit plus longtemps de loin. Garde ton Tourbillon pour elle : bloquée, Ashe n'a plus d'étourdissement pendant 100 s au rang 1.",
       "Ton all-in passe devant au 6 : rang S monté au Panache et aux autos, puis Charge sauvage et Gâchette infernale (R) pendant la ruée. Elle n'a ni dash ni bouclier pour sortir.",
       "Elle utilise souvent la Flèche pour engager avec son jungler ou avant un dragon. Une fois lancée, force les plaques et le dragon : sans elle, Ashe n'a plus d'engage de loin.",
       "Ses ralentissements ne coupent ni ta Charge sauvage ni ta Gâchette. Ne marche pas vers elle sous ses autos : ruée directe sur elle ou sur un sbire proche, puis tire."

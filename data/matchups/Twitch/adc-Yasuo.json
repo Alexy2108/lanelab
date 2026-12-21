@@ -39,7 +39,7 @@
     ],
     "late": [
       "En teamfight, il attend une projection de son équipe pour Dernier soupir. Reste loin de leur engage sous Embuscade, et sors après son R ou son W.",
-      "Tu le bats plus tard (Wunonn) : à trois objets, Panique le tue depuis 850 de portée, hors de ses dashs, une fois son Mur de vent parti."
+      "Tu le bats plus tard (Wunonn) : à trois objets, Panique le touche depuis 850 de portée, plus loin que ses dashs, une fois son Mur de vent parti."
     ]
   },
   "trading": [
@@ -50,7 +50,7 @@
   ],
   "killWindow": [
     "Niveaux 3 à 5 : rare. Seulement si ton support le contrôle, W parti et Yasuo sous la moitié de sa vie : autos, Dose de venin, Contamination. Sinon, farme.",
-    "Niveau 6 : il a dépensé R et W sur ton support. Embuscade sur le flanc, Panique à 850 de portée, Fatigue s'il se retourne : sans cible à traverser, il ne t'atteint pas."
+    "Niveau 6 : il a dépensé R et W sur ton support. Embuscade sur le flanc, Panique à 850 de portée, Fatigue s'il se retourne : sans cible à traverser, il doit marcher jusqu'à toi."
   ],
   "enemyPlan": "Yasuo veut te tomber dessus par ta vague : Cercle tranchant de sbire en sbire, Tempête d'acier au contact, puis sa tornade ou le contrôle de son support pour Dernier soupir. Son bouclier absorbe ton premier trade, et Mur de vent bloque tes autos, ta Dose de venin et Panique au moment où tu ripostes.",
   "track": [
@@ -74,8 +74,8 @@
   ],
   "quiz": [
     {
-      "q": "Son Mur de vent (W) est levé entre vous. Quel sort passe quand même ?",
-      "a": "Contamination (E) : ce n'est pas un projectile. Tes autos, ta Dose de venin et tes carreaux de Panique sont bloqués pendant 4 s."
+      "q": "Yasuo empoisonné lève Mur de vent (W) entre vous. Que fais-tu ?",
+      "a": "Contamination (E) : ce n'est pas un projectile, elle passe. Ne tire pas dans le mur : tes autos, ta Dose de venin et tes carreaux de Panique y sont bloqués pendant 4 s."
     },
     {
       "q": "Pourquoi éviter de te tenir juste derrière ta vague contre lui ?",
@@ -83,13 +83,14 @@
     },
     {
       "q": "Comment déclencher son bouclier avant ton trade ?",
-      "a": "Une auto suffit : Voie du vagabond (P) le déclenche dès qu'un champion le touche, pour 1 s. Recule, puis trade quand il est parti."
+      "a": "Une auto suffit : Voie du vagabond (P) le déclenche dès qu'un champion le touche, jauge pleine, pour 1 s. Recule, puis trade quand il est parti."
     }
   ],
   "sources": [
     "wunonn-mobafire-twitch-26-06",
     "lolalytics-emerald-plus",
     "lol-wiki-yasuo",
-    "wiki-yasuo-sweeping-blade"
+    "wiki-yasuo-sweeping-blade",
+    "lol-wiki-twitch"
   ]
 }

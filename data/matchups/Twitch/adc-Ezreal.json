@@ -8,7 +8,7 @@
   "verdict": "Lane difficile (Wunonn) : il te poke de loin et sort de ton all-in avec son E. Sur la partie, l'un de tes meilleurs matchups (55 %) : survis, puis dépasse-le.",
   "keys": [
     "Farme derrière tes sbires : Tir mystique (Q) s'arrête sur le premier ennemi touché, et chaque Q réussi baisse ses cooldowns.",
-    "N'all-in qu'après Transfert arcanique (E) : son seul dash, un long cooldown, réduit à chaque Q qui touche.",
+    "N'all-in qu'après Transfert arcanique (E) : sa seule fuite, un long cooldown, réduit à chaque Q qui touche.",
     "Ne lui donne rien avant ton 6 : il gagne la lane, tu gagnes la partie. Farme à distance et laisse la vague venir."
   ],
   "danger": "Te faire user par Tir mystique (Q), puis entrer alors que Transfert arcanique (E) est prêt : il se téléporte hors de ton combo et te finit à distance.",
@@ -23,7 +23,7 @@
     "early": [
       "Niveau 1 : il a 550 de portée en auto comme toi, mais Tir mystique (Q) porte bien plus loin. Last-hit derrière tes sbires : le Q s'arrête sur eux et ne te touche pas.",
       "Course au niveau 2 avec ton support : première vague et les trois premiers sbires de mêlée de la deuxième. S'ils arrivent 2 avant vous, recule : son poke double avec Flux essentiel (W).",
-      "Flux essentiel se colle au premier champion touché, sans s'arrêter sur les sbires, et reste 4 s. Avec l'orbe sur toi, recule hors de sa portée : sa prochaine auto ou son prochain sort la fait exploser.",
+      "Flux essentiel se colle au premier champion touché, sans s'arrêter sur les sbires, et reste 4 s. Avec l'orbe sur toi, recule hors de sa portée : sa prochaine auto ou son prochain sort le fait exploser.",
       "Ne cherche pas à gagner la lane (Wunonn). Premier retour : Dague dentelée ou Pioche vers le Percepteur, et farme sans prendre son poke."
     ],
     "mid": [
@@ -49,8 +49,8 @@
   ],
   "enemyPlan": "Ezreal veut t'user de loin avec Tir mystique et Flux essentiel, sans jamais entrer à ta portée. Chaque Q réussi raccourcit ses cooldowns et lui donne de la vitesse d'attaque. Il garde Transfert arcanique pour sortir de ton all-in, et son ultime pour finir ta fuite ou ta dernière vague à bas PV.",
   "track": [
-    { "key": "E", "why": "Son seul dash, pour fuir ou finir. Parti, il ne peut plus sortir de ton all-in : jusqu'à 26 s au rang 1, moins s'il touche ses Q." },
-    { "key": "Q", "why": "Son poke, toutes les 5,5 s au rang 1. Chaque Q qui touche baisse ses autres cooldowns de 1,5 s." },
+    { "key": "E", "why": "Sa téléportation, pour fuir ou finir. Parti, il ne peut plus sortir de ton all-in : jusqu'à 26 s au rang 1, moins s'il touche ses Q." },
+    { "key": "Q", "why": "Son poke, toutes les 5,5 s au rang 1. Chaque Q qui touche baisse tous ses cooldowns de 1,5 s." },
     { "key": "R", "why": "Global, après 1 s de lancement. À bas PV, ne reste pas en lane tant qu'il l'a." }
   ],
   "mistakes": [
@@ -61,7 +61,7 @@
   "quiz": [
     {
       "q": "Ezreal vient d'utiliser Transfert arcanique (E) pour poke. Que fais-tu ?",
-      "a": "Tu trades ou tu all-in : son seul dash est en cooldown, jusqu'à 26 s au rang 1 moins 1,5 s par Q qui touche. Embuscade, sors au contact, Dose de venin pour le ralentir."
+      "a": "Tu trades ou tu all-in : sa seule fuite est en cooldown, jusqu'à 26 s au rang 1 moins 1,5 s par Q qui touche. Embuscade, sors au contact, Dose de venin pour le ralentir."
     },
     {
       "q": "Pourquoi farmer derrière tes sbires contre lui ?",
