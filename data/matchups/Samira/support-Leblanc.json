@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Leblanc",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (65,7 % sur peu de parties) : rien chez elle ne coupe ta Gâchette, et elle est fragile. Son burst fait mal tôt : punis chaque Distorsion.",
+  "keys": [
+    "Elle saute sur vous avec Distorsion (W) : tape-la tout de suite, elle repart à son point de départ dans les 4 s.",
+    "Reste derrière tes sbires : Chaînes éthérées (E) s'accrochent au premier ennemi touché. Ton Tourbillon les détruit.",
+    "Distorsion utilisée et retour fait : elle n'a plus de dash. Entre sur elle avec ton support."
+  ],
+  "danger": "Chaînes éthérées (E) : 1,5 s de lien, puis 1,5 s de racine. Elle ne coupe pas ta Gâchette, mais ta Charge sauvage ne part plus, et son burst tombe avec Embrasement.",
+  "window": "Distorsion (W) utilisée et retour consommé, ou 4 s écoulées : un peu moins de 15 s au rang 1 sans dash. Chaînes ratées en plus : elle n'a plus rien contre ton entrée.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "runesNote": "Plaque d'os contre son burst Distorsion, Chaînes, Sceau : elle joue Électrocution et Embrasement (u.gg, 26.24).",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle prend Distorsion (W), un saut de 600 qui tape en zone à l'arrivée, puis un retour au point de départ dans les 4 s. Ne reste pas au contact de ton support : elle veut vous toucher tous les deux.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : elle ajoute Chaînes éthérées (E). Saut, chaîne, autos, Embrasement : c'est son kill. Reste derrière ta vague, les Chaînes s'accrochent au premier ennemi touché.",
+      "Niveau 3 : Sceau de malveillance (Q), un projectile ciblé qui te marque 3,5 s. N'importe quel autre sort fait exploser la marque. Tourbillon de lame (W) détruit le Sceau et les Chaînes en vol : garde-le pour les Chaînes.",
+      "Quand elle saute sur toi, elle est à portée de tout : auto, Panache (Q), et Charge sauvage (E) à travers elle si ton support suit. Elle est fragile : beaucoup de LeBlanc repartent aussitôt, et leur saut est alors en cooldown."
+    ],
+    "mid": [
+      "Niveau 6 : Imitation (R) relance un de ses sorts, 45 s de cooldown au rang 1. Souvent un deuxième saut, pour le burst ou pour fuir, parfois une deuxième chaîne. Avant d'entrer, compte deux sauts possibles, pas un.",
+      "Image miroir (P) : sous 40 % de PV, elle disparaît 1 s et laisse un double qui ne fait aucun dégât. Ne lance pas ta Charge sauvage sur le premier corps venu : attends de voir laquelle des deux lance un sort.",
+      "Aucun de ses sorts ne coupe ta Gâchette : ses Chaînes immobilisent, elles n'étourdissent pas. Au contact et au rang S, tire. Ce que la racine bloque, c'est ta Charge sauvage : entre d'abord, Gâchette ensuite.",
+      "Elle roam vers le mid dès que la vague est poussée. Quand elle disparaît, ping, pousse avec ton support et prends les plaques : leur ADC n'a plus son burst à côté de lui."
+    ],
+    "late": [
+      "En teamfight, elle cherche un carry à l'écart : saut, Sceau, Chaînes. Reste près de ta frontline avant ton entrée, Tourbillon gardé pour les Chaînes, puis entre quand elle a sauté sur un autre.",
+      "Elle a très peu de PV et rien pour arrêter tes tirs : si elle saute dans ton équipe pendant ta Gâchette, elle meurt ou repart. Un kill sur elle recharge ta Charge sauvage pour aller sur leur ADC."
+    ]
+  },
+  "trading": [
+    "Punis chaque Distorsion : dès qu'elle atterrit, auto et Panache. Si elle revient à son point de départ, elle n'a plus de saut pendant un peu moins de 15 s au rang 1 : avance sur la vague et sur son ADC.",
+    "Chaînes accrochées : tu as 1,5 s pour casser le lien en t'éloignant d'elle. Charge sauvage à travers un sbire du côté opposé, ou marche hors de portée. Ne te bats pas à l'intérieur du lien.",
+    "Marque du Sceau sur toi : pendant 3,5 s, n'importe lequel de ses sorts la fait exploser. Recule hors de portée de son saut le temps qu'elle disparaisse.",
+    "Elle tape à 525, toi à 500 : pas de duel d'autos à distance tant que son saut est disponible. Tes bons trades commencent quand elle vient de sauter."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : elle saute sur vous et ton support l'étourdit avant son retour. Auto, Charge sauvage, Panache, auto : elle ne peut pas réactiver son saut, et elle meurt très vite.",
+    "Niveau 6 : Distorsion et Imitation utilisées, ou Chaînes détruites par ton Tourbillon. Rang S, Charge sauvage sur elle ou sur son ADC, Gâchette pendant la ruée. Garde Barrière pour son Embrasement.",
+    "Elle revient de roam sans Saut éclair ou à mi-vie : engage dès qu'elle passe devant sa vague, avant qu'elle ait pu placer ses Chaînes."
+  ],
+  "enemyPlan": "LeBlanc veut te tuer en un combo avant le niveau 6 : elle saute sur toi avec Distorsion, accroche ses Chaînes, pose le Sceau, met Embrasement et repart à son point de départ pendant que son ADC finit. Elle attend que tu sois à découvert ou que ton Tourbillon soit en cooldown. Ensuite elle roam au mid et revient avec Imitation pour un deuxième saut.",
+  "track": [
+    { "key": "W", "why": "Son entrée et sa fuite. Utilisée et retour fait : un peu moins de 15 s au rang 1 sans dash, c'est ta fenêtre." },
+    { "key": "E", "why": "Lien de 1,5 s puis racine de 1,5 s : ta Charge sauvage ne part plus. Ton Tourbillon les détruit en vol." },
+    { "key": "R", "why": "Relance un de ses sorts : deuxième saut ou deuxième chaîne. 45 s au rang 1 : vérifie-le avant d'entrer." }
+  ],
+  "mistakes": [
+    "Rester au contact de ton support quand elle a Distorsion : son saut vous touche tous les deux et lance son burst.",
+    "Te battre à l'intérieur du lien des Chaînes au lieu de t'éloigner : racine, puis tout leur duo sur toi.",
+    "Dépenser Charge sauvage sur son double quand elle passe sous 40 % de PV."
+  ],
+  "quiz": [
+    { "q": "LeBlanc saute sur toi avec Distorsion (W). Que fais-tu ?", "a": "Tu la tapes tout de suite : auto, Panache, et Charge sauvage à travers elle si ton support la contrôle. Elle a 4 s pour repartir à son point de départ. Ensuite, un peu moins de 15 s au rang 1 sans saut." },
+    { "q": "Ses Chaînes éthérées (E) t'accrochent. Que fais-tu ?", "a": "Tu t'éloignes d'elle pour casser le lien avant 1,5 s : Charge sauvage à travers un sbire du côté opposé, ou à pied. Sinon racine de 1,5 s : elle ne coupe pas ta Gâchette, mais elle bloque ta ruée." },
+    { "q": "Quels sorts de LeBlanc coupent ta Gâchette infernale (R) ?", "a": "Aucun. Ses Chaînes immobilisent sans étourdir, et une racine ne coupe pas la Gâchette. Si tu es au contact avec le rang S, tire : c'est elle qui doit fuir." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-leblanc",
+    "ugg-leblanc-support-26-24",
+    "lol-wiki-root",
+    "wiki-samira-blade-whirl"
+  ]
+}

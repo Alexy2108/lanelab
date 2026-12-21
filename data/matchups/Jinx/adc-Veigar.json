@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Veigar",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée (50,2 %) : avant le 6 il est faible et sans dash, mais sa cage t'étourdit et son ultime achève. Prends de l'avance tôt.",
+  "keys": [
+    "Profanation (E) : seul le bord de la cage étourdit. Dedans, tu bouges et tu tires : reste au milieu, esquive Matière noire (W).",
+    "Niveaux 1 et 2 : il n'a ni cage ni dash. Roquette sur lui à chaque last-hit, et suis l'engage de ton support.",
+    "Dès le 6, sous la moitié de tes PV, sors de ses 650 : Explosion primordiale (R) frappe plus fort sur tes PV manquants."
+  ],
+  "danger": "Profanation (E) sur toi après un contrôle de son support : le bord étourdit 1,5 s au rang 1, Matière noire (W) tombe, puis Explosion primordiale (R) achève.",
+  "window": "Cage lancée : 20 s au rang 1 sans contrôle, et il joue le plus souvent Téléportation, pas Barrière. Zap ! (W), Pyromâcheurs ! (E) sur son chemin, all-in.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Gueule de Malmortius en 4e ou 5e objet si Veigar est en avance : ses cumuls montent toute la partie et son combo magique te tue avant que tu tapes."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550, tes roquettes à 625. Coup malin (Q) part à près de 1 000 et touche les deux premiers ennemis : un seul sbire devant toi ne suffit pas. Deux sbires entre vous, ou un pas de côté.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il farme au Coup malin et pousse lentement. Pousse aux roquettes, prends le 2 en premier et place une roquette sur lui à chaque last-hit.",
+      "Niveau 2 : Matière noire (W), une zone qui tombe après un peu plus d'une seconde. Pas de côté dès que le cercle apparaît. Profanation (E) n'arrive qu'au niveau 3 dans l'ordre le plus joué : avant, il n'a aucun contrôle.",
+      "Pouvoir maléfique phénoménal (P) : chaque sort qui touche un champion lui donne 1 de puissance pour toute la partie, une élimination 5. Esquiver ses sorts, c'est aussi freiner sa fin de partie. Ne lui donne pas le premier sang."
+    ],
+    "mid": [
+      "Niveau 6 : Explosion primordiale (R) est ciblée, à 650, et ses dégâts montent jusqu'au double selon tes PV manquants. Sous la moitié de tes PV, sors de sa portée ou rentre, et garde Barrière pour elle.",
+      "Son ultime a 120 s de cooldown au rang 1. Lancé sur ton support ou pour finir ailleurs, il te laisse deux minutes sans exécution : dès que la cage part aussi, joue en avant avec ton support.",
+      "Il joue Téléportation dans 81 % des parties sur op.gg : rien pour survivre à un all-in, mais il revient vite en lane. Le forcer à rentrer ne te donne pas la vague : prends plutôt les plaques tout de suite.",
+      "Dragon : il pose la cage à l'entrée de la rivière. Ne traverse jamais le bord pour suivre un fight : elle tombe au bout de 3 s. Attends, ou fais le tour, et tape aux roquettes ce qui est à portée."
+    ],
+    "late": [
+      "En teamfight, il veut la cage sur toi, puis Matière noire, Coup malin et l'ultime : avec ses cumuls, un seul combo te tue. La cage met une demi-seconde à se fermer : garde Saut éclair pour sortir de la zone avant.",
+      "Cage posée ailleurs : il n'a plus rien pour arrêter ce qui vient sur lui. Sans dash et fragile, il tombe vite : Zap ! (W) pour le ralentir, roquettes, et sa mort relance Enthousiasme ! (P).",
+      "Reste à plus de 650 de lui tant que son ultime est prêt : c'est sa portée, et tes roquettes portent à 725 au rang 5. Ne tire pas la Super roquette de la mort ! (R) de près : garde-la pour le finir quand il recule."
+    ]
+  },
+  "trading": [
+    "Bon trade : il avance pour un last-hit. Roquette sur lui (625 contre ses 550 d'auto), puis un pas en arrière ou de côté avant le Coup malin suivant, toutes les 6 s au rang 1.",
+    "Matière noire met plus d'une seconde à tomber : ne finis pas ton auto dans le cercle. Bouge, puis reprends ton trade. Son cooldown part de 8 s (wiki) et baisse avec ses cumuls : plus la partie avance, plus elle revient vite.",
+    "Cage prête, dès le niveau 3 : last-hit au minigun derrière deux sbires, et ne trade que loin de son support. Cage autour de toi : ne marche plus vers le bord, tire depuis le milieu sur ce qui est à portée.",
+    "Trade perdu : échanger des autos sous la moitié de tes PV après son 6. Il n'a pas besoin de gagner le trade, seulement de te garder à 650 pour l'ultime."
+  ],
+  "killWindow": [
+    "Niveaux 1 et 2 : ni cage, ni dash, et le plus souvent pas de Barrière. Si ton support engage, suis : Pyromâcheurs ! (E) sur la cible, Zap ! (W), autos au minigun.",
+    "Cage partie (20 s au rang 1) et pas de Saut éclair : Zap ! pour le ralentir, Pyromâcheurs sur son chemin de retraite, roquettes puis minigun. Il n'a rien pour sortir de l'enracinement.",
+    "Au 6 : il recule à bas PV vers sa tour. Zap ! puis Super roquette de loin : sans dash, il ne l'évite qu'au Saut éclair ou derrière son support."
+  ],
+  "enemyPlan": "Veigar veut farmer au Coup malin, te toucher à chaque sort pour empiler sa puissance et atteindre le 6 sans mourir. Dès le niveau 3, il attend un contrôle de son support ou un pas de trop pour poser la cage sur toi : étourdissement sur le bord, Matière noire, puis Explosion primordiale. Plus la partie dure, plus ce combo tue d'un coup.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Prête : deux sbires entre vous, loin de son support. Lancée : 20 s au rang 1 sans contrôle ni défense, all-in avec ton support."
+    },
+    {
+      "key": "R",
+      "why": "Dès le 6 : exécution ciblée à 650. Sous la moitié de tes PV, sors de sa portée. Partie : 120 s au rang 1."
+    },
+    {
+      "key": "W",
+      "why": "Zone retardée, ses plus gros dégâts. Un pas de côté l'évite, sauf si un contrôle te retient ou si tu colles au bord de la cage."
+    }
+  ],
+  "mistakes": [
+    "Courir hors de la cage par réflexe : tu traverses le bord, étourdissement, et Matière noire tombe. Reste au milieu et tire.",
+    "Te croire à l'abri derrière un seul sbire : Coup malin touche les deux premiers ennemis. Chaque touche lui donne de la puissance pour toute la partie.",
+    "Rester en lane à 40 % de PV après son 6 : Coup malin puis Explosion primordiale te finissent, même sans cage."
+  ],
+  "quiz": [
+    {
+      "q": "La cage de Veigar se ferme autour de toi. Que fais-tu ?",
+      "a": "Tu restes au milieu : seul le bord étourdit (1,5 s au rang 1). À l'intérieur, tu bouges et tu tires. Un petit pas de côté pour Matière noire, et la cage tombe au bout de 3 s."
+    },
+    {
+      "q": "Niveau 2, ton support engage sur Veigar. A-t-il de quoi se défendre ?",
+      "a": "Presque rien : dans l'ordre de sorts le plus joué, la cage n'arrive qu'au niveau 3, il n'a aucun dash et joue le plus souvent Téléportation au lieu de Barrière. Suis : Pyromâcheurs, Zap !, autos."
+    },
+    {
+      "q": "Niveau 6, tu es à 45 % de PV face à lui. Quel est le risque ?",
+      "a": "Explosion primordiale : ciblée, 650 de portée, des dégâts qui montent jusqu'au double avec tes PV manquants. Sors de sa portée ou rentre, et garde Barrière pour elle."
+    }
+  ],
+  "sources": [
+    "lol-wiki-veigar",
+    "wiki-veigar-event-horizon",
+    "opgg-veigar-adc-26-24",
+    "metabot-veigar-tips-bot-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

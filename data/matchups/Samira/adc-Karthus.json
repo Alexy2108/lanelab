@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Karthus",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (42,2 % sur peu de parties) : il te poke sans arrêt et finit au Requiem. Mais ni contrôle dur ni dash : ton all-in passe.",
+  "keys": [
+    "Farme au milieu de tes sbires : Dévastation (Q) fait double dégâts quand elle ne touche qu'une cible.",
+    "All-in avec ton support dès le niveau 2 : rien chez lui ne coupe ta Charge sauvage ni ta Gâchette.",
+    "Après l'avoir tué, sors de sa zone : il lance encore ses sorts 7 s, Souillure (E) allumée."
+  ],
+  "danger": "Dévastation (Q) à répétition loin de tes sbires, puis Requiem (R) : 3 s de canalisation et des dégâts où que tu sois. Barrière en réponse.",
+  "window": "Niveau 2 si ton support engage, puis au 6 avec le rang S. Mur de douleur (W) posé (15 s) ou Fatigue utilisée (240 s) : il n'a plus rien pour ralentir ton entrée.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes : tous ses dégâts sont magiques. Gueule de Malmortius à la place de l'Arc-bouclier immortel si leur équipe a un autre burst magique."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Dévastation (Q) porte à 875 et explose après une demi-seconde environ. Elle fait double dégâts quand elle ne touche qu'une cible : farme au milieu de tes sbires et change de direction dès que le cercle apparaît.",
+      "Ton Panache (Q) porte à 950, plus loin que sa Dévastation : touche-le quand il s'avance pour poker. Aucun de ses sorts n'est un projectile, ton Tourbillon de lame (W) n'en bloque aucun : garde-le pour son support.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il pousse vite avec ses Q. Si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto : Karthus n'a ni dash ni contrôle dur.",
+      "Mur de douleur (W) te ralentit fort quand tu le traverses et baisse ta résistance magique. Il le pose pour préparer ses Q ou quand tu entres. Ce n'est pas un obstacle : traverse-le avec ta Charge sauvage, pas à pied."
+    ],
+    "mid": [
+      "Niveau 6 : Requiem (R), 3 s de canalisation puis des dégâts magiques sur tous les champions ennemis, où qu'ils soient. Après chaque trade, regarde tes PV : trop bas, tu rentres. Barrière lancée pendant la canalisation absorbe le coup.",
+      "Déni de mort (P) : mort, il reste 7 s sur place, impossible à cibler, et lance ses sorts gratuitement, Souillure (E) allumée autour de lui (550). Le kill recharge ta Charge sauvage : sors de sa zone ou va sur son support.",
+      "Il joue Fatigue : elle réduit tes dégâts au moment où tu entres. S'il l'utilise sur un trade, note l'heure, 240 s de cooldown. L'all-in suivant, avant un dragon, se joue sans elle.",
+      "Requiem a 200 s de cooldown au rang 1. S'il vient de le lancer sur une autre lane, tu peux rester avec peu de PV et forcer le 2v2 : il n'a plus de quoi finir de loin."
+    ],
+    "late": [
+      "En teamfight, il marche dans la mêlée avec Souillure et accepte de mourir. Fragile, sans dash, sans contrôle dur : c'est un bon premier reset. Mort, il n'est plus ciblable : Charge sauvage rechargée sur la cible suivante, hors de sa zone.",
+      "Garde Barrière pour Requiem : il peut le lancer mort, dans les 4 premières secondes de son passif. Après ta chaîne de resets, ne poursuis pas à bas PV, il te faut un bouclier ou assez de PV pour le tenir."
+    ]
+  },
+  "trading": [
+    "Bon trade : il s'avance pour poker et son Q rate. Panache à 950, puis reviens dans tes sbires. Son auto porte à 450, la tienne à 500 : il ne trade jamais aux autos.",
+    "Mauvais trade : t'arrêter pour un last-hit à l'écart de ta vague. Dévastation n'a presque pas de cooldown et double ses dégâts sur une cible sans rien autour.",
+    "Reste en mouvement pendant ton combo : il pose ses Q sous tes pieds et allume Souillure dès que tu arrives au contact. Chaque Q esquivé est une grosse part de sa réponse en moins.",
+    "Mur de douleur posé pour un trade ou pour farmer : 15 s de cooldown. Sans mur, il ne lui reste que Fatigue pour ralentir ton entrée."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : ton support le contrôle, ou il s'avance alors que son mur est en cooldown. Auto, Charge sauvage, Panache, auto. Il ne sort qu'au Saut éclair, et Fatigue ne fait que retarder le kill si ton support suit.",
+    "Niveau 6 : rang S monté au Panache, Charge sauvage sur lui, Gâchette pendant la ruée. Rien ne la coupe chez lui. Garde Barrière pour le Requiem qu'il lance en mourant.",
+    "Il canalise Requiem à portée de ta Charge sauvage : pendant 3 s, il ne peut ni bouger ni lancer un sort. Entre tout de suite si tes PV tiennent le Requiem."
+  ],
+  "enemyPlan": "Karthus veut te chasser de ta vague à coups de Dévastation, pousser sous ta tour et t'user jusqu'à mi-vie. Quand tu entres, il pose Mur de douleur, lance Fatigue et allume Souillure : même mort, il continue 7 s. Au 6, il regarde tes PV après chaque trade et lance Requiem pour finir, sur ta lane ou sur une autre.",
+  "track": [
+    { "key": "R", "why": "Dégâts sur toute la carte après 3 s de canalisation. En cooldown (200 s au rang 1), tu peux rester en lane avec peu de PV et forcer." },
+    { "key": "W", "why": "Ralentissement fort et résistance magique en moins quand tu le traverses. Posé : 15 s pour entrer sans mur." },
+    { "key": "P", "why": "Mort, il lance encore ses sorts 7 s sans pouvoir être ciblé. Après le kill, sors de sa zone au lieu de rester sur lui." }
+  ],
+  "mistakes": [
+    "Farmer à l'écart de tes sbires : chaque Dévastation fait double dégâts sur une cible sans rien autour.",
+    "Rester sur son corps après le kill : Souillure et ses Q continuent 7 s, et tu meurs avec lui.",
+    "Rester en lane à bas PV après le 6 : Requiem te finit de n'importe où, même sous ta tour."
+  ],
+  "quiz": [
+    { "q": "Pourquoi farmer au milieu de tes sbires contre Karthus ?", "a": "Dévastation fait double dégâts quand elle ne touche qu'une cible. Avec un sbire dans l'explosion, tu prends la moitié. Bouge quand même dès que le cercle apparaît." },
+    { "q": "Tu viens de tuer Karthus au contact. Que fais-tu ?", "a": "Tu sors de sa zone : pendant 7 s il lance encore ses sorts, Souillure allumée, sans pouvoir être ciblé. Le kill a rechargé ta Charge sauvage : ruée sur son support ou sur un sbire à l'écart." },
+    { "q": "Niveau 6, tu sors d'un trade à bas PV et Karthus a Requiem (R). Que fais-tu ?", "a": "Tu rentres à la base, ou tu gardes Barrière pour les 3 s de canalisation. Requiem touche tous les champions ennemis où qu'ils soient : reculer sous ta tour ne suffit pas." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-karthus",
+    "xjappa-mobafire-karthus-adc-26-23",
+    "wiki-samira-blade-whirl"
+  ]
+}

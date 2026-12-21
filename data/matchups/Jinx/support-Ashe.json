@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Ashe",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (61,9 %) : elle poke et ralentit, mais n'apporte ni protection ni contrôle dur à son ADC avant le 6. Derrière tes sbires, son poke rate.",
+  "keys": [
+    "Derrière une rangée de sbires face à Salve (W) : chaque flèche s'arrête au premier ennemi touché.",
+    "Elle tape à 600 et ralentit à chaque auto : une roquette quand elle avance, sans rester dans sa portée.",
+    "Dès le 6, un allié entre elle et toi : seul un champion arrête Flèche de cristal enchantée (R)."
+  ],
+  "danger": "Flèche de cristal enchantée (R) : étourdit 1 à 3,5 s selon la distance, puis Tir givrant (P) te ralentit sous les coups de leur ADC. 100 s de cooldown au rang 1.",
+  "window": "Salve lancée (18 s au rang 1, bien moins ensuite) ou Flèche partie : avance aux roquettes. Sans dash, Ashe meurt si ton support l'attrape : suis son contrôle.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle prend Salve (W), un cône de flèches à 1 200 de portée qui ralentit. Chaque flèche s'arrête au premier ennemi touché : reste derrière une rangée de sbires, pas sur le côté de la vague.",
+      "Elle tape à 600, ton minigun à 525, tes roquettes à 625. Tir givrant (P) : chaque auto te ralentit. Quand elle avance pour une auto, réponds d'une roquette et recule d'un pas : elle est fragile.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Elle n'a aucun contrôle dur avant le 6 : le danger vient de son ADC ou de son jungler, que son ralentissement aide à t'atteindre.",
+      "Rapace (E) révèle le buisson de lane et la rivière. Ne compte pas la surprendre depuis un buisson, et préviens ton jungler : elle voit son chemin."
+    ],
+    "mid": [
+      "Niveau 6 : Flèche de cristal enchantée (R), 100 s au rang 1. Elle étourdit de 1 à 3,5 s selon la distance parcourue, et seul un champion l'arrête. Quand Ashe sort de ton champ de vision, place-toi derrière ton support.",
+      "Elle monte Salve en premier : 18 s au rang 1, 4 s au rang 5, vers le niveau 9. La fenêtre entre deux Salves disparaît peu à peu : joue le placement derrière tes sbires, pas le cooldown.",
+      "Niveau 9 : Flip flap ! (Q) est maxé, tes roquettes portent à 725, 125 de plus que ses autos. Poke-la, elle ou leur ADC, sans entrer dans ses 600.",
+      "Dragon : la Flèche part depuis le brouillard pour ouvrir le fight, et le Rapace révèle ton approche. Entre derrière ton support et ton jungler : un allié sur la ligne prend la Flèche à ta place."
+    ],
+    "late": [
+      "En teamfight, elle ouvre de très loin à la Flèche, puis Salve en boucle ralentit ton équipe. Reste derrière ta frontline, hors de sa ligne de tir, et garde Saut éclair pour te replacer après un étourdissement.",
+      "Sans dash, elle meurt dès qu'on l'atteint. Quand ton équipe arrive sur elle : Zap ! (W), Pyromâcheurs ! (E) devant elle, roquettes. Sa mort lance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Salve vient de partir : avance, roquettes sur leur ADC ou sur elle. Au rang 1, tu as 18 s. Plus tard dans la lane, quelques secondes seulement.",
+    "Elle avance pour une auto à 600 : roquette en réponse, puis recule. Ne reste pas dans sa portée : chaque auto te ralentit, et leur ADC en profite pour avancer.",
+    "Zap ! porte à 1 450, plus loin que Salve. Quand elle recule après son poke, ralentis-la : ton support a le temps de l'atteindre.",
+    "Trade perdu : échanger au minigun dans ses 600 pendant que leur ADC tape aussi. Avec son ralentissement, tu ne sors plus du trade quand tu le décides."
+  ],
+  "killWindow": [
+    "Avant le 6 : ni contrôle dur ni dash. Ton support l'attrape : Pyromâcheurs sur elle, Zap !, roquettes. Elle joue le plus souvent Soins (op.gg, u.gg) : garde de quoi finir après ce soin.",
+    "Flèche lancée ou ratée : 100 s au rang 1 sans engage. Joue en avant avec ton support, il ne leur reste que le ralentissement d'Ashe.",
+    "Niveau 6 : elle recule à bas PV en ligne droite. Zap ! pour la ralentir et la révéler, puis Super roquette de la mort ! (R) de loin."
+  ],
+  "enemyPlan": "Ashe support te harcèle sans prendre de risque : Salve à chaque cooldown dès que tu sors de tes sbires, autos à 600 qui ralentissent, et le Rapace pour surveiller ton jungler. Elle veut te garder à bas PV et au ralenti pour que son ADC ou son jungler t'atteigne. Dès le 6, elle cherche la Flèche de cristal sur toi ou sur ton support pour ouvrir le kill.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Prête dès le 6 : un allié entre elle et toi, pas de ligne droite à bas PV. Lancée : 100 s au rang 1 sans engage."
+    },
+    {
+      "key": "W",
+      "why": "Son poke en cône, qu'elle monte en premier : 18 s au rang 1, 4 s au rang 5. Reste derrière une rangée de sbires."
+    },
+    {
+      "key": "E",
+      "why": "Le Rapace révèle ton buisson et la rivière : elle voit venir ton jungler, et toi quand tu passes par le côté."
+    }
+  ],
+  "mistakes": [
+    "Te placer sur le côté de la vague pour last-hit : le cône de Salve te touche dès qu'aucun sbire n'est sur la ligne d'une flèche.",
+    "Reculer en ligne droite à bas PV après son 6 : la Flèche étourdit plus longtemps quand elle vient de loin.",
+    "La croire inoffensive parce qu'elle ne protège pas son ADC : avec le ralentissement de ses autos, tu ne fuis ni son ADC ni son jungler."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi rester derrière une rangée de sbires contre Ashe support ?",
+      "a": "Chaque flèche de Salve (W) s'arrête au premier ennemi touché. Sur le côté de la vague, le cône te touche et te ralentit."
+    },
+    {
+      "q": "Niveau 6, Ashe disparaît de ta vue. Où te places-tu ?",
+      "a": "Derrière ton support ou un allié : la Flèche de cristal enchantée (R) s'arrête sur le premier champion touché, pas sur les sbires, et étourdit jusqu'à 3,5 s de loin."
+    },
+    {
+      "q": "Ton support attrape Ashe au niveau 4. Que fais-tu ?",
+      "a": "Pyromâcheurs sur elle, Zap !, roquettes : elle n'a aucun dash. Garde de quoi finir après Soins, son sort d'invocateur le plus courant."
+    }
+  ],
+  "sources": [
+    "lol-wiki-ashe",
+    "ugg-ashe-support-26-24",
+    "opgg-ashe-support-26-20",
+    "wiki-jinx-switcheroo",
+    "lolalytics-emerald-plus"
+  ]
+}

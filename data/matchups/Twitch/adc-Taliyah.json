@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Taliyah",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (57 %, mais très peu de parties). Elle pousse et poke de loin, sans aucun dash : Poussée sismique (W) partie, elle n'a plus de défense.",
+  "keys": [
+    "Reste derrière tes sbires face à Rafale filée (Q) : chaque pierre éclate sur le premier ennemi touché.",
+    "Cercle de Poussée sismique (W) sous toi : sors-en tout de suite, le sol se soulève en moins d'une seconde.",
+    "Ne te bats pas dans les mines de Défilage tellurique (E) tant qu'elle a son W : projection dedans, étourdissement."
+  ],
+  "danger": "Défilage tellurique (E) puis Poussée sismique (W) : elle te projette dans ses mines, elles t'étourdissent, et toute la Rafale suit. Dès le niveau 3, ce combo te tue.",
+  "window": "Poussée sismique (W) lancée sur la vague ou esquivée : 14 s de cooldown au rang 1. Sans elle, les mines ne font que te ralentir : sors d'Embuscade (Q) sur elle.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Rafale filée (Q) tire cinq pierres en 1,5 s, à 1000 de portée. Chacune éclate sur le premier ennemi touché et blesse autour : farme derrière tes sbires, à un pas d'eux, jamais dans l'axe libre.",
+      "Course au niveau 2 : elle nettoie la vague plus vite que toi (lolstats). Pousse avec ton support, mais s'ils sont niveau 2 avant vous, recule : ne prends pas une Rafale entière pour trois sbires.",
+      "Sur le sol qu'elle vient de travailler, sa Rafale devient un seul rocher qui ralentit. Pour relancer cinq pierres, elle doit changer de place : tant qu'elle reste sur ce sol, tu ne risques pas la Rafale complète.",
+      "Niveau 3 : mines, Poussée sismique (W), puis Rafale. Le cercle se soulève après 0,8 s (wiki) : sors-en par le côté opposé aux mines. Si elle te projette dedans, 0,75 s d'étourdissement et tout son burst."
+    ],
+    "mid": [
+      "Niveau 6 : Mur de la tisseuse (R) lui sert à rejoindre le mid, ou à fermer le chemin de ta tour pendant un gank (lolstats). Mur disponible, ne dépasse pas le milieu de la lane sans vision de leur jungler.",
+      "Elle part sur son mur : ping, puis punis son support resté sans ADC ou prends les plaques. Le mur est bloqué 3 s après des dégâts de champion (wiki) : une auto sur elle quand elle s'écarte la retarde.",
+      "Ton 6 : Poussée partie, Embuscade par le flanc, Panique (R). Elle n'a aucun dash, et ses mines te ralentissent sans t'arrêter. Poussée disponible : sors à distance et bouge dès que le cercle apparaît.",
+      "Dragons et larves du Néant : elle coupe la rivière avec son mur et pose ses mines dans les passages étroits. Arrive sous Embuscade par un autre chemin et attends que Poussée parte sur ta frontline."
+    ],
+    "late": [
+      "En teamfight, elle cherche Poussée sismique dans ses mines sur un groupe, puis vide ses pierres. Reste sous Embuscade à l'écart jusqu'à ce que Poussée soit partie, puis sors sur elle : sa mort te rend Embuscade.",
+      "Son mur peut te séparer de ton équipe ou fermer ta sortie. Place-toi du même côté que ta frontline avant le fight. Si le mur te coupe d'elle, recule sous Embuscade au lieu d'entrer."
+    ]
+  },
+  "trading": [
+    "Bon trade : elle vient de lancer Poussée ou sa Rafale sur la vague. Sors d'Embuscade sur elle, autos, Contamination (E), puis recule. Pendant ses premières pierres, elle ne peut pas attaquer (wiki).",
+    "Mauvais trade : avancer sans sbire devant toi. Les cinq pierres sont pour toi, et chaque pierre qui touche révèle sa cible un instant (wiki) : ton approche sous camouflage est gâchée.",
+    "Les mines seules ne t'étourdissent pas : tu n'as pas de dash, elles te ralentissent seulement. Le danger, c'est de te trouver dedans quand Poussée arrive. Traverse-les seulement quand son W est en cooldown.",
+    "Dose de venin (W) sur elle quand elle recule : elle n'a aucun dash, le ralentissement suffit pour la finir aux autos, puis Contamination jusqu'à 1200 unités."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Poussée partie. Embuscade, sors au contact, autos, Dose de venin, Contamination à 5 ou 6 cumuls. Elle n'a ni dash, ni bouclier, ni soin.",
+    "Niveau 6 : même condition, avec Panique à 850 de portée. Si elle garde Poussée, appâte-la : sors à distance, laisse le sol se soulever à côté de toi, puis avance."
+  ],
+  "enemyPlan": "Taliyah veut pousser plus vite que toi et te poker avec Rafale filée dès qu'aucun sbire ne te couvre. Au niveau 3, elle pose ses mines sur toi puis te projette dedans avec Poussée sismique : étourdissement, Rafale complète, et son support finit. Au 6, elle part aider le mid sur son mur, ou ferme le chemin de ta tour pendant que son jungler arrive.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa seule défense : une projection, étourdissante si tu retombes dans les mines. En cooldown, elle n'a plus rien contre ton all-in."
+    },
+    {
+      "key": "E",
+      "why": "Champ de mines : ralentit, et étourdit seulement si Poussée t'y projette. Posé devant elle, attends le cooldown du W."
+    },
+    {
+      "key": "R",
+      "why": "Son roam et son mur de gank, 180 s au rang 1. Disponible, ne pousse pas loin sans vision de leur jungler."
+    }
+  ],
+  "mistakes": [
+    "Sortir d'Embuscade à son contact avec Poussée disponible, puis rester immobile à taper : elle te projette dans ses mines.",
+    "Avancer devant ta vague pour trader : sans sbire entre vous, toute la Rafale est pour toi.",
+    "Pousser loin après son 6 sans vision de leur jungler : son mur ferme ta retraite, et tu n'as aucun dash."
+  ],
+  "quiz": [
+    {
+      "q": "Les mines de Défilage tellurique (E) t'étourdissent-elles si tu marches dessus ?",
+      "a": "Non, elles ralentissent. Elles n'explosent et n'étourdissent (0,75 s, wiki) que sur une ruée ou une projection. Tu n'as pas de dash : le seul risque est Poussée sismique (W) qui te jette dedans."
+    },
+    {
+      "q": "Un cercle apparaît sous tes pieds. Combien de temps as-tu ?",
+      "a": "Environ 0,8 s (wiki) avant que le sol se soulève. Sors par le côté opposé aux mines, puis punis : Poussée sismique a 14 s de cooldown au rang 1."
+    },
+    {
+      "q": "Après son 6, Taliyah s'écarte de la vague pour partir vers le mid. Que fais-tu ?",
+      "a": "Une auto ou Dose de venin sur elle avant qu'elle lance son mur : Mur de la tisseuse (R) est bloqué 3 s après des dégâts de champion (wiki). Puis ping son départ."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-taliyah",
+    "lolstats-taliyah-bot-guide"
+  ]
+}

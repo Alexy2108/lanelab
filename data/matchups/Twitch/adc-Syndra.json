@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Syndra",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Lane très dure (Wunonn) : elle poke de plus loin et te repousse quand tu entres. Winrate 49 %, peu de parties : survis à la lane, tu la dépasses plus tard.",
+  "keys": [
+    "Dispersion des faibles (E) partie : un peu moins de 17 s au rang 1 sans défense. Sors d'Embuscade (Q) sur elle à ce moment-là.",
+    "Jamais dans l'alignement Syndra, sphère, toi : poussée par son E, la sphère étourdit 1,25 s, de très loin.",
+    "Sphère noire (Q) frappe 0,6 s après le lancer : pas de côté dès que tu vois le cercle se former."
+  ],
+  "danger": "Dispersion des faibles (E) te repousse en pleine entrée, et une sphère poussée sur toi étourdit et révèle 1,25 s. Au 6, Déchaînement de puissance (R), ciblé, t'achève.",
+  "window": "Dispersion des faibles lancée, sur toi, ton support ou la vague : un peu moins de 17 s au rang 1. Sans dash ni autre contrôle dur, elle ne fuit qu'à pied : entre.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector",
+    "buildNote": "Gueule de Malmortius en 4e ou 5e objet si Déchaînement de puissance te tue avant ta riposte : son bouclier anti-magie se déclenche à bas PV."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Sphère noire (Q) porte à 800, toi à 550, et revient toutes les 7 s. Elle frappe 0,6 s après le lancer : pas de côté dès que le cercle se forme, et ne reste pas immobile pour un last-hit quand elle l'a.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support, sans payer chaque sbire d'une sphère. Son niveau 2, c'est le plus souvent Dispersion des faibles (E) (OP.GG).",
+      "Dès qu'elle a son E, regarde les sphères : chacune reste 6 s au sol. Si l'une d'elles est entre elle et toi, décale-toi sur le côté. Poussée, elle part en ligne droite, très loin, et étourdit 1,25 s.",
+      "Niveau 3 : Force de la volonté (W) ramasse une sphère ou un sbire et le lance sur toi, dégâts et ralentissement 1,5 s. Sous ce ralentissement, la sphère suivante est dure à esquiver : recule hors de portée au lieu d'avancer."
+    ],
+    "mid": [
+      "Niveau 6 : Déchaînement de puissance (R), ciblé, 675 de portée. Il lance trois sphères, plus celles qui traînent près d'elle, sept au maximum : plus il y a de sphères au sol, plus il fait mal. À bas PV, ne reste pas à sa portée.",
+      "Ton 6 : son E parti, Embuscade par le flanc, Panique (R) à 850 de portée. Son ultime ne porte qu'à 675 : elle doit avancer pour te cibler. Barrière au moment où les sphères partent vers toi.",
+      "Elle prend le plus souvent Téléportation (OP.GG) : pas de Barrière pour encaisser ton entrée. Sans son E, un combo complet en sortie d'Embuscade la tue.",
+      "Dragons : dans un couloir de rivière, une sphère poussée étourdit plusieurs cibles. Arrive sous Embuscade par un autre chemin et attends que son E soit parti sur ta frontline avant de sortir sur elle."
+    ],
+    "late": [
+      "En teamfight, elle garde son E pour celui qui plonge et son ultime pour une cible fragile. Sors d'Embuscade après son E, sur elle si elle est à portée : sans dash, c'est un reset.",
+      "À 100 éclats de Transcendance (P), son ultime exécute les cibles sous 15 % de leurs PV max (wiki). En fin de partie, ne reste jamais à 675 d'elle avec peu de vie.",
+      "Tu la dépasses plus tard (Wunonn) : à trois objets, Panique la tue depuis 850, hors de portée de son ultime, une fois son E parti."
+    ]
+  },
+  "trading": [
+    "Bon trade : son E vient de partir. Sors d'Embuscade au contact, trois autos pour Attaque soutenue, Contamination (E), puis recule avant sa prochaine sphère.",
+    "Mauvais trade : sortir d'Embuscade sur elle, E disponible. Elle te repousse, t'étourdit avec une sphère, enchaîne W et Q, et son support suit : ton entrée est perdue.",
+    "Sphère noire partie sur la vague : 7 s avant la suivante tant qu'elle n'en stocke qu'une. Avance pour farmer à ce moment, puis recule.",
+    "Dose de venin (W) sur elle quand elle avance pour une auto, puis Contamination à distance : 950 et 1200 de portée, plus que les 800 de sa sphère."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : E parti, Syndra avancée pour poker. Embuscade par le côté, sors au contact, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
+    "Niveau 6 : E et ultime partis sur ton support. Embuscade, Panique à 850 : elle n'a plus rien pour te tenir loin, et le plus souvent pas de Barrière.",
+    "Si ton support a un engage, laisse-le entrer d'abord : elle le repousse avec son E, et tu as un peu moins de 17 s au rang 1 pour sortir sur elle."
+  ],
+  "enemyPlan": "Syndra veut te descendre à distance, sphère après sphère, pour que tu n'aies jamais assez de vie pour entrer. Elle pousse et te garde sous ta tour. Elle réserve Dispersion des faibles à ta sortie d'Embuscade : elle te repousse, t'étourdit avec une sphère, et son support suit. Au 6, Déchaînement de puissance, ciblé, achève une cible entamée.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa seule défense : repousse, et étourdit 1,25 s par une sphère poussée. Partie, un peu moins de 17 s au rang 1 : entre sur elle."
+    },
+    {
+      "key": "R",
+      "why": "Burst ciblé à 675 de portée, plus fort avec des sphères au sol. Disponible, n'entre pas à bas PV. 120 s au rang 1."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke à 800 de portée, 0,6 s avant l'impact, et la munition de son étourdissement. Partie, avance pour farmer."
+    }
+  ],
+  "mistakes": [
+    "Sortir d'Embuscade sur elle avec son E disponible : elle te repousse, t'étourdit, et ton camouflage est gâché.",
+    "Te placer dans la ligne Syndra, sphère, toi : la sphère poussée étourdit de très loin et te révèle.",
+    "Rester en lane à bas PV après le 6 : son ultime est ciblé, il ne s'esquive pas."
+  ],
+  "quiz": [
+    {
+      "q": "Quand peux-tu all-in Syndra ?",
+      "a": "Quand Dispersion des faibles (E) vient de partir : un peu moins de 17 s au rang 1, et elle la monte en dernier (OP.GG). Sans E, ni dash ni contrôle dur : Embuscade par le côté, autos, Contamination."
+    },
+    {
+      "q": "Une sphère est posée entre elle et toi, son E disponible. Que fais-tu ?",
+      "a": "Tu sors de l'alignement Syndra, sphère, toi. Poussée par son E, la sphère part en ligne droite, très loin, étourdit 1,25 s et te révèle même sous camouflage."
+    },
+    {
+      "q": "Sous Panique (R), à quelle distance te tenir d'elle ?",
+      "a": "À 850, ta portée maximale : Déchaînement de puissance (R) ne porte qu'à 675, elle doit avancer pour te cibler. Garde Barrière pour le moment où les sphères partent."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-syndra",
+    "wiki-syndra-scatter-the-weak",
+    "opgg-syndra-adc-26-24"
+  ]
+}

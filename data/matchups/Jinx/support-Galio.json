@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Galio",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée, winrate un peu au-dessus de ta moyenne (54,5 %) : il doit toucher sa charge pour t'atteindre, et son bouclier ne bloque que la magie.",
+  "keys": [
+    "Galio recule d'un pas avant Horion de la justice (E) : pas de côté à ce moment, la charge part en ligne droite sur 650.",
+    "Horion raté : il atterrit près de toi avec Bouclier de Durand (W). Sors de sa zone de provocation avant de tirer.",
+    "Charge et provocation parties (11 s et 18 s au rang 1) : roquettes sur leur ADC, all-in avec ton support."
+  ],
+  "danger": "Horion de la justice (E) qui touche : 0,75 s en l'air, puis Bouclier de Durand (W) te provoque jusqu'à 1,5 s et leur ADC tape. Autre entrée : Saut éclair, provocation.",
+  "window": "Horion de la justice (E) esquivé et Bouclier de Durand (W) relâché : avant le 6, il n'a plus de contrôle. Il est au contact, devant vous : tape leur ADC.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend le plus souvent Bouclier de Durand (W). Son bouclier passif n'absorbe que les dégâts magiques : tes roquettes passent. Il frappe à 150 : roquette chaque fois qu'il avance, et reste à plus de 350 de lui quand il charge.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : son all-in arrive au 2 avec Horion de la justice (E) : charge, 0,75 s en l'air, puis provocation. Pousse aux roquettes pour avoir le 2 avant eux.",
+      "Lis son Horion : il fait un pas en arrière, puis fonce en ligne droite jusqu'à 650 et s'arrête sur le premier champion touché. Tes sbires ne l'arrêtent pas. Pas de côté pendant son recul, pas vers l'arrière.",
+      "Niveau 3 : Vents de guerre (Q), deux rafales à 825 qui forment une tornade de 2 s. Sors-en, elle frappe en pourcentage des PV max. Garde Pyromâcheurs ! (E) pour sa charge : lance-les là où il va arriver, puis recule."
+    ],
+    "mid": [
+      "Niveau 6 : Entrée héroïque (R) le fait atterrir sur un allié, de très loin (4 000 au rang 1), 2,75 s après le lancer. Un grand cercle apparaît sous sa cible : ceux qui y sont à l'atterrissage sont projetés en l'air. Sors du cercle.",
+      "Il s'en sert pour tomber sur votre engage, ou pour rejoindre un fight au mid ou en jungle. S'il part ailleurs, leur ADC reste sans support : ping, pousse, et all-in avec le tien. 180 s de cooldown au rang 1.",
+      "Skill Capped lui conseille Canaliportation Hextech : depuis un buisson, il charge un saut, puis provoque. Galio hors de vue près du buisson de lane : recule d'un pas et écarte-toi de ton support.",
+      "Dragon : quand ton équipe engage, ne te colle pas à la cible. Reste à portée de roquettes, hors du cercle où il va atterrir, et tape depuis l'extérieur."
+    ],
+    "late": [
+      "En teamfight, il attend votre engage pour tomber dessus avec Entrée héroïque, puis Saut éclair et provocation sur le groupe. Reste à portée de roquettes, hors du cercle, et jamais à côté de ta frontline quand il charge.",
+      "Sa provocation te force à marcher vers lui et à le taper, jusqu'à 1,5 s. Il charge 2 s au plus et ne peut pas lancer Saut éclair pendant la charge : sors de sa zone à ce moment, Saut éclair si besoin.",
+      "Son bouclier passif et celui de son ultime ne bloquent que la magie. Tes autos, Zap ! (W) et la Super roquette de la mort ! (R) sont physiques : tape-le s'il est le plus proche, sans entrer dans sa zone."
+    ]
+  },
+  "trading": [
+    "Bon trade : roquette quand il avance au corps à corps. Son bouclier passif ne bloque que la magie, et il n'a qu'un sort à distance, Vents de guerre, au niveau 3.",
+    "Il avance en chargeant Bouclier de Durand : ralenti, mais il encaisse mieux. Ne tire pas dans la charge. Recule hors de 350, il relâche dans le vide et le sort part pour un long cooldown : 18 s au rang 1.",
+    "Horion esquivé : il est au contact, sans charge pendant 11 s au rang 1. Pyromâcheurs entre lui et toi, recule hors de sa provocation, puis roquettes sur leur ADC s'il s'est avancé pour suivre.",
+    "Trade perdu : te tenir à côté de ton support. Horion, provocation et tornade touchent en zone : un seul combo vous contrôle tous les deux."
+  ],
+  "killWindow": [
+    "Horion et provocation partis : leur ADC n'a plus de couverture avant le 6. Suis l'engage de ton support : Pyromâcheurs sur la cible, Zap ! (W), autos.",
+    "Galio parti en ultime sur une autre lane : leur ADC joue sans support jusqu'à son retour. All-in avec ton support, ou plaques si l'ADC recule sous sa tour.",
+    "Au 6 : leur ADC recule à bas PV. Zap ! puis Super roquette de la mort ! (R). Galio n'a aucun bouclier contre tes dégâts physiques : il ne peut que se mettre devant, ou lancer Soins s'il l'a pris."
+  ],
+  "enemyPlan": "Galio veut te projeter en l'air avec Horion de la justice, puis te provoquer pour que son ADC tape sans risque. Il avance bouclier levé, attend que tu t'arrêtes pour un last-hit, ou sort d'un buisson au Saut éclair. Au 6, il garde Entrée héroïque pour tomber sur votre engage, ou pour rejoindre un fight ailleurs et revenir avec l'avantage.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa charge : un pas en arrière, puis ligne droite. Esquivée : 11 s au rang 1, il est au contact sans projection."
+    },
+    {
+      "key": "W",
+      "why": "Provocation en zone, jusqu'à 1,5 s. Il charge : sors de la zone. Relâchée : long cooldown, 18 s au rang 1."
+    },
+    {
+      "key": "R",
+      "why": "Atterrit sur un allié après 2,75 s et projette en l'air. Sors du cercle. Parti ailleurs : leur ADC est sans support."
+    }
+  ],
+  "mistakes": [
+    "Reculer en ligne droite devant son Horion : la charge fait 650 et te rattrape. C'est le pas de côté qui l'évite.",
+    "Continuer à taper leur ADC dans le cercle d'Entrée héroïque : il atterrit, te projette en l'air, puis provoque.",
+    "Te tenir à côté de ton support : Horion et provocation touchent en zone, un seul combo vous contrôle tous les deux."
+  ],
+  "quiz": [
+    {
+      "q": "Galio fait un pas en arrière face à toi. Que se passe-t-il, et que fais-tu ?",
+      "a": "Horion de la justice (E) : il fonce en ligne droite jusqu'à 650 et projette en l'air le premier champion touché. Pas de côté tout de suite, puis recule hors de sa zone de provocation."
+    },
+    {
+      "q": "Un grand cercle apparaît sous leur ADC pendant votre all-in. Que fais-tu ?",
+      "a": "Tu sors du cercle : Galio atterrit 2,75 s après avoir lancé Entrée héroïque et projette en l'air ceux qui y sont. Continue aux roquettes depuis l'extérieur."
+    },
+    {
+      "q": "Son bouclier passif réduit-il tes dégâts ?",
+      "a": "Non : il n'absorbe que les dégâts magiques. Tes autos, Zap ! et la Super roquette sont physiques. Seuls tes Pyromâcheurs font des dégâts magiques."
+    }
+  ],
+  "sources": [
+    "lol-wiki-galio",
+    "lol-wiki-jinx",
+    "skill-capped-galio-support-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

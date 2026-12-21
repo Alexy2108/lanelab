@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Sylas",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane jouable, un peu au-dessus de ta moyenne (54,5 %) : au corps à corps, il n'a que sa chaîne pour t'atteindre. Derrière tes sbires, elle ne passe pas.",
+  "keys": [
+    "Un sbire entre lui et toi : la chaîne d'Évasion / Enlèvement (E) s'arrête au premier ennemi touché.",
+    "Niveau 2 : prends Pyromâcheurs ! (E). Il fait Évasion vers toi : lance-les à tes pieds et décale-toi derrière un sbire.",
+    "Chaîne ratée : un peu moins de 13 s au rang 1 sans engage. Roquettes sur lui et sur leur ADC, pousse la vague."
+  ],
+  "danger": "Évasion / Enlèvement (E) : la chaîne étourdit 0,5 s, il arrive sur toi et te projette en l'air, puis Régicide (W), autos renforcées, Embrasement. Mortel dès le niveau 2.",
+  "window": "Enlèvement raté ou parti sur un sbire : un peu moins de 13 s au rang 1 (le cooldown démarre à l'Évasion). Roquettes sur lui, all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Évasion / Enlèvement (E). Il tape au corps à corps : chaque fois qu'il avance vers la vague, roquette sur lui. Garde toujours un sbire dans l'axe entre vous, la chaîne s'arrête au premier ennemi touché.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, il ajoute Régicide (W), une ruée ciblée qui le soigne sur un champion. Avec Électrocution et Embrasement, c'est leur fenêtre de kill.",
+      "Niveau 2 : prends Pyromâcheurs ! (E) avant Zap ! (W). Quand il fait Évasion vers toi, lance-les à tes pieds et décale-toi derrière un sbire. S'il s'accroche quand même, il arrive dans le piège : 1,5 s d'enracinement, recule.",
+      "Niveau 3 : Croix du forçat (Q) ralentit, puis explose au croisement des chaînes après un court délai : sors du croisement. Volée de pétricite (P) : chaque sort lui charge une auto renforcée qui frappe en zone autour de lui."
+    ],
+    "mid": [
+      "Niveau 6 : Détournement (R) vole ta Super roquette de la mort ! (R) ou l'ultime de ton support, et il le garde jusqu'à 90 s. Avec la tienne, il t'achève de loin : rentre plus tôt qu'à l'habitude quand tes PV sont bas.",
+      "Si ton support a un ultime d'engage (Leona, Nautilus, Amumu), c'est souvent celui-là qu'il vole, pour ouvrir sur toi. Regarde sur qui part la chaîne de Détournement et tiens tes distances tant qu'il n'a pas lancé l'ultime volé.",
+      "Il quitte souvent la lane après le 6 pour voler d'autres ultimes. Ping son départ et pousse aux roquettes avec ton support : leur ADC n'a plus d'engage à côté de lui. Prends les plaques.",
+      "Dragon : il attend dans le brouillard de la rivière pour une chaîne sur le premier qui entre. Avance derrière ton support et ton jungler : la chaîne s'arrête sur eux, pas sur toi."
+    ],
+    "late": [
+      "En teamfight, il plonge sur ta backline : chaîne, Régicide, souvent une Ceinture-roquette Hextech et un ultime volé. Reste derrière un allié, la chaîne s'arrête sur lui, et garde les Pyromâcheurs pour son arrivée.",
+      "Pris dans tes Pyromâcheurs au milieu de ton équipe, il meurt vite : roquettes sur lui, sa mort lance Enthousiasme ! (P). S'il active un Sablier de Zhonya, change de cible et reviens sur lui à la fin de la stase."
+    ]
+  },
+  "trading": [
+    "Chaîne disponible : last-hit au minigun derrière tes sbires. Roquettes sur leur ADC seulement quand une rangée de sbires te couvre de Sylas, surtout s'il se décale sur le côté de la vague.",
+    "Il avance pour une auto ou pour chercher un angle : roquette sur lui. Il n'a aucun poke à distance à part Croix du forçat (10 s au rang 1), et tu le touches bien avant qu'il te touche.",
+    "Chaîne ratée : un peu moins de 13 s au rang 1. Avance et trade long sur leur ADC, mais reste à plus de 400 de Sylas : Régicide est une ruée ciblée à cette portée.",
+    "Trade perdu : aller finir au minigun un Sylas presque mort qui a encore Régicide. Son soin grossit avec ses PV manquants. Finis-le de loin, aux roquettes ou à la Super roquette."
+  ],
+  "killWindow": [
+    "Chaîne ratée, Sylas avancé : Zap ! sur lui, ton support le contrôle, Pyromâcheurs sous lui, roquettes. Sans Évasion, il ne repart qu'à pied ou au Saut éclair.",
+    "Il s'accroche à ton support : Pyromâcheurs sur ton support, là où Sylas arrive, puis roquettes sur lui. Enraciné, il ne peut plus se ruer avec Régicide, et leur ADC doit avancer dans ta portée pour suivre.",
+    "Niveau 6 : il a lancé l'ultime volé et raté sa chaîne. All-in avec ton support, et Super roquette sur celui qui recule à bas PV."
+  ],
+  "enemyPlan": "Sylas support veut un kill tôt. Il attend dans le buisson ou sur le côté de la vague qu'aucun sbire ne te couvre, fait Évasion vers toi, s'accroche avec Enlèvement, puis enchaîne Régicide, autos renforcées et Embrasement pendant que son ADC tape. Au 6, il vole ta Super roquette ou l'ultime de ton support, puis part voler ceux de tes autres alliés.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son engage à distance. Disponible : derrière tes sbires. Raté : un peu moins de 13 s au rang 1, le cooldown part à l'Évasion. Avance."
+    },
+    {
+      "key": "W",
+      "why": "Ruée ciblée à 400 de portée et soin sur champion. En cooldown : il ne te suit plus et ne remonte plus ses PV."
+    },
+    {
+      "key": "R",
+      "why": "Il vole ta Super roquette ou l'ultime de ton support et le garde jusqu'à 90 s. Tant qu'il le tient, pas de lane à bas PV."
+    }
+  ],
+  "mistakes": [
+    "Sortir de tes sbires pour un last-hit aux roquettes quand il est sur le côté de la vague : c'est l'angle qu'il attend pour sa chaîne.",
+    "Lancer les Pyromâcheurs sur leur ADC pour poke : 24 s de cooldown au rang 1, et tu n'as plus rien à poser sous Sylas quand il s'accroche.",
+    "Rester en lane à bas PV après son niveau 6 : ta Super roquette volée frappe selon tes PV manquants, même sous ta tour."
+  ],
+  "quiz": [
+    {
+      "q": "Sylas fait Évasion vers toi au niveau 2. Que fais-tu ?",
+      "a": "Pyromâcheurs à tes pieds et un pas derrière un sbire : la chaîne arrive juste après et s'arrête au premier ennemi touché. S'il s'accroche quand même, il arrive dans le piège, enraciné 1,5 s."
+    },
+    {
+      "q": "Sa chaîne part sur un sbire. Combien de temps as-tu, et quelle limite gardes-tu ?",
+      "a": "Un peu moins de 13 s au rang 1 : le cooldown a démarré à l'Évasion. Roquettes sur leur ADC, mais reste à plus de 400 de Sylas tant que Régicide (W) est disponible."
+    },
+    {
+      "q": "Niveau 6 : Sylas vient de voler ta Super roquette. Qu'est-ce que ça change ?",
+      "a": "Il peut t'achever de loin pendant 90 s : elle frappe selon tes PV manquants. Rentre plus tôt, et ne reste pas en lane à bas PV, même sous ta tour."
+    }
+  ],
+  "sources": [
+    "lol-wiki-sylas",
+    "wiki-sylas-hijack",
+    "lol-wiki-root",
+    "opgg-sylas-support-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

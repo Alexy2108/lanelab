@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Shaco",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (53,4 % sur peu de parties) : Shaco est fragile et sans pression tôt, mais ses boîtes cachées t'effraient et coupent ta Gâchette.",
+  "keys": [
+    "Avant de dasher sur leur ADC, demande-toi où est la boîte : Shaco en pose une à ses pieds et dans le buisson.",
+    "Balise de contrôle dans le buisson de lane dès ton premier retour : elle révèle chaque Boîte surprise (W).",
+    "Tromperie (Q) utilisée : 13 s au rang 1 sans fuite. Il est fragile, entre sur lui avec ton support."
+  ],
+  "danger": "Boîte surprise (W) cachée sous leur ADC ou dans le buisson : elle t'effraie dès que tu arrives dessus et coupe ta Gâchette. 0,5 s au rang 1, 1,5 s au rang 5.",
+  "window": "Boîte déclenchée par un autre, détruite ou révélée, et Tromperie (Q) en cooldown : 13 s au rang 1 à partir du moment où il réapparaît. Une boîte déclenchée dure 5 s.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il arrive tôt pour poser une Boîte surprise (W) dans le buisson de lane ou sur la ligne d'un grappin. Elle s'arme en 2 s, devient invisible et tient environ 40 s. N'entre pas dans un buisson où tu l'as vu passer.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Shaco a peu de pression tôt et manque vite de mana. Si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto, loin de ses boîtes.",
+      "Poison double (E) : un poignard à 625 qui ralentit 3 s, et ses autos ralentissent aussi tant que le sort est disponible. Tourbillon de lame (W) détruit le poignard. Il fait plus mal sous 30 % de PV : ne reste pas en lane très bas.",
+      "Premier retour : Balise de contrôle dans le buisson. Elle révèle les boîtes, et une boîte révélée se détruit aux autos. Sans buisson, il ne lui reste que les boîtes posées à vue, que tu contournes."
+    ],
+    "mid": [
+      "Niveau 6 : Hallucination (R) crée un double. Quand il meurt, il explose et lâche trois mini-boîtes qui effraient 1 s. Ta Gâchette frappe tout autour de toi : si elle tue le double au contact, la peur coupe tes propres tirs.",
+      "En lançant son ultime, Shaco disparaît une demi-seconde : il s'en sert pour esquiver un contrôle ou la fin de ton combo. Ne vide pas tout sur lui à ce moment-là, garde ta Gâchette pour son ADC.",
+      "Avant chaque dragon, il pose ses boîtes dans la rivière et les buissons autour. Avance derrière une Balise de contrôle ou derrière ton support, jamais en premier dans un buisson.",
+      "Il disparaît souvent : soit il roam, soit il attend invisible près de toi. Quand tu ne le vois plus, recule de quelques pas et farme au Panache. S'il apparaît sur une autre lane, pousse avec ton support et prends les plaques."
+    ],
+    "late": [
+      "En teamfight, il garde une boîte près de son carry et envoie son double dans ta backline. Monte ton S sur leur frontline, puis entre par un endroit où personne n'a eu le temps de poser une boîte.",
+      "Une peur te fait reculer et coupe la Gâchette. Après une boîte, remonte six coups variés avant de la relancer, elle n'a que 5 s de cooldown. Shaco lui-même est fragile : s'il sort de l'invisibilité près de toi, c'est un bon reset."
+    ]
+  },
+  "trading": [
+    "Il avance pour lancer son poignard : Panache (Q) et auto sur lui. Il tape au corps à corps (125), il est fragile, et il n'a que Tromperie pour repartir.",
+    "Tromperie le rend invisible 2,5 s au rang 1 et le déplace : ta Charge sauvage ne peut plus le viser. S'il l'utilise pour un coup dans ton dos, il n'a plus de fuite : retourne-toi sur lui dès qu'il réapparaît.",
+    "Une boîte déclenchée dure 5 s et tire sur ce qui est proche. Sors de sa portée ou détruis-la aux autos avec ton support, puis reprends le trade : il en repose une toutes les 15 s.",
+    "Leur ADC recule vers un buisson, ou farme au même endroit depuis longtemps : il y a une boîte. Trade au Panache de loin au lieu de dasher."
+  ],
+  "killWindow": [
+    "Shaco vient de sortir de Tromperie pour poker ou entrer : 13 s au rang 1 sans fuite. Charge sauvage sur lui, Panache, autos. Il meurt vite.",
+    "Leur ADC s'avance loin du buisson et des endroits où Shaco pose ses boîtes : suis le contrôle de ton support. Au 6, rang S et Gâchette pendant la ruée, loin du double.",
+    "Une boîte vient d'être déclenchée par ton support ou par un sbire, hors de ta portée : la zone est libre un moment. Entre avant qu'il en repose une."
+  ],
+  "enemyPlan": "Shaco veut tenir le buisson avec ses boîtes et te poker au poignard. Il pose une boîte aux pieds de son ADC et attend ton entrée : tu arrives dessus, peur, Gâchette coupée, et leur duo te tue pendant que tu recules sans contrôler ton champion. Au 6, il envoie son double exploser sur toi. Entre deux vagues, il disparaît pour roam ou te surprendre dans le dos.",
+  "track": [
+    { "key": "W", "why": "Boîte cachée qui t'effraie et coupe ta Gâchette. Une toutes les 15 s, environ 40 s de durée : repère où il les pose." },
+    { "key": "Q", "why": "Invisibilité et fuite. Utilisée : 13 s au rang 1 où il ne peut plus sortir, et il est fragile." },
+    { "key": "R", "why": "Double qui explose en trois mini-boîtes de peur. Utilisé : 100 s au rang 1 sans double ni esquive." }
+  ],
+  "mistakes": [
+    "Dasher sur leur ADC sans te demander où est la boîte : peur, Gâchette coupée, et tu meurs au milieu de leur duo.",
+    "Entrer en premier dans le buisson de lane ou de la rivière sans Balise de contrôle.",
+    "Lancer la Gâchette à côté de son double : elle le tue, il explose et ses mini-boîtes t'effraient."
+  ],
+  "quiz": [
+    { "q": "Leur ADC farme toujours au même endroit, près du buisson. Tu entres ?", "a": "Pas à la Charge sauvage : Shaco a sans doute posé une boîte à ses pieds. Tape au Panache de loin, révèle la boîte avec une Balise de contrôle, ou attends qu'un sbire ou ton support la déclenche." },
+    { "q": "Pourquoi ne pas lancer la Gâchette au contact de son double ?", "a": "La Gâchette frappe tout autour de toi. Si le double meurt, il explose et lâche trois mini-boîtes qui effraient 1 s : la peur coupe tes tirs. Éloigne-toi du double avant de la lancer." },
+    { "q": "Shaco vient de sortir de Tromperie (Q) pour te poker. Que fais-tu ?", "a": "Tu entres sur lui avec ton support : 13 s au rang 1 sans invisibilité ni fuite, et il est fragile. Vérifie juste qu'il ne recule pas vers une de ses boîtes." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-shaco",
+    "wiki-shaco-deceive",
+    "wiki-shaco-jack-in-the-box",
+    "fearthejester-mobafire-shaco-support-26-22",
+    "wiki-control-ward",
+    "wiki-samira-blade-whirl"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Kennen",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (54,6 % sur peu de parties) : Kennen ADC est fragile et démarre lentement. Le danger vient au 6 : Maelström t'étourdit et coupe ta Gâchette.",
+  "keys": [
+    "Compte les Marques de tempête sur toi : à deux, recule. La troisième t'étourdit 1,25 s et coupe ta Gâchette.",
+    "Force les niveaux 2 à 5 avec ton support : Kennen est fragile et n'a pas encore Maelström (R).",
+    "Après le 6, n'entre pas tant que Maelström est disponible : sa tempête t'étourdit en plein rang S."
+  ],
+  "danger": "Maelström (R) quand tu entres : une marque par éclair dans un rayon de 550, la troisième t'étourdit 1,25 s et coupe ta Gâchette infernale (R).",
+  "window": "Avant le 6, dès que ton support engage. Après le 6 : Maelström en cooldown (120 s) et moins de deux marques sur toi. Rush foudroyant (E) parti, il ne fuit plus.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550, toi à 500. Shuriken foudroyant (Q) s'arrête au premier ennemi touché et pose une marque : farme au Panache (Q) derrière tes sbires, jamais dans l'axe libre entre lui et toi.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Kennen ADC démarre lentement et perd souvent sa lane. Si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto.",
+      "Surtension (W) : après quatre autos, la suivante est chargée, fait plus mal et pose une marque. Activée, elle frappe toute cible déjà marquée à portée et ajoute une marque. Ton Tourbillon n'arrête ni l'une ni l'autre.",
+      "Niveau 3 : Tourbillon de lame (W) détruit son shuriken et ses autos normales. Garde-le pour le shuriken qui poserait la troisième marque. Avec zéro marque sur toi, il ne peut pas t'étourdir d'un coup : c'est là que tu entres."
+    ],
+    "mid": [
+      "Niveau 6 : Maelström (R) dure 3 s dans un rayon de 550 autour de lui, un éclair toutes les demi-secondes, une marque par éclair. Le troisième t'étourdit, plus tôt si tu portes déjà une marque. Ce n'est pas un projectile : pas de Tourbillon.",
+      "Son all-in : Rush foudroyant (E) pour arriver sur vous, souvent avec Saut éclair, puis Maelström et Surtension. Dès qu'il fonce en boule, écarte-toi de ton support et sors du cercle : il veut étourdir les deux.",
+      "La tempête ne t'étourdit qu'une fois, et un nouvel étourdissement dans les 6 s ne dure que 0,5 s. Si tu tiens le premier, il est au contact, sa boule utilisée : Charge sauvage sur lui, mais surveille tes marques avant la Gâchette.",
+      "Maelström a 120 s de cooldown à tous les rangs. Utilisé, Kennen doit reposer ses trois marques une par une : force le dragon ou les plaques avec ton support pendant ces deux minutes."
+    ],
+    "late": [
+      "En teamfight, il joue à 550 et garde Maelström pour celui qui saute sur lui, ou plonge sur un groupe avec Saut éclair. Monte ton S à distance sur leur frontline, laisse la tempête partir sur un allié, entre quand elle s'éteint.",
+      "Ne reste pas au contact de ta frontline tant qu'il a Maelström : un Kennen qui étourdit trois joueurs dont toi gagne le fight. Une fois la tempête finie, il est fragile et sans zone d'étourdissement pendant 120 s."
+    ]
+  },
+  "trading": [
+    "Bon trade : son auto chargée et son shuriken viennent de partir sur la vague ou sur ton support. Avance : Panache, auto, Panache. Sans marque sur toi, il ne peut pas t'étourdir vite.",
+    "Mauvais trade : rester à 550 sous ses autos. Tu ne le touches qu'au Panache et il charge sa cinquième auto sur toi. Farme au Panache de loin, ou entre vraiment.",
+    "Une marque dure 6 s et chaque nouvelle marque relance la durée. Avec une marque, joue derrière tes sbires. Avec deux, sors de sa portée jusqu'à ce qu'elles tombent.",
+    "Pendant Rush foudroyant, il va très vite, traverse les unités et te marque au passage, mais il ne peut pas auto. S'il s'en sert pour entrer ou pour farmer, sa fuite est partie : c'est le moment de ton all-in avec ton support."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : ton support le contrôle ou son Rush foudroyant vient de finir. Auto, Charge sauvage, Panache, auto. Sans sa boule, il ne lui reste que Saut éclair pour sortir.",
+    "Niveau 6 et plus : Maelström en cooldown, moins de deux marques sur toi, rang S monté. Gâchette pendant ta ruée, Barrière gardée pour la réponse de son support.",
+    "Il a lâché Maelström sur ton support et tu es hors du cercle : attends la fin des 3 s, puis Charge sauvage sur lui. Il est au milieu de ton duo, sans tempête et souvent sans boule."
+  ],
+  "enemyPlan": "Kennen veut te taper à 550, charger sa cinquième auto et placer son shuriken pour te garder à deux marques : la suivante t'étourdit et son support suit. Il farme prudemment jusqu'au 6. Ensuite il attend que tu entres, ou fonce en Rush foudroyant avec Saut éclair, et lâche Maelström pour étourdir ton duo et couper ta Gâchette.",
+  "track": [
+    { "key": "R", "why": "Étourdissement de zone qui coupe ta Gâchette. En cooldown (120 s), il doit poser ses trois marques une par une : c'est ta fenêtre." },
+    { "key": "P", "why": "Trois marques : étourdissement de 1,25 s. Deux marques sur toi : pas de Gâchette, sors de portée 6 s." },
+    { "key": "E", "why": "Son entrée et sa fuite : 2 s de boule très rapide, sans auto. Son cooldown ne démarre qu'à la fin de l'effet." }
+  ],
+  "mistakes": [
+    "Lancer la Gâchette avec deux marques sur toi : la troisième arrive, étourdissement, tirs coupés.",
+    "Entrer au niveau 6 sur un Kennen qui a Maelström : il te laisse venir, la tempête t'étourdit et son support finit.",
+    "Attendre le niveau 6 sans rien tenter : avant Maelström, il n'a que ses marques pour se défendre, et il est fragile."
+  ],
+  "quiz": [
+    { "q": "Tu as deux Marques de tempête et le rang S. Tu lances la Gâchette ?", "a": "Non. La troisième marque t'étourdit 1,25 s et coupe tes tirs. Sors de sa portée : les marques tombent au bout de 6 s sans nouveau coup. Reviens ensuite." },
+    { "q": "Quels coups de Kennen ton Tourbillon de lame (W) arrête-t-il ?", "a": "Shuriken foudroyant et ses autos normales. Pas son auto chargée par Surtension, ni la Surtension activée, ni Maelström : pour ceux-là, compte tes marques et sors de portée." },
+    { "q": "Niveau 6, Kennen fonce sur ton duo en Rush foudroyant. Que fais-tu ?", "a": "Tu t'écartes de ton support et tu sors du cercle de Maelström (550). Une fois la tempête finie ou l'étourdissement passé, il est au contact sans fuite : Charge sauvage sur lui." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-kennen",
+    "wiki-kennen-lightning-rush",
+    "ugg-kennen-adc-26-24",
+    "metabot-kennen-bot-tips",
+    "wiki-projectile",
+    "wiki-samira-blade-whirl"
+  ]
+}

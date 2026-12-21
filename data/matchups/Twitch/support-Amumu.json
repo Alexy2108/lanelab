@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Amumu",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (52 %, peu de parties). Deux bandelettes que tes sbires arrêtent, puis un ultime de zone au 6 : les deux ratées, il ne peut plus engager.",
+  "keys": [
+    "Reste derrière un sbire : Jet de bandelette (Q) s'arrête au premier ennemi touché. Il en a deux : compte-les.",
+    "Dès son 6, écarte-toi de ton support : Malédiction d'Amumu (R) étourdit tout le monde à 550 autour de lui.",
+    "Deux bandelettes parties : avance et trade sur son ADC. Ne gaspille pas tes autos sur Amumu, il encaisse."
+  ],
+  "danger": "Jet de bandelette (Q) : 1 s d'étourdissement, et il arrive sur toi. Au 6, Malédiction d'Amumu (R) ajoute 1,5 s (wiki) : 2,5 s sans bouger sous leur ADC, tu meurs.",
+  "window": "Ses deux bandelettes parties : environ 16 s au rang 1 avant la suivante (wiki). Après le 6, il faut aussi son ultime en cooldown pour jouer devant : 150 s au rang 1.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il peut attendre avec son ADC dans le buisson de lane pour une bandelette surprise (lolstats). Arrive en lane du côté de ta tour, pas par la rivière, et ne vérifie pas ce buisson à pied.",
+      "Jet de bandelette (Q) porte à 1100, étourdit 1 s et l'amène sur toi. Il a deux charges, avec 3 s entre deux lancers (wiki) : une seule bandelette ratée ne t'autorise pas à avancer, attends la deuxième.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Il craint le poke (Mobalytics) : quand il avance sans lancer, pose tes autos, puis retourne derrière la vague.",
+      "Désespoir (W) brûle un pourcentage de tes PV max chaque seconde autour de lui, et Colère (E) réduit les dégâts physiques qu'il subit. S'il arrive au contact, ne reste pas : recule en tirant sur son ADC."
+    ],
+    "mid": [
+      "Niveau 6 : bandelette sur toi, puis Malédiction d'Amumu (R), 1,5 s d'étourdissement à 550 autour de lui (wiki). Tiens-toi loin de ton support, pour qu'il n'en étourdisse qu'un à la fois.",
+      "Ton 6 : ses deux bandelettes parties, Embuscade (Q) par le flanc, Panique (R) à 850 de portée sur son ADC. Tu tires de l'extérieur de son ultime : sans bandelette, il ne t'atteint qu'avec Saut éclair.",
+      "Il part ganker le mid dès qu'il a son ultime (lolstats). Amumu parti : ping, puis Embuscade et Panique sur son ADC resté sans protection, ou les plaques de tour avec ton support.",
+      "Dragons et larves du Néant : ne te regroupe pas dans la rivière ni dans la jungle (Mobalytics), il cherche l'ultime sur plusieurs cibles. Arrive sous Embuscade à l'écart et attends de le voir partir."
+    ],
+    "late": [
+      "En teamfight, il entre avec une bandelette et lance son ultime sur le plus de monde possible. Reste sous Embuscade loin de ton équipe regroupée jusqu'à l'ultime, puis tire à travers lui avec Panique.",
+      "Sa deuxième bandelette lui sert à changer de cible en plein fight (lolstats). Garde ta frontline ou un sbire entre lui et toi, même après la première.",
+      "Ultime parti, relancez un fight tout de suite (Mobalytics) : sans lui, Amumu n'a plus que ses bandelettes, et tu peux te montrer plus tôt."
+    ]
+  },
+  "trading": [
+    "Bon trade : deux bandelettes parties. Sors d'Embuscade sur son ADC, autos, Contamination (E) à 4 ou 5 cumuls, puis recule avant la recharge.",
+    "Mauvais trade : taper Amumu. Colère réduit tes dégâts physiques, et chaque auto qu'il reçoit raccourcit son cooldown (wiki). Tes autos vont sur l'ADC, Dose de venin (W) empoisonne les deux.",
+    "Une seule bandelette ratée : reste derrière ta vague. Il garde la deuxième pour le moment où tu sors de derrière tes sbires.",
+    "Il manque vite de mana (lolstats). Chaque bandelette lancée dans tes sbires le rapproche du moment où il ne peut plus engager : laisse-le les gaspiller, ne lui offre pas de ligne dégagée."
+  ],
+  "killWindow": [
+    "Avant le 6 : deux bandelettes parties, Amumu loin de son ADC. Embuscade, sors sur l'ADC, autos, Dose de venin, Contamination à 5 ou 6 cumuls.",
+    "Après le 6 : bandelettes et ultime partis, ou Amumu en roam. Embuscade sur le flanc, Panique à 850 de portée, sur l'ADC d'abord."
+  ],
+  "enemyPlan": "Amumu veut te toucher avec une bandelette dès qu'aucun sbire ne te couvre : 1 s d'étourdissement, il arrive sur toi, allume Désespoir, et son ADC suit. La deuxième bandelette sert à te rattraper ou à changer de cible. Au 6, il enchaîne bandelette puis Malédiction d'Amumu sur ton support et toi, puis il part ganker le mid avec son ultime.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Son engage : étourdit 1 s et l'amène sur toi. Deux charges : n'avance qu'après les deux, pour environ 16 s au rang 1."
+    },
+    {
+      "key": "R",
+      "why": "Étourdit 1,5 s à 550 autour de lui. Disponible, reste loin de ton support. Parti, 150 s au rang 1 pour te battre."
+    },
+    {
+      "key": "E",
+      "why": "Réduit les dégâts physiques qu'il subit, et chaque auto reçue raccourcit son cooldown. Vise son ADC, pas lui."
+    }
+  ],
+  "mistakes": [
+    "Avancer après une seule bandelette ratée : il en a une deuxième, disponible 3 s plus tard.",
+    "Rester à côté de ton support après son 6 : un seul ultime vous étourdit tous les deux.",
+    "Vider tes autos sur Amumu au lieu de son ADC : il réduit les dégâts physiques, et tu restes à portée de Désespoir."
+  ],
+  "quiz": [
+    {
+      "q": "Amumu rate une bandelette au niveau 3. Peux-tu avancer ?",
+      "a": "Pas encore : Jet de bandelette (Q) a deux charges, la deuxième part 3 s après la première. Attends les deux, puis trade : environ 16 s au rang 1 avant la suivante (wiki)."
+    },
+    {
+      "q": "Il est niveau 6. Où te places-tu par rapport à ton support ?",
+      "a": "Loin de lui : Malédiction d'Amumu (R) étourdit 1,5 s tous les ennemis à 550 autour d'Amumu. Si vous gardez vos distances, il n'en prend qu'un, et l'autre peut répondre."
+    },
+    {
+      "q": "Pourquoi ne pas taper Amumu quand il arrive sur toi ?",
+      "a": "Colère (E) réduit les dégâts physiques qu'il subit, et chaque auto reçue raccourcit son cooldown. Recule en tirant sur son ADC, Dose de venin sur les deux."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-amumu",
+    "mobalytics-amumu-counters-support",
+    "lolstats-amumu-support-guide"
+  ]
+}

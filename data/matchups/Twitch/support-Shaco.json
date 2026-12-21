@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Shaco",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (56 %, peu de parties). Shaco tue peu en lane, mais ses boîtes ferment les buissons par où tu veux entrer : sans vision, tu marches dans la peur.",
+  "keys": [
+    "N'entre dans aucun buisson sans vision : Boîte surprise (W) effraie, ralentit, et la boîte voisine enchaîne.",
+    "Regarde où il pose ses boîtes : elles restent 40 s ou plus. Prends ton trade loin d'elles, jamais à travers.",
+    "Shaco empoisonné qui disparaît avec Tromperie (Q) : Contamination (E) le touche quand même, jusqu'à 1200."
+  ],
+  "danger": "Boîte surprise (W) : invisible une fois armée, elle saute au contact, effraie et ralentit. Plusieurs boîtes dans un buisson, et la peur s'enchaîne jusqu'à leur ADC.",
+  "window": "Juste après une pose de boîte (15 s de cooldown), Shaco visible et Tromperie (Q) partie : il est fragile et au corps à corps. Trade en milieu de lane, loin des buissons.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Avant les sbires : il va poser des boîtes dans le buisson de lane pour en prendre le contrôle (Fear The Jester). Une boîte s'arme en 2 s puis devient invisible : n'y entre pas à pied sans ton support.",
+      "Niveaux 1 et 2 : peu de pression et peu de mana, de son propre aveu (Fear The Jester). Pousse la première vague et les trois premiers sbires de mêlée de la deuxième : face à une vague qui avance, ses boîtes du buisson ne servent à rien.",
+      "Poison double (E) : un poignard à 625 de portée qui ralentit et frappe plus fort sous 30 % de PV. Tant qu'il est disponible, ses autos ralentissent aussi. Ne reste pas en lane avec très peu de PV.",
+      "Tromperie (Q) le rend invisible et le téléporte à 400 unités, souvent dans ton dos, où son attaque est un critique. Quand il disparaît, rapproche-toi de ton support et de ta vague au lieu de continuer à avancer."
+    ],
+    "mid": [
+      "Niveau 6 : Hallucination (R) crée un double. À sa mort, il explose et lâche trois mini-boîtes qui effraient 1 s (wiki). Ne tue pas le double à ton contact : recule, ou tire dessus de loin.",
+      "Avant un dragon ou les larves du Néant, il truffe la rivière et ses buissons de boîtes : c'est ton chemin de flanc sous Embuscade. Passe par un chemin ouvert, ou derrière un allié qui a le Brouilleur oraculaire.",
+      "Ton 6 : leur ADC en milieu de lane, loin des buissons. Embuscade (Q) par le côté ouvert, Panique (R) à 850 de portée : tu tires de bien plus loin que les 300 unités de détection d'une boîte (wiki).",
+      "Shaco support prend souvent Fatigue (Fear The Jester). S'il te la met pendant Panique, recule hors de portée de leur ADC et reviens tirer quand elle s'arrête : ne force pas le kill sous Fatigue."
+    ],
+    "late": [
+      "En teamfight, il ne plonge pas : il pose ses boîtes autour de l'objectif et envoie son double faire fuir (Fear The Jester). Tes angles de flanc sont ses endroits préférés : fais-les nettoyer au Brouilleur avant d'y attendre.",
+      "Hors de ses boîtes, il meurt en quelques autos et sa mort te rend Embuscade. Garde Contamination pour le moment où il disparaît empoisonné : elle le touche sans que tu le voies."
+    ]
+  },
+  "trading": [
+    "Bon trade : milieu de lane, loin des buissons, juste après une pose de boîte. Sors d'Embuscade sur son ADC, autos, Contamination (E), puis recule par le chemin par lequel tu es venu.",
+    "Mauvais trade : poursuivre vers un buisson, ou vers l'endroit où Shaco se tenait il y a un instant. Ses boîtes y sont : une peur, puis la suivante, et tu n'atteins jamais ta cible.",
+    "Une boîte déclenchée reste 5 s et tire sur ce qu'elle voit (wiki). Sors de sa portée au lieu de la taper : elle disparaît toute seule, et tes autos servent mieux sur leur ADC.",
+    "Il frappe au corps à corps : dès qu'il se montre pour une auto ou un poignard, pose tes autos sur lui. Il a peu de PV : chaque auto compte."
+  ],
+  "killWindow": [
+    "Shaco visible, Tromperie partie, loin de ses boîtes : Embuscade, autos, Dose de venin (W), Contamination à 5 ou 6 cumuls. S'il disparaît empoisonné, Contamination le finit jusqu'à 1200 unités.",
+    "Après le 6 : leur ADC en milieu de lane, boîtes déjà déclenchées ou posées ailleurs. Embuscade par le côté ouvert, Panique à 850. Garde Barrière pour le moment où Fatigue et le poignard arrivent."
+  ],
+  "enemyPlan": "Shaco support veut le contrôle des buissons : des boîtes dans celui de la lane, puis vers ta tour, pour engager invisible. Il te ralentit avec Poison double, apparaît dans ton dos avec Tromperie, puis recule derrière ses boîtes pour que tu le suives dedans. Contre toi, il les pose là où il pense que tu sortiras d'Embuscade (Fear The Jester).",
+  "track": [
+    {
+      "key": "W",
+      "why": "Boîte invisible qui effraie et ralentit, 15 s entre deux poses. Compte-les et retiens leur place : elles restent 40 s ou plus."
+    },
+    {
+      "key": "Q",
+      "why": "Invisibilité et téléportation courte : son engage dans ton dos et sa fuite. Partie, il est au corps à corps et fragile."
+    },
+    {
+      "key": "R",
+      "why": "Double qui explose à sa mort et lâche trois mini-boîtes. Disponible, ne te fie pas au Shaco qui marche sur toi."
+    }
+  ],
+  "mistakes": [
+    "Entrer dans un buisson sans vision pour flanquer sous Embuscade : c'est là que ses boîtes t'attendent.",
+    "Poursuivre un Shaco qui recule : il te mène sur ses boîtes, et leur ADC te finit pendant la peur.",
+    "Tuer son double à ton contact : explosion, puis trois mini-boîtes qui effraient."
+  ],
+  "quiz": [
+    {
+      "q": "Shaco empoisonné disparaît avec Tromperie (Q). Est-il à l'abri ?",
+      "a": "Non. Contamination (E) touche les ennemis empoisonnés jusqu'à 1200 unités sans que tu les voies. Lance-la avant que le poison retombe, 6 s après ta dernière auto."
+    },
+    {
+      "q": "Par où flanquer sous Embuscade (Q) avant un dragon contre Shaco ?",
+      "a": "Par un chemin ouvert, pas par les buissons : il y pose ses boîtes à l'avance. Ou derrière un allié qui passe le Brouilleur oraculaire, qui les révèle et permet de les détruire."
+    },
+    {
+      "q": "Un double de Shaco marche sur toi après son 6. Que fais-tu ?",
+      "a": "Tu recules ou tu tires de loin. À sa mort, le double d'Hallucination (R) explose et lâche trois mini-boîtes qui effraient 1 s (wiki)."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-shaco",
+    "wiki-shaco-jack-in-the-box",
+    "fearthejester-mobafire-shaco-support-26-22"
+  ]
+}

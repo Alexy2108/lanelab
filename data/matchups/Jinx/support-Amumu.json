@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Amumu",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : deux bandelettes pour t'attraper, puis un étourdissement de zone au 6. Winrate pourtant bon sur peu de parties (55,6 %, 374).",
+  "keys": [
+    "Derrière tes sbires : Jet de bandelette (Q) s'arrête au premier ennemi touché. Compte-les : il a deux charges.",
+    "Bandelette sur un sbire près de toi : il est dans ta vague. Pyromâcheurs ! (E) entre vous, recule avant la deuxième.",
+    "Dès le 6, à distance de ton support : Malédiction d'Amumu (R) étourdit 1,5 s dans un rayon de 550 autour de lui."
+  ],
+  "danger": "Jet de bandelette (Q), Malédiction d'Amumu (R), deuxième bandelette : 1 s, 1,5 s puis 1 s d'étourdissement à la suite. Leur ADC a tout le temps de te tuer.",
+  "window": "Deux bandelettes parties : un peu moins de 16 s au rang 1 avant le retour d'une charge. Plus d'engage à distance : roquettes sur leur ADC, pousse la vague.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Jet de bandelette (Q), 1 100 de portée, 1 s d'étourdissement, et il se tire sur sa cible. Elle s'arrête au premier ennemi touché : reste derrière tes sbires, et loin du buisson de lane quand tu ne le vois pas.",
+      "Il a deux charges : 3 s entre deux lancers, 16 s de recharge par charge au rang 1. Son coup habituel : une bandelette sur un sbire de ta vague pour s'approcher, puis la deuxième sur toi depuis ce nouvel angle.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : s'il passe 2 avant toi, il engage avec bandelette et Colère (E). Niveau 2 : prends Pyromâcheurs ! (E), et lance-les entre vous dès qu'il arrive dans ta vague.",
+      "Désespoir (W) brûle chaque seconde une part de tes PV max autour de lui, et Colère réduit les dégâts physiques qu'il subit. Ne reste pas à son contact pour le taper : recule, et vise leur ADC."
+    ],
+    "mid": [
+      "Niveau 6 : Malédiction d'Amumu (R), 550 de rayon, 1,5 s d'étourdissement, 150 s de cooldown au rang 1. Il arrive par une bandelette ou au Saut éclair. Reste à distance de ton support : un ultime sur vous deux perd la lane.",
+      "Si la première bandelette te touche, tu ne peux plus rien lancer avant la fin de la chaîne. Tout se joue avant : un sbire entre vous, et Saut éclair gardé pour sortir de sa zone s'il arrive sur toi à pied ou au Saut éclair.",
+      "Avec son jungler, ses étourdissements suffisent pour un plongeon sous ta tour. Vague sous ta tour et Amumu hors de vue : reste derrière la tour, pas devant, et garde tes sbires entre le buisson et toi.",
+      "Dragon : il attend dans le brouillard pour bandelette puis ultime sur le groupe. Entre derrière ta frontline, à l'écart de tes alliés, et tape aux roquettes de loin."
+    ],
+    "late": [
+      "En teamfight, il cherche bandelette ou Saut éclair, puis son ultime sur trois ou quatre de vous. Reste à portée maximale de roquettes, à l'écart du groupe : sa zone fait 550 de rayon, tes roquettes portent plus loin.",
+      "Garde un allié ou des sbires entre lui et toi : la bandelette s'arrête sur eux. S'il avance à pied sans bandelette, Pyromâcheurs sur son chemin, et tape le plus proche sans t'attarder sur lui : il encaisse."
+    ]
+  },
+  "trading": [
+    "Deux charges disponibles : last-hit au minigun derrière tes sbires. Roquettes sur leur ADC seulement quand une rangée de sbires te couvre d'Amumu.",
+    "Une bandelette ratée ou lancée sur un sbire : il en reste une. Replace-toi derrière un sbire par rapport à sa nouvelle position, il doit attendre 3 s avant de relancer.",
+    "Deux bandelettes parties : avance, trade long sur leur ADC, pousse la vague. Tu as un peu moins de 16 s au rang 1 avant qu'une charge revienne.",
+    "Trade perdu : taper Amumu au minigun quand il est sur toi. Désespoir et Colère te brûlent, il encaisse, et leur ADC tape sans réponse."
+  ],
+  "killWindow": [
+    "Deux bandelettes dépensées, leur ADC avancé : suis le contrôle de ton support sur l'ADC, Pyromâcheurs, Zap ! (W), autos. Amumu ne peut plus le rejoindre qu'à pied.",
+    "Il s'accroche à ton support : Pyromâcheurs sur ton support, là où Amumu arrive, puis tape leur ADC s'il avance pour suivre. Sur Amumu, tes dégâts sont perdus.",
+    "Ultime lancé dans le vide ou loin de toi : 150 s au rang 1. C'est le moment de jouer en avant avec ton support, en comptant toujours ses bandelettes."
+  ],
+  "enemyPlan": "Amumu veut s'accrocher à toi. Il lance une première bandelette sur un sbire ou depuis le buisson pour changer d'angle, puis la deuxième sur toi : étourdissement, Désespoir et Colère pendant que son ADC tape. Au 6, il enchaîne bandelette, Malédiction d'Amumu et deuxième bandelette pour te garder sur place plusieurs secondes, souvent avec son jungler.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Deux charges, 16 s de recharge chacune au rang 1. Deux parties : plus d'engage à distance. Une seule : reste derrière tes sbires."
+    },
+    {
+      "key": "R",
+      "why": "Zone de 550, 1,5 s d'étourdissement. Disponible : à distance de ton support, Saut éclair gardé. Lancé : 150 s au rang 1."
+    },
+    {
+      "key": "E",
+      "why": "Colère réduit les dégâts physiques qu'il subit : tes autos sont mieux placées sur leur ADC."
+    }
+  ],
+  "mistakes": [
+    "Croire l'engage fini après une bandelette ratée : il en a une deuxième, qu'il peut lancer 3 s plus tard.",
+    "Rester au contact de ton support au niveau 6 : son ultime vous étourdit tous les deux pendant 1,5 s.",
+    "Vider ton minigun sur Amumu : Colère réduit tes dégâts physiques, et pendant ce temps leur ADC te tape."
+  ],
+  "quiz": [
+    {
+      "q": "Amumu lance une bandelette sur un sbire de ta vague et arrive à côté de toi. Que fais-tu ?",
+      "a": "Pyromâcheurs entre lui et toi, puis tu recules derrière d'autres sbires : il a une deuxième charge, qu'il peut lancer 3 s après la première."
+    },
+    {
+      "q": "Niveau 6 : pourquoi t'écarter de ton support ?",
+      "a": "Malédiction d'Amumu (R) étourdit 1,5 s tout ce qui est dans un rayon de 550 autour de lui. À deux dans la zone, personne ne peut répondre."
+    },
+    {
+      "q": "Quand peux-tu jouer en avant contre lui ?",
+      "a": "Quand ses deux bandelettes sont parties : un peu moins de 16 s au rang 1 avant qu'une charge revienne. Roquettes sur leur ADC, sans t'occuper d'Amumu."
+    }
+  ],
+  "sources": [
+    "lol-wiki-amumu",
+    "primera-espada-mobafire-jinx-26-06",
+    "opgg-amumu-support-26-20",
+    "lolalytics-emerald-plus"
+  ]
+}

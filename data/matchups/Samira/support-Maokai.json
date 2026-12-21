@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Maokai",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (50,1 %, peu de parties) : Maokai vient au contact, le combat que tu veux. Mais son Coup de ronces coupe ta Gâchette et revient en 7 s au rang 1.",
+  "keys": [
+    "Croissance torturée (W) est ciblée : pas d'esquive. Racine sur toi : Tourbillon de lame (W) contre les tirs de son ADC.",
+    "Ne lance la Gâchette qu'après Coup de ronces (Q) : près de lui, il te repousse et t'étourdit 0,5 s.",
+    "Pas de facecheck dans un buisson : ses arbrisseaux y font deux fois plus de dégâts et te ralentissent de 45 %."
+  ],
+  "danger": "Croissance torturée (W) t'immobilise 1 s au rang 1, puis Coup de ronces (Q) te repousse et coupe ta Gâchette. Au 6, Emprise de la nature (R) immobilise de très loin.",
+  "window": "Coup de ronces (Q) vient de partir : 7 s au rang 1 sans rien chez lui pour couper ta Gâchette. Il engage ton support : W et Q partis, c'est ton entrée sur son ADC.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il est en mêlée (125). Ses arbrisseaux, Jet d'arbrisseau (E), attendent dans les buissons et foncent sur le premier ennemi visible. N'entre pas dans le buisson de lane sans vision, et ne te bats pas juste à côté.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Croissance torturée (W) puis Coup de ronces (Q), avec 525 de portée d'engage. S'ils ont le niveau 2 d'abord, tiens-toi à plus de 525 de lui : rien ne bloque ce W.",
+      "Niveau 3 : ton Tourbillon de lame (W) ne peut rien contre sa ruée, mais il détruit pendant 0,75 s les autos et les projectiles de son ADC. Lance-le dès que la racine tombe sur toi.",
+      "Quand il saute sur ton support, c'est ton fight : son W vient de partir (14 s au rang 1). Auto, Panache (Q), auto sur lui pour monter ton style, puis Charge sauvage (E) sur son ADC une fois Coup de ronces utilisé."
+    ],
+    "mid": [
+      "Niveau 6 : Emprise de la nature (R), un mur de ronces qui avance jusqu'à 3000 de portée et immobilise de 0,75 à 2,25 s selon la distance parcourue. Ses ronces sont des projectiles : sors de l'axe, ou détruis-les au Tourbillon.",
+      "Sous sa racine, ta Gâchette part quand même si tu as le rang S et une cible à 600. Ce qui la coupe, c'est Coup de ronces : compte ses 7 s au rang 1 avant de tirer.",
+      "Coup de ronces ne repousse que les ennemis proches de lui. Tu peux bouger pendant la Gâchette : éloigne-toi de Maokai en tirant, et garde son ADC dans ta zone.",
+      "Avant un dragon, il remplit les buissons de la rivière d'arbrisseaux. N'entre pas en premier : ils explosent sur le premier ennemi qui approche. Laisse passer ta frontline, ou contourne par la lane."
+    ],
+    "late": [
+      "En teamfight, il envoie son mur de ronces, puis saute sur un carry. Reste hors de l'axe du mur et laisse-le sauter sur un allié : W et Q utilisés, ta Gâchette peut toucher tout leur groupe.",
+      "S'il te vise : Tourbillon contre les tirs pendant la racine, rang S monté sur lui au contact, puis Charge sauvage à travers lui vers sa backline dès que Coup de ronces est parti."
+    ]
+  },
+  "trading": [
+    "Il doit venir au contact pour ses autos et pour le soin de son passif : Panache et autos pendant qu'il approche, puis recule à plus de 525 de lui.",
+    "Bon trade : il vient d'utiliser Croissance torturée sur ton support. 14 s au rang 1 sans engage, et il se trouve de votre côté de la vague : tape-le.",
+    "Mauvais trade : avancer à 525 de lui avec son ADC juste derrière. Racine ciblée, projection, et aucune Charge sauvage possible pendant la racine.",
+    "Ne poursuis pas à travers un buisson après un trade gagné : un arbrisseau renforcé te ralentit de 45 % pendant 2 s et retourne le trade."
+  ],
+  "killWindow": [
+    "Il engage ton support : W et Q partis. Auto, Panache, auto sur Maokai pour ton style, puis Charge sauvage sur son ADC s'il a suivi. Le kill est sur l'ADC, pas sur le tank.",
+    "Niveau 6 : rang S monté sur lui au contact, Coup de ronces vient de partir. Tu as 7 s au rang 1 : Charge sauvage vers son ADC, Gâchette pendant la ruée."
+  ],
+  "enemyPlan": "Maokai veut une Croissance torturée sur toi dès le niveau 2 : racine ciblée, puis Coup de ronces pour t'étourdir un instant pendant que son ADC tape. Il remplit les buissons d'arbrisseaux pour t'interdire la rivière et te ralentir quand tu recules. Au 6, il envoie son mur de ronces de loin pour t'immobiliser, saute, et garde Coup de ronces pour ta Gâchette.",
+  "track": [
+    { "key": "Q", "why": "Repousse et étourdit 0,5 s les ennemis proches de lui : Gâchette coupée. Parti : 7 s au rang 1 pour tirer, c'est court." },
+    { "key": "W", "why": "Son engage ciblé à 525, impossible à bloquer ou à esquiver. Utilisé : 14 s au rang 1 sans saut sur toi." },
+    { "key": "R", "why": "Mur de ronces qui immobilise de loin, jusqu'à 2,25 s. Ton Tourbillon détruit les ronces qui arrivent sur toi." }
+  ],
+  "mistakes": [
+    "Lancer la Gâchette au contact de Maokai quand Coup de ronces est disponible : projection, étourdissement, tirs coupés.",
+    "Garder Tourbillon de lame pour Maokai lui-même : il n'arrête pas sa ruée. Il sert contre les tirs de son ADC pendant la racine.",
+    "Entrer dans un buisson sans vision : les arbrisseaux y font le double de dégâts et te ralentissent."
+  ],
+  "quiz": [
+    { "q": "Maokai te saute dessus avec Croissance torturée (W). Que fais-tu pendant la racine ?", "a": "Tourbillon de lame : il détruit pendant 0,75 s les autos et les projectiles de son ADC. Puis autos et Panache sur Maokai pour monter ton style. Pas de Gâchette tant que Coup de ronces n'est pas parti." },
+    { "q": "Qu'est-ce qui coupe ta Gâchette chez Maokai ?", "a": "Coup de ronces (Q) : il étourdit 0,5 s et repousse les ennemis proches de lui, 7 s de cooldown au rang 1. Ses racines (W et R) ne la coupent pas : elles t'empêchent seulement de lancer Charge sauvage." },
+    { "q": "Maokai engage ton support avec W puis Q. Que fais-tu ?", "a": "C'est ta fenêtre : ses deux contrôles sont en cooldown. Monte ton style sur lui, puis Charge sauvage sur son ADC, et Gâchette pendant la ruée dès le niveau 6." }
+  ],
+  "sources": [
+    "mobafire-saiyan-samira",
+    "lolalytics-emerald-plus",
+    "lol-wiki-maokai",
+    "lol-wiki-channel",
+    "lol-wiki-root",
+    "wiki-samira-blade-whirl"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Taric",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane calme tant que tu esquives son étourdissement, sa vraie menace. Winrate un peu au-dessus de ta moyenne (54,1 %). Dès le 6, son ultime annule un all-in.",
+  "keys": [
+    "Éblouissement (E) met 1 s à partir : fais un pas de côté dès que le rayon se charge. Tes sbires ne le bloquent pas.",
+    "Avec Bastion (W), le rayon part aussi de l'allié lié, souvent son ADC : regarde les deux lignes avant d'avancer.",
+    "L'étoile de Lumière cosmique (R) descend : arrête ton all-in, recule, et reviens quand l'invulnérabilité est finie."
+  ],
+  "danger": "Éblouissement (E) : 1,5 s d'étourdissement après 1 s de charge. Il bouge pendant la charge, Saut éclair compris, et le rayon part aussi de l'allié lié par Bastion (W).",
+  "window": "Éblouissement lancé : long cooldown (16 s au rang 1, un peu moins s'il place ses autos renforcées). Roquettes sur leur ADC. Lumière cosmique (R) partie : all-in.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape au corps à corps et n'a aucun sort de poke. Roquette sur lui chaque fois qu'il avance. Éblouissement (E) porte un peu plus loin que ton minigun : face à lui, reste aux roquettes et sur le côté.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, il lie son ADC avec Bastion (W) : ses sorts partent aussi de cet allié. Un ADC qui avance sur toi peut porter l'étourdissement.",
+      "Le rayon se charge 1 s dans la direction choisie au lancer, puis frappe tous les ennemis sur sa ligne, sbires compris. La ligne est étroite : dès que tu vois la charge, un pas de côté suffit.",
+      "Plastronneur (P) : après chaque sort, ses deux autos suivantes partent très vite, frappent plus fort et réduisent ses cooldowns. Ne reste pas à son contact après un sort : c'est là qu'il recharge son étourdissement et son soin."
+    ],
+    "mid": [
+      "Niveau 6 : Lumière cosmique (R). Une étoile descend 2,5 s, puis Taric et les champions alliés proches de lui ou de l'allié lié sont invulnérables 2,5 s. 180 s de cooldown au rang 1.",
+      "Quand l'étoile descend : soit la cible meurt dans les 2,5 s, soit tu recules. Ne vide pas tes roquettes sur une cible invulnérable. Reviens taper à la fin de l'effet, avec Pyromâcheurs ! (E) gardés pour ce second temps.",
+      "L'ultime sert aussi à plonger sous ta tour avec son ADC et son jungler. Si tu vois l'étoile descendre pendant qu'ils avancent, recule tout de suite : pendant 2,5 s, ta tour ne leur fait rien.",
+      "Dragon : son ultime décide souvent le fight. Tape pendant que l'étoile descend, recule pendant l'invulnérabilité, et retape ensuite. Bénédiction stellaire (Q) soigne tout leur groupe : le poke lent ne suffit pas."
+    ],
+    "late": [
+      "En teamfight, il rend leurs plongeurs invulnérables 2,5 s au moment où ils arrivent sur toi. Étoile en vue : recule à portée maximale, Pyromâcheurs entre eux et toi, et retape quand l'effet tombe.",
+      "Il se lie à leur plongeur ou à leur carry : Éblouissement part de cet allié. Quand un ennemi lié à Taric fonce sur toi, attends l'étourdissement dans son axe et décale-toi.",
+      "Super roquette de la mort ! (R) : pas sur une cible que l'étoile va couvrir. Tire-la après l'invulnérabilité, sur ceux qui reculent à bas PV."
+    ]
+  },
+  "trading": [
+    "Il avance pour placer Éblouissement : roquette sur lui, puis pas de côté quand le rayon se charge. Sans dash, il marche vers toi et tu le vois venir.",
+    "Éblouissement lancé dans le vide : avance, roquettes sur leur ADC à chaque last-hit. Le bouclier de Bastion ne dure que 2,5 s et revient toutes les 15 s : tape après.",
+    "Pyromâcheurs sur son chemin quand il marche sur toi avec son ADC : 1,5 s d'enracinement avant qu'il soit à portée de rayon, et leur all-in s'arrête là.",
+    "Trade perdu : échanger au minigun contre un ADC lié à Taric qui avance. L'étourdissement part de cet ADC, puis les deux te tapent pendant 1,5 s."
+  ],
+  "killWindow": [
+    "Avant le 6 : Éblouissement esquivé et bouclier de Bastion dépensé. Suis le contrôle de ton support sur leur ADC : Pyromâcheurs, Zap ! (W), autos. Le soin de Taric est faible s'il n'a pas tapé pour le charger.",
+    "Après le 6 : Lumière cosmique lancée et finie, 180 s de cooldown au rang 1. C'est la fenêtre pour tuer leur ADC avec ton support ou forcer le dragon.",
+    "Taric avancé sans son étourdissement : ne le prends pas pour cible, il encaisse et se soigne. Tape leur ADC s'il est à portée de roquettes."
+  ],
+  "enemyPlan": "Taric marche sur toi avec son ADC lié par Bastion et cherche Éblouissement : 1 s de charge, parfois Saut éclair pendant la charge pour changer l'angle. Si le rayon te touche, son ADC te tape 1,5 s. Entre deux essais, il soigne et protège. Dès le 6, il garde Lumière cosmique pour rendre son ADC et son jungler invulnérables au moment où ils plongent sur toi.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Étourdissement de 1,5 s. Disponible : surveille sa ligne et celle de l'allié lié. Lancé : long cooldown, avance et poke."
+    },
+    {
+      "key": "R",
+      "why": "2,5 s de délai, puis 2,5 s d'invulnérabilité. Étoile en vue : recule. Partie : 180 s au rang 1 pour jouer l'all-in."
+    },
+    {
+      "key": "W",
+      "why": "Le lien fait partir ses sorts de son ADC et donne un bouclier de 2,5 s. Regarde qui est lié avant de trader."
+    }
+  ],
+  "mistakes": [
+    "Continuer à taper pendant l'invulnérabilité de Lumière cosmique : tu perds 2,5 s de dégâts pendant qu'ils avancent sur toi sans risque.",
+    "Ne regarder que Taric : le rayon d'Éblouissement part aussi de l'allié lié par Bastion, souvent l'ADC qui avance sur toi.",
+    "Dépenser Saut éclair sur un rayon que tu pouvais esquiver à pied : 1 s de charge suffit pour un pas de côté."
+  ],
+  "quiz": [
+    {
+      "q": "Taric lance Éblouissement en avançant, son ADC lié est tout près de toi. D'où peut venir l'étourdissement ?",
+      "a": "Des deux : avec Bastion (W), le rayon part de Taric et de l'allié lié, dans la même direction, après 1 s de charge. Sors des deux lignes."
+    },
+    {
+      "q": "Tu vois l'étoile de Lumière cosmique descendre sur eux. Que fais-tu ?",
+      "a": "Tu as 2,5 s : soit la cible meurt avant, soit tu recules. Ensuite ils sont invulnérables 2,5 s. Reviens taper à la fin, avec les Pyromâcheurs gardés pour ce moment."
+    },
+    {
+      "q": "Pourquoi tes sbires ne te protègent-ils pas d'Éblouissement ?",
+      "a": "Le rayon frappe tous les ennemis sur sa ligne, sbires compris. Seul un pas de côté pendant la seconde de charge l'esquive."
+    }
+  ],
+  "sources": [
+    "lol-wiki-taric",
+    "wiki-taric-dazzle",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

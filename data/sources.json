@@ -209,6 +209,28 @@
     "note": "2026-07, patch 26.13"
   },
   {
+    "id": "fearthejester-mobafire-shaco-support-26-22",
+    "title": "[26.22] Shaco Support Guide (3Mil Sup OTP) (Mobafire 598078)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-18-shaco-support-guide-2-9mil-sup-otp-598078",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Fear The Jester",
+    "note": "2026-11, patch 26.22"
+  },
+  {
+    "id": "fearthejester-mobafire-shaco-support-26-22-samira",
+    "title": "[26.22] Shaco support guide, 3mil sup OTP (Mobafire 598078)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-22-shaco-support-guide-3mil-sup-otp-598078",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Fear The Jester",
+    "note": "2026-11, patch 26.22"
+  },
+  {
     "id": "foxirion-mobafire-swain",
     "title": "Swain complete guide (14.12)",
     "url": "https://www.mobafire.com/league-of-legends/build/swain-complete-guid-600592",
@@ -315,6 +337,18 @@
     "champions": [
       "Twitch",
       "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-amumu",
+    "title": "Amumu (League of Legends Wiki) : compétences (Cursed Touch, Bandage Toss, Despair, Tantrum, Curse of the Sad Mummy)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Amumu",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -508,6 +542,18 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lol-wiki-crowd-control-types",
+    "title": "Types of Crowd Control (League of Legends Wiki) : tableau récapitulatif, Berserk et actions forcées",
+    "url": "https://wiki.leagueoflegends.com/en-us/Berserk",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lol-wiki-dash",
     "title": "League of Legends Wiki : Dash (ruées et terrain)",
     "url": "https://wiki.leagueoflegends.com/en-us/Dash",
@@ -549,6 +595,19 @@
     "kind": "wiki",
     "champions": [
       "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-elise",
+    "title": "Elise (League of Legends Wiki) : compétences (Spider Queen, Neurotoxin / Venomous Bite, Volatile Spiderling / Skittering Frenzy, Cocoon / Ra",
+    "url": "https://wiki.leagueoflegends.com/en-us/Elise",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -717,6 +776,19 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lol-wiki-karthus",
+    "title": "Karthus (League of Legends Wiki) : compétences (Death Defied, Lay Waste, Wall of Pain, Defile, Requiem)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Karthus",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lol-wiki-kassadin",
     "title": "Kassadin (League of Legends Wiki) : compétences",
     "url": "https://wiki.leagueoflegends.com/en-us/Kassadin",
@@ -745,6 +817,19 @@
     "kind": "wiki",
     "champions": [
       "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-kennen",
+    "title": "Kennen (League of Legends Wiki) : compétences et historique (Mark of the Storm, Thundering Shuriken, Electrical Surge, Lightning Rush, Slici",
+    "url": "https://wiki.leagueoflegends.com/en-us/Kennen",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -871,6 +956,19 @@
     "kind": "wiki",
     "champions": [
       "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-maokai",
+    "title": "Maokai (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Maokai",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -1018,6 +1116,19 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lol-wiki-poppy",
+    "title": "Poppy (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Poppy",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lol-wiki-pyke",
     "title": "Pyke (League of Legends Wiki) : compétences et données de sorts",
     "url": "https://wiki.leagueoflegends.com/en-us/Pyke",
@@ -1061,6 +1172,29 @@
     "kind": "wiki",
     "champions": [
       "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-renata-glasc",
+    "title": "Renata Glasc (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Renata_Glasc/LoL",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-renata-glasc-jinx",
+    "title": "Renata Glasc (League of Legends Wiki) : compétences",
+    "url": "https://wiki.leagueoflegends.com/en-us/Renata_Glasc",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -1140,6 +1274,19 @@
     "champions": [
       "Twitch",
       "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-shaco",
+    "title": "Shaco (League of Legends Wiki) : compétences (Backstab, Deceive, Jack in the Box, Two-Shiv Poison, Hallucinate)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Shaco",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -1279,6 +1426,19 @@
     "kind": "wiki",
     "champions": [
       "Katarina"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-taric",
+    "title": "Taric (League of Legends Wiki) : compétences et historique (Bravado, Starlight's Touch, Bastion, Dazzle, Cosmic Radiance)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Taric",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -1842,10 +2002,54 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolstats-amumu-support-guide",
+    "title": "Amumu Support Guide (lolstats.gg) : plan de jeu, forces et faiblesses",
+    "url": "https://lolstats.gg/champions/amumu/guide/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "lolstats.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolstats-elise-support-guide",
+    "title": "Elise Support Guide (lolstats.gg) : plan de jeu, forces et faiblesses",
+    "url": "https://lolstats.gg/champions/elise/guide/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "lolstats.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lolstats-jinx-synergies-26-24",
     "title": "lolstats.gg : synergies de Jinx (Platine+)",
     "url": "https://lolstats.gg/champions/jinx/synergies",
     "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "lolstats.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolstats-katarina-bot-26-24",
+    "title": "lolstats.gg : jouer contre Katarina en botlane (et son guide bot)",
+    "url": "https://lolstats.gg/champions/katarina/against/bot",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "lolstats.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolstats-kennen-against-bot-26-24",
+    "title": "lolstats.gg : jouer contre Kennen en botlane",
+    "url": "https://lolstats.gg/champions/kennen/against/bot",
+    "kind": "guide",
     "champions": [
       "Jinx"
     ],
@@ -1859,6 +2063,39 @@
     "kind": "official",
     "champions": [
       "Samira"
+    ],
+    "author": "lolstats.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolstats-sylas-support-guide",
+    "title": "Sylas Support Guide (lolstats.gg) : plan de jeu, forces et faiblesses",
+    "url": "https://lolstats.gg/champions/sylas/guide/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "lolstats.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolstats-taliyah-bot-guide",
+    "title": "Taliyah Bot Guide (lolstats.gg) : plan de jeu, forces et faiblesses",
+    "url": "https://lolstats.gg/champions/taliyah/guide/bot",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "lolstats.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolstats-veigar-against-bot",
+    "title": "lolstats.gg : jouer contre Veigar en botlane",
+    "url": "https://lolstats.gg/champions/veigar/against/bot",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
     ],
     "author": "lolstats.gg",
     "note": "2026-12, patch 26.24"
@@ -1897,6 +2134,18 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "metabot-aurelionsol-tips-bot-26-24",
+    "title": "metabot.gg : Aurelion Sol bot, conseils, pics de puissance et écarts d'or à 15 minutes",
+    "url": "https://metabot.gg/en/league/champion/AurelionSol/tips?role=BOTTOM",
+    "kind": "stats",
+    "champions": [
+      "Twitch",
+      "Jinx"
+    ],
+    "author": "metabot.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "metabot-jinx-synergies-26-24",
     "title": "metabot.gg : synergies de Jinx (tous rangs)",
     "url": "https://metabot.gg/en/league/champion/Jinx/synergies?build=3",
@@ -1905,6 +2154,39 @@
       "Jinx"
     ],
     "author": "metabot.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "metabot-katarina-tips-bot-26-24",
+    "title": "metabot.gg : Katarina bot, conseils pour et contre",
+    "url": "https://metabot.gg/en/league/champion/Katarina/tips?role=BOTTOM",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "metabot.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "metabot-kennen-bot",
+    "title": "Metabot : Kennen bottom, conseils et pics de puissance",
+    "url": "https://metabot.gg/en/league/champion/Kennen/tips?role=BOTTOM",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "metabot.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "metabot-kennen-bot-tips",
+    "title": "Metabot : Kennen bot, conseils et pics de puissance",
+    "url": "https://metabot.gg/en/league/champion/Kennen/tips?role=BOTTOM",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Metabot",
     "note": "2026-12, patch 26.24"
   },
   {
@@ -1949,6 +2231,17 @@
       "Samira"
     ],
     "author": "Metabot",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "metabot-veigar-tips-bot-26-24",
+    "title": "metabot.gg : Veigar bot, conseils pour et contre",
+    "url": "https://metabot.gg/en/league/champion/Veigar/tips?role=BOTTOM",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "metabot.gg",
     "note": "2026-12, patch 26.24"
   },
   {
@@ -2050,6 +2343,28 @@
     "note": "patch 16.9 (=26.9), n/a"
   },
   {
+    "id": "mobalytics-amumu-counters-support",
+    "title": "Amumu counters, support (Mobalytics) : conseils de lane et pics de puissance",
+    "url": "https://mobalytics.gg/lol/champions/amumu/counters/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "mobalytics-brand-support-guide",
+    "title": "Mobalytics : Brand support guide (phases de jeu, forces et faiblesses)",
+    "url": "https://mobalytics.gg/lol/champions/brand/guide/support",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-10, patch 26.20"
+  },
+  {
     "id": "mobalytics-corki-adc-26-23",
     "title": "Corki ADC build (Mobalytics)",
     "url": "https://mobalytics.gg/lol/champions/corki/build?iRole=ADC",
@@ -2095,6 +2410,17 @@
     "note": "2025-10, patch 25.21"
   },
   {
+    "id": "mobalytics-counter-renata",
+    "title": "How to Counter Renata Glasc (Mobalytics blog)",
+    "url": "https://mobalytics.gg/blog/lol-how-to-counter-renata-glasc/",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Mobalytics",
+    "note": "2025-10, patch inconnu (page datée 2025-10, texte de 2022)"
+  },
+  {
     "id": "mobalytics-counter-samira",
     "title": "How to counter Samira (Mobalytics)",
     "url": "https://mobalytics.gg/blog/lol-how-to-counter-samira/",
@@ -2126,6 +2452,17 @@
     ],
     "author": "Mobalytics",
     "note": "2025-10"
+  },
+  {
+    "id": "mobalytics-elise-counters",
+    "title": "Elise counters, support (Mobalytics) : conseils de lane et pics de puissance",
+    "url": "https://mobalytics.gg/lol/champions/elise/counters/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "mobalytics-ezreal-mid-26-24",
@@ -2221,6 +2558,17 @@
     "kind": "stats",
     "champions": [
       "Katarina"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "mobalytics-leblanc-counters-support",
+    "title": "LeBlanc counters, support (Mobalytics) : conseils de lane et pics de puissance",
+    "url": "https://mobalytics.gg/lol/champions/leblanc/counters/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
     ],
     "author": "Mobalytics",
     "note": "2026-12, patch 26.24"
@@ -2325,6 +2673,28 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "mobalytics-sylas-counters-support",
+    "title": "Sylas counters, support (Mobalytics) : winrate et meilleurs picks",
+    "url": "https://mobalytics.gg/lol/champions/sylas/counters/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "mobalytics-taric-counters",
+    "title": "Taric counters, support (Mobalytics) : conseils de lane et pics de puissance",
+    "url": "https://mobalytics.gg/lol/champions/taric/counters/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "mobalytics-twitch-guide",
     "title": "Mobalytics Twitch guide",
     "url": "https://mobalytics.gg/lol/champions/twitch/guide",
@@ -2334,6 +2704,28 @@
     ],
     "author": "Mobalytics",
     "note": "patch S26"
+  },
+  {
+    "id": "mobalytics-veigar-adc-guide",
+    "title": "Mobalytics : Veigar bot guide (phases de jeu, pics de puissance)",
+    "url": "https://mobalytics.gg/lol/champions/veigar/guide/adc",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "mobalytics-veigar-counters-adc",
+    "title": "Veigar counters, bot lane (Mobalytics) : conseils de lane et pics de puissance",
+    "url": "https://mobalytics.gg/lol/champions/veigar/counters/adc",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "mobalytics-viktor-adc-guide",
@@ -2413,12 +2805,79 @@
     "note": "2019-11-25, patch unknown (2019)"
   },
   {
+    "id": "nerfplz-katarina-bot-26-13",
+    "title": "Weird Pick #159 : Bot Lane Katarina (NERFPLZ)",
+    "url": "https://www.nerfplz.com/2026/07/weird-pick-159-bot-lane-katarina.html",
+    "kind": "guide",
+    "champions": [
+      "Samira",
+      "Jinx"
+    ],
+    "author": "NERFPLZ",
+    "note": "2026-07, patch 26.13"
+  },
+  {
     "id": "opgg-akali-mid-26-24",
     "title": "OP.GG : Akali mid, runes, objets et départs (Émeraude+)",
     "url": "https://op.gg/lol/champions/akali/build/mid",
     "kind": "stats",
     "champions": [
       "Akali"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-amumu-support-26-20",
+    "title": "OP.GG : Amumu support, runes, sorts et ordre des compétences (Émeraude+, copie du patch 26.20)",
+    "url": "https://op.gg/lol/champions/amumu/build/support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-10, patch 26.20"
+  },
+  {
+    "id": "opgg-ashe-support-26-20",
+    "title": "OP.GG : Ashe support, runes, sorts et ordre des compétences (Émeraude+, copie du patch 26.20)",
+    "url": "https://op.gg/lol/champions/ashe/build/support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-10, patch 26.20"
+  },
+  {
+    "id": "opgg-aurelionsol-adc-26-24",
+    "title": "OP.GG : Aurelion Sol ADC, ordre des sorts, runes, sorts d'invocateur et objets (Émeraude+)",
+    "url": "https://www.op.gg/champions/aurelionsol/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-aurelionsol-adc-26-24-jinx",
+    "title": "OP.GG : Aurelion Sol ADC, runes, objets et ordre des sorts (Émeraude+)",
+    "url": "https://op.gg/champions/aurelionsol/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-brand-support-26-24",
+    "title": "OP.GG : Brand support, ordre des sorts, runes et sorts d'invocateur (Émeraude+)",
+    "url": "https://www.op.gg/champions/brand/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
     ],
     "author": "OP.GG",
     "note": "2026-12, patch 26.24"
@@ -2435,6 +2894,28 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "opgg-elise-support-26-24",
+    "title": "OP.GG : Elise support, runes, sorts et ordre des compétences (Émeraude+)",
+    "url": "https://op.gg/lol/champions/elise/build/support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-galio-support-26-24",
+    "title": "OP.GG : Galio support, ordre des sorts, runes et sorts d'invocateur (Émeraude+)",
+    "url": "https://www.op.gg/champions/galio/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "opgg-hwei-adc-26-24",
     "title": "OP.GG : Hwei ADC, build, runes et ordre des sorts (Émeraude+)",
     "url": "https://op.gg/champions/hwei/build/adc",
@@ -2444,6 +2925,17 @@
     ],
     "author": "OP.GG",
     "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-hwei-support-26-20",
+    "title": "OP.GG : Hwei support, runes, sorts et ordre des compétences (Émeraude+, copie du patch 26.20)",
+    "url": "https://op.gg/lol/champions/hwei/build/support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-10, patch 26.20"
   },
   {
     "id": "opgg-jinx-adc-26-24",
@@ -2512,6 +3004,28 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "opgg-katarina-adc-26-24",
+    "title": "OP.GG : Katarina ADC, runes, objets, sorts d'invocateur et ordre des sorts (Émeraude+)",
+    "url": "https://www.op.gg/champions/katarina/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-katarina-adc-26-24-jinx",
+    "title": "OP.GG : Katarina ADC, runes, objets et ordre des sorts (Émeraude+)",
+    "url": "https://op.gg/champions/katarina/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "opgg-katarina-mid-26-24",
     "title": "OP.GG : Katarina mid, runes et objets (Émeraude+)",
     "url": "https://op.gg/lol/champions/katarina/build/mid",
@@ -2523,12 +3037,78 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "opgg-kennen-adc-26-20",
+    "title": "OP.GG : Kennen ADC, runes, objets et ordre des sorts (Émeraude+, copie du patch 26.20)",
+    "url": "https://op.gg/lol/champions/kennen/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-10, patch 26.20"
+  },
+  {
+    "id": "opgg-leblanc-support-26-24",
+    "title": "OP.GG : LeBlanc support, runes, sorts et ordre des compétences (Émeraude+)",
+    "url": "https://op.gg/lol/champions/leblanc/build/support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-lux-adc-26-24",
+    "title": "OP.GG : Lux ADC, ordre des sorts, runes, sorts d'invocateur et objets (Émeraude+)",
+    "url": "https://www.op.gg/champions/lux/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-lux-adc-26-24-jinx",
+    "title": "OP.GG : Lux ADC, runes, sorts d'invocateur et ordre des sorts (Émeraude+)",
+    "url": "https://op.gg/champions/lux/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-maokai-support-26-24",
+    "title": "OP.GG : Maokai support, ordre des sorts, runes et sorts d'invocateur (Émeraude+)",
+    "url": "https://www.op.gg/champions/maokai/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "opgg-mel-adc-26-24",
     "title": "OP.GG : Mel ADC, build, runes et ordre des sorts (Émeraude+)",
     "url": "https://op.gg/champions/mel/build/adc",
     "kind": "stats",
     "champions": [
       "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-poppy-support-26-24",
+    "title": "OP.GG : Poppy support, ordre des sorts, runes et sorts d'invocateur (Émeraude+)",
+    "url": "https://www.op.gg/champions/poppy/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
     ],
     "author": "OP.GG",
     "note": "2026-12, patch 26.24"
@@ -2556,9 +3136,53 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "opgg-shaco-support-26-24",
+    "title": "OP.GG : Shaco support, runes, sorts et ordre des compétences (Émeraude+)",
+    "url": "https://op.gg/lol/champions/shaco/build/support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "opgg-swain-adc-26-24",
     "title": "OP.GG : Swain ADC, build, runes et ordre des sorts (Émeraude+)",
     "url": "https://op.gg/champions/swain/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-sylas-support-26-24",
+    "title": "OP.GG : Sylas support, runes, sorts et ordre des compétences (Émeraude+)",
+    "url": "https://op.gg/lol/champions/Sylas/build/support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-syndra-adc-26-24",
+    "title": "OP.GG : Syndra ADC, ordre des sorts, runes, sorts d'invocateur et objets (Émeraude+)",
+    "url": "https://www.op.gg/champions/syndra/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-syndra-adc-26-24-jinx",
+    "title": "OP.GG : Syndra ADC, runes, objets et ordre des sorts (Émeraude+)",
+    "url": "https://op.gg/champions/syndra/build/adc",
     "kind": "stats",
     "champions": [
       "Jinx"
@@ -2589,6 +3213,28 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "opgg-veigar-adc-26-24",
+    "title": "OP.GG : Veigar ADC, ordre des sorts, runes et sorts d'invocateur (Émeraude+)",
+    "url": "https://www.op.gg/champions/veigar/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-veigar-adc-26-24-jinx",
+    "title": "OP.GG : Veigar ADC, runes, sorts d'invocateur et ordre des sorts (Émeraude+)",
+    "url": "https://op.gg/champions/veigar/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "opgg-velkoz-adc-26-24",
     "title": "OP.GG : Vel'Koz ADC, build, runes et ordre des sorts (Émeraude+)",
     "url": "https://op.gg/champions/velkoz/build/adc",
@@ -2611,12 +3257,45 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "opgg-xerath-adc-26-24",
+    "title": "OP.GG : Xerath ADC, ordre des sorts, runes, sorts d'invocateur et objets (Émeraude+)",
+    "url": "https://www.op.gg/champions/xerath/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-xerath-adc-26-24-jinx",
+    "title": "OP.GG : Xerath ADC, runes, objets et ordre des sorts (Émeraude+)",
+    "url": "https://op.gg/champions/xerath/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "opgg-zed-mid-26-24",
     "title": "OP.GG : Zed mid, runes et objets (Émeraude+), avec filtres par adversaire",
     "url": "https://op.gg/lol/champions/zed/build/mid",
     "kind": "stats",
     "champions": [
       "Zed"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-zoe-support-26-24",
+    "title": "OP.GG : Zoé support, runes, sorts et ordre des compétences (Émeraude+)",
+    "url": "https://op.gg/lol/champions/zoe/build/support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
     ],
     "author": "OP.GG",
     "note": "2026-12, patch 26.24"
@@ -2780,6 +3459,51 @@
     "note": "2026-12, patch 26.23"
   },
   {
+    "id": "skill-capped-ashe-support-26-24",
+    "title": "Ashe Support Build Guide - Patch 26.24 (Skill-Capped)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/ashe/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Skill-Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "skill-capped-aurelion-sol-adc-26-24",
+    "title": "Skill Capped : Aurelion Sol ADC build guide (ordre des sorts, objets, matchups)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/aurelionsol/adc",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "skill-capped-brand-support-26-24",
+    "title": "Skill Capped : Brand support build guide (ordre des sorts, mana, matchups)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/brand/support",
+    "kind": "guide",
+    "champions": [
+      "Samira",
+      "Jinx"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "skill-capped-galio-support-26-24",
+    "title": "Skill Capped : Galio support build guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/galio/support",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "skill-capped-jinx-26-24",
     "title": "Skill Capped : Jinx ADC build 26.24",
     "url": "https://www.skill-capped.com/lol/guides/builds/jinx/adc",
@@ -2813,6 +3537,28 @@
     "note": "2026-12, patch 26.23"
   },
   {
+    "id": "skill-capped-lux-adc-26-24",
+    "title": "Skill Capped : Lux ADC build guide (ordre des sorts, combo, matchups)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/lux/adc",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "skill-capped-maokai-support-26-24",
+    "title": "Skill Capped : Maokai support build guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/maokai/support",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "skill-capped-mel-adc-26-24",
     "title": "Skill Capped : Mel ADC build guide",
     "url": "https://www.skill-capped.com/lol/guides/builds/mel/adc",
@@ -2835,12 +3581,45 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "skill-capped-poppy-support-26-24",
+    "title": "Skill Capped : Poppy support build guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/poppy/support",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "skill-capped-renata-support-26-24",
+    "title": "Skill Capped : Renata Glasc support build guide",
+    "url": "https://www.skill-capped.com/lol/guides/builds/renata/support",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "skill-capped-swain-support-26-24",
     "title": "Skill Capped : Swain support build guide",
     "url": "https://www.skill-capped.com/lol/guides/builds/swain/support",
     "kind": "guide",
     "champions": [
       "Jinx"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "skill-capped-syndra-adc-26-24",
+    "title": "Skill Capped : Syndra ADC build guide (ordre des sorts, plan de lane, matchups)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/syndra/adc",
+    "kind": "guide",
+    "champions": [
+      "Samira"
     ],
     "author": "Skill Capped",
     "note": "2026-12, patch 26.24"
@@ -2866,6 +3645,28 @@
     ],
     "author": "Skill-Capped (written by Challenger players, unnamed)",
     "note": "2026-12, patch 26.23, Challenger (claimed, unnamed)"
+  },
+  {
+    "id": "skill-capped-veigar-adc-26-24",
+    "title": "Skill Capped : Veigar ADC build guide (ordre des sorts, matchups)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/veigar/adc",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "skill-capped-xerath-adc-26-24",
+    "title": "Skill Capped : Xerath ADC build guide (ordre des sorts, objets, matchups)",
+    "url": "https://www.skill-capped.com/lol/guides/builds/xerath/adc",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "skill-capped-xerath-support-26-24",
@@ -2978,6 +3779,29 @@
     "note": "2026-11, patch 26.21"
   },
   {
+    "id": "turbosmurfs-taric-counters-26-21",
+    "title": "Best Taric Counters and How to Play Against Him",
+    "url": "https://turbosmurfs.gg/article/taric-counters",
+    "kind": "guide",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "Turbosmurfs",
+    "note": "2026-11, patch 26.21"
+  },
+  {
+    "id": "turbosmurfs-veigar-counters",
+    "title": "Veigar Counters and How to Play Against (Turbosmurfs)",
+    "url": "https://turbosmurfs.gg/article/veigar-counters",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Turbosmurfs",
+    "note": "2026-09, patch 26.17"
+  },
+  {
     "id": "turbosmurfs-zed-counters",
     "title": "Zed Counters: How to Counter and Play Against Him",
     "url": "https://turbosmurfs.gg/article/zed-counters",
@@ -3000,12 +3824,56 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "ugg-ashe-support-26-24",
+    "title": "U.GG : Ashe support, build et ordre des sorts (Émeraude+, patch 26.24)",
+    "url": "https://u.gg/lol/champions/ashe/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-ashe-support-26-24-jinx",
+    "title": "U.GG : Ashe support build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/ASHE/build/support",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-elise-support-26-24",
+    "title": "U.GG : Elise support build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/elise/build/support",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-ezreal-mid-26-24",
     "title": "U.GG : Ezreal mid build (Émeraude+)",
     "url": "https://u.gg/lol/champions/EZREAL/build/mid",
     "kind": "stats",
     "champions": [
       "Katarina"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-hwei-support-26-24",
+    "title": "U.GG : Hwei support, build et ordre des sorts (Émeraude+, patch 26.24)",
+    "url": "https://u.gg/lol/champions/hwei/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
     ],
     "author": "U.GG",
     "note": "2026-12, patch 26.24"
@@ -3022,12 +3890,36 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "ugg-karthus-adc-26-24",
+    "title": "U.GG : Karthus ADC build et matchups (Émeraude+)",
+    "url": "https://u.gg/lol/champions/karthus/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-katarina-mid-26-24",
     "title": "U.GG : Katarina mid build, variantes AD et On Hit",
     "url": "https://u.gg/lol/champions/katarina/build/mid",
     "kind": "stats",
     "champions": [
       "Katarina"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-kennen-adc-26-24",
+    "title": "U.GG : Kennen ADC, build et ordre des sorts (Émeraude+, patch 26.24)",
+    "url": "https://u.gg/lol/champions/kennen/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
     ],
     "author": "U.GG",
     "note": "2026-12, patch 26.24"
@@ -3088,6 +3980,29 @@
     "note": "2026-10, patch 26.21"
   },
   {
+    "id": "ugg-sylas-support-26-24",
+    "title": "U.GG : Sylas support build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/sylas/build/support",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-taliyah-adc-26-24",
+    "title": "U.GG : Taliyah ADC build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/taliyah/build/adc",
+    "kind": "stats",
+    "champions": [
+      "Samira",
+      "Jinx"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-twitch-adc-26-24",
     "title": "U.GG : Twitch build (ADC), patch 26.24",
     "url": "https://u.gg/lol/champions/twitch/build",
@@ -3105,6 +4020,17 @@
     "kind": "stats",
     "champions": [
       "Zed"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-zoe-support-26-24",
+    "title": "U.GG : Zoé support build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/zoe/build/support",
+    "kind": "stats",
+    "champions": [
+      "Samira"
     ],
     "author": "U.GG",
     "note": "2026-12, patch 26.24"
@@ -3165,6 +4091,28 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "wiki-aurelion-sol-astral-flight",
+    "title": "Template:Data Aurelion Sol/Astral Flight (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Aurelion_Sol/Astral_Flight",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-aurelion-sol-singularity",
+    "title": "Template:Data Aurelion Sol/Singularity (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Aurelion_Sol/Singularity",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-bastionbreaker",
     "title": "Bastionbreaker (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Bastionbreaker",
@@ -3182,6 +4130,17 @@
     "kind": "wiki",
     "champions": [
       "Zed"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-brand-sear",
+    "title": "Template:Data Brand/Sear (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Brand/Sear",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
@@ -3414,6 +4373,19 @@
     "note": "2026-12"
   },
   {
+    "id": "wiki-kennen-lightning-rush",
+    "title": "Template:Data Kennen/Lightning Rush (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Kennen/Lightning_Rush",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-kogmaw-bio-arcane-barrage",
     "title": "Template:Data Kog'Maw/Bio-Arcane Barrage (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Kog%27Maw/Bio-Arcane_Barrage",
@@ -3594,6 +4566,40 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "wiki-poppy-heroic-charge",
+    "title": "Template:Data Poppy/Heroic Charge (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Poppy/Heroic_Charge",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-poppy-keepers-verdict",
+    "title": "Template:Data Poppy/Keeper's Verdict (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Poppy/Keeper's_Verdict",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-poppy-steadfast-presence",
+    "title": "Template:Data Poppy/Steadfast Presence (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Poppy/Steadfast_Presence",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-projectile",
     "title": "Projectile (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Projectile",
@@ -3660,6 +4666,42 @@
     ],
     "author": "League of Legends Wiki",
     "note": "2026-10, patch 26.24"
+  },
+  {
+    "id": "wiki-renata-bailout",
+    "title": "Template:Data Renata Glasc/Bailout (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Renata_Glasc/Bailout",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-renata-handshake",
+    "title": "Template:Data Renata Glasc/Handshake (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Renata_Glasc/Handshake",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-renata-hostile-takeover",
+    "title": "Template:Data Renata Glasc/Hostile Takeover (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Renata_Glasc/Hostile_Takeover",
+    "kind": "wiki",
+    "champions": [
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "wiki-role-quests",
@@ -3737,6 +4779,31 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "wiki-shaco-deceive",
+    "title": "Template:Data Shaco/Deceive (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Shaco/Deceive",
+    "kind": "wiki",
+    "champions": [
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-shaco-jack-in-the-box",
+    "title": "Template:Data Shaco/Jack in the Box (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Shaco/Jack_in_the_Box",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-shadowflame",
     "title": "Shadowflame (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Shadowflame",
@@ -3804,6 +4871,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "wiki-syndra-scatter-the-weak",
+    "title": "Template:Data Syndra/Scatter the Weak (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Syndra/Scatter_the_Weak",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-tahm-kench-abyssal-dive",
     "title": "Template:Data Tahm Kench/Abyssal Dive (League of Legends Wiki)",
     "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Tahm_Kench/Abyssal_Dive",
@@ -3824,6 +4902,17 @@
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-taric-dazzle",
+    "title": "Template:Data Taric/Dazzle (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Taric/Dazzle",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-10, patch 26.21"
   },
   {
     "id": "wiki-the-collector",
@@ -3916,6 +5005,30 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "wiki-veigar-event-horizon",
+    "title": "Template:Data Veigar/Event Horizon (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Veigar/Event_Horizon",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-veigar-primordial-burst",
+    "title": "Template:Data Veigar/Primordial Burst (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Veigar/Primordial_Burst",
+    "kind": "wiki",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-viktor-arcane-storm",
     "title": "Viktor / Arcane Storm (données du sort)",
     "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Viktor/Arcane_Storm",
@@ -4003,6 +5116,19 @@
     ],
     "author": "Wunonn",
     "note": "2026-03, patch 26.06"
+  },
+  {
+    "id": "xjappa-mobafire-karthus-adc-26-23",
+    "title": "[26.23] Challenger Karthus ADC Guide (Mobafire 619929)",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-23-challenger-karthus-adc-guide-619929",
+    "kind": "guide",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "xJappa",
+    "note": "2026-11, patch 26.23"
   },
   {
     "id": "yunfang-mobafire-jinx-26-24",

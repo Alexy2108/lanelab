@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Maokai",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (53 % sur près de 700 parties) : son engage est ciblé, impossible à esquiver, mais court. Tout se joue sur ta distance à Maokai.",
+  "keys": [
+    "Reste à plus de 525 de Maokai : Croissance torturée (W) est ciblée, tes sbires ne te couvrent pas.",
+    "Croissance torturée partie : un peu moins de 14 s au rang 1 sans racine. Sors d'Embuscade (Q) sur l'ADC, loin de Maokai.",
+    "Évite le buisson où il vient de lancer Jet d'arbrisseau (E) : l'explosion ralentit et te révèle 3 s."
+  ],
+  "danger": "Croissance torturée (W) : il fonce sur toi, impossible à cibler, 1 s de racine au rang 1. Coup de ronces (Q) repousse et ralentit, puis son ADC et l'Embrasement suivent.",
+  "window": "Croissance torturée utilisée, sur ton support ou sur toi : un peu moins de 14 s au rang 1 sans engage. Sors d'Embuscade (Q) sur l'ADC, du côté opposé à Maokai.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Croissance torturée (W) (OP.GG), 525 de portée, et le plus souvent Embrasement. Tu tapes à 550 : il doit marcher sur toi pour la lancer. Recule dès qu'il avance, ne finis pas un last-hit à sa portée.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils passent niveau 2 avant vous, recule : racine, Coup de ronces (Q) et Embrasement font un all-in complet.",
+      "Coup de ronces (Q) repousse et étourdit brièvement ce qui est près de lui, et ralentit sur sa ligne. C'est aussi sa protection : si tu sors d'Embuscade à côté de lui, il te repousse loin de son ADC.",
+      "Jet d'arbrisseau (E) : l'arbrisseau poursuit un ennemi visible qui approche, explose et ralentit 2 s. Lancé dans un buisson, il est renforcé et révèle 3 s. Évite ce buisson tant qu'il y est, une trentaine de secondes."
+    ],
+    "mid": [
+      "Niveau 6 : Emprise de la nature (R), un mur de ronces qui part lentement puis accélère. Plus il vient de loin, plus la racine est longue, jusqu'à 2,25 s. Sors de son couloir par le côté dès qu'il part.",
+      "Ton 6 : attends que Croissance torturée parte sur ton support, puis Embuscade par le flanc et Panique (R) à 850 de portée. À plus de 525 de Maokai, il ne peut plus te cibler.",
+      "Quand il entre sur ton support, il est au milieu de ta vague et son ADC le suit pour taper. Sors d'Embuscade sur cet ADC : Maokai n'a plus sa racine pour le protéger.",
+      "Dragons : il envoie son mur de ronces dans le couloir de la rivière et remplit les buissons d'arbrisseaux. Arrive sous Embuscade par un autre chemin, hors du couloir, et sors après son W."
+    ],
+    "late": [
+      "En teamfight, il ouvre avec son ultime, puis garde Croissance torturée pour celui qui plonge sur son carry. Ne sors d'Embuscade qu'après avoir vu son W partir, à plus de 525 de lui.",
+      "S'il est devant, tire sur lui sous Panique sans avancer : tes carreaux le traversent et touchent son arrière-ligne. Ne contourne pas à travers des buissons qu'il a visés."
+    ]
+  },
+  "trading": [
+    "Bon trade : Croissance torturée partie. Sors d'Embuscade sur l'ADC, autos, Contamination (E), puis recule avant le retour de sa racine.",
+    "Mauvais trade : un last-hit à moins de 525 de lui. Racine, Coup de ronces, Embrasement : tu encaisses son combo et celui de son ADC sans pouvoir bouger.",
+    "Ne te bats pas contre l'arbre : Sève magique (P) le soigne sur une auto, plus souvent quand il lance des sorts ou en reçoit. Tes autos vont sur l'ADC.",
+    "Dose de venin (W) sur les deux quand ils avancent ensemble, puis Contamination quand ils reculent empoisonnés : 950 et 1200 de portée, bien au-delà de ses 525."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : W de Maokai parti, ADC avancé. Embuscade, sors du côté opposé à Maokai, Dose de venin sur la fuite de l'ADC, Contamination à 5 ou 6 cumuls.",
+    "Niveau 6 : son W et son ultime partis, ou Maokai en roam. Embuscade, Panique à 850 de portée : son kit n'a ni bouclier ni soin pour son ADC."
+  ],
+  "enemyPlan": "Maokai veut marcher jusqu'à 525 de toi : Croissance torturée t'immobilise sans esquive possible, Coup de ronces te ralentit, et son ADC tape avec l'Embrasement. Il remplit les buissons d'arbrisseaux pour te prendre tes angles d'Embuscade et te révéler. Au 6, son mur de ronces ouvre le fight de loin. Si tu entres sur son ADC, il fonce sur toi et te repousse.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son engage ciblé, 525 de portée, 1 s de racine au rang 1. Parti, un peu moins de 14 s au rang 1 pour trader sur l'ADC."
+    },
+    {
+      "key": "R",
+      "why": "Mur de ronces lent puis rapide : racine plus longue s'il vient de loin. Disponible, ne reste pas dans un couloir étroit."
+    },
+    {
+      "key": "E",
+      "why": "Arbrisseau qui poursuit et ralentit, et qui révèle 3 s s'il part d'un buisson. Lancé dans ton buisson : change d'angle."
+    }
+  ],
+  "mistakes": [
+    "Compter sur tes sbires pour te couvrir : Croissance torturée est ciblée, elle passe à travers la vague.",
+    "Sortir d'Embuscade à côté de Maokai pour taper l'ADC : racine, puis Coup de ronces te repousse hors de portée.",
+    "Attendre sous Embuscade dans un buisson qu'il vient de viser avec Jet d'arbrisseau : l'explosion ralentit et te révèle 3 s."
+  ],
+  "quiz": [
+    {
+      "q": "À quelle distance de Maokai peux-tu farmer sans risque en lane ?",
+      "a": "À plus de 525 : c'est la portée de Croissance torturée (W), ciblée, que tes sbires ne bloquent pas. Tu tapes à 550 : last-hit quand il est loin, ou quand son W vient de partir."
+    },
+    {
+      "q": "Maokai fonce sur ton support avec son W. Que fais-tu ?",
+      "a": "Tu as un peu moins de 14 s au rang 1 sans racine. Sors d'Embuscade sur l'ADC s'il suit son support : autos, Contamination. S'il ne suit pas, recule : inutile de taper l'arbre."
+    },
+    {
+      "q": "Il lance un arbrisseau dans le buisson où tu voulais attendre sous Embuscade. Tu y vas ?",
+      "a": "Non. Dans un buisson, l'arbrisseau est renforcé : son explosion ralentit 2 s et révèle 3 s. Change d'angle, ou attends qu'il disparaisse, une trentaine de secondes."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-maokai",
+    "opgg-maokai-support-26-24"
+  ]
+}

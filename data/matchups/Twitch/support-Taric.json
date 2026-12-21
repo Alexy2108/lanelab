@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Taric",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile : ton pire winrate parmi les supports (44 %, près de 500 parties). Son étourdissement part aussi de son ADC, et son ultime annule ton all-in.",
+  "keys": [
+    "Éblouissement (E) part de Taric et de l'allié lié par Bastion (W) : 1 s de préparation, sors de la ligne des deux.",
+    "Étoile de Lumière cosmique (R) au-dessus d'eux : tue en 2,5 s ou recule, ils sont invulnérables les 2,5 s suivantes.",
+    "Éblouissement parti : c'est ta fenêtre. Sors d'Embuscade (Q) sur l'ADC, trade court, recule avant son retour."
+  ],
+  "danger": "Éblouissement (E) : 1,5 s d'étourdissement (wiki), tiré aussi depuis son ADC lié. Sors d'Embuscade (Q) sur l'ADC avant qu'il parte, et c'est l'ADC qui t'étourdit.",
+  "window": "Éblouissement parti : 16 s de cooldown au rang 1, moins s'il place ses autos renforcées. Pour tuer, il faut aussi Lumière cosmique (R) en cooldown : 180 s au rang 1.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il est au corps à corps et doit marcher jusqu'à toi. Pose tes autos sur lui quand il avance sans rien préparer : ses sorts coûtent cher en mana, et un Taric à sec ne soigne plus (Mobalytics).",
+      "Éblouissement (E) se voit : 1 s de préparation, puis un rayon en ligne qui étourdit 1,5 s tous ceux qu'il traverse. Fais un pas de côté dès qu'il le prépare, et ne reste pas dans l'axe de ton support.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Avec Bastion (W), il se lie à son ADC : bouclier, armure, et ses sorts partent aussi de l'ADC.",
+      "Après chaque sort, Plastronneur (P) lui donne deux autos renforcées très rapides, qui réduisent ses cooldowns. Recule le temps de ces deux autos au lieu de les échanger, puis reviens farmer."
+    ],
+    "mid": [
+      "Niveau 6 : Lumière cosmique (R). Une étoile descend pendant 2,5 s, puis Taric et les alliés proches sont invulnérables 2,5 s (wiki). Panique (R) dure 6 s : lancée sous l'étoile, tu en perds presque la moitié.",
+      "Fais partir son ultime avant ton vrai all-in : un trade sous Embuscade sans Panique sur un ADC déjà entamé. Étoile lancée, recule. Ensuite, 180 s au rang 1 où Embuscade puis Panique tuent vraiment.",
+      "S'il lance l'étoile pendant ton all-in : l'ADC meurt dans les 2,5 s, ou tu recules hors de leur portée et tu reviens quand la lumière s'éteint. Ne reste jamais à découvert devant deux cibles invulnérables.",
+      "Dragons et larves du Néant : regarde à qui il est lié. Le rayon et l'invulnérabilité partent aussi de cet allié, souvent celui qui plonge. Arrive sous Embuscade par un autre chemin et attends le rayon."
+    ],
+    "late": [
+      "En teamfight, il se lie à celui qui plonge sur ta backline : l'étourdissement arrive par lui. Reste sous Embuscade, loin de ce plongeur, jusqu'à ce qu'Éblouissement soit parti.",
+      "Lumière cosmique couvre 400 de rayon autour de lui et de son allié lié. Quand l'étoile apparaît, tire sur une cible hors de la zone, ou recache-toi et garde Panique pour après l'invulnérabilité.",
+      "Son ultime parti, il ne lui reste que des soins et un étourdissement lent : c'est le fight à prendre tout de suite, avant le retour de l'étoile, qui a un long cooldown."
+    ]
+  },
+  "trading": [
+    "Bon trade : Éblouissement parti. Sors d'Embuscade sur l'ADC, autos, Contamination (E) à 4 ou 5 cumuls, puis recule avant ses deux autos renforcées et le retour de l'étourdissement.",
+    "Les trades longs sont pour lui : Bénédiction stellaire (Q) soigne les deux, Bastion ajoute un bouclier et de l'armure. Trade court et répété, jamais un duel qui dure.",
+    "Poke Taric lui-même quand il marche vers vous sans préparer Éblouissement : en dehors de ce rayon, il n'a aucun sort à distance, et tu frappes à 550.",
+    "Dose de venin (W) sur Taric et son ADC quand ils avancent ensemble : le poison ignore l'armure qu'il leur donne, et le ralentissement te laisse reculer hors de portée du rayon."
+  ],
+  "killWindow": [
+    "Avant le 6 : Éblouissement parti et le bouclier de Bastion déjà utilisé. Embuscade, sors sur l'ADC, Dose de venin, autos, Contamination à 5 ou 6 cumuls. Taric sans mana ne peut plus le soigner.",
+    "Après le 6 : seulement avec Lumière cosmique en cooldown, ou quand Taric a quitté la lane. Embuscade sur le flanc, Panique à 850, sur l'ADC d'abord."
+  ],
+  "enemyPlan": "Taric veut marcher sur toi, se lier à son ADC avec Bastion, puis t'étourdir avec Éblouissement depuis l'un des deux. Pendant 1,5 s, son ADC et ses autos renforcées te frappent gratuitement. Ensuite il soigne le poke que tu as posé. Au 6, il garde Lumière cosmique pour ton entrée : ta Panique tire sur des cibles invulnérables, et ils te tuent à la sortie.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Étourdit 1,5 s en ligne, depuis Taric et depuis son allié lié. Parti, tu peux sortir d'Embuscade sur l'ADC."
+    },
+    {
+      "key": "R",
+      "why": "Invulnérabilité de 2,5 s après 2,5 s de délai. Disponible, pas de Panique pour ouvrir. Partie, 180 s au rang 1 pour tuer."
+    },
+    {
+      "key": "W",
+      "why": "Lien, bouclier et armure sur un allié : ses sorts partent aussi de lui. Regarde qui est lié avant d'entrer."
+    }
+  ],
+  "mistakes": [
+    "Sortir d'Embuscade au contact de leur ADC avec Éblouissement disponible : le rayon part aussi de l'ADC, et tu le prends en pleine sortie de camouflage.",
+    "Ouvrir le fight avec Panique : il répond par Lumière cosmique, et presque la moitié de ton ultime part sur des cibles invulnérables.",
+    "Continuer à tirer pendant l'invulnérabilité au lieu de reculer : tu restes à découvert pour rien, et Éblouissement revient."
+  ],
+  "quiz": [
+    {
+      "q": "D'où peut partir Éblouissement (E) ?",
+      "a": "De Taric et de l'allié lié par Bastion (W), en même temps. Avant de sortir d'Embuscade sur leur ADC, vérifie que le rayon est parti : sinon l'ADC t'étourdit lui-même."
+    },
+    {
+      "q": "Tu all-in leur ADC et une étoile apparaît au-dessus de lui. Que fais-tu ?",
+      "a": "Tu as 2,5 s : s'il meurt dans ce délai, finis-le. Sinon recule hors de portée, ils sont invulnérables les 2,5 s suivantes. Reviens quand la lumière s'éteint."
+    },
+    {
+      "q": "Pourquoi ne pas ouvrir avec Panique (R) quand Lumière cosmique (R) est disponible ?",
+      "a": "Panique dure 6 s. Avec 2,5 s de délai puis 2,5 s d'invulnérabilité, tu en perds presque la moitié. Fais d'abord partir son ultime avec un trade sans Panique."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-taric",
+    "turbosmurfs-taric-counters-26-21",
+    "mobalytics-taric-counters"
+  ]
+}

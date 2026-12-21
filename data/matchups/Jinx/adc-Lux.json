@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Lux",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : elle pousse et poke de bien plus loin que tes roquettes, et une Entrave au 6 te tue. Winrate bas sur peu de parties (46,1 % sur 434).",
+  "keys": [
+    "Deux sbires entre Lux et toi, jamais un seul : Entrave de lumière (Q) immobilise 2 s les deux premiers ennemis touchés.",
+    "Sors de l'Anomalie radieuse (E) par le côté dès qu'elle apparaît : elle ralentit, puis explose quand Lux la relance.",
+    "Dès son 6, ne reste pas en lane à mi-PV : Éclat final (R) revient toutes les 60 s au rang 1 et finit de très loin."
+  ],
+  "danger": "Entrave de lumière (Q) : 2 s sur place, puis Anomalie radieuse (E), auto et, au 6, Éclat final (R). Avec ses objets de carry, une seule Entrave peut suffire à te tuer.",
+  "window": "Entrave de lumière (Q) ratée : un peu moins de 10 s sans contrôle, et elle n'a aucun dash. Zap ! (W) sur elle, puis all-in avec ton support si elle est à portée.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te garde à bas PV. Gueule de Malmortius en 4e ou 5e si son combo te tue avant que tu tapes."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle prend Anomalie radieuse (E), une zone à 1 100 qui ralentit et explose quand elle la relance, au plus tard après 5 s. Sors-en par le côté. Si un sort te touche, recule hors de ses 550 : son auto déclenche Illumination (P).",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : elle pousse plus vite que toi à l'Anomalie. Au 2, elle ajoute Entrave de lumière (Q). Recule derrière deux sbires si elle a le niveau avant toi.",
+      "Elle monte l'Anomalie en premier et pousse chaque vague avec : attends-toi à farmer sous ta tour. Last-hit au minigun, roquettes sur les sbires groupés, et garde tes PV plutôt qu'un sbire.",
+      "Quand elle avance à 550 pour un last-hit ou une auto sur toi, elle entre presque à portée de roquettes (625). C'est le seul moment où tu la touches sans Zap ! (W) : roquette, puis reviens derrière tes sbires."
+    ],
+    "mid": [
+      "Niveau 6 : Éclat final (R) se charge 1 s, traverse sbires et champions et te révèle. À mi-PV, quitte la ligne entre elle et toi ou rentre. Garde Barrière pour le rayon, pas pour le poke.",
+      "Son ultime n'a que 60 s de cooldown au rang 1 : elle l'a à presque chaque trade. Lancé sur la vague ou raté, tu as une minute pour jouer en avant avec ton support.",
+      "Sur op.gg, elle joue Téléportation dans 43 % des parties et Barrière dans 34 %. Regarde au chargement : avec Téléportation, rien ne la sauve d'un all-in, mais elle revient vite en lane après un retour.",
+      "Dragon : elle tient l'entrée de la rivière avec Entrave et Anomalie depuis le brouillard. Laisse ton support ou ton jungler entrer en premier : l'Entrave s'arrête après deux cibles touchées."
+    ],
+    "late": [
+      "En teamfight, elle cherche une Entrave sur toi depuis l'arrière, puis Éclat final. Garde deux alliés ou deux sbires entre elle et toi, mais pas en file derrière ta frontline : le rayon traverse tout le monde.",
+      "Son ultime tombe à 40 s de cooldown au rang 3. Avant un objectif, ne reste pas à bas PV dans la rivière : rentre, ou reste hors de sa ligne de tir jusqu'au début du fight.",
+      "Elle n'a aucun dash. Si elle se montre sur un flanc ou rate l'Entrave : Zap ! puis Pyromâcheurs ! (E) sur son chemin, roquettes. Fragile, elle tombe vite, et sa mort relance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Anomalie lancée sur la vague : 10 s au rang 1, 8 s au rang 5. Sans elle, il ne lui reste que l'Entrave : avance derrière deux sbires et roquette quand elle vient last-hit.",
+    "Entrave ratée : un peu moins de 10 s sans contrôle. C'est le seul moment pour trade pour de bon : roquettes, Zap !, et all-in avec ton support si elle n'a plus Saut éclair.",
+    "Zap ! porte à 1 450, plus loin que tous ses sorts de lane. Tire quand elle s'arrête pour lancer un sort : s'il touche, elle est ralentie 2 s, avance pour deux roquettes.",
+    "Trade perdu : sortir de tes sbires pour une roquette quand l'Entrave est disponible. Pour tirer à 625, tu entres dans la portée de tous ses sorts, à découvert."
+  ],
+  "killWindow": [
+    "Entrave ratée et pas de Saut éclair : aucun dash, et Barrière prismatique (W) est faible au rang 1. Suis l'engage de ton support : Pyromâcheurs sous elle, Zap !, autos.",
+    "Anomalie et Entrave dépensées sur ton support ou sur la vague : quelques secondes où elle n'a que ses autos. Si ton support peut l'atteindre, c'est maintenant.",
+    "Au 6 : elle recule à bas PV. Zap ! pour la ralentir, puis Super roquette de la mort ! (R) de loin : sans dash, il lui faut Saut éclair ou un allié devant elle."
+  ],
+  "enemyPlan": "Lux veut pousser chaque vague à l'Anomalie pour te garder sous ta tour, te toucher à chaque last-hit et prendre ses objets. Dès que tu sors de derrière tes sbires ou que son support te ralentit, elle lance l'Entrave : 2 s sur place, Anomalie, auto, et Éclat final au 6. Elle reste hors de portée de tes roquettes et finit de loin tout ce qui traîne à bas PV.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Prête : deux sbires entre vous. Ratée : un peu moins de 10 s sans contrôle, ta seule fenêtre pour avancer sur elle."
+    },
+    {
+      "key": "R",
+      "why": "Dès le 6, toutes les 60 s au rang 1. À mi-PV, sors de sa ligne ou rentre. Parti : une minute pour jouer en avant."
+    },
+    {
+      "key": "E",
+      "why": "Son poke et sa poussée. Sors de la zone par le côté. Lancée sur la vague : 10 s au rang 1 pour tes roquettes."
+    }
+  ],
+  "mistakes": [
+    "Te croire à l'abri derrière un seul sbire : l'Entrave le traverse et t'immobilise 2 s. Il en faut deux.",
+    "Rester en lane à mi-PV après son 6 : Anomalie puis Éclat final te finissent de très loin, même sous ta tour.",
+    "Finir un last-hit dans l'Anomalie : le ralentissement te garde dans la zone, l'explosion passe et l'Entrave suivante est facile."
+  ],
+  "quiz": [
+    {
+      "q": "Lux lance l'Anomalie sur ta vague et rate l'Entrave sur ton support. Que fais-tu ?",
+      "a": "Tu avances : un peu moins de 10 s sans ses deux sorts. Roquettes sur elle, Zap ! si elle recule, et all-in avec ton support si elle n'a plus Saut éclair : elle n'a aucun dash."
+    },
+    {
+      "q": "Tu es à 45 % de PV, Lux est niveau 6 et tu ne la vois plus. Que fais-tu ?",
+      "a": "Tu rentres, ou tu quittes la ligne entre elle et toi : Éclat final se charge 1 s, traverse sbires et alliés et part de très loin. Il revient toutes les 60 s au rang 1."
+    },
+    {
+      "q": "Pourquoi deux sbires, et pas un, entre Lux et toi ?",
+      "a": "Entrave de lumière (Q) immobilise les deux premiers ennemis touchés : derrière un seul sbire, tu es la deuxième cible. Derrière deux, elle s'arrête sur eux."
+    }
+  ],
+  "sources": [
+    "lol-wiki-lux",
+    "wiki-lux-light-binding",
+    "opgg-lux-adc-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

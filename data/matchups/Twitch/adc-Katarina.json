@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Katarina",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Tu la domines aux autos jusqu'au niveau 2, puis elle te saute dessus : 45 % sur 460 parties, ton plus bas winrate côté ADC. Prends ton avance tôt.",
+  "keys": [
+    "Niveaux 1 et 2 : trois autos chaque fois qu'elle vient au contact d'un sbire. Elle ne doit pas arriver niveau 3 avec toute sa vie.",
+    "Lotus mortel (R) frappe à 550 autour d'elle, même sous camouflage : sors de la zone, puis tire à 850 sous Panique (R).",
+    "Éloigne-toi des dagues au sol : elle saute dessus avec Shunpo (E), et le ramassage frappe tout autour."
+  ],
+  "danger": "Contrôle de son support, Shunpo (E) sur toi, puis Lotus mortel (R) : 2,5 s de couteaux. Tu n'as aucun contrôle dur pour le couper, et Embuscade (Q) n'y échappe pas.",
+  "window": "Niveau 1 : elle n'a que Lame rebondissante (Q), 11 s au rang 1. Ensuite : Shunpo utilisé et aucune dague au sol pour repartir, elle reste à pied près de toi.",
+  "setup": {
+    "runes": "press-the-attack",
+    "runesNote": "Elle joue comme Samira ou Nilah, à l'all-in au contact : la page des trades courts paie tes trois autos chaque fois qu'elle vient farmer.",
+    "summoners": [
+      "flash",
+      "exhaust"
+    ],
+    "start": "doran-blade",
+    "build": "crit-collector",
+    "buildNote": "Ange gardien avant la Soif-de-sang, comme le guide le prévoit contre les plongeurs : elle saute sur toi dès que tu sors du camouflage."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Elle frappe au corps à corps et n'a que Lame rebondissante (Q), 625 de portée. Chaque fois qu'elle approche d'un sbire, trois autos : elle n'a pas encore Shunpo pour te répondre.",
+      "Lame rebondissante rebondit sur les ennemis proches, et la dague tombe derrière la première cible touchée. Ne reste pas à côté du sbire qu'elle vise, et écarte-toi de l'endroit où la dague atterrit.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Son niveau 2, Q et Shunpo (E), est sa première entrée, surtout après un contrôle de son support (Leona, Nautilus, Braum).",
+      "Niveau 3 : Préparation (W) lâche une dague à ses pieds et l'accélère. Ne pousse plus jusqu'à sa tour : garde la vague au milieu de la lane, et recule dès qu'une dague tombe près de toi."
+    ],
+    "mid": [
+      "Niveau 6 : Lotus mortel (R) lance des couteaux pendant 2,5 s sur les trois champions les plus proches, à 550 autour d'elle. Il faut un contrôle dur pour le couper, et tu n'en as pas : sors de la zone, ou Fatigue sur elle.",
+      "Embuscade ne te protège pas du Lotus : ses couteaux touchent aussi une cible qu'elle ne voit pas (wiki), et à moins de 500 elle te voit de toute façon. Ta défense, c'est la distance.",
+      "Ton 6 : Panique (R) porte à 850, son Lotus à 550. Tant qu'elle canalise, elle ne bouge pas : recule hors de la zone et tire. Elle doit couper son ultime pour te suivre.",
+      "Dragons et escarmouches : chaque kill ou assistance réduit ses cooldowns de 15 s, elle enchaîne. N'arrive pas avant ton équipe : attends sous Embuscade qu'elle ait sauté sur quelqu'un d'autre."
+    ],
+    "late": [
+      "En teamfight, elle entre en deuxième, comme toi, sur la cible fragile qui vient de se montrer. Ne sors d'Embuscade qu'après son Shunpo sur un allié, puis tire à 850 pendant qu'elle canalise.",
+      "Si elle te saute dessus : Fatigue sur elle tout de suite, recule vers ton support, et garde Saut éclair pour sortir du Lotus.",
+      "Vague de côté sans allié ni vision : interdit contre elle. Shunpo sur un sbire, puis sur toi, et tu n'as pas de dash pour repartir."
+    ]
+  },
+  "trading": [
+    "Bon trade aux niveaux 1 et 2 : elle marche vers un sbire, sa Lame déjà lancée. Sors d'Embuscade, trois autos pour Attaque soutenue, Contamination (E), puis recule avant le retour de son Q.",
+    "Elle a sauté sur toi et ramassé sa dague : s'il ne reste aucune dague au sol, elle repart à pied. Dose de venin (W) sur elle, autos, Contamination : c'est là qu'elle paie son entrée.",
+    "Mauvais trade : la taper près d'une dague au sol. Shunpo sur la dague, ramassage, auto : tu prends tout, et le ramassage lui rend une grande partie du cooldown de Shunpo.",
+    "Ne te bats pas à côté de ton support : chaque ramassage de dague et le Lotus vous frappent ensemble."
+  ],
+  "killWindow": [
+    "Niveaux 1 et 2 : elle a perdu la moitié de sa vie sous tes autos, et le contrôle de son support est parti. Embuscade, autos, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
+    "Après le 3 : elle vient de sauter, aucune dague au sol. Avec ton support, focus tout de suite : elle n'a ni bouclier ni contrôle, et elle ne repart qu'à pied.",
+    "Niveau 6 : elle canalise Lotus mortel sur ton support. Panique depuis 850, hors de sa zone : elle encaisse tes tirs sans bouger, ou elle coupe son ultime."
+  ],
+  "enemyPlan": "Tu la joues au mid, tu connais son plan. Elle veut survivre aux niveaux 1 et 2, puis sauter sur toi dès que son support te contrôle : Shunpo, dague ramassée, autos. Au 6, Lotus mortel te garde sous ses couteaux 2,5 s, et tu n'as rien pour le couper. Chaque kill réduit ses cooldowns : en fight, elle attend que tu sortes du camouflage pour te prendre.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son entrée et sa sortie, vers une dague ou une unité. Utilisé sans dague au sol pour repartir : elle est à pied, c'est ton moment."
+    },
+    {
+      "key": "R",
+      "why": "2,5 s de couteaux à 550 autour d'elle, même sur une cible camouflée. Disponible, reste hors de la zone ou garde Fatigue pour ça."
+    },
+    {
+      "key": "Q",
+      "why": "Son farm à distance, et la dague qui prépare son saut. Partie, 11 s au rang 1 : tape-la quand elle vient au contact d'un sbire."
+    }
+  ],
+  "mistakes": [
+    "Lancer Embuscade pour fuir Lotus mortel : les couteaux touchent une cible camouflée. Sors de la zone à pied ou avec Saut éclair.",
+    "La laisser farmer aux niveaux 1 et 2 sans la taper : c'est ton seul moment de domination, ensuite elle saute.",
+    "Sortir du camouflage avant son Shunpo en teamfight : tu deviens sa cible, puis son reset."
+  ],
+  "quiz": [
+    {
+      "q": "Elle lance Lotus mortel (R) à 400 de toi. Embuscade (Q) te sauve-t-elle ?",
+      "a": "Non : ses couteaux touchent aussi une cible camouflée, à 550 autour d'elle. Sors de la zone à pied ou avec Saut éclair, Fatigue sur elle sinon. Puis tire à 850 sous Panique : elle ne bouge pas tant qu'elle canalise."
+    },
+    {
+      "q": "Niveau 1, elle avance pour finir un sbire. Que fais-tu ?",
+      "a": "Trois autos, à chaque fois. Elle n'a que Lame rebondissante, pas encore Shunpo : c'est le moment de la lane où tu domines. Elle ne doit pas atteindre le niveau 3 avec toute sa vie."
+    },
+    {
+      "q": "Elle vient de sauter sur toi avec Shunpo (E). Quand peux-tu la punir ?",
+      "a": "Quand il ne reste aucune dague au sol : elle n'a plus de saut pour repartir. Dose de venin, autos, Contamination, avec ton support. S'il reste une dague près de toi, écarte-toi d'abord."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-katarina",
+    "wiki-katarina-death-lotus",
+    "opgg-katarina-adc-26-24",
+    "lolstats-katarina-bot-26-24"
+  ]
+}

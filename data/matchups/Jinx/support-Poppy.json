@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Poppy",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée (52,7 %) : au corps à corps, elle subit tes roquettes, mais une Charge héroïque (E) contre un mur t'étourdit et son ADC te finit.",
+  "keys": [
+    "Farme au milieu de la lane, loin des murs : Charge héroïque (E) n'étourdit que si elle te pousse contre un mur.",
+    "Elle court vers toi avec Présence immuable (W) : Pyromâcheurs ! (E) sur son chemin, Zap ! (W), et recule vers le centre.",
+    "Charge héroïque utilisée : 14 s au rang 1 sans étourdissement. Roquette sur elle à chaque pas qu'elle fait en avant."
+  ],
+  "danger": "Charge héroïque (E) contre un mur, souvent après Saut éclair ou depuis un buisson : 1,6 s d'étourdissement au rang 1, Commotion (Q) frappe deux fois, leur ADC finit.",
+  "window": "Charge héroïque (E) ratée ou sans mur : 14 s au rang 1. Elle est au corps à corps devant son ADC : Pyromâcheurs ! (E) sous elle, Zap ! (W), autos.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle peut prendre Charge héroïque (E) d'entrée si un mur est jouable (Skill Capped). Elle cible à 475 et te pousse sur 400 : garde plus que cette distance entre le mur et toi, du côté opposé à Poppy.",
+      "Ambassadrice de fer (P) : une auto à 475 de portée, puis son écu tombe près de toi. Marche dessus pour le détruire si aucun mur n'est proche. Si elle le ramasse, elle gagne 3 s de bouclier. 16 s de cooldown en début de partie.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : elle frappe au corps à corps, tes roquettes à 625. Roquette chaque fois qu'elle avance, pousse, prends le 2 en premier. Au 2, elle a charge et Commotion (Q).",
+      "Niveau 3 : Présence immuable (W), 40 % de vitesse pour arriver sur toi. Elle arrête aussi les dashs autour d'elle : si ton support engage en dashant (Leona, Rakan, Alistar), ping-lui d'attendre que ce sort soit parti."
+    ],
+    "mid": [
+      "Niveau 6 : Verdict de la gardienne (R). Relâché tout de suite, il projette en l'air 1 s autour d'elle. Chargé, il envoie sa cible très loin vers sa base. Si ton support s'envole, tu joues à un contre deux : recule aussitôt vers ta tour.",
+      "Skill Capped lui conseille Canaliportation Hextech : depuis un buisson, elle charge un saut, puis enchaîne Charge héroïque. Poppy hors de vue près du buisson de lane : écarte-toi du mur le plus proche.",
+      "Dragon : la rivière et la fosse sont bordées de murs. Ne te tiens pas le long de l'un d'eux en attendant le fight : reste dans l'ouverture, derrière ton support ou ton jungler.",
+      "Quand elle quitte la lane pour roam, ping et pousse aux roquettes : leur ADC n'a plus personne pour punir ta position. Prends les plaques avec ton support."
+    ],
+    "late": [
+      "En teamfight, son ultime chargé renvoie ta frontline vers sa base : pendant quelques secondes, plus personne devant toi. Recule dès qu'elle arme son marteau, et reviens quand tes alliés sont de retour.",
+      "Dans la jungle et autour du Baron, marche au milieu des couloirs, jamais le long des murs : une Charge héroïque sortie d'un buisson t'étourdit 2 s au rang 5, assez pour mourir sans avoir tiré.",
+      "Garde Pyromâcheurs ! (E) pour elle : lancés sur son chemin quand elle court vers toi, ils l'enracinent avant qu'elle soit à 475. Zap ! (W) ensuite, et tape-la tant qu'elle est la plus proche."
+    ]
+  },
+  "trading": [
+    "Bon trade : roquette quand elle avance pour lancer son écu ou le ramasser. Elle n'a aucun sort de dégâts à distance : pour te toucher, elle doit venir à toi.",
+    "Charge héroïque sans mur derrière toi : elle te déplace sans étourdir, et se retrouve devant son ADC sans sa charge. Pyromâcheurs sous elle, recule en tirant au minigun.",
+    "Commotion (Q) ralentit, puis frappe une seconde fois au même endroit 1 s plus tard, aussi fort. Sors de la bande au sol tout de suite, par le côté, sans te rapprocher d'un mur.",
+    "Trade perdu : last-hit le long du mur ou devant le buisson de lane. Chaque sbire pris là lui offre l'étourdissement, et son ADC a 1,6 s pour taper."
+  ],
+  "killWindow": [
+    "Charge héroïque ratée (14 s au rang 1) et Présence immuable partie (20 s au rang 1) : plus rien n'arrête l'engage de ton support. Suis-le sur leur ADC : Pyromâcheurs sur la cible, Zap !, autos.",
+    "Poppy avancée sans mur derrière toi, enracinée par tes Pyromâcheurs : 1,5 s à portée de ton support et toi. Elle encaisse mal quand elle a raté sa charge (Skill Capped) : minigun sur elle.",
+    "Au 6 : leur ADC recule à bas PV. Zap ! puis Super roquette de la mort ! (R). Poppy n'a ni bouclier ni soin à lui donner, sauf Soins, le sort d'invocateur que Skill Capped lui conseille."
+  ],
+  "enemyPlan": "Poppy veut une Charge héroïque contre un mur. Elle attend dans le buisson que tu farmes près d'un bord, puis arrive avec Présence immuable ou Saut éclair : étourdissement, Commotion deux fois, et son ADC finit. Elle garde Présence immuable pour casser le dash de ton support. Au 6, son ultime éjecte ton support et te laisse sans allié devant leur ADC.",
+  "track": [
+    {
+      "key": "E",
+      "why": "N'étourdit que contre un mur. Prête : reste loin des murs. Utilisée : 14 s au rang 1 pour jouer en avant."
+    },
+    {
+      "key": "W",
+      "why": "Sa vitesse pour t'atteindre, et l'arrêt des dashs de ton support. Partie : 20 s au rang 1, ton support peut engager."
+    },
+    {
+      "key": "R",
+      "why": "Projette en l'air ou envoie très loin. Ton support éjecté : recule tout de suite. 140 s au rang 1."
+    }
+  ],
+  "mistakes": [
+    "Last-hit le long d'un mur ou devant le buisson de lane : c'est lui offrir l'étourdissement de Charge héroïque.",
+    "Laisser son écu au sol : elle le ramasse, prend 3 s de bouclier et gagne le trade suivant. Détruis-le, ou tire quand elle vient le chercher.",
+    "Rester en avant quand son ultime vient d'éjecter ton support : tu joues à un contre deux, sans dash."
+  ],
+  "quiz": [
+    {
+      "q": "Poppy te pousse avec Charge héroïque, mais aucun mur n'est derrière toi. Que se passe-t-il ?",
+      "a": "Pas d'étourdissement : elle te déplace de 400 au plus et se retrouve devant son ADC, sans sa charge pendant 14 s au rang 1. Pyromâcheurs sous elle, recule en tirant."
+    },
+    {
+      "q": "Son écu tombe au sol à côté de toi. Que fais-tu ?",
+      "a": "Tu marches dessus pour le détruire si aucun mur n'est proche : sinon elle le ramasse et gagne un bouclier pendant 3 s. Si c'est trop risqué, roquette sur elle quand elle vient le chercher."
+    },
+    {
+      "q": "Ton support veut engager avec un dash. Quel sort de Poppy faut-il attendre ?",
+      "a": "Présence immuable (W) : elle arrête les dashs ennemis autour d'elle. Une fois lancée, 20 s de cooldown au rang 1 : c'est là que ton support engage."
+    }
+  ],
+  "sources": [
+    "lol-wiki-poppy",
+    "skill-capped-poppy-support-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

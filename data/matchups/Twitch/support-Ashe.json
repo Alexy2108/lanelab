@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Ashe",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (65 %, peu de parties) : en support, elle poke et ralentit avec Salve, mais elle est fragile et sans dash. Son seul vrai danger est sa flèche.",
+  "keys": [
+    "Reste derrière tes sbires : chaque flèche de Salve (W) s'arrête sur le premier ennemi touché.",
+    "Salve partie : sors d'Embuscade (Q) sur Ashe si elle est devant. Elle tape à 600 mais n'a aucun dash.",
+    "Dès son 6, pas de ligne droite dégagée entre elle et toi : Flèche de cristal enchantée (R) étourdit jusqu'à 3,5 s."
+  ],
+  "danger": "Flèche de cristal enchantée (R) : 1 à 3,5 s d'étourdissement selon la distance, et leur ADC te tue pendant ce temps. Salve (W) juste avant la rend dure à esquiver.",
+  "window": "Salve partie (18 s au rang 1, moins ensuite : elle la monte en premier) et flèche en cooldown : Ashe est fragile et sans dash. Sors d'Embuscade (Q) sur elle.",
+  "setup": {
+    "runes": "lethal-tempo-domination",
+    "runesNote": "Ashe support se joue comme un mage à poke fragile, avec Comète arcanique (Skill-Capped 26.24) : page Domination, comme contre Lux ou Xerath.",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle prend Salve (W), un cône de flèches à 1200 de portée qui ralentit (Skill-Capped). Chaque flèche s'arrête sur le premier ennemi touché : farme derrière tes sbires, et elle ne touche que la vague.",
+      "Elle frappe à 600, toi à 550, et chaque auto de Tir givrant (P) ralentit. Mais elle n'a pas les objets d'un ADC : n'aie pas peur de ses autos, surveille surtout l'ADC qui profite du ralentissement.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux, sors d'Embuscade (Q) sur Ashe si elle s'est avancée pour poker.",
+      "Quand Salve te touche, Comète arcanique tombe sur toi juste après (Skill-Capped). Continue de bouger sur le côté pendant le ralentissement, et recule derrière la vague au lieu de rester à découvert."
+    ],
+    "mid": [
+      "Niveau 6 : Flèche de cristal enchantée (R) étourdit de 1 à 3,5 s, plus longtemps quand elle vient de loin. Elle cherche à réduire son cooldown (Skill-Capped) : tu la reverras souvent. 100 s au rang 1.",
+      "Rapace (E) donne de la vision mais ne révèle pas le camouflage. Elle l'envoie souvent : sous Embuscade, tu peux traverser la zone de son faucon sans qu'elle te voie.",
+      "Ton 6 : flèche partie ou ratée. Embuscade par le flanc, Panique (R) à 850 de portée, sur Ashe si elle est à portée : sa mort te rend Embuscade pour aller sur son ADC.",
+      "Dragons et larves du Néant : elle garde sa flèche pour le premier qui se montre. Arrive sous Embuscade par un autre chemin et attends de la voir partir sur ta frontline avant de sortir."
+    ],
+    "late": [
+      "En teamfight, elle n'a que sa flèche et ses ralentissements. Reste sous Embuscade jusqu'à la flèche. Ensuite, c'est ta cible la plus simple : fragile, sans dash, et sa mort te rend Embuscade.",
+      "Salve tombe à 4 s de cooldown au rang 5 : ses ralentissements ne s'arrêtent plus. Ne poursuis personne à pied dedans, tire de loin sous Panique et finis avec Contamination (E)."
+    ]
+  },
+  "trading": [
+    "Bon trade : Salve vient de partir sur la vague. Sors d'Embuscade sur Ashe ou sur son ADC, autos, Contamination (E) à 4 ou 5 cumuls, puis recule avant la Salve suivante.",
+    "Mauvais trade : avancer à découvert avec Salve disponible. Ralentissement, comète, et leur ADC frappe gratuitement pendant que tu recules au pas.",
+    "Elle se place souvent devant son ADC pour poker à 600 de portée : c'est la cible la plus proche et la plus fragile. Dose de venin (W) sur elle, puis tes autos.",
+    "Elle prend Soins le plus souvent (Skill-Capped). Ne lance pas Contamination trop tôt sur une Ashe à bas PV : attends le soin, puis finis-la."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Salve partie, Ashe avancée. Embuscade, sors au contact, autos, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls, après ses Soins si tu peux attendre.",
+    "Niveau 6 : flèche en cooldown. Embuscade sur le flanc, Panique à 850 de portée : sans dash ni flèche, elle ne peut que marcher sous tes tirs ou utiliser Saut éclair."
+  ],
+  "enemyPlan": "Ashe support veut te poker et te ralentir avec Salve dès que tu sors de derrière tes sbires, pour que Comète arcanique et son ADC touchent ensuite. Elle surveille la carte avec Rapace. Au 6, elle engage avec Flèche de cristal enchantée, de préférence sur une cible qu'elle vient de ralentir ou qui ne voit pas la flèche partir, et son ADC suit.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Son seul engage : jusqu'à 3,5 s d'étourdissement. Partie ou ratée, Ashe n'a plus rien pour arrêter ton all-in."
+    },
+    {
+      "key": "W",
+      "why": "Poke et fort ralentissement, 18 s au rang 1 puis de moins en moins. Juste après, avance farmer ou trader."
+    },
+    {
+      "key": "E",
+      "why": "Son faucon donne de la vision sur une zone, pas sur toi sous Embuscade. Hors camouflage, il montre ton flanc à son équipe."
+    }
+  ],
+  "mistakes": [
+    "Farmer à découvert, hors de ta vague : chaque Salve touche, te ralentit, et la comète suit.",
+    "Sortir d'Embuscade de face, à portée de sa flèche disponible : l'étourdissement tombe, et leur ADC te tue.",
+    "L'ignorer pour viser son ADC alors qu'elle est devant, fragile et sans dash : c'est ton kill le plus simple de la lane."
+  ],
+  "quiz": [
+    {
+      "q": "Ashe support lance Salve (W) sur la vague au niveau 3. Que fais-tu ?",
+      "a": "Tu trades : Embuscade, sors sur elle ou sur son ADC, autos, Contamination, puis recule. Salve a 18 s de cooldown au rang 1, moins ensuite car elle la monte en premier."
+    },
+    {
+      "q": "Le faucon de Rapace (E) passe au-dessus de toi pendant Embuscade. Te voit-elle ?",
+      "a": "Non. Rapace donne de la vision, pas de détection. Seuls une balise de contrôle, une tour ou un champion proche avec ligne de vue te révèlent."
+    },
+    {
+      "q": "Qui viser en premier dans cette lane, une fois Salve et flèche parties ?",
+      "a": "Ashe, si elle est à portée : fragile, sans dash, souvent devant son ADC pour poker. Sa mort te rend Embuscade pour enchaîner sur l'ADC."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-ashe",
+    "wiki-stealth",
+    "skill-capped-ashe-support-26-24",
+    "ugg-ashe-support-26-24"
+  ]
+}

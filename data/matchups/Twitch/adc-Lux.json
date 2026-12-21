@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Lux",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (Wunonn), winrate bas (47,5 % sur 300 parties) : elle pousse et poke hors de ta portée. Mais si tu arrives sur elle sous Embuscade, tu gagnes.",
+  "keys": [
+    "Entrave de lumière (Q) partie : 10 s sans racine. Sors d'Embuscade (Q) sur elle par le côté, elle ne fuit qu'à pied.",
+    "Deux sbires entre elle et toi : Entrave traverse le premier ennemi touché et immobilise aussi le second.",
+    "Après le 6, ne reste pas en lane à bas PV : Entrave puis Éclat final (R), et tu meurs sans avoir joué."
+  ],
+  "danger": "Entrave de lumière (Q) : 2 s de racine, puis Anomalie radieuse (E), son auto chargée d'Illumination (P) et Éclat final (R) au 6. Avec l'or d'un carry, ce combo tue.",
+  "window": "Entrave lancée : 10 s de cooldown. Anomalie radieuse partie sur la vague en plus, elle n'a plus rien pour te ralentir. Embuscade (Q), approche par le côté.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Elle prend Anomalie radieuse (E) (OP.GG) : 1100 de portée, toi 550. La zone ralentit puis explose : sors-en tout de suite. Chaque sort qui te touche charge Illumination (P), sa prochaine auto fait plus mal.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support, même si elle pousse plus vite avec l'Anomalie. Niveau 2 avant eux : sors d'Embuscade sur elle, elle n'a encore que son E.",
+      "Son niveau 2 : Entrave de lumière (Q). Elle traverse le premier ennemi touché et immobilise aussi le second, 2 s. Garde deux sbires entre elle et toi, ou sors de sa ligne. Entrave ratée : 10 s pour avancer et trader.",
+      "Elle te pousse sous ta tour. Farme avec Dose de venin (W) et deux autos sur les casters, garde tes PV, et ne force aucun trade avant ton 6 sans Entrave ratée : tu gagnes plus tard, pas maintenant."
+    ],
+    "mid": [
+      "Niveau 6 : Éclat final (R), très longue portée après 1 s de charge, 60 s au rang 1. Entrave puis rayon : tu meurs sans avoir joué. À bas PV, quitte la lane, et ne fuis pas en ligne droite dans son axe.",
+      "Éclat final te révèle 1,5 s s'il te touche sous Embuscade (wiki). Ne compte pas sur le camouflage quand tu restes dans l'axe de son rayon : approche par le côté, jamais dans la ligne de la vague.",
+      "Ton 6 : Entrave partie, Embuscade par le flanc, Panique (R) à 850 de portée. Regarde son second sort d'invocateur : avec Téléportation, le plus fréquent (OP.GG), elle n'a pas de Barrière pour encaisser ton burst.",
+      "Dragons : elle nettoie sa vague d'une Anomalie et arrive la première. Ne conteste pas de face dans la rivière : Embuscade par un autre chemin, laisse partir Entrave et Éclat final sur ta frontline, puis sors sur elle."
+    ],
+    "late": [
+      "En teamfight, elle reste loin et tue une cible fragile en un combo. Ne sors d'Embuscade qu'après son Entrave, et sur elle si elle est à portée : fragile et sans dash, c'est un reset rapide.",
+      "Éclat final descend à 40 s de cooldown au rang 3 : elle l'a presque à chaque fight. Quand elle charge son rayon, ne tire pas dans l'axe derrière ta frontline, décale-toi sur un flanc."
+    ]
+  },
+  "trading": [
+    "Bon trade : Entrave ratée, ou Anomalie partie sur la vague. Sors d'Embuscade au contact, trois autos pour Attaque soutenue, Contamination (E), puis recule avant le retour de sa racine.",
+    "Mauvais trade : rester à mi-distance. Anomalie et Entrave te touchent de bien plus loin que tes autos, et tu ne rends rien. Sois hors de sa portée, ou sur elle.",
+    "Marque d'Illumination posée par un sort : pendant 6 s, sa prochaine auto fait plus mal. Recule hors de ses 550 de portée d'auto jusqu'à ce que la marque tombe.",
+    "Dose de venin (W) sur elle quand elle avance pour une auto, puis Contamination quand elle recule empoisonnée : 950 et 1200 de portée, sans entrer dans sa zone."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Entrave ratée, Lux avancée pour pousser. Embuscade par le côté, sors au contact, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls. Si tu arrives sur elle sous camouflage, tu gagnes presque toujours (Wunonn).",
+    "Niveau 6 : Entrave et Éclat final partis sur ton support ou sur la vague. Embuscade, Panique à 850 : il ne lui reste que le bouclier de Barrière prismatique (W).",
+    "Avec un support à contrôle (Leona, Nautilus), son Entrave suit leur engage. N'entre que si les deux contrôles sont partis, ou si leur support est loin d'elle."
+  ],
+  "enemyPlan": "Lux veut pousser chaque vague à l'Anomalie radieuse, te garder sous ta tour et te marquer pour ses autos. Elle attend que tu avances avec moins de deux sbires devant toi pour lancer Entrave : 2 s de racine, son support suit, et au 6 Éclat final achève. Avec l'or d'un carry, son combo tue de plus en plus vite. Au contact, tu la tues : elle reste loin.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Sa seule racine, 2 s, sur les deux premiers ennemis touchés. Partie, 10 s pour sortir d'Embuscade sur elle."
+    },
+    {
+      "key": "R",
+      "why": "Rayon à très longue portée après 1 s de charge, qui te révèle 1,5 s. Disponible, pas de lane à bas PV. 60 s au rang 1."
+    },
+    {
+      "key": "E",
+      "why": "Son poke, son ralentissement et sa poussée, à 1100 de portée. Partie sur la vague, avance pour farmer ou trader."
+    }
+  ],
+  "mistakes": [
+    "Avancer pour un last-hit avec un seul sbire devant toi : Entrave le traverse et t'immobilise 2 s.",
+    "Rester en lane à bas PV après le 6 : Entrave puis Éclat final, ou le rayon seul pendant ton rappel.",
+    "Sortir d'Embuscade de face, dans sa ligne : elle lance Entrave à bout portant. Passe par le côté ou par le buisson."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi garder deux sbires entre Lux et toi ?",
+      "a": "Entrave de lumière (Q) touche les deux premiers ennemis sur sa ligne et les immobilise 2 s. Avec un seul sbire devant toi, elle le traverse et te touche."
+    },
+    {
+      "q": "Elle rate Entrave de lumière au niveau 4. Que fais-tu ?",
+      "a": "10 s sans racine. Embuscade, approche par le côté, sors au contact : trois autos pour Attaque soutenue, Dose de venin sur sa fuite, Contamination. Sans dash, elle ne fuit qu'à pied ou avec Saut éclair."
+    },
+    {
+      "q": "Niveau 6, à bas PV sous ta tour. Rester ou rentrer ?",
+      "a": "Rentrer, hors de sa vue. Éclat final (R) porte très loin après 1 s de charge : ne rappelle pas à découvert, et ne repars pas en ligne droite dans l'axe de la lane."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-lux",
+    "opgg-lux-adc-26-24"
+  ]
+}

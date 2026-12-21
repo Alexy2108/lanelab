@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Syndra",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée : son poke s'esquive et son contrôle a un long cooldown, mais au 6 étourdissement puis ultime te tuent. 53,7 % sur 341 parties seulement.",
+  "keys": [
+    "Sphère au sol devant elle : sors de la ligne Syndra-sphère. Dispersion des faibles (E) la pousse et étourdit à travers tes sbires.",
+    "Ne t'arrête jamais deux fois au même endroit : Sphère noire (Q) tombe à 800 après une demi-seconde, toutes les 7 s.",
+    "Dès son 6, à mi-PV, reste à plus de 675 d'elle : Déchaînement de puissance (R) est ciblé et ne s'esquive pas."
+  ],
+  "danger": "Sphère noire (Q) puis Dispersion des faibles (E) : 1,25 s d'étourdissement de loin, puis Déchaînement de puissance (R) au 6, plus fort avec les sphères déjà au sol.",
+  "window": "Dispersion des faibles (E) lancée : 17 s au rang 1 sans étourdissement, et elle joue Téléportation plutôt que Barrière. Zap ! (W), all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Gueule de Malmortius en 4e ou 5e objet si son combo te tue avant que tu tapes : le guide la prévoit contre le burst magique de Syndra."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Sphère noire (Q) tombe à 800 après un peu plus d'une demi-seconde, toutes les 7 s. Change de direction juste après ton last-hit : elle vise l'endroit où tu t'arrêtes. Elle tape à 550 : roquette si elle avance.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, elle prend Dispersion des faibles (E). Poussée par ce sort, une sphère étourdit 1,25 s tout ce qu'elle traverse : ta vague ne te protège pas.",
+      "Le signal : une sphère posée entre elle et toi, ou juste devant elle. Elle reste 6 s au sol. Sors tout de suite de la ligne qui va de Syndra à la sphère, par le côté, et ne te mets pas en file avec ton support.",
+      "Niveau 3 : Force de la volonté (W) attrape une sphère ou un sbire et te le lance : ralentissement de 1,5 s, qui prépare la sphère suivante. Deux sorts sur toi en 4 s lui donnent des éclats de Transcendance (P) et lui rendent du mana."
+    ],
+    "mid": [
+      "Niveau 6 : Déchaînement de puissance (R), ciblé à 675, lance au moins 3 sphères, jusqu'à 7 avec celles déjà au sol. À mi-PV, reste à plus de 675 d'elle et loin de ses sphères. Garde Barrière pour l'ultime.",
+      "Elle joue Téléportation dans 79 % des parties sur op.gg : pas de sort défensif. Dispersion ratée, 17 s au rang 1 sans rien pour arrêter un engage : ping ton support, c'est son moment.",
+      "À 100 éclats, son ultime exécute sous 15 % des PV max (wiki). En fin de lane, ne reste pas à très bas PV à sa portée en comptant sur ton omnivampirisme : rentre.",
+      "Dragon : elle pose ses sphères à l'entrée de la rivière, et une Dispersion à travers elles étourdit tout un couloir. N'arrive pas en file avec ton équipe : passe sur le côté de ta frontline."
+    ],
+    "late": [
+      "En teamfight, elle cherche l'étourdissement sur plusieurs d'entre vous, puis l'ultime sur toi si tu es à 675. Tes roquettes portent à 725 au rang 5, plus encore avec les Lunettes Hextech C44 : tape le plus proche sans entrer dans ses 675.",
+      "Elle n'a aucun dash. Dispersion dépensée sur ta frontline : c'est le moment d'avancer. Zap ! (W) pour la ralentir, roquettes, et Super roquette de la mort ! (R) quand elle recule à bas PV.",
+      "Son ultime tombe à 80 s de cooldown au rang 3 : elle l'a à presque chaque fight. Tant que tu ne l'as pas vu partir sur un autre, joue comme s'il était pour toi."
+    ]
+  },
+  "trading": [
+    "Sphère noire esquivée : 7 s avant la suivante. Avance pour une roquette quand elle vient last-hit à 550, et recule avant le retour du sort.",
+    "Dispersion lancée, même pour pousser : 17 s au rang 1 sans étourdissement ni repoussée. Tu peux jouer en avant, et ton support peut l'attraper.",
+    "Zap ! porte à 1 450, plus loin que tous ses sorts de lane. S'il touche, elle est ralentie 2 s : avance pour deux roquettes, puis reviens hors de ses 800.",
+    "Trade perdu : prendre Sphère noire puis Force de la volonté coup sur coup. Elle gagne des éclats et du mana, et le ralentissement amène la sphère suivante. Après une touche, recule hors de portée."
+  ],
+  "killWindow": [
+    "Dispersion ratée et pas de Saut éclair : suis le contrôle de ton support sur elle. Pyromâcheurs ! (E) sous elle, Zap !, autos. Fragile, sans dash, et le plus souvent sans Barrière.",
+    "Dispersion et ultime partis tous les deux : jusqu'à 120 s au rang 1 sans son combo qui tue. Joue la lane en avant et prends les plaques avec ton support.",
+    "Au 6 : elle recule à bas PV. Zap ! puis Super roquette de loin : sans dash, il lui faut Saut éclair ou un allié devant elle."
+  ],
+  "enemyPlan": "Syndra veut te toucher deux fois de suite pour empiler ses éclats : Sphère noire sur ton last-hit, puis Force de la volonté. Elle garde une sphère au sol entre vous pour la pousser avec Dispersion des faibles et étourdir ton support et toi. Au 6 : étourdissement, sphères, puis Déchaînement de puissance à 675. Elle veut te tuer d'un combo avant tes objets.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son étourdissement, et ce qui repousse un engage. Lancée : 17 s au rang 1 pour all-in avec ton support."
+    },
+    {
+      "key": "R",
+      "why": "Ciblé à 675, plus fort avec des sphères au sol. À mi-PV, reste hors de portée. Parti : 120 s au rang 1."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke à 800 et la munition de l'étourdissement. Sphère au sol devant elle : sors de la ligne."
+    }
+  ],
+  "mistakes": [
+    "Rester dans l'axe d'une sphère posée devant elle : Dispersion la pousse à travers tes sbires et t'étourdit 1,25 s.",
+    "T'arrêter au même endroit après chaque last-hit : Sphère noire tombe là, et la deuxième touche lui donne ses éclats.",
+    "Rester à 675 d'elle à mi-PV après son 6 : son ultime est ciblé, et un étourdissement avant lui ne te laisse pas réagir."
+  ],
+  "quiz": [
+    {
+      "q": "Syndra pose une Sphère noire entre vous deux. Que prépare-t-elle, et que fais-tu ?",
+      "a": "Dispersion des faibles (E) : elle pousse la sphère en ligne droite et étourdit 1,25 s tout ce qu'elle traverse, sbires compris. Sors de la ligne Syndra-sphère par le côté."
+    },
+    {
+      "q": "Elle vient de rater sa Dispersion. Qu'est-ce que ça change ?",
+      "a": "17 s au rang 1 sans étourdissement ni repoussée, et elle joue le plus souvent Téléportation, sans Barrière. Zap ! sur elle, puis all-in avec ton support."
+    },
+    {
+      "q": "Niveau 6, tu es à mi-PV. À quelle distance son ultime ne t'atteint-il plus ?",
+      "a": "À plus de 675 : Déchaînement de puissance est ciblé. Tes roquettes portent à 625 au rang 1, donc arrête de trader à mi-PV. À 725 au rang 5, tu la touches sans entrer dans sa portée."
+    }
+  ],
+  "sources": [
+    "lol-wiki-syndra",
+    "opgg-syndra-adc-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

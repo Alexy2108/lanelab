@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Elise",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane dangereuse tôt : un étourdissement qui touche et son burst te tue. La partie est pour toi (55,1 % sur 423 parties) : sans kill tôt, elle s'éteint.",
+  "keys": [
+    "Cocon/Suspension (E) : en forme humaine, son Cocon s'arrête au premier ennemi touché. Reste derrière tes sbires.",
+    "Niveau 2 : prends Pyromâcheurs ! (E). Elle passe en araignée et avance : lance-les à tes pieds et recule.",
+    "Cocon raté : 12 s au rang 1 sans étourdissement. Roquettes sur elle ou sur leur ADC, pousse la vague."
+  ],
+  "danger": "Cocon/Suspension (E) : 1,6 s d'étourdissement au rang 1, puis elle passe en araignée, saute sur toi, mord selon tes PV manquants et pose Embrasement.",
+  "window": "Cocon raté ou parti sur un sbire : 12 s au rang 1. Sans étourdissement, son saut d'araignée finit dans tes Pyromâcheurs. Roquettes, all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle prend Cocon/Suspension (E) et attend souvent dans le buisson de lane. Le Cocon porte loin et étourdit 1,6 s au rang 1, mais s'arrête au premier ennemi touché : n'approche pas du buisson sans sbires devant toi.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Neurotoxine/Morsure venimeuse (Q). En forme humaine, un sort ciblé, plus fort sur des PV hauts. En araignée, un saut ciblé, plus fort sur des PV bas.",
+      "Niveau 2 : prends Pyromâcheurs ! (E) avant Zap ! (W). Elle change de forme dès le niveau 1 : quand elle passe en araignée et avance, lance-les à tes pieds et recule. Son saut arrive dedans : 1,5 s d'enracinement.",
+      "Niveau 3 : Araignée explosive/Frénésie symbiotique (W). En forme humaine, une araignée court vers la zone visée et explose sur le premier ennemi qu'elle détecte. Recule derrière tes sbires, elle explose sur eux."
+    ],
+    "mid": [
+      "Niveau 6 : elle ne gagne pas de nouvel ultime, sa Forme arachnéenne (R) prend juste un rang. Son pic est passé : chaque minute sans kill pour elle te rapproche de tes deux objets.",
+      "Suspension, en araignée : elle monte hors d'atteinte quelques instants, puis retombe sur une cible. Avec son jungler, elle s'en sert pour plonger sous ta tour. Vague sous ta tour et PV bas : rentre.",
+      "Elle quitte souvent la lane pour jouer avec son jungler. Ping son départ et pousse aux roquettes avec ton support : leur ADC n'a ni bouclier ni soin à attendre d'elle. Prends les plaques.",
+      "Dragon : le Cocon part depuis le brouillard de la rivière. Avance derrière ton support et ton jungler, il s'arrête au premier ennemi touché."
+    ],
+    "late": [
+      "En fin de partie, elle cherche un Cocon sur toi depuis un buisson avant le fight. Reste derrière un allié ou des sbires, et n'entre pas en premier dans le brouillard.",
+      "En fight, elle retombe sur toi avec Suspension. Lance les Pyromâcheurs à tes pieds quand elle disparaît en l'air, recule, puis Zap ! et roquettes quand elle atterrit. Fragile, sa mort lance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Cocon disponible : last-hit au minigun derrière tes sbires. Roquettes sur leur ADC seulement avec une rangée de sbires entre Elise et toi.",
+    "Elle avance en forme humaine pour son Q ciblé : réponds d'une roquette à chaque fois. Elle est fragile, et ce sort frappe selon tes PV actuels : il fait moins mal à mesure que tu descends.",
+    "Cocon raté : 12 s au rang 1. Avance et trade long sur leur ADC. Si elle saute quand même en araignée, Pyromâcheurs à tes pieds et tape-la avec ton support.",
+    "Trade perdu : rester en lane à mi-PV. Son saut d'araignée frappe selon tes PV manquants : avec Embrasement, elle n'a plus besoin du Cocon pour te finir."
+  ],
+  "killWindow": [
+    "Cocon raté et Elise en avant : Zap !, contrôle de ton support, Pyromâcheurs sous elle, roquettes. En araignée, Suspension la sort du fight (22 s au rang 1) : si elle vient de s'en servir, elle ne repart plus.",
+    "Elle saute sur toi et arrive dans tes Pyromâcheurs : 1,5 s d'enracinement. Recule d'un pas hors de sa portée de mêlée et vide ton minigun sur elle avec ton support.",
+    "Leur ADC sans Elise à côté de lui : 2 contre 1 avec ton support, il n'a aucune protection."
+  ],
+  "enemyPlan": "Elise support veut un kill avant le niveau 6. Elle attend dans le buisson ou sur le côté de la vague l'angle où aucun sbire ne te couvre, lance le Cocon, son araignée explosive et son Q humain, puis passe en araignée, saute, mord et pose Embrasement. Avec son jungler, elle plonge sous ta tour grâce à Suspension. Sans kill tôt, elle pèse de moins en moins.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Cocon : son étourdissement, 12 s au rang 1. Disponible : derrière tes sbires. Raté : avance. En araignée, Suspension la sort du fight."
+    },
+    {
+      "key": "Q",
+      "why": "Humaine : sort ciblé, fort sur PV hauts. Araignée : saut ciblé, fort sur PV bas. À bas PV, elle te finit sans Cocon."
+    },
+    {
+      "key": "R",
+      "why": "Changement de forme, 3 s de cooldown. En araignée, elle vient au corps à corps : c'est là que tes Pyromâcheurs la prennent."
+    }
+  ],
+  "mistakes": [
+    "Avancer vers le buisson de lane au niveau 1 sans sbires devant toi : le Cocon t'y attend.",
+    "Prendre Zap ! au niveau 2 au lieu des Pyromâcheurs : sans piège, rien ne l'arrête quand elle saute en araignée.",
+    "Rester sous ta tour à bas PV avec la vague poussée : son saut frappe selon tes PV manquants, et Suspension l'aide à plonger."
+  ],
+  "quiz": [
+    {
+      "q": "Elise rate son Cocon au niveau 3. Combien de temps as-tu, et que fais-tu ?",
+      "a": "12 s au rang 1 sans étourdissement. Roquettes sur elle ou sur leur ADC, pousse la vague. Si elle saute en araignée, Pyromâcheurs à tes pieds : elle arrive dedans."
+    },
+    {
+      "q": "Elle passe en araignée et court vers toi. Où lances-tu les Pyromâcheurs ?",
+      "a": "À tes pieds, puis tu recules : son saut est ciblé, elle arrive là où tu étais, donc dans le piège. 1,5 s d'enracinement, et tu tapes hors de sa portée de mêlée."
+    },
+    {
+      "q": "Pourquoi rentrer à bas PV, même sous ta tour, contre Elise ?",
+      "a": "Son saut d'araignée frappe selon tes PV manquants et Embrasement finit. Avec son jungler, elle plonge : Suspension la met hors d'atteinte quelques instants."
+    }
+  ],
+  "sources": [
+    "lol-wiki-elise",
+    "opgg-elise-support-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

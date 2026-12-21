@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Hwei",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (53,9 % sur peu de parties) : Hwei support te poke de loin et garde ses Tourments pour protéger son ADC. Tourments partis, il est fragile et sans dash.",
+  "keys": [
+    "Il garde Sujet : Tourments (E) pour le moment où tu sautes sur son ADC : n'entre pas tant qu'il l'a.",
+    "Un Tourment lancé, sur toi ou sur ton support : 12 s au rang 1 sans peur, racine ni attraction. Entre là.",
+    "Hwei joue devant pour poker, fragile et sans dash : avec ton support, c'est souvent lui le kill le plus simple."
+  ],
+  "danger": "Sujet : Tourments (E) quand tu sautes sur leur ADC : Visage effroyable te fait fuir 1 à 1,5 s, Mâchoires chatoyantes t'attire. Les deux coupent ta Gâchette.",
+  "window": "Un sort de Tourments vient de partir : 12 s au rang 1, les trois partagent le cooldown. Hwei tape à 550 et n'a aucun dash : ta Charge sauvage (600) l'atteint.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Sujet : Désastres (Q) et te poke de très loin. Feu dévastateur explose sur le premier ennemi touché : garde un sbire entre lui et toi, sans rester au contact de ce sbire. Éclair enflammé tombe après 1 s : bouge.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il prend Sujet : Tourments (E). Si vous avez le niveau 2 avant eux et que ton support engage, suis son contrôle sur Hwei : il n'a encore rien pour t'arrêter.",
+      "Niveau 3 : Sujet : Sérénités (W). Étang pose un bouclier sur lui et son ADC, Ruisseau leur donne de la vitesse. Tourbillon de lame (W) détruit Feu dévastateur, Visage effroyable et l'œil lancé d'Œil des abysses, pas Mâchoires chatoyantes.",
+      "Chaque sort de dégâts te marque 4 s, et le suivant fait exploser sa signature sous tes pieds. Après un sort reçu, recule quelques secondes au lieu de reprendre le farm au même endroit."
+    ],
+    "mid": [
+      "Niveau 6 : Vision de désespoir (R) s'accroche au premier champion touché, ralentit de plus en plus pendant 3 s, puis explose. C'est un projectile : ton Tourbillon la détruit. Sur toi, écarte-toi de ton support pour ne pas le ralentir.",
+      "Il la lance pour préparer l'engage de son ADC ou de son jungler : ralentissement, puis un Tourment difficile à esquiver. Elle ne coupe pas ta Gâchette, mais ne te bats pas dedans : recule vers ta tour.",
+      "Ton all-in au 6 : rang S monté au Panache sur Hwei, qui joue devant. Attends un Tourment, puis Charge sauvage sur lui ou sur son ADC, et Gâchette. Le bouclier d'Étang retarde le kill, il ne l'empêche pas.",
+      "Avant un dragon, il poke de très loin dans la rivière et pose Œil des abysses dans les passages : l'œil s'accroche au champion visible le plus proche et l'enracine. Laisse ton tank passer devant toi."
+    ],
+    "late": [
+      "En teamfight, il reste derrière et garde Tourments pour celui qui plonge sur son carry. Monte ton S sur leur frontline, attends de voir la peur ou l'attraction partir sur un allié, puis entre.",
+      "Hwei support a peu d'objets : une fois au contact, il meurt très vite et recharge ta Charge sauvage. Si tu peux l'atteindre par le côté après ses Tourments, commence par lui."
+    ]
+  },
+  "trading": [
+    "Pas de trade de poke : ses Désastres portent plus loin que ton Panache (950). Tes trades sont ceux où tu arrives au contact, après un Tourment ou sur un contrôle de ton support.",
+    "Il utilise souvent Tourments pour poker ou finir un combo sur ton support. C'est l'erreur à punir : 12 s au rang 1 sans contrôle, avance tout de suite sur lui.",
+    "Œil des abysses se pose au sol, puis se lance sur le champion visible le plus proche et l'enracine, 1,2 s au rang 1. Sors de sa portée ou passe derrière ton support. Sous la racine, ta Charge sauvage ne part plus.",
+    "Mâchoires chatoyantes : une zone qui se referme après un court délai, attire vers son centre et ralentit. Ce n'est pas un projectile, ton Tourbillon n'y fait rien : sors de la zone dès qu'elle apparaît."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Tourments partis, ou ton support contrôle Hwei. Auto, Charge sauvage, Panache, auto. Sans dash, il n'a que le bouclier d'Étang, la vitesse de Ruisseau et ses sorts d'invocateur.",
+    "Niveau 6 : Tourments partis, rang S monté sur lui. Gâchette pendant ta ruée, sur Hwei et son ADC ensemble. Garde Barrière pour l'explosion de sa Vision de désespoir.",
+    "Il avance pour poker alors que son ADC est à la base ou loin derrière : all-in avec ton support dès que ses Tourments sont lancés."
+  ],
+  "enemyPlan": "Hwei support veut te poker de loin avec ses Désastres, te marquer puis faire exploser sa signature, pendant que son ADC farme tranquille. Il garde ses Tourments pour ton entrée : peur si tu sautes sur son ADC, attraction si ton support plonge avec toi, puis bouclier d'Étang sur leur duo. Au 6, il t'accroche sa Vision de désespoir pour lancer un kill.",
+  "track": [
+    { "key": "E", "why": "Peur, racine ou attraction, un cooldown commun : 12 s au rang 1. C'est ce qui arrête ta ruée et ta Gâchette." },
+    { "key": "R", "why": "Ralentissement qui grandit 3 s puis explose. Ton Tourbillon le détruit en vol. Utilisé : 120 s au rang 1." },
+    { "key": "W", "why": "Bouclier sur leur duo ou vitesse pour fuir, 18 s au rang 1. Utilisé, leur ADC n'a plus de protection." }
+  ],
+  "mistakes": [
+    "Sauter sur leur ADC avec ses Tourments disponibles : peur ou attraction, Gâchette coupée, et leur duo te finit.",
+    "Gâcher Tourbillon de lame sur un Feu dévastateur, puis prendre Visage effroyable ou Vision de désespoir.",
+    "Laisser Hwei poker devant sans jamais le menacer : c'est leur cible la plus fragile, pas un mage intouchable."
+  ],
+  "quiz": [
+    { "q": "Hwei support vient de lancer Œil des abysses sur ton support. Que sais-tu ?", "a": "Ses trois Tourments sont en cooldown : 12 s au rang 1 sans peur, racine ni attraction. C'est ta fenêtre : Charge sauvage sur lui ou sur son ADC, il n'a aucun dash." },
+    { "q": "Quels sorts de Hwei ton Tourbillon de lame (W) détruit-il ?", "a": "Les projectiles : Feu dévastateur, Visage effroyable, l'œil lancé d'Œil des abysses et Vision de désespoir (R). Pas Éclair enflammé ni Mâchoires chatoyantes, qui frappent directement une zone." },
+    { "q": "Sur qui entres-tu : Hwei ou son ADC ?", "a": "Sur celui qui est à portée une fois les Tourments partis. Hwei joue souvent devant pour poker, fragile et sans dash : son kill recharge ta Charge sauvage pour l'ADC." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-hwei",
+    "wiki-hwei-grim-visage",
+    "wiki-hwei-gaze-of-the-abyss",
+    "wiki-hwei-crushing-maw",
+    "ugg-hwei-support-26-24",
+    "softheadpats-mobafire-hwei-26-24",
+    "wiki-samira-blade-whirl"
+  ]
+}

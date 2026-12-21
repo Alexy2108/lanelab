@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Elise",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (52 %, peu de parties). Un Cocon qui touche te tue dès le niveau 3, mais tes sbires l'arrêtent : Cocon raté, Elise est fragile et sans pression.",
+  "keys": [
+    "Garde un sbire entre Elise et toi : en humaine, Cocon/Suspension (E) étourdit le premier ennemi touché, 1,6 s au rang 1.",
+    "Cocon raté : 12 s au rang 1 sans étourdissement. Sors d'Embuscade (Q) sur elle, elle est fragile.",
+    "Sous la moitié de tes PV, recule : en araignée, Neurotoxine/Morsure venimeuse (Q) frappe selon tes PV manquants."
+  ],
+  "danger": "Cocon/Suspension (E) : le Cocon étourdit 1,6 s au rang 1 (wiki), de très loin. Araignée explosive et Neurotoxine suivent, puis elle te saute dessus en araignée.",
+  "window": "Cocon raté ou parti sur un sbire : 12 s de cooldown au rang 1. Elle est fragile : sors d'Embuscade (Q) sur elle. Sa seule esquive : Suspension, en araignée.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : en forme humaine, elle tape à 550 comme toi, et Neurotoxine/Morsure venimeuse (Q) frappe selon tes PV actuels : c'est à plein PV qu'elle fait le plus mal. Reste hors de sa portée, ou réponds tout de suite aux autos.",
+      "Course au niveau 2 : ses niveaux 2 et 3 sont ses plus agressifs (Mobalytics). Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils sont niveau 2 avant vous, recule derrière la vague.",
+      "Niveau 3 : son combo qui tue (lolstats). Cocon/Suspension (E) pour t'étourdir, Araignée explosive, Neurotoxine, puis Forme arachnéenne (R), Morsure et autos rapides. Tiens-toi de l'autre côté de la lane, un sbire dans l'axe.",
+      "Garde ta vague près de ta tour (Mobalytics) : elle doit avancer loin pour engager, et un Cocon raté à cet endroit la laisse à découvert devant ton support et toi."
+    ],
+    "mid": [
+      "Elle n'a pas de pic au niveau 6, toi si (Mobalytics). Cocon parti, Embuscade par le flanc, Panique (R) à 850 de portée sur Elise ou sur son ADC.",
+      "Suspension (E en araignée) la fait disparaître environ 2 s, puis elle retombe sur une cible : c'est sa plongée sous tour et son esquive. Avec peu de PV, ta tour ne te protège pas d'elle : rentre à la base.",
+      "Elle roam avec son jungler dès qu'elle a ses bottes (lolstats). Elise partie : ping, puis Embuscade et Panique sur son ADC resté sans support, ou les plaques de tour.",
+      "Dragons et larves du Néant : elle lance Cocon depuis le brouillard sur le premier qui se montre. Arrive sous Embuscade derrière ta frontline et attends de le voir partir avant de sortir."
+    ],
+    "late": [
+      "Sans avance, elle ne sert plus qu'à placer Cocon (lolstats). Reste sous Embuscade jusqu'à ce qu'il soit parti, puis sors sur elle si elle est à portée : sa mort te rend Embuscade.",
+      "Elle punit le carry qui s'écarte de son équipe (Mobalytics). Tes flancs se font avec un allié à portée de te suivre, jamais à l'autre bout de la carte sans vision."
+    ]
+  },
+  "trading": [
+    "Bon trade : Cocon parti. Sors d'Embuscade sur Elise en forme humaine, autos, Contamination (E), puis recule avant le retour du Cocon.",
+    "Mauvais trade : échanger à découvert, sans sbire dans l'axe, avec Cocon disponible. Il porte très loin et l'étourdissement dure assez pour tout son combo.",
+    "Araignée explosive/Frénésie symbiotique (W) : en humaine, une petite araignée te suit, puis explose au contact ou après 3 s (wiki). Recule quelques pas au lieu de continuer ton trade.",
+    "Elle te saute dessus en araignée sans avoir touché Cocon : Dose de venin (W) sous toi, recule vers ta vague en tirant. Au corps à corps et fragile, elle perd cet échange si ton support suit."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Cocon raté, Elise avancée. Embuscade, autos, Dose de venin, Contamination à 5 ou 6 cumuls. Si Suspension est déjà partie, elle n'a plus d'esquive.",
+    "Après le 6 : Cocon parti ou Elise en roam. Embuscade sur le flanc, Panique à 850 de portée, sur la plus fragile des deux cibles."
+  ],
+  "enemyPlan": "Elise support veut un kill ou ton Saut éclair avant le niveau 6 : Cocon dès qu'aucun sbire ne te couvre, Araignée explosive et Neurotoxine pendant l'étourdissement, puis elle passe en araignée pour te finir avec Morsure venimeuse. Avec de l'avance, elle plonge sous ta tour avec Suspension et roam avec son jungler. Sans avance, il ne lui reste que Cocon.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Cocon : son étourdissement, d'où part tout son combo. Raté, 12 s au rang 1 pour jouer devant. Suspension a son propre cooldown."
+    },
+    {
+      "key": "Q",
+      "why": "Humaine : dégâts selon tes PV actuels. Araignée : un bond et des dégâts selon tes PV manquants. À bas PV, sors de sa portée."
+    },
+    {
+      "key": "W",
+      "why": "En humaine, une araignée qui te suit et explose. En araignée, de la vitesse d'attaque : recule pendant ces quelques secondes."
+    }
+  ],
+  "mistakes": [
+    "Farmer sans sbire entre elle et toi avec Cocon disponible : un seul Cocon au niveau 3, et tu meurs.",
+    "Rester en lane sous la moitié de tes PV : Morsure venimeuse frappe selon tes PV manquants, et Suspension la fait plonger sous ta tour.",
+    "Ne pas punir un Cocon raté : c'est sa seule pression, et elle reste fragile pendant 12 s."
+  ],
+  "quiz": [
+    {
+      "q": "Elise rate son Cocon au niveau 3. Que fais-tu ?",
+      "a": "12 s de cooldown au rang 1 sans étourdissement. Sors d'Embuscade sur elle ou sur son ADC, autos, Contamination, et recule avant le retour du Cocon."
+    },
+    {
+      "q": "Pourquoi reculer quand tu passes sous la moitié de tes PV ?",
+      "a": "En araignée, Neurotoxine/Morsure venimeuse (Q) frappe selon tes PV manquants, et Suspension lui permet de plonger sous ta tour. Rentre à la base plutôt que de farmer avec peu de PV."
+    },
+    {
+      "q": "Où te places-tu pour farmer face à elle ?",
+      "a": "De l'autre côté de la lane, avec un sbire dans l'axe : Cocon étourdit le premier ennemi touché. Et ta vague près de ta tour, pour qu'elle doive avancer loin."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-elise",
+    "lolstats-elise-support-guide",
+    "mobalytics-elise-counters"
+  ]
+}

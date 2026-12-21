@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Shaco",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (55,8 %) : il n'apporte ni soin ni engage dur à son ADC. Ses boîtes tiennent les buissons et il frappe dans ton dos : ne lui donne pas de kill tôt.",
+  "keys": [
+    "Pas de buisson sans vision : Boîte surprise (W) y est invisible, te fait fuir au ralenti, puis te tire dessus.",
+    "Il disparaît avec Tromperie (Q) : Pyromâcheurs ! (E) à tes pieds, puis recule vers ton support. Il vise ton dos.",
+    "Tromperie finie : 13 s au rang 1 sans fuite. Roquettes sur lui avec ton support, il est fragile."
+  ],
+  "danger": "Tromperie (Q) : invisible 2,5 s au rang 1, il se téléporte à 400 et sa première auto dans ton dos est un coup critique. Embrasement et Poison double (E) finissent.",
+  "window": "Tromperie utilisée : 13 s au rang 1, comptées à la fin de l'invisibilité. Plus de fuite, et près d'une fois sur deux pas de Saut éclair (op.gg) : all-in sur lui.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il arrive en lane avec Boîte surprise (W) déjà posée, souvent dans le buisson de lane. Une boîte s'arme en 2 s, devient invisible et tient 40 s. N'entre pas dans le buisson : pousse aux roquettes depuis ta vague.",
+      "Une boîte déclenchée fait fuir 0,5 s au rang 1 (1,5 s au rang 5, et il la monte en premier), à vitesse très réduite, puis tire pendant 5 s sur ce qu'elle voit, à 300 de portée. Sors de sa portée, inutile de la détruire.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, il prend Tromperie (Q). Invisible, il se téléporte à 400 et sa première auto dans ton dos est un coup critique. S'il disparaît, recule vers ton support.",
+      "Niveau 3 : Poison double (E), une dague à 625 qui ralentit 3 s et frappe plus fort sous 30 % de PV. C'est son sort pour finir, avec Embrasement : ne reste pas en lane à bas PV, même sous ta tour."
+    ],
+    "mid": [
+      "Niveau 6 : Hallucination (R) crée un double qui tape, explose en mourant et lâche trois mini-boîtes qui font fuir 1 s. Ne tue pas le double au contact : tire-le aux roquettes, ou recule.",
+      "Deux Shaco sur toi : ne cherche pas le vrai. Pyromâcheurs ! (E) entre eux et toi, recule vers ton support et ta tour. Celui qui lance la dague de Poison double est le vrai.",
+      "Balise de contrôle dans le buisson de lane dès le premier retour : elle révèle les boîtes, que tu peux alors détruire ou contourner. Avant un dragon, n'entre pas en premier dans la rivière.",
+      "Il quitte souvent la lane pour piéger la jungle ou roam. Ping son départ, pousse aux roquettes avec ton support et prends les plaques : leur ADC n'a plus personne à côté de lui."
+    ],
+    "late": [
+      "En teamfight, il arrive invisible sur ta position ou envoie son double pour te faire reculer dans ses boîtes. Reste près de ton support, garde Pyromâcheurs et Saut éclair pour lui, et ne coupe pas par un buisson sans vision.",
+      "Il tient un couloir avec ses boîtes : au rang 5, la peur dure 1,5 s. Avance derrière ta frontline, elle déclenche les boîtes à ta place.",
+      "Visible et sans Tromperie, il meurt vite : roquettes sur lui, et sa mort lance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Shaco visible et loin : trade normal sur leur ADC, il n'a ni bouclier ni soin à lui donner. Roquette à chaque last-hit.",
+    "Shaco visible au contact : il tape à 125 de portée. Fais-lui face et recule de côté plutôt que dos à lui : Traîtrise (P) ajoute des dégâts à chaque coup dans le dos. Roquettes sur lui, Zap ! (W) s'il repart.",
+    "Il disparaît : Pyromâcheurs à tes pieds tout de suite, puis recule. Au rang 1, il réapparaît dans les 2,5 s, à 400 au plus de l'endroit où il a disparu.",
+    "Trade perdu : poursuivre leur ADC le long du buisson de lane. Une boîte te fait fuir, Shaco sort dans ton dos, et tu prends leur all-in sans avoir pu répondre."
+  ],
+  "killWindow": [
+    "Tromperie utilisée pour entrer ou pour se replacer : 13 s au rang 1 après l'invisibilité. Zap ! sur lui, contrôle de ton support, roquettes. Fragile, et souvent sans Saut éclair.",
+    "Il réapparaît dans tes Pyromâcheurs : 1,5 s d'enracinement. Recule d'un pas hors de ses 125 de portée et vide ton minigun sur lui avec ton support.",
+    "Leur ADC sans Shaco à côté de lui : c'est un 2 contre 1. Avec un support d'engage, suis son contrôle dès que la vague est de votre côté."
+  ],
+  "enemyPlan": "Shaco pose ses boîtes dans les buissons et sur ton chemin de retraite, puis attend que tu avances ou que tu recules dedans. Dès que tes PV baissent, il disparaît avec Tromperie, réapparaît dans ton dos, frappe en coup critique et finit avec Poison double et Embrasement. Au 6, son double te pousse vers ses boîtes. Sinon, il roam et piège ta jungle.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Son entrée et sa fuite. Utilisée : 13 s au rang 1 après l'invisibilité, il ne repart plus. Disponible et lui hors de vue : recule."
+    },
+    {
+      "key": "W",
+      "why": "Boîtes invisibles 40 s, peur de 0,5 s au rang 1 à 1,5 s au rang 5. Pas de buisson sans vision, Balise de contrôle pour les révéler."
+    },
+    {
+      "key": "R",
+      "why": "Double qui explose en mourant et lâche trois mini-boîtes (peur de 1 s). Ne le tue pas au contact."
+    }
+  ],
+  "mistakes": [
+    "Entrer dans le buisson de lane pour y poser une balise : la boîte t'y attend. Pose la Balise de contrôle depuis le bord, ou laisse ton support y aller.",
+    "Courir dos à lui en ligne droite quand il apparaît : ses coups dans le dos frappent plus fort et ses autos te ralentissent.",
+    "Rester en lane à bas PV parce que Shaco n'est plus visible : c'est le moment qu'il attend pour Tromperie et Poison double."
+  ],
+  "quiz": [
+    {
+      "q": "Shaco disparaît à côté de la vague. Que fais-tu dans la seconde ?",
+      "a": "Pyromâcheurs à tes pieds, puis tu recules vers ton support : au rang 1, il réapparaît dans les 2,5 s, à 400 au plus, et vise ton dos. S'il sort dans le piège, 1,5 s d'enracinement."
+    },
+    {
+      "q": "Tromperie vient de finir, il est visible devant toi. Pourquoi est-ce ta fenêtre ?",
+      "a": "Le cooldown (13 s au rang 1) démarre à la fin de l'invisibilité : il n'a plus de fuite, et près d'une fois sur deux pas de Saut éclair. Zap !, roquettes, contrôle de ton support."
+    },
+    {
+      "q": "Pourquoi une Balise de contrôle dans le buisson de lane contre Shaco ?",
+      "a": "Elle révèle les boîtes de Boîte surprise (W), invisibles 40 s une fois armées. Révélées, tu peux les détruire ou les contourner au lieu de prendre la peur."
+    }
+  ],
+  "sources": [
+    "lol-wiki-shaco",
+    "wiki-shaco-deceive",
+    "wiki-shaco-jack-in-the-box",
+    "opgg-shaco-support-26-24",
+    "lol-wiki-control-ward",
+    "lolalytics-emerald-plus"
+  ]
+}

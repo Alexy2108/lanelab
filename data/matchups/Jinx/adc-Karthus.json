@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Karthus",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : il te poke de plus loin que tes roquettes et son ultime achève partout dès le 6. Winrate sous ta moyenne (48,9 %, 399 parties).",
+  "keys": [
+    "Bouge entre chaque auto : Dévastation (Q) explose après un court délai. Près de tes sbires, elle frappe deux fois moins fort.",
+    "Dès son 6, rentre avant d'arriver à bas PV et garde Barrière : Requiem (R) frappe partout après 3 s de canalisation.",
+    "Il meurt : écarte-toi 7 s. Déni de mort (P) le laisse lancer ses sorts sur place, Souillure (E) brûle autour de lui."
+  ],
+  "danger": "Requiem (R) : 3 s de canalisation, puis des dégâts magiques sur toute ton équipe, où que tu sois. À bas PV après son poke, tu meurs même sous ta tour.",
+  "window": "Ni dash ni contrôle dur, et il joue Fatigue, pas Barrière. Mur de douleur (W) lancé (15 s) : suis l'engage de ton support, Pyromâcheurs ! (E) sous lui, roquettes.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te garde à bas PV. Gueule de Malmortius si Requiem te finit à chaque fight."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Dévastation (Q) porte à 875, tes roquettes à 625. Elle explose un court instant après le lancer : change de direction entre deux autos. Si elle ne touche que toi, ses dégâts sont doublés : farme près de tes sbires.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il pousse à la Dévastation et la monte en premier. Mur de douleur (W) n'arrive souvent qu'au niveau 4 : avant, il n'a rien pour ralentir l'engage de ton support.",
+      "Il tape à 450 à l'auto et Souillure (E) brûle à 550 autour de lui : pour finir un sbire sans Dévastation, il doit avancer dans ta portée. Chaque fois qu'il vient last-hit à l'auto, roquette sur lui.",
+      "Premier retour : il revient avec de la mana et poke sans arrêt. Rentre tôt plutôt que de rester à mi-PV, et arrive à son niveau 6 avec des PV hauts : Requiem (R) finit ce que le poke a commencé."
+    ],
+    "mid": [
+      "Niveau 6 : Requiem (R), 200 s de cooldown au rang 1. Un faisceau se pose sur toi pendant les 3 s de canalisation : lance Barrière à la fin, pas au début. Il la lance aussi pour finir un fight ailleurs, et tu la prends quand même.",
+      "Un contrôle dur coupe sa canalisation, pas un enracinement : tes Pyromâcheurs ! (E) ne l'arrêtent pas. Si ton support a un étourdissement ou une projection à portée, ping Karthus dès qu'il s'arrête pour canaliser.",
+      "Mur de douleur : 5 s, ralentit de 40 % au rang 1 et baisse ta résistance magique si tu le traverses. Quand son support engage, il le pose sur ta retraite et met Fatigue sur toi. Recule avant le mur, ou contourne-le.",
+      "Dragon : il entre dans le fight avec Souillure, meurt, et continue 7 s. Tape aux roquettes hors des 550 de Souillure, et ne t'approche pas de son corps pour finir le dragon."
+    ],
+    "late": [
+      "En teamfight, il avance au milieu de ton équipe avec Souillure, souvent au Saut éclair, et sa mort ne l'arrête pas : 7 s de sorts sans coût sur place. Tape-le de loin et recule dès qu'il tombe.",
+      "Requiem part pendant ou juste après le fight. Garde Barrière pour elle, et ne reste pas à bas PV sur la carte en pensant le combat fini : tant qu'il vit ou qu'il vient de mourir, elle peut partir."
+    ]
+  },
+  "trading": [
+    "Tu ne gagnes pas l'échange de poke : il te touche à 875, tu réponds à 625. Trade quand il avance pour un last-hit à l'auto (450) : une roquette, puis recule en changeant de direction.",
+    "Dévastation coûte 20 de mana au rang 1 et revient chaque seconde. Souillure, elle, lui coûte 30 de mana par seconde au rang 1 : s'il la laisse allumée sur la vague, sa mana fond. Avance quand il est à sec.",
+    "Zap ! (W) porte à 1 450, plus loin que Dévastation : c'est ton poke hors de sa portée. Lance-le quand il s'arrête pour un last-hit, il est lent et sans dash.",
+    "Trade perdu : rester sur place pour finir un sbire au minigun. Une Dévastation qui ne touche que toi frappe double, et la suivante part une seconde plus tard."
+  ],
+  "killWindow": [
+    "Niveaux 2 et 3, avec un support qui engage : pas encore de mur, pas de dash, pas de Barrière. Contrôle, Pyromâcheurs sous lui, Zap !, roquettes. Il met Fatigue sur toi : continue de taper, il ne peut pas fuir.",
+    "Quand il tombe, recule tout de suite : Déni de mort (P) lui laisse 7 s de sorts, et Souillure brûle à 550 autour de son corps. La vitesse d'Enthousiasme ! (P) sert à sortir de là, pas à rester.",
+    "Il canalise Requiem à ta portée : il ne bouge pas pendant 3 s. Roquettes sur lui, et Super roquette de la mort ! (R) s'il a déjà perdu beaucoup de PV. Un contrôle dur de ton support annule l'ultime."
+  ],
+  "enemyPlan": "Karthus veut te sortir de la lane sans t'approcher : une Dévastation à chaque last-hit, de plus loin que tes roquettes, et la vague poussée sous ta tour. Quand son support engage, il pose Mur de douleur sur ta retraite, Fatigue sur toi, et entre avec Souillure : mourir ne le gêne pas. Dès le 6, Requiem achève ce qui reste à bas PV, sur toute la carte.",
+  "track": [
+    {
+      "key": "R",
+      "why": "200 s au rang 1. Disponible : jamais à bas PV, même sous ta tour, et Barrière gardée. Lancée : tu peux rester en lane plus longtemps."
+    },
+    {
+      "key": "W",
+      "why": "Son ralentissement, 15 s de cooldown. Lancé : il n'a plus rien pour couper ta retraite ni freiner l'engage de ton support."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke à 875. Explose après un court délai, double si elle ne touche que toi : bouge, et reste près de tes sbires."
+    }
+  ],
+  "mistakes": [
+    "Rester en lane à bas PV après son 6 en comptant sur ta tour : Requiem frappe partout sur la carte.",
+    "Rester à côté de lui quand il meurt : 7 s de Dévastation et de Souillure depuis son corps, c'est souvent un kill pour lui.",
+    "Last-hit sans bouger, loin de tes sbires : chaque Dévastation touche, et sans sbire dans la zone elle frappe double."
+  ],
+  "quiz": [
+    {
+      "q": "Karthus vient de mourir à côté de toi. Que fais-tu ?",
+      "a": "Tu t'éloignes : pendant 7 s, il lance ses sorts depuis son corps, sans pouvoir bouger. Sors des 550 de Souillure (E) et de la portée de Dévastation avant de revenir sur la vague."
+    },
+    {
+      "q": "Le faisceau de Requiem se pose sur toi. Quand lances-tu Barrière ?",
+      "a": "À la fin des 3 s de canalisation, juste avant les dégâts. Lancée dès le début, elle risque d'être finie quand Requiem frappe."
+    },
+    {
+      "q": "Pourquoi farmer près de tes sbires contre Karthus ?",
+      "a": "Dévastation (Q) double ses dégâts quand elle ne touche qu'une seule cible. Avec un sbire dans la zone, elle frappe deux fois moins fort."
+    }
+  ],
+  "sources": [
+    "lol-wiki-karthus",
+    "xjappa-mobafire-karthus-adc-26-23",
+    "ugg-karthus-adc-26-24",
+    "lol-wiki-channel",
+    "lolalytics-emerald-plus"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Leblanc",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane à risque avant le 6 : elle saute, burst avec Embrasement et repart. Mais elle ne protège pas son ADC, et la partie est pour toi (56,7 % sur 413 parties).",
+  "keys": [
+    "Un sbire entre vous : Chaînes éthérées (E) s'accroche au premier ennemi touché, puis enracine si le lien tient 1,5 s.",
+    "Distorsion (W) utilisée et retour fait : long cooldown sans dash (15 s au rang 1). Roquettes sur elle, all-in.",
+    "Pas de lane à mi-PV : Sceau de malveillance (Q), Distorsion et Embrasement suffisent pour te tuer."
+  ],
+  "danger": "Sceau de malveillance (Q) puis Distorsion (W) : la marque explose, la chaîne et Embrasement suivent, et elle repart. Au 6, Imitation (R) double un sort.",
+  "window": "Distorsion partie et retour fait, ou 4 s écoulées : plus de dash pendant un long cooldown (15 s au rang 1). Chaînes ratées aussi : all-in sur elle avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Gueule de Malmortius si elle prend de l'avance et que son burst magique te tue avant que tu tapes."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle prend le plus souvent Distorsion (W), une ruée à 600 qui frappe en zone à l'arrivée. Elle peut ensuite revenir à son point de départ pendant 4 s. Ne reste pas au contact de ton support : elle vous touche tous les deux.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Sceau de malveillance (Q) te marque 3,5 s, et son sort suivant fait exploser la marque. Sceau reçu : recule hors de portée de sa ruée.",
+      "Niveau 3 : Chaînes éthérées (E). La chaîne s'accroche au premier ennemi touché, te révèle, puis t'enracine 1,5 s si le lien tient 1,5 s. Garde un sbire entre vous. Si elle t'accroche, éloigne-toi d'elle tout de suite pour casser le lien.",
+      "Sa ruée laisse une marque au sol, là où elle va revenir. Quand elle saute sur toi, lance Pyromâcheurs ! (E) sur cette marque : si elle y revient, elle reste enracinée 1,5 s à portée de tes roquettes."
+    ],
+    "mid": [
+      "Niveau 6 : Imitation (R) copie son dernier sort, 45 s de cooldown au rang 1. Deux ruées, deux Sceaux ou deux chaînes d'affilée : son burst te tue de plus haut. Rentre plus tôt qu'avant le 6.",
+      "Image miroir (P) : sous 40 % de PV, elle devient invisible 1 s et laisse un clone qui ne fait aucun dégât. Ne tire pas Super roquette de la mort ! (R) à l'aveugle : attends de voir laquelle lance un sort.",
+      "Elle quitte souvent la lane pour chercher un kill ailleurs. Ping son départ et pousse aux roquettes avec ton support : leur ADC n'a ni bouclier ni soin à attendre d'elle. Prends les plaques.",
+      "Dragon : elle saute sur toi depuis le brouillard. Reste près de ton support, garde Barrière pour son burst, et vise sa marque de retour avec les Pyromâcheurs dès qu'elle est entrée."
+    ],
+    "late": [
+      "En teamfight, elle saute sur toi, vide son burst et repart. Reste près d'un allié qui peut la contrôler, garde Barrière pour elle, et lance les Pyromâcheurs sur sa marque de retour.",
+      "Distorsion et Imitation dépensées, elle est fragile et sans dash : Zap ! (W), roquettes, et sa mort lance Enthousiasme ! (P). Si elle disparaît sous 40 % de PV, attends 1 s et vise celle qui lance un sort."
+    ]
+  },
+  "trading": [
+    "Elle saute sur la vague ou sur toi, puis revient : une fois le retour fait, elle n'a plus de dash. Avance, roquettes sur elle : elle tape à 525, tes roquettes portent à 625.",
+    "Elle saute et reste au contact pour taper : c'est elle qui est en danger. Autos et roquettes avec ton support tant qu'elle est là, elle est aussi fragile que toi.",
+    "Sceau sur toi : recule derrière tes sbires pendant 3,5 s. Sans la marque à faire exploser, sa ruée seule fait bien moins mal.",
+    "Trade perdu : sortir de tes sbires à mi-PV pour une roquette. Sceau, ruée, chaîne que rien ne bloque, Embrasement, et son ADC tape pendant l'enracinement."
+  ],
+  "killWindow": [
+    "Distorsion utilisée, retour fait, Chaînes en cooldown (14 s au rang 1) : suis le contrôle de ton support, Pyromâcheurs sous elle, Zap !, roquettes. Il ne lui reste que Saut éclair.",
+    "Elle saute au milieu de vous deux et ton support la contrôle avant son retour : tape tout de suite. Sous un contrôle dur, elle ne peut pas relancer Distorsion pour repartir.",
+    "Leur ADC sans LeBlanc à côté de lui : 2 contre 1 avec ton support, il n'a aucune protection."
+  ],
+  "enemyPlan": "LeBlanc support veut te descendre à mi-PV avec Sceau et Distorsion, en revenant à son point de départ avant ta riposte. Ensuite elle cherche le kill : Sceau, ruée, Chaînes éthérées dès qu'aucun sbire ne te couvre, Embrasement, et son ADC tape pendant l'enracinement. Au 6, Imitation double son burst. Si la lane ne donne rien, elle part roam.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa ruée et son retour. Utilisée et retour fait, ou 4 s passées : long cooldown sans dash, 15 s au rang 1. Avance."
+    },
+    {
+      "key": "E",
+      "why": "Chaîne arrêtée par le premier ennemi touché. Si elle t'accroche : 1,5 s pour t'éloigner avant l'enracinement. Ratée : 14 s au rang 1."
+    },
+    {
+      "key": "R",
+      "why": "Copie son dernier sort, 45 s au rang 1. Disponible : compte deux ruées ou deux chaînes dans son combo."
+    }
+  ],
+  "mistakes": [
+    "Rester en lane à mi-PV parce que ce n'est qu'un support : avec Électrocution et Embrasement, son combo te tue.",
+    "Rester au contact de ton support : la zone de Distorsion vous touche tous les deux et fait exploser le Sceau.",
+    "Poursuivre une LeBlanc à bas PV : Image miroir la rend invisible 1 s, tu suis le clone, et leur ADC te tape."
+  ],
+  "quiz": [
+    {
+      "q": "LeBlanc saute sur toi, te tape et revient à son point de départ. Que peux-tu faire maintenant ?",
+      "a": "Avancer : retour fait, Distorsion (W) est en cooldown, 15 s au rang 1, elle n'a plus de dash. Roquettes sur elle, et all-in si ton support engage."
+    },
+    {
+      "q": "Sa chaîne t'accroche. Que fais-tu ?",
+      "a": "Tu t'éloignes d'elle tout de suite : si le lien tient 1,5 s, c'est 1,5 s d'enracinement et leur ADC tape. Ensuite, garde un sbire entre vous : la chaîne s'arrête au premier ennemi touché."
+    },
+    {
+      "q": "Elle saute sur toi. Où lances-tu les Pyromâcheurs ?",
+      "a": "Sur la marque laissée à son point de départ : elle peut y revenir pendant 4 s. Si elle revient dedans, 1,5 s d'enracinement, sans dash, à portée de tes roquettes."
+    }
+  ],
+  "sources": [
+    "lol-wiki-leblanc",
+    "opgg-leblanc-support-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

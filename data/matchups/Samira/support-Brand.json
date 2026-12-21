@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Brand",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 1,
+  "verdict": "Facile si tu forces l'all-in : Brand est fragile, sans dash, et ton Tourbillon détruit Brûlure, son étourdissement. Tu ne perds qu'en subissant son poke (54 %).",
+  "keys": [
+    "Garde Tourbillon de lame (W) pour Brûlure (Q) quand tu es en flammes : c'est son étourdissement, il coupe ta Gâchette.",
+    "Brûlure s'arrête au premier ennemi touché : garde un sbire entre Brand et toi tant que tu n'as pas ton Tourbillon.",
+    "Brûlure partie (8 s au rang 1) : Charge sauvage (E) sur Brand avec ton support. Il n'a aucun dash et peu de PV."
+  ],
+  "danger": "Colonne de flammes (W) ou Conflagration (E) t'enflamme, puis Brûlure (Q) t'étourdit 1,75 s. Au 6, Pyrolyse (R) rebondit entre ton support et toi : écartez-vous.",
+  "window": "Brûlure ratée, détruite ou lancée sur ton support : 8 s au rang 1 sans étourdissement. Entre tout de suite sur lui. Brand à court de mana : même fenêtre.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes si leur équipe ajoute des contrôles ou d'autres dégâts magiques."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend souvent Colonne de flammes (W), 900 de portée, qui sort du sol après un court délai. Ne reste pas immobile sur un dernier coup, et tiens-toi à l'écart de tes sbires : il vise la vague et toi d'un seul sort.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Brûlure (Q), une Colonne qui touche t'enflamme et le Q qui suit étourdit. Si vous avez le niveau 2 d'abord et un engage, entre : Brand n'a aucun dash.",
+      "Niveau 3 : Conflagration (E) est ciblée et t'enflamme sans esquive possible, puis Brûlure étourdit. Ton Tourbillon de lame (W) arrive au même niveau : lance-le quand la boule de feu est en vol, jamais sur la Colonne.",
+      "Conflagration lancée sur un sbire en flammes se propage deux fois plus loin : ne farme pas au milieu de ta vague. Le mana est son point faible : chaque sort esquivé rapproche le moment où il ne peut plus rien lancer."
+    ],
+    "mid": [
+      "Niveau 6 : Pyrolyse (R), ciblée, rebondit plusieurs fois entre Brand et les ennemis proches. À deux près de lui, vous prenez tous les rebonds : écarte-toi de ton support et de ta vague dès qu'il avance.",
+      "Trois sorts sur toi : Flammes (P) explose 2 s plus tard, avec de gros dégâts tout autour de toi. À deux cumuls, sors de sa portée au lieu de finir le trade, et pas vers ton support.",
+      "Ton all-in de niveau 6 : fais partir Brûlure d'abord. Pendant la Gâchette, tu ne peux plus lancer Tourbillon, et au contact aucun sbire n'arrête son Q. Brûlure partie : Charge sauvage (E), Gâchette pendant la ruée.",
+      "Brand roam ou part poser des balises : leur ADC n'a plus d'étourdissement à côté de lui. C'est ta fenêtre avec ton support pour un kill, une plaque ou le dragon."
+    ],
+    "late": [
+      "En teamfight, il cherche Pyrolyse sur un groupe serré et Colonne de flammes dans les passages étroits. N'attends pas le fight au milieu de ton équipe dans un couloir de jungle : arrive par le côté, à distance de ta frontline.",
+      "Il reste derrière, immobile, et garde Brûlure pour le premier qui plonge. Brûlure partie sur un autre : Charge sauvage sur lui, Gâchette pendant la ruée. Son kill recharge ta Charge pour leur ADC."
+    ]
+  },
+  "trading": [
+    "Bon trade : juste après une Colonne de flammes ratée (10 s au rang 1). Avance avec ton support, Panache et autos sur lui : sans cible en flammes, sa Brûlure n'étourdit pas.",
+    "Il vient de lancer Brûlure sur ton support ou sur un sbire : 8 s au rang 1. Charge sauvage sur lui ou sur son ADC, Brand ne peut pas t'étourdir pendant ce temps.",
+    "Mauvais trade : rester à sa portée après deux sorts touchés. Le troisième fait exploser Flammes, et son ADC n'a plus qu'à finir.",
+    "Pas de trade long au milieu de tes sbires : Conflagration se propage d'eux à toi, et chaque cumul de Flammes brûle un peu de tes PV max."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Brûlure partie ou détruite par ton Tourbillon, ton support engage. Auto, Charge sauvage, Panache, auto sur Brand : il est fragile et ne sort qu'avec Saut éclair.",
+    "Niveau 6 : Brûlure partie, rang S monté. Ruée sur leur duo, Gâchette pendant la ruée, Barrière quand Pyrolyse rebondit. Brand d'abord s'il est à portée : le kill recharge ta Charge sauvage pour l'ADC.",
+    "Brand à court de mana : plus de Colonne ni de Brûlure. Joue devant ta vague et force le 2v2 avant son retour à la base."
+  ],
+  "enemyPlan": "Brand veut te faire perdre des PV sans jamais entrer dans ta portée : Colonne de flammes sur ta vague et sur toi, Conflagration propagée par tes sbires. Dès que tu es en flammes sans sbire devant toi, il lance Brûlure pour t'étourdir et faire exploser son passif avec son ADC. Au 6, il ajoute Pyrolyse quand ton support et toi êtes proches l'un de l'autre.",
+  "track": [
+    { "key": "Q", "why": "Son seul contrôle dur : 1,75 s d'étourdissement sur une cible en flammes, Gâchette coupée. Parti ou détruit : 8 s au rang 1 pour entrer." },
+    { "key": "W", "why": "Son poke principal, et ce qui t'enflamme avant Brûlure. Raté : 10 s au rang 1 pour avancer et trade." },
+    { "key": "R", "why": "Rebondit entre les ennemis proches et lui. Disponible : reste à distance de ton support et de ta vague." }
+  ],
+  "mistakes": [
+    "Gâcher Tourbillon de lame sur Colonne de flammes, qui n'est pas un projectile, puis prendre Brûlure sans réponse.",
+    "Lancer la Gâchette en flammes alors que Brûlure est disponible : étourdissement au milieu de tes tirs.",
+    "Rester près de ton support ou dans ta vague : Conflagration, Pyrolyse et l'explosion de Flammes touchent tout ce qui est proche."
+  ],
+  "quiz": [
+    { "q": "Que détruit ton Tourbillon de lame (W) contre Brand ?", "a": "Brûlure (Q), son étourdissement, et les boules de Pyrolyse (R) : ce sont des projectiles. Pas Colonne de flammes (W), qui sort du sol, ni Conflagration (E)." },
+    { "q": "Brand lance Brûlure (Q) sur toi alors que tu n'es pas en flammes. Que se passe-t-il ?", "a": "Des dégâts et un cumul de Flammes, mais pas d'étourdissement : Brûlure n'étourdit qu'une cible déjà en flammes. Avant le niveau 3, esquive la Colonne et son Q ne t'arrête pas." },
+    { "q": "Quand entres-tu sur Brand ?", "a": "Juste après Brûlure, ratée, détruite ou lancée sur un autre : 8 s au rang 1 sans étourdissement. Il n'a aucun dash : Charge sauvage sur lui avec ton support." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "mobafire-saiyan-samira",
+    "lolalytics-emerald-plus",
+    "lol-wiki-brand",
+    "skill-capped-brand-support-26-24",
+    "mobalytics-brand-support-guide",
+    "wiki-samira-blade-whirl"
+  ]
+}

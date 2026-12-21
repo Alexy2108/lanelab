@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Renata",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (53,5 %, peu de parties) : Renata est fragile et sans dash, mais son grappin, son ultime et Patronage cassent ton all-in et retardent tes resets.",
+  "keys": [
+    "Garde Tourbillon de lame (W) pour Poignée de main (Q), puis dès le 6 pour Prise de contrôle hostile (R) : deux projectiles.",
+    "Cible sous Patronage (W) : elle ne meurt pas tout de suite. Recule 3 s et laisse-la brûler, sans lui offrir de kill.",
+    "Poignée de main ratée : 16 s sans contrôle avant le 6. Charge sauvage (E) sur Renata, fragile et sans dash."
+  ],
+  "danger": "Prise de contrôle hostile (R) : la folie furieuse coupe ta Gâchette et tu attaques tes alliés. Avant le 6, Poignée de main (Q) t'immobilise et te lance sur son ADC.",
+  "window": "Poignée de main (Q) ratée ou détruite : 16 s sans grappin. Dès le 6, attends aussi son ultime, ou garde ton Tourbillon pour le nuage. Patronage parti : 28 s au rang 1.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Cimeterre mercuriel en 4e ou 5e si son ultime coupe ta Gâchette à chaque fight : son actif retire la folie furieuse."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 550, toi à 500. Chaque auto pose une marque que son ADC fait exploser pour des dégâts en plus (Pression). Quand elle avance pour cette auto, elle est à portée de ton Panache (Q) : rends le coup sur elle.",
+      "Poignée de main (Q) : un projectile de 900 de portée, arrêté par le premier ennemi touché. Il t'immobilise 1 s, puis elle te lance dans la direction de son choix, vers son ADC ou sous sa tour. Reste derrière un sbire.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Renata n'a aucun dash et peu de PV. Si vous avez le niveau 2 d'abord et que son grappin est parti, entre avec ton support, sur elle si elle est devant.",
+      "Niveau 3 : Tourbillon de lame (W) détruit Poignée de main en vol, et aussi les roquettes de Programme de fidélité (E). Garde-le pour le grappin : les roquettes ne font que ralentir de 30 % et poser un petit bouclier de 3 s."
+    ],
+    "mid": [
+      "Niveau 6 : Prise de contrôle hostile (R), un nuage large et lent, lancé de très loin après 0,75 s d'incantation. Folie furieuse 1,25 s au rang 1 : Gâchette coupée, et tu attaques tes alliés. Sors de l'axe ou détruis-le au Tourbillon.",
+      "Patronage (W) sur leur ADC : s'il devait mourir, il revient PV pleins et brûle en 3 s environ. Un kill ou une assistance pendant ce temps le sauve. À bas PV, sors de sa portée avec Charge sauvage (E) à travers un sbire.",
+      "Elle garde son ultime pour ta Gâchette ou pour un dive. Si tu vois le nuage partir, Tourbillon avant la Gâchette, jamais pendant : une fois tes tirs lancés, tu ne peux plus l'utiliser.",
+      "Patronage accélère aussi les attaques et la course de son ADC pendant 5 s. S'il part au début d'un trade, recule et reviens après : son cooldown démarre au lancement, 28 s au rang 1."
+    ],
+    "late": [
+      "En teamfight, son nuage vise le groupe qui plonge. N'entre pas dans la même ligne que ta frontline : laisse passer le nuage ou détruis-le, puis Charge sauvage sur leur backline et Gâchette pendant la ruée.",
+      "Ta chaîne de resets bute sur Patronage : la cible renforcée ne meurt qu'à la fin de sa brûlure. Change de cible ou recule 3 s, puis reprends. Ne lui offre ni kill ni assistance pendant ce temps.",
+      "Renata reste derrière, sans dash. Grappin et ultime partis, c'est la cible la plus simple pour ton premier reset."
+    ]
+  },
+  "trading": [
+    "Bon trade : Poignée de main vient de rater. Pendant 16 s, avance avec ton support, Panache et autos sur elle ou sur son ADC.",
+    "Elle lance Programme de fidélité pour couvrir son ADC : le bouclier dure 3 s. Attends sa fin avant ton combo, ou tape Renata à la place.",
+    "Mauvais trade : avancer devant tes sbires quand elle a son grappin et que ton Tourbillon est en cooldown. Immobilisation, lancer vers son ADC, et toute leur lane te tape.",
+    "Pas de trade long contre un ADC sous Patronage : il tape et court plus vite pendant 5 s, et il ne peut pas mourir pour de bon."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : grappin raté ou détruit, ton support contrôle Renata ou son ADC. Auto (ton passif saute dessus), Charge sauvage, Panache, auto. Si Patronage part sur ta cible, passe sur l'autre ou recule 3 s.",
+    "Niveau 6 : grappin parti, ultime parti ou Tourbillon gardé pour le nuage, rang S monté. Gâchette pendant la ruée sur leur duo. Renata est fragile : vise-la si son ADC est sous Patronage."
+  ],
+  "enemyPlan": "Renata veut te tenir à distance avec ses autos et ses roquettes, et t'attraper avec Poignée de main dès que tu sors de derrière tes sbires, pour te lancer vers son ADC. Quand tu entres, elle met Patronage sur son ADC pour qu'il te tue au lieu de mourir. Au 6, elle garde Prise de contrôle hostile pour couper ta Gâchette et te faire taper ton propre support.",
+  "track": [
+    { "key": "Q", "why": "Son grappin : 1 s d'immobilisation, puis un lancer qui coupe ta ruée et tes tirs. Raté ou détruit : 16 s pour jouer devant." },
+    { "key": "R", "why": "Folie furieuse : Gâchette coupée, tu attaques tes alliés. C'est un projectile, ton Tourbillon le détruit. Long cooldown (150 s au rang 1)." },
+    { "key": "W", "why": "Sauve la cible que tu allais tuer et retarde ton reset. Utilisé : 28 s au rang 1 pendant lesquelles un kill est un vrai kill." }
+  ],
+  "mistakes": [
+    "Continuer à taper à bas PV une cible sous Patronage : elle te tue pendant sa brûlure, et ce kill la sauve.",
+    "Lancer la Gâchette face à Renata quand elle a son ultime : le nuage arrive, folie furieuse, tirs coupés.",
+    "Gâcher Tourbillon de lame sur ses roquettes, puis prendre Poignée de main quelques secondes plus tard."
+  ],
+  "quiz": [
+    { "q": "Leur ADC tombe à 0 PV sous Patronage (W). Que se passe-t-il, et que fais-tu ?", "a": "Il revient PV pleins et brûle : il meurt en 3 s environ, sauf s'il obtient un kill ou une assistance. Sors de sa portée pour ne pas lui offrir ce kill. Ton reset n'arrive qu'à sa vraie mort." },
+    { "q": "Que fait Prise de contrôle hostile (R) à ta Gâchette infernale ?", "a": "La folie furieuse est une action forcée : elle coupe ta canalisation, et tu attaques tes alliés 1,25 s au rang 1. Le nuage est un projectile : Tourbillon de lame le détruit, mais avant la Gâchette, pas pendant." },
+    { "q": "Quels sorts de Renata ton Tourbillon de lame (W) détruit-il ?", "a": "Poignée de main (Q), les roquettes de Programme de fidélité (E) et le nuage de Prise de contrôle hostile (R). Avant le 6, garde-le pour le grappin. Ensuite, pour le sort qui menace ton entrée." }
+  ],
+  "sources": [
+    "mobafire-saiyan-samira",
+    "lolalytics-emerald-plus",
+    "lol-wiki-renata-glasc",
+    "wiki-renata-hostile-takeover",
+    "wiki-renata-bailout",
+    "lol-wiki-crowd-control-types",
+    "lol-wiki-channel",
+    "wiki-samira-blade-whirl"
+  ]
+}

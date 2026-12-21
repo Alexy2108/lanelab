@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Veigar",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (56 % sur près de 400 parties) : il est faible tôt et sans dash. Profanation (E) partie, tue-le. Gagne la lane avant qu'il ait empilé sa puissance.",
+  "keys": [
+    "Cage autour de toi : arrête-toi au centre, ne traverse pas. C'est le bord qui étourdit, et elle disparaît au bout de 3 s.",
+    "Profanation (E) lancée : 20 s au rang 1 sans cage. Sors d'Embuscade (Q) sur lui, il ne fuit qu'à pied.",
+    "Coup malin (Q) touche les deux premiers ennemis sur sa ligne : garde deux sbires devant toi, ou décale-toi."
+  ],
+  "danger": "Profanation (E) : le bord de la cage étourdit 1,5 s au rang 1. Matière noire (W), Coup malin (Q) et, au 6, Explosion primordiale (R) tombent pendant ce temps.",
+  "window": "Niveaux 1 et 2 : le plus souvent pas encore de cage (Q, W, puis E). Ensuite, Profanation lancée : 20 s au rang 1. Entre sous Embuscade (Q), par le côté.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector",
+    "buildNote": "Gueule de Malmortius en 4e ou 5e objet s'il te tue en un combo : son bouclier anti-magie se déclenche à bas PV, là où Explosion primordiale frappe le plus fort."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Il tape à 550 comme toi et n'a que Coup malin (Q), qui touche les deux premiers ennemis sur sa ligne. Dès qu'il avance pour un sbire, sors d'Embuscade sur lui : aux autos, il perd l'échange.",
+      "Course au niveau 2 : il pousse mal avant Matière noire (W). Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support, puis trade : Contamination (E) à 4 ou 5 cumuls.",
+      "Le plus souvent, il prend Q, W puis E (OP.GG) : pas de cage avant le niveau 3. Les niveaux 1 et 2 sont ta meilleure fenêtre pour le faire reculer : chaque sbire qu'il ne tue pas au Coup malin est de la puissance en moins.",
+      "Niveau 3 : Profanation (E) se forme 0,5 s après le lancer et reste 3 s. Autour de toi : arrête-toi au centre. Matière noire tombe un peu plus d'une seconde après son lancer : esquive-la d'un pas, sans toucher le bord."
+    ],
+    "mid": [
+      "Niveau 6 : Explosion primordiale (R) est ciblée, 650 de portée, et frappe plus fort quand il te manque des PV. À bas PV, sors de sa portée ou rentre. Barrière dès que le projectile part vers toi.",
+      "Ton 6 : cage partie, Embuscade par le flanc, Panique (R) à 850 de portée. Son ultime ne porte qu'à 650 : il doit avancer pour te cibler. S'il pose la cage autour de lui, reste dehors et continue à tirer.",
+      "Tant qu'il ne te voit pas, il ne sait pas où poser sa cage, et son ultime ciblé ne peut pas partir. Approche sous Embuscade par le côté ou par le buisson, jamais de face à travers la vague.",
+      "Dragons : sa cage ferme l'entrée de la rivière ou de la fosse. Arrive sous Embuscade par un autre chemin, laisse-la partir sur ta frontline, puis sors sur lui : 20 s au rang 1 sans cage."
+    ],
+    "late": [
+      "En teamfight, il cherche une cage sur plusieurs cibles, puis tue en un combo la première cible fragile à portée de son ultime. Sors d'Embuscade après la cage, jamais avant.",
+      "Il reste ta meilleure cible : fragile et sans dash. Contourne sous Embuscade, Panique à 850 depuis son flanc. Sa mort te rend Embuscade pour la suite du fight.",
+      "Son ultime descend à 60 s de cooldown au rang 3 : à bas PV, ne te montre plus à 650 de lui, même pour finir une cible."
+    ]
+  },
+  "trading": [
+    "Bon trade : il avance pour finir un sbire au Coup malin. Sors d'Embuscade au contact, trois autos pour Attaque soutenue, Contamination (E), puis recule avant son prochain Q.",
+    "Dès le niveau 3, fais sortir la cage avant de trader : avance puis recule à la limite de sa portée. Profanation partie, compte 20 s au rang 1 : il la monte en dernier, elle reste longue toute la lane.",
+    "Ne te tiens pas à côté de ton support : une seule cage vous enferme ensemble, et Matière noire tombe sur vous deux.",
+    "Chaque sort qui te touche lui donne de la puissance. Garde deux sbires entre lui et toi face au Coup malin, et sors du cercle de Matière noire dès qu'il apparaît."
+  ],
+  "killWindow": [
+    "Niveaux 1 et 2 : le plus souvent pas encore de cage. Embuscade, sors sur lui, autos, Dose de venin (W) sur sa fuite, Contamination à 5 ou 6 cumuls. Vérifie seulement le contrôle de son support.",
+    "Dès le 3 : cage partie. Il prend le plus souvent Téléportation (OP.GG), donc pas de Barrière : il ne fuit qu'à pied ou avec Saut éclair. Au 6, ajoute Panique à 850 de portée.",
+    "S'il pose la cage autour de vous deux, reste dedans avec lui et continue à taper : c'est le bord qui étourdit, pas l'intérieur."
+  ],
+  "enemyPlan": "Veigar veut farmer au Coup malin et te toucher au passage : chaque sbire tué et chaque sort qui te touche lui donnent de la puissance, pour toujours. Il garde Profanation pour ton entrée ou pour le contrôle de son support : le bord étourdit, Matière noire tombe, et au 6 Explosion primordiale achève. Il joue la montre : plus tard, ce combo tue d'un coup.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa cage : son seul contrôle et sa seule défense. Partie, 20 s au rang 1 : entre sur lui. Disponible, garde tes distances ou fais-la sortir."
+    },
+    {
+      "key": "R",
+      "why": "Ciblée, 650 de portée, plus forte quand il te manque des PV. Disponible, ne reste pas à sa portée à bas PV, et garde Barrière pour elle."
+    },
+    {
+      "key": "Q",
+      "why": "Son farm et son poke, sur les deux premiers ennemis touchés. Parti sur un sbire, c'est le moment de ton trade."
+    }
+  ],
+  "mistakes": [
+    "Traverser le bord de la cage pour fuir ou pour finir ta cible : 1,5 s d'étourdissement au rang 1, et tout son combo tombe.",
+    "Le laisser farmer tranquille aux niveaux 1 et 2, quand il n'a pas encore sa cage : c'est là que cette lane se gagne.",
+    "Rester à bas PV à 650 de lui après le 6 : Explosion primordiale est ciblée, elle ne s'esquive pas."
+  ],
+  "quiz": [
+    {
+      "q": "La cage de Profanation (E) se forme autour de toi. Que fais-tu ?",
+      "a": "Tu t'arrêtes au centre : c'est le bord qui étourdit, 1,5 s au rang 1. Un pas à l'intérieur pour esquiver Matière noire, des autos sur lui s'il est à portée, et tu sors quand la cage disparaît, au bout de 3 s."
+    },
+    {
+      "q": "Il vient de gaspiller Profanation au niveau 4. Combien de temps as-tu ?",
+      "a": "20 s au rang 1, et il la monte en dernier. Embuscade, sors sur lui par le côté : sans dash, il ne fuit qu'à pied ou avec Saut éclair."
+    },
+    {
+      "q": "Sous Panique (R), pourquoi rester à 850 de lui plutôt qu'au contact ?",
+      "a": "Explosion primordiale (R) ne porte qu'à 650 : à 850, il doit avancer pour te cibler. Et s'il pose sa cage autour de lui, tu tires de l'extérieur sans toucher le bord."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-veigar",
+    "wiki-veigar-event-horizon",
+    "wiki-veigar-primordial-burst",
+    "opgg-veigar-adc-26-24",
+    "mobalytics-veigar-counters-adc",
+    "lolstats-veigar-against-bot"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Poppy",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile : Présence immuable arrête ta ruée, Charge héroïque te cloue au mur et son ultime coupe ta Gâchette. Tout ton all-in attend ses cooldowns (50 %).",
+  "keys": [
+    "Pas de Charge sauvage (E) à moins de 400 de Poppy tant qu'elle a Présence immuable (W) : ruée arrêtée, 2 s sans dash.",
+    "Farme au milieu de la lane, jamais le dos à un mur : Charge héroïque (E) contre le terrain étourdit 1,6 s au rang 1.",
+    "Son aura ne dure que 2 s. Une fois finie, tu as au moins une quinzaine de secondes pour dasher sur son ADC."
+  ],
+  "danger": "Présence immuable (W) : ta ruée s'arrête net, 0,5 s en l'air (Gâchette coupée), puis 2 s au ralenti sans dash. Charge héroïque (E) te pousse alors contre un mur.",
+  "window": "Aura de Présence immuable (W) finie et Charge héroïque (E) partie (14 s au rang 1) : rien n'arrête ta ruée avant le 6. Entre sur son ADC avec ton support.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : son passif lance son écu à distance (toutes les 16 s au niveau 1), puis elle le ramasse pour un bouclier. L'écu reste quelques secondes au sol : marche dessus avant elle, un champion ennemi qui passe dessus le détruit.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Charge héroïque (E) et Commotion (Q), elle cherche à te pousser contre le mur de la lane. Reste au centre, côté sbires, jamais entre elle et un mur.",
+      "Elle est en mêlée (125) : pour t'atteindre, elle doit marcher vers toi. Panache (Q) et autos pendant qu'elle approche, puis recule de côté, loin du mur. Sa Charge héroïque ne porte qu'à 475.",
+      "Niveau 3 : ton Tourbillon de lame (W) ne bloque rien d'important chez Poppy avant le 6. Garde-le pour les projectiles de son ADC, et n'utilise pas Charge sauvage (E) pour un simple trade tant que son aura est disponible."
+    ],
+    "mid": [
+      "Niveau 6 : Verdict de la gardienne (R). Coup rapide : 1 s en l'air devant elle, Gâchette coupée. Coup chargé : une onde de choc qui te renvoie vers ta base. Cette onde est un projectile : ton Tourbillon la détruit.",
+      "Elle garde son aura pour ta ruée et son ultime pour ta Gâchette. Fais-les sortir une par une : monte ton rang S au Panache et aux autos, sans dash, et n'entre qu'une fois l'aura finie.",
+      "Tu peux tirer ta Gâchette sans dasher : au rang S, marche jusqu'à 600 de ta cible. L'aura n'arrête que les ruées. Il lui reste Charge héroïque et son ultime : attends au moins que sa Charge soit partie.",
+      "Quand Poppy roam ou rentre à la base, leur ADC n'a plus personne pour arrêter ta ruée. Ping son départ, puis force avec ton support avant son retour, ou prends la plaque."
+    ],
+    "late": [
+      "En teamfight, elle reste près de son ADC et garde l'aura pour toi. Entre sur une cible à plus de 400 d'elle, ou juste après avoir vu l'aura partir sur un autre plongeur de ton équipe.",
+      "Son coup chargé sert à sortir quelqu'un du fight, souvent toi en pleine Gâchette. Si tu la vois charger, garde ton Tourbillon pour l'onde de choc et lance-le avant tes tirs. Entre loin des murs de la jungle."
+    ]
+  },
+  "trading": [
+    "Elle avance pour lancer son écu ou sa Commotion : auto, Panache, auto pendant qu'elle marche. Sors de la zone de Commotion tout de suite : elle ralentit, puis explose une deuxième fois au bout d'une seconde.",
+    "Son aura lui sert aussi à courir : si elle l'active pour te rattraper, recule 2 s sans dasher. L'aura finie, c'est à toi de jouer devant.",
+    "Mauvais trade : Charge sauvage à travers un sbire près d'elle pour esquiver ou farmer. L'aura arrête aussi cette ruée, et tu restes 2 s sans dash à portée de sa Charge héroïque.",
+    "Pas de trade le dos au mur, même court : une Charge héroïque contre le terrain, c'est 1,6 s d'étourdissement au rang 1 et tout le burst de son ADC."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : aura finie, Charge héroïque partie. Charge sauvage sur son ADC avec ton support, auto, Panache, auto. Poppy n'a plus de contrôle dur avant le retour de sa Charge.",
+    "Niveau 6 : aura et ultime partis, rang S monté. Charge sauvage sur l'ADC, Gâchette pendant la ruée. Si son ultime est encore là, garde ton Tourbillon pour l'onde chargée et ne tire pas au contact de Poppy.",
+    "Poppy absente de la lane : all-in classique sur son ADC, sur le contrôle de ton support."
+  ],
+  "enemyPlan": "Poppy veut se placer entre toi et un mur, puis te clouer dessus avec Charge héroïque pour que son ADC te tue pendant l'étourdissement. Elle garde Présence immuable pour le moment où tu lances Charge sauvage : ruée arrêtée, plus de fuite. Au 6, elle coupe ta Gâchette d'un coup de marteau rapide, ou te renvoie loin du fight avec le coup chargé.",
+  "track": [
+    { "key": "W", "why": "Arrête ta ruée et te laisse 2 s sans dash. Aura finie : au moins une quinzaine de secondes au rang 1 pour entrer." },
+    { "key": "E", "why": "Contre un mur : 1,6 s d'étourdissement au rang 1. Partie (14 s au rang 1), tu peux te battre près du terrain." },
+    { "key": "R", "why": "Coup rapide ou chargé, les deux coupent ta Gâchette. L'onde chargée est un projectile : garde ton Tourbillon pour elle." }
+  ],
+  "mistakes": [
+    "Lancer Charge sauvage près de Poppy sans avoir vu son aura partir : ruée arrêtée, 2 s sans dash, et toute leur lane te tape.",
+    "Farmer le long du mur de la lane : sa Charge héroïque t'étourdit contre le terrain.",
+    "Lancer la Gâchette quand elle est au contact avec son ultime : un coup de marteau, et tes tirs s'arrêtent."
+  ],
+  "quiz": [
+    { "q": "Poppy active Présence immuable (W) et tu dashes dans son aura. Que se passe-t-il ?", "a": "Ta ruée s'arrête, tu prends des dégâts et 0,5 s de projection, qui coupe aussi une Gâchette en cours. Puis 2 s de ralentissement sans pouvoir dasher. L'aura ne dure que 2 s : attends sa fin." },
+    { "q": "Où te placer en lane contre Poppy ?", "a": "Au milieu de la lane, loin des murs. Charge héroïque (E) te porte jusqu'à 400 de distance : contre le terrain, elle étourdit 1,6 s au rang 1. Sans mur derrière toi, elle ne fait que te déplacer." },
+    { "q": "Poppy charge Verdict de la gardienne (R) face à toi. Que fais-tu ?", "a": "Tourbillon de lame quand l'onde part : c'est un projectile, tu la détruis. Sinon, sors de sa ligne. Si elle te touche, tu repars vers ta base et le fight se joue sans toi." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-poppy",
+    "wiki-poppy-steadfast-presence",
+    "wiki-poppy-keepers-verdict",
+    "lol-wiki-channel",
+    "wiki-samira-blade-whirl"
+  ]
+}

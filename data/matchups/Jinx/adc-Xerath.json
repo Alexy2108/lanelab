@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Xerath",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile : il te poke de plus de deux fois la portée de tes roquettes et tu ne peux presque jamais répondre. Peu de parties (48,6 % sur 286).",
+  "keys": [
+    "Il charge Rayon arcanique (Q) : sors de l'axe par le côté. Le rayon traverse toute ta vague et porte jusqu'à 1 450.",
+    "Dès son niveau 3, un sbire entre lui et toi : Orbe d'électrocution (E) s'arrête au premier ennemi touché.",
+    "Orbe partie : un peu moins de 13 s au rang 1 sans contrôle dur, et aucun dash. Suis l'engage de ton support sur lui."
+  ],
+  "danger": "Orbe d'électrocution (E) de loin : jusqu'à 2,25 s d'étourdissement, puis Œil de la destruction (W) et Rayon arcanique (Q). Au 6, Rite arcanique (R) finit de très loin.",
+  "window": "Orbe d'électrocution (E) ratée : un peu moins de 13 s au rang 1. Sans dash, et Téléportation plutôt que Barrière le plus souvent : Zap ! (W), all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te garde à bas PV : l'omnivampirisme te rend ce que ses sorts t'enlèvent."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Rayon arcanique (Q), 9 s au rang 1. Il est ralenti pendant qu'il charge et sa portée monte de 700 à 1 450 en moins de 2 s. Dès qu'il charge, sors de l'axe par le côté : le rayon traverse tous tes sbires.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il pousse au Rayon. Au 2, il ajoute Œil de la destruction (W), une zone à 1 000 qui tombe en une demi-seconde et ralentit, bien plus fort au centre.",
+      "Afflux de mana (P) : toutes les 16 s, une auto lui rend du mana, le double sur un champion. Pour la placer, il vient à 525 : c'est le moment où tes roquettes (625) le touchent. Roquette, puis reviens à l'abri.",
+      "Niveau 3 : Orbe d'électrocution (E). Garde un sbire entre lui et toi, en restant sur le côté de la vague. Avant le 3, il n'a aucun contrôle dur : si ton support peut engager, c'est aux niveaux 1 et 2."
+    ],
+    "mid": [
+      "Il monte le Rayon en premier : 5 s de cooldown au rang 5, vers le niveau 9. Le poke ne s'arrête plus. Farm sous ta tour au minigun, bouge entre deux last-hits, et rentre avant de passer sous la moitié de tes PV.",
+      "Niveau 6 : Rite arcanique (R), jusqu'à 4 tirs au rang 1, de très loin. Chaque tir tombe après un peu plus d'une demi-seconde : change de direction entre deux tirs. Garde Barrière pour lui, et rentre plus tôt qu'à l'habitude.",
+      "Sur op.gg, il joue Téléportation dans 76 % des parties : rien pour survivre à un all-in. Il pousse loin de sa tour, sans dash : Orbe partie, ping ton jungler ou ton support. Zap ! (W) d'abord, Pyromâcheurs ! (E) sur son retour.",
+      "Dragon : il use ton équipe à l'entrée de la rivière avant le combat. N'attends pas devant la fosse à mi-PV : arrive au dernier moment, derrière ton support ou ton jungler, qui prennent l'Orbe à ta place."
+    ],
+    "late": [
+      "En teamfight, il reste très loin et poke avant le combat. Ne te mets pas en file derrière ta frontline, le Rayon traverse tout, mais garde un allié entre lui et toi pour l'Orbe. À mi-PV avant le fight, recule : l'ultime finit.",
+      "Pendant Rite arcanique, bouger coupe sa canalisation : il reste sur place. S'il le lance à portée de ton équipe, Zap ! puis Super roquette de la mort ! (R) sur une cible immobile.",
+      "Sans dash et fragile, il tombe dès qu'on l'atteint. S'il se montre sur un flanc ou avance pour une auto : Zap !, Pyromâcheurs sur son chemin, roquettes. Sa mort relance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Rayon lancé : 9 s au rang 1. Au début, c'est assez pour avancer et placer une roquette quand il vient taper à 525. À 5 s au rang 5, cette fenêtre n'existe presque plus.",
+    "Orbe disponible : last-hit au minigun derrière un sbire. Orbe partie : un peu moins de 13 s au rang 1 pour jouer en avant. Ses autres sorts ralentissent mais ne t'arrêtent pas.",
+    "Zap ! porte à 1 450, comme son Rayon chargé à fond : c'est ton seul tir à sa distance. Lance-le quand il charge, il est ralenti à ce moment. S'il touche, 2 s de ralentissement pour ton support ou ton jungler.",
+    "Trade perdu : prendre Œil de la destruction au centre. 60 % de ralentissement au rang 1, puis l'Orbe et le Rayon arrivent sans esquive possible. Sors du cercle par le bord le plus proche."
+  ],
+  "killWindow": [
+    "Niveaux 1 et 2 : pas encore d'Orbe dans l'ordre de sorts le plus joué. Si ton support engage, suis : Pyromâcheurs sous lui, Zap !, autos. Il n'a rien pour l'arrêter, ni Barrière le plus souvent.",
+    "Orbe ratée et Xerath avancé pour pousser : gank ou engage de ton support. Zap ! pour le ralentir, Pyromâcheurs derrière lui, sur son chemin de retraite, puis roquettes et minigun.",
+    "Il canalise Rite arcanique à portée de ton équipe : cible immobile tant qu'il tire. Zap ! s'il coupe pour fuir, Super roquette s'il est déjà bas."
+  ],
+  "enemyPlan": "Xerath veut farmer de loin et t'user à chaque vague : Rayon arcanique à travers tes sbires, Œil de la destruction sur ta position de last-hit, puis l'Orbe dès que tu sors de derrière un sbire, pour tout enchaîner. Il reste hors de portée de tes roquettes, pousse sous ta tour et prend ses objets. Au 6, Rite arcanique te finit à bas PV, même sous ta tour.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle dur. Prête : un sbire entre vous. Partie : un peu moins de 13 s au rang 1 pour avancer et all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Poke à travers ta vague, jusqu'à 1 450. Il charge : sors de l'axe. 9 s au rang 1, 5 s au rang 5."
+    },
+    {
+      "key": "R",
+      "why": "Dès le 6 : à bas PV, tu meurs de très loin, rentre plus tôt. S'il canalise à portée, il ne bouge pas : punis."
+    }
+  ],
+  "mistakes": [
+    "Farmer dans l'axe de ta vague quand il charge son Rayon : il traverse tous les sbires et te touche avec eux.",
+    "Sortir de derrière tes sbires pour une roquette quand l'Orbe est disponible : étourdissement long, puis tout son combo.",
+    "Rester en lane à mi-PV après son 6 : Rite arcanique te finit de très loin, même sous ta tour ou sur le chemin du retour."
+  ],
+  "quiz": [
+    {
+      "q": "Xerath charge son Rayon et tu es derrière ta vague, dans son axe. Tu es à l'abri ?",
+      "a": "Non : Rayon arcanique (Q) traverse tous les sbires. Sors de l'axe par le côté. C'est l'Orbe d'électrocution (E) qui s'arrête au premier ennemi : garde un sbire entre vous pour elle."
+    },
+    {
+      "q": "À quel moment tes roquettes peuvent-elles le toucher ?",
+      "a": "Quand il vient à 525 pour une auto, souvent pour le mana de son passif, toutes les 16 s. Roquette à ce moment (625), puis reviens derrière un sbire. Le reste du temps, il n'y a que Zap ! à sa distance."
+    },
+    {
+      "q": "Il rate l'Orbe au niveau 4. Que fais-tu ?",
+      "a": "C'est la fenêtre : un peu moins de 13 s sans contrôle dur, aucun dash, et le plus souvent Téléportation au lieu de Barrière. Zap ! sur lui, ping ton support ou ton jungler, all-in."
+    }
+  ],
+  "sources": [
+    "lol-wiki-xerath",
+    "opgg-xerath-adc-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

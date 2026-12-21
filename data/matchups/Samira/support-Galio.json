@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Galio",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré : ses contrôles se voient venir et s'esquivent, mais Horion et provocation coupent ta Gâchette. Lane jouable, mais 42,2 % sur peu de parties.",
+  "keys": [
+    "Il recule d'un pas avant Horion de la justice (E) : décale-toi sur le côté à ce signal, sa ruée part en ligne droite.",
+    "Reste à plus de 350 de lui quand il charge Bouclier de Durand (W) : sa provocation ne porte pas plus loin.",
+    "Horion parti (11 s au rang 1) : c'est ta fenêtre. Charge sauvage (E) sur son ADC, Gâchette loin de Galio."
+  ],
+  "danger": "Horion de la justice (E) te projette 0,75 s, puis Bouclier de Durand (W) te provoque jusqu'à 1,5 s. Les deux coupent ta Gâchette, et son ADC tape pendant tout ce temps.",
+  "window": "Horion de la justice (E) raté ou utilisé : 11 s au rang 1 pendant lesquelles Galio doit marcher pour te provoquer. Entre sur son ADC et tire à plus de 350 de lui.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il est en mêlée (150). Panache (Q) et autos dès qu'il avance vers la vague. Vents de guerre (Q), 825 de portée : deux rafales qui se rejoignent en tornade. Sors de la tornade, elle brûle une part de tes PV max pendant 2 s.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Horion de la justice (E), il a son engage. Sa ruée ne s'arrête que sur un champion ou un mur : tes sbires ne te couvrent pas, seul ton pas de côté compte.",
+      "Niveau 3 : Bouclier de Durand (W). Il canalise jusqu'à 2 s, au ralenti, puis provoque autour de lui : 175 de rayon sans charge, 350 à pleine charge, de 0,5 à 1,5 s. Recule dès qu'il prend sa posture défensive.",
+      "Ton Tourbillon de lame (W) détruit les rafales de Vents de guerre : sans les deux rafales, pas de tornade. Ses autres sorts ne sont pas des projectiles : garde-le surtout pour les tirs de son ADC quand Galio te contrôle."
+    ],
+    "mid": [
+      "Niveau 6 : Entrée héroïque (R). Il s'envole vers un allié et atterrit 2,75 s plus tard en projetant tout dans un large rayon. S'il vise son ADC pendant ton all-in, sors de la zone avant l'impact, ou tes tirs sont coupés.",
+      "Tu peux bouger pendant la Gâchette : garde Galio à plus de 350 de toi pendant tes tirs, et éloigne-toi s'il commence à charger. Sa canalisation le ralentit, tu marches plus vite que lui.",
+      "Le bouclier passif de son W n'absorbe que la magie, pas tes dégâts physiques. Mais pendant qu'il charge sa provocation, il réduit aussi les dégâts physiques : ne vide pas ton combo sur lui, vise son ADC.",
+      "Un contrôle dur coupe sa canalisation de Bouclier de Durand. Si ton support en a un, ping-le au moment où Galio commence à charger : pas de provocation, et ta Gâchette continue."
+    ],
+    "late": [
+      "En teamfight, il arrive par les airs sur son carry dès que ton équipe plonge. Entre après son atterrissage, pas avant : la projection de l'impact coupe ta Gâchette dans un rayon de 650.",
+      "Il garde Horion et sa provocation pour toi. Laisse-le les dépenser sur ta frontline, monte ton rang S à distance au Panache, puis Charge sauvage sur sa backline, à plus de 350 de lui."
+    ]
+  },
+  "trading": [
+    "Il doit venir au contact pour son auto de passif, qui tape en zone. Auto, Panache, auto pendant qu'il approche, et pas de côté dès qu'il recule d'un pas : c'est son Horion qui part.",
+    "Horion raté : il a traversé la lane et se retrouve de votre côté, sans ruée pendant 11 s au rang 1. Tape-le avec ton support, ou saute sur son ADC resté sans lui.",
+    "Mauvais trade : te battre au contact de Galio quand il a son W. Même sans charge, il provoque dans un rayon de 175, et son ADC tape pendant ce temps.",
+    "Pas de Charge sauvage à travers Galio ni à ses pieds : tu arrives dans son rayon de provocation. Vise une cible à plus de 350 de lui."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Horion esquivé, Galio de votre côté de la vague. Ton support contrôle son ADC : auto (ton passif saute dessus), Charge sauvage, Panache, auto. Galio est trop loin pour provoquer.",
+    "Niveau 6 : rang S monté, Horion parti, Galio à plus de 350 de ta cible. Charge sauvage, Gâchette pendant la ruée, et bouge pendant tes tirs pour rester loin de lui s'il charge son W.",
+    "Galio en roam, ou envolé vers un autre allié avec son ultime : son ADC n'a plus ni Horion ni provocation à côté de lui. All-in tout de suite avec ton support."
+  ],
+  "enemyPlan": "Galio veut te toucher avec Horion de la justice, puis te provoquer avec Bouclier de Durand pendant que son ADC vide ses dégâts : de 1,25 à 2,25 s de contrôle selon sa charge. Quand tu plonges sur son ADC, il reste à côté de lui et garde l'un des deux pour couper ta Gâchette. Au 6, il peut aussi s'envoler sur un allié pour retourner un fight ailleurs.",
+  "track": [
+    { "key": "E", "why": "Son engage : 0,75 s en l'air, Gâchette coupée. Il recule d'un pas avant de partir. Raté : 11 s au rang 1 pour entrer." },
+    { "key": "W", "why": "Provocation de 0,5 à 1,5 s, dans un rayon de 175 à 350 selon la charge. Tant qu'il l'a, tire à plus de 350 de lui." },
+    { "key": "R", "why": "Atterrit sur un allié après 2,75 s et projette autour. Utilisé ailleurs : son ADC reste sans lui, 180 s de cooldown au rang 1." }
+  ],
+  "mistakes": [
+    "Lancer la Gâchette au contact de Galio : une provocation, même sans charge, et tes tirs s'arrêtent.",
+    "Compter sur tes sbires contre Horion de la justice : il les traverse et ne s'arrête que sur un champion ou un mur.",
+    "Vider ton combo sur lui pendant qu'il canalise son W : il réduit les dégâts, puis te provoque. Recule et vise son ADC."
+  ],
+  "quiz": [
+    { "q": "À quelle distance de Galio peux-tu tirer ta Gâchette sans risquer sa provocation ?", "a": "À plus de 350 : c'est le rayon de Bouclier de Durand (W) à pleine charge, 175 sans charge. Ta Gâchette porte à 600 et tu peux bouger en tirant : garde-le hors de ce rayon." },
+    { "q": "Comment esquiver Horion de la justice (E) ?", "a": "Il recule d'un pas pendant 0,4 s avant de partir en ligne droite : décale-toi sur le côté à ce signal. Tes sbires ne l'arrêtent pas, seuls un champion ou un mur stoppent sa ruée." },
+    { "q": "Galio s'envole avec Entrée héroïque (R) vers un autre allié. Que fais-tu ?", "a": "All-in sur son ADC avec ton support : plus de provocation ni de Horion en face, et son ultime a 180 s de cooldown au rang 1." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-galio",
+    "lol-wiki-channel",
+    "wiki-samira-blade-whirl",
+    "wiki-samira-inferno-trigger"
+  ]
+}

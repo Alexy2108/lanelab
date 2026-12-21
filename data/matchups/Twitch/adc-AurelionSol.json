@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "AurelionSol",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane jouable : il est faible tôt et doit s'arrêter pour souffler. Mais il gagne les parties longues (49 % pour toi, peu de parties) : prends ton avance avant.",
+  "keys": [
+    "Souffle de lumière (Q) : passe derrière un sbire ou sors du rayon. Chaque seconde entière sur toi ajoute un pic de dégâts.",
+    "Vol astral (W) parti : plus de fuite. Sors d'Embuscade (Q) sur lui, il doit rester immobile pour te répondre.",
+    "Cercle de son ultime (R) au sol : sors-en tout de suite. Il tombe 1,25 s après le lancer et étourdit 1 s."
+  ],
+  "danger": "Rester dans Souffle de lumière (Q), qui porte plus loin que tes autos : chaque seconde entière ajoute un pic. Au 6, son ultime (R) étourdit, et Trou noir (E) retient.",
+  "window": "Vol astral (W) utilisé : 22 s au rang 1 après l'atterrissage, sans fuite. Avant le 6, il n'a aucun contrôle dur : sors d'Embuscade (Q) au contact.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Souffle de lumière (Q) porte à 750 au début, plus loin que tes 550, mais il doit rester immobile pour le canaliser. Le premier ennemi touché prend tout : derrière un sbire, tu ne subis que des dégâts réduits.",
+      "Son souffle dure un peu plus de 3 s au rang 1, puis repart en cooldown quelques secondes. Dès que le rayon s'arrête, avance et pose tes autos. S'il le relance sur toi, repasse derrière un sbire au lieu de rester dedans.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Il est en retard d'or à 15 minutes dans deux parties sur trois (metabot) : niveau 2 avant lui, sors d'Embuscade sur lui.",
+      "Trou noir (E), souvent pris au niveau 2 : la zone t'attire lentement vers son centre pendant 5 s, sans contrôle dur. Sors par le bord le plus proche. Ne reste jamais au centre à très bas PV : il exécute."
+    ],
+    "mid": [
+      "Niveau 6 : son ultime (R) tombe 1,25 s après le lancer, jusqu'à 1250 de portée, et étourdit 1 s dans la zone. Trou noir et souffle suivent. Dès que le cercle apparaît, sors-en à pied, avec Saut éclair s'il est trop large.",
+      "Ton 6 : Vol astral parti, Embuscade par le flanc, Panique (R). Il ne souffle qu'à l'arrêt : chaque pas qu'il fait pour fuir coupe son sort. Dose de venin (W) sur son chemin de fuite.",
+      "Pendant Vol astral, il souffle en se déplaçant, sans cooldown ni durée maximale : ne le poursuis pas. Laisse-le atterrir : le cooldown du vol démarre là, et il est de nouveau à pied.",
+      "Il prend le plus souvent Téléportation (OP.GG) : pas de Barrière pour encaisser ton all-in. Dragons : il pose Trou noir et son ultime sur l'entrée de la rivière, arrive sous Embuscade par un autre chemin."
+    ],
+    "late": [
+      "En teamfight, il se pose derrière sa frontline et souffle sans bouger : une cible fixe. Sors d'Embuscade sur son flanc après son ultime, Panique à 850 : il doit couper son souffle pour fuir.",
+      "À 75 poussières d'étoile, son ultime devient Apocalypse : zone bien plus grande, projection en l'air, puis une onde qui ralentit. Tiens-toi à l'écart de ton équipe tant qu'il n'est pas tombé.",
+      "Plus la partie dure, plus ses zones grandissent, et il gagne davantage les parties longues (metabot). Après un fight gagné, ferme avec ton équipe : Baron, puis les tours sous Panique."
+    ]
+  },
+  "trading": [
+    "Bon trade : son souffle vient de finir, ou Vol astral est parti. Sors d'Embuscade au contact, trois autos pour Attaque soutenue, Contamination (E), puis repasse derrière un sbire.",
+    "Mauvais trade : rester dans le rayon pour lui rendre des autos. À 550 de lui, tu es dans son souffle. Sois sur lui quand il ne souffle pas, ou derrière un sbire quand il souffle.",
+    "Pendant qu'il canalise, bouger ou attaquer coupe son sort. Dose de venin (W) sur lui, puis Contamination : il encaisse le poison sans bouger, ou il arrête de souffler.",
+    "Chaque seconde de souffle sur toi et chaque seconde que tu passes dans son Trou noir lui donnent de la poussière d'étoile, pour toute la partie. Te laisser toucher, c'est le faire grandir."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Vol astral parti, souffle tout juste fini. Embuscade, sors au contact, autos, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls. Il n'a aucun contrôle dur avant le 6.",
+    "Niveau 6 : son ultime parti (120 s au rang 1) et Vol astral en cooldown. Embuscade par le flanc, Panique : il ne lui reste que Trou noir, dont tu sors par le bord.",
+    "S'il pose Trou noir sous lui pour se protéger, tire depuis l'extérieur de la zone : tes 550 de portée, 850 sous Panique, suffisent sans y entrer."
+  ],
+  "enemyPlan": "Aurelion Sol veut te brûler au Souffle de lumière de plus loin que tes autos, et gagner de la poussière d'étoile à chaque seconde où il te touche. Si tu entres, il pose Trou noir sous lui, t'étourdit avec son ultime et souffle pendant que tu sors de la zone. Vol astral lui sert à fuir ou à finir une cible. Son vrai plan : la partie longue.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Sa fuite, avec un souffle sans cooldown pendant le vol. Parti, 22 s au rang 1 après l'atterrissage : il ne t'échappe plus."
+    },
+    {
+      "key": "R",
+      "why": "Son seul contrôle dur : étourdit 1 s en zone, 1,25 s après le lancer. Parti, 120 s au rang 1 : ton all-in passe."
+    },
+    {
+      "key": "E",
+      "why": "Zone qui t'attire vers son centre pendant 5 s et exécute les cibles très basses. Posée, sors par le bord."
+    }
+  ],
+  "mistakes": [
+    "Rester dans le rayon pour finir un sbire : chaque seconde entière sur toi ajoute un pic de dégâts et lui donne de la poussière d'étoile.",
+    "Le poursuivre pendant Vol astral : il souffle en volant, sans cooldown. Attends qu'il atterrisse.",
+    "Le laisser farmer sans pression jusqu'à ses objets : en partie longue, ses zones décident des fights."
+  ],
+  "quiz": [
+    {
+      "q": "Il canalise Souffle de lumière (Q) sur toi. Quelles sont tes deux bonnes réponses ?",
+      "a": "Passer derrière un sbire : le premier ennemi touché prend tout, les autres des dégâts réduits. Ou sortir de sa portée, 750 au début. Ne reste pas dedans : chaque seconde entière ajoute un pic de dégâts."
+    },
+    {
+      "q": "Quand peux-tu all-in Aurelion Sol avant le 6 ?",
+      "a": "Quand Vol astral (W) est parti : 22 s au rang 1 après l'atterrissage, sans fuite. Il n'a aucun contrôle dur avant son ultime, et il doit rester immobile pour souffler."
+    },
+    {
+      "q": "Il décolle avec Vol astral en soufflant. Tu le suis ?",
+      "a": "Non. Pendant le vol, son souffle n'a ni cooldown ni durée maximale. Laisse-le atterrir, puis sors d'Embuscade sur lui : le cooldown du vol démarre à l'atterrissage."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-aurelion-sol",
+    "wiki-aurelion-sol-astral-flight",
+    "opgg-aurelionsol-adc-26-24",
+    "metabot-aurelionsol-tips-bot-26-24"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Kennen",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée (52,5 % sur 381 parties) : tes roquettes portent plus loin que ses 550, mais trois marques t'étourdissent et il tape très vite au contact.",
+  "keys": [
+    "Roquettes sur lui quand il avance pour last-hit : 625 de portée au rang 1, il tape à 550. Minigun pour farmer.",
+    "Il lance Rush foudroyant (E) et court vers toi : Pyromâcheurs ! (E) sur son chemin, recule. Il ne saute pas.",
+    "Compte ses marques sur toi : à deux, sors de sa portée derrière un sbire. La troisième étourdit 1,25 s."
+  ],
+  "danger": "Marque de tempête (P) : trois marques et c'est 1,25 s d'étourdissement, son support enchaîne. Au 6, Maelström (R) avec Saut éclair en pose trois à lui seul.",
+  "window": "Rush foudroyant fini : 10 s au rang 1, comptées à la fin de l'effet. Laisse passer ses 5 s de vitesse d'attaque, puis roquettes et all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Kennen bot est un ADC à 550 de portée, qui commence par Rush foudroyant (E) ou Surtension (W). Ton minigun tape à 525, tes roquettes à 625 : roquette quand il avance sur un sbire, minigun pour last-hit.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. S'il passe 2 avant toi, il te traverse en boule (une marque), puis tape avec la vitesse d'attaque gagnée en sortant.",
+      "Surtension (W) : après quatre autos, la suivante est renforcée et pose une marque. Il la charge sur tes sbires puis avance pour te la placer. Recule d'un pas à ce moment, ou réponds d'une roquette de plus loin.",
+      "Niveau 3 : Shuriken foudroyant (Q) s'arrête au premier ennemi touché. Avec une ou deux marques sur toi, garde un sbire entre vous : c'est sa marque à distance, et Surtension activée en ajoute une sur une cible déjà marquée."
+    ],
+    "mid": [
+      "Niveau 6 : Maelström (R) frappe 3 s autour de lui, pose jusqu'à trois marques par cible et lui donne armure et résistance magique. Il arrive en boule ou au Saut éclair : sors de la zone tout de suite, Barrière si besoin.",
+      "Dès son 6, ne reste pas au contact de ton support : un Maelström sur vous deux, c'est deux étourdissements. Écarte-toi dès que tu le vois avancer sans raison.",
+      "Après un étourdissement, le suivant ne dure que 0,5 s s'il arrive dans les 6 s. Si Rush foudroyant et Maelström sont partis, c'est le moment de retourner le fight avec ton support.",
+      "Dragon : il cherche un flanc depuis le brouillard de la rivière pour entrer en boule sur votre groupe. Tape le dragon aux roquettes, à distance de tes alliés, et garde les Pyromâcheurs pour son entrée."
+    ],
+    "late": [
+      "En teamfight, il veut Rush foudroyant, Saut éclair et Maelström sur trois ou quatre de vous. Reste à portée de roquettes, écarté du groupe, et lance les Pyromâcheurs entre lui et toi quand il part.",
+      "Maelström lancé : 120 s de cooldown. Pendant ses 3 s, il a plus de résistances, tape une autre cible. Ensuite, il est fragile au milieu de ton équipe : roquettes sur lui, sa mort lance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Bon trade : une roquette quand il avance pour last-hit, de plus loin que ses 550. Pour un poke rapide, trois autos au minigun sur la vague puis une roquette sur lui.",
+    "Il sort de sa boule près de toi : il gagne de la vitesse d'attaque pendant 5 s (50 % au rang 1). Ne rends pas les coups au minigun, recule hors de ses 550 et reviens quand le bonus est fini.",
+    "Rush foudroyant en cooldown : il n'a plus de vitesse pour entrer ni pour fuir. Zap ! (W) le ralentit, ton support l'atteint, il ne lui reste que Saut éclair.",
+    "Trade perdu : rester dans la vague avec deux marques. Le Shuriken, une auto renforcée ou Surtension pose la troisième, et son support place son contrôle pendant l'étourdissement."
+  ],
+  "killWindow": [
+    "Rush foudroyant dépensé sur la vague ou pour trader, Saut éclair absent : suis le contrôle de ton support, Pyromâcheurs sur lui, Zap !, autos. Il est fragile et ne peut plus fuir.",
+    "Il fonce en boule et marche dans tes Pyromâcheurs : 1,5 s d'enracinement à portée de tes roquettes, hors de ses 550. Tire avec ton support, puis recule avant qu'il t'atteigne.",
+    "Niveau 6 : il recule à bas PV. Zap ! puis Super roquette de la mort ! (R) de loin. S'il lui reste Rush foudroyant, sa vitesse est doublée pendant 2 s : attends qu'il l'ait lancé."
+  ],
+  "enemyPlan": "Kennen bot joue comme un ADC à 550 de portée qui étourdit. Il charge l'auto renforcée de Surtension sur tes sbires, te traverse en boule pour une première marque, puis tape avec la vitesse d'attaque gagnée jusqu'à la troisième. Son support enchaîne son contrôle sur l'étourdissement. Au 6, il cherche Saut éclair et Maelström sur toi et ton support à la fois.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa vitesse pour entrer et pour fuir. Fini : 10 s au rang 1 après l'effet. Passé ses 5 s de vitesse d'attaque, c'est ta fenêtre."
+    },
+    {
+      "key": "R",
+      "why": "Prêt dès le 6 : à distance de ton support, Barrière gardée. Lancé : 120 s sans zone d'étourdissement, joue en avant."
+    },
+    {
+      "key": "Q",
+      "why": "Sa marque à distance, arrêtée par le premier ennemi touché. Avec deux marques sur toi, garde un sbire entre vous."
+    }
+  ],
+  "mistakes": [
+    "Rendre les coups au minigun quand il sort de sa boule : pendant 5 s il tape bien plus vite, à 550 contre tes 525.",
+    "Lancer les Pyromâcheurs pour poke : 24 s de cooldown au rang 1, alors que Rush foudroyant revient 10 s après la fin de son effet.",
+    "Rester au contact de ton support après son niveau 6 : Maelström pose trois marques sur chacun de vous."
+  ],
+  "quiz": [
+    {
+      "q": "Kennen active Rush foudroyant et court vers toi. Que fais-tu ?",
+      "a": "Pyromâcheurs sur son chemin et tu recules : il court, il ne saute pas, donc il marche dedans et reste enraciné 1,5 s. Ne rends pas les coups pendant ses 5 s de vitesse d'attaque."
+    },
+    {
+      "q": "Tu portes deux marques de tempête. Que risques-tu, et que fais-tu ?",
+      "a": "La troisième étourdit 1,25 s : Shuriken, auto renforcée ou Surtension activée. Sors de sa portée, un sbire entre vous, jusqu'à ce que les marques tombent : 6 s après la dernière posée."
+    },
+    {
+      "q": "Niveau 6 : pourquoi t'écarter de ton support quand Kennen approche ?",
+      "a": "Maelström (R) frappe 3 s tout autour de lui et pose jusqu'à trois marques par cible. Au contact de ton support, vous prenez l'étourdissement tous les deux."
+    }
+  ],
+  "sources": [
+    "lol-wiki-kennen",
+    "wiki-kennen-lightning-rush",
+    "ugg-kennen-adc-26-24",
+    "opgg-kennen-adc-26-20",
+    "lolstats-kennen-against-bot-26-24",
+    "wiki-jinx-switcheroo",
+    "lolalytics-emerald-plus"
+  ]
+}

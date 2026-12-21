@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Katarina",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : une mêlée sans contrôle face à tes 500 de portée. Zone-la tôt, évite ses dagues, et rien chez elle ne coupe ta Gâchette (56,2 %, peu de parties).",
+  "keys": [
+    "Niveaux 1 à 3 : tape-la à chaque sbire qu'elle vient prendre. Elle est en mêlée, sans sustain, fragile avant ses objets.",
+    "Écarte-toi de chaque dague au sol : ses dégâts viennent de Shunpo (E) lancé dessus, qui frappe tout autour.",
+    "Garde Tourbillon de lame (W) pour le début de Lotus mortel (R) : ses couteaux sont des projectiles."
+  ],
+  "danger": "Une dague au sol près de toi, Shunpo (E) dessus, puis Lotus mortel (R) : jusqu'à 2,5 s de couteaux et tes soins réduits. Un kill lui rend 15 s sur tous ses sorts.",
+  "window": "Shunpo (E) utilisé sans dague ramassée : 12 s au rang 1 sans téléportation. Elle est à pied, en mêlée, sans contrôle : all-in avec ton support.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Si elle prend de l'avance ou si leur équipe a un deuxième assassin, Arc-bouclier immortel en 3e, avant Salutations de Dominik."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle frappe à 125, toi à 500. De loin, elle ne farme qu'à la Lame rebondissante (Q), 11 s de cooldown au rang 1. Chaque sbire pris au corps à corps lui coûte une auto et un Panache (Q) : pousse-la hors de la vague.",
+      "La dague de son Q tombe derrière la première cible touchée, environ une seconde après. Si c'est toi, fais un pas loin du point de chute : Shunpo (E) sur la dague frappe en zone et lui rend presque tout son cooldown.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Q et Shunpo, elle saute dès qu'une dague tombe près de toi. Si vous avez le niveau 2 d'abord, c'est à vous d'entrer : elle n'a ni bouclier ni contrôle.",
+      "Niveau 3 : Préparation (W) l'accélère et lance une dague sur place, qui tombe après 1,25 s. Recule pendant ce délai, puis reviens taper : sans dague ramassée, son Shunpo a 12 s de cooldown au rang 1."
+    ],
+    "mid": [
+      "Niveau 6 : Lotus mortel (R) vise les trois champions les plus proches dans un rayon de 550, jusqu'à 2,5 s, et réduit tes soins. Tourbillon de lame (W) détruit ses couteaux pendant 0,75 s : lance-le au début.",
+      "Tu n'as aucun contrôle pour couper son Lotus. Si ton support en a un, ping-le pour qu'il le garde. Sinon, réponds avec ta Gâchette au rang S, ou sors du rayon avec Charge sauvage (E) à travers un sbire.",
+      "Rien dans son kit ne coupe ta Gâchette, mais Shunpo la sort de ta zone en un instant. Tire quand son Shunpo vient de partir, ou pendant son Lotus : pour fuir, elle doit arrêter son ultime.",
+      "En botlane, elle se joue surtout AD à l'impact, souvent avec Yuumi, Lulu ou Braum. Le contrôle qui coupe ta Gâchette vient de son support, pas d'elle : attends qu'il soit parti avant de tirer."
+    ],
+    "late": [
+      "En teamfight, elle attend comme toi que le fight démarre, puis plonge sur une cible entamée, souvent toi. Lance ton Tourbillon sur le début de son Lotus avant ta Gâchette : pendant tes tirs, tu ne peux plus le lancer.",
+      "Sa canalisation s'arrête au premier contrôle. Dès qu'un allié l'immobilise, auto : ton passif saute sur elle, puis Panache et Charge sauvage. Tant qu'elle est contrôlée, elle n'a ni Lotus ni Shunpo."
+    ]
+  },
+  "trading": [
+    "Bon trade : elle vient de lancer Lame rebondissante sur la vague. 11 s au rang 1 sans poke : avance, auto, Panache, auto, puis recule avant la dague suivante.",
+    "Elle saute sur toi sans dague à ramasser : c'est elle qui est en danger. 12 s de Shunpo au rang 1, aucune sortie : autos, Panache, et Charge sauvage si elle recule.",
+    "Mauvais trade : te battre à côté d'une dague au sol. Chaque dague ramassée frappe en zone et lui rend presque tout son Shunpo : elle ressort avant ta riposte.",
+    "En lane, garde Tourbillon pour le contrôle de son support. Sa Lame rebondissante est un projectile aussi, mais elle ne vaut pas 30 s de cooldown au rang 1."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Shunpo utilisé sans dague, ton support la contrôle. Auto (ton passif saute sur elle), Charge sauvage, Panache, auto : pas de téléportation avant 12 s au rang 1.",
+    "Niveau 6 : rang S monté, son Shunpo parti ou son Lotus entamé par ton Tourbillon. Gâchette au contact, Barrière pendant ses couteaux : elle n'a aucun contrôle pour t'arrêter."
+  ],
+  "enemyPlan": "Katarina veut survivre aux premiers niveaux, puis poser une dague près de toi (Q qui rebondit ou W à ses pieds) et se téléporter dessus pour frapper en zone. Au 6, elle lance Lotus mortel sur ton support et toi, compte sur un premier kill pour récupérer ses sorts, et enchaîne sur le second. Le contrôle qui coupe ta Gâchette, elle le laisse à son support.",
+  "track": [
+    { "key": "E", "why": "Son entrée et sa sortie. Utilisé sans dague ramassée : 12 s au rang 1 où elle reste à pied, à ta portée, sans fuite." },
+    { "key": "R", "why": "Jusqu'à 2,5 s de couteaux et soins réduits. Disponible : garde ton Tourbillon pour son début et reste loin des dagues." },
+    { "key": "Q", "why": "Son farm à distance, et la dague qui prépare son saut. Juste après : 11 s au rang 1 pour la taper sur la vague." }
+  ],
+  "mistakes": [
+    "Rester à côté d'une dague au sol pour finir un sbire : elle arrive dessus avec Shunpo et frappe tout autour.",
+    "Utiliser Tourbillon de lame sur sa Lame rebondissante, puis subir tout son Lotus mortel au niveau 6.",
+    "La laisser farmer sans la taper aux niveaux 1 à 3 : c'est là qu'elle est la plus fragile, et tu as 500 de portée contre 125."
+  ],
+  "quiz": [
+    { "q": "Katarina lance Lotus mortel (R) sur toi. Quelles sont tes réponses ?", "a": "Tourbillon de lame au début : ses couteaux sont des projectiles, détruits pendant 0,75 s. Puis Gâchette au rang S, ou Charge sauvage à travers un sbire pour sortir du rayon. Tu n'as aucun contrôle pour la couper." },
+    { "q": "Quand Katarina est-elle vulnérable en lane ?", "a": "Quand elle a utilisé Shunpo (E) sans ramasser de dague : 12 s au rang 1 sans téléportation. En mêlée, fragile et sans contrôle : all-in avec ton support." },
+    { "q": "Sa Lame rebondissante (Q) vient de te toucher. Où tombe la dague, et que fais-tu ?", "a": "Derrière toi, environ une seconde plus tard. Fais un pas loin du point de chute : si elle se téléporte dessus, la zone ne te touche pas, et tu la tapes pendant qu'elle est à ta portée." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-katarina",
+    "nerfplz-katarina-bot-26-13",
+    "wiki-samira-blade-whirl"
+  ]
+}

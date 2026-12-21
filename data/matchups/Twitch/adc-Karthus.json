@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Karthus",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Lane favorable (Wunonn) si tu esquives ses Q, mais winrate bas (47 %, peu de parties) : il échange sa vie contre la tienne et Requiem finit tes fights.",
+  "keys": [
+    "Farme au milieu de tes sbires et change de direction sans arrêt : Dévastation (Q) frappe plus fort une cible isolée.",
+    "Ne te bats pas dans Souillure (E), 550 autour de lui : tire à ta portée max, ou à 850 sous Panique (R).",
+    "Karthus mort lance encore ses sorts 7 s (wiki) : éloigne-toi aussitôt, et garde Barrière pour Requiem (R)."
+  ],
+  "danger": "Il entre avec Saut éclair et Fatigue, Mur de douleur (W) te ralentit et tu restes dans Souillure (E). Même mort, il continue 7 s : il échange sa vie contre la tienne.",
+  "window": "Mur de douleur (W) parti : 15 s de cooldown. Il n'a ni dash ni contrôle dur : sors d'Embuscade (Q) à portée max, hors de Souillure, et recule dès qu'il meurt.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector",
+    "buildNote": "Si Requiem te finit à chaque fight : Gueule de Malmortius, son bouclier anti-magie se déclenche à bas PV. Garde Barrière pour la fin de sa canalisation."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 450, toi à 550, et il n'a que Dévastation (Q), une explosion à retardement à 875 de portée. Pose tes autos quand il avance vers la vague, et ne marche jamais en ligne droite (Wunonn).",
+      "Dévastation fait le double de dégâts quand elle ne touche qu'une seule cible (wiki). Reste au milieu de tes sbires pour farmer et pour trader, jamais sur le côté de la vague ni dans un buisson vide.",
+      "Course au niveau 2 : il pousse vite avec ses Q. Pousse avec ton support pour ne pas arriver niveau 2 après eux. Niveau 2 avant lui, sors d'Embuscade (Q) sur lui, autos, Contamination (E) : il n'a ni dash ni contrôle dur.",
+      "Niveau 3 : Mur de douleur (W) ralentit fort et réduit ta résistance magique quand tu le traverses, Souillure (E) blesse tout autour de lui. Si le Mur te touche, arrête le trade et sors de sa zone au lieu d'insister."
+    ],
+    "mid": [
+      "Niveau 6 : Requiem (R), 3 s de canalisation puis des dégâts sur toute ton équipe, où que tu sois, camouflage ou non. À bas PV après un trade, Barrière sur la fin de la canalisation, ou rentre plus tôt.",
+      "Il entre avec Saut éclair et Fatigue pour un kill, même s'il en meurt (xJappa). S'il flash sur toi, ne reste pas dans Souillure : recule en tirant, Dose de venin (W) sur lui, il ne te suit qu'à pied.",
+      "Ton 6 : Mur parti, Embuscade par le flanc, Panique (R) à 850 de portée. Tu tires de l'extérieur de Souillure, et il ne peut répondre qu'avec des Q que tu esquives en bougeant entre deux autos.",
+      "Avec un support d'engage à côté de lui (Nautilus, Pyke, Leona), son Mur et ses Q suivent leur contrôle : joue d'abord la portée de leur engage, Karthus ensuite."
+    ],
+    "late": [
+      "En teamfight, il marche au milieu avec Souillure et meurt sans regret : 7 s de sorts gratuits ensuite. Tire à 850 sous Panique, et ne traverse pas la zone autour de son cadavre pour atteindre la cible suivante.",
+      "Requiem tombe sur toute ton équipe pendant ou après le fight. Le camouflage ne t'en protège pas : à bas PV, Barrière sur la fin des 3 s plutôt que d'espérer un reset de plus.",
+      "Il est lent et sans dash : empoisonne-le de loin avec tes tirs perçants. S'il meurt empoisonné, Embuscade revient : sers-t'en pour t'éloigner de son cadavre et changer d'angle."
+    ]
+  },
+  "trading": [
+    "Bon trade : sors d'Embuscade à ta portée max, autos, Contamination (E), puis recule. Ses Q explosent après un court délai : un pas de côté entre deux autos en fait rater la plupart.",
+    "Mauvais trade : rester immobile pour taper, loin de tes sbires. Chaque Dévastation isolée fait le double, et il les enchaîne presque sans cooldown tant qu'il a du mana.",
+    "Mauvais trade : le suivre à son contact. Souillure couvre 550 autour de lui : tire du bout de ta portée, jamais plus près, et laisse le poison finir le travail.",
+    "Garde Contamination pour le moment où il recule empoisonné : elle le touche jusqu'à 1200 unités, tu n'as pas besoin d'entrer dans sa zone pour finir."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Mur de douleur parti, Karthus avancé pour pousser. Embuscade, sors à portée max, autos, Dose de venin, Contamination à 5 ou 6 cumuls. Recule dès qu'il meurt : ses sorts continuent 7 s.",
+    "Niveau 6 : vérifie Fatigue avant d'entrer. S'il te la met pendant Panique, tes dégâts chutent et il gagne l'échange. Fatigue ou Mur parti : Embuscade, flanc, Panique à 850."
+  ],
+  "enemyPlan": "Karthus veut pousser et te poker avec Dévastation sur chaque last-hit, surtout quand aucun sbire n'est près de toi. Dès qu'il peut te tuer, il entre avec Saut éclair, Mur de douleur pour te ralentir, Fatigue, et reste sur toi avec Souillure : il accepte de mourir, ses sorts continuent 7 s. Au 6, Requiem finit les cibles basses sur toute la carte.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Son seul ralentissement, et il réduit ta résistance magique. En cooldown, il ne peut ni te retenir ni te fuir."
+    },
+    {
+      "key": "R",
+      "why": "Dégâts sur toute ton équipe après 3 s, camouflage ou non. Disponible et toi à bas PV : Barrière ou retour à la base."
+    },
+    {
+      "key": "P",
+      "why": "Mort, il lance ses sorts gratuitement pendant 7 s sans bouger. Après le kill, sors de sa zone au lieu de rester."
+    }
+  ],
+  "mistakes": [
+    "Rester près de son cadavre après le kill : Souillure et ses Q continuent 7 s, et il peut encore lancer Requiem au début.",
+    "Farmer sur le côté de la vague, loin de tout sbire : chaque Dévastation fait le double sur une cible isolée.",
+    "Rester en lane ou rappeler avec très peu de PV après son 6 : Requiem te tue où que tu sois, même sous camouflage."
+  ],
+  "quiz": [
+    {
+      "q": "Où te places-tu pour farmer face à Karthus ?",
+      "a": "Au milieu de tes sbires, en bougeant sans arrêt. Dévastation (Q) fait le double de dégâts quand elle ne touche qu'une seule cible (wiki)."
+    },
+    {
+      "q": "Tu viens de tuer Karthus à portée d'auto. Que fais-tu ?",
+      "a": "Tu t'éloignes tout de suite. Déni de mort (P) lui laisse 7 s de sorts gratuits : Souillure autour de lui, ses Q, et Requiem au début. Embuscade vient de revenir : sers-t'en pour partir."
+    },
+    {
+      "q": "Tu as peu de PV, sous camouflage, et tu entends Requiem (R). Es-tu à l'abri ?",
+      "a": "Non. Requiem blesse toute ton équipe après 3 s de canalisation, camouflage ou non. Barrière sur la fin de la canalisation."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-karthus",
+    "xjappa-mobafire-karthus-adc-26-23"
+  ]
+}

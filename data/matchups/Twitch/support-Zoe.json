@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Zoe",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (57 %, peu de parties) : mage fragile et sans dash. Tout tient à Bulle soporifique (E), que tes sbires arrêtent : bulle partie, tue-la.",
+  "keys": [
+    "Reste derrière tes sbires : Bulle soporifique (E) et Astro-pong ! (Q) éclatent sur le premier ennemi touché.",
+    "Bulle partie ou tombée au sol : sors d'Embuscade (Q) sur Zoé. Elle est fragile, et son Q fait peu de près.",
+    "Bulle qui te touche : 1,4 s avant le sommeil. Marche derrière un sbire, loin de leur ADC, au lieu de taper."
+  ],
+  "danger": "Bulle soporifique (E) : somnolence 1,4 s, puis 2,25 s de sommeil (wiki). Le coup qui te réveille est doublé : un Q lancé de loin ou leur ADC, et tu meurs sans bouger.",
+  "window": "Bulle en cooldown : 18 s au rang 1, moins si elle a touché un champion. Zoé n'a plus ni contrôle ni dash : Bond dimensionnel (R) la ramène à son point de départ.",
+  "setup": {
+    "runes": "lethal-tempo-domination",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Astro-pong ! (Q) fait d'autant plus mal qu'il a volé loin, elle le lance en arrière puis le redirige. Garde un sbire dans l'axe, sans te mettre contre lui : l'explosion touche autour.",
+      "Course au niveau 2 : c'est le niveau de sa bulle. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant elle, sors d'Embuscade (Q) sur Zoé si elle est devant.",
+      "Une bulle qui arrive en bout de course reste 5 s au sol comme un piège (wiki). Regarde où elle est tombée avant d'avancer, et ne passe pas dessus pour sortir d'Embuscade.",
+      "Après chaque sort, sa prochaine auto est renforcée (Plus d'étincelles !), et elle tape à 550 comme toi. N'échange pas d'autos juste après un de ses sorts : laisse passer, puis trade."
+    ],
+    "mid": [
+      "Niveau 6 : Bond dimensionnel (R) la téléporte environ 1 s vers l'avant, puis la ramène. Elle s'en sert pour rapprocher son Q et sa bulle : quand elle apparaît près de toi, mets un sbire entre vous.",
+      "Ton 6 : bulle partie, Embuscade par le flanc, Panique (R). Vise Zoé si elle est à portée : elle meurt en quelques autos, et sa mort te rend Embuscade pour aller sur son ADC.",
+      "Voleuse de sorts (W) : ta Barrière et ton Saut éclair laissent un éclat qu'elle ramasse pour s'en servir, avec de la vitesse et trois projectiles en plus. Garde-les pour finir, ou utilise-les loin d'elle.",
+      "Dragons et larves du Néant : la bulle traverse un mur et gagne en portée. Ne longe pas les murs de la rivière sans vision d'elle, même sous Embuscade : une bulle lancée à l'aveugle t'endort quand même."
+    ],
+    "late": [
+      "Elle cherche un pick : bulle par-dessus un mur, puis Q lancé de loin sur la cible endormie. Attends sous Embuscade que la bulle parte sur quelqu'un d'autre avant de te montrer.",
+      "Bulle partie, c'est ta cible : fragile, sans dash, et son ultime la ramène toujours au même point. Continue de tirer sur son point de départ, elle y revient une seconde plus tard."
+    ]
+  },
+  "trading": [
+    "Bon trade : bulle lancée sur la vague ou ratée. Sors d'Embuscade sur Zoé si elle est devant, sinon sur son ADC, autos, Contamination (E), puis recule avant le retour de la bulle.",
+    "Mauvais trade : rester à mi-distance sans sbire dans l'axe. C'est là que son Q redirigé fait le plus mal. Tu es derrière ta vague, ou déjà sur elle.",
+    "Si la bulle te touche, tu bouges encore pendant 1,4 s. Va derrière tes sbires et loin de leur ADC : sans coup pour te réveiller, le sommeil ne te coûte que du temps.",
+    "De près, son Q ne fait presque rien. Une fois au contact de Zoé, restes-y jusqu'à la fin du trade au lieu de reculer à mi-distance, là où il fait mal."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : bulle en cooldown, Zoé avancée pour poker. Embuscade, sors au contact, autos, Dose de venin (W) sur sa fuite, Contamination à 5 ou 6 cumuls.",
+    "Après le 6 : bulle partie. Embuscade, Panique à 850 de portée. Si elle utilise Bond dimensionnel pour s'écarter, garde ta position : elle revient à son point de départ."
+  ],
+  "enemyPlan": "Zoé veut te poker avec Astro-pong ! lancé de loin dès qu'aucun sbire ne te couvre, puis t'endormir avec la bulle : son Q et son ADC frappent une cible endormie, dégâts doublés au réveil. Elle pose aussi la bulle en piège sur ton chemin, ramasse l'éclat de tes sorts d'invocateur, et après le 6 se rapproche avec Bond dimensionnel.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle : le sommeil qui lance tout son burst. Partie, tu as environ 18 s au rang 1 pour entrer sur elle."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke, plus fort quand il vient de loin. Juste après un Q, avance farmer ou trader sans risquer le suivant."
+    },
+    {
+      "key": "R",
+      "why": "Elle apparaît plus près environ 1 s puis revient à son point de départ. Ce n'est pas une fuite : vise ce point."
+    }
+  ],
+  "mistakes": [
+    "Sortir d'Embuscade sur elle avec la bulle disponible : à bout portant elle ne la rate pas, et son ADC te réveille.",
+    "Continuer à taper pendant la somnolence au lieu d'aller te mettre derrière tes sbires.",
+    "Avancer sur une bulle tombée au sol : elle reste un piège pendant 5 s."
+  ],
+  "quiz": [
+    {
+      "q": "La bulle de Zoé te touche. Que fais-tu pendant la somnolence ?",
+      "a": "Tu as 1,4 s avant de dormir 2,25 s (wiki). Marche derrière tes sbires et loin de leur ADC : le coup qui te réveille est doublé, alors ne leur laisse aucun tir."
+    },
+    {
+      "q": "Zoé rate sa bulle au niveau 3. Que se passe-t-il au sol, et pour toi ?",
+      "a": "La bulle reste 5 s au sol comme un piège : contourne-la. Ensuite, 18 s de cooldown au rang 1 sans contrôle : sors d'Embuscade sur elle, elle est fragile et sans dash."
+    },
+    {
+      "q": "Elle utilise Bond dimensionnel (R) pendant ton all-in. Est-elle sortie ?",
+      "a": "Non. Elle revient à son point de départ après environ 1 s. Garde ta position et continue de tirer là où elle va réapparaître."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-zoe"
+  ]
+}

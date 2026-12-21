@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Galio",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (51 % sur 550 parties) : son anti-magie ne bloque rien de tes dégâts, mais Horion puis provocation te tuent sans dash. Joue sur ses cooldowns.",
+  "keys": [
+    "Il recule d'un pas avant Horion de la justice (E) : décale-toi sur le côté. Son dash traverse tes sbires.",
+    "Horion parti : un peu moins de 11 s au rang 1. Sors d'Embuscade (Q) sur l'ADC, du côté opposé à Galio.",
+    "Cercle d'Entrée héroïque (R) sous ta cible : sors de la zone et tire de l'extérieur, à 850 sous Panique (R)."
+  ],
+  "danger": "Horion de la justice (E) te projette en l'air et te révèle 0,75 s, puis Bouclier de Durand (W) te provoque jusqu'à 1,5 s : son ADC tape pendant tout ce temps.",
+  "window": "Horion de la justice raté ou utilisé : un peu moins de 11 s au rang 1 sans engage à distance. Sa provocation ne porte qu'autour de lui : entre loin de Galio.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Bouclier de Durand (W) (OP.GG). La provocation ne touche qu'autour de lui : il lui faut Saut éclair, ou une erreur de ta part, pour t'atteindre. Tu tapes à 550, lui au corps à corps : garde-le au bout de ta portée.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Son niveau 2 ajoute Horion de la justice (E) : projection, puis provocation. S'ils l'atteignent avant vous, recule.",
+      "Horion : il fait un pas en arrière pendant 0,4 s, puis fonce en ligne droite jusqu'à 650. Il traverse tes sbires et ne s'arrête que sur un champion ou un mur. Dès le pas en arrière, décale-toi sur le côté.",
+      "Vents de guerre (Q) laisse une tornade 2 s qui frappe en pourcentage de tes PV max : sors-en tout de suite. Son auto de Frappe colossale (P) touche en zone : ne reste pas à côté du sbire qu'il tape."
+    ],
+    "mid": [
+      "Niveau 6 : Entrée héroïque (R). Il vise un allié jusqu'à 4000 de distance au rang 1, atterrit 2,75 s plus tard et projette les ennemis autour pendant 0,75 s. Même en roam, il retombe sur son ADC quand tu entres.",
+      "Ton all-in sur l'ADC : si le cercle apparaît sous lui, sors de la zone avant l'atterrissage et continue à tirer de l'extérieur. Panique (R) porte à 850, plus que le rayon de la zone.",
+      "Son bouclier anti-magie, sur lui et sur ses alliés à l'atterrissage, ne bloque rien de tes dégâts : tes autos sont physiques, ton poison est brut. Il ne réduit tes dégâts que pendant qu'il canalise son W.",
+      "Dragons : il charge sa provocation dans les couloirs de la rivière, parfois avec Saut éclair. Reste sous Embuscade à distance, et sors quand Horion et provocation sont partis sur ta frontline."
+    ],
+    "late": [
+      "En teamfight, il plonge sur ta ligne arrière ou atterrit sur un allié avec son ultime. Ne sors d'Embuscade qu'après Horion, provocation et atterrissage : ensuite, il n'a plus rien pour t'atteindre.",
+      "Sa provocation te force à marcher vers lui et à le taper, lui. Tant qu'il peut la lancer, reste à plus de 350 de Galio : c'est son rayon maximal."
+    ]
+  },
+  "trading": [
+    "Bon trade : Horion parti. Sors d'Embuscade sur l'ADC, autos, Contamination (E), puis recule avant le retour du dash.",
+    "Quand il canalise Bouclier de Durand, il avance lentement et réduit les dégâts qu'il reçoit : ne tape pas dedans. Recule hors de son cercle, la provocation ne porte qu'autour de lui.",
+    "Mauvais trade : rester en ligne droite devant lui pour un last-hit, Horion disponible. Projection, provocation, et il soigne son ADC avec Soins, son sort d'invocateur le plus fréquent (OP.GG).",
+    "Dose de venin (W) sur Galio et son ADC quand ils avancent ensemble, puis Contamination : ton poison est en dégâts bruts, ses résistances n'y changent rien."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Horion et provocation partis sur ton support. Embuscade, sors sur l'ADC du côté opposé à Galio, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
+    "Niveau 6 : son ultime en cooldown (180 s au rang 1), Galio loin de l'ADC. Embuscade, Panique à 850 : personne ne vient l'aider. Ultime disponible : garde de quoi sortir du cercle."
+  ],
+  "enemyPlan": "Galio veut t'atteindre avec Horion de la justice, à travers ta vague, puis te provoquer : son ADC tape une cible qui ne contrôle plus rien. Il pousse avec sa tornade et son auto de zone. Au 6, il garde Entrée héroïque pour retomber sur son ADC quand tu sors d'Embuscade, ou sur un fight ailleurs sur la carte. Son anti-magie ne lui sert à rien contre toi.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son engage : dash en ligne à travers les sbires, projette 0,75 s et révèle. Parti, un peu moins de 11 s au rang 1 pour trader."
+    },
+    {
+      "key": "W",
+      "why": "Provocation jusqu'à 1,5 s, autour de lui seulement. Pendant qu'il canalise, il réduit les dégâts : ne tape pas, recule hors du cercle."
+    },
+    {
+      "key": "R",
+      "why": "Atterrit de très loin sur un allié et projette autour. Disponible, ton all-in sur l'ADC peut être coupé : prévois ta sortie de zone."
+    }
+  ],
+  "mistakes": [
+    "Reculer en ligne droite quand il prend son élan : Horion va plus loin que ton pas en arrière. Décale-toi sur le côté.",
+    "Compter sur ta vague pour te couvrir : son dash traverse les sbires.",
+    "Rester dans le cercle d'Entrée héroïque pour finir l'ADC : il atterrit, te projette, puis te provoque."
+  ],
+  "quiz": [
+    {
+      "q": "Galio fait un pas en arrière face à toi. Que se passe-t-il, et que fais-tu ?",
+      "a": "Horion de la justice (E) : 0,4 s plus tard, il fonce en ligne droite jusqu'à 650, à travers les sbires. Décale-toi sur le côté tout de suite. S'il te touche : projection, puis provocation."
+    },
+    {
+      "q": "Son bouclier anti-magie réduit-il tes dégâts ?",
+      "a": "Non : tes autos sont physiques et ton poison est en dégâts bruts. Il ne réduit tes dégâts que pendant qu'il canalise Bouclier de Durand (W) : ne tape pas à ce moment."
+    },
+    {
+      "q": "Tu all-in leur ADC et un grand cercle apparaît sous lui. Que fais-tu ?",
+      "a": "C'est Entrée héroïque (R) : Galio atterrit 2,75 s après le lancer et projette autour. Sors du cercle et continue à tirer de l'extérieur, à 850 sous Panique."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-galio",
+    "opgg-galio-support-26-24"
+  ]
+}

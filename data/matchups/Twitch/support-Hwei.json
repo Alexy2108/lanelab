@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Hwei",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (59 %, peu de parties) : mage fragile et sans dash. Sa peur protège son ADC de ton entrée : un Tourment parti, sors sur lui.",
+  "keys": [
+    "Un sort de Sujet : Tourments (E) parti, peur, œil ou mâchoires : c'est ta fenêtre, ils partagent un seul cooldown.",
+    "Visage effroyable (EQ), sa peur, s'arrête au premier ennemi touché : sors d'Embuscade (Q) avec un sbire dans l'axe.",
+    "Hwei lui-même est une bonne cible : fragile, sans dash, souvent devant pour poker. Tourment parti, sors sur lui."
+  ],
+  "danger": "Visage effroyable (EQ) sur ta sortie d'Embuscade : 1 s de peur au rang 1, ta vitesse d'attaque de sortie est perdue, et son ADC te frappe pendant ta fuite.",
+  "window": "Un Tourment parti : un peu moins de 12 s au rang 1 sans peur ni immobilisation. Il lui reste Étang (WW), un bouclier de zone de 3 s : garde Contamination (E) pour après.",
+  "setup": {
+    "runes": "lethal-tempo-domination",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Sujet : Désastres (Q), selon U.GG. Feu dévastateur (QQ) explose sur le premier ennemi touché et éclabousse autour : farme derrière tes sbires, sans te tenir contre celui qu'il vise.",
+      "Course au niveau 2 : c'est le niveau de Sujet : Tourments (E). Pousse la première vague et les trois premiers sbires de mêlée de la deuxième. Niveau 2 avant lui, sors d'Embuscade (Q) sur Hwei s'il est devant : pas encore de peur.",
+      "Signature du Visionnaire (P) : un sort qui te touche te marque 4 s, le suivant fait exploser une signature sous toi après un court délai. Un sort reçu : recule derrière ta vague le temps que la marque parte.",
+      "Niveau 3 : Sujet : Sérénités (W). Étang (WW) pose une zone de bouclier de 3 s pour son ADC et lui, Ruisseau (WQ) une traînée de vitesse. Bouclier posé en plein trade : garde Contamination (E) pour la fin de la zone."
+    ],
+    "mid": [
+      "Niveau 6 : Vision de désespoir (R) s'accroche au premier champion touché, le révèle, le ralentit de plus en plus pendant 3 s, puis explose. Sur toi, Embuscade ne te cache pas : recule vers ta tour, Barrière sur l'explosion.",
+      "Ton 6 : Tourment parti, Embuscade par le flanc, Panique (R) à 850 de portée. Sur Hwei s'il est à portée : sa mort te rend Embuscade, et son ADC n'a plus ni peur ni bouclier pour le couvrir.",
+      "Éclair enflammé (QW) tombe de très loin, 1 s après le lancer, et frappe plus fort une cible isolée ou immobilisée. Avec peu de PV, reste près de tes sbires et change de direction.",
+      "Œil des abysses (EW) choisit le champion visible le plus proche, l'immobilise et le révèle 2,5 s (wiki). Dragons : il le pose à l'entrée de la rivière. Arrive sous Embuscade par un autre chemin."
+    ],
+    "late": [
+      "En teamfight, il poke de loin puis lance Vision de désespoir sur le premier champion à portée. Reste sous Embuscade sur le flanc jusqu'à ce que son ultime et un Tourment soient partis sur ta frontline.",
+      "Il garde sa peur pour celui qui saute sur ses carrys, c'est-à-dire toi. Entre après elle : sans dash, Hwei tombe vite, et c'est souvent ton premier reset."
+    ]
+  },
+  "trading": [
+    "Bon trade : Tourment parti, ou Désastres en cooldown (10 s au rang 1). Sors d'Embuscade sur Hwei s'il est devant, sinon sur son ADC, autos, Contamination (E), puis recule.",
+    "Mauvais trade : sortir de face, sans sbire dans l'axe, avec sa peur disponible. Tu fuis 1 s au rang 1, tes 6 s de vitesse d'attaque partent dans le vide, et deux sorts déclenchent sa Signature.",
+    "Étang (WW) pose un bouclier de zone de 3 s. Ton poison dure 6 s : continue tes autos, et lance Contamination quand la zone disparaît.",
+    "Champ de lave (QE) laisse une traînée qui ralentit. Ne la traverse pas pour finir un trade : contourne-la, ou finis avec Contamination de loin."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Tourment parti, Hwei avancé pour poker. Embuscade, sors au contact, Dose de venin (W) sur sa fuite ou sur son Ruisseau, autos, Contamination à 5 ou 6 cumuls. Il prend souvent Soins (U.GG).",
+    "Niveau 6 : Tourment et Vision de désespoir partis, ou lancés sur ton support. Embuscade sur le flanc, Panique à 850 de portée."
+  ],
+  "enemyPlan": "Hwei support veut te poker de loin avec ses Désastres, déclencher sa Signature avec deux sorts, et garder un Tourment pour ton entrée : la peur te renvoie d'où tu viens pendant que son ADC tire. Il couvre son ADC avec le bouclier d'Étang et l'accélère avec Ruisseau. Au 6, Vision de désespoir s'accroche à toi, te révèle, te ralentit, puis explose.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Peur, œil, mâchoires : un seul cooldown. Parti, un peu moins de 12 s au rang 1 sans contrôle dur : c'est ton entrée."
+    },
+    {
+      "key": "R",
+      "why": "S'accroche au premier champion touché, le révèle malgré le camouflage, ralentit 3 s puis explose. Parti, ton all-in est libre."
+    },
+    {
+      "key": "W",
+      "why": "Étang, un bouclier de zone de 3 s, ou Ruisseau pour courir : sa défense et celle de son ADC. Lancé, finis le trade."
+    }
+  ],
+  "mistakes": [
+    "Sortir d'Embuscade sur son ADC, de face, avec la peur disponible : tu fuis, et ta vitesse d'attaque de sortie est perdue.",
+    "Lancer Contamination dans le bouclier d'Étang au lieu d'attendre la fin de la zone, 3 s plus tard.",
+    "Compter sur Embuscade pour fuir avec Vision de désespoir sur toi : elle te révèle."
+  ],
+  "quiz": [
+    {
+      "q": "Hwei support vient de lancer sa peur sur ton support. Que fais-tu ?",
+      "a": "Tu entres : peur, œil et mâchoires partagent le cooldown de Sujet : Tourments (E), un peu moins de 12 s au rang 1. Embuscade au contact, autos, Contamination, Panique au 6."
+    },
+    {
+      "q": "Il pose Étang (WW) sous son ADC pendant ton trade. Que fais-tu de Contamination (E) ?",
+      "a": "Tu la gardes. Le bouclier de zone dure 3 s et ton poison 6 s : continue tes autos, puis lance-la quand la zone disparaît."
+    },
+    {
+      "q": "Comment éviter Visage effroyable (EQ) en sortant d'Embuscade ?",
+      "a": "Sors de biais, avec un sbire entre Hwei et toi : la peur s'arrête au premier ennemi touché. Ou attends qu'il ait lancé un Tourment ailleurs."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-hwei",
+    "ugg-hwei-support-26-24"
+  ]
+}

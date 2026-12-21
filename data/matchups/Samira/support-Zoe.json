@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Zoe",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (53,9 % sur peu de parties) : tout tient à sa bulle, que tes sbires et ton Tourbillon arrêtent. Bulle partie, Zoé est fragile et sans fuite.",
+  "keys": [
+    "Reste derrière tes sbires : Bulle soporifique (E) éclate sur le premier ennemi touché.",
+    "Tourbillon de lame (W) sur la bulle en vol : détruite, 18 s au rang 1 sans contrôle en face.",
+    "Bulle partie : all-in. Bond dimensionnel (R) la ramène toujours à son point de départ."
+  ],
+  "danger": "Bulle soporifique (E) : 1,4 s de somnolence, puis 2,25 s de sommeil qui coupe ta Gâchette. Le coup qui te réveille, souvent un Astro-pong ! (Q), fait double dégâts.",
+  "window": "Bulle détruite, ratée ou lancée sur ton support : 18 s au rang 1, un peu moins si elle a touché un champion. Zoé n'a plus aucun contrôle.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle prend Bulle soporifique (E). Elle éclate sur le premier ennemi touché : reste derrière tes sbires. Une bulle qui ne touche rien reste au sol 5 s comme un piège : regarde où elle est tombée avant d'avancer.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Astro-pong ! (Q), elle cherche bulle puis Q de loin. Si ton support engage juste après une bulle ratée, suis son contrôle avec auto, Charge sauvage (E), Q, auto.",
+      "Astro-pong ! tape plus fort plus il voyage, et explose autour du premier ennemi touché : ne reste pas à côté du sbire qu'elle vise. Après chaque sort, sa prochaine auto (550) est renforcée, et ton Tourbillon ne l'arrête pas.",
+      "Niveau 3 : Tourbillon de lame (W) détruit la bulle et l'Astro-pong ! en vol. Garde-le pour la bulle. Elle peut la lancer à travers un mur, avec plus de portée : méfie-toi quand elle disparaît derrière un mur ou dans le buisson."
+    ],
+    "mid": [
+      "Niveau 6 : Bond dimensionnel (R) la téléporte environ 1 s à 575, puis la ramène à son point de départ. Elle s'en sert pour allonger son Q ou placer une bulle de côté, pas pour fuir. Vise l'endroit d'où elle est partie.",
+      "Voleuse de sorts (W) : tes sorts d'invocateur laissent au sol un éclat qu'elle peut ramasser et relancer. Ne lance pas Barrière ou Saut éclair pour rien près d'elle : elle s'en sert ensuite contre toi.",
+      "Bulle sur toi : pendant les 1,4 s de somnolence, tu peux encore bouger et lancer tes sorts. Recule derrière tes sbires ou ton support, à la Charge sauvage sur un sbire éloigné si besoin, pour que son Q ne t'atteigne pas.",
+      "Avant chaque dragon, elle poke ton équipe de loin, souvent depuis le brouillard. Ne reste pas à mi-vie dans la rivière : dès que la bulle est partie, cherche-la, c'est leur cible la plus fragile."
+    ],
+    "late": [
+      "En teamfight, une bulle sur toi avant ton entrée, et le fight se joue sans toi. Reste derrière ta frontline tant qu'elle ne l'a pas lancée, Tourbillon gardé pour elle, puis entre sur leur backline.",
+      "Le sommeil coupe ta Gâchette, mais il n'arrive qu'après 1,4 s de somnolence. Si la bulle te touche en plein rang S à côté d'une cible presque morte, finis-la : le kill recharge ta Charge sauvage pour sortir."
+    ]
+  },
+  "trading": [
+    "Bulle partie : avance. Panache (Q), auto, Panache sur Zoé ou sur son ADC. Elle n'a plus que son Q (8,5 s au rang 1) et ses autos renforcées pour répondre.",
+    "Pas de trade à mi-distance sans sbires devant toi : c'est là que la bulle puis un Q long font le plus mal. Tu es derrière ta vague, ou déjà sur elle.",
+    "Ton Tourbillon a 30 s de cooldown au rang 1, sa bulle 18 s : tu ne les bloqueras pas toutes. Tourbillon en cooldown, reviens derrière tes sbires.",
+    "Une bulle qui touche un champion lui rend une partie de son cooldown. Mieux vaut qu'elle éclate sur un sbire que sur ton support."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : bulle détruite par ton Tourbillon ou ratée, Zoé à portée de Charge sauvage (600). Ruée sur elle, Panache, autos avec ton support : elle ne sort qu'au Saut éclair.",
+    "Niveau 6 : bulle partie, rang S monté au Panache. Charge sauvage sur Zoé ou son ADC, Gâchette pendant la ruée. Si elle saute avec son ultime, ne la suis pas : elle revient au même endroit environ 1 s plus tard.",
+    "Elle vient d'utiliser son ultime pour poker : elle réapparaît à son point de départ. Si c'est à portée de ta ruée et que la bulle est partie, entre à ce moment-là."
+  ],
+  "enemyPlan": "Zoé veut t'endormir : bulle depuis le buisson, à travers un mur ou entre deux sbires, puis Astro-pong ! tiré de loin pour te réveiller avec des dégâts doublés. Entre deux bulles, elle te poke au Q et aux autos renforcées. Elle ramasse les éclats de sorts d'invocateur au sol pour les retourner contre toi. Sans bulle, elle recule derrière son ADC.",
+  "track": [
+    { "key": "E", "why": "Son seul contrôle. Détruite ou ratée : 18 s au rang 1 pour all-in, elle n'a ni fuite ni autre moyen de couper ta Gâchette." },
+    { "key": "Q", "why": "Poke qui fait plus mal de loin. Ton Tourbillon le détruit, mais garde-le pour la bulle. Parti : 8,5 s au rang 1 pour avancer." },
+    { "key": "R", "why": "Elle revient toujours à son point de départ après environ 1 s. Ce n'est pas une fuite : vise l'endroit d'où elle est partie." }
+  ],
+  "mistakes": [
+    "Lancer Tourbillon de lame sur un Astro-pong !, puis prendre la bulle sans rien pour l'arrêter.",
+    "Farmer sur le côté de ta vague, sans sbire entre elle et toi : la bulle arrive droit sur toi.",
+    "Marcher sur une bulle ratée restée au sol : elle tient 5 s en piège."
+  ],
+  "quiz": [
+    { "q": "La bulle de Zoé arrive sur toi au niveau 4. Que fais-tu ?", "a": "Tourbillon de lame quand elle est en vol : il la détruit. Sans Tourbillon, un pas derrière un sbire, elle éclate sur le premier ennemi touché. Ensuite, 18 s au rang 1 sans contrôle en face : entre." },
+    { "q": "Tu es en somnolence après une bulle. Que fais-tu pendant ces 1,4 s ?", "a": "Tu recules derrière tes sbires ou ton support, à la Charge sauvage si besoin. Pendant ton sommeil, le coup qui te réveille fait double dégâts, et elle le garde pour un Astro-pong ! tiré de loin." },
+    { "q": "Zoé saute avec Bond dimensionnel (R) pendant ton all-in. Où va-t-elle ?", "a": "Nulle part : elle revient à son point de départ environ 1 s plus tard. Reste sur cet endroit, garde ton Panache et tes autos pour son retour, et ne gaspille pas ta Charge sauvage à la suivre." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-zoe",
+    "ugg-zoe-support-26-24",
+    "wiki-projectile",
+    "wiki-samira-blade-whirl"
+  ]
+}

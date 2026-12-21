@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Renata",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile, sous ta moyenne (48,5 % sur près de 800 parties) : Patronage (W) annule ton kill, et son ultime retourne tes autos contre ton équipe.",
+  "keys": [
+    "Cible sous Patronage (W) qui remonte à 100 % de ses PV : recule. Elle meurt en moins de 3 s si elle ne participe à aucun kill.",
+    "Garde un sbire entre Renata et toi : Poignée de main (Q) s'arrête au premier ennemi touché.",
+    "Nuage de Prise de contrôle hostile (R) : sors de son couloir par le côté, loin de tes alliés."
+  ],
+  "danger": "Poignée de main (Q) : 1 s d'immobilisation qui te révèle même sous camouflage, puis elle te lance sur son ADC. Sans dash, tu n'en ressors pas.",
+  "window": "Patronage (W) lancé : 5 s d'effet, puis le reste de ses 28 s de cooldown au rang 1. Poignée de main ratée en plus : entre sous Embuscade (Q) sur l'ADC.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector",
+    "buildNote": "Cimeterre mercuriel en 4e ou 5e objet si Prise de contrôle hostile te retourne contre ton équipe à chaque fight : son actif retire l'effet (wiki)."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Renata tape à 550 comme toi, et chaque auto pose Pression (P) : le prochain coup de son ADC sur toi fait plus mal. Marque posée, recule d'un pas au lieu de rendre l'auto.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Elle n'a pas d'all-in, mais une Poignée de main (Q) qui touche te lance sur son ADC : reste derrière la vague.",
+      "Programme de fidélité (E) traverse la lane : bouclier pour son ADC, dégâts et ralentissement pour toi. Juste après, ton trade tombe dans le bouclier : laisse passer ses 3 s avant de sortir d'Embuscade.",
+      "Patronage (W) sur son ADC : 5 s de vitesse d'attaque et de déplacement quand il avance sur toi. Ne rends pas les coups, recule 5 s. Ensuite, c'est ton tour : elle n'a plus son W."
+    ],
+    "mid": [
+      "Niveau 6 : Prise de contrôle hostile (R), un nuage large et lent qui part de loin. Sous son effet, 1,25 s au rang 1, tu attaques d'abord tes alliés, avec 100 % de vitesse d'attaque en plus (wiki). Sors du couloir par le côté.",
+      "Ton 6 : si elle a son ultime, entre par un flanc, loin de ton support. Sans allié à côté de toi, le nuage ne retourne tes tirs contre personne. Garde Panique (R) pour après son passage.",
+      "All-in sur l'ADC : si Patronage arrive et que sa barre de vie se remplit d'un coup, arrête. Dose de venin (W) sur lui, recule hors de sa portée : il brûle et meurt en moins de 3 s, sauf s'il participe à un kill.",
+      "Dragons : un groupe serré dans la rivière lui offre un ultime sur plusieurs cibles. Arrive sous Embuscade par un autre chemin et reste à l'écart de ton équipe jusqu'à ce que le nuage soit passé."
+    ],
+    "late": [
+      "En teamfight, attends que son nuage soit passé pour sortir du camouflage : 150 s de cooldown au rang 1, tu joues le reste du fight sans lui.",
+      "Ne vide pas Panique sur un carry sous Patronage : change de cible pendant 5 s. S'il a déjà pris le coup fatal, éloigne-toi de lui et ping ton équipe pour qu'elle recule aussi.",
+      "Sur ton flanc, loin de tes alliés, son ultime te fait moins de mal : sous son effet, tu frappes d'abord les alliés proches, et là il n'y en a pas."
+    ]
+  },
+  "trading": [
+    "Bon trade : Poignée de main ratée ou partie sur un sbire, 16 s de cooldown. Sors d'Embuscade sur l'ADC, autos, Contamination (E), puis recule avant le retour de son Q.",
+    "Mauvais trade : sortir d'Embuscade de face, sans sbire entre Renata et toi. Poignée de main, lancer vers son ADC, Patronage sur lui : tu prends un 2 contre 1 sous vitesse d'attaque.",
+    "Regarde l'ADC avant d'entrer : Patronage actif, n'y va pas. Elle le lance aussi pour gagner un trade : dès que l'effet tombe, il te reste une vingtaine de secondes sans lui au rang 1.",
+    "Dose de venin (W) sur les deux quand ils se regroupent, puis Contamination quand ils reculent empoisonnés : ce poke passe sans t'exposer à sa Poignée de main."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Poignée de main ratée, Patronage en cooldown, bouclier de Programme de fidélité retombé. Embuscade, sors sur l'ADC, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
+    "Niveau 6 : Patronage en cooldown, et son ultime parti ou ton support loin de toi. Embuscade par le flanc, Panique à 850 de portée : l'ADC n'a plus que le bouclier de son E.",
+    "Si Patronage le relève quand même : recule tout de suite, Barrière si son ADC te suit. Il retombe à zéro en moins de 3 s s'il ne participe à aucun kill."
+  ],
+  "enemyPlan": "Renata veut que tu sortes de derrière ta vague : Poignée de main t'immobilise, te révèle, et elle te lance sur son ADC. Quand tu all-in, elle répond par Patronage : son ADC accélère, et s'il prend un coup fatal il remonte à 100 % de ses PV, le temps de te tuer pour survivre. Au 6, Prise de contrôle hostile te fait frapper ton support.",
+  "track": [
+    {
+      "key": "W",
+      "why": "5 s sur un allié : un coup fatal le remet à 100 % de ses PV. Actif, n'all-in pas. Parti, 28 s au rang 1 depuis le lancer : entre."
+    },
+    {
+      "key": "Q",
+      "why": "S'arrête au premier ennemi touché, immobilise 1 s et te révèle, puis elle te lance. Ratée, 16 s pour sortir de derrière ta vague."
+    },
+    {
+      "key": "R",
+      "why": "Nuage lent qui te fait attaquer tes alliés. Disponible, ne te bats pas à côté de ton support. Passé, 150 s au rang 1."
+    }
+  ],
+  "mistakes": [
+    "Finir ton combo sur une cible sous Patronage qui vient de remonter à 100 % : tu restes à sa portée, elle te tue et survit.",
+    "Lancer Panique à côté de ton support avec son ultime disponible : sous l'effet, tes autos accélérées frappent ton allié.",
+    "Avancer pour un last-hit sans sbire entre Renata et toi : une Poignée de main, et elle te lance sur son ADC."
+  ],
+  "quiz": [
+    {
+      "q": "Tu all-in leur ADC, et sa barre de vie remonte d'un coup à 100 %. Que fais-tu ?",
+      "a": "Tu recules tout de suite : c'est Patronage (W). Il brûle et retombe à zéro en moins de 3 s, sauf s'il participe à un kill. Dose de venin sur lui, reste hors de sa portée, Barrière si besoin."
+    },
+    {
+      "q": "Poignée de main (Q) te touche sous Embuscade. Le camouflage tient-il ?",
+      "a": "Non : elle t'immobilise 1 s et te révèle pendant ce temps (wiki), puis Renata te lance où elle veut. Garde un sbire entre vous : le projectile s'arrête au premier ennemi touché."
+    },
+    {
+      "q": "Quand ton all-in sur leur ADC passe-t-il ?",
+      "a": "Quand Patronage est en cooldown : 28 s au rang 1 depuis le lancer, pour 5 s d'effet. Elle le lance aussi pour gagner un trade : recule 5 s, puis entre, si possible après une Poignée de main ratée."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-renata-glasc",
+    "wiki-renata-handshake",
+    "wiki-renata-bailout",
+    "lol-wiki-crowd-control-types",
+    "mobalytics-counter-renata"
+  ]
+}

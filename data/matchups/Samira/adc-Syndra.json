@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Syndra",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (54,9 %, peu de parties) : sa Dispersion repousse ta ruée et coupe ta Gâchette, mais c'est son seul contrôle dur, et Syndra n'a aucun dash.",
+  "keys": [
+    "Garde Charge sauvage (E) tant que Dispersion des faibles (E) est disponible : elle te repousse et t'étourdit sur ses sphères.",
+    "Dispersion utilisée : 17 s au rang 1 sans contrôle dur. Entre avec ton support, Syndra n'a aucun dash.",
+    "Dès le 6, garde Tourbillon de lame (W) pour Déchaînement de puissance (R) : ses sphères sont des projectiles."
+  ],
+  "danger": "Sphère noire (Q) puis Dispersion des faibles (E) : la sphère poussée étourdit 1,25 s, puis Déchaînement de puissance (R) dès le 6. La Dispersion coupe aussi ta Gâchette.",
+  "window": "Dispersion des faibles (E) utilisée ou ratée : 17 s au rang 1. Charge sauvage (E) sur elle avec ton support. Dès le 6, garde ton Tourbillon pour son ultime.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Gueule de Malmortius à la place de l'Arc-bouclier immortel : son burst est magique. Sandales de Mercure à la place des Jambières gloutonnes."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Sphère noire (Q), 800 de portée, frappe 0,6 s après le sort sur une petite zone. Bouge dès que tu vois le cercle, surtout sur un dernier coup. Elle tape à 550, toi à 500 : rends une auto quand elle avance pour la sienne.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : elle prend Dispersion des faibles (E). Une sphère poussée par la Dispersion étourdit 1,25 s : sors de la ligne Syndra, sphère, toi. Chaque sphère reste 6 s au sol.",
+      "Elle évite les longs trades en début de lane et craint les engages. Si ton support engage juste après sa Dispersion, suis : auto, Charge sauvage (E), Panache (Q), auto. Sans dash ni bouclier, elle ne sort qu'avec Saut éclair.",
+      "Niveau 3 : Force de la volonté (W) attrape une sphère ou un sbire et le lance : 25 % de ralentissement pendant 1,5 s, souvent juste avant son combo. Ton Tourbillon de lame (W) ne bloque ni son Q ni son W."
+    ],
+    "mid": [
+      "Niveau 6 : Déchaînement de puissance (R), ciblé à 675, lance sur toi trois sphères plus celles qui traînent au sol. Ce sont des projectiles : Tourbillon de lame dès que l'ultime part, il les détruit pendant 0,75 s.",
+      "Pas de Gâchette tant qu'elle a sa Dispersion : le cône te repousse et coupe tes tirs, même sans sphère. Fais-la sortir d'abord : laisse ton support avancer, ou attends qu'elle l'utilise pour un simple poke.",
+      "Son passif s'améliore avec des fragments, gagnés en touchant un champion deux fois en 4 s. À 40, elle garde deux Sphères noires en réserve et son poke double : ne reste pas à 800 d'elle sans raison.",
+      "Dispersion utilisée près du dragon ou d'une plaque : 17 s au rang 1, c'est long. Force tout de suite avec ton support, sur elle si elle est à portée de Charge sauvage (600)."
+    ],
+    "late": [
+      "En teamfight, elle garde sa Dispersion pour le premier qui plonge sur elle. Entre par le côté après l'avoir vue partir sur ta frontline : Charge sauvage sur elle, Gâchette pendant la ruée.",
+      "Son ultime amélioré achève les cibles à bas PV, et son cooldown tombe à 80 s au rang 3. Tourbillon sur son ultime avant tes tirs, ou entre avec tes PV hauts : pendant la Gâchette, tu ne peux plus le lancer."
+    ]
+  },
+  "trading": [
+    "Bon trade : elle vient de lancer Sphère noire sur un sbire (7 s de cooldown). Avance, auto, Panache, auto, puis recule avant la suivante.",
+    "Dispersion utilisée pour un simple poke : punis tout de suite. Pendant 17 s au rang 1, rien dans son kit ne peut repousser ta ruée ni couper tes tirs.",
+    "Mauvais trade : dasher sur elle quand elle a sa Dispersion. Elle te renvoie d'où tu viens, ta Charge sauvage est en cooldown, et tout son combo suit.",
+    "Une sphère au sol entre elle et toi : décale-toi sur le côté. Sans sphère sur ta ligne, sa Dispersion ne fait que repousser, sans étourdir."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Dispersion partie, ton support la contrôle. Auto (ton passif saute sur elle), Charge sauvage, Panache, auto. Elle n'a ni dash ni bouclier.",
+    "Niveau 6 : Dispersion partie, rang S monté. Charge sauvage sur elle, Tourbillon si son ultime part, puis Gâchette au contact. Gâchette lancée d'abord : tu ne peux plus bloquer ses sphères."
+  ],
+  "enemyPlan": "Syndra veut te poker à 800 avec Sphère noire, sans long trade, jusqu'à ses 40 fragments. Elle garde Dispersion des faibles pour ta Charge sauvage ou pour l'engage de ton support : elle repousse, étourdit sur une sphère, puis lance Force de la volonté et, dès le 6, Déchaînement de puissance sur la cible entamée. Elle n'entre pas d'elle-même sans avance de PV.",
+  "track": [
+    { "key": "E", "why": "Son seul contrôle dur : repousse ta ruée, coupe ta Gâchette, étourdit 1,25 s avec une sphère. Utilisée : 17 s au rang 1 pour entrer." },
+    { "key": "R", "why": "Ciblé à 675 : toutes ses sphères sur toi. Ce sont des projectiles : garde ton Tourbillon pour lui dès le 6." },
+    { "key": "Q", "why": "Son poke, 0,6 s de délai. Chaque sphère reste 6 s au sol et peut servir à t'étourdir : regarde où elles sont." }
+  ],
+  "mistakes": [
+    "Lancer Charge sauvage ou la Gâchette alors qu'elle a sa Dispersion : elle te repousse, coupe tes tirs et enchaîne son combo.",
+    "Utiliser Tourbillon de lame pour farmer ou pour un trade, puis prendre tout son ultime : 30 s de cooldown au rang 1.",
+    "Rester dans l'alignement d'une sphère au sol : sa Dispersion la pousse sur toi et t'étourdit 1,25 s."
+  ],
+  "quiz": [
+    { "q": "Syndra a sa Dispersion des faibles (E) et tu as le rang S à portée. Tu tires ?", "a": "Non. Le cône te repousse et coupe ta Gâchette, même sans sphère. Fais partir la Dispersion d'abord : 17 s de cooldown au rang 1, et son kit n'a rien d'autre pour arrêter tes tirs." },
+    { "q": "Que fait ton Tourbillon de lame (W) contre Syndra ?", "a": "Il détruit les sphères de Déchaînement de puissance (R), qui sont des projectiles. Il ne bloque ni Sphère noire (Q), qui apparaît au sol, ni Force de la volonté (W). Garde-le pour son ultime." },
+    { "q": "Comment Syndra t'étourdit-elle ?", "a": "Avec une sphère poussée par Dispersion des faibles : 1,25 s. Sans sphère sur ta ligne, la Dispersion ne fait que te repousser. Décale-toi des sphères au sol, elles y restent 6 s." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-syndra",
+    "skill-capped-syndra-adc-26-24",
+    "lol-wiki-channel",
+    "wiki-samira-blade-whirl"
+  ]
+}

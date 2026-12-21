@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Brand",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (56 % sur plus de 800 parties) : mage fragile, sans dash ni bouclier pour son ADC. Brûlure (Q) partie, sors d'Embuscade sur lui.",
+  "keys": [
+    "Brûlure (Q) n'étourdit qu'une cible en flammes et s'arrête au premier ennemi touché : garde un sbire entre Brand et toi.",
+    "Brûlure partie ou ratée : sors d'Embuscade (Q) sur Brand, pas sur l'ADC. Fragile et sans dash, il tombe le premier.",
+    "Écarte-toi de ton support et de ta vague quand Pyrolyse (R) part : elle rebondit sur tout ce qui est proche."
+  ],
+  "danger": "Conflagration (E), ciblée, t'enflamme à coup sûr, puis Brûlure (Q) étourdit 1,75 s. Colonne de flammes (W) suit : à trois charges, Flammes (P) explose 2 s plus tard.",
+  "window": "Brûlure partie sur un sbire ou ratée : un peu moins de 8 s au rang 1 sans étourdissement. Embuscade (Q), sors sur Brand par le côté : il ne fuit qu'à pied.",
+  "setup": {
+    "runes": "lethal-tempo-domination",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Il prend le plus souvent Colonne de flammes (W) pour poker (OP.GG) : le cercle éclate après un court délai, sors-en d'un pas. Avec un seul sort, il ne peut pas étourdir : s'il avance, sors d'Embuscade sur lui.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Son niveau 2, c'est W puis Brûlure (Q) : si la colonne te touche, l'étourdissement suit. Esquive la colonne d'abord.",
+      "Niveau 3 : Conflagration (E) est ciblée, elle t'enflamme à coup sûr et Brûlure étourdit derrière. Tant que Brûlure est disponible, garde un sbire entre vous : elle s'arrête au premier ennemi touché.",
+      "Conflagration lancée sur un sbire se propage aux ennemis proches, deux fois plus loin si ce sbire brûle déjà. Quand il vient de poser sa colonne sur ta vague, éloigne-toi de tes sbires de mêlée."
+    ],
+    "mid": [
+      "Niveau 6 : Pyrolyse (R) rebondit entre les ennemis proches et Brand lui-même, en visant d'abord les champions. Au milieu de ta vague ou à côté de ton support, tu prends plusieurs rebonds : écarte-toi dès qu'elle part.",
+      "Ton 6 : Brûlure partie, Embuscade par le flanc, Panique (R) à 850 de portée. Conflagration et Pyrolyse sont ciblées et portent moins loin que tes tirs : il ne lui reste que ses skillshots, bouge entre deux autos.",
+      "Brand ne protège pas son ADC : ni bouclier, ni soin. S'il meurt ou quitte la lane, l'ADC reste sans aide. Embuscade, Panique, puis les plaques de tour avec ton support.",
+      "Dragons : dans un couloir de rivière, sa colonne et Pyrolyse touchent tout le groupe. Arrive sous Embuscade par un autre chemin et sors sur lui avant que ses flammes aient vidé tes alliés."
+    ],
+    "late": [
+      "En teamfight, il reste derrière et brûle le groupe. C'est ton premier reset : contourne sous Embuscade, attends que Brûlure parte sur quelqu'un d'autre, puis sors sur lui.",
+      "Pyrolyse disponible : ne te bats pas au milieu de ton équipe, elle rebondit d'un champion à l'autre. Tire depuis un flanc, à distance de tes alliés."
+    ]
+  },
+  "trading": [
+    "Bon trade : Brûlure partie sur un sbire ou ratée. Embuscade, sors sur Brand, autos avec Ruée offensive, Contamination (E), puis recule avant le retour de Brûlure.",
+    "Mauvais trade : sortir sur lui à portée de Conflagration, Brûlure disponible et aucun sbire entre vous. E, Q, W : étourdissement, trois charges de Flammes, explosion, et son ADC tape pendant ce temps.",
+    "À une ou deux charges de Flammes, recule et laisse-les s'éteindre : elles durent 4 s, et chaque sort qui te touche les relance. Ne reste pas à sa portée en attendant la troisième.",
+    "Dose de venin (W) sur Brand quand il avance pour poser sa colonne, puis Contamination quand il recule empoisonné : tu trades sans entrer à portée de Conflagration."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Brûlure partie, Brand avancé pour poker. Embuscade, sors sur lui, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls. Ruée offensive ajoute des dégâts bruts à ta première auto.",
+    "Niveau 6 : Brûlure en cooldown, Brand devant ou derrière son ADC. Embuscade sur le flanc, Panique à 850 : vise une ligne qui traverse les deux, sa mort te rend Embuscade pour finir l'ADC.",
+    "Il prend le plus souvent Embrasement (OP.GG) : rien pour encaisser ton burst. Mais à bas PV, ses flammes et l'Embrasement te finissent pendant ta fuite : Barrière tôt, pas à la dernière seconde."
+  ],
+  "enemyPlan": "Brand veut te brûler de loin : Colonne de flammes quand tu last-hit, Conflagration propagée depuis tes sbires, puis Brûlure pour étourdir dès que les flammes sont sur toi. Trois sorts touchés : Flammes explose 2 s plus tard. Au 6, Pyrolyse rebondit entre ton support, ta vague et toi. Il meurt si tu arrives sur lui : il garde Brûlure pour ta sortie.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Son seul étourdissement, sur une cible en flammes, et il s'arrête au premier ennemi touché. Parti, un peu moins de 8 s au rang 1 pour entrer sur lui."
+    },
+    {
+      "key": "E",
+      "why": "Ciblée : elle t'enflamme à coup sûr et prépare l'étourdissement. Partie, il doit toucher sa colonne pour pouvoir t'étourdir."
+    },
+    {
+      "key": "R",
+      "why": "Rebondit entre les ennemis proches et Brand. Disponible, ne te bats pas à côté de ton support ni dans ta vague."
+    }
+  ],
+  "mistakes": [
+    "Sortir d'Embuscade sur l'ADC en laissant Brand libre derrière : il enchaîne Conflagration, Brûlure et sa colonne sur toi sans risque.",
+    "Rester dans ta vague ou contre ton support quand Pyrolyse part : tu prends plusieurs rebonds au lieu d'un.",
+    "Prolonger un trade avec deux charges de Flammes sur toi : le sort suivant déclenche l'explosion."
+  ],
+  "quiz": [
+    {
+      "q": "Quand Brûlure (Q) étourdit-elle ?",
+      "a": "Seulement si la cible est déjà en flammes, pendant 1,75 s. Elle s'arrête au premier ennemi touché : un sbire entre Brand et toi te couvre, même après une Conflagration."
+    },
+    {
+      "q": "En sortie d'Embuscade, tu vises Brand ou son ADC ?",
+      "a": "Brand, quand Brûlure vient de partir : un peu moins de 8 s au rang 1 sans étourdissement. Fragile et sans dash, il meurt vite, et sa mort te rend Embuscade pour l'ADC."
+    },
+    {
+      "q": "Niveau 6, pourquoi t'écarter de ton support et de ta vague ?",
+      "a": "Pyrolyse (R) rebondit entre les ennemis proches et Brand lui-même. Sans allié ni sbire près de toi, tu prends moins de rebonds."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-brand",
+    "wiki-brand-sear",
+    "opgg-brand-support-26-24"
+  ]
+}

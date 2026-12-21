@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Katarina",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée (51,5 %) : au corps à corps, elle subit tes roquettes dès le niveau 1, mais son saut avec un contrôle de son support tue dès le 3.",
+  "keys": [
+    "Niveaux 1 et 2 : elle doit venir au corps à corps pour farmer. Roquette à chaque last-hit, et prends le niveau 2 en premier.",
+    "Garde Pyromâcheurs ! (E) pour son Shunpo (E) : à tes pieds dès qu'elle arrive. Enracinée, elle ne peut plus se téléporter.",
+    "Lotus mortel (R) : tes pièges ne le coupent pas. Sors de ses 550, Fatigue sur elle, et tire aux roquettes."
+  ],
+  "danger": "Dès le niveau 3, sur un contrôle de son support : Shunpo (E) sur toi, dagues, Embrasement, et Lotus mortel (R) au 6. Sous la moitié de tes PV, c'est un kill.",
+  "window": "Shunpo (E) dépensé sans dague à ramasser : 12 s au rang 1 sans téléportation. Pyromâcheurs ! (E) sous elle, Zap ! (W), autos avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "exhaust"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Ange gardien dès le 4e objet si elle te saute dessus à chaque fight. Danseur fantôme possible en 3e pour la kiter : vitesse et vitesse d'attaque."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle frappe au corps à corps et n'a que Lame rebondissante (Q), ciblée à 625, pour farmer de loin : 11 s au rang 1. Roquette sur elle à chaque last-hit au contact de ta vague. Lame partie : avance, elle n'a plus rien.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes, tu dois l'avoir en premier. Au 2, elle prend Shunpo (E) : Lame sur un sbire, téléportation sur la dague, coup en zone autour d'elle.",
+      "La dague tombe derrière la première cible touchée, environ une seconde après. Ne te tiens pas derrière le sbire qu'elle vise et écarte-toi de toute dague : elle peut s'y téléporter, même avant qu'elle touche le sol.",
+      "Niveau 3 : garde Pyromâcheurs ! (E) et Fatigue pour son saut. Avec un support à contrôle (Braum, Leona, Nautilus), prends Pyromâcheurs dès le niveau 2 et reste au-dessus de la moitié de tes PV : contrôle et Embrasement suffisent à tuer."
+    ],
+    "mid": [
+      "Niveau 6 : Lotus mortel (R), 2,5 s de canalisation sur les trois champions les plus proches, à 550. Ni Pyromâcheurs ni Zap ! (W) ne la coupent : sors de la zone, Fatigue sur elle, et tire aux roquettes, elle ne bouge pas.",
+      "Voracité (P) : une élimination réduit ses cooldowns de 15 s. Si ton support meurt à côté de toi, elle retrouve Shunpo et ses dagues : recule tout de suite, ne finis pas ton trade.",
+      "Elle roam comme en mid. Dès qu'elle disparaît : ping, pousse aux roquettes et prends les plaques avec ton support. Pose une Balise de contrôle dans le buisson de rivière pour la voir revenir.",
+      "Dragon : elle laisse le fight commencer et entre en deuxième, comme toi quand tu la joues. Garde Pyromâcheurs et Fatigue pour son entrée, pas pour le premier qui avance."
+    ],
+    "late": [
+      "En teamfight, elle saute sur la cible la plus basse, puis enchaîne avec ses resets. Reste à plus de 550 de tes alliés déjà au combat : Lotus mortel touche trois champions autour d'elle. Pendant qu'elle canalise, roquettes sur elle.",
+      "En botlane, elle joue un build d'attaque (Tueur de krakens, Lame du roi déchu, Terminus sur op.gg) : même sans sorts, ses autos font mal. Ne reste jamais au contact : Pyromâcheurs à tes pieds, recule, roquettes.",
+      "Après une élimination, tu gagnes de la vitesse avec Enthousiasme ! (P) : sers-t'en pour t'éloigner d'elle, pas pour la poursuivre. Tant que Shunpo est disponible, elle choisit le moment."
+    ]
+  },
+  "trading": [
+    "Bon trade : roquette chaque fois qu'elle vient last-hit au contact de ta vague. Elle ne répond qu'avec Lame rebondissante (11 s au rang 1) ou en dépensant Shunpo.",
+    "Elle saute sur toi sans contrôle de son support : Pyromâcheurs à tes pieds, recule en tirant. Enracinée 1,5 s, elle n'a plus Shunpo : minigun avec ton support, puis roquettes quand elle repart.",
+    "Dague au sol près de toi : éloigne-toi avant de reprendre ton farm. Tant qu'elle est là, c'est un point d'arrivée pour Shunpo, et la ramasser lui rend presque tout le cooldown du sort.",
+    "Trade perdu : échanger des autos au minigun sous la moitié de tes PV après le niveau 3. Elle n'attend que ça pour Shunpo, Embrasement et, au 6, Lotus mortel."
+  ],
+  "killWindow": [
+    "Shunpo lancé pour farmer ou esquiver, sans dague à ramasser : 12 s au rang 1. Si ton support la contrôle, Pyromâcheurs sous elle, Zap !, autos : il ne lui reste que Préparation (W) et Saut éclair pour fuir.",
+    "All-in raté de sa part, enracinée entre ton support et toi : Fatigue, minigun. Fragile avant ses objets, elle tombe vite si ton support suit.",
+    "Au 6 : elle recule à bas PV. Zap ! puis Super roquette de la mort ! (R), de préférence quand Shunpo est en cooldown : une téléportation sur un sbire la sort de la trajectoire."
+  ],
+  "enemyPlan": "Katarina veut passer les premiers niveaux sans trop perdre, puis sauter sur toi dès que son support te contrôle ou que tu passes sous la moitié de tes PV : Lame rebondissante sur un sbire près de toi, Shunpo sur la dague, Préparation, Embrasement, et Lotus mortel au 6. Chaque élimination lui rend ses sorts : elle tue le plus bas de vous deux, puis l'autre.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son entrée et sa fuite. Dépensé sans dague à ramasser : 12 s au rang 1 où un contrôle de ton support la tue."
+    },
+    {
+      "key": "R",
+      "why": "2,5 s de canalisation à 550, que tes pièges ne coupent pas. Sors de la zone et tire. Parti : 75 s au rang 1."
+    },
+    {
+      "key": "Q",
+      "why": "La dague tombe derrière la première cible. Écarte-toi du sbire visé : c'est là qu'elle va se téléporter."
+    }
+  ],
+  "mistakes": [
+    "Lancer les Pyromâcheurs pour poke : il ne te reste rien quand elle arrive par Shunpo, et ils ont 24 s de cooldown au rang 1.",
+    "Rester près d'une dague au sol ou derrière le sbire qu'elle vient de viser : c'est exactement là qu'elle apparaît.",
+    "Compter sur tes pièges pour arrêter Lotus mortel : un enracinement ne coupe pas une canalisation. Il faut sortir de ses 550."
+  ],
+  "quiz": [
+    {
+      "q": "Katarina canalise Lotus mortel sur toi. Tes Pyromâcheurs l'arrêtent-ils ?",
+      "a": "Non : un enracinement ne coupe pas une canalisation. Sors de ses 550, Fatigue sur elle, et tire aux roquettes : elle ne bouge pas tant qu'elle canalise. Un contrôle dur de ton support, lui, l'interrompt."
+    },
+    {
+      "q": "Elle vient d'arriver sur toi par Shunpo. Où vont tes Pyromâcheurs ?",
+      "a": "À tes pieds, tout de suite : ils s'arment en près d'une seconde. Enracinée 1,5 s, elle ne peut plus lancer Shunpo. Recule hors de sa portée et tire, Fatigue si elle a encore Lotus mortel."
+    },
+    {
+      "q": "Elle lance Lame rebondissante sur un sbire juste devant toi. Que fais-tu ?",
+      "a": "Tu t'écartes : la dague tombe derrière ce sbire environ une seconde après, et elle peut s'y téléporter pour frapper en zone. Loin de la dague, son coup part dans le vide."
+    }
+  ],
+  "sources": [
+    "lol-wiki-katarina",
+    "lol-wiki-root",
+    "opgg-katarina-adc-26-24",
+    "metabot-katarina-tips-bot-26-24",
+    "nerfplz-katarina-bot-26-13",
+    "lolalytics-emerald-plus"
+  ]
+}

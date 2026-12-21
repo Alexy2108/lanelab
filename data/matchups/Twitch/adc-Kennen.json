@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Kennen",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée, winrate dans ta moyenne (52 %, peu de parties). Même portée que toi et fragile : tout tient à ses trois Marques et à son Maelström.",
+  "keys": [
+    "Deux Marques de tempête sur toi : recule derrière tes sbires. Shuriken foudroyant (Q) s'arrête au premier ennemi touché.",
+    "Rush foudroyant (E) parti : il n'a plus ni vitesse ni fuite. C'est là que tu sors d'Embuscade (Q) sur lui.",
+    "Dès son 6, garde plus de 550 d'écart tant qu'il a Maelström (R). Sous Panique (R), tu tires à 850, hors de sa tempête."
+  ],
+  "danger": "Maelström (R) au niveau 6 : il arrive avec Rush foudroyant (E), la tempête pose trois Marques coup sur coup et t'étourdit 1,25 s (wiki). Sans dash, tu meurs dedans.",
+  "window": "Rush foudroyant (E) parti : 10 s au rang 1 sans vitesse ni fuite, comptées depuis la fin du Rush. Après son 6, Maelström parti : 120 s sans son all-in.",
+  "setup": {
+    "runes": "lethal-tempo",
+    "runesNote": "En botlane, Kennen se joue AD avec Tempo mortel (U.GG 26.24) : ce n'est pas un mage à poke. Page par défaut.",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend le plus souvent Rush foudroyant (E). 2 s en boule d'électricité sans pouvoir attaquer, puis un gros bonus de vitesse d'attaque pendant 5 s. Il tape à 550 comme toi : recule le temps de ce bonus, puis reviens.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant lui, trade sous Embuscade (Q) puis Contamination (E) : sans Shuriken, sa 3e Marque est lente à venir.",
+      "Niveau 3 : son combo complet. Rush à travers toi (1re Marque), Surtension (W) (2e), Shuriken foudroyant (Q) (3e) : il t'étourdit 1,25 s, et son support suit. Dès qu'il te traverse, mets un sbire entre lui et toi.",
+      "Surtension lui donne régulièrement une auto renforcée qui pose aussi une Marque. Les Marques durent 6 s (wiki) : avec deux Marques, sors de sa portée et laisse-les tomber avant de revenir farmer."
+    ],
+    "mid": [
+      "Niveau 6 : Maelström (R). Une tempête de 550 de rayon autour de lui pendant 3 s, jusqu'à trois Marques par cible, et il gagne armure et résistance magique. Il entre avec Rush, souvent Saut éclair en plus.",
+      "Tant que Maelström est disponible, ne sors pas d'Embuscade à son contact. Sors à distance, Panique (R), et tire à 850 : s'il lance sa tempête, recule de quelques pas et continue à tirer de l'extérieur.",
+      "Ne reste pas contre ton support quand Kennen approche : un seul Maelström vous étourdit tous les deux. Écartez-vous, et punissez-le à deux dès que la tempête s'arrête, il n'a plus rien.",
+      "Dragons et larves du Néant : il cherche un flanc pour entrer avec Rush et Maelström dans le groupe. Arrive sous Embuscade par un autre chemin et attends de voir la tempête partir avant de te montrer."
+    ],
+    "late": [
+      "En teamfight, il contourne avec Rush et lance Maelström au milieu de ton équipe. Reste sous Embuscade à l'écart du groupe : la tempête doit partir sur tes alliés, pas sur toi.",
+      "Maelström parti, il lui reste un Rush pour ressortir et très peu de PV. Sors sur lui tout de suite : sa mort te rend Embuscade, et tu enchaînes sur le reste de son équipe.",
+      "Construit AD (Flèches des Yun Tal, Lame d'infini), il n'a pas de Sablier de Zhonya pour attendre au milieu de ton équipe : Dose de venin (W) sur sa sortie, et il ne quitte pas le fight."
+    ]
+  },
+  "trading": [
+    "Bon trade : son Rush vient de finir et son bonus de vitesse d'attaque est retombé. Sors d'Embuscade sur lui, autos, Contamination (E), puis recule avant le retour du Rush.",
+    "Mauvais trade : échanger des autos avec deux Marques sur toi. La troisième vient du Shuriken, de l'auto renforcée ou de Surtension activée, et l'étourdissement offre le kill à son support.",
+    "Le Shuriken est son seul sort à distance et il s'arrête au premier ennemi touché. Farme avec un sbire entre lui et toi, surtout quand tu portes déjà une ou deux Marques.",
+    "Dose de venin (W) sur lui quand il sort du Rush à ton contact : ralenti et sans Rush, il ne repart pas, et ton support peut placer son contrôle."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Rush parti et Kennen avancé dans la vague. Embuscade, sors au contact, Dose de venin, autos, Contamination à 5 ou 6 cumuls. Il est fragile et n'a aucun dash.",
+    "Après le 6 : Maelström parti. Embuscade par le flanc, Panique à 850 de portée. Maelström disponible, garde tes distances et ne tire que de l'extérieur de la tempête."
+  ],
+  "enemyPlan": "Kennen veut poser trois Marques de tempête : Rush foudroyant à travers toi, Surtension, puis Shuriken foudroyant, pour un étourdissement que son support prolonge. Entre deux combos, il échange des autos avec la vitesse d'attaque du Rush. Au 6, il entre avec Rush, parfois Saut éclair, et lance Maelström sur toi et ton support pour vous étourdir ensemble.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son entrée et sa seule vitesse pour repartir. Le cooldown démarre à la fin du Rush : parti, il ne t'échappe plus à pied."
+    },
+    {
+      "key": "R",
+      "why": "Tempête qui étourdit autour de lui. Disponible, garde plus de 550 d'écart. Partie, 120 s pour jouer devant."
+    },
+    {
+      "key": "Q",
+      "why": "Souvent la 3e Marque, celle qui étourdit. Il s'arrête au premier ennemi touché : un sbire devant toi suffit."
+    }
+  ],
+  "mistakes": [
+    "Rester à portée avec deux Marques sur toi pour finir un sbire : la troisième t'étourdit, et son support te tue.",
+    "Sortir d'Embuscade au contact de Kennen avec Maelström disponible : il le lance aussitôt, et tu ne sors pas de la tempête à pied.",
+    "Rester contre ton support ou ton équipe après son 6 : un seul Maelström étourdit tout le monde."
+  ],
+  "quiz": [
+    {
+      "q": "Combien de Marques de tempête pour t'étourdir, et combien de temps durent-elles ?",
+      "a": "Trois Marques, posées par ses sorts et par l'auto renforcée de Surtension. Elles durent 6 s (wiki) : avec deux Marques, recule derrière tes sbires et laisse-les tomber."
+    },
+    {
+      "q": "Kennen est niveau 6 et marche vers toi. À quelle distance te tiens-tu ?",
+      "a": "À plus de 550 unités, le rayon de Maelström (R). Sous Panique (R), tu tires à 850 : reste à l'extérieur de la tempête, elle dure 3 s."
+    },
+    {
+      "q": "Quand as-tu le droit de sortir d'Embuscade (Q) sur lui ?",
+      "a": "Quand Rush foudroyant (E) vient de partir, et après le 6 quand Maelström est en cooldown. Sans Rush, il est fragile et n'a aucune fuite."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-kennen",
+    "wiki-kennen-lightning-rush",
+    "ugg-kennen-adc-26-24",
+    "metabot-kennen-bot"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Amumu",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (51,2 % sur peu de parties) : deux bandelettes pour un Tourbillon, et son ultime étourdit autour de lui. Joue derrière tes sbires, attends l'ultime.",
+  "keys": [
+    "Reste derrière tes sbires : Jet de bandelette (Q) s'arrête au premier ennemi touché. Il en a deux charges.",
+    "Tourbillon de lame (W) n'en détruit qu'une, la deuxième peut partir 3 s après : bloque, puis recule derrière ta vague.",
+    "Pas de Gâchette à portée de lui tant qu'il a Malédiction d'Amumu (R) : étourdissement de zone."
+  ],
+  "danger": "Malédiction d'Amumu (R) : étourdissement de 1,5 s dans un rayon de 550 autour de lui. Ta Gâchette porte à 600 : à portée de tir, tu es dans sa zone.",
+  "window": "Malédiction utilisée (150 s au rang 1) et ses deux bandelettes parties : il n'a plus rien pour couper ta Gâchette. Entre sur son ADC, pas sur lui.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes si leur équipe a d'autres contrôles : trois étourdissements possibles chez lui, et tous ses dégâts sont magiques."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Jet de bandelette (Q), 1100 de portée, étourdissement de 1 s, et il se tire jusqu'à sa cible. La bandelette s'arrête au premier ennemi touché : reste derrière tes sbires, hors de l'axe du buisson.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Colère (E) et Embrasement, son niveau 2 est un engage complet. S'ils l'ont avant vous, recule derrière ta vague. Si vous l'avez avant, tape son ADC, pas lui.",
+      "Il a deux charges de bandelette : 3 s entre deux lancers, puis 16 s de recharge par charge au rang 1. Compte-les. Deux parties, il ne peut plus que marcher vers toi : c'est le moment d'avancer sur leur ADC.",
+      "Niveau 3 : Tourbillon de lame (W) détruit une bandelette en vol, pas deux, car il ne dure que 0,75 s. Après un blocage, reviens derrière tes sbires au lieu de rester à découvert pour la deuxième."
+    ],
+    "mid": [
+      "Niveau 6 : Malédiction d'Amumu (R) étourdit 1,5 s tout ce qui est à moins de 550 de lui. Bandelette sur l'un de vous, puis ultime sur les deux : ne reste pas au contact de ton support quand il a ses charges.",
+      "Ta Gâchette porte à 600 : pour toucher son ADC à côté de lui, tu es dans sa zone. Ce n'est pas un projectile, ton Tourbillon ne l'arrête pas. Attends la Malédiction avant de tirer.",
+      "S'il engage sur ton support et dépense tout dessus, bandelettes et ultime, c'est ton moment : Charge sauvage (E) sur l'ADC qui suit, rang S, Gâchette. Il n'a plus rien pour t'arrêter, et son ultime a 150 s de cooldown au rang 1.",
+      "Colère réduit d'un montant fixe chaque coup physique qu'il reçoit. Ta Gâchette, faite de nombreux petits tirs, perd beaucoup sur lui : ne la vide pas sur Amumu, vise la cible fragile à côté."
+    ],
+    "late": [
+      "En teamfight, il cherche bandelette puis ultime sur le plus de monde possible. Reste à l'écart de ta frontline tant qu'il a son ultime : s'il étourdit trois alliés et toi d'un coup, le fight est fini.",
+      "Entre juste après sa Malédiction, par le côté opposé à lui. Garde ton Tourbillon pour la bandelette qu'il lance sur toi quand tu commences à tirer."
+    ]
+  },
+  "trading": [
+    "Une bandelette dans tes sbires : il lui en reste une. Deux ratées : avance, Panache (Q) et autos sur son ADC tant que les charges ne sont pas revenues.",
+    "S'il se tire sur un sbire près de toi, ne reste pas dans Désespoir (W) : son aura retire un pourcentage de tes PV max chaque seconde. Recule de quelques pas et tape de loin.",
+    "Pas de trade long sur lui : il réduit tes coups physiques, il joue Embrasement, et sa prochaine bandelette revient pendant que tu tapes. Ta cible en lane, c'est l'ADC.",
+    "Bandelette sur ton support avant le 6 : Amumu se tire sur lui, loin de toi. Si son ADC avance pour suivre, c'est lui que tu punis à la Charge sauvage."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : ses deux bandelettes sont parties et ton support contrôle leur ADC. Auto, Charge sauvage, Panache, auto. Amumu ne peut plus que marcher vers toi.",
+    "Niveau 6 : Malédiction utilisée, au plus une bandelette en réserve et ton Tourbillon disponible pour elle. Rang S, Charge sauvage sur l'ADC, Gâchette pendant la ruée.",
+    "Il plonge sur ton support avec tout ce qu'il a : laisse-le finir, puis saute sur l'ADC qui le suit. Le kill recharge ta Charge sauvage pour ressortir."
+  ],
+  "enemyPlan": "Amumu veut t'attraper avec une bandelette depuis le buisson ou entre tes sbires, se tirer sur toi, puis enchaîner Colère, Embrasement et la deuxième bandelette pendant que son ADC tape. Au 6, il cherche bandelette puis Malédiction sur ton duo entier. Si tu entres en premier, il garde l'ultime pour couper ta Gâchette.",
+  "track": [
+    { "key": "R", "why": "Étourdissement de 1,5 s autour de lui (550), qui coupe ta Gâchette. Utilisé : 150 s au rang 1, c'est ta fenêtre." },
+    { "key": "Q", "why": "Deux charges, étourdissement de 1 s, 16 s de recharge par charge au rang 1. Ton Tourbillon n'en détruit qu'une." },
+    { "key": "E", "why": "Réduit chaque coup physique qu'il reçoit : ta Gâchette lui fait peu de dégâts. Ne le prends pas pour cible." }
+  ],
+  "mistakes": [
+    "Bloquer la première bandelette au Tourbillon, puis rester à découvert : la deuxième part 3 s plus tard.",
+    "Lancer la Gâchette à portée d'Amumu alors qu'il a son ultime : étourdissement, tirs coupés.",
+    "Vider ton combo sur lui : il réduit tes dégâts physiques, et son ADC te tue pendant ce temps."
+  ],
+  "quiz": [
+    { "q": "Tu viens de détruire une bandelette avec ton Tourbillon. Que fais-tu ?", "a": "Tu reviens derrière tes sbires : il a une deuxième charge, qu'il peut lancer 3 s après la première, et ton Tourbillon est en cooldown. N'avance que lorsque les deux sont parties." },
+    { "q": "Niveau 6, rang S, leur ADC est à côté d'Amumu, qui a son ultime. Tu tires ?", "a": "Non. Ta Gâchette porte à 600, sa Malédiction étourdit à 550 autour de lui : il te coupe à coup sûr. Attends qu'il la lance, sur ton support ou ailleurs, puis entre : 150 s au rang 1." },
+    { "q": "Pourquoi ne pas vider ta Gâchette sur Amumu ?", "a": "Colère réduit d'un montant fixe chaque coup physique qu'il reçoit, et ta Gâchette est faite de nombreux petits tirs. Vise son ADC : c'est lui qui meurt et qui recharge ta Charge sauvage." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-amumu",
+    "ugg-amumu-support-26-24",
+    "wiki-samira-blade-whirl",
+    "wiki-samira-inferno-trigger"
+  ]
+}

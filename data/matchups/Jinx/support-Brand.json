@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Brand",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane pénible, winrate dans ta moyenne (53 %) : il te brûle à chaque last-hit, mais il est fragile et sans dash. Esquive la Colonne, la lane tient.",
+  "keys": [
+    "Farme à côté de ta vague, pas dedans : Colonne de flammes (W) et Conflagration (E) te touchent en même temps que tes sbires.",
+    "Tu brûles après un sort : mets un sbire entre Brand et toi pendant 4 s. Brûlure (Q) étourdit une cible en flammes.",
+    "Dès son 6, écarte-toi de ton support : Pyrolyse (R) rebondit entre les ennemis proches et vous enflamme tous les deux."
+  ],
+  "danger": "Colonne de flammes (W) qui te touche, puis Brûlure (Q) : 1,75 s d'étourdissement, Conflagration (E), troisième cumul de Flammes (P) et explosion 2 s plus tard.",
+  "window": "Colonne esquivée et Brûlure (Q) ratée : 8 s au rang 1 sans étourdissement. Roquettes sur leur ADC, ou all-in sur Brand s'il s'est avancé.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te garde à bas PV. Gueule de Malmortius en 4e ou 5e si son burst magique te tue avant que tu tapes."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Colonne de flammes (W), une zone à 900 qui tombe après un peu plus d'une demi-seconde. Ne reste pas immobile sur un last-hit : pas de côté dès que le cercle apparaît. S'il avance pour une auto (550), roquette.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : sa Colonne pousse et te touche si tu es dans tes sbires. Tiens-toi à côté de ta vague. Au 2, il ajoute Brûlure (Q) : Colonne puis Brûlure, c'est l'étourdissement.",
+      "Flammes (P) : chaque sort te fait brûler 4 s. Pendant ce temps, Brûlure étourdit 1,75 s, mais elle s'arrête au premier ennemi touché. Dès qu'une Colonne te touche, passe derrière un sbire.",
+      "Niveau 3 : Conflagration (E), ciblée, se propage aux ennemis proches de sa cible, deux fois plus loin si elle brûle déjà. Éloigne-toi des sbires qu'il vient d'enflammer. Trois cumuls sur toi : explosion en zone après 2 s."
+    ],
+    "mid": [
+      "Niveau 6 : Pyrolyse (R), ciblée à 750, rebondit entre les ennemis proches et pose un cumul à chaque touche. Côte à côte avec ton support, vous explosez tous les deux : garde de l'espace entre vous dès qu'il a son ultime.",
+      "Son ultime a 100 s de cooldown au rang 1. Lancé pour pousser ou sur ton support hors de ta portée, il te laisse plus d'une minute pour jouer en avant. Ping-le à ton support.",
+      "Il joue le plus souvent Embrasement, sans sort défensif (Skill Capped), et n'a aucun dash. Brûlure ratée, un contrôle de ton support sur lui suffit : Pyromâcheurs ! (E) sous lui, Zap ! (W), autos.",
+      "Dragon : il enflamme tout ce qui se regroupe à l'entrée de la rivière, et Conflagration passe d'un allié à l'autre. Entre après ta frontline, sur le côté, pas dans son dos."
+    ],
+    "late": [
+      "En teamfight, ce n'est pas le sort qui te vise, c'est le rebond : Pyrolyse et Conflagration sautent de ta frontline à toi. Garde de l'espace avec tes alliés, et sors du groupe si tu as trois cumuls : l'explosion suit 2 s après.",
+      "Ses Flammes frappent en pourcentage des PV max : plus le fight dure dans ses zones, plus il gagne. Tape le plus proche aux roquettes depuis le bord, hors de la Colonne.",
+      "Sans dash et fragile, il tombe vite s'il se montre : Zap ! le ralentit de très loin, roquettes ensuite. Sa mort relance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Colonne esquivée : 10 s au rang 1 avant la suivante. Sans elle, il doit te mettre Conflagration pour que la Brûlure étourdisse. C'est le moment d'avancer et de placer des roquettes sur leur ADC.",
+    "Colonne prise : tu brûles 4 s. Recule derrière un sbire le temps que ça passe, puis reviens. Ne trade jamais en flammes à découvert.",
+    "Conflagration (E) est ciblée à 675 (wiki) : pour te la mettre, il doit s'avancer. Tes roquettes portent à 625 au rang 1 : un pas vers lui à ce moment, roquette, et Zap ! (W) s'il recule.",
+    "Ses sorts coûtent 60 à 90 de mana chacun au rang 1. Deux rotations ratées et il n'a plus de quoi te tuer : joue en avant tant que sa barre de mana est basse."
+  ],
+  "killWindow": [
+    "Brûlure ratée (8 s au rang 1) et Brand avancé : si ton support le contrôle, Pyromâcheurs sous lui, Zap !, autos. Fragile et sans dash, il meurt avant que son ADC réponde.",
+    "Colonne et Brûlure parties toutes les deux : leur ADC n'a plus de couverture pendant quelques secondes. Suis l'engage de ton support sur lui.",
+    "Au 6 : il recule à bas PV. Zap ! pour le ralentir, puis Super roquette de la mort ! (R) de loin : sans dash, il ne l'évite qu'au Saut éclair ou derrière un allié."
+  ],
+  "enemyPlan": "Brand veut te brûler à chaque last-hit : Colonne de flammes sur ta position, Brûlure pour l'étourdissement tant que tu es en flammes, Conflagration sur un sbire enflammé pour toucher toute la lane. Trois cumuls font exploser une zone autour de toi. Au 6, Pyrolyse rebondit entre ton support et toi. Il veut te sortir de la lane avant ton premier objet.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "N'étourdit que si tu brûles. Sort pris : un sbire entre vous pendant 4 s. Ratée : 8 s au rang 1 pour avancer."
+    },
+    {
+      "key": "W",
+      "why": "Son poke et la clé de son étourdissement. Esquivée : 10 s au rang 1 où la Brûlure seule ne t'arrête pas."
+    },
+    {
+      "key": "R",
+      "why": "Rebondit entre ennemis proches. Prête : loin de ton support et de tes sbires. Partie : 100 s au rang 1."
+    }
+  ],
+  "mistakes": [
+    "Farmer au milieu de ta vague : la Colonne et la propagation de Conflagration te touchent en même temps que tes sbires.",
+    "Rester à découvert en flammes : la Brûlure étourdit 1,75 s, le troisième cumul arrive et l'explosion suit.",
+    "Te coller à ton support quand Brand a son ultime : Pyrolyse rebondit de l'un à l'autre et vous enflamme tous les deux."
+  ],
+  "quiz": [
+    {
+      "q": "Une Colonne de flammes vient de te toucher. Que fais-tu pendant 4 s ?",
+      "a": "Tu passes derrière un sbire : tant que tu brûles, Brûlure (Q) étourdit 1,75 s, et elle s'arrête au premier ennemi touché. Éloigne-toi aussi des sbires qu'il a enflammés."
+    },
+    {
+      "q": "Brand est niveau 6 et ton support se tient à côté de toi. Quel est le risque ?",
+      "a": "Pyrolyse (R) rebondit entre vous deux et pose un cumul de Flammes à chaque touche. À trois cumuls, explosion en zone. Garde de l'espace avec ton support et tes sbires."
+    },
+    {
+      "q": "Brand rate sa Brûlure alors qu'il s'est avancé. Que fais-tu ?",
+      "a": "C'est la fenêtre : 8 s au rang 1 sans étourdissement, aucun dash, souvent pas de sort défensif. Zap ! sur lui, et all-in avec ton support : Pyromâcheurs sous lui, autos."
+    }
+  ],
+  "sources": [
+    "lol-wiki-brand",
+    "skill-capped-brand-support-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

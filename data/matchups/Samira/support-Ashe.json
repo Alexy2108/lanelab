@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Ashe",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (62,6 % sur peu de parties) : Ashe support te poke et te ralentit, mais elle est fragile, sans dash, et ton Tourbillon détruit sa Flèche.",
+  "keys": [
+    "Reste derrière tes sbires contre Salve (W) : chaque flèche s'arrête au premier ennemi touché.",
+    "Dès son niveau 6, garde Tourbillon de lame (W) pour Flèche de cristal enchantée (R), qui coupe ta Gâchette.",
+    "Flèche lancée ou détruite : all-in. Elle n'a ni dash ni bouclier, juste ses ralentissements."
+  ],
+  "danger": "Flèche de cristal enchantée (R) : étourdissement de 1 s de près à 3,5 s de loin, qui coupe ta Gâchette et lance l'engage de son ADC. Elle part souvent du brouillard.",
+  "window": "Avant le 6 : dès que ton support engage, elle n'a aucun contrôle dur. Après le 6 : Flèche lancée ou détruite, 100 s au rang 1 sans étourdissement.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle prend Salve (W) et tape à 600, toi à 500. Salve part en cône et ralentit, mais chaque flèche s'arrête au premier ennemi touché : place-toi derrière tes sbires, pas sur le côté de la vague.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : elle n'a aucun contrôle dur avant le 6. Si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto, sur elle ou sur son ADC.",
+      "Rapace (E) éclaire le buisson de lane ou la rivière : elle voit ton support s'y cacher et ton jungler arriver. Un engage préparé depuis un buisson qu'elle vient d'éclairer ne surprend personne : attends que la vision tombe.",
+      "Niveau 3 : Tourbillon de lame (W) détruit les flèches de Salve et ses autos. Elle monte Salve en premier, de 18 s de cooldown au rang 1 à 4 s au rang 5 : ne dépense pas ton Tourbillon dessus, tes sbires suffisent."
+    ],
+    "mid": [
+      "Niveau 6 : Flèche de cristal enchantée (R). Elle traverse les sbires et s'arrête sur le premier champion touché. C'est un projectile : ton Tourbillon la détruit. De près, elle arrive vite et n'étourdit que 1 s.",
+      "Son plan au 6 : Flèche sur toi ou sur ton support, puis son ADC et son jungler suivent. Quand elle recule dans le brouillard ou quitte la lane, attends la Flèche : Tourbillon disponible, pas en plein farm à mi-vie.",
+      "Flèche utilisée, sur ta lane ou ailleurs : 100 s au rang 1. Force le 2v2 tout de suite : rang S monté sur elle au Panache et aux autos, puis Charge sauvage et Gâchette sur leur duo.",
+      "Ses ralentissements ne coupent ni ta Charge sauvage ni ta Gâchette. Ne marche pas vers leur duo sous Salve et ses autos : ruée directe sur elle, ou tu restes sur ta vague."
+    ],
+    "late": [
+      "En teamfight, elle ouvre de loin avec la Flèche, puis ralentit tout le monde avec Salve toutes les quelques secondes. Garde ton Tourbillon pour la Flèche tant que tu ne l'as pas vue partir.",
+      "Elle reste derrière, avec peu de PV et aucun dash : c'est un reset facile. Si elle est à portée de ta ruée par le côté, commence par elle ou par le carry à côté d'elle."
+    ]
+  },
+  "trading": [
+    "Salve vient de partir : avance. Panache (Q), auto, Panache sur elle. À 600 de portée contre 500, elle recule en te ralentissant : ne la suis pas à pied au-delà de ta vague.",
+    "Elle te tape à 600 quand tu vas chercher un sbire, et chaque auto ralentit. Farme au Panache les sbires qu'elle garde, et prends les autres aux autos quand elle regarde ton support.",
+    "Ne trade pas à découvert dans le cône de Salve : le ralentissement laisse son ADC te taper gratuitement. Derrière tes sbires, les flèches ne t'atteignent pas.",
+    "Elle joue devant son ADC pour poker : c'est elle qui est à portée de ta Charge sauvage (600), pas lui. Avec ton support, c'est souvent le kill le plus simple de la lane."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : ton support engage sur elle ou sur son ADC. Auto, Charge sauvage, Panache, auto. Elle n'a ni contrôle dur ni dash, juste ses sorts d'invocateur.",
+    "Niveau 6 : Flèche lancée ou détruite par ton Tourbillon, rang S monté. Gâchette pendant ta ruée sur leur duo : rien d'autre chez elle ne la coupe.",
+    "Elle avance pour poker alors que son ADC est loin ou à la base : all-in immédiat avec ton support, elle meurt avant de sortir de ta portée."
+  ],
+  "enemyPlan": "Ashe support veut te poker avec Salve et ses autos à 600 pour te faire perdre des PV et des sbires, pendant que son Rapace surveille le buisson et ton jungler. Au 6, elle lance sa Flèche sur toi ou sur ton support pour ouvrir un kill avec son ADC, ou la garde pour couper ta Gâchette quand tu entres. Elle la tire aussi vers le mid.",
+  "track": [
+    { "key": "R", "why": "Étourdissement qui coupe ta Gâchette et lance leur engage. Lancée ou détruite : 100 s au rang 1, c'est ta fenêtre." },
+    { "key": "W", "why": "Cône de flèches qui ralentit, arrêté par tes sbires. Elle le monte en premier : de 18 s au rang 1 à 4 s au rang 5." },
+    { "key": "E", "why": "Vision du buisson et de la rivière. Sans ses deux charges, longues à revenir, ton support et ton jungler peuvent la surprendre." }
+  ],
+  "mistakes": [
+    "Gâcher Tourbillon de lame sur une Salve, puis prendre la Flèche de cristal au milieu de ta Gâchette.",
+    "Farmer sur le côté de ta vague : Salve te ralentit et leur ADC en profite.",
+    "La poursuivre à pied sous ses autos, au lieu d'entrer à la Charge sauvage ou de rester sur ta vague."
+  ],
+  "quiz": [
+    { "q": "Ashe support est niveau 6 et tu ne l'as pas vue lancer sa Flèche. Tu lances la Gâchette ?", "a": "Pas tant que la Flèche est disponible : elle t'étourdit, de 1 s de près à 3,5 s de loin, et coupe tes tirs. Détruis-la d'abord avec ton Tourbillon, ou attends qu'elle parte ailleurs." },
+    { "q": "Comment éviter Salve (W) sans utiliser Tourbillon ?", "a": "En restant derrière tes sbires : chaque flèche s'arrête au premier ennemi touché. Sur le côté de la vague, tu prends la flèche, le ralentissement et les autos de son ADC." },
+    { "q": "Pourquoi viser Ashe support plutôt que son ADC ?", "a": "Elle joue devant pour poker, à portée de ta Charge sauvage, avec peu de PV, sans dash ni contrôle dur avant sa Flèche. C'est souvent le kill le plus simple, et il recharge ta ruée pour l'ADC." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-ashe",
+    "ugg-ashe-support-26-24",
+    "wiki-samira-blade-whirl",
+    "wiki-samira-inferno-trigger"
+  ]
+}
