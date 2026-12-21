@@ -5,14 +5,14 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 2,
-  "verdict": "Matchup favorable (57 % sur 900 parties). Il poke de très loin, mais il est fragile et sans dash : son Orbe d'électrocution (E) partie, tue-le en premier.",
+  "verdict": "Matchup favorable (57 % sur 900 parties). Il poke de très loin, mais il est fragile et sans dash : son Orbe d'électrocution (E) parti, tue-le en premier.",
   "keys": [
-    "Orbe d'électrocution (E) s'arrête au premier ennemi touché : garde un sbire entre Xerath et toi tant qu'elle est disponible.",
-    "Orbe partie ou ratée : sors d'Embuscade (Q) sur Xerath, pas sur l'ADC. Fragile et sans dash, il tombe le premier.",
+    "Orbe d'électrocution (E) s'arrête au premier ennemi touché : garde un sbire entre Xerath et toi tant qu'il est disponible.",
+    "Orbe parti ou raté : sors d'Embuscade (Q) sur Xerath, pas sur l'ADC. Fragile et sans dash, il tombe le premier.",
     "Il ralentit en chargeant Rayon arcanique (Q) : sors de la ligne d'un pas de côté, ta vague ne te couvre pas."
   ],
   "danger": "Orbe d'électrocution (E) : jusqu'à 2,25 s d'étourdissement si l'orbe vient de loin. Œil de la destruction (W), Rayon arcanique (Q) et son ADC passent pendant ce temps.",
-  "window": "Orbe d'électrocution lancée : un peu moins de 13 s au rang 1 sans étourdissement. Sors d'Embuscade (Q) sur lui : il tape à 525, toi à 550, et il n'a aucun dash.",
+  "window": "Orbe d'électrocution lancé : un peu moins de 13 s au rang 1 sans étourdissement. Sors d'Embuscade (Q) sur lui : il tape à 525, toi à 550, et il n'a aucun dash.",
   "setup": {
     "runes": "lethal-tempo-domination",
     "summoners": ["flash", "barrier"],
@@ -21,37 +21,37 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Embuscade (Q). Rayon arcanique (Q) se charge jusqu'à 1450 de portée et traverse toute la vague : tes sbires ne te couvrent pas. Il ralentit pendant la charge : sors de la ligne d'un pas de côté.",
+      "Niveau 1 : Embuscade (Q). Il ouvre avec Œil de la destruction (W) : sors du cercle. Au 2 ou au 3, Rayon arcanique (Q) se charge jusqu'à 1450 et traverse la vague : il ralentit en chargeant, sors de la ligne.",
       "Afflux de mana (P) : régulièrement, une auto lui rend du mana, le double sur un champion (wiki). Pour la placer, il vient à 525 de toi : c'est là qu'il est à ta portée. Réponds par un trade sous Embuscade.",
       "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux, sors d'Embuscade sur Xerath : Ruée offensive ajoute des dégâts bruts à ta première auto.",
-      "Dès qu'il a Orbe d'électrocution (E), garde un sbire entre lui et toi : elle s'arrête au premier ennemi touché. De près, l'étourdissement dure 0,75 s. De loin, il monte jusqu'à 2,25 s."
+      "Dès qu'il a Orbe d'électrocution (E), garde un sbire entre lui et toi : il s'arrête au premier ennemi touché. De près, l'étourdissement dure 0,75 s. De loin, il monte jusqu'à 2,25 s."
     ],
     "mid": [
       "Niveau 6 : Rite arcanique (R), plusieurs tirs à très longue portée, chacun après un court délai. Il vise les cibles basses après un trade : à bas PV, change de direction à chaque tir, ne rappelle pas à découvert.",
       "Pendant son ultime, bouger annule sa canalisation (wiki). S'il la lance à ta portée, c'est une cible fixe : Embuscade, Panique (R), et il doit choisir entre finir ses tirs et fuir.",
-      "Ton 6 : Orbe partie, Embuscade par le flanc et Panique à 850 de portée. Tes carreaux traversent Xerath et touchent son ADC derrière lui.",
+      "Ton 6 : Orbe parti, Embuscade par le flanc et Panique à 850 de portée. Tes carreaux traversent Xerath et touchent son ADC derrière lui.",
       "Dragons : il poke ton équipe de très loin avant le fight. Arrive sous Embuscade par un autre chemin et cherche-le, lui, derrière sa frontline, avant que ses sorts aient vidé tes alliés."
     ],
     "late": [
       "En teamfight, il reste loin derrière et poke. Contourne sous Embuscade : il ne te voit pas venir, et sans dash il ne lui reste que son Orbe et Saut éclair pour t'échapper.",
-      "Il garde Orbe d'électrocution pour le premier qui plonge sur lui. Laisse un allié la prendre avant de sortir. Si tu dois la prendre, prends-la de près : l'étourdissement y est le plus court."
+      "Il garde Orbe d'électrocution pour le premier qui plonge sur lui. Laisse un allié le prendre avant de sortir. Si tu dois le prendre, prends-le de près : l'étourdissement y est le plus court."
     ]
   },
   "trading": [
-    "Bon trade : Orbe partie. Sors d'Embuscade sur Xerath, autos avec Ruée offensive, Contamination (E), puis recule avant le retour de l'Orbe.",
+    "Bon trade : Orbe parti. Sors d'Embuscade sur Xerath, autos avec Ruée offensive, Contamination (E), puis recule avant le retour de l'Orbe.",
     "Mauvais trade : rester à mi-distance. Rayon arcanique et Œil de la destruction (W) te touchent de bien plus loin que tes autos, et tu ne rends rien.",
     "Œil de la destruction ralentit, beaucoup plus fort au centre, et l'Orbe suit souvent. Dès que le cercle apparaît sous toi, sors-en vers un sbire qui te couvre de l'Orbe.",
     "Dose de venin (W) sur Xerath et son ADC quand ils se regroupent, puis Contamination quand ils reculent empoisonnés : elle porte à 1200, même dans le brouillard."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : Orbe partie ou ratée, Xerath avancé pour son auto de mana. Embuscade, sors au contact, autos, Dose de venin sur sa fuite, Contamination : sans dash, il ne fuit qu'à pied ou avec Saut éclair.",
-    "Niveau 6 : Orbe partie, ou Xerath en train de canaliser Rite arcanique à ta portée. Embuscade sur le flanc, Panique à 850, sur lui d'abord."
+    "Niveaux 2 à 5 : Orbe parti ou raté, Xerath avancé pour son auto de mana. Embuscade, sors au contact, autos, Dose de venin sur sa fuite, Contamination : sans dash, il ne fuit qu'à pied ou avec Saut éclair.",
+    "Niveau 6 : Orbe parti, ou Xerath en train de canaliser Rite arcanique à ta portée. Embuscade sur le flanc, Panique à 850, sur lui d'abord."
   ],
   "enemyPlan": "Xerath veut te poker de très loin avec Rayon arcanique et Œil de la destruction, sans entrer dans ta portée, et vider ta barre de vie avant le 6. Si tu avances sans sbire devant, Orbe d'électrocution t'étourdit, puis ses sorts et son ADC suivent. Au 6, Rite arcanique finit les cibles basses de très loin. Sans dash, il compte sur son Orbe pour te tenir loin.",
   "track": [
     {
       "key": "E",
-      "why": "Étourdit, plus longtemps si l'orbe vient de loin, et s'arrête au premier ennemi touché. Partie, plus de contrôle dur : entre sur lui."
+      "why": "Étourdit, plus longtemps si l'orbe vient de loin, et s'arrête au premier ennemi touché. Parti, plus de contrôle dur : entre sur lui."
     },
     {
       "key": "Q",
@@ -70,7 +70,7 @@
   "quiz": [
     {
       "q": "Xerath a Orbe d'électrocution (E) disponible. Où te places-tu ?",
-      "a": "Derrière un sbire : l'orbe s'arrête au premier ennemi touché. L'étourdissement dure de 0,75 s de près à 2,25 s quand elle vient de loin."
+      "a": "Derrière un sbire : l'orbe s'arrête au premier ennemi touché. L'étourdissement dure de 0,75 s de près à 2,25 s quand il vient de loin."
     },
     {
       "q": "Il vient de rater son Orbe. Que fais-tu ?",
@@ -83,6 +83,7 @@
   ],
   "sources": [
     "lolalytics-emerald-plus",
-    "lol-wiki-xerath"
+    "lol-wiki-xerath",
+    "skill-capped-xerath-support-26-24"
   ]
 }

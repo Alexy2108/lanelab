@@ -24,14 +24,14 @@
     "early": [
       "Niveau 1 : elle tape à 550, toi à 500. Explosion florale (Q) éclot une nouvelle fois si elle touche un champion : reste à l'écart de tes sbires mages, sinon elle touche la vague et toi avec la même graine.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est Spirale épineuse (E) puis Explosion florale sur la cible enracinée. S'ils l'ont avant vous, recule et sors de l'axe de ta vague.",
-      "Spirale épineuse traverse tous les ennemis. Si elle tue un sbire ou traverse un champion en chemin, elle grossit, accélère, et sa racine s'allonge : 0,9 s au rang 1, 2 s renforcée. Ne te place pas derrière ta vague dans son axe.",
+      "Spirale épineuse traverse tous les ennemis. Dès qu'elle en touche un, sbire compris (wiki), elle grossit, accélère, et sa racine s'allonge : 0,9 s au rang 1, 2 s renforcée. Ne te place pas derrière ta vague dans son axe.",
       "Niveau 3 : Tourbillon de lame (W) détruit la Spirale. Neeko peut prendre l'apparence d'un sbire ou de son ADC pour approcher : un sbire en trop dans la vague ou un ADC qui avance sans raison, c'est elle."
     ],
     "mid": [
       "Niveau 6 : Floraison renversante (R) se prépare 1,25 s, avec une zone visible autour d'elle, sauf si elle est déguisée. Puis elle bondit : projection, et étourdissement à l'atterrissage. Les deux coupent ta Gâchette.",
       "Elle amène souvent son ultime avec Saut éclair. Dès que tu vois la zone, ou Neeko qui court vers ton duo, écarte-toi de ton support : un ultime qui touche vos deux champions, c'est une lane perdue.",
-      "Son ultime utilisé (120 s au rang 1) et sa Spirale partie : il ne lui reste que Métaclonage (W), une courte invisibilité et un clone. Tape la vraie dès qu'elle réapparaît : fragile, c'est ton reset le plus simple.",
-      "Autour du dragon, elle arrive déguisée en allié ou cachée dans un buisson pour placer son ultime sur le groupe. Pose une Balise de contrôle dans le buisson de la rivière et garde de la distance avec tes alliés."
+      "Son ultime utilisé (120 s au rang 1) et sa Spirale partie : il ne lui reste que Métaclonage (W), une courte invisibilité et un clone, ou Saut éclair. Tape la vraie dès qu'elle réapparaît : fragile, c'est ton reset le plus simple.",
+      "Autour du dragon, elle arrive déguisée en l'un de ses alliés ou cachée dans un buisson pour placer son ultime sur le groupe. Pose une Balise de contrôle dans le buisson de la rivière et garde de la distance avec tes alliés."
     ],
     "late": [
       "En teamfight, elle cherche son ultime sur plusieurs cibles, avec Saut éclair ou Ceinture-roquette Hextech, son premier objet habituel. Ne reste pas au contact de ta frontline avant cet ultime : c'est là qu'elle saute.",
@@ -42,7 +42,7 @@
     "Sa Spirale vient de rater : 12 s au rang 1. Avance, Q, auto, Q sur elle. Si elle lance Métaclonage, ne suis pas le clone qui court tout droit : la vraie Neeko réapparaît un instant plus tard.",
     "Ne trade pas dans l'axe de ta vague : Explosion florale touche les sbires et toi, puis éclot encore. Place-toi sur le côté pour qu'elle doive choisir entre la vague et toi.",
     "Une auto sur trois est renforcée et lui donne de la vitesse (passif de Métaclonage). Quand elle avance à 550 pour la placer, elle est à portée de ta Charge sauvage (600) : sans Spirale, punis-la.",
-    "Son ultime raté ou lancé sur ton support : c'est ta fenêtre la plus longue. Elle est au milieu de vous, sans contrôle, pour 120 s au rang 1."
+    "Son ultime raté ou lancé sur ton support : c'est ta fenêtre la plus longue. Elle est au milieu de vous, sans ultime pour 120 s au rang 1."
   ],
   "killWindow": [
     "Niveaux 2 à 5 : Spirale partie ou détruite, Neeko à portée de ruée. Auto, Charge sauvage, Panache, auto sur elle. Le kill recharge ta Charge sauvage pour aller sur l'ADC.",
@@ -60,9 +60,9 @@
     "Ignorer un sbire en trop ou un ADC adverse qui avance sans raison : c'est Neeko déguisée, et la préparation de son ultime ne se voit pas."
   ],
   "quiz": [
-    { "q": "Pourquoi ne pas rester derrière ta vague contre Neeko ?", "a": "Spirale épineuse (E) traverse tous les ennemis, et elle grossit si elle tue un sbire ou traverse un champion : la racine passe de 0,9 s à 2 s au rang 1. Place-toi sur le côté, ou garde ton Tourbillon." },
+    { "q": "Neeko a Spirale épineuse (E), tu farmes derrière ta vague. Que fais-tu ?", "a": "Tu te places sur le côté, ou tu gardes ton Tourbillon : la Spirale traverse tous les ennemis et grossit dès qu'elle en touche un. Derrière tes sbires, la racine passe de 0,9 s à 2 s au rang 1." },
     { "q": "Une zone apparaît autour de Neeko. Que fais-tu ?", "a": "Tu sors de la zone et tu t'écartes de ton support : dans 1,25 s, elle bondit, projette puis étourdit. Ensuite, elle n'a plus d'ultime pendant 120 s au rang 1 : c'est ton entrée." },
-    { "q": "Leur ADC avance sur toi sans raison au niveau 6. À quoi penses-tu ?", "a": "À Neeko déguisée : sous déguisement, la préparation de Floraison renversante (R) ne se voit pas. Recule hors de sa portée et ne lance pas ta Gâchette avant d'avoir vu l'ultime partir." }
+    { "q": "Leur ADC avance sur toi sans raison au niveau 6. Que fais-tu ?", "a": "À Neeko déguisée : sous déguisement, la préparation de Floraison renversante (R) ne se voit pas. Recule hors de sa portée et ne lance pas ta Gâchette avant d'avoir vu l'ultime partir." }
   ],
   "sources": [
     "lolalytics-emerald-plus",
@@ -71,6 +71,10 @@
     "wiki-neeko-tangle-barbs",
     "quoko-mobafire-neeko-support-26-22",
     "metabot-neeko-support-tips-26-24",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "lol-wiki-crowd-control-types",
+    "riot-patch-26-24",
+    "riftpatchnotes-neeko",
+    "ugg-neeko-support-26-24"
   ]
 }

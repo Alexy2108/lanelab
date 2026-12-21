@@ -60,8 +60,8 @@
     "Laisser Hwei poker devant sans jamais le menacer : c'est leur cible la plus fragile, pas un mage intouchable."
   ],
   "quiz": [
-    { "q": "Hwei support vient de lancer Œil des abysses sur ton support. Que sais-tu ?", "a": "Ses trois Tourments sont en cooldown : 12 s au rang 1 sans peur, racine ni attraction. C'est ta fenêtre : Charge sauvage sur lui ou sur son ADC, il n'a aucun dash." },
-    { "q": "Quels sorts de Hwei ton Tourbillon de lame (W) détruit-il ?", "a": "Les projectiles : Feu dévastateur, Visage effroyable, l'œil lancé d'Œil des abysses et Vision de désespoir (R). Pas Éclair enflammé ni Mâchoires chatoyantes, qui frappent directement une zone." },
+    { "q": "Hwei support vient de lancer Œil des abysses sur ton support. Que fais-tu ?", "a": "Tu entres : ses trois Tourments sont en cooldown, 12 s au rang 1 sans peur, racine ni attraction. Charge sauvage sur lui ou sur son ADC, il n'a aucun dash." },
+    { "q": "Hwei lance Feu dévastateur sur toi, ses Tourments encore prêts. Tu le bloques au Tourbillon de lame (W) ?", "a": "Non : garde-le pour Visage effroyable, l'œil lancé d'Œil des abysses ou Vision de désespoir (R), des projectiles. Il ne fait rien contre Éclair enflammé ni Mâchoires chatoyantes, qui frappent une zone." },
     { "q": "Sur qui entres-tu : Hwei ou son ADC ?", "a": "Sur celui qui est à portée une fois les Tourments partis. Hwei joue souvent devant pour poker, fragile et sans dash : son kill recharge ta Charge sauvage pour l'ADC." }
   ],
   "sources": [

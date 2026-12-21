@@ -73,8 +73,8 @@
       "a": "Horion de la justice (E) : 0,4 s plus tard, il fonce en ligne droite jusqu'à 650, à travers les sbires. Décale-toi sur le côté tout de suite. S'il te touche : projection, puis provocation."
     },
     {
-      "q": "Son bouclier anti-magie réduit-il tes dégâts ?",
-      "a": "Non : tes autos sont physiques et ton poison est en dégâts bruts. Il ne réduit tes dégâts que pendant qu'il canalise Bouclier de Durand (W) : ne tape pas à ce moment."
+      "q": "Galio canalise Bouclier de Durand (W) devant son ADC. Tu continues à le taper ?",
+      "a": "Non : pendant la charge, il réduit tes dégâts, et la provocation part jusqu'à 350 autour de lui. Recule hors du cercle, puis tape l'ADC. Son bouclier passif, lui, ne bloque que la magie, rien de tes dégâts."
     },
     {
       "q": "Tu all-in leur ADC et un grand cercle apparaît sous lui. Que fais-tu ?",
@@ -84,6 +84,7 @@
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-galio",
-    "opgg-galio-support-26-24"
+    "opgg-galio-support-26-24",
+    "skill-capped-galio-support-26-24"
   ]
 }

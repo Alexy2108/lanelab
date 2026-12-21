@@ -12,20 +12,20 @@
     "Après l'avoir tué, sors de sa zone : il lance encore ses sorts 7 s, Souillure (E) allumée."
   ],
   "danger": "Dévastation (Q) à répétition loin de tes sbires, puis Requiem (R) : 3 s de canalisation et des dégâts où que tu sois. Barrière en réponse.",
-  "window": "Niveau 2 si ton support engage, puis au 6 avec le rang S. Mur de douleur (W) posé (15 s) ou Fatigue utilisée (240 s) : il n'a plus rien pour ralentir ton entrée.",
+  "window": "Niveau 2 si ton support engage, puis au 6 avec le rang S. Mur de douleur (W) posé (15 s) et Fatigue utilisée (240 s) : il n'a plus rien pour ralentir ton entrée.",
   "setup": {
     "runes": "conqueror-resolve",
     "summoners": ["flash", "barrier"],
     "start": "doran-blade",
     "build": "crit-shieldbow",
-    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes : tous ses dégâts sont magiques. Gueule de Malmortius à la place de l'Arc-bouclier immortel si leur équipe a un autre burst magique."
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes : ses sorts font des dégâts magiques. Gueule de Malmortius à la place de l'Arc-bouclier immortel si leur équipe a un autre burst magique."
   },
   "phases": {
     "early": [
-      "Niveau 1 : Dévastation (Q) porte à 875 et explose après une demi-seconde environ. Elle fait double dégâts quand elle ne touche qu'une cible : farme au milieu de tes sbires et change de direction dès que le cercle apparaît.",
+      "Niveau 1 : Dévastation (Q) porte à 875 et explose après un peu plus d'une demi-seconde. Elle fait double dégâts quand elle ne touche qu'une cible : farme au milieu de tes sbires et change de direction dès que le cercle apparaît.",
       "Ton Panache (Q) porte à 950, plus loin que sa Dévastation : touche-le quand il s'avance pour poker. Aucun de ses sorts n'est un projectile, ton Tourbillon de lame (W) n'en bloque aucun : garde-le pour son support.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il pousse vite avec ses Q. Si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto : Karthus n'a ni dash ni contrôle dur.",
-      "Mur de douleur (W) te ralentit fort quand tu le traverses et baisse ta résistance magique. Il le pose pour préparer ses Q ou quand tu entres. Ce n'est pas un obstacle : traverse-le avec ta Charge sauvage, pas à pied."
+      "Mur de douleur (W) te ralentit fort quand tu le traverses et baisse ta résistance magique. Il le pose pour ses Q ou quand tu entres. Il ne bloque rien mais ralentit qui le traverse : entre avant qu'il le pose, ou attends sa fin (5 s)."
     ],
     "mid": [
       "Niveau 6 : Requiem (R), 3 s de canalisation puis des dégâts magiques sur tous les champions ennemis, où qu'ils soient. Après chaque trade, regarde tes PV : trop bas, tu rentres. Barrière lancée pendant la canalisation absorbe le coup.",
@@ -61,7 +61,7 @@
     "Rester en lane à bas PV après le 6 : Requiem te finit de n'importe où, même sous ta tour."
   ],
   "quiz": [
-    { "q": "Pourquoi farmer au milieu de tes sbires contre Karthus ?", "a": "Dévastation fait double dégâts quand elle ne touche qu'une cible. Avec un sbire dans l'explosion, tu prends la moitié. Bouge quand même dès que le cercle apparaît." },
+    { "q": "Un sbire isolé à finir au bord de la vague, Karthus a du mana. Y vas-tu ?", "a": "Non, farme au milieu de tes sbires : Dévastation fait double dégâts quand elle ne touche qu'une cible. Avec un sbire dans l'explosion, tu prends la moitié. Bouge quand même dès que le cercle apparaît." },
     { "q": "Tu viens de tuer Karthus au contact. Que fais-tu ?", "a": "Tu sors de sa zone : pendant 7 s il lance encore ses sorts, Souillure allumée, sans pouvoir être ciblé. Le kill a rechargé ta Charge sauvage : ruée sur son support ou sur un sbire à l'écart." },
     { "q": "Niveau 6, tu sors d'un trade à bas PV et Karthus a Requiem (R). Que fais-tu ?", "a": "Tu rentres à la base, ou tu gardes Barrière pour les 3 s de canalisation. Requiem touche tous les champions ennemis où qu'ils soient : reculer sous ta tour ne suffit pas." }
   ],

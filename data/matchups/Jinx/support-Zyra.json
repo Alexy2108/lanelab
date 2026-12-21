@@ -7,12 +7,12 @@
   "difficulty": 3,
   "verdict": "Lane de poke à tenir : ses plantes font mal dès le niveau 2. Winrate dans ta moyenne (53,1 %) : fragile et sans dash, elle meurt quand ses Racines ratent.",
   "keys": [
-    "Ses plantes vivent 8 s : sors de leurs 575 de portée, ou tue-les en deux autos chacune, puis reviens.",
-    "Racines fixatrices (E) traversent tes sbires : esquive par le côté. Ratées : un peu moins de 11 s sans contrôle dur.",
+    "Ses plantes vivent 8 s : sors de leur portée (575 pour la Cracheuse), ou tue-les en deux autos chacune, puis reviens.",
+    "Racines fixatrices (E) traversent tes sbires : esquive par le côté. Ratées : un peu moins de 11 s sans racine.",
     "Ne trade jamais près de ses graines : un sort dessus, Épines funestes (Q) ou Racines, et chaque graine devient une plante."
   ],
   "danger": "Racines fixatrices (E) : 1 s d'enracinement au rang 1, une plante qui ralentit, Épines funestes (Q), et au 6 Ronces étrangleuses (R) qui te projettent en l'air.",
-  "window": "Racines fixatrices (E) ratées : un peu moins de 11 s. Plantes mortes et aucune graine au sol : elle n'a plus de poke, roquettes et all-in avec ton support.",
+  "window": "Racines fixatrices (E) ratées : un peu moins de 11 s. Plantes mortes et aucune graine au sol : elle poke bien moins, roquettes et all-in avec ton support.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -28,12 +28,12 @@
       "Niveau 1 : Épines funestes (Q) à 800, sur toi ou sur une graine de son passif, qui devient une Cracheuse de ronces. La zone frappe après un court délai : pas de côté. Elle tape à 575, tes roquettes à 625 : touche-la quand elle avance.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Croissance incontrôlée (W) lui donne deux graines. Deux Cracheuses à 575 pendant 8 s, c'est son vrai poke. Recule, ou tue-les en deux autos chacune.",
       "Niveau 3 : Racines fixatrices (E), une ligne à 1 100 qui traverse tes sbires et enracine tout ce qu'elle touche. Lancée sur une graine, elle fait pousser une Plante flagellante qui ralentit de 30 %. Reste en mouvement et esquive de côté.",
-      "Tu détruis une graine en marchant dessus, une seconde après sa pose. Ne le fais que si Épines et Racines viennent de partir : sinon elle lance son sort sur la graine à ton arrivée."
+      "Tu détruis une graine en marchant dessus, peu après sa pose. Ne le fais que si Épines et Racines viennent de partir : sinon elle lance son sort sur la graine à ton arrivée."
     ],
     "mid": [
       "Niveau 6 : Ronces étrangleuses (R), une grande zone à 700. Dégâts tout de suite, projection en l'air 2 s plus tard, et ses plantes dans la zone s'enragent. Sors-en dès qu'elle apparaît. Si ses Racines te retiennent dedans, Barrière.",
       "Skill Capped conseille Embrasement à Zyra contre une lane comme Jinx, à la place de Soins. Regarde ses sorts d'invocateur au chargement : avec Embrasement, son all-in du 6 tue, joue plus loin de ses graines.",
-      "Zyra n'a ni bouclier ni soin pour son ADC, à part Soins en sort d'invocateur. Quand elle vient de vider ses sorts ou quitte la lane, il n'a plus de protection : roquettes sur lui, et all-in avec ton support.",
+      "Zyra n'a ni bouclier ni soin pour son ADC, à part Soins en sort d'invocateur. Quand elle vient de vider ses sorts ou quitte la lane, elle ne le protège plus : roquettes sur lui, et all-in avec ton support.",
       "Dragon : elle sème ses graines dans la rivière avant le combat, et dans un couloir étroit Racines et ultime touchent tout le monde. N'entre pas en premier, et ne te bats pas au milieu des graines."
     ],
     "late": [
@@ -43,14 +43,14 @@
   },
   "trading": [
     "Racines fixatrices (E) et Épines funestes (Q) prêtes : last-hit au minigun en mouvement, loin de ses graines. Ne trade pas : chaque sort qui part sur une graine ajoute une plante contre toi.",
-    "Ses plantes sont sorties : recule hors de leurs 575 pendant 8 s, ou tue les Cracheuses aux autos si leur ADC n'est pas à portée. Puis reviens : ses sorts sont en cooldown.",
+    "Ses plantes sont sorties : recule hors de leur portée pendant 8 s, ou tue les Cracheuses aux autos si leur ADC n'est pas à portée. Puis reviens : ses sorts sont en cooldown.",
     "Racines ratées : avance, roquettes sur leur ADC ou sur elle. Elle tape à 575, tes roquettes à 625, et elle n'a ni dash ni vitesse pour reculer.",
     "Trade perdu : rester à taper leur ADC entre deux Cracheuses. Leurs tirs s'ajoutent aux siens, même si la deuxième plante ne fait que la moitié de ses dégâts sur la même cible."
   ],
   "killWindow": [
     "Racines ratées avant le 6 : suis le contrôle de ton support sur Zyra, Pyromâcheurs sous elle, autos. Fragile et sans dash, elle meurt avant le retour de ses Racines.",
     "Elle a vidé graines et sorts sur la vague : leur ADC n'a plus de soutien pendant quelques secondes. All-in avec ton support, Zap ! et Pyromâcheurs sur l'ADC.",
-    "Après le 6 : son ultime vient de partir (110 s de cooldown au rang 1). Sans Ronces étrangleuses, son all-in ne tue plus : joue en avant avec ton support."
+    "Après le 6 : son ultime vient de partir (110 s de cooldown au rang 1). Sans Ronces étrangleuses, son all-in fait bien moins mal : joue en avant avec ton support."
   ],
   "enemyPlan": "Zyra veut t'user avec ses plantes : deux graines près de ta vague, Épines funestes dessus, et les Cracheuses te tirent dessus 8 s à chaque last-hit. Dès que tu restes sur place, elle lance Racines fixatrices pour enraciner, ajoute une Plante flagellante et, au 6, Ronces étrangleuses sur toi et ton support. Avec Embrasement, elle joue le kill dès le 6.",
   "track": [
@@ -78,12 +78,12 @@
       "a": "Tu recules hors de leurs 575 de portée, ou tu les tues en deux autos chacune : elles ne vivent que 8 s. Ensuite tu reviens, ses sorts sont en cooldown."
     },
     {
-      "q": "Tes sbires te protègent-ils de Racines fixatrices ?",
-      "a": "Non : la ligne traverse tout et enracine chaque ennemi touché, 1 s au rang 1. Esquive par le côté, et ne reste jamais sur place près d'une graine."
+      "q": "Zyra a Racines fixatrices (E) et tu last-hit derrière tes sbires. Que fais-tu ?",
+      "a": "Tu restes en mouvement et tu esquives par le côté : la ligne traverse tes sbires et enracine chaque ennemi touché, 1 s au rang 1. Jamais sur place près d'une graine."
     },
     {
-      "q": "Ronces étrangleuses apparaît sous toi. Combien de temps as-tu ?",
-      "a": "2 s avant la projection en l'air. Sors de la zone tout de suite par le bord le plus proche. Si ses Racines te retiennent dedans, garde Barrière pour le combo qui suit."
+      "q": "Ronces étrangleuses (R) apparaît sous toi pendant un last-hit. Que fais-tu ?",
+      "a": "Tu laisses le sbire et tu sors par le bord le plus proche : la projection arrive 2 s après le lancer. Si ses Racines te retiennent dedans, garde Barrière pour le combo qui suit."
     }
   ],
   "sources": [

@@ -32,7 +32,7 @@
     "mid": [
       "Niveau 6 : Éruption solaire (R) porte à 1 200 et tombe moins d'une seconde après le lancer, étourdissement au centre, ralentissement au bord. Elle engage de plus loin que sa Lame : ne reste pas immobile à cette portée.",
       "Éruption solaire utilisée : 90 s au rang 1. Il ne lui reste que la Lame pour engager : poke leur ADC aux roquettes et prends les plaques avec ton support.",
-      "Quand elle quitte la lane pour roam, ping et pousse aux roquettes : leur ADC n'a plus l'engage ni l'étourdissement de Leona pour te punir. Recule dès que la vague arrive à leur tour.",
+      "Quand elle quitte la lane pour partir en roam, ping et pousse aux roquettes : leur ADC n'a plus l'engage ni l'étourdissement de Leona pour te punir. Recule dès que la vague arrive à leur tour.",
       "Dragon : elle cherche une Lame dans ton flanc depuis le brouillard. Ne te cache pas derrière ton support ou ton jungler : la lame les traverse et enracine le dernier champion touché. Décale-toi de côté."
     ],
     "late": [
@@ -54,7 +54,7 @@
   "track": [
     {
       "key": "E",
-      "why": "Son engage, à travers les sbires. Ratée : un peu moins de 12 s au rang 1 pour poke et pousser. Prête : bouge en last-hit, jamais derrière ton support."
+      "why": "Son engage, à travers les sbires. Ratée : un peu moins de 12 s au rang 1 pour poker et pousser. Prête : bouge en last-hit, jamais derrière ton support."
     },
     {
       "key": "R",
@@ -66,7 +66,7 @@
     }
   ],
   "mistakes": [
-    "Lancer les Pyromâcheurs pour poke au niveau 3, puis subir Lame et Bouclier sans rien pour l'arrêter : 24 s de cooldown au rang 1.",
+    "Lancer les Pyromâcheurs pour poker au niveau 3, puis subir Lame et Bouclier sans rien pour l'arrêter : 24 s de cooldown au rang 1.",
     "Te cacher derrière tes sbires ou ton support contre la Lame : elle traverse tout et enracine le dernier champion touché.",
     "Vider tes autos sur Leona sous Éclipse pendant que leur ADC te tape : 3 s de résistances, tu perds l'échange."
   ],

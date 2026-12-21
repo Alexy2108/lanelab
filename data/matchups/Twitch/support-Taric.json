@@ -35,7 +35,7 @@
     "late": [
       "En teamfight, il se lie à celui qui plonge sur ta backline : l'étourdissement arrive par lui. Reste sous Embuscade, loin de ce plongeur, jusqu'à ce qu'Éblouissement soit parti.",
       "Lumière cosmique couvre 400 de rayon autour de lui et de son allié lié. Quand l'étoile apparaît, tire sur une cible hors de la zone, ou recache-toi et garde Panique pour après l'invulnérabilité.",
-      "Son ultime parti, il ne lui reste que des soins et un étourdissement lent : c'est le fight à prendre tout de suite, avant le retour de l'étoile, qui a un long cooldown."
+      "Son ultime parti, il ne lui reste que des soins, un bouclier et un étourdissement lent : c'est le fight à prendre tout de suite, avant le retour de l'étoile, qui a un long cooldown."
     ]
   },
   "trading": [
@@ -70,22 +70,23 @@
   ],
   "quiz": [
     {
-      "q": "D'où peut partir Éblouissement (E) ?",
-      "a": "De Taric et de l'allié lié par Bastion (W), en même temps. Avant de sortir d'Embuscade sur leur ADC, vérifie que le rayon est parti : sinon l'ADC t'étourdit lui-même."
+      "q": "Leur ADC, lié à Taric par Bastion (W), last-hit à portée. Éblouissement (E) est disponible. Sors-tu d'Embuscade sur lui ?",
+      "a": "Non : le rayon part de Taric et de l'allié lié, en même temps. Attends qu'Éblouissement parte, sinon l'ADC t'étourdit lui-même à ta sortie de camouflage."
     },
     {
       "q": "Tu all-in leur ADC et une étoile apparaît au-dessus de lui. Que fais-tu ?",
       "a": "Tu as 2,5 s : s'il meurt dans ce délai, finis-le. Sinon recule hors de portée, ils sont invulnérables les 2,5 s suivantes. Reviens quand la lumière s'éteint."
     },
     {
-      "q": "Pourquoi ne pas ouvrir avec Panique (R) quand Lumière cosmique (R) est disponible ?",
-      "a": "Panique dure 6 s. Avec 2,5 s de délai puis 2,5 s d'invulnérabilité, tu en perds presque la moitié. Fais d'abord partir son ultime avec un trade sans Panique."
+      "q": "Niveau 6, leur ADC est entamé et Lumière cosmique (R) est disponible. Ouvres-tu avec Panique (R) ?",
+      "a": "Non : Panique dure 6 s, et l'étoile (2,5 s de délai puis 2,5 s d'invulnérabilité) t'en fait perdre presque la moitié. Fais d'abord partir son ultime avec un trade sans Panique."
     }
   ],
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-taric",
     "turbosmurfs-taric-counters-26-21",
-    "mobalytics-taric-counters"
+    "mobalytics-taric-counters",
+    "ugg-taric-support-26-24"
   ]
 }

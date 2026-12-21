@@ -5,7 +5,7 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Équilibré, un peu au-dessus de ta moyenne (55,2 % sur près de 1400 parties). Bard roam souvent : punis son ADC sans allié, et sors de l'axe de son Q.",
+  "verdict": "Équilibré, un peu au-dessus de ta moyenne (55,2 % sur près de 1400 parties). Bard part souvent en roam : punis son ADC sans allié, et sors de l'axe de son Q.",
   "keys": [
     "Pas de sbire ni de mur juste derrière toi dans l'axe de Bard : Lien cosmique (Q) étourdit alors les deux cibles.",
     "Bard part ramasser ses carillons ou roamer : son ADC est sans allié. Sors d'Embuscade (Q) sur lui avec ton support.",
@@ -24,7 +24,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Bard frappe à 500, toi à 550. Ses Meeps ajoutent des dégâts à ses autos, puis un ralentissement quand il a assez de carillons. Quand il s'avance pour poke, tire-le à 550 et recule.",
+      "Niveau 1 : Bard frappe à 500, toi à 550. Ses Meeps ajoutent des dégâts à ses autos, puis un ralentissement quand il a assez de carillons. Quand il s'avance pour poker, tire-le à 550 et recule.",
       "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Bard part tôt ramasser ses carillons : sans lui, son ADC ne tient pas un 2v1.",
       "Lien cosmique (Q) ralentit la première cible, puis continue 300 unités : un sbire, un champion ou un mur derrière elle, et l'étourdissement frappe les deux. Ne farme pas juste derrière un sbire dans son axe, ni dos au mur.",
       "Les sanctuaires de Don du gardien (W) soignent et accélèrent ses alliés. Un ennemi qui marche dessus les détruit : passe dessus dès qu'ils sont sur ton chemin."

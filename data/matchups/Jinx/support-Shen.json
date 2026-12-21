@@ -12,7 +12,7 @@
     "Il canalise Soutien indéfectible (R) à ta portée : Pyromâcheurs ! (E) sous lui, l'enracinement annule sa téléportation."
   ],
   "danger": "Rush des ombres (E), souvent avec Saut éclair : 1,5 s de provocation. Tu marches sur lui, Refuge spirituel (W) bloque tes autos, et leur ADC te vide pendant ce temps.",
-  "window": "Rush des ombres parti ou raté : 18 s de cooldown au rang 1. Il reste en mêlée, sans dash ni sort à distance : roquettes sur lui ou sur leur ADC, hors de son Refuge.",
+  "window": "Rush des ombres parti ou raté : 18 s de cooldown au rang 1. Il reste en mêlée, sans dash : roquettes sur lui ou sur leur ADC, hors de son Refuge.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -25,15 +25,15 @@
   "phases": {
     "early": [
       "Niveau 1 : il prend Rush des ombres (E), selon U.GG, et cherche l'engage dès l'arrivée en lane, depuis le buisson ou avec Saut éclair. Reste derrière ta vague, à distance du buisson, et tire aux roquettes dès qu'il se montre.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il n'a aucun sort à distance, pousse aux roquettes. Au 2, Assaut crépusculaire (Q) : trois autos renforcées, et sa lame ralentit ceux qu'elle traverse.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il n'a aucun poke, pousse, roquettes sur les sbires groupés. Au 2, Assaut crépusculaire (Q) : trois autos renforcées, et sa lame ralentit ceux qu'elle traverse.",
       "Niveau 2 : Pyromâcheurs ! (E) plutôt que Zap ! (W). Quand il marche vers toi pour entrer à portée de ruée, lance-les entre lui et toi et recule : il s'arrête, ou il reste enraciné 1,5 s devant ta vague.",
       "Niveau 3 : Refuge spirituel (W). La zone entoure sa lame spirituelle, pas forcément lui, et bloque 1,75 s les autos sur lui et son ADC. Tes sorts passent : Zap ! et Pyromâcheurs touchent. Reprends tes autos à la fin de la zone."
     ],
     "mid": [
       "Niveau 6 : Soutien indéfectible (R), 200 s de cooldown au rang 1. Il pose un bouclier sur un allié, canalise 3 s, puis se téléporte sur lui. S'il canalise à ta portée : Pyromâcheurs sous lui, l'enracinement annule le départ.",
       "Il part sur une autre lane : leur ADC reste à un contre deux, et Shen doit revenir à pied. All-in avec ton support si la vague le permet, sinon pousse aux roquettes et prends une plaque. Ping son ultime à ton équipe.",
-      "Tu all-in leur ADC et le bouclier de l'ultime apparaît sur lui : Shen arrive dans 3 s, entre sa cible et toi. Finis seulement si le kill tombe avant, sinon recule et garde Pyromâcheurs pour son arrivée.",
-      "En 2v2, son ultime n'apporte qu'un bouclier, ni dégât ni contrôle. Au 6, l'avantage est de ton côté avec Super roquette de la mort ! (R) : provocation partie, joue en avant avec ton support."
+      "Tu all-in leur ADC et le bouclier de l'ultime apparaît sur lui : Shen arrive dans 3 s, à côté de sa cible. Finis seulement si le kill tombe avant, sinon recule et garde Pyromâcheurs pour son arrivée.",
+      "En 2v2, son ultime n'apporte qu'un bouclier, ni dégât ni contrôle. Au 6, Super roquette de la mort ! (R) achève de loin : provocation partie, joue en avant avec ton support."
     ],
     "late": [
       "En teamfight, il cherche Saut éclair et provocation sur toi, ou reste près de son carry et pose Refuge spirituel quand tu tires dessus. Zone posée : change de cible ou attends 1,75 s, ne vide pas tes roquettes dedans.",
@@ -48,7 +48,7 @@
     "Provocation sur toi : tu ne contrôles plus rien pendant 1,5 s. Dès qu'elle finit, Pyromâcheurs à tes pieds, recule, Barrière si leur ADC suit. Ne rends pas les coups dans sa zone."
   ],
   "killWindow": [
-    "Ruée ratée et Shen en avant : pas de dash, pas de sort à distance. Zap ! pour le ralentir, Pyromâcheurs derrière lui, sur son retour, puis autos avec ton support. Laisse passer Refuge spirituel s'il le pose.",
+    "Ruée ratée et Shen en avant : il n'a plus de dash pour fuir ni pour revenir sur toi. Zap ! pour le ralentir, Pyromâcheurs derrière lui, sur son retour, puis autos avec ton support. Laisse passer Refuge spirituel s'il le pose.",
     "Il se téléporte sur une autre lane : suis l'engage de ton support sur leur ADC tout de suite. Pyromâcheurs sur la cible, Zap !, autos, Super roquette s'il recule à bas PV.",
     "Niveaux 1 et 2, provocation dépensée sur ton support : leur ADC avance pour suivre et entre dans ta portée, sans Refuge spirituel avant le niveau 3. Roquettes puis minigun sur lui."
   ],
@@ -69,7 +69,7 @@
   ],
   "mistakes": [
     "Vider tes autos dans Refuge spirituel : 1,75 s de tirs bloqués, et tu restes à portée de leur ADC pour rien.",
-    "Lancer Pyromâcheurs pour poke : 24 s de cooldown au rang 1, et plus rien pour l'arrêter quand il marche sur toi avec Saut éclair et provocation.",
+    "Lancer Pyromâcheurs pour poker : 24 s de cooldown au rang 1, et plus rien pour l'arrêter quand il marche sur toi avec Saut éclair et provocation.",
     "Continuer à farmer comme avant quand il se téléporte ailleurs : c'est ta fenêtre pour all-in leur ADC ou prendre une plaque."
   ],
   "quiz": [
@@ -82,8 +82,8 @@
       "a": "Tu arrêtes tes autos : elles sont bloquées 1,75 s sur ceux qui sont dans la zone. Zap ! passe, lui. Recule d'un pas et reprends à la fin de la zone : 16 s de cooldown au rang 1."
     },
     {
-      "q": "À quelle distance farmer quand sa ruée est disponible ?",
-      "a": "À plus de 600, la portée maximale de Rush des ombres, et plus loin s'il a Saut éclair. Derrière ta vague, loin du buisson : il n'a aucun sort à distance pour t'atteindre autrement."
+      "q": "Sa ruée est disponible et un sbire à last-hit est à 500 de Shen. Tu y vas ?",
+      "a": "Non. Farme à plus de 600, la portée maximale de Rush des ombres, et plus loin s'il a Saut éclair. Derrière ta vague, loin du buisson, et jamais entre Shen et sa lame."
     }
   ],
   "sources": [
@@ -92,6 +92,7 @@
     "wiki-shen-spirits-refuge",
     "wiki-shen-shadow-dash",
     "lol-wiki-root",
+    "lol-wiki-jinx",
     "ugg-shen-support-26-24",
     "mobalytics-counter-shen-support",
     "asdfajigs-mobafire-shen-support-2026-07",

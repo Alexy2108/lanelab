@@ -44,7 +44,7 @@
   "trading": [
     "Garde un sbire entre lui et toi quand tu vas last-hit : Tir mystique s'arrête dessus. Un Q évité, c'est aussi 1,5 s de cooldown qu'il ne regagne pas.",
     "Q raté : il a peu de dégâts sans lui. Avance, roquettes sur lui, puis recule avant le Q suivant (5,5 s au rang 1).",
-    "Il blinke vers toi pour trade au Transfert arcanique : c'est sa fuite. Zap !, Pyromâcheurs derrière lui, autos : il n'a plus que Saut éclair pour repartir.",
+    "Il blinke vers toi pour trader au Transfert arcanique : c'est sa fuite. Zap !, Pyromâcheurs derrière lui, autos : il n'a plus que Saut éclair pour repartir.",
     "Ne trade pas avec la marque de Flux essentiel sur toi : sa prochaine auto ou son Q la fait exploser."
   ],
   "killWindow": [
@@ -73,7 +73,7 @@
   ],
   "quiz": [
     {
-      "q": "Ezreal blinke vers toi au Transfert arcanique pour trade. Que fais-tu ?",
+      "q": "Ezreal blinke vers toi au Transfert arcanique pour trader. Que fais-tu ?",
       "a": "Tu punis : c'était sa fuite, 26 s au rang 1, moins 1,5 s par Q qui touche. Zap !, Pyromâcheurs derrière lui, autos."
     },
     {

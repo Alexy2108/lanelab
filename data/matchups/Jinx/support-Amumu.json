@@ -31,7 +31,7 @@
     ],
     "mid": [
       "Niveau 6 : Malédiction d'Amumu (R), 550 de rayon, 1,5 s d'étourdissement, 150 s de cooldown au rang 1. Il arrive par une bandelette ou au Saut éclair. Reste à distance de ton support : un ultime sur vous deux perd la lane.",
-      "Si la première bandelette te touche, tu ne peux plus rien lancer avant la fin de la chaîne. Tout se joue avant : un sbire entre vous, et Saut éclair gardé pour sortir de sa zone s'il arrive sur toi à pied ou au Saut éclair.",
+      "Si la première bandelette te touche, la chaîne d'étourdissements te laisse à peine le temps de réagir. Tout se joue avant : un sbire entre vous, et Saut éclair gardé pour sortir de sa zone s'il arrive sur toi à pied ou au Saut éclair.",
       "Avec son jungler, ses étourdissements suffisent pour un plongeon sous ta tour. Vague sous ta tour et Amumu hors de vue : reste derrière la tour, pas devant, et garde tes sbires entre le buisson et toi.",
       "Dragon : il attend dans le brouillard pour bandelette puis ultime sur le groupe. Entre derrière ta frontline, à l'écart de tes alliés, et tape aux roquettes de loin."
     ],
@@ -47,7 +47,7 @@
     "Trade perdu : taper Amumu au minigun quand il est sur toi. Désespoir et Colère te brûlent, il encaisse, et leur ADC tape sans réponse."
   ],
   "killWindow": [
-    "Deux bandelettes dépensées, leur ADC avancé : suis le contrôle de ton support sur l'ADC, Pyromâcheurs, Zap ! (W), autos. Amumu ne peut plus le rejoindre qu'à pied.",
+    "Deux bandelettes dépensées, leur ADC avancé : suis le contrôle de ton support sur l'ADC, Pyromâcheurs, Zap ! (W), autos. Amumu ne peut plus le rejoindre qu'à pied ou au Saut éclair.",
     "Il s'accroche à ton support : Pyromâcheurs sur ton support, là où Amumu arrive, puis tape leur ADC s'il avance pour suivre. Sur Amumu, tes dégâts sont perdus.",
     "Ultime lancé dans le vide ou loin de toi : 150 s au rang 1. C'est le moment de jouer en avant avec ton support, en comptant toujours ses bandelettes."
   ],
@@ -77,8 +77,8 @@
       "a": "Pyromâcheurs entre lui et toi, puis tu recules derrière d'autres sbires : il a une deuxième charge, qu'il peut lancer 3 s après la première."
     },
     {
-      "q": "Niveau 6 : pourquoi t'écarter de ton support ?",
-      "a": "Malédiction d'Amumu (R) étourdit 1,5 s tout ce qui est dans un rayon de 550 autour de lui. À deux dans la zone, personne ne peut répondre."
+      "q": "Niveau 6 : Amumu a son ultime et ton support farme à ton contact. Que fais-tu ?",
+      "a": "Tu t'écartes de ton support : Malédiction d'Amumu (R) étourdit 1,5 s tout ce qui est dans un rayon de 550 autour d'Amumu. À deux dans la zone, personne ne peut répondre."
     },
     {
       "q": "Quand peux-tu jouer en avant contre lui ?",
@@ -89,6 +89,7 @@
     "lol-wiki-amumu",
     "primera-espada-mobafire-jinx-26-06",
     "opgg-amumu-support-26-20",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "ugg-amumu-support-26-24"
   ]
 }

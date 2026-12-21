@@ -32,8 +32,8 @@
     ],
     "mid": [
       "Niveau 6 : Vision de désespoir (R), 120 s au rang 1. Elle part en ligne et s'accroche au premier champion touché. La zone grossit 3 s en te ralentissant de plus en plus, puis explose. Sur toi : écarte-toi de ton support et recule.",
-      "Il lance son ultime pour ouvrir l'all-in de son ADC ou un gank : une fois au ralenti, tu n'esquives plus la peur ni les mâchoires. Recule vers ta tour dès qu'il s'accroche, et garde Barrière pour l'explosion ou pour leur ADC.",
-      "Signature du Visionnaire (P) : un sort te marque 4 s, le suivant fait exploser sa signature sous toi, en zone. Ses Désastres partagent un cooldown : après l'un d'eux, c'est un Tourment qui arrive. Bouge tout de suite, loin de ton support.",
+      "Il lance son ultime pour ouvrir l'all-in de son ADC ou un gank : une fois au ralenti, tu esquives mal la peur et les mâchoires. Recule vers ta tour dès qu'il s'accroche, et garde Barrière pour l'explosion ou pour leur ADC.",
+      "Signature du Visionnaire (P) : un sort te marque 4 s, le suivant, souvent un Tourment, fait exploser sa signature sous toi, en zone. Après un sort reçu, bouge tout de suite, loin de ton support.",
       "Dragon : il poke l'entrée de la rivière de très loin et pose son œil dans le passage. Les sbires n'arrêtent pas son ultime, un champion oui : entre derrière ton support ou ton jungler, jamais en premier dans son axe."
     ],
     "late": [
@@ -44,7 +44,7 @@
   "trading": [
     "Bon trade : il vient de lancer un Désastre (10 s au rang 1 pour les trois). S'il avance pour une auto à 550, roquette sur lui à 625 et recule. Sinon, roquettes sur leur ADC à son prochain last-hit.",
     "Tourments disponibles : last-hit au minigun derrière un sbire, jamais dans son axe à découvert. La peur te fait fuir 1 s au rang 1, et leur ADC avance sur toi pendant ce temps.",
-    "Zap ! (W) porte à 1 450, plus loin que sa peur. Lance-le quand il sort de sa vague pour viser : au ralenti, fragile et sans dash, il devient la cible de ton support ou de ton jungler.",
+    "Zap ! (W) porte à 1 500, plus loin que sa peur (1 100). Lance-le quand il sort de sa vague pour viser : au ralenti, fragile et sans dash, il devient la cible de ton support ou de ton jungler.",
     "Trade perdu : rester dans Champ de lave pour un last-hit. Au ralenti dans la lave, Éclair enflammé et la peur sont bien plus durs à esquiver. Laisse le sbire et sors par le bord le plus proche."
   ],
   "killWindow": [
@@ -78,8 +78,8 @@
       "a": "12 s au rang 1 : peur, œil et mâchoires partagent le même cooldown. Avance aux roquettes sur lui ou sur leur ADC, et suis l'engage de ton support si l'Étang est parti aussi."
     },
     {
-      "q": "Pourquoi garder un sbire entre Hwei et toi, sans rester à son contact ?",
-      "a": "Feu dévastateur (QQ) et Visage effroyable (EQ) s'arrêtent au premier ennemi touché. Mais la boule de feu explose en zone autour du sbire : garde un pas d'écart."
+      "q": "Hwei a ses Désastres et ses Tourments prêts, ta vague arrive. Où te places-tu pour last-hit ?",
+      "a": "Derrière un sbire, à un pas de lui : Feu dévastateur (QQ) et Visage effroyable (EQ) s'arrêtent au premier ennemi touché, mais la boule de feu explose en zone autour du sbire."
     },
     {
       "q": "Vision de désespoir s'accroche à toi. Que fais-tu ?",
@@ -89,6 +89,7 @@
   "sources": [
     "lol-wiki-hwei",
     "ugg-hwei-support-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
   ]
 }

@@ -8,7 +8,7 @@
   "verdict": "Lane équilibrée : son poke s'esquive et son contrôle a un long cooldown, mais au 6 étourdissement puis ultime te tuent. 53,7 % sur 341 parties seulement.",
   "keys": [
     "Sphère au sol devant elle : sors de la ligne Syndra-sphère. Dispersion des faibles (E) la pousse et étourdit à travers tes sbires.",
-    "Ne t'arrête jamais deux fois au même endroit : Sphère noire (Q) tombe à 800 après une demi-seconde, toutes les 7 s.",
+    "Ne t'arrête jamais deux fois au même endroit : Sphère noire (Q) tombe à 800, 0,6 s après le lancer, toutes les 7 s.",
     "Dès son 6, à mi-PV, reste à plus de 675 d'elle : Déchaînement de puissance (R) est ciblé et ne s'esquive pas."
   ],
   "danger": "Sphère noire (Q) puis Dispersion des faibles (E) : 1,25 s d'étourdissement de loin, puis Déchaînement de puissance (R) au 6, plus fort avec les sphères déjà au sol.",
@@ -45,12 +45,12 @@
   "trading": [
     "Sphère noire esquivée : 7 s avant la suivante. Avance pour une roquette quand elle vient last-hit à 550, et recule avant le retour du sort.",
     "Dispersion lancée, même pour pousser : 17 s au rang 1 sans étourdissement ni repoussée. Tu peux jouer en avant, et ton support peut l'attraper.",
-    "Zap ! porte à 1 450, plus loin que tous ses sorts de lane. S'il touche, elle est ralentie 2 s : avance pour deux roquettes, puis reviens hors de ses 800.",
+    "Zap ! porte à 1 500, plus loin que tous ses sorts de lane. S'il touche, elle est ralentie 2 s : avance pour deux roquettes, puis reviens hors de ses 800.",
     "Trade perdu : prendre Sphère noire puis Force de la volonté coup sur coup. Elle gagne des éclats et du mana, et le ralentissement amène la sphère suivante. Après une touche, recule hors de portée."
   ],
   "killWindow": [
     "Dispersion ratée et pas de Saut éclair : suis le contrôle de ton support sur elle. Pyromâcheurs ! (E) sous elle, Zap !, autos. Fragile, sans dash, et le plus souvent sans Barrière.",
-    "Dispersion et ultime partis tous les deux : jusqu'à 120 s au rang 1 sans son combo qui tue. Joue la lane en avant et prends les plaques avec ton support.",
+    "Dispersion et ultime partis tous les deux : plus d'étourdissement pendant un peu moins de 17 s, et pas d'ultime pendant 120 s au rang 1. Joue en avant et prends les plaques avec ton support.",
     "Au 6 : elle recule à bas PV. Zap ! puis Super roquette de loin : sans dash, il lui faut Saut éclair ou un allié devant elle."
   ],
   "enemyPlan": "Syndra veut te toucher deux fois de suite pour empiler ses éclats : Sphère noire sur ton last-hit, puis Force de la volonté. Elle garde une sphère au sol entre vous pour la pousser avec Dispersion des faibles et étourdir ton support et toi. Au 6 : étourdissement, sphères, puis Déchaînement de puissance à 675. Elle veut te tuer d'un combo avant tes objets.",
@@ -83,13 +83,15 @@
       "a": "17 s au rang 1 sans étourdissement ni repoussée, et elle joue le plus souvent Téléportation, sans Barrière. Zap ! sur elle, puis all-in avec ton support."
     },
     {
-      "q": "Niveau 6, tu es à mi-PV. À quelle distance son ultime ne t'atteint-il plus ?",
-      "a": "À plus de 675 : Déchaînement de puissance est ciblé. Tes roquettes portent à 625 au rang 1, donc arrête de trader à mi-PV. À 725 au rang 5, tu la touches sans entrer dans sa portée."
+      "q": "Niveau 6, tu es à mi-PV et son ultime est prêt. Tu continues à poker aux roquettes ?",
+      "a": "Non. Au niveau 6, tes roquettes ne portent pas plus loin que Déchaînement de puissance (R), ciblé à 675 : chaque roquette te met à sa portée. Recule hors de ses 675. À 725 au rang 5, tu la toucheras sans y entrer."
     }
   ],
   "sources": [
     "lol-wiki-syndra",
     "opgg-syndra-adc-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx",
+    "wiki-syndra-scatter-the-weak"
   ]
 }

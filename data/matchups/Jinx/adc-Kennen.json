@@ -68,7 +68,7 @@
   ],
   "mistakes": [
     "Rendre les coups au minigun quand il sort de sa boule : pendant 5 s il tape bien plus vite, à 550 contre tes 525.",
-    "Lancer les Pyromâcheurs pour poke : 24 s de cooldown au rang 1, alors que Rush foudroyant revient 10 s après la fin de son effet.",
+    "Lancer les Pyromâcheurs pour poker : 24 s de cooldown au rang 1, alors que Rush foudroyant revient 10 s après la fin de son effet.",
     "Rester au contact de ton support après son niveau 6 : Maelström pose trois marques sur chacun de vous."
   ],
   "quiz": [
@@ -81,8 +81,8 @@
       "a": "La troisième étourdit 1,25 s : Shuriken, auto renforcée ou Surtension activée. Sors de sa portée, un sbire entre vous, jusqu'à ce que les marques tombent : 6 s après la dernière posée."
     },
     {
-      "q": "Niveau 6 : pourquoi t'écarter de ton support quand Kennen approche ?",
-      "a": "Maelström (R) frappe 3 s tout autour de lui et pose jusqu'à trois marques par cible. Au contact de ton support, vous prenez l'étourdissement tous les deux."
+      "q": "Niveau 6 : Kennen approche et ton support est à ton contact. Que fais-tu ?",
+      "a": "Tu t'écartes de ton support : Maelström (R) frappe 3 s tout autour de lui et pose jusqu'à trois marques par cible. Groupés, vous prenez l'étourdissement tous les deux."
     }
   ],
   "sources": [

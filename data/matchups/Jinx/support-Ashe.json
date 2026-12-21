@@ -37,18 +37,18 @@
     ],
     "late": [
       "En teamfight, elle ouvre de très loin à la Flèche, puis Salve en boucle ralentit ton équipe. Reste derrière ta frontline, hors de sa ligne de tir, et garde Saut éclair pour te replacer après un étourdissement.",
-      "Sans dash, elle meurt dès qu'on l'atteint. Quand ton équipe arrive sur elle : Zap ! (W), Pyromâcheurs ! (E) devant elle, roquettes. Sa mort lance Enthousiasme ! (P)."
+      "Sans dash, elle meurt vite dès qu'on l'atteint. Quand ton équipe arrive sur elle : Zap ! (W), Pyromâcheurs ! (E) devant elle, roquettes. Sa mort lance Enthousiasme ! (P)."
     ]
   },
   "trading": [
     "Salve vient de partir : avance, roquettes sur leur ADC ou sur elle. Au rang 1, tu as 18 s. Plus tard dans la lane, quelques secondes seulement.",
     "Elle avance pour une auto à 600 : roquette en réponse, puis recule. Ne reste pas dans sa portée : chaque auto te ralentit, et leur ADC en profite pour avancer.",
-    "Zap ! porte à 1 450, plus loin que Salve. Quand elle recule après son poke, ralentis-la : ton support a le temps de l'atteindre.",
+    "Zap ! porte à 1 500, plus loin que Salve (1 200). Quand elle recule après son poke, ralentis-la : ton support a le temps de l'atteindre.",
     "Trade perdu : échanger au minigun dans ses 600 pendant que leur ADC tape aussi. Avec son ralentissement, tu ne sors plus du trade quand tu le décides."
   ],
   "killWindow": [
     "Avant le 6 : ni contrôle dur ni dash. Ton support l'attrape : Pyromâcheurs sur elle, Zap !, roquettes. Elle joue le plus souvent Soins (op.gg, u.gg) : garde de quoi finir après ce soin.",
-    "Flèche lancée ou ratée : 100 s au rang 1 sans engage. Joue en avant avec ton support, il ne leur reste que le ralentissement d'Ashe.",
+    "Flèche lancée ou ratée : 100 s au rang 1 sans engage. Joue en avant avec ton support : Ashe n'a plus que ses ralentissements.",
     "Niveau 6 : elle recule à bas PV en ligne droite. Zap ! pour la ralentir et la révéler, puis Super roquette de la mort ! (R) de loin."
   ],
   "enemyPlan": "Ashe support te harcèle sans prendre de risque : Salve à chaque cooldown dès que tu sors de tes sbires, autos à 600 qui ralentissent, et le Rapace pour surveiller ton jungler. Elle veut te garder à bas PV et au ralenti pour que son ADC ou son jungler t'atteigne. Dès le 6, elle cherche la Flèche de cristal sur toi ou sur ton support pour ouvrir le kill.",
@@ -73,8 +73,8 @@
   ],
   "quiz": [
     {
-      "q": "Pourquoi rester derrière une rangée de sbires contre Ashe support ?",
-      "a": "Chaque flèche de Salve (W) s'arrête au premier ennemi touché. Sur le côté de la vague, le cône te touche et te ralentit."
+      "q": "Salve (W) est prête et un sbire meurt sur le côté de ta vague. Tu vas le last-hit ?",
+      "a": "Non, reste derrière une rangée de sbires : chaque flèche de Salve s'arrête au premier ennemi touché. Sur le côté, le cône te touche et te ralentit pour leur ADC."
     },
     {
       "q": "Niveau 6, Ashe disparaît de ta vue. Où te places-tu ?",
@@ -90,6 +90,7 @@
     "ugg-ashe-support-26-24",
     "opgg-ashe-support-26-20",
     "wiki-jinx-switcheroo",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
   ]
 }

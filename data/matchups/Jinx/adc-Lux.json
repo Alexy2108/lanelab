@@ -28,12 +28,12 @@
       "Niveau 1 : elle prend Anomalie radieuse (E), une zone à 1 100 qui ralentit et explose quand elle la relance, au plus tard après 5 s. Sors-en par le côté. Si un sort te touche, recule hors de ses 550 : son auto déclenche Illumination (P).",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : elle pousse plus vite que toi à l'Anomalie. Au 2, elle ajoute Entrave de lumière (Q). Recule derrière deux sbires si elle a le niveau avant toi.",
       "Elle monte l'Anomalie en premier et pousse chaque vague avec : attends-toi à farmer sous ta tour. Last-hit au minigun, roquettes sur les sbires groupés, et garde tes PV plutôt qu'un sbire.",
-      "Quand elle avance à 550 pour un last-hit ou une auto sur toi, elle entre presque à portée de roquettes (625). C'est le seul moment où tu la touches sans Zap ! (W) : roquette, puis reviens derrière tes sbires."
+      "Quand elle avance à 550 pour une auto sur toi, elle entre à portée de tes roquettes (625). C'est le seul moment où tu la touches sans Zap ! (W) : roquette, puis reviens derrière tes sbires."
     ],
     "mid": [
       "Niveau 6 : Éclat final (R) se charge 1 s, traverse sbires et champions et te révèle. À mi-PV, quitte la ligne entre elle et toi ou rentre. Garde Barrière pour le rayon, pas pour le poke.",
       "Son ultime n'a que 60 s de cooldown au rang 1 : elle l'a à presque chaque trade. Lancé sur la vague ou raté, tu as une minute pour jouer en avant avec ton support.",
-      "Sur op.gg, elle joue Téléportation dans 43 % des parties et Barrière dans 34 %. Regarde au chargement : avec Téléportation, rien ne la sauve d'un all-in, mais elle revient vite en lane après un retour.",
+      "Sur op.gg, elle joue Téléportation dans 43 % des parties et Barrière dans 34 %. Regarde au chargement : avec Téléportation, elle n'a pas de Barrière contre ton all-in, mais elle revient vite en lane après un retour.",
       "Dragon : elle tient l'entrée de la rivière avec Entrave et Anomalie depuis le brouillard. Laisse ton support ou ton jungler entrer en premier : l'Entrave s'arrête après deux cibles touchées."
     ],
     "late": [
@@ -44,8 +44,8 @@
   },
   "trading": [
     "Anomalie lancée sur la vague : 10 s au rang 1, 8 s au rang 5. Sans elle, il ne lui reste que l'Entrave : avance derrière deux sbires et roquette quand elle vient last-hit.",
-    "Entrave ratée : un peu moins de 10 s sans contrôle. C'est le seul moment pour trade pour de bon : roquettes, Zap !, et all-in avec ton support si elle n'a plus Saut éclair.",
-    "Zap ! porte à 1 450, plus loin que tous ses sorts de lane. Tire quand elle s'arrête pour lancer un sort : s'il touche, elle est ralentie 2 s, avance pour deux roquettes.",
+    "Entrave ratée : un peu moins de 10 s sans contrôle. C'est le seul moment pour trader pour de bon : roquettes, Zap !, et all-in avec ton support si elle n'a plus Saut éclair.",
+    "Zap ! porte à 1 500 (wiki), plus loin que tous ses sorts de lane. Tire quand elle s'arrête pour lancer un sort : s'il touche, elle est ralentie 2 s, avance pour deux roquettes.",
     "Trade perdu : sortir de tes sbires pour une roquette quand l'Entrave est disponible. Pour tirer à 625, tu entres dans la portée de tous ses sorts, à découvert."
   ],
   "killWindow": [
@@ -83,14 +83,15 @@
       "a": "Tu rentres, ou tu quittes la ligne entre elle et toi : Éclat final se charge 1 s, traverse sbires et alliés et part de très loin. Il revient toutes les 60 s au rang 1."
     },
     {
-      "q": "Pourquoi deux sbires, et pas un, entre Lux et toi ?",
-      "a": "Entrave de lumière (Q) immobilise les deux premiers ennemis touchés : derrière un seul sbire, tu es la deuxième cible. Derrière deux, elle s'arrête sur eux."
+      "q": "Entrave de lumière (Q) est prête, un seul sbire entre Lux et toi, et une roquette sur elle est possible. Tu tires ?",
+      "a": "Non. L'Entrave immobilise les deux premiers ennemis touchés : derrière un seul sbire, tu es la deuxième cible. Attends d'être derrière deux sbires, ou que l'Entrave parte."
     }
   ],
   "sources": [
     "lol-wiki-lux",
     "wiki-lux-light-binding",
     "opgg-lux-adc-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
   ]
 }

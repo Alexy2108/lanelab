@@ -9,9 +9,9 @@
   "keys": [
     "Reste au milieu de la lane, loin des murs : Charge héroïque (E) contre un terrain étourdit 1,6 s au rang 1.",
     "Marche sur son écu quand il retombe au sol : tu le détruis, et elle perd le bouclier d'Ambassadrice de fer (P).",
-    "Verdict de la gardienne (R) chargé te renvoie vers ta base : lance Panique (R) à 850, loin d'elle."
+    "Verdict de la gardienne (R) chargé porte loin et te renvoie vers ta base : sous Panique (R), sors de sa ligne quand elle charge."
   ],
-  "danger": "Charge héroïque (E) : ciblée, elle te pousse sur 400 unités. Contre un mur, 1,6 s d'étourdissement au rang 1, puis Commotion (Q) et son ADC. Sans dash, tu restes au mur.",
+  "danger": "Charge héroïque (E) : ciblée, elle te pousse jusqu'à 400. Contre un mur, 1,6 s d'étourdissement au rang 1, puis Commotion (Q) et son ADC. Sans dash, tu restes au mur.",
   "window": "Charge héroïque partie : un peu moins de 14 s au rang 1 sans engage. Sors d'Embuscade (Q) sur son ADC, côté lane, loin des murs et loin de Poppy.",
   "setup": {
     "runes": "lethal-tempo",
@@ -30,10 +30,10 @@
       "Tes sbires ne te couvrent pas : sa charge est ciblée. Ta protection, c'est la distance et l'absence de mur dans ton dos. Sous Embuscade, elle ne peut pas te cibler tant qu'elle ne te voit pas."
     ],
     "mid": [
-      "Niveau 6 : Verdict de la gardienne (R). Relâché tout de suite, il projette en l'air 1 s autour d'elle. Chargé au moins 0,5 s, il te renvoie très loin vers ta base, hors du fight. 140 s de cooldown au rang 1.",
+      "Niveau 6 : Verdict de la gardienne (R). Relâché tout de suite, il projette en l'air 1 s devant elle. Chargé au moins 0,5 s, il te renvoie très loin vers ta base, hors du fight. 140 s de cooldown au rang 1.",
       "Ton 6 : elle garde son ultime pour ton entrée sur l'ADC. Ne sors pas d'Embuscade à côté d'elle : Panique (R) à 850 de portée, de l'autre côté de l'ADC. Si elle commence à charger son marteau, sors de sa ligne.",
-      "Présence immuable (W) arrête les ruées autour d'elle : sans dash, tu n'as rien à craindre. Mais si ton support engage par une ruée (Leona, Alistar, Rakan), ne le suis que quand ce W est parti : long cooldown.",
-      "Dragons : la rivière et la fosse sont bordées de murs. Reste sous Embuscade à distance des parois et attends sa charge sur quelqu'un d'autre avant de sortir. Si elle roam, son ADC reste sans aide : Embuscade, Panique."
+      "Présence immuable (W) n'arrête que les ruées, pas toi, mais ses 40 % de vitesse l'amènent à portée de charge. Si ton support engage par une ruée (Leona, Alistar, Rakan), suis-le quand ce W est parti.",
+      "Dragons : la rivière et la fosse sont bordées de murs. Reste sous Embuscade à distance des parois et attends sa charge sur quelqu'un d'autre avant de sortir. Si elle part en roam, son ADC reste sans aide : Embuscade, Panique."
     ],
     "late": [
       "En teamfight, elle garde Charge héroïque et son ultime pour celui qui plonge sur son carry. Sors d'Embuscade loin d'elle, Panique à 850 : tu n'as pas besoin d'entrer dans ses 475 de portée.",
@@ -49,9 +49,9 @@
   ],
   "killWindow": [
     "Niveaux 3 à 5 : charge partie ou ratée, Poppy loin de son ADC. Embuscade, sors sur l'ADC, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
-    "Niveau 6 : ultime de Poppy parti ou Poppy en roam. Embuscade par le flanc, Panique à 850 de portée : elle n'a ni bouclier ni soin à donner à son ADC."
+    "Niveau 6 : ultime de Poppy parti ou Poppy en roam. Embuscade par le flanc, Panique à 850 de portée : elle n'a aucun bouclier à donner à son ADC, au plus Soins si elle l'a pris."
   ],
-  "enemyPlan": "Poppy veut te trouver près d'un mur : Charge héroïque t'y pousse, étourdissement, Commotion, et son ADC finit avec l'Embrasement. Elle poke avec l'auto à distance de son écu, puis le ramasse pour son bouclier. Au 6, elle garde Verdict de la gardienne pour ton entrée : en l'air sur place, ou très loin vers ta base. Si elle roam, son ADC reste sans protection.",
+  "enemyPlan": "Poppy veut te trouver près d'un mur : Charge héroïque t'y pousse, étourdissement, Commotion, Embrasement, et son ADC finit. Elle poke avec l'auto à distance de son écu, puis le ramasse pour son bouclier. Au 6, elle garde Verdict de la gardienne pour ton entrée : en l'air sur place, ou très loin vers ta base. Si elle part en roam, son ADC reste seul.",
   "track": [
     {
       "key": "E",
@@ -73,16 +73,16 @@
   ],
   "quiz": [
     {
-      "q": "Pourquoi rester au milieu de la lane contre Poppy ?",
-      "a": "Charge héroïque (E) te pousse sur 400 unités. Si tu heurtes un mur, c'est 1,6 s d'étourdissement au rang 1. Sans mur derrière toi, elle te déplace seulement."
+      "q": "Charge héroïque (E) est prête et un sbire à last-hit meurt le long du mur de la lane. Tu y vas ?",
+      "a": "Non. Sa charge te pousse jusqu'à 400 unités : contre le mur, 1,6 s d'étourdissement au rang 1 et son ADC te tue. Laisse le sbire, ou attends que la charge parte sur quelqu'un d'autre."
     },
     {
       "q": "Son écu retombe à côté de toi après son auto à distance. Que fais-tu ?",
       "a": "Tu marches dessus : un champion ennemi le détruit en passant dessus (wiki), et elle ne récupère pas le bouclier d'Ambassadrice de fer."
     },
     {
-      "q": "Présence immuable (W) est-elle un danger pour toi ?",
-      "a": "Non : elle arrête les ruées, et tu n'as pas de dash. Mais elle arrête celle de ton support. S'il engage par une ruée, attends que ce W soit parti avant de le suivre."
+      "q": "Ton support veut engager par une ruée sur leur ADC, Poppy à côté. Tu le suis ?",
+      "a": "Pas tant que Présence immuable (W) est disponible : elle arrête sa ruée et le laisse sans contrôle. Attends qu'elle la lance, puis suis-le. Toi, sans dash, l'aura ne t'arrête pas."
     }
   ],
   "sources": [
@@ -90,6 +90,7 @@
     "lol-wiki-poppy",
     "wiki-poppy-heroic-charge",
     "wiki-poppy-keepers-verdict",
-    "opgg-poppy-support-26-24"
+    "opgg-poppy-support-26-24",
+    "wiki-poppy-steadfast-presence"
   ]
 }

@@ -26,7 +26,7 @@
   "phases": {
     "early": [
       "Niveau 1 : elle prend Barrage lumineux (Q), 950 de portée contre 625 pour tes roquettes. Tu ne gagnes pas le poke : last-hit au minigun, et sors de la zone dès que la salve part, chaque coup évité compte.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, elle ajoute Piège solaire (E). L'orbe traverse la vague, son centre enracine, et plus il a volé loin, plus l'enracinement dure. Esquive par le côté.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, elle ajoute Piège solaire (E). Le centre de l'orbe enracine, et plus il a volé loin, plus l'enracinement dure. Esquive par le côté.",
       "Niveau 3 : Réfutation (W). La nova détruit les projectiles ennemis pendant 0,75 s, donne bouclier et vitesse à Mel et aux alliés qu'elle touche, puis te renvoie de petits projectiles. Arrête de tirer le temps qu'elle passe.",
       "Chaque sort lui charge 3 projectiles de plus sur sa prochaine auto, jusqu'à 9, pendant 5 s. Après ses sorts, elle avance pour la placer à 550 : recule d'un pas, puis roquette sur elle une fois l'auto tirée."
     ],
@@ -43,7 +43,7 @@
   },
   "trading": [
     "Bon trade : Barrage lumineux (Q) et Piège solaire (E) viennent de partir, 10 s et 11 s au rang 1. Laisse passer son auto chargée, puis avance : roquettes sur elle à 625, hors de ses 550.",
-    "Zap ! (W) porte à 1 450, plus loin que tous ses sorts. Si elle le bloque avec Réfutation (W), l'échange est pour toi : 8 s de cooldown contre 30 s au rang 1.",
+    "Zap ! (W) porte à 1 500, plus loin que tous ses sorts. Si elle le bloque avec Réfutation (W), l'échange est pour toi : 8 s de cooldown contre 30 s au rang 1.",
     "Trade perdu : rester à 950 d'elle pour un last-hit quand Barrage lumineux est prêt. Elle te touche sans risque, et une salve qui touche un champion réduit son cooldown.",
     "Ne tire pas dans la nova : chaque projectile détruit est stocké, jusqu'à 7 par source, puis renvoyé sur toi en petit projectile. Attends 0,75 s et reprends."
   ],
@@ -93,6 +93,7 @@
     "opgg-mel-adc-26-24",
     "skill-capped-mel-adc-26-24",
     "metabot-mel-tips-bot-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
   ]
 }

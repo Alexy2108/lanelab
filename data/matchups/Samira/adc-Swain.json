@@ -7,12 +7,12 @@
   "difficulty": 3,
   "verdict": "Équilibré en lane : Swain est fragile et sans dash avant le 6, puis son ultime gagne les combats longs. 46,9 % sur peu de parties : prends ton avance tôt.",
   "keys": [
-    "Force les niveaux 2 à 5 avec ton support : avant son ultime, Swain n'a que Capture (E) pour se défendre.",
+    "Force les niveaux 2 à 5 avec ton support : avant son ultime, Swain n'a que Capture (E) comme contrôle dur.",
     "Pas de côté ou Tourbillon de lame (W) sur Capture : l'onde enracine au retour, et l'attraction coupe ta Gâchette.",
     "Après le 6, pas de combat long dans Incarnation démoniaque (R) : sors du cercle, reviens quand elle est finie."
   ],
   "danger": "Te battre dans Incarnation démoniaque (R) : il draine tout dans un cercle de 650 et se soigne tant que tu restes. Puis Capture (E) t'attire et coupe ta Gâchette.",
-  "window": "Avant le 6 : Capture ratée ou détruite, 12 s au rang 1 sans contrôle dur. Après le 6 : son ultime en cooldown (120 s, démarre au lancement) et Capture partie.",
+  "window": "Avant le 6 : Capture ratée ou détruite, un peu moins de 12 s au rang 1 sans contrôle dur. Après le 6 : son ultime en cooldown (120 s dès le lancement) et Capture partie.",
   "setup": {
     "runes": "conqueror-resolve",
     "summoners": ["flash", "barrier"],
@@ -22,7 +22,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il tape à 525, toi à 500. Poigne mortifère (Q) part en cône, traverse tes sbires et fait plus mal de près, quand plusieurs traits te touchent. Farm au Panache (Q) et punis-le aux autos quand elle est en cooldown.",
+      "Niveau 1 : il tape à 525, toi à 500, et commence le plus souvent par Capture (E) (op.gg). Au 2, Poigne mortifère (Q) part en cône, traverse tes sbires et fait plus mal de près. Punis-le aux autos quand elle est en cooldown.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : c'est ton meilleur moment. Si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto : Swain n'a aucun dash et il est fragile avant le 6.",
       "Capture (E) va jusqu'à 850, revient et explose sur le premier ennemi touché, sbire compris : racine de 1,5 s autour, puis il t'attire. Sors de la ligne par le côté, te cacher derrière un sbire ne suffit pas.",
       "Niveau 3 : Tourbillon de lame (W) détruit l'onde de Capture quand elle passe sur toi. Capture partie, il ne lui reste que le ralentissement d'Œil de l'empire (W) : entre, et prends ton avance avant son niveau 6."
@@ -40,18 +40,18 @@
   },
   "trading": [
     "Poigne mortifère vient de partir : avance pour auto, Q, auto, puis recule. Ne viens jamais au contact quand elle est disponible : de près, tous les traits te touchent.",
-    "Capture vient de rater : 12 s au rang 1. Avant le 6, c'est un all-in avec ton support. Après le 6, c'est un trade court : il garde son ultime pour répondre.",
-    "Sous la racine, ta Charge sauvage est bloquée mais Saut éclair fonctionne : lancé avant sa réactivation, il évite l'attraction vers lui et son support.",
+    "Capture vient de rater : un peu moins de 12 s au rang 1. Avant le 6, c'est un all-in avec ton support. Après le 6, c'est un trade court : il garde son ultime pour répondre.",
+    "Sous la racine, ta Charge sauvage est bloquée mais Saut éclair fonctionne : garde-le pour sortir de leur zone avant le burst de son duo.",
     "L'Œil de l'empire et l'attraction de Capture lui donnent un fragment d'âme : soin et PV max en plus. Chaque sort esquivé le garde fragile plus longtemps."
   ],
   "killWindow": [
     "Niveaux 2 à 5 : Capture partie ou détruite, ton support le contrôle. Auto, Charge sauvage, Panache, auto. Sans dash, il ne lui reste que Saut éclair.",
-    "Niveau 6 et plus : son ultime en cooldown, Capture partie, rang S monté. Gâchette pendant ta ruée, Barrière gardée. S'il a encore son ultime, ne lance l'all-in que sur une cible déjà sous mi-vie."
+    "Niveau 6 et plus : son ultime en cooldown, Capture partie, rang S monté. Gâchette pendant ta ruée, Barrière gardée. S'il a encore son ultime, ne lance l'all-in que sur une cible déjà à bas PV."
   ],
   "enemyPlan": "Swain veut farmer jusqu'au niveau 6 avec Poigne mortifère et son Œil, sans te laisser d'all-in gratuit. Il garde Capture pour le moment où tu avances : racine, attraction, puis tout son duo sur toi. Au 6, il veut que tu viennes au contact : il lance son ultime, te draine pendant ta Gâchette et gagne le combat long.",
   "track": [
     { "key": "R", "why": "Drain et soin dans un cercle de 650. En cooldown (120 s, démarré au lancement), il redevient fragile : c'est ta fenêtre." },
-    { "key": "E", "why": "Racine puis attraction : son seul sort qui coupe ta Gâchette. Partie dans le vide, 12 s au rang 1 pour entrer." },
+    { "key": "E", "why": "Racine puis attraction : son seul sort qui coupe ta Gâchette. Partie dans le vide, un peu moins de 12 s au rang 1 pour entrer." },
     { "key": "Q", "why": "Fait très mal de près. En cooldown, tu peux avancer pour quelques autos sans prendre tous les traits." }
   ],
   "mistakes": [
@@ -60,7 +60,7 @@
     "Te cacher derrière un sbire contre Capture : l'onde explose au retour sur le premier ennemi touché et enracine autour."
   ],
   "quiz": [
-    { "q": "Quand gagnes-tu la lane contre un Swain ADC ?", "a": "Aux niveaux 2 à 5, avec ton support : il est fragile, sans dash, et n'a que Capture pour se défendre. S'il arrive au 6 à égalité, son ultime gagne les combats longs." },
+    { "q": "Niveau 4, Swain vient de rater Capture (E) et ton support a un engage. Que fais-tu ?", "a": "Tu forces l'all-in avec ton support : avant le 6, il est fragile, sans dash, et sans Capture il n'a plus de contrôle dur. S'il arrive au 6 à égalité, son ultime gagne les combats longs." },
     { "q": "Swain lance Incarnation démoniaque (R) en plein 2v2. Que fais-tu ?", "a": "Si personne n'est proche du kill, tu sors du cercle (650) avec ton support : la forme s'éteint quand il ne draine plus de champion. Son cooldown de 120 s tourne déjà : reviens juste après." },
     { "q": "Capture (E) te dépasse et revient. Comment l'éviter ?", "a": "Pas de côté hors de la ligne, ou Tourbillon de lame (W) quand l'onde passe sur toi. Elle explose au retour sur le premier ennemi touché et enracine 1,5 s autour." }
   ],
@@ -69,6 +69,8 @@
     "lolalytics-emerald-plus",
     "lol-wiki-swain",
     "turbosmurfs-swain-counters-26-21",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "wiki-swain-nevermove",
+    "opgg-swain-adc-26-24"
   ]
 }

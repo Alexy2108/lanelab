@@ -8,7 +8,7 @@
   "verdict": "Elle poke de plus loin que ton minigun, mais ton winrate reste proche de ta moyenne (51 %) : sa racine se bloque derrière tes sbires, et elle n'a aucun dash.",
   "keys": [
     "Dernière étreinte (W) s'arrête au premier ennemi touché : reste derrière tes sbires. Accrochée près de toi, écarte-toi.",
-    "Pas d'échange d'autos : elle tape à 600. Roquette sur elle quand elle avance pour poke, juste après son auto.",
+    "Pas d'échange d'autos : elle tape à 600. Roquette sur elle quand elle avance pour poker, juste après son auto.",
     "Dernière étreinte partie : 11 s sans racine. All-in avec ton support, sur Senna si elle est devant."
   ],
   "danger": "Dernière étreinte (W) qui te touche : 1 s plus tard, enracinement (1,25 s au rang 1) pour toi et ceux qui t'entourent. Ses autos et Ombre perforante (Q) suivent.",
@@ -32,7 +32,7 @@
     "mid": [
       "Niveau 6 : Ténèbres aveuglantes (R) traverse la carte après 1 s d'incantation, blesse au centre et donne un bouclier à ses alliés. Leur ADC bas peut encore être sauvé de n'importe où.",
       "Malédiction de la Brume noire (E) la camoufle, avec les alliés qui entrent dans la brume, et les rend plus rapides. Senna disparaît en lane : recule vers tes sbires, un gank peut suivre.",
-      "Elle s'avance pour ramasser une âme de la Brume ou pour poke ton support : elle s'éloigne de son ADC. Roquette sur elle, et Zap ! (W) si elle recule.",
+      "Elle s'avance pour ramasser une âme de la Brume ou pour poker ton support : elle s'éloigne de son ADC. Roquette sur elle, et Zap ! (W) si elle recule.",
       "Dragon : Dernière étreinte enracine tous les ennemis autour de sa cible. Avance derrière ton support mais à distance de lui, pour ne pas prendre la racine avec lui."
     ],
     "late": [
@@ -76,7 +76,7 @@
       "a": "Tu t'éloignes de lui tout de suite : 1 s plus tard, elle enracine ton support et ceux de ton équipe autour de lui, toi aussi."
     },
     {
-      "q": "Senna avance pour poke ton support depuis 600. Que fais-tu ?",
+      "q": "Senna avance pour poker ton support depuis 600. Que fais-tu ?",
       "a": "Roquette sur elle juste après son auto, puis tu recules. Elle n'a aucun dash, et son auto part lentement en début de partie."
     },
     {

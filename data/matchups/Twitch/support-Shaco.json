@@ -28,7 +28,7 @@
     ],
     "mid": [
       "Niveau 6 : Hallucination (R) crée un double. À sa mort, il explose et lâche trois mini-boîtes qui effraient 1 s (wiki). Ne tue pas le double à ton contact : recule, ou tire dessus de loin.",
-      "Avant un dragon ou les larves du Néant, il truffe la rivière et ses buissons de boîtes : c'est ton chemin de flanc sous Embuscade. Passe par un chemin ouvert, ou derrière un allié qui a le Brouilleur oraculaire.",
+      "Avant un dragon ou les larves du Néant, il truffe la rivière et ses buissons de boîtes, là où tu sortirais d'Embuscade (Fear The Jester). Passe par un chemin ouvert, ou derrière un allié qui a le Brouilleur oraculaire.",
       "Ton 6 : leur ADC en milieu de lane, loin des buissons. Embuscade (Q) par le côté ouvert, Panique (R) à 850 de portée : tu tires de bien plus loin que les 300 unités de détection d'une boîte (wiki).",
       "Shaco support prend souvent Fatigue (Fear The Jester). S'il te la met pendant Panique, recule hors de portée de leur ADC et reviens tirer quand elle s'arrête : ne force pas le kill sous Fatigue."
     ],
@@ -63,14 +63,14 @@
     }
   ],
   "mistakes": [
-    "Entrer dans un buisson sans vision pour flanquer sous Embuscade : c'est là que ses boîtes t'attendent.",
+    "Sortir d'Embuscade dans un buisson sans vision pour flanquer : c'est là que ses boîtes t'attendent.",
     "Poursuivre un Shaco qui recule : il te mène sur ses boîtes, et leur ADC te finit pendant la peur.",
     "Tuer son double à ton contact : explosion, puis trois mini-boîtes qui effraient."
   ],
   "quiz": [
     {
-      "q": "Shaco empoisonné disparaît avec Tromperie (Q). Est-il à l'abri ?",
-      "a": "Non. Contamination (E) touche les ennemis empoisonnés jusqu'à 1200 unités sans que tu les voies. Lance-la avant que le poison retombe, 6 s après ta dernière auto."
+      "q": "Shaco, empoisonné et presque mort, disparaît avec Tromperie (Q). Que fais-tu ?",
+      "a": "Contamination (E) tout de suite : elle touche les ennemis empoisonnés jusqu'à 1200 unités sans que tu les voies. Lance-la avant que le poison retombe, 6 s après ta dernière auto."
     },
     {
       "q": "Par où flanquer sous Embuscade (Q) avant un dragon contre Shaco ?",
@@ -85,6 +85,7 @@
     "lolalytics-emerald-plus",
     "lol-wiki-shaco",
     "wiki-shaco-jack-in-the-box",
-    "fearthejester-mobafire-shaco-support-26-22"
+    "fearthejester-mobafire-shaco-support-26-22",
+    "opgg-shaco-support-26-24"
   ]
 }

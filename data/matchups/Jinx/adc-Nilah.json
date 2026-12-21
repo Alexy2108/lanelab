@@ -28,7 +28,7 @@
       "Niveau 1 : elle tape à 225 et farme avec Lame fluide (Q), une ligne à 600 qui traverse la vague. Reste à portée de roquettes (625), hors de l'axe de tes sbires, et touche-la à chaque sbire qu'elle vient chercher.",
       "Lame fluide qui touche lui donne 125 de portée et de la vitesse d'attaque pendant 4 s : c'est son moment pour avancer. Recule d'un pas pendant ces 4 s, puis reprends ton poke. Le sort revient toutes les 4 s.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : chaque sbire qu'elle tue rend à Nilah et à son support la moitié de l'expérience perdue en la partageant. Pousse aux roquettes, refuse-lui des last-hits.",
-      "Niveau 3 : Torrent (E) la fait traverser une cible à 550, sbire ou champion, avec deux charges. Ne reste pas juste derrière un sbire avancé. Si son support est un engage, prends Pyromâcheurs ! (E) dès le niveau 2."
+      "Niveau 2 : Torrent (E), deux charges, la fait foncer sur un sbire ou un champion à 550. Voile de liesse (W) arrive au 3. Ne reste pas derrière un sbire avancé. Si son support est un engage, prends Pyromâcheurs ! (E) dès le niveau 2."
     ],
     "mid": [
       "Niveau 6, souvent avant toi : Torrent, Apothéose (R) qui t'attire vers elle au bout d'une seconde, Lame fluide et autos, pendant que Voile de liesse (W) esquive les tiennes. Garde Fatigue pour ce moment, recule dès qu'elle passe ta vague.",
@@ -69,7 +69,7 @@
   "mistakes": [
     "Rester en avant au niveau 5 quand elle passe 6 la première : son passif lui donne de l'avance. Recule dès qu'elle prend le niveau, jusqu'à ton propre 6.",
     "Continuer à tirer sur elle pendant Voile de liesse au lieu de reculer : 2,25 s d'autos perdues pendant qu'elle te tape.",
-    "Lancer Pyromâcheurs pour poke : sans eux, rien n'arrête son Torrent, et ils ont 24 s de cooldown au rang 1."
+    "Lancer Pyromâcheurs pour poker : sans eux, rien n'arrête son Torrent, et ils ont 24 s de cooldown au rang 1."
   ],
   "quiz": [
     {
@@ -77,8 +77,8 @@
       "a": "Tu recules : pendant 2,25 s elle esquive toutes tes autos. Zap ! passe encore. Tu reprends quand la brume tombe : le Voile a 26 s de cooldown au rang 1."
     },
     {
-      "q": "Pourquoi Nilah a-t-elle souvent le niveau 6 avant toi ?",
-      "a": "À chaque sbire qu'elle tue, son passif lui rend, à elle et à son allié le plus proche, la moitié de l'expérience perdue en la partageant. Si elle passe 6 la première, recule jusqu'à ton propre 6."
+      "q": "Fin du niveau 5 : Nilah passe 6 avant toi. Que fais-tu ?",
+      "a": "Tu recules jusqu'à ton propre 6 : avec Apothéose, elle gagne l'all-in. Son passif lui rend, à elle et à son allié le plus proche, la moitié de l'expérience perdue en la partageant."
     },
     {
       "q": "Elle traverse ta vague avec Torrent et arrive sur toi. Ta réponse ?",
@@ -90,6 +90,7 @@
     "lol-wiki-nilah",
     "wiki-nilah-slipstream",
     "mobalytics-counter-nilah",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lolalytics-nilah-bottom-26-24"
   ]
 }

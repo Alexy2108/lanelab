@@ -68,14 +68,14 @@
       "W",
       "E"
     ],
-    "note": "Niveau 2 : W par défaut, pour poke et ralentir. Prends E au niveau 2 contre une botlane qui all-in tôt (Leona, Nautilus, Rell, Draven) ou pour suivre l'engage de ton support. Max Q (portée des roquettes, vitesse du minigun), puis W, puis E."
+    "note": "Niveau 2 : W par défaut, pour poker et ralentir. Prends E au niveau 2 contre une botlane qui all-in tôt (Leona, Nautilus, Rell, Draven) ou pour suivre l'engage de ton support. Max Q (portée des roquettes, vitesse du minigun), puis W, puis E."
   },
   "combos": [
     {
       "name": "Poke aux roquettes en lane",
       "keys": "Q (roquettes) → auto sur l'ADC → Q (minigun) → last-hit",
       "when": "L'ADC adverse avance pour last-hit et il est à portée de tes roquettes, toi hors de la sienne. Une roquette sur un sbire collé à lui le touche aussi par l'éclaboussure.",
-      "note": "Chaque roquette coûte 20 de mana. Farm au minigun, ne sors les roquettes que pour toucher un champion ou plusieurs sbires bas en PV."
+      "note": "Chaque roquette coûte 20 de mana. Farme au minigun, ne sors les roquettes que pour toucher un champion ou plusieurs sbires bas en PV."
     },
     {
       "name": "Roquette rapide après le minigun",
@@ -301,7 +301,7 @@
   ],
   "mistakes": [
     "Suivre ton reset jusque dans leur équipe comme sur Samira. La vitesse d'Enthousiasme retombe en 6 s, et tu restes au milieu d'eux sans dash.",
-    "Lancer les Pyromâcheurs pour poke en lane, puis subir l'engage de Leona ou Nautilus sans rien pour le bloquer : au rang 1, ils ont 24 s de cooldown.",
+    "Lancer les Pyromâcheurs pour poker en lane, puis subir l'engage de Leona ou Nautilus sans rien pour le bloquer : au rang 1, ils ont 24 s de cooldown.",
     "Pousser aux roquettes jusqu'à vider ta mana. À 20 de mana par tir, il ne te reste ni W ni E quand le jungler adverse arrive.",
     "Tirer la Super roquette de près sur une cible pleine vie : à courte portée, elle ne fait que 10 % de ses dégâts de base. Elle sert à finir, de loin.",
     "Farmer une sidelane sans vision après 20 minutes. Si on t'attrape, ton équipe joue le Baron ou le dragon à quatre.",

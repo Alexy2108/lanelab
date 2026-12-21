@@ -9,10 +9,10 @@
   "keys": [
     "Garde Tourbillon de lame (W) pour Entrave de lumière (Q) : elle immobilise 2 s les deux premiers ennemis touchés.",
     "Sors d'Anomalie radieuse (E) dès qu'elle tombe : c'est son poke principal, et elle te ralentit juste avant l'entrave.",
-    "Entrave ratée ou détruite : 10 s sans immobilisation. Entre avec ton support, Lux n'a aucun dash."
+    "Entrave ratée ou détruite : un peu moins de 10 s sans immobilisation. Entre avec ton support, Lux n'a aucun dash."
   ],
   "danger": "Entrave de lumière (Q) : 2 s sans bouger ni dasher, puis Anomalie radieuse (E) et, dès le 6, Éclat final (R), que ton Tourbillon ne bloque pas. Ce combo tue.",
-  "window": "Entrave ratée, détruite ou lancée sur ton support : 10 s. Charge sauvage (E) sur elle tout de suite, avec le contrôle de ton support si possible.",
+  "window": "Entrave ratée, détruite ou lancée sur ton support : un peu moins de 10 s. Charge sauvage (E) sur elle tout de suite, avec le contrôle de ton support si possible.",
   "setup": {
     "runes": "conqueror-resolve",
     "runesNote": "Purge à la place de Barrière, comme le dit le guide contre Lux : elle retire l'entrave et te rend tes déplacements avant l'Éclat final.",
@@ -25,7 +25,7 @@
     "early": [
       "Niveau 1 : en ADC, elle commence le plus souvent par Anomalie radieuse (E), 1100 de portée : une zone qui ralentit, puis explose. Pas d'entrave avant son niveau 2. Sors de la zone, et rends une auto quand elle avance à 550 pour la sienne.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : elle pousse vite avec son E et y arrive souvent d'abord. Dès son niveau 2, Entrave de lumière (Q) : deux sbires entre elle et toi, un seul ne suffit pas.",
-      "Niveaux 2 et 3 : elle attend en général le niveau 4 pour Barrière prismatique (W). Entrave ratée et ton support engage : auto, Charge sauvage (E), Panache (Q), auto. Sans dash ni bouclier, elle ne sort qu'avec Saut éclair.",
+      "Niveau 2 : pas encore de Barrière prismatique (W), qu'elle prend au 3 ou au 4 (OP.GG, Skill Capped). Entrave ratée et ton support engage : auto, Charge sauvage (E), Panache (Q), auto. Sans dash ni bouclier, elle ne sort qu'avec Saut éclair.",
       "Niveau 3 : Tourbillon de lame (W) détruit l'Entrave en vol, et aussi l'orbe d'Anomalie. Garde-le pour l'Entrave. Si elle te pousse sous ta tour, farme au Panache à 950 plutôt que d'avancer dans sa zone."
     ],
     "mid": [
@@ -41,19 +41,19 @@
   },
   "trading": [
     "Elle te touche avec Anomalie, puis avance pour l'auto d'Illumination : Panache et auto sur elle à ce moment, elle est à ta portée.",
-    "Entrave ratée : 10 s pour un trade long avec ton support. Sans immobilisation en face, rien ne t'empêche d'aller au contact.",
+    "Entrave ratée : un peu moins de 10 s pour un trade long avec ton support. Sans Entrave, Lux ne peut plus t'immobiliser : va au contact.",
     "Mauvais trade : rester dans la zone d'Anomalie pour finir un sbire. Elle ralentit de 25 % au rang 1, plus à chaque rang, et l'Entrave suit.",
     "Pas de trade quand elle a son Entrave et que ton Tourbillon est en cooldown (30 s au rang 1) : son Q revient trois fois pendant ce temps."
   ],
   "killWindow": [
-    "Niveaux 2 et 3 : Entrave ratée, pas encore de Barrière prismatique. Ton support la contrôle : auto (ton passif saute sur elle), Charge sauvage, Panache, auto.",
+    "Niveau 2 (parfois 3) : Entrave ratée, pas encore de Barrière prismatique. Ton support la contrôle : auto (ton passif saute sur elle), Charge sauvage, Panache, auto.",
     "Niveau 6 : Entrave partie ou détruite, rang S monté. Charge sauvage sur elle, Gâchette pendant la ruée. Garde Saut éclair pour sortir de la ligne de l'Éclat final."
   ],
   "enemyPlan": "Lux veut pousser ta vague avec Anomalie radieuse, te poker sous ta tour sans jamais entrer dans tes 500 de portée, et placer Entrave de lumière dès que tu sors de derrière tes sbires. Dès le 6, une entrave touchée devient Anomalie, auto et Éclat final : son combo complet. Quand tu cherches l'all-in, elle garde l'Entrave pour ta Charge sauvage.",
   "track": [
-    { "key": "Q", "why": "Sa seule immobilisation, 2 s. Ratée ou détruite : 10 s pendant lesquelles rien ne t'empêche d'entrer sur elle." },
+    { "key": "Q", "why": "Sa seule immobilisation, 2 s. Ratée ou détruite : un peu moins de 10 s sans immobilisation, entre sur elle." },
     { "key": "R", "why": "1 s d'incantation, très longue portée, pas bloqué par ton Tourbillon. 60 s au rang 1 : sans lui, son combo fait bien moins mal." },
-    { "key": "E", "why": "Son poke et son ralentissement, qu'elle monte en premier. En cooldown, avance pour farmer ou trade." }
+    { "key": "E", "why": "Son poke et son ralentissement, qu'elle monte en premier. En cooldown, avance pour farmer ou trader." }
   ],
   "mistakes": [
     "Croire qu'un sbire te couvre : l'Entrave traverse le premier ennemi et immobilise le second.",
@@ -61,15 +61,16 @@
     "Rester en lane à bas PV après son niveau 6 : une entrave, et tout son combo suit, Éclat final compris."
   ],
   "quiz": [
-    { "q": "Lux joue en ADC et commence par Anomalie radieuse (E). Quand peut-elle t'immobiliser ?", "a": "À partir de son niveau 2, avec Entrave de lumière (Q) : 2 s sur les deux premiers ennemis touchés. Avant, elle ne fait que ralentir. Mets deux sbires entre vous dès qu'elle passe niveau 2." },
+    { "q": "Lux, qui a commencé par Anomalie radieuse (E), passe niveau 2. Que changes-tu à ton placement ?", "a": "Elle a maintenant Entrave de lumière (Q) : 2 s sur les deux premiers ennemis touchés. Avant, elle ne faisait que ralentir. Mets deux sbires entre vous, et sors de sa ligne." },
     { "q": "Tu prends son entrave au niveau 6. Que fais-tu ?", "a": "Purge tout de suite pour retrouver tes déplacements, puis sors de la ligne : Éclat final (R) part après 1 s d'incantation, et ton Tourbillon ne le bloque pas." },
-    { "q": "Quand all-in une Lux jouée en ADC ?", "a": "Juste après une Entrave ratée ou détruite : 10 s sans immobilisation. Avec le contrôle de ton support, Charge sauvage sur elle : elle n'a aucun dash." }
+    { "q": "Quand all-in une Lux jouée en ADC ?", "a": "Juste après une Entrave ratée ou détruite : un peu moins de 10 s sans immobilisation. Avec le contrôle de ton support, Charge sauvage sur elle : elle n'a aucun dash." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",
     "lolalytics-emerald-plus",
     "lol-wiki-lux",
     "skill-capped-lux-adc-26-24",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "opgg-lux-adc-26-24"
   ]
 }

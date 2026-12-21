@@ -2040,12 +2040,60 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolalytics-nilah-bottom-26-24",
+    "title": "Lolalytics : Nilah bottom, ordre des sorts et sorts d'invocateur (Émeraude+)",
+    "url": "https://lolalytics.com/lol/nilah/build/",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lolalytics-samira-build-26-24",
     "title": "Lolalytics : Samira bottom build (Émeraude+), et pages vs Lulu et vs Xerath support",
     "url": "https://lolalytics.com/lol/samira/build/",
     "kind": "stats",
     "champions": [
       "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-shen-support-26-24",
+    "title": "Lolalytics : Shen support, ordre des sorts et sorts d'invocateur (Émeraude+)",
+    "url": "https://lolalytics.com/lol/shen/build/?lane=support",
+    "kind": "stats",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-swain-support-26-24",
+    "title": "Lolalytics : Swain support, ordre des sorts et objets (Émeraude+)",
+    "url": "https://lolalytics.com/lol/swain/build/?lane=support",
+    "kind": "stats",
+    "champions": [
+      "Samira",
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-viktor-bottom-26-24",
+    "title": "Lolalytics : Viktor bottom, ordre des sorts et objets (Émeraude+)",
+    "url": "https://lolalytics.com/lol/viktor/build/?lane=bottom",
+    "kind": "stats",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
     ],
     "author": "Lolalytics",
     "note": "2026-12, patch 26.24"
@@ -3241,6 +3289,19 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "opgg-renata-support-26-24",
+    "title": "OP.GG : Renata Glasc support, sorts d'invocateur, ordre des sorts et runes (Émeraude+)",
+    "url": "https://www.op.gg/champions/renata/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "opgg-samira-adc-26-24",
     "title": "OP.GG : Samira bottom, runes, sorts, départs, bottes et objets (Émeraude+)",
     "url": "https://www.op.gg/champions/samira/build/adc",
@@ -3482,6 +3543,19 @@
     ],
     "author": "Quoko",
     "note": "2026-11, patch 26.22"
+  },
+  {
+    "id": "riftpatchnotes-neeko",
+    "title": "Rift Patch Notes : historique des changements de Neeko",
+    "url": "https://www.riftpatchnotes.com/lol/champion/neeko",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "riftpatchnotes.com",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "riot-dev-mel-midscope",
@@ -4144,6 +4218,19 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "ugg-neeko-support-26-24",
+    "title": "u.gg : Neeko support, ordre des sorts et sorts d'invocateur (26.24)",
+    "url": "https://u.gg/lol/champions/NEEKO/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "u.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-patch-26-22-notes",
     "title": "Patch 26.22 Notes – League of Legends (U.GG)",
     "url": "https://u.gg/lol/news/patch-26-22-official-notes-league-of-legends",
@@ -4223,9 +4310,33 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "ugg-taric-support-26-24",
+    "title": "U.GG : Taric support, runes, sorts d'invocateur et ordre des sorts (Émeraude+)",
+    "url": "https://u.gg/lol/champions/taric/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-twitch-adc-26-24",
     "title": "U.GG : Twitch build (ADC), patch 26.24",
     "url": "https://u.gg/lol/champions/twitch/build",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-xerath-adc-26-24",
+    "title": "U.GG : Xerath ADC, build et ordre des sorts (Émeraude+)",
+    "url": "https://u.gg/lol/champions/xerath/build/adc",
     "kind": "stats",
     "champions": [
       "Twitch"

@@ -8,11 +8,11 @@
   "verdict": "Favorable (60,4 % sur peu de parties) : tout part de son Cocon, que tes sbires et ton Tourbillon arrêtent. Le danger, c'est avant ton niveau 3.",
   "keys": [
     "Reste derrière tes sbires : le Cocon de Cocon/Suspension (E) étourdit la première unité ennemie touchée.",
-    "Tourbillon de lame (W) sur le Cocon en vol : détruit, elle n'a plus aucun contrôle.",
+    "Tourbillon de lame (W) sur le Cocon en vol : détruit, elle n'a plus de contrôle jusqu'à son retour.",
     "Cocon raté ou détruit : all-in sur elle. Si elle se suspend en l'air, garde ta Gâchette pour sa retombée."
   ],
   "danger": "Cocon/Suspension (E) avant ton niveau 3 : le Cocon t'étourdit 1,6 s au rang 1, puis tout son burst suit avec Embrasement. Sans Tourbillon, tu n'as que tes sbires.",
-  "window": "Cocon détruit, raté ou lancé sur ton support : environ 12 s au rang 1 sans contrôle. Encore mieux si Suspension est partie : elle ne peut plus esquiver.",
+  "window": "Cocon détruit, raté ou lancé sur ton support : environ 12 s au rang 1 sans contrôle. Mieux encore si Suspension est partie : il ne lui reste que Saut éclair.",
   "setup": {
     "runes": "conqueror-resolve",
     "runesNote": "Plaque d'os contre son burst magique après un Cocon : elle joue Moisson noire et Embrasement (u.gg, 26.24).",
@@ -30,26 +30,26 @@
     "mid": [
       "Elise a ses deux formes dès le niveau 1 : pas de pic au 6 pour elle, mais un pour toi. Cocon parti, rang S monté sur elle ou sur son ADC, ta Gâchette gagne le 2v2.",
       "Suspension, son E en araignée : elle monte et devient impossible à cibler jusqu'à 2 s, puis retombe sur une cible proche. Elle s'en sert pour esquiver ta Gâchette ou un contrôle. Attends qu'elle retombe avant de tirer sur elle.",
-      "Elle roam souvent vers la rivière ou le mid avec son jungler. Quand elle disparaît, ping, pousse avec ton support et tape les plaques. À son retour, ne reste pas dans l'axe du buisson.",
+      "Elle part souvent roam vers la rivière ou le mid avec son jungler. Quand elle disparaît, ping, pousse avec ton support et tape les plaques. À son retour, ne reste pas dans l'axe du buisson.",
       "Avant un dragon, elle cherche un Cocon depuis un buisson de la rivière. Avance derrière ton support ou derrière une Balise de contrôle, Tourbillon disponible, jamais en premier dans le brouillard."
     ],
     "late": [
       "En teamfight, elle cherche un Cocon sur un carry puis saute dessus en araignée. Reste derrière ta frontline tant que le Cocon n'est pas parti. Elle est fragile : si elle saute dans ton équipe, c'est un bon premier reset.",
-      "Garde ton Tourbillon pour le Cocon jusqu'au bout. Et quand elle se suspend, ne vide pas tes tirs dans le vide : la Gâchette n'a que 5 s de cooldown, remonte six coups variés et relance-la à sa retombée."
+      "Garde ton Tourbillon pour le Cocon jusqu'au bout. Quand elle se suspend, ne lance pas la Gâchette dans le vide : garde ton rang S en tapant une autre cible et lance-la à sa retombée."
     ]
   },
   "trading": [
-    "Cocon parti : avance. Panache (Q), auto, Panache sur elle. En forme humaine, il ne lui reste que son araignée et Neurotoxine, un sort ciblé qui fait surtout mal quand tu as tous tes PV.",
+    "Cocon parti : avance. Panache (Q) et auto sur elle. En forme humaine, il ne lui reste que son araignée et Neurotoxine, un sort ciblé qui fait surtout mal quand tu as tous tes PV.",
     "Pas de trade long à découvert tant que le Cocon est disponible : son cooldown (12 s au rang 1) est bien plus court que celui de ton Tourbillon (30 s). Tu ne les bloqueras pas tous.",
     "Si elle passe en araignée pour finir un trade, elle n'a plus de sorts à distance : c'est elle qui vient au contact, fragile. Tes autos de mêlée font des dégâts magiques en plus, et ton support peut la contrôler.",
-    "Suspension utilisée pour esquiver un sort : elle n'a plus rien pour sortir pendant un long moment (22 s au rang 1). C'est le meilleur moment pour ta Charge sauvage (E) sur elle."
+    "Suspension utilisée pour esquiver un sort : il ne lui reste que le Saut éclair pour sortir pendant un long moment (22 s au rang 1). C'est le meilleur moment pour ta Charge sauvage (E) sur elle."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : Cocon détruit ou raté, Elise à portée de Charge sauvage (600). Ruée, Panache, autos avec ton support. Si elle se suspend, tape son ADC en attendant, puis reprends-la à la retombée.",
     "Niveau 6 : Cocon parti, rang S monté. Charge sauvage et Gâchette sur leur duo. Garde tes tirs pour le moment où elle est au sol : en l'air, elle n'en prend aucun.",
     "Elle saute sur ton support en araignée, Cocon déjà utilisé : retourne-toi sur elle. Elle est au milieu de ton duo, sans contrôle."
   ],
-  "enemyPlan": "Elise veut toucher un Cocon, depuis le buisson ou entre deux sbires, surtout avant ton niveau 3 : étourdissement, Neurotoxine, araignée, puis elle se transforme, bondit et finit avec Embrasement pendant que son ADC tape. Si tu entres, elle se suspend pour esquiver ta Gâchette et retombe sur toi. Entre deux vagues, elle roam avec son jungler.",
+  "enemyPlan": "Elise veut toucher un Cocon, depuis le buisson ou entre deux sbires, surtout avant ton niveau 3 : étourdissement, Neurotoxine, araignée, puis elle se transforme, bondit et finit avec Embrasement pendant que son ADC tape. Si tu entres, elle se suspend pour esquiver ta Gâchette et retombe sur toi. Entre deux vagues, elle part roam avec son jungler.",
   "track": [
     { "key": "E", "why": "Cocon : 1,6 s d'étourdissement au rang 1, départ de tout son burst. Détruit ou raté : environ 12 s pour entrer. En araignée, ce E devient Suspension." },
     { "key": "R", "why": "En araignée, elle perd ses sorts à distance mais peut se suspendre 2 s hors d'atteinte. Elle change de forme toutes les 3 s." },

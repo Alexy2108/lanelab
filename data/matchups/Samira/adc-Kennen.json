@@ -12,7 +12,7 @@
     "Après le 6, n'entre pas tant que Maelström est disponible : sa tempête t'étourdit en plein rang S."
   ],
   "danger": "Maelström (R) quand tu entres : une marque par éclair dans un rayon de 550, la troisième t'étourdit 1,25 s et coupe ta Gâchette infernale (R).",
-  "window": "Avant le 6, dès que ton support engage. Après le 6 : Maelström en cooldown (120 s) et moins de deux marques sur toi. Rush foudroyant (E) parti, il ne fuit plus.",
+  "window": "Avant le 6, dès que ton support engage. Après le 6 : Maelström en cooldown (120 s), moins de deux marques sur toi. Sans Rush foudroyant (E), il ne fuit qu'au Saut éclair.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "barrier"],
@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il tape à 550, toi à 500. Shuriken foudroyant (Q) s'arrête au premier ennemi touché et pose une marque : farme au Panache (Q) derrière tes sbires, jamais dans l'axe libre entre lui et toi.",
+      "Niveau 1 : il tape à 550, toi à 500, et prend Rush foudroyant (E) (U.GG). Au 3, Shuriken foudroyant (Q) arrive, s'arrête au premier ennemi touché et pose une marque : farme au Panache (Q) derrière tes sbires.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Kennen ADC démarre lentement et perd souvent sa lane. Si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto.",
       "Surtension (W) : après quatre autos, la suivante est chargée, fait plus mal et pose une marque. Activée, elle frappe toute cible déjà marquée à portée et ajoute une marque. Ton Tourbillon n'arrête ni l'une ni l'autre.",
       "Niveau 3 : Tourbillon de lame (W) détruit son shuriken et ses autos normales. Garde-le pour le shuriken qui poserait la troisième marque. Avec zéro marque sur toi, il ne peut pas t'étourdir d'un coup : c'est là que tu entres."
@@ -38,7 +38,7 @@
     ]
   },
   "trading": [
-    "Bon trade : son auto chargée et son shuriken viennent de partir sur la vague ou sur ton support. Avance : Panache, auto, Panache. Sans marque sur toi, il ne peut pas t'étourdir vite.",
+    "Bon trade : son auto chargée et son shuriken viennent de partir sur la vague ou sur ton support. Avance : Panache et auto. Sans marque sur toi, il ne peut pas t'étourdir vite.",
     "Mauvais trade : rester à 550 sous ses autos. Tu ne le touches qu'au Panache et il charge sa cinquième auto sur toi. Farme au Panache de loin, ou entre vraiment.",
     "Une marque dure 6 s et chaque nouvelle marque relance la durée. Avec une marque, joue derrière tes sbires. Avec deux, sors de sa portée jusqu'à ce qu'elles tombent.",
     "Pendant Rush foudroyant, il va très vite, traverse les unités et te marque au passage, mais il ne peut pas auto. S'il s'en sert pour entrer ou pour farmer, sa fuite est partie : c'est le moment de ton all-in avec ton support."
@@ -61,8 +61,8 @@
   ],
   "quiz": [
     { "q": "Tu as deux Marques de tempête et le rang S. Tu lances la Gâchette ?", "a": "Non. La troisième marque t'étourdit 1,25 s et coupe tes tirs. Sors de sa portée : les marques tombent au bout de 6 s sans nouveau coup. Reviens ensuite." },
-    { "q": "Quels coups de Kennen ton Tourbillon de lame (W) arrête-t-il ?", "a": "Shuriken foudroyant et ses autos normales. Pas son auto chargée par Surtension, ni la Surtension activée, ni Maelström : pour ceux-là, compte tes marques et sors de portée." },
-    { "q": "Niveau 6, Kennen fonce sur ton duo en Rush foudroyant. Que fais-tu ?", "a": "Tu t'écartes de ton support et tu sors du cercle de Maelström (550). Une fois la tempête finie ou l'étourdissement passé, il est au contact sans fuite : Charge sauvage sur lui." }
+    { "q": "Tu as deux marques et Kennen lance Shuriken foudroyant (Q) vers toi. Tourbillon de lame (W) est prêt. Tu le lances ?", "a": "Oui : le shuriken est un projectile, ton Tourbillon le détruit et t'évite la troisième marque. Il n'arrête ni l'auto chargée par Surtension, ni Surtension activée, ni Maelström : ensuite, sors de portée." },
+    { "q": "Niveau 6, Kennen fonce sur ton duo en Rush foudroyant. Que fais-tu ?", "a": "Tu t'écartes de ton support et tu sors du cercle de Maelström (550). Une fois la tempête finie ou l'étourdissement passé, il est au contact, sans Rush pour repartir : Charge sauvage sur lui." }
   ],
   "sources": [
     "lolalytics-emerald-plus",

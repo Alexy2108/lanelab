@@ -12,7 +12,7 @@
     "Sphère noire (Q) frappe 0,6 s après le lancer : pas de côté dès que tu vois le cercle se former."
   ],
   "danger": "Dispersion des faibles (E) te repousse en pleine entrée, et une sphère poussée sur toi étourdit et révèle 1,25 s. Au 6, Déchaînement de puissance (R), ciblé, t'achève.",
-  "window": "Dispersion des faibles lancée, sur toi, ton support ou la vague : un peu moins de 17 s au rang 1. Sans dash ni autre contrôle dur, elle ne fuit qu'à pied : entre.",
+  "window": "Dispersion des faibles lancée, sur toi, ton support ou la vague : un peu moins de 17 s au rang 1. Sans dash, elle ne fuit qu'à pied ou au Saut éclair : entre.",
   "setup": {
     "runes": "press-the-attack",
     "summoners": [
@@ -39,7 +39,7 @@
     "late": [
       "En teamfight, elle garde son E pour celui qui plonge et son ultime pour une cible fragile. Sors d'Embuscade après son E, sur elle si elle est à portée : sans dash, c'est un reset.",
       "À 100 éclats de Transcendance (P), son ultime exécute les cibles sous 15 % de leurs PV max (wiki). En fin de partie, ne reste jamais à 675 d'elle avec peu de vie.",
-      "Tu la dépasses plus tard (Wunonn) : à trois objets, Panique la tue depuis 850, hors de portée de son ultime, une fois son E parti."
+      "Tu la dépasses plus tard (Wunonn) : à trois objets, Panique la touche depuis 850, hors de portée de son ultime, une fois son E parti."
     ]
   },
   "trading": [
@@ -50,7 +50,7 @@
   ],
   "killWindow": [
     "Niveaux 2 à 5 : E parti, Syndra avancée pour poker. Embuscade par le côté, sors au contact, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
-    "Niveau 6 : E et ultime partis sur ton support. Embuscade, Panique à 850 : elle n'a plus rien pour te tenir loin, et le plus souvent pas de Barrière.",
+    "Niveau 6 : E et ultime partis sur ton support. Embuscade, Panique à 850 : elle n'a plus de quoi te repousser, et le plus souvent pas de Barrière.",
     "Si ton support a un engage, laisse-le entrer d'abord : elle le repousse avec son E, et tu as un peu moins de 17 s au rang 1 pour sortir sur elle."
   ],
   "enemyPlan": "Syndra veut te descendre à distance, sphère après sphère, pour que tu n'aies jamais assez de vie pour entrer. Elle pousse et te garde sous ta tour. Elle réserve Dispersion des faibles à ta sortie d'Embuscade : elle te repousse, t'étourdit avec une sphère, et son support suit. Au 6, Déchaînement de puissance, ciblé, achève une cible entamée.",

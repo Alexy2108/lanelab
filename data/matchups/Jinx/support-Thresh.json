@@ -32,7 +32,7 @@
     "mid": [
       "Niveau 6 : grappin, saut, Fauchage puis La cage (R). Le premier mur brisé ralentit de 99 % pendant 2 s, les suivants moins. Si la cage se ferme sur toi, brise le mur côté ton équipe, jamais côté leur ADC.",
       "Sa lanterne sert aussi à son jungler, qui peut se ruer dessus. Thresh qui pose la lanterne près de ton buisson de lane, c'est un gank : recule vers ta tour.",
-      "Quand il quitte la lane pour roam, ping et pousse aux roquettes : leur ADC n'a plus ni grappin ni lanterne. Prends les plaques avec ton support.",
+      "Quand il quitte la lane pour partir en roam, ping et pousse aux roquettes : leur ADC n'a plus ni grappin ni lanterne. Prends les plaques avec ton support.",
       "Dragon : il lance son grappin depuis le brouillard de la rivière. Avance derrière ton support et ton jungler : le grappin s'arrête sur le premier de tes alliés qu'il touche."
     ],
     "late": [
@@ -54,7 +54,7 @@
   "track": [
     {
       "key": "Q",
-      "why": "Prêt : derrière tes sbires, jamais en ligne avec ton support. Raté : un peu moins de 19 s au rang 1 pour poke et pousser."
+      "why": "Prêt : derrière tes sbires, jamais en ligne avec ton support. Raté : un peu moins de 19 s au rang 1 pour poker et pousser."
     },
     {
       "key": "W",

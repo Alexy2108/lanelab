@@ -7,12 +7,12 @@
   "difficulty": 4,
   "verdict": "Lane difficile (Wunonn), winrate bas (47,5 % sur 300 parties) : elle pousse et poke hors de ta portée. Mais si tu arrives sur elle sous Embuscade, tu gagnes.",
   "keys": [
-    "Entrave de lumière (Q) partie : 10 s sans racine. Sors d'Embuscade (Q) sur elle par le côté, elle ne fuit qu'à pied.",
+    "Entrave de lumière (Q) partie : un peu moins de 10 s sans racine. Sors d'Embuscade (Q) sur elle par le côté : elle n'a aucun dash.",
     "Deux sbires entre elle et toi : Entrave traverse le premier ennemi touché et immobilise aussi le second.",
     "Après le 6, ne reste pas en lane à bas PV : Entrave puis Éclat final (R), et tu meurs sans avoir joué."
   ],
   "danger": "Entrave de lumière (Q) : 2 s de racine, puis Anomalie radieuse (E), son auto chargée d'Illumination (P) et Éclat final (R) au 6. Avec l'or d'un carry, ce combo tue.",
-  "window": "Entrave lancée : 10 s de cooldown. Anomalie radieuse partie sur la vague en plus, elle n'a plus rien pour te ralentir. Embuscade (Q), approche par le côté.",
+  "window": "Entrave lancée : un peu moins de 10 s sans racine. Anomalie radieuse aussi partie, elle n'a plus rien pour te ralentir. Embuscade (Q), approche par le côté.",
   "setup": {
     "runes": "press-the-attack",
     "summoners": [
@@ -31,7 +31,7 @@
     ],
     "mid": [
       "Niveau 6 : Éclat final (R), très longue portée après 1 s de charge, 60 s au rang 1. Entrave puis rayon : tu meurs sans avoir joué. À bas PV, quitte la lane, et ne fuis pas en ligne droite dans son axe.",
-      "Éclat final te révèle 1,5 s s'il te touche sous Embuscade (wiki). Ne compte pas sur le camouflage quand tu restes dans l'axe de son rayon : approche par le côté, jamais dans la ligne de la vague.",
+      "Sous Embuscade, Éclat final te touche quand même s'il passe sur toi, et elle le tire souvent dans l'axe de la lane, au jugé. Approche par le côté, jamais dans la ligne de la vague.",
       "Ton 6 : Entrave partie, Embuscade par le flanc, Panique (R) à 850 de portée. Regarde son second sort d'invocateur : avec Téléportation, le plus fréquent (OP.GG), elle n'a pas de Barrière pour encaisser ton burst.",
       "Dragons : elle nettoie sa vague d'une Anomalie et arrive la première. Ne conteste pas de face dans la rivière : Embuscade par un autre chemin, laisse partir Entrave et Éclat final sur ta frontline, puis sors sur elle."
     ],
@@ -44,11 +44,11 @@
     "Bon trade : Entrave ratée, ou Anomalie partie sur la vague. Sors d'Embuscade au contact, trois autos pour Attaque soutenue, Contamination (E), puis recule avant le retour de sa racine.",
     "Mauvais trade : rester à mi-distance. Anomalie et Entrave te touchent de bien plus loin que tes autos, et tu ne rends rien. Sois hors de sa portée, ou sur elle.",
     "Marque d'Illumination posée par un sort : pendant 6 s, sa prochaine auto fait plus mal. Recule hors de ses 550 de portée d'auto jusqu'à ce que la marque tombe.",
-    "Dose de venin (W) sur elle quand elle avance pour une auto, puis Contamination quand elle recule empoisonnée : 950 et 1200 de portée, sans entrer dans sa zone."
+    "Dose de venin (W) sur elle quand elle avance pour une auto, puis Contamination quand elle recule empoisonnée : 950 et 1200 de portée. Fais-le derrière deux sbires, ou Entrave partie."
   ],
   "killWindow": [
     "Niveaux 2 à 5 : Entrave ratée, Lux avancée pour pousser. Embuscade par le côté, sors au contact, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls. Si tu arrives sur elle sous camouflage, tu gagnes presque toujours (Wunonn).",
-    "Niveau 6 : Entrave et Éclat final partis sur ton support ou sur la vague. Embuscade, Panique à 850 : il ne lui reste que le bouclier de Barrière prismatique (W).",
+    "Niveau 6 : Entrave et Éclat final partis sur ton support ou sur la vague. Embuscade, Panique à 850 : elle n'a plus de racine, seulement le ralentissement d'Anomalie et le bouclier de Barrière prismatique (W).",
     "Avec un support à contrôle (Leona, Nautilus), son Entrave suit leur engage. N'entre que si les deux contrôles sont partis, ou si leur support est loin d'elle."
   ],
   "enemyPlan": "Lux veut pousser chaque vague à l'Anomalie radieuse, te garder sous ta tour et te marquer pour ses autos. Elle attend que tu avances avec moins de deux sbires devant toi pour lancer Entrave : 2 s de racine, son support suit, et au 6 Éclat final achève. Avec l'or d'un carry, son combo tue de plus en plus vite. Au contact, tu la tues : elle reste loin.",
@@ -59,7 +59,7 @@
     },
     {
       "key": "R",
-      "why": "Rayon à très longue portée après 1 s de charge, qui te révèle 1,5 s. Disponible, pas de lane à bas PV. 60 s au rang 1."
+      "why": "Rayon à très longue portée après 1 s de charge, qui te touche même sous camouflage. Disponible, pas de lane à bas PV. 60 s au rang 1."
     },
     {
       "key": "E",
@@ -73,12 +73,12 @@
   ],
   "quiz": [
     {
-      "q": "Pourquoi garder deux sbires entre Lux et toi ?",
-      "a": "Entrave de lumière (Q) touche les deux premiers ennemis sur sa ligne et les immobilise 2 s. Avec un seul sbire devant toi, elle le traverse et te touche."
+      "q": "Entrave de lumière (Q) est prête, un seul sbire entre Lux et toi, et un last-hit t'attend. Tu avances ?",
+      "a": "Non. L'Entrave immobilise 2 s les deux premiers ennemis sur sa ligne : elle traverse ton sbire et te touche. Attends d'avoir deux sbires entre vous, ou qu'elle la lance ailleurs."
     },
     {
       "q": "Elle rate Entrave de lumière au niveau 4. Que fais-tu ?",
-      "a": "10 s sans racine. Embuscade, approche par le côté, sors au contact : trois autos pour Attaque soutenue, Dose de venin sur sa fuite, Contamination. Sans dash, elle ne fuit qu'à pied ou avec Saut éclair."
+      "a": "Un peu moins de 10 s sans racine. Embuscade, approche par le côté, sors au contact : trois autos pour Attaque soutenue, Dose de venin sur sa fuite, Contamination. Sans dash, elle ne fuit qu'à pied ou avec Saut éclair."
     },
     {
       "q": "Niveau 6, à bas PV sous ta tour. Rester ou rentrer ?",
@@ -89,6 +89,7 @@
     "wunonn-mobafire-twitch-26-06",
     "lolalytics-emerald-plus",
     "lol-wiki-lux",
-    "opgg-lux-adc-26-24"
+    "opgg-lux-adc-26-24",
+    "wiki-stealth"
   ]
 }

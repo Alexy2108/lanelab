@@ -25,7 +25,7 @@
   "phases": {
     "early": [
       "Niveau 1 : il tape au corps à corps et n'a aucun sort de poke. Roquette sur lui chaque fois qu'il avance. Éblouissement (E) porte un peu plus loin que ton minigun : face à lui, reste aux roquettes et sur le côté.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, il lie son ADC avec Bastion (W) : ses sorts partent aussi de cet allié. Un ADC qui avance sur toi peut porter l'étourdissement.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : pousse aux roquettes. Au 2 ou au 3, il lie son ADC avec Bastion (W) : ses sorts partent aussi de cet allié. Un ADC qui avance sur toi peut porter l'étourdissement.",
       "Le rayon se charge 1 s dans la direction choisie au lancer, puis frappe tous les ennemis sur sa ligne, sbires compris. La ligne est étroite : dès que tu vois la charge, un pas de côté suffit.",
       "Plastronneur (P) : après chaque sort, ses deux autos suivantes partent très vite, frappent plus fort et réduisent ses cooldowns. Ne reste pas à son contact après un sort : c'est là qu'il recharge son étourdissement et son soin."
     ],
@@ -33,7 +33,7 @@
       "Niveau 6 : Lumière cosmique (R). Une étoile descend 2,5 s, puis Taric et les champions alliés proches de lui ou de l'allié lié sont invulnérables 2,5 s. 180 s de cooldown au rang 1.",
       "Quand l'étoile descend : soit la cible meurt dans les 2,5 s, soit tu recules. Ne vide pas tes roquettes sur une cible invulnérable. Reviens taper à la fin de l'effet, avec Pyromâcheurs ! (E) gardés pour ce second temps.",
       "L'ultime sert aussi à plonger sous ta tour avec son ADC et son jungler. Si tu vois l'étoile descendre pendant qu'ils avancent, recule tout de suite : pendant 2,5 s, ta tour ne leur fait rien.",
-      "Dragon : son ultime décide souvent le fight. Tape pendant que l'étoile descend, recule pendant l'invulnérabilité, et retape ensuite. Bénédiction stellaire (Q) soigne tout leur groupe : le poke lent ne suffit pas."
+      "Dragon : son ultime décide souvent le fight. Tape pendant que l'étoile descend, recule pendant l'invulnérabilité, et retape ensuite. Bénédiction stellaire (Q) soigne les alliés autour de lui : le poke lent ne suffit pas."
     ],
     "late": [
       "En teamfight, il rend leurs plongeurs invulnérables 2,5 s au moment où ils arrivent sur toi. Étoile en vue : recule à portée maximale, Pyromâcheurs entre eux et toi, et retape quand l'effet tombe.",
@@ -48,7 +48,7 @@
     "Trade perdu : échanger au minigun contre un ADC lié à Taric qui avance. L'étourdissement part de cet ADC, puis les deux te tapent pendant 1,5 s."
   ],
   "killWindow": [
-    "Avant le 6 : Éblouissement esquivé et bouclier de Bastion dépensé. Suis le contrôle de ton support sur leur ADC : Pyromâcheurs, Zap ! (W), autos. Le soin de Taric est faible s'il n'a pas tapé pour le charger.",
+    "Avant le 6 : Éblouissement esquivé et bouclier de Bastion dépensé. Suis le contrôle de ton support sur leur ADC : Pyromâcheurs, Zap ! (W), autos. Avant le 6, Bénédiction stellaire (Q) stocke peu de charges : son soin reste faible.",
     "Après le 6 : Lumière cosmique lancée et finie, 180 s de cooldown au rang 1. C'est la fenêtre pour tuer leur ADC avec ton support ou forcer le dragon.",
     "Taric avancé sans son étourdissement : ne le prends pas pour cible, il encaisse et se soigne. Tape leur ADC s'il est à portée de roquettes."
   ],
@@ -82,14 +82,15 @@
       "a": "Tu as 2,5 s : soit la cible meurt avant, soit tu recules. Ensuite ils sont invulnérables 2,5 s. Reviens taper à la fin, avec les Pyromâcheurs gardés pour ce moment."
     },
     {
-      "q": "Pourquoi tes sbires ne te protègent-ils pas d'Éblouissement ?",
-      "a": "Le rayon frappe tous les ennemis sur sa ligne, sbires compris. Seul un pas de côté pendant la seconde de charge l'esquive."
+      "q": "Taric charge Éblouissement vers toi, tu es derrière un sbire. Que fais-tu ?",
+      "a": "Un pas de côté pendant la seconde de charge : le rayon frappe tous les ennemis sur sa ligne, sbires compris. Rester derrière le sbire ne te protège pas."
     }
   ],
   "sources": [
     "lol-wiki-taric",
     "wiki-taric-dazzle",
     "kingamazin-challenger-jinx-guide",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "ugg-taric-support-26-24"
   ]
 }

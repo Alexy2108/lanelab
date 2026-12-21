@@ -12,7 +12,7 @@
     "Ne lui donne rien avant ton 6 : il gagne la lane, tu gagnes la partie. Farme à distance et laisse la vague venir."
   ],
   "danger": "Te faire user par Tir mystique (Q), puis entrer alors que Transfert arcanique (E) est prêt : il se téléporte hors de ton combo et te finit à distance.",
-  "window": "Transfert arcanique (E) utilisé pour poke ou fuir : jusqu'à 26 s au rang 1, moins 1,5 s par Q qui touche. Embuscade, sors au contact, Dose de venin (W) sur lui.",
+  "window": "Transfert arcanique (E) utilisé pour poker ou fuir : jusqu'à 26 s au rang 1, moins 1,5 s par Q qui touche. Embuscade, sors au contact, Dose de venin (W) sur lui.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": ["flash", "barrier"],
@@ -60,7 +60,7 @@
   ],
   "quiz": [
     {
-      "q": "Ezreal vient d'utiliser Transfert arcanique (E) pour poke. Que fais-tu ?",
+      "q": "Ezreal vient d'utiliser Transfert arcanique (E) pour poker. Que fais-tu ?",
       "a": "Tu trades ou tu all-in : sa seule fuite est en cooldown, jusqu'à 26 s au rang 1 moins 1,5 s par Q qui touche. Embuscade, sors au contact, Dose de venin pour le ralentir."
     },
     {

@@ -60,7 +60,7 @@
   ],
   "quiz": [
     { "q": "Maokai te saute dessus avec Croissance torturée (W). Que fais-tu pendant la racine ?", "a": "Tourbillon de lame : il détruit pendant 0,75 s les autos et les projectiles de son ADC. Puis autos et Panache sur Maokai pour monter ton style. Pas de Gâchette tant que Coup de ronces n'est pas parti." },
-    { "q": "Qu'est-ce qui coupe ta Gâchette chez Maokai ?", "a": "Coup de ronces (Q) : il étourdit 0,5 s et repousse les ennemis proches de lui, 7 s de cooldown au rang 1. Ses racines (W et R) ne la coupent pas : elles t'empêchent seulement de lancer Charge sauvage." },
+    { "q": "Rang S, Maokai à côté de toi, son Coup de ronces (Q) encore disponible. Tu lances la Gâchette ?", "a": "Non. Près de lui, Coup de ronces t'étourdit 0,5 s et te repousse : tirs coupés. Sa racine, elle, ne la coupe pas. Attends que son Q parte (7 s au rang 1), ou éloigne-toi de lui avant de tirer." },
     { "q": "Maokai engage ton support avec W puis Q. Que fais-tu ?", "a": "C'est ta fenêtre : ses deux contrôles sont en cooldown. Monte ton style sur lui, puis Charge sauvage sur son ADC, et Gâchette pendant la ruée dès le niveau 6." }
   ],
   "sources": [
@@ -69,6 +69,7 @@
     "lol-wiki-maokai",
     "lol-wiki-channel",
     "lol-wiki-root",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "opgg-maokai-support-26-24"
   ]
 }

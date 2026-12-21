@@ -8,11 +8,11 @@
   "verdict": "Lane équilibrée, winrate dans ta moyenne (52 %, peu de parties). Même portée que toi et fragile : tout tient à ses trois Marques et à son Maelström.",
   "keys": [
     "Deux Marques de tempête sur toi : recule derrière tes sbires. Shuriken foudroyant (Q) s'arrête au premier ennemi touché.",
-    "Rush foudroyant (E) parti : il n'a plus ni vitesse ni fuite. C'est là que tu sors d'Embuscade (Q) sur lui.",
+    "Rush foudroyant (E) parti : il n'a plus que Saut éclair pour fuir. C'est là que tu sors d'Embuscade (Q) sur lui.",
     "Dès son 6, garde plus de 550 d'écart tant qu'il a Maelström (R). Sous Panique (R), tu tires à 850, hors de sa tempête."
   ],
-  "danger": "Maelström (R) au niveau 6 : il arrive avec Rush foudroyant (E), la tempête pose trois Marques coup sur coup et t'étourdit 1,25 s (wiki). Sans dash, tu meurs dedans.",
-  "window": "Rush foudroyant (E) parti : 10 s au rang 1 sans vitesse ni fuite, comptées depuis la fin du Rush. Après son 6, Maelström parti : 120 s sans son all-in.",
+  "danger": "Maelström (R) au niveau 6 : il arrive avec Rush foudroyant (E), un éclair toutes les 0,5 s pose une Marque, le 3e t'étourdit 1,25 s. Sans dash, tu n'en sors pas à temps.",
+  "window": "Rush foudroyant (E) parti : 10 s au rang 1 depuis la fin du Rush, il ne fuit qu'au Saut éclair. Après son 6, Maelström parti : 120 s sans son all-in.",
   "setup": {
     "runes": "lethal-tempo",
     "runesNote": "En botlane, Kennen se joue AD avec Tempo mortel (U.GG 26.24) : ce n'est pas un mage à poke. Page par défaut.",
@@ -36,14 +36,14 @@
     "late": [
       "En teamfight, il contourne avec Rush et lance Maelström au milieu de ton équipe. Reste sous Embuscade à l'écart du groupe : la tempête doit partir sur tes alliés, pas sur toi.",
       "Maelström parti, il lui reste un Rush pour ressortir et très peu de PV. Sors sur lui tout de suite : sa mort te rend Embuscade, et tu enchaînes sur le reste de son équipe.",
-      "Construit AD (Flèches des Yun Tal, Lame d'infini), il n'a pas de Sablier de Zhonya pour attendre au milieu de ton équipe : Dose de venin (W) sur sa sortie, et il ne quitte pas le fight."
+      "Construit AD (Flèches des Yun Tal, Lame d'infini), il n'a pas de Sablier de Zhonya pour attendre au milieu de ton équipe : Dose de venin (W) sur sa sortie, et il a du mal à quitter le fight."
     ]
   },
   "trading": [
     "Bon trade : son Rush vient de finir et son bonus de vitesse d'attaque est retombé. Sors d'Embuscade sur lui, autos, Contamination (E), puis recule avant le retour du Rush.",
     "Mauvais trade : échanger des autos avec deux Marques sur toi. La troisième vient du Shuriken, de l'auto renforcée ou de Surtension activée, et l'étourdissement offre le kill à son support.",
     "Le Shuriken est son seul sort à distance et il s'arrête au premier ennemi touché. Farme avec un sbire entre lui et toi, surtout quand tu portes déjà une ou deux Marques.",
-    "Dose de venin (W) sur lui quand il sort du Rush à ton contact : ralenti et sans Rush, il ne repart pas, et ton support peut placer son contrôle."
+    "Dose de venin (W) sur lui quand il sort du Rush à ton contact : ralenti et sans Rush, il repart difficilement, et ton support peut placer son contrôle."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : Rush parti et Kennen avancé dans la vague. Embuscade, sors au contact, Dose de venin, autos, Contamination à 5 ou 6 cumuls. Il est fragile et n'a aucun dash.",
@@ -71,8 +71,8 @@
   ],
   "quiz": [
     {
-      "q": "Combien de Marques de tempête pour t'étourdir, et combien de temps durent-elles ?",
-      "a": "Trois Marques, posées par ses sorts et par l'auto renforcée de Surtension. Elles durent 6 s (wiki) : avec deux Marques, recule derrière tes sbires et laisse-les tomber."
+      "q": "Tu portes deux Marques de tempête et un sbire bas est à portée de Kennen. Tu vas le finir ?",
+      "a": "Non. La troisième Marque, par un sort ou l'auto renforcée de Surtension, t'étourdit 1,25 s. Recule derrière tes sbires : les Marques tombent 6 s après la dernière (wiki)."
     },
     {
       "q": "Kennen est niveau 6 et marche vers toi. À quelle distance te tiens-tu ?",
@@ -80,7 +80,7 @@
     },
     {
       "q": "Quand as-tu le droit de sortir d'Embuscade (Q) sur lui ?",
-      "a": "Quand Rush foudroyant (E) vient de partir, et après le 6 quand Maelström est en cooldown. Sans Rush, il est fragile et n'a aucune fuite."
+      "a": "Quand Rush foudroyant (E) vient de partir, et après le 6 quand Maelström est en cooldown. Sans Rush, il est fragile et n'a plus que Saut éclair pour fuir."
     }
   ],
   "sources": [

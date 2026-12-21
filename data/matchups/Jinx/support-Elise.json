@@ -26,8 +26,8 @@
     "early": [
       "Niveau 1 : elle prend Cocon/Suspension (E) et attend souvent dans le buisson de lane. Le Cocon porte loin et étourdit 1,6 s au rang 1, mais s'arrête au premier ennemi touché : n'approche pas du buisson sans sbires devant toi.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Neurotoxine/Morsure venimeuse (Q). En forme humaine, un sort ciblé, plus fort sur des PV hauts. En araignée, un saut ciblé, plus fort sur des PV bas.",
-      "Niveau 2 : prends Pyromâcheurs ! (E) avant Zap ! (W). Elle change de forme dès le niveau 1 : quand elle passe en araignée et avance, lance-les à tes pieds et recule. Son saut arrive dedans : 1,5 s d'enracinement.",
-      "Niveau 3 : Araignée explosive/Frénésie symbiotique (W). En forme humaine, une araignée court vers la zone visée et explose sur le premier ennemi qu'elle détecte. Recule derrière tes sbires, elle explose sur eux."
+      "Niveau 2 : prends Pyromâcheurs ! (E) avant Zap ! (W). Elle change de forme dès le niveau 1 : quand elle passe en araignée et avance, lance-les à tes pieds et recule d'un pas : pour te mordre, elle doit passer dessus. 1,5 s d'enracinement.",
+      "Niveau 3 : Araignée explosive/Frénésie symbiotique (W). En forme humaine, une araignée court vers la zone visée, file vers un champion dès qu'elle en détecte un, et explose au contact ou après 3 s. Tes sbires ne la retiennent pas : recule."
     ],
     "mid": [
       "Niveau 6 : elle ne gagne pas de nouvel ultime, sa Forme arachnéenne (R) prend juste un rang. Son pic est passé : chaque minute sans kill pour elle te rapproche de tes deux objets.",
@@ -37,7 +37,7 @@
     ],
     "late": [
       "En fin de partie, elle cherche un Cocon sur toi depuis un buisson avant le fight. Reste derrière un allié ou des sbires, et n'entre pas en premier dans le brouillard.",
-      "En fight, elle retombe sur toi avec Suspension. Lance les Pyromâcheurs à tes pieds quand elle disparaît en l'air, recule, puis Zap ! et roquettes quand elle atterrit. Fragile, sa mort lance Enthousiasme ! (P)."
+      "En fight, elle retombe sur sa cible avec Suspension. Si elle disparaît près de toi, Pyromâcheurs à tes pieds et reste à côté : elle retombe sur toi, donc sur eux. Puis Zap ! et roquettes. Fragile, sa mort lance Enthousiasme ! (P)."
     ]
   },
   "trading": [
@@ -47,9 +47,9 @@
     "Trade perdu : rester en lane à mi-PV. Son saut d'araignée frappe selon tes PV manquants : avec Embrasement, elle n'a plus besoin du Cocon pour te finir."
   ],
   "killWindow": [
-    "Cocon raté et Elise en avant : Zap !, contrôle de ton support, Pyromâcheurs sous elle, roquettes. En araignée, Suspension la sort du fight (22 s au rang 1) : si elle vient de s'en servir, elle ne repart plus.",
+    "Cocon raté et Elise en avant : Zap !, contrôle de ton support, Pyromâcheurs sous elle, roquettes. En araignée, Suspension la sort du fight (22 s au rang 1) : si elle vient de s'en servir, il ne lui reste que le Saut éclair.",
     "Elle saute sur toi et arrive dans tes Pyromâcheurs : 1,5 s d'enracinement. Recule d'un pas hors de sa portée de mêlée et vide ton minigun sur elle avec ton support.",
-    "Leur ADC sans Elise à côté de lui : 2 contre 1 avec ton support, il n'a aucune protection."
+    "Leur ADC sans Elise à côté de lui : 2 contre 1 avec ton support, sans personne pour le protéger."
   ],
   "enemyPlan": "Elise support veut un kill avant le niveau 6. Elle attend dans le buisson ou sur le côté de la vague l'angle où aucun sbire ne te couvre, lance le Cocon, son araignée explosive et son Q humain, puis passe en araignée, saute, mord et pose Embrasement. Avec son jungler, elle plonge sous ta tour grâce à Suspension. Sans kill tôt, elle pèse de moins en moins.",
   "track": [
@@ -78,16 +78,18 @@
     },
     {
       "q": "Elle passe en araignée et court vers toi. Où lances-tu les Pyromâcheurs ?",
-      "a": "À tes pieds, puis tu recules : son saut est ciblé, elle arrive là où tu étais, donc dans le piège. 1,5 s d'enracinement, et tu tapes hors de sa portée de mêlée."
+      "a": "Entre elle et toi, tout près de toi, puis recule d'un pas : au corps à corps, elle doit passer dessus pour te mordre. 1,5 s d'enracinement, et tu tapes hors de sa portée de mêlée."
     },
     {
-      "q": "Pourquoi rentrer à bas PV, même sous ta tour, contre Elise ?",
-      "a": "Son saut d'araignée frappe selon tes PV manquants et Embrasement finit. Avec son jungler, elle plonge : Suspension la met hors d'atteinte quelques instants."
+      "q": "Tu es à bas PV, ta vague est sous ta tour et Elise a disparu avec son jungler. Tu restes farmer ?",
+      "a": "Non, rentre. Son saut d'araignée frappe selon tes PV manquants et Embrasement finit. Avec son jungler, elle plonge sous ta tour : Suspension la met hors d'atteinte quelques instants."
     }
   ],
   "sources": [
     "lol-wiki-elise",
     "opgg-elise-support-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "ugg-elise-support-26-24",
+    "lol-wiki-jinx"
   ]
 }

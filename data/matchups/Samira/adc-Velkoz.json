@@ -9,7 +9,7 @@
   "keys": [
     "N'entre pas tant que Dislocation tectonique (E) est disponible : projection, puis tout son combo et son ultime.",
     "Dislocation partie (12 s au rang 1) : il n'a plus de contrôle dur ni de dash. Charge sauvage (E) sur lui.",
-    "Trois sorts sur toi déclenchent ses dégâts bruts : après deux, recule le temps des cumuls (7 s) au lieu de trade."
+    "Trois cumuls de son passif déclenchent ses dégâts bruts : après deux, recule le temps qu'ils tombent (7 s) au lieu de trade."
   ],
   "danger": "Dislocation tectonique (E) sous tes pieds : projection, puis ses autres sorts et Désintégrateur de formes de vie (R), en dégâts bruts une fois ses trois cumuls posés.",
   "window": "Sa Dislocation ratée, ou utilisée sur la vague : 12 s au rang 1 sans projection. Entre avec ton support, ou dès que ta ruée l'atteint : il tape à 525 et n'a aucun dash.",
@@ -22,26 +22,26 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il tape à 525, toi à 500. Fission du plasma (Q) s'arrête au premier ennemi touché, puis se divise en deux sur les côtés : juste derrière tes sbires, c'est la division qui te touche. Place-toi en diagonale de la vague.",
+      "Niveau 1 : il tape à 525, toi à 500. Fission du plasma (Q) s'arrête au premier ennemi touché, puis se divise à angle droit : place-toi un pas derrière un sbire, dans l'axe de Vel'Koz, jamais à côté de ta vague.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il pousse vite avec Ouverture de faille (W), qui traverse la vague. Si ton support a un engage, suis son contrôle : auto, Charge sauvage (E), Q, auto. Il n'a aucun dash.",
-      "Chaque sort pose un cumul pour 7 s, ses autos les prolongent, et le troisième explose en dégâts bruts. Après deux sorts reçus, sors de sa portée jusqu'à la fin des cumuls au lieu de finir ton sbire.",
-      "Niveau 3 : Tourbillon de lame (W) détruit Fission du plasma, le sort qui ralentit et prépare la suite. Contre Dislocation tectonique (E), il n'y a que l'esquive : elle tombe en une demi-seconde au plus."
+      "Chaque sort pose un cumul pour 7 s, ses autos les prolongent, et le troisième explose en dégâts bruts. Après deux cumuls reçus, sors de sa portée jusqu'à la fin des cumuls au lieu de finir ton sbire.",
+      "Niveau 3 : Tourbillon de lame (W) détruit Fission du plasma, mais aussi Dislocation tectonique (E) en vol, et la projection n'a pas lieu. Garde-le pour la Dislocation : lance-le dès qu'elle part, elle tombe en moins d'une seconde."
     ],
     "mid": [
-      "Niveau 6 : Désintégrateur de formes de vie (R), un rayon de 2,5 s à très longue portée, qui ralentit. Si ses trois cumuls ont explosé sur toi, il passe en dégâts bruts. Sors du rayon par le côté, pas en reculant dans son axe.",
+      "Niveau 6 : Désintégrateur de formes de vie (R), un rayon d'environ 2,5 s à très longue portée, qui ralentit. Si ses trois cumuls ont explosé sur toi, il passe en dégâts bruts. Sors du rayon par le côté, pas en reculant dans son axe.",
       "Pendant son rayon, il ne peut ni bouger, ni lancer de sorts, ni utiliser Saut éclair. S'il le lance sur ton support avec Dislocation en cooldown, c'est ton entrée : il doit couper son ultime ou subir ta Gâchette sans bouger.",
       "Son ultime a 100 s de cooldown au rang 1. Ultime utilisé et Dislocation partie, il n'a plus de contrôle dur contre ton all-in : force le 2v2 avec ton support avant le dragon.",
       "Il pousse chaque vague avec ses Failles et te garde sous ta tour. Farme au Panache, garde tes PV, et ping ton jungler quand il est avancé sans Dislocation ni Saut éclair : il n'a aucun dash pour fuir."
     ],
     "late": [
       "En teamfight, il reste derrière et garde Dislocation pour le premier qui plonge sur lui. Monte ton S sur leur frontline, attends de voir la Dislocation ou son rayon partir, puis entre par le côté.",
-      "Son rayon le fixe sur place pendant 2,5 s : s'il vise un de tes alliés, c'est le meilleur moment pour ta Charge sauvage. Au contact, il n'a ni dash ni Saut éclair tant qu'il canalise."
+      "Son rayon le fixe sur place jusqu'à 2,5 s environ : s'il vise un de tes alliés, c'est le meilleur moment pour ta Charge sauvage. Au contact, il n'a ni dash ni Saut éclair tant qu'il canalise."
     ]
   },
   "trading": [
     "Pas de trade de poke : il touche de plus loin, par les côtés, et son passif ajoute des dégâts bruts. Tes trades commencent quand Dislocation est en cooldown.",
-    "Sa Dislocation vient de partir sur la vague ou dans le vide : 12 s au rang 1. Avance tout de suite, Q, auto, Q, et all-in si ton support suit.",
-    "Fission du plasma ralentit fort : quand elle te touche, la Dislocation suit presque toujours. Recule en diagonale, pas en ligne droite, et garde ton Tourbillon pour la prochaine.",
+    "Sa Dislocation vient de partir sur la vague ou dans le vide : 12 s au rang 1. Avance tout de suite, auto, Panache (Q), auto, et all-in si ton support suit.",
+    "Fission du plasma ralentit fort : quand elle te touche, la Dislocation suit presque toujours. Recule en diagonale, pas en ligne droite, et garde ton Tourbillon pour sa Dislocation.",
     "Ses Failles ont deux charges et traversent la vague. Ne reste pas dans l'alignement Vel'Koz, sbires, toi : c'est là qu'il pose ses cumuls en farmant."
   ],
   "killWindow": [
@@ -50,23 +50,24 @@
   ],
   "enemyPlan": "Vel'Koz veut te toucher trois fois de loin : Fission du plasma par les angles, Failles à travers la vague, puis l'explosion en dégâts bruts. Il garde Dislocation tectonique pour le moment où tu avances ou sautes : projection, combo complet, puis son rayon sur une cible ralentie et déjà marquée. Il pousse sans arrêt pour te garder sous ta tour.",
   "track": [
-    { "key": "E", "why": "Sa seule projection : elle arrête ton entrée et coupe ta Gâchette. Partie, 12 s au rang 1 pour sauter sur lui." },
-    { "key": "R", "why": "Rayon de 2,5 s, en dégâts bruts sur une cible marquée. En cooldown (100 s au rang 1), son combo perd sa fin." },
-    { "key": "Q", "why": "Ralentit fort et prépare la Dislocation. Ton Tourbillon la détruit. En cooldown (7 s), tu peux avancer." }
+    { "key": "E", "why": "Sa seule projection : elle arrête ton entrée et coupe ta Gâchette. Ton Tourbillon la détruit en vol. Partie, 12 s au rang 1 pour sauter sur lui." },
+    { "key": "R", "why": "Rayon d'environ 2,5 s, en dégâts bruts après trois cumuls. En cooldown (100 s au rang 1), son combo perd sa fin." },
+    { "key": "Q", "why": "Ralentit fort et prépare la Dislocation. Garde ton Tourbillon pour l'E. En cooldown (7 s), tu peux avancer." }
   ],
   "mistakes": [
     "Sauter sur lui avec Dislocation disponible : projection sous tes pieds, combo complet, puis le rayon.",
-    "Rester juste derrière tes sbires : la Fission se divise sur eux et te touche par le côté, et les Failles traversent la vague.",
+    "Rester à côté de tes sbires : la Fission se divise sur eux et te touche par le côté, et les Failles traversent la vague.",
     "Continuer le trade avec deux cumuls sur toi : le troisième sort explose en dégâts bruts, et son ultime devient brut lui aussi."
   ],
   "quiz": [
     { "q": "Vel'Koz vient d'utiliser Dislocation tectonique (E) sur la vague. Que fais-tu ?", "a": "Tu avances : 12 s au rang 1 sans projection. Il n'a aucun dash et tape à 525, à portée de ta Charge sauvage (600). All-in si ton support suit ou si tu as le rang S." },
-    { "q": "Deux de ses sorts viennent de te toucher. Pourquoi reculer ?", "a": "Le troisième cumul de son passif explose en dégâts bruts, et son ultime fait des dégâts bruts sur une cible ainsi marquée. Les cumuls durent 7 s : sors de sa portée et ne prends pas d'auto." },
+    { "q": "Deux cumuls de son passif sur toi, un sbire à last-hit à portée de ses sorts. Tu y vas ?", "a": "Non. Le troisième cumul explose en dégâts bruts, et son ultime fait des dégâts bruts sur une cible ainsi marquée. Les cumuls durent 7 s et ses autos les prolongent : recule hors de sa portée." },
     { "q": "Il lance Désintégrateur de formes de vie (R) sur ton support. Que fais-tu ?", "a": "S'il n'a plus Dislocation, tu entres : pendant le rayon, il ne peut ni bouger, ni lancer de sorts, ni utiliser Saut éclair. Sinon, sors de l'axe et punis-le quand le rayon s'arrête." }
   ],
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-velkoz",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "lol-wiki-samira"
   ]
 }

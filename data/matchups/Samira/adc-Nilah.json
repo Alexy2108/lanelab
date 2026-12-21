@@ -63,7 +63,7 @@
   "quiz": [
     { "q": "Nilah lance Voile de liesse (W) en plein trade. Que fais-tu ?", "a": "Tu recules 2,25 s : toutes tes autos ratent, ton style ne monte plus. Tu reviens quand le voile est fini : son cooldown (26 s au rang 1) ne démarre qu'à ce moment." },
     { "q": "Rang S, au contact de Nilah, elle a Apothéose (R). Tu lances la Gâchette ?", "a": "Non. Son ultime tourbillonne 1 s puis t'attire vers elle : l'attraction coupe ta Gâchette et elle se soigne. Attends qu'elle l'utilise, ou tire hors de sa portée." },
-    { "q": "Pourquoi Nilah a-t-elle souvent le niveau 2 et le niveau 6 avant toi ?", "a": "Son passif lui donne, à elle et à l'allié le plus proche, de l'expérience en plus quand elle tue un sbire. Vérifie son niveau avant un trade et recule quand elle va en passer un." }
+    { "q": "Fin du niveau 5 : Nilah n'a plus qu'un sbire à tuer pour passer 6, toi plus. Tu trades ?", "a": "Non, recule. Son passif lui donne, à elle et à l'allié le plus proche, plus d'expérience sur ses sbires : elle passe 6 avant toi, et un all-in à 5 contre 6, tu le perds." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",

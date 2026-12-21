@@ -31,7 +31,7 @@
     ],
     "mid": [
       "Niveau 6 : Exécution abyssale (R) frappe en X 0,5 s après le lancer et exécute sous un seuil de PV. Chaque exécution le relance : à bas PV, quitte la zone dès que le X apparaît, ou rentre.",
-      "Il roam beaucoup grâce à la vitesse de Plongée spectrale (W). Quand il quitte la lane : ping, pousse aux roquettes, prends les plaques. Il revient souvent par le buisson de rivière.",
+      "Il part en roam beaucoup grâce à la vitesse de Plongée spectrale (W). Quand il quitte la lane : ping, pousse aux roquettes, prends les plaques. Il revient souvent par le buisson de rivière.",
       "Balise de contrôle dans le buisson de lane : elle révèle un Pyke camouflé dans sa zone. Sans elle, considère qu'il y attend.",
       "Dragon : il attend dans le brouillard de la rivière. Entre derrière ton support et ton jungler, Pyromâcheurs gardés pour l'endroit où il sortira."
     ],
@@ -50,7 +50,7 @@
     "Pyke engage dans le vide (harpon sur un sbire, Ressac raté) : Pyromâcheurs sous lui, Zap !, autos. Sans PV bonus, il meurt vite.",
     "Harponnage et Ressac fantôme partis : Pyke n'a plus de contrôle dur. Suis ton support sur leur ADC."
   ],
-  "enemyPlan": "Pyke veut un harpon ou un étourdissement sur toi pour que son ADC te tue. Il attend dans le buisson ou arrive camouflé avec Plongée spectrale, te tire hors de tes sbires, puis enchaîne Ressac fantôme. Entre deux tentatives, il roam mid et revient par la rivière. Au 6, chaque combat finit par son X, qui se relance à chaque exécution.",
+  "enemyPlan": "Pyke veut un harpon ou un étourdissement sur toi pour que son ADC te tue. Il attend dans le buisson ou arrive camouflé avec Plongée spectrale, te tire hors de tes sbires, puis enchaîne Ressac fantôme. Entre deux tentatives, il part en roam mid et revient par la rivière. Au 6, chaque combat finit par son X, qui se relance à chaque exécution.",
   "track": [
     {
       "key": "Q",

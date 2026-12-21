@@ -32,7 +32,7 @@
       "Niveau 3 : Préparation (W) lâche une dague à ses pieds et l'accélère. Ne pousse plus jusqu'à sa tour : garde la vague au milieu de la lane, et recule dès qu'une dague tombe près de toi."
     ],
     "mid": [
-      "Niveau 6 : Lotus mortel (R) lance des couteaux pendant 2,5 s sur les trois champions les plus proches, à 550 autour d'elle. Il faut un contrôle dur pour le couper, et tu n'en as pas : sors de la zone, ou Fatigue sur elle.",
+      "Niveau 6 : Lotus mortel (R) lance des couteaux 2,5 s sur les trois champions les plus proches, à 550 autour d'elle. Il faut un contrôle dur pour le couper, tu n'en as pas : sors de la zone, ou Fatigue sur elle pour réduire ses dégâts.",
       "Embuscade ne te protège pas du Lotus : ses couteaux touchent aussi une cible qu'elle ne voit pas (wiki), et à moins de 500 elle te voit de toute façon. Ta défense, c'est la distance.",
       "Ton 6 : Panique (R) porte à 850, son Lotus à 550. Tant qu'elle canalise, elle ne bouge pas : recule hors de la zone et tire. Elle doit couper son ultime pour te suivre.",
       "Dragons et escarmouches : chaque kill ou assistance réduit ses cooldowns de 15 s, elle enchaîne. N'arrive pas avant ton équipe : attends sous Embuscade qu'elle ait sauté sur quelqu'un d'autre."
@@ -50,8 +50,8 @@
     "Ne te bats pas à côté de ton support : chaque ramassage de dague et le Lotus vous frappent ensemble."
   ],
   "killWindow": [
-    "Niveaux 1 et 2 : elle a perdu la moitié de sa vie sous tes autos, et le contrôle de son support est parti. Embuscade, autos, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
-    "Après le 3 : elle vient de sauter, aucune dague au sol. Avec ton support, focus tout de suite : elle n'a ni bouclier ni contrôle, et elle ne repart qu'à pied.",
+    "Niveaux 1 et 2 : elle a perdu beaucoup de PV sous tes autos, et le contrôle de son support est parti. Embuscade, autos, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
+    "Après le 3 : elle vient de sauter, aucune dague au sol. Avec ton support, focus tout de suite : elle n'a ni bouclier ni contrôle, et sans dague il ne lui reste que Préparation (W) ou Saut éclair pour repartir.",
     "Niveau 6 : elle canalise Lotus mortel sur ton support. Panique depuis 850, hors de sa zone : elle encaisse tes tirs sans bouger, ou elle coupe son ultime."
   ],
   "enemyPlan": "Tu la joues au mid, tu connais son plan. Elle veut survivre aux niveaux 1 et 2, puis sauter sur toi dès que son support te contrôle : Shunpo, dague ramassée, autos. Au 6, Lotus mortel te garde sous ses couteaux 2,5 s, et tu n'as rien pour le couper. Chaque kill réduit ses cooldowns : en fight, elle attend que tu sortes du camouflage pour te prendre.",
@@ -76,8 +76,8 @@
   ],
   "quiz": [
     {
-      "q": "Elle lance Lotus mortel (R) à 400 de toi. Embuscade (Q) te sauve-t-elle ?",
-      "a": "Non : ses couteaux touchent aussi une cible camouflée, à 550 autour d'elle. Sors de la zone à pied ou avec Saut éclair, Fatigue sur elle sinon. Puis tire à 850 sous Panique : elle ne bouge pas tant qu'elle canalise."
+      "q": "Elle lance Lotus mortel (R) à 400 de toi. Tu lances Embuscade (Q) ou tu sors de la zone ?",
+      "a": "Tu sors : ses couteaux touchent aussi une cible camouflée, à 550 autour d'elle. Sors de la zone à pied ou avec Saut éclair, Fatigue sur elle sinon. Puis tire à 850 sous Panique : elle ne bouge pas tant qu'elle canalise."
     },
     {
       "q": "Niveau 1, elle avance pour finir un sbire. Que fais-tu ?",

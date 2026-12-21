@@ -23,13 +23,13 @@
   "phases": {
     "early": [
       "Niveau 1 : Embuscade (Q). Il tape à 525, toi à 550. Capture (E) part à 850 : l'aller ne fait rien, c'est le retour vers Swain qui explose, sur le premier ennemi touché, sbire compris.",
-      "Tes sbires ne te couvrent pas : l'explosion immobilise 1,5 s tout ce qui est autour du premier touché. Dès que la vague part, sors de la ligne entre elle et Swain d'un pas de côté.",
+      "Au contact de tes sbires, tu n'es pas à l'abri : l'explosion immobilise 1,5 s tout ce qui est autour du premier touché. Dès que la vague part, sors de la ligne entre elle et Swain d'un pas de côté.",
       "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Swain n'a ni soin ni bouclier pour son ADC : niveau 2 avant eux, trade sous Embuscade sur l'ADC.",
       "Capture qui te touche : il t'attire, pose Œil de l'empire (W) sous toi, qui explose après 1,5 s et ralentit fort, puis tire Poigne mortifère (Q). Barrière tout de suite, et recule dès que l'immobilisation finit."
     ],
     "mid": [
       "Niveau 6 : Incarnation démoniaque (R) draine tous les ennemis à 650 autour de lui, le soigne, et dure tant qu'il draine un champion. Tes autos à 550 se tirent dans le cercle, Panique (R) à 850 de l'extérieur.",
-      "Quand il active son ultime et marche sur toi, recule en tirant sous Panique. Dose de venin (W) le ralentit, et il n'a aucun dash pour te remettre dans son cercle.",
+      "Quand il active son ultime et marche sur toi, recule en tirant sous Panique. Dose de venin (W) le ralentit. Sans dash, seule Capture (E) peut te ramener dans son cercle : reste hors de son axe.",
       "Œil de l'empire porte très loin. S'il te touche sous Embuscade, le camouflage tient, mais le fragment d'âme qui vole vers Swain trahit ta présence (wiki). Change de chemin avant de sortir.",
       "Dragons : il se place à l'entrée de la rivière pour une Capture sur plusieurs cibles, puis son ultime au milieu. Arrive sous Embuscade par un autre chemin et tire de loin, hors de son drain."
     ],
@@ -78,8 +78,8 @@
       "a": "Tu sors de son cercle de 650 et tu tires de loin : Panique porte à 850, Dose de venin le ralentit. Sans champion à drainer, son ultime s'éteint."
     },
     {
-      "q": "Œil de l'empire (W) te touche sous Embuscade. Te voit-il ?",
-      "a": "Non, le camouflage tient : l'œil ne donne pas la vision vraie. Mais un fragment d'âme vole de toi vers Swain et trahit ta présence. Change de chemin."
+      "q": "Œil de l'empire (W) te touche sous Embuscade, en route vers leur flanc. Que fais-tu ?",
+      "a": "Tu changes de chemin. Le camouflage tient, l'œil ne donne pas la vision vraie, mais un fragment d'âme vole de toi vers Swain et trahit ta position."
     }
   ],
   "sources": [

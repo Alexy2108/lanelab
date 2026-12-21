@@ -32,7 +32,7 @@
     "mid": [
       "Niveau 6 : Éclat final (R) porte à 3400 après 1 s de charge, 60 s de cooldown au rang 1. À bas PV, ne fuis pas en ligne droite dans son axe : un pas de côté pendant la charge suffit.",
       "Barrière prismatique (W) protège son ADC à l'aller et au retour du bâton. Ton all-in sur l'ADC prend un bouclier : vise plutôt Lux si elle est à portée de Panique (R), elle n'a aucun dash.",
-      "Quand Lux quitte la lane pour roam, son ADC perd la racine et le bouclier de Lux. Embuscade, Panique à 850 de portée, et prends les plaques avec ton support.",
+      "Quand Lux quitte la lane pour partir en roam, son ADC perd la racine et le bouclier de Lux. Embuscade, Panique à 850 de portée, et prends les plaques avec ton support.",
       "Dragons et larves du Néant : elle lance ses sorts dans le brouillard de la rivière pour trouver une cible. Arrive sous Embuscade et laisse partir son Entrave sur ta frontline avant de sortir."
     ],
     "late": [
@@ -43,7 +43,7 @@
   "trading": [
     "Bon trade : Entrave partie sur ton support ou un sbire. Embuscade, sors sur Lux, autos pendant les 6 s de vitesse d'attaque, Contamination (E), puis recule avant le retour de sa racine.",
     "Mauvais trade : avancer pour un last-hit avec un seul sbire devant toi. Entrave le traverse et t'immobilise 2 s, son ADC arrive.",
-    "Dose de venin (W) sur Lux quand elle s'avance pour poke : le poison prépare une Contamination à 1200 unités sans entrer dans sa zone.",
+    "Dose de venin (W) sur Lux quand elle s'avance pour poker : le poison prépare une Contamination à 1200 unités sans entrer dans sa zone.",
     "Barrière prismatique arrive sur l'ADC pendant ton trade : le bouclier dure 2,5 s et absorbe ton burst. Recule ou change de cible, puis reviens."
   ],
   "killWindow": [

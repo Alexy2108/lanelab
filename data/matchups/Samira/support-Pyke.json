@@ -33,7 +33,7 @@
       "Niveau 6 : Exécution abyssale (R) achève tout champion sous un seuil de PV qui monte avec son niveau. L'alerte de sa Plongée te dit si tu es exécutable : si oui, recule.",
       "Un kill dans son X lui permet de relancer l'ultime gratuitement et donne de l'or à son ADC. À bas PV avec son R disponible, rentre à la base plutôt que de rester en lane.",
       "Ton support immobilise Pyke : ton passif te colle à lui, et sans PV bonus, il meurt vite. Le kill recharge Charge sauvage : ruée sur leur ADC dans la foulée.",
-      "Il roam souvent sous Plongée spectrale après le 6. Il disparaît de ta lane : ping ton mid, puis all-in sur leur ADC avec ton support."
+      "Il part en roam souvent sous Plongée spectrale après le 6. Il disparaît de ta lane : ping ton mid, puis all-in sur leur ADC avec ton support."
     ],
     "late": [
       "En teamfight, il cherche le harpon ou le fantôme sur toi pour couper ta Gâchette infernale (R). Ton Tourbillon n'en bloque qu'un : entre quand l'autre est déjà parti, puis Gâchette.",
@@ -50,7 +50,7 @@
     "Harpon et fantôme partis ou bloqués : plus de contrôle dur et aucun PV bonus. Charge sauvage, Panache, autos sur Pyke, puis ruée sur l'ADC avec la Charge rechargée.",
     "Niveau 6 : rang S monté, ses deux contrôles partis. Gâchette au milieu des deux : rien dans son kit ne peut plus la couper."
   ],
-  "enemyPlan": "Pyke veut un harpon avant ton niveau 3, depuis le buisson ou entre tes sbires, puis Ressac fantôme pour l'étourdissement et le kill de son ADC. Il se camoufle avec Plongée spectrale pour revenir par le côté ou roam. Dès le 6, il attend que tu passes sous le seuil d'Exécution abyssale pour t'achever et relancer son ultime.",
+  "enemyPlan": "Pyke veut un harpon avant ton niveau 3, depuis le buisson ou entre tes sbires, puis Ressac fantôme pour l'étourdissement et le kill de son ADC. Il se camoufle avec Plongée spectrale pour revenir par le côté ou partir en roam. Dès le 6, il attend que tu passes sous le seuil d'Exécution abyssale pour t'achever et relancer son ultime.",
   "track": [
     {
       "key": "Q",

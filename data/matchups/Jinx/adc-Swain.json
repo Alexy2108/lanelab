@@ -5,14 +5,14 @@
   "role": "adc",
   "patch": "26.24",
   "difficulty": 4,
-  "verdict": "Lane difficile, winrate bas (47,8 %) : tu le poke avant le 6, mais une Capture ou son ultime avec Fantôme te tuent. Tape de loin, jamais dans son drain.",
+  "verdict": "Lane difficile, winrate bas (47,8 %) : tu le pokes avant le 6, mais une Capture ou son ultime avec Fantôme te tuent. Tape de loin, jamais dans son drain.",
   "keys": [
-    "Avant le 6, roquette sur lui quand il avance pour un sbire : il tape à 525. Recule ensuite hors des 750 de Poigne mortifère (Q).",
+    "Avant le 6, roquette sur lui quand il avance pour un sbire : il tape à 525. Recule ensuite hors des 725 de Poigne mortifère (Q).",
     "Capture (E) te dépasse : sors de sa ligne par le côté. C'est le retour de la vague qui enracine, puis il te tire à lui.",
     "Dès le 6, garde Pyromâcheurs ! (E) pour sa charge sous Incarnation démoniaque (R) : pose-les sur son chemin et recule."
   ],
   "danger": "Niveau 6 : Incarnation démoniaque (R), souvent avec Fantôme. Il court sur toi, te draine à 650 et se soigne. Si Capture (E) touche pendant ce temps, tu ne ressors pas.",
-  "window": "Capture (E) ratée : un peu moins de 12 s au rang 1 pour le poke. Incarnation démoniaque (R) éteinte : 120 s de cooldown, c'est là qu'il meurt.",
+  "window": "Capture (E) ratée : un peu moins de 12 s au rang 1 pour le poker. Incarnation démoniaque (R) éteinte (120 s depuis le lancement) : ta fenêtre d'all-in.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -26,13 +26,13 @@
   "phases": {
     "early": [
       "Niveau 1 : il prend Capture (E), 850 de portée. La vague traverse tes sbires à l'aller et explose au retour sur le premier ennemi touché : décale-toi de côté dès qu'elle part. Lui tape à 525 : roquette (625) quand il vient last-hit.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Poigne mortifère (Q), un cône de cinq projectiles à 750 qui traverse la vague. Pousse aux roquettes, trade juste après son cône (7 s au rang 1), recule.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Poigne mortifère (Q), un cône de cinq projectiles à 725 qui traverse la vague. Pousse aux roquettes, trade juste après son cône (7 s au rang 1), recule.",
       "Niveau 3 : Œil de l'empire (W) explose après 1,5 s, ralentit de 50 % et te révèle. Il le pose pour préparer Capture, ou sur toi quand son support te contrôle. Sors du cercle au lieu de finir ton last-hit.",
       "Avec un support qui contrôle (Leona, Nautilus, Thresh), tout contrôle sur toi garantit Capture, puis la traction. Prends Pyromâcheurs ! (E) au niveau 2 et garde-les pour l'engage du support."
     ],
     "mid": [
       "Niveau 6 : Incarnation démoniaque (R) draine tout à 650 autour de lui et le soigne tant qu'il draine un champion. Il joue Fantôme dans une partie sur deux (op.gg) et court sur toi : Pyromâcheurs sur son chemin, Zap ! (W), recule.",
-      "Hors de ses 650, son ultime s'éteint en quelques secondes. Ne reviens trader qu'à ce moment : il n'a plus de drain pendant près de 2 minutes et redevient une cible lente, sans dash.",
+      "Hors de ses 650, son ultime s'éteint en quelques secondes. Ne reviens trader qu'à ce moment : il n'a plus de drain pendant près de 2 minutes et redevient une cible sans dash.",
       "Son cône revient de plus en plus vite (3 s au rang 5) et il achète souvent le Sceptre de Rylai, dans son build le plus joué sur op.gg : chaque sort te ralentit. Dès cet objet, un cône qui touche prépare une Capture.",
       "Dragon : il veut un combat serré dans la fosse, où son drain touche tout le monde. Tape depuis l'entrée aux roquettes, derrière ton support, et recule dès qu'il active son ultime."
     ],
@@ -42,10 +42,10 @@
     ]
   },
   "trading": [
-    "Bon trade : son cône vient de partir (7 s au rang 1) et Capture (E) est en cooldown. Deux ou trois roquettes sur lui à 625, puis recule hors de ses 750 avant le cône suivant.",
+    "Bon trade : son cône vient de partir (7 s au rang 1) et Capture (E) est en cooldown. Deux ou trois roquettes sur lui à 625, puis recule hors de ses 725 avant le cône suivant.",
     "Il avance pour last-hit à 525 : une roquette à chaque fois. Avant le 6, il n'a aucun soin de masse : chaque PV que tu lui enlèves compte pour l'all-in de ton support.",
     "Trade perdu : échanger au minigun à 525. Tu te mets dans son cône et à portée de Capture, et avec Conquérant, sa rune la plus prise sur op.gg, l'échange long est pour lui.",
-    "Zap ! (W) porte à 1 450 : poke-le quand il recule après ses sorts. Le ralentissement donne à ton support le temps de l'atteindre."
+    "Zap ! (W) porte à 1 500 (wiki) : poke-le quand il recule après ses sorts. Le ralentissement donne à ton support le temps de l'atteindre."
   ],
   "killWindow": [
     "Avant le 6, Capture ratée et pas de Saut éclair : suis le contrôle de ton support, Pyromâcheurs sur lui, Zap !, autos. Sans dash ni drain, il n'a que Fantôme pour ressortir.",
@@ -56,21 +56,21 @@
   "track": [
     {
       "key": "R",
-      "why": "Active : sors de ses 650 et recule, il se soigne sur toi. Éteinte (120 s de cooldown) : c'est le moment de l'all-in."
+      "why": "Active : sors de ses 650 et recule, il se soigne sur toi. Éteinte (120 s depuis le lancement) : c'est le moment de l'all-in."
     },
     {
       "key": "E",
-      "why": "Prête : hors de sa ligne, surtout quand son support peut te contrôler. Ratée : un peu moins de 12 s au rang 1 pour poke."
+      "why": "Prête : hors de sa ligne, surtout quand son support peut te contrôler. Ratée : un peu moins de 12 s au rang 1 pour poker."
     },
     {
       "key": "Q",
-      "why": "Son cône à 750, à travers la vague. Juste après, quelques secondes pour tes roquettes : 7 s au rang 1, 3 s au rang 5."
+      "why": "Son cône à 725, à travers la vague. Juste après, quelques secondes pour tes roquettes : 7 s au rang 1, 3 s au rang 5."
     }
   ],
   "mistakes": [
     "Rester à taper dans son drain au 6 parce qu'il est à mi-PV : il se soigne sur toi et sur ton support, et Fantôme t'empêche de ressortir.",
     "Reculer tout droit quand la vague de Capture te dépasse : elle revient vers lui et explose sur toi. Décale-toi de côté.",
-    "Lancer Pyromâcheurs pour poke : 24 s de cooldown au rang 1, et plus rien pour arrêter sa charge sous ultime ou l'engage de son support."
+    "Lancer Pyromâcheurs pour poker : 24 s de cooldown au rang 1, et plus rien pour arrêter sa charge sous ultime ou l'engage de son support."
   ],
   "quiz": [
     {
@@ -78,18 +78,19 @@
       "a": "Pyromâcheurs sur son chemin, Zap !, et tu recules hors de ses 650 sans trader. Sans champion à drainer, son ultime s'éteint en quelques secondes. Barrière ou Saut éclair s'il te rattrape."
     },
     {
-      "q": "Pourquoi ne pas trader au minigun contre lui ?",
-      "a": "À 525, tu es dans son cône (750) et à portée de Capture (850). Aux roquettes, tu le touches à 625 quand il vient last-hit, puis tu recules hors de ses 750."
+      "q": "Swain vient last-hit à 525 de toi. Minigun ou roquettes ?",
+      "a": "Roquettes : tu le touches à 625 au rang 1, puis tu recules hors de son cône (725). Au minigun, à 525, tu es dans son cône et à portée de Capture (850)."
     },
     {
-      "q": "Son ultime vient de s'éteindre. Qu'est-ce qui change ?",
-      "a": "Il n'a plus de drain pendant près de 2 minutes (120 s de cooldown). Capture partie en plus, il est lent et sans dash : c'est la fenêtre d'all-in avec ton support."
+      "q": "Son ultime vient de s'éteindre et Capture est partie. Que fais-tu ?",
+      "a": "All-in avec ton support : il n'a plus de drain pendant près de 2 minutes (120 s depuis le lancement), plus de racine pour quelques secondes, et aucun dash."
     }
   ],
   "sources": [
     "lol-wiki-swain",
     "wiki-swain-nevermove",
     "opgg-swain-adc-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
   ]
 }

@@ -24,7 +24,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il prend Croissance torturée (W) (OP.GG), 525 de portée, et le plus souvent Embrasement. Tu tapes à 550 : il doit marcher sur toi pour la lancer. Recule dès qu'il avance, ne finis pas un last-hit à sa portée.",
+      "Niveau 1 : le plus souvent Croissance torturée (W) à 525 (OP.GG), parfois Coup de ronces (Q) (Skill Capped), et Embrasement. Tu tapes à 550 : il doit marcher vers toi. Recule dès qu'il avance, pas de last-hit à sa portée.",
       "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils passent niveau 2 avant vous, recule : racine, Coup de ronces (Q) et Embrasement font un all-in complet.",
       "Coup de ronces (Q) repousse et étourdit brièvement ce qui est près de lui, et ralentit sur sa ligne. C'est aussi sa protection : si tu sors d'Embuscade à côté de lui, il te repousse loin de son ADC.",
       "Jet d'arbrisseau (E) : l'arbrisseau poursuit un ennemi visible qui approche, explose et ralentit 2 s. Lancé dans un buisson, il est renforcé et révèle 3 s. Évite ce buisson tant qu'il y est, une trentaine de secondes."
@@ -50,7 +50,7 @@
     "Niveaux 3 à 5 : W de Maokai parti, ADC avancé. Embuscade, sors du côté opposé à Maokai, Dose de venin sur la fuite de l'ADC, Contamination à 5 ou 6 cumuls.",
     "Niveau 6 : son W et son ultime partis, ou Maokai en roam. Embuscade, Panique à 850 de portée : son kit n'a ni bouclier ni soin pour son ADC."
   ],
-  "enemyPlan": "Maokai veut marcher jusqu'à 525 de toi : Croissance torturée t'immobilise sans esquive possible, Coup de ronces te ralentit, et son ADC tape avec l'Embrasement. Il remplit les buissons d'arbrisseaux pour te prendre tes angles d'Embuscade et te révéler. Au 6, son mur de ronces ouvre le fight de loin. Si tu entres sur son ADC, il fonce sur toi et te repousse.",
+  "enemyPlan": "Maokai veut marcher jusqu'à 525 de toi : Croissance torturée t'immobilise sans esquive possible, Coup de ronces te ralentit, Embrasement, et son ADC tape. Il remplit les buissons d'arbrisseaux pour te prendre tes angles d'Embuscade et te révéler. Au 6, son mur de ronces ouvre le fight de loin. Si tu entres sur son ADC, il fonce sur toi et te repousse.",
   "track": [
     {
       "key": "W",
@@ -68,12 +68,12 @@
   "mistakes": [
     "Compter sur tes sbires pour te couvrir : Croissance torturée est ciblée, elle passe à travers la vague.",
     "Sortir d'Embuscade à côté de Maokai pour taper l'ADC : racine, puis Coup de ronces te repousse hors de portée.",
-    "Attendre sous Embuscade dans un buisson qu'il vient de viser avec Jet d'arbrisseau : l'explosion ralentit et te révèle 3 s."
+    "Attendre dans un buisson qu'il vient de viser avec Jet d'arbrisseau : l'arbrisseau y donne la vue et explose sur toi dès que tu es visible (ralentit 2 s, révèle 3 s)."
   ],
   "quiz": [
     {
-      "q": "À quelle distance de Maokai peux-tu farmer sans risque en lane ?",
-      "a": "À plus de 525 : c'est la portée de Croissance torturée (W), ciblée, que tes sbires ne bloquent pas. Tu tapes à 550 : last-hit quand il est loin, ou quand son W vient de partir."
+      "q": "Croissance torturée (W) est prête et un sbire à last-hit meurt à 450 de Maokai. Tu y vas ?",
+      "a": "Non. Sa racine est ciblée, à 525, et tes sbires ne la bloquent pas : 1 s au rang 1, puis tout leur combo. Tu tapes à 550 : last-hit quand il est loin, ou quand son W vient de partir."
     },
     {
       "q": "Maokai fonce sur ton support avec son W. Que fais-tu ?",
@@ -81,12 +81,13 @@
     },
     {
       "q": "Il lance un arbrisseau dans le buisson où tu voulais attendre sous Embuscade. Tu y vas ?",
-      "a": "Non. Dans un buisson, l'arbrisseau est renforcé : son explosion ralentit 2 s et révèle 3 s. Change d'angle, ou attends qu'il disparaisse, une trentaine de secondes."
+      "a": "Non. L'arbrisseau donne la vue du buisson et, renforcé, explose sur toi dès que tu es visible : ralentissement 2 s, révélation 3 s. Change d'angle, ou attends qu'il disparaisse, une trentaine de secondes."
     }
   ],
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-maokai",
-    "opgg-maokai-support-26-24"
+    "opgg-maokai-support-26-24",
+    "skill-capped-maokai-support-26-24"
   ]
 }

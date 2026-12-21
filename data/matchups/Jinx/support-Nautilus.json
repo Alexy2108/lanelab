@@ -30,8 +30,8 @@
       "L'ancre qui accroche un mur lui rend la moitié de son cooldown : une ancre ratée dans un mur revient deux fois plus vite. Reste derrière tes sbires même après."
     ],
     "mid": [
-      "Niveau 6 : Grenade ASM te suit, porte à 825 et projette en l'air ceux qu'elle croise. Tes roquettes portent moins loin : avant de poke leur ADC, regarde à quelle distance est Nautilus.",
-      "Grenade ASM utilisée : 120 s au rang 1. C'est ta fenêtre pour poke et pousser aux roquettes, il ne lui reste que l'ancre pour engager.",
+      "Niveau 6 : Grenade ASM te suit, porte à 825 et projette en l'air ceux qu'elle croise. Tes roquettes portent moins loin : avant de poker leur ADC, regarde à quelle distance est Nautilus.",
+      "Grenade ASM utilisée : 120 s au rang 1. C'est ta fenêtre pour poker et pousser aux roquettes, il ne lui reste que l'ancre pour engager.",
       "Dragon et plaques : il lance son ancre depuis le brouillard. Avance derrière ton support et ton jungler : l'ancre s'arrête sur le premier de tes alliés qu'elle touche.",
       "Fantôme te sert à sortir de sa portée après son engage, ou à kiter quand il fonce sur toi. Ne le gaspille pas pour poursuivre un kill en lane."
     ],
@@ -62,7 +62,7 @@
     }
   ],
   "mistakes": [
-    "Lancer Pyromâcheurs pour poke : il attend ce moment pour l'ancre, et tu n'as plus rien pour l'arrêter pendant 24 s au rang 1.",
+    "Lancer Pyromâcheurs pour poker : il attend ce moment pour l'ancre, et tu n'as plus rien pour l'arrêter pendant 24 s au rang 1.",
     "Poke leur ADC à moins de 825 de Nautilus après son niveau 6 : Grenade ASM part et tu ne peux pas l'esquiver.",
     "Brûler Fantôme pour poursuivre un kill en lane : c'est ta sortie après son engage."
   ],

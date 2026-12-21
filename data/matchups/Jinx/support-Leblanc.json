@@ -7,12 +7,12 @@
   "difficulty": 3,
   "verdict": "Lane à risque avant le 6 : elle saute, burst avec Embrasement et repart. Mais elle ne protège pas son ADC, et la partie est pour toi (56,7 % sur 413 parties).",
   "keys": [
-    "Un sbire entre vous : Chaînes éthérées (E) s'accroche au premier ennemi touché, puis enracine si le lien tient 1,5 s.",
-    "Distorsion (W) utilisée et retour fait : long cooldown sans dash (15 s au rang 1). Roquettes sur elle, all-in.",
-    "Pas de lane à mi-PV : Sceau de malveillance (Q), Distorsion et Embrasement suffisent pour te tuer."
+    "Un sbire entre vous : Chaînes éthérées (E) s'accrochent au premier ennemi touché, puis enracinent si le lien tient 1,5 s.",
+    "Distorsion (W) utilisée et retour fait : plus de dash pour un peu moins de 15 s au rang 1. Roquettes sur elle, all-in.",
+    "Pas de lane à mi-PV : Sceau de malveillance (Q), Distorsion et Embrasement peuvent suffire à te tuer."
   ],
   "danger": "Sceau de malveillance (Q) puis Distorsion (W) : la marque explose, la chaîne et Embrasement suivent, et elle repart. Au 6, Imitation (R) double un sort.",
-  "window": "Distorsion partie et retour fait, ou 4 s écoulées : plus de dash, long cooldown (15 s au rang 1), sauf Imitation au 6. Chaînes ratées aussi : all-in avec ton support.",
+  "window": "Distorsion partie et retour fait, ou 4 s écoulées : plus de dash pour un peu moins de 15 s au rang 1, sauf Imitation au 6. Chaînes ratées aussi : all-in avec ton support.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -26,8 +26,8 @@
   "phases": {
     "early": [
       "Niveau 1 : elle prend le plus souvent Distorsion (W), une ruée à 600 qui frappe en zone à l'arrivée. Elle peut ensuite revenir à son point de départ pendant 4 s. Ne reste pas au contact de ton support : elle vous touche tous les deux.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Sceau de malveillance (Q) te marque 3,5 s, et son sort suivant fait exploser la marque. Sceau reçu : recule hors de portée de sa ruée.",
-      "Niveau 3 : Chaînes éthérées (E). La chaîne s'accroche au premier ennemi touché, te révèle, puis t'enracine 1,5 s si le lien tient 1,5 s. Garde un sbire entre vous. Si elle t'accroche, éloigne-toi d'elle tout de suite pour casser le lien.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Chaînes éthérées (E). La chaîne s'accroche au premier ennemi touché, te révèle, puis t'enracine 1,5 s si le lien tient 1,5 s. Garde un sbire entre vous.",
+      "Niveau 3 : Sceau de malveillance (Q) te marque 3,5 s, et son sort suivant fait exploser la marque. Sceau reçu : recule hors de portée de sa ruée. Chaîne accrochée : éloigne-toi d'elle tout de suite pour casser le lien.",
       "Sa ruée laisse une marque au sol, là où elle va revenir. Quand elle saute sur toi, lance Pyromâcheurs ! (E) sur cette marque : si elle y revient, elle reste enracinée 1,5 s à portée de tes roquettes."
     ],
     "mid": [
@@ -50,13 +50,13 @@
   "killWindow": [
     "Distorsion utilisée, retour fait, Chaînes en cooldown (14 s au rang 1) : suis le contrôle de ton support, Pyromâcheurs sous elle, Zap !, roquettes. Avant le 6, il ne lui reste que Saut éclair.",
     "Elle saute au milieu de vous deux et ton support la contrôle avant son retour : tape tout de suite. Sous un contrôle dur, elle ne peut pas relancer Distorsion pour repartir.",
-    "Leur ADC sans LeBlanc à côté de lui : 2 contre 1 avec ton support, il n'a aucune protection."
+    "Leur ADC sans LeBlanc à côté de lui : 2 contre 1 avec ton support, sans personne pour le protéger."
   ],
   "enemyPlan": "LeBlanc support veut te descendre à mi-PV avec Sceau et Distorsion, en revenant à son point de départ avant ta riposte. Ensuite elle cherche le kill : Sceau, ruée, Chaînes éthérées dès qu'aucun sbire ne te couvre, Embrasement, et son ADC tape pendant l'enracinement. Au 6, Imitation double son burst. Si la lane ne donne rien, elle part roam.",
   "track": [
     {
       "key": "W",
-      "why": "Sa ruée et son retour. Utilisée et retour fait, ou 4 s passées : long cooldown sans dash, 15 s au rang 1. Avance."
+      "why": "Sa ruée et son retour. Utilisée et retour fait, ou 4 s passées : un peu moins de 15 s au rang 1 sans dash. Avance."
     },
     {
       "key": "E",
@@ -75,7 +75,7 @@
   "quiz": [
     {
       "q": "Niveau 4 : LeBlanc saute sur toi, te tape et revient à son point de départ. Que peux-tu faire maintenant ?",
-      "a": "Avancer : retour fait, Distorsion (W) est en cooldown, 15 s au rang 1, elle n'a plus de dash. Roquettes sur elle, et all-in si ton support engage."
+      "a": "Avancer : retour fait, Distorsion (W) est en cooldown pour une dizaine de secondes (elle la monte en premier, rang 2 au niveau 4). Plus de dash : roquettes sur elle, et all-in si ton support engage."
     },
     {
       "q": "Sa chaîne t'accroche. Que fais-tu ?",
@@ -89,6 +89,7 @@
   "sources": [
     "lol-wiki-leblanc",
     "opgg-leblanc-support-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "ugg-leblanc-support-26-24"
   ]
 }

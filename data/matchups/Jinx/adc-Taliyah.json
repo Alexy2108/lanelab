@@ -26,13 +26,13 @@
   "phases": {
     "early": [
       "Niveau 1 : Rafale filée (Q) tire cinq pierres à 1 000 de portée, tes roquettes portent à 625. Chaque pierre explose sur le premier ennemi touché et éclabousse autour : garde un sbire devant toi, sans rester à son contact.",
-      "Sol ouvragé : là où elle vient de tirer, le sol reste marqué 30 s. Tant qu'elle se tient dessus, elle ne lance qu'un seul rocher, qui ralentit. C'est ton moment pour avancer et placer une roquette quand elle last-hit.",
+      "Sol ouvragé : là où elle vient de tirer, le sol reste marqué 30 s. Si elle relance dessus, elle le consomme : un seul rocher, plus fort qu'une pierre, qui ralentit, à cooldown réduit de moitié. Un sbire devant toi l'arrête aussi.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : elle pousse plus vite que toi. Au 2, Défilage tellurique (E) : un champ de mines de 4 s qui ralentit. Seul, il ne t'étourdit pas, tu n'as pas de ruée.",
       "Niveau 3 : Poussée sismique (W). La zone se soulève un peu moins d'une seconde après le lancer et te projette où elle veut, le plus souvent à travers ses mines. Dès le 3, ne reste plus sur place à sa portée pour un last-hit."
     ],
     "mid": [
       "Niveau 6 : Mur de la tisseuse (R), 180 s au rang 1. En lane, il coupe ta retraite pendant que son support ou son jungler engage. Vague poussée sans vision de la rivière : recule avant le mur, pas après.",
-      "Elle s'en sert aussi pour roam. Des dégâts de champion bloquent le mur 3 s : Zap ! (W) porte à 1 450, lance-le quand elle s'écarte de la lane, puis ping. Pousse aux roquettes pendant son absence.",
+      "Elle s'en sert aussi pour partir en roam. Des dégâts de champion bloquent le mur 3 s : Zap ! (W) porte à 1 500 (wiki), lance-le quand elle s'écarte de la lane, puis ping. Pousse aux roquettes pendant son absence.",
       "Elle nettoie chaque vague de loin et te garde sous ta tour. Last-hit au minigun et garde tes PV hauts : champ de mines et Poussée sous ta tour, avec son jungler, c'est un plongeon qui tue.",
       "Dragon : son champ de mines ferme l'entrée de la rivière et la Poussée y jette plusieurs cibles à la fois. Entre après la fin du champ (4 s), à l'écart de ton support."
     ],
@@ -42,7 +42,7 @@
     ]
   },
   "trading": [
-    "Bon trade : elle se tient sur son sol ouvragé, ou vient de vider ses cinq pierres sur la vague (7 s au rang 1). Avance, roquette quand elle last-hit, et recule avant le sort suivant.",
+    "Bon trade : elle vient de vider ses cinq pierres sur la vague (7 s au rang 1). Avance, roquette quand elle last-hit, et recule avant le sort suivant.",
     "Zap ! la touche de plus loin que ses sorts : c'est ton poke sûr. Garde quand même de la mana pour les Pyromâcheurs, elle joue l'all-in avec son support.",
     "Champ de mines posé sur toi : sors-en en marchant, du côté opposé à elle, avant la Poussée. Le ralentissement n'est que de 20 %, et les mines disparaissent après 4 s.",
     "Trade perdu : avancer aux roquettes à découvert quand Poussée et mines sont disponibles. À 625, tu es à portée de ses trois sorts, et son combo complet te sort de la lane."
@@ -77,8 +77,8 @@
       "a": "Hors de la zone tout de suite, du côté opposé aux mines : elle se soulève un peu moins d'une seconde après le lancer. Si elle te projette à travers les mines, c'est 0,75 s d'étourdissement et tout son combo."
     },
     {
-      "q": "Taliyah se tient sur son sol ouvragé. Qu'est-ce que ça change pour toi ?",
-      "a": "Rafale filée (Q) ne lance qu'un rocher au lieu de cinq pierres tant qu'elle reste sur ce sol, marqué 30 s. Son poke baisse : avance et place une roquette quand elle last-hit."
+      "q": "Taliyah reste sur son sol ouvragé, Rafale filée (Q) bientôt prête. Tu avances pour une roquette ?",
+      "a": "Pas à découvert : sur ce sol, elle tire un seul rocher qui frappe plus fort qu'une pierre, ralentit, et revient deux fois plus vite (wiki). Garde un sbire devant toi et attends qu'elle l'ait lancé."
     },
     {
       "q": "Niveau 6 : elle s'écarte de la lane pour partir avec son mur. Que fais-tu ?",
@@ -88,6 +88,7 @@
   "sources": [
     "lol-wiki-taliyah",
     "ugg-taliyah-adc-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
   ]
 }

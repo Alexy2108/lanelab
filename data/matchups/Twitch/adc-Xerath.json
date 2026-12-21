@@ -15,7 +15,10 @@
   "window": "Niveaux 1 et 2 : le plus souvent pas encore d'Orbe (Q, W, puis E). Ensuite, Orbe lancée : un peu moins de 13 s au rang 1. Embuscade (Q), par le côté.",
   "setup": {
     "runes": "press-the-attack",
-    "summoners": ["flash", "barrier"],
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
     "start": "doran-bow",
     "build": "crit-collector"
   },
@@ -71,8 +74,8 @@
   ],
   "quiz": [
     {
-      "q": "Niveaux 1 et 2 contre Xerath ADC : pourquoi est-ce ta meilleure fenêtre ?",
-      "a": "Le plus souvent, il prend Q, W puis E (OP.GG) : pas d'Orbe avant le niveau 3, donc aucun contrôle dur. S'il avance pour pousser, sors d'Embuscade sur lui : il ne fuit qu'à pied."
+      "q": "Niveau 2, Xerath ADC avance pour pousser et son support est loin. Tu sors d'Embuscade sur lui ?",
+      "a": "Oui. Il prend le plus souvent Q, W puis E (OP.GG) : pas d'Orbe avant le niveau 3, donc aucun contrôle dur. Sans dash, il ne fuit qu'à pied ou au Saut éclair."
     },
     {
       "q": "Il charge Rayon arcanique (Q) vers toi. Que fais-tu ?",
@@ -86,6 +89,7 @@
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-xerath",
-    "opgg-xerath-adc-26-24"
+    "opgg-xerath-adc-26-24",
+    "ugg-xerath-adc-26-24"
   ]
 }

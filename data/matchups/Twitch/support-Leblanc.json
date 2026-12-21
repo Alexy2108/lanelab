@@ -8,11 +8,11 @@
   "verdict": "Équilibré (55 %, peu de parties). Elle te burst dès le niveau 3 et repart avec Distorsion, mais elle ne protège pas son ADC : punis chaque Distorsion utilisée.",
   "keys": [
     "Farme derrière tes sbires, du côté opposé à elle : Chaînes éthérées (E) s'accrochent au premier ennemi touché.",
-    "Distorsion (W) utilisée et retour fait : plus de dash (15 s de cooldown au rang 1). Sors d'Embuscade (Q) sur elle ou son ADC.",
-    "Elle disparaît sous 40 % de PV : Contamination (E) ne touche que la vraie, empoisonnée, même invisible."
+    "Distorsion (W) utilisée et retour fait : plus de dash pour un peu moins de 15 s au rang 1. Sors d'Embuscade (Q) sur elle.",
+    "Elle disparaît sous 40 % de PV : Contamination (E) touche la vraie, empoisonnée, même invisible."
   ],
   "danger": "Niveau 3 : Sceau de malveillance (Q), Distorsion (W) sur toi, Chaînes éthérées (E) à bout portant. 1,5 s d'immobilisation sous les tirs de son ADC, et elles te révèlent.",
-  "window": "Distorsion (W) partie et retour fait, elle a 4 s pour revenir : long cooldown, 15 s au rang 1. Après le 6, vérifie aussi Imitation (R), qui peut lui rendre un dash.",
+  "window": "Distorsion (W) partie et retour fait, ou ses 4 s écoulées : plus de dash pour un peu moins de 15 s au rang 1. Après le 6, Imitation (R) peut lui rendre un dash.",
   "setup": {
     "runes": "lethal-tempo-domination",
     "summoners": ["flash", "barrier"],
@@ -21,10 +21,10 @@
   },
   "phases": {
     "early": [
-      "Niveaux 1 et 2 : elle poke au Sceau de malveillance (Q), à 700 de portée, et tape à 525 contre tes 550. Sceau reçu : recule hors de portée de son dash pendant 3,5 s, le temps que la marque disparaisse.",
-      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2, elle saute sur toi avec Distorsion (W) pour faire exploser le Sceau, puis revient à son point de départ.",
-      "Niveau 3 : son pic (Mobalytics). Chaînes éthérées (E) : un lien de 1,5 s, puis 1,5 s d'immobilisation (wiki). Tiens-toi derrière tes sbires, du côté de la lane opposé au sien : pour trader, elle doit dépenser Distorsion.",
-      "Garde ta vague près de ta tour (Mobalytics) : elle doit sauter loin de son ADC pour t'atteindre. Si ton support a un contrôle, qu'il le garde pour ce saut : immobilisée sur vous, elle meurt."
+      "Niveau 1 : elle prend Distorsion (W), un saut de 600 qui frappe en zone à l'arrivée, puis 4 s pour revenir à son point de départ. Elle tape à 525 contre tes 550 : quand elle avance sans sauter, réponds à chaque auto.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Au 2, elle prend Chaînes éthérées (E) : un lien de 1,5 s, puis 1,5 s d'immobilisation (wiki). Reste derrière tes sbires.",
+      "Niveau 3 : son pic (Mobalytics). Sceau de malveillance (Q), à 700, te marque 3,5 s : recule hors de portée de son saut le temps que la marque disparaisse. Du côté de la lane opposé au sien, elle doit dépenser Distorsion pour trader.",
+      "Garde ta vague près de ta tour (Mobalytics) : elle doit sauter loin de son ADC pour t'atteindre. Si ton support a un contrôle, qu'il le garde pour ce saut : immobilisée au milieu de vous, elle meurt souvent."
     ],
     "mid": [
       "Niveau 6 : Imitation (R) copie son dernier sort, 45 s de cooldown au rang 1. Deux Chaînes ou deux Distorsion d'affilée : compte deux dashs et deux immobilisations avant d'avancer.",
@@ -74,16 +74,17 @@
     },
     {
       "q": "Elle passe sous 40 % de PV et deux LeBlanc apparaissent. Laquelle viser ?",
-      "a": "Aucune : lance Contamination (E). Elle ne touche que les cibles empoisonnées, donc la vraie, même pendant sa seconde d'invisibilité."
+      "a": "Aucune : lance Contamination (E). Elle touche les cibles empoisonnées à portée, donc la vraie, même pendant sa seconde d'invisibilité."
     },
     {
-      "q": "Ses Chaînes éthérées (E) t'accrochent. Embuscade (Q) te cache-t-elle ?",
-      "a": "Non : les Chaînes te révèlent pendant le lien et l'immobilisation (wiki). Si elle est à portée, frappe-la pendant ces 1,5 s, tes autos ne sont pas bloquées."
+      "q": "Ses Chaînes éthérées (E) t'accrochent et elle est à ta portée. Tu lances Embuscade (Q) pour lui échapper ?",
+      "a": "Non : les Chaînes te révèlent pendant le lien et l'immobilisation (wiki). Frappe-la plutôt pendant ces 1,5 s, tes autos ne sont pas bloquées."
     }
   ],
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-leblanc",
-    "mobalytics-leblanc-counters-support"
+    "mobalytics-leblanc-counters-support",
+    "ugg-leblanc-support-26-24"
   ]
 }

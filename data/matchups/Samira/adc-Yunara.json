@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle tape à 575, toi à 500. Chaque auto sur toi remplit sa barre de Q plus vite que sur un sbire : ne lui offre pas d'autos gratuites, farm au Panache (Q).",
+      "Niveau 1 : elle tape à 575, toi à 500. Chaque auto sur toi remplit sa barre de Q plus vite que sur un sbire : ne lui offre pas d'autos gratuites, farme au Panache (Q).",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Q chargé et W, c'est son pic. Si elle y arrive avant toi, recule. Si c'est toi et que ton support engage, entre avant que sa barre se remplisse.",
       "Niveau 3 : Tourbillon de lame (W) détruit son W, Arc du jugement, et ses autos. Entre juste après son W, barre basse : il ne lui reste que sa vitesse pour fuir.",
       "Son E, Célérité des kanmei, la rend fantomatique et rapide 1,5 s, encore plus quand elle avance vers toi : c'est aussi son outil de poursuite. Il revient en 9 s : entre juste après."
@@ -38,7 +38,7 @@
     ]
   },
   "trading": [
-    "Trade quand sa barre est presque vide : Panache, auto, Panache, et recule avant qu'elle se remplisse.",
+    "Trade quand sa barre est presque vide : Panache et auto, puis recule avant qu'elle se remplisse.",
     "Elle avance avec le Q actif : recule, ne réponds pas. En 5 s, sa vitesse d'attaque retombe et sa barre est vide.",
     "Son W touche : ralentissement presque total, qui décline. Ne commence aucun échange pendant, tu ne peux plus en sortir à pied."
   ],

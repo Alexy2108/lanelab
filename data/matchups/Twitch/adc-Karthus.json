@@ -25,7 +25,7 @@
       "Niveau 1 : il tape à 450, toi à 550, et il n'a que Dévastation (Q), une explosion à retardement à 875 de portée. Pose tes autos quand il avance vers la vague, et ne marche jamais en ligne droite (Wunonn).",
       "Dévastation fait le double de dégâts quand elle ne touche qu'une seule cible (wiki). Reste au milieu de tes sbires pour farmer et pour trader, jamais sur le côté de la vague ni dans un buisson vide.",
       "Course au niveau 2 : il pousse vite avec ses Q. Pousse avec ton support pour ne pas arriver niveau 2 après eux. Niveau 2 avant lui, sors d'Embuscade (Q) sur lui, autos, Contamination (E) : il n'a ni dash ni contrôle dur.",
-      "Niveau 3 : Mur de douleur (W) ralentit fort et réduit ta résistance magique quand tu le traverses, Souillure (E) blesse tout autour de lui. Si le Mur te touche, arrête le trade et sors de sa zone au lieu d'insister."
+      "Souillure (E) arrive au 2 et blesse tout autour de lui. Mur de douleur (W) au 4 (U.GG) : il ralentit fort et réduit ta résistance magique quand tu le traverses. Si le Mur te touche, arrête le trade et sors de sa zone au lieu d'insister."
     ],
     "mid": [
       "Niveau 6 : Requiem (R), 3 s de canalisation puis des dégâts sur toute ton équipe, où que tu sois, camouflage ou non. À bas PV après un trade, Barrière sur la fin de la canalisation, ou rentre plus tôt.",
@@ -36,7 +36,7 @@
     "late": [
       "En teamfight, il marche au milieu avec Souillure et meurt sans regret : 7 s de sorts gratuits ensuite. Tire à 850 sous Panique, et ne traverse pas la zone autour de son cadavre pour atteindre la cible suivante.",
       "Requiem tombe sur toute ton équipe pendant ou après le fight. Le camouflage ne t'en protège pas : à bas PV, Barrière sur la fin des 3 s plutôt que d'espérer un reset de plus.",
-      "Il est lent et sans dash : empoisonne-le de loin avec tes tirs perçants. S'il meurt empoisonné, Embuscade revient : sers-t'en pour t'éloigner de son cadavre et changer d'angle."
+      "Il n'a aucun dash : empoisonne-le de loin avec tes tirs perçants. S'il meurt empoisonné, Embuscade revient : sers-t'en pour t'éloigner de son cadavre et changer d'angle."
     ]
   },
   "trading": [
@@ -46,14 +46,14 @@
     "Garde Contamination pour le moment où il recule empoisonné : elle le touche jusqu'à 1200 unités, tu n'as pas besoin d'entrer dans sa zone pour finir."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : Mur de douleur parti, Karthus avancé pour pousser. Embuscade, sors à portée max, autos, Dose de venin, Contamination à 5 ou 6 cumuls. Recule dès qu'il meurt : ses sorts continuent 7 s.",
+    "Niveaux 2 à 5 : Mur de douleur pas encore pris (avant le 4) ou parti, Karthus avancé pour pousser. Embuscade, sors à portée max, autos, Dose de venin, Contamination à 5 ou 6 cumuls. Recule dès qu'il meurt : ses sorts continuent 7 s.",
     "Niveau 6 : vérifie Fatigue avant d'entrer. S'il te la met pendant Panique, tes dégâts chutent et il gagne l'échange. Fatigue ou Mur parti : Embuscade, flanc, Panique à 850."
   ],
   "enemyPlan": "Karthus veut pousser et te poker avec Dévastation sur chaque last-hit, surtout quand aucun sbire n'est près de toi. Dès qu'il peut te tuer, il entre avec Saut éclair, Mur de douleur pour te ralentir, Fatigue, et reste sur toi avec Souillure : il accepte de mourir, ses sorts continuent 7 s. Au 6, Requiem finit les cibles basses sur toute la carte.",
   "track": [
     {
       "key": "W",
-      "why": "Son seul ralentissement, et il réduit ta résistance magique. En cooldown, il ne peut ni te retenir ni te fuir."
+      "why": "Son seul sort qui ralentit, et il réduit ta résistance magique. En cooldown, il ne te retient plus qu'avec Fatigue."
     },
     {
       "key": "R",
@@ -79,14 +79,15 @@
       "a": "Tu t'éloignes tout de suite. Déni de mort (P) lui laisse 7 s de sorts gratuits : Souillure autour de lui, ses Q, et Requiem au début. Embuscade vient de revenir : sers-t'en pour partir."
     },
     {
-      "q": "Tu as peu de PV, sous camouflage, et tu entends Requiem (R). Es-tu à l'abri ?",
-      "a": "Non. Requiem blesse toute ton équipe après 3 s de canalisation, camouflage ou non. Barrière sur la fin de la canalisation."
+      "q": "Tu as peu de PV, sous camouflage, et tu entends Requiem (R). Que fais-tu ?",
+      "a": "Barrière sur la fin de la canalisation : Requiem blesse toute ton équipe après 3 s, camouflage ou non. Le camouflage ne te sauve pas."
     }
   ],
   "sources": [
     "wunonn-mobafire-twitch-26-06",
     "lolalytics-emerald-plus",
     "lol-wiki-karthus",
-    "xjappa-mobafire-karthus-adc-26-23"
+    "xjappa-mobafire-karthus-adc-26-23",
+    "ugg-karthus-adc-26-24"
   ]
 }

@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il prend Rush des ombres (E) en premier, avec Après-coup et Embrasement (OP.GG). Il frappe à 125 et n'a aucun poke : garde plus de 600 unités entre lui et toi, et tape l'ADC quand Shen se tient loin.",
+      "Niveau 1 : il prend Rush des ombres (E) en premier (U.GG, Lolalytics), avec Après-coup et souvent Fatigue. Il frappe à 125 et n'a aucun poke : garde plus de 600 unités entre lui et toi, et tape l'ADC quand Shen se tient loin.",
       "Course au niveau 2 : avec Assaut crépusculaire (Q), ses 3 autos suivantes sont renforcées. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule.",
       "Ne reste pas entre Shen et sa lame spirituelle : rappelée à travers toi, elle renforce encore ses autos et te ralentit quand tu t'éloignes de lui.",
       "Niveau 3 : Refuge spirituel (W). La zone autour de sa lame bloque les attaques de base contre lui et son ADC pendant 1,75 s. Dès qu'elle apparaît, arrête tes autos : la vitesse d'attaque d'Embuscade dure 6 s, reprends après."
@@ -29,12 +29,12 @@
     "mid": [
       "Niveau 6 : Soutien indéfectible (R) pose un bouclier sur un allié n'importe où sur la carte, puis Shen s'y téléporte après 3 s de canalisation. Tu n'as aucun contrôle dur pour l'interrompre.",
       "Shen parti aider une autre lane : son ADC reste sans support le temps qu'il revienne à pied. Embuscade, Panique (R) à 850 de portée, ou pousse la vague et prends les plaques avec ton support.",
-      "S'il le lance sur son ADC pendant ton all-in, le bouclier arrive tout de suite et dure 5 s. Continue tes autos pour garder le poison, et garde Contamination (E) pour la fin du bouclier.",
+      "S'il le lance sur son ADC pendant ton all-in, le bouclier arrive tout de suite et dure 5 s. Continue tes autos pour garder le poison, et lance Contamination (E) une fois le bouclier cassé, pas dedans.",
       "Dragons et picks : son ultime met un bouclier sur ta cible, puis Shen arrive à côté d'elle 3 s plus tard avec sa provocation. Si elle ne meurt pas avant, recule. Retiens quand il le lance : 200 s de cooldown au rang 1."
     ],
     "late": [
       "En teamfight, il reste près de son carry : Refuge spirituel annule tes autos 1,75 s, puis Rush des ombres part sur celui qui plonge. Sors d'Embuscade après les deux, ou tire sur une cible hors de la zone.",
-      "Sa provocation avec Saut éclair vise le carry qui sort du camouflage trop près. Tire à 850 sous Panique, hors des 600 unités de son dash."
+      "Sa provocation avec Saut éclair vise le carry qui sort du camouflage trop près. Tire à 850 sous Panique, hors des 600 unités de son dash, et garde ta Barrière tant qu'il a Saut éclair."
     ]
   },
   "trading": [
@@ -44,7 +44,7 @@
     "Ne tape pas Shen : Barrière de ki (P) lui donne un bouclier quand il lance un sort, et il encaisse. Tes autos vont sur l'ADC."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : Rush des ombres raté et Refuge spirituel déjà utilisé. Embuscade, autos sur l'ADC, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls. Shen n'a plus rien pour le protéger avant le 6.",
+    "Niveaux 3 à 5 : Rush des ombres raté et Refuge spirituel déjà utilisé. Embuscade, autos sur l'ADC, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls. Avant le 6, Shen n'a plus que le ralentissement de sa lame.",
     "Niveau 6 : Shen parti avec son ultime, ou ultime et Refuge spirituel en cooldown. Embuscade sur le flanc, Panique à 850 de portée : plus rien ne bloque tes tirs."
   ],
   "enemyPlan": "Shen veut te provoquer avec Rush des ombres, depuis un buisson ou avec Saut éclair, pour que son ADC te tue pendant 1,5 s. Quand tu ripostes, il pose Refuge spirituel sur son ADC pour annuler tes autos. Au 6, il garde Soutien indéfectible pour sauver un allié ailleurs sur la carte, ou son ADC pendant ton all-in.",
@@ -54,7 +54,7 @@
     { "key": "R", "why": "Bouclier global, puis téléportation. Lancé ailleurs, son ADC reste sans support. Disponible, il sauve ta cible." }
   ],
   "mistakes": [
-    "Lancer Panique avec Refuge spirituel disponible : la zone bloque tes tirs 1,75 s sur les 6 s de ton ultime, et l'ADC survit.",
+    "Lancer Panique avec Refuge spirituel disponible : la zone bloque tes tirs 1,75 s sur les 6 s de ton ultime, souvent assez pour que l'ADC s'en sorte.",
     "Faire tes last-hits à moins de 600 unités de Shen, ou près du buisson où il attend : provocation, puis tout le combo des deux.",
     "Continuer à farmer quand Shen part avec son ultime : c'est le moment de tuer son ADC ou de prendre les plaques, pas d'attendre son retour."
   ],
@@ -64,8 +64,8 @@
       "a": "Tu arrêtes tes autos : la zone les bloque 1,75 s, même sous Panique. Dose de venin dans la zone, les sorts passent, puis tu reprends quand elle disparaît ou quand l'ADC en sort."
     },
     {
-      "q": "À quelle distance de Shen rester tant que Rush des ombres (E) est disponible ?",
-      "a": "Plus de 600 unités, la longueur de son dash, et davantage s'il a Saut éclair. Sa provocation dure 1,5 s. Une fois le dash parti, tu as 18 s au rang 1 pour trader."
+      "q": "Rush des ombres (E) disponible, un sbire à last-hit à 500 unités de Shen. Tu y vas ?",
+      "a": "Non. Reste à plus de 600 unités, la longueur de son dash, et davantage s'il a Saut éclair. Sa provocation dure 1,5 s. Une fois le dash parti, tu as 18 s au rang 1 pour trader."
     },
     {
       "q": "Niveau 6 : Shen canalise Soutien indéfectible (R) et quitte la lane. Que fais-tu ?",
@@ -79,6 +79,8 @@
     "wiki-shen-shadow-dash",
     "lol-wiki-twitch",
     "opgg-shen-support-26-20",
+    "ugg-shen-support-26-24",
+    "lolalytics-shen-support-26-24",
     "asdfajigs-mobafire-shen-support-26-15",
     "mobalytics-shen-counters-support",
     "turbosmurfs-shen-counters-26-18"

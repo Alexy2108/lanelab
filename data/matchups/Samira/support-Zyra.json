@@ -12,7 +12,7 @@
     "Ronces étrangleuses (R) projette après 2 s : sors de la zone avant, sinon ta Gâchette est coupée."
   ],
   "danger": "Racines fixatrices (E) puis ses plantes : racine de 1 s au rang 1, Plantes flagellantes qui ralentissent, puis Ronces étrangleuses (R) sous toi pendant que leur ADC tape.",
-  "window": "Racines fixatrices ratée ou détruite : 11 s sans racine. Avant le 6, saute sur elle. Après le 6, entre quand son ultime est parti, ou sors de sa zone avant la projection.",
+  "window": "Racines fixatrices ratées ou détruites : 11 s sans racine. Avant le 6, saute sur elle. Après, entre quand son ultime est parti, ou sors de sa zone avant la projection.",
   "setup": {
     "runes": "conqueror-resolve",
     "runesNote": "Purge à la place de Barrière, comme le dit le guide contre Zyra : elle retire sa racine et te rend ta Charge sauvage, mais pas la projection de son ultime.",
@@ -23,30 +23,30 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle tape à 575, toi à 500, et Épines funestes (Q) près d'une graine fait pousser une Cracheuse de ronces qui tire de loin. Les plantes ne vivent que 8 s : recule hors de leur portée au lieu de les taper.",
+      "Niveau 1 : elle tape à 575, toi à 500, et Épines funestes (Q) près d'une graine font pousser une Cracheuse de ronces qui tire de loin. Les plantes ne vivent que 8 s : recule hors de leur portée au lieu de les taper.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : si ses plantes poussent la vague, leur duo aura le niveau 2 d'abord. Recule alors, et reste loin des graines : une graine près de toi, c'est une plante au prochain sort.",
-      "Racines fixatrices (E) traverse les sbires : te cacher derrière ta vague ne sert à rien. Pas de côté, ou Tourbillon de lame (W) dès le niveau 3. Lancée près d'une graine, elle fait pousser une Plante flagellante qui ralentit.",
+      "Racines fixatrices (E) traversent les sbires : te cacher derrière ta vague ne sert à rien. Pas de côté, ou Tourbillon de lame (W) dès le niveau 3. Lancées près d'une graine, elles font pousser une Plante flagellante qui ralentit.",
       "Elle doit avancer à 575 pour ses autos : elle est alors à portée de ta Charge sauvage (600). Si ton support a un engage, Zyra est une meilleure cible que leur ADC : fragile et sans dash."
     ],
     "mid": [
       "Niveau 6 : Ronces étrangleuses (R) couvre une large zone, blesse, puis projette en l'air après 2 s. Cette projection coupe ta Gâchette. Tu peux bouger et lancer Charge sauvage pendant la Gâchette : sors de la zone sans arrêter de tirer.",
       "Les plantes prises dans son ultime deviennent enragées et tapent plus fort. Ne te bats pas au milieu de ses graines quand elle a son ultime : recule, laisse les plantes mourir, puis reviens.",
-      "Son ultime a un long cooldown (110 s au rang 1). Une fois utilisé, il ne lui reste que sa racine : Racines fixatrices partie ou détruite, plus rien chez elle ne coupe ta Gâchette.",
-      "Autour du dragon, elle sème ses graines dans la rivière et les buissons : elles lui donnent la vision. Rester 1,5 s sur une graine la détruit mais te révèle : fais-le quand Racines fixatrices est en cooldown."
+      "Son ultime a un long cooldown (110 s au rang 1). Une fois utilisé, plus rien chez elle ne coupe ta Gâchette : sa racine t'immobilise sans arrêter tes tirs.",
+      "Autour du dragon, elle sème ses graines dans la rivière et les buissons : elles lui donnent la vision. Marcher sur une graine de Croissance incontrôlée la détruit mais te révèle 2 s : fais-le quand Racines fixatrices sont en cooldown."
     ],
     "late": [
       "En teamfight, elle pose son ultime sur le groupe, ou sur toi quand tu entres. Monte ton S sur leur frontline, attends les Ronces, puis entre par le côté sur elle ou sur leur ADC.",
-      "Zyra reste à portée d'auto (575) pour faire pousser ses plantes : avec Charge sauvage rechargée par un reset, elle est souvent ta deuxième cible. Sans racine ni Saut éclair, elle n'a aucun dash pour sortir."
+      "Zyra doit s'approcher pour toucher ses sorts et ses autos (575) : avec Charge sauvage rechargée par un reset, elle est souvent ta deuxième cible. Sans Saut éclair, elle ne sort qu'à pied."
     ]
   },
   "trading": [
-    "Racines fixatrices vient de rater : 11 s. Avance, Q, auto, Q sur elle. Ses plantes ralentissent mais ne coupent rien : si elle passe sous mi-vie, continue en all-in.",
+    "Racines fixatrices viennent de rater : 11 s. Avance, Q, auto, Q sur elle. Ses plantes ralentissent mais ne coupent rien : si elle tombe à bas PV, continue en all-in.",
     "Ne trade pas dans ses plantes : la Plante flagellante ralentit jusqu'à 60 % à force de coups, et la Cracheuse tire à 575. Sors de leur portée, elles meurent en 8 s.",
     "Sous sa racine, ta Charge sauvage est bloquée. Purge la retire aussitôt : garde-la pour la racine qui précède son ultime ou l'all-in de leur ADC, pas pour un simple poke.",
-    "Épines funestes tombe après un court délai dans une petite zone : bouge dès que tu vois les ronces au sol, et garde ton Tourbillon pour la racine."
+    "Épines funestes tombent après un court délai dans une petite zone : bouge dès que tu vois les ronces au sol, et garde ton Tourbillon pour la racine."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : Racines fixatrices partie ou détruite, Zyra à portée de ruée. Auto, Charge sauvage, Panache, auto sur elle. Le kill recharge ta Charge sauvage pour aller sur l'ADC.",
+    "Niveaux 2 à 5 : Racines fixatrices parties ou détruites, Zyra à portée de ruée. Auto, Charge sauvage, Panache, auto sur elle. Le kill recharge ta Charge sauvage pour aller sur l'ADC.",
     "Niveau 6 : son ultime utilisé ou posé loin de toi, racine en cooldown, rang S monté. Gâchette pendant ta ruée. Si les Ronces apparaissent sous toi, marche hors de la zone en tirant : tu as 2 s."
   ],
   "enemyPlan": "Zyra veut te harceler à 575 avec ses autos et ses plantes, pousser la vague et te faire perdre des PV avant tout combat. Dès que tu avances, elle lance Racines fixatrices, plante ses graines dessus et enchaîne Épines funestes. Au 6, elle pose Ronces étrangleuses sur toi quand tu entres : dégâts, plantes enragées, puis projection qui coupe ta Gâchette.",
@@ -56,14 +56,14 @@
     { "key": "Q", "why": "Dégâts de zone, et une Cracheuse sur chaque graine proche. Juste après, tu as quelques secondes pour avancer." }
   ],
   "mistakes": [
-    "Te cacher derrière tes sbires contre Racines fixatrices : elle les traverse tous.",
+    "Te cacher derrière tes sbires contre Racines fixatrices : elles les traversent tous.",
     "Lancer la Gâchette dans ses Ronces étrangleuses et y rester : la projection arrive après 2 s et coupe tes tirs.",
     "Taper ses plantes au lieu de reculer : elles meurent en 8 s, et pendant ce temps Zyra et son ADC te tapent."
   ],
   "quiz": [
     { "q": "Zyra lance Racines fixatrices (E) à travers ta vague. Que fais-tu ?", "a": "Pas de côté ou Tourbillon de lame (W) : c'est un projectile, mais il traverse tous les sbires. Si la racine te prend, Purge la retire et te rend ta Charge sauvage." },
     { "q": "Tu lances la Gâchette et Ronces étrangleuses (R) apparaît sous toi. Que fais-tu ?", "a": "Tu sors de la zone en continuant de tirer : tu peux bouger pendant la Gâchette, et la projection n'arrive qu'après 2 s. Si tu restes dedans, elle coupe tes tirs." },
-    { "q": "Quand sauter sur Zyra ?", "a": "Quand Racines fixatrices est partie (11 s) et qu'elle avance à 575 pour ses autos : elle est à portée de ta Charge sauvage (600), fragile et sans dash." }
+    { "q": "Quand sauter sur Zyra ?", "a": "Quand Racines fixatrices sont parties (11 s) et qu'elle avance à 575 pour ses autos : elle est à portée de ta Charge sauvage (600), fragile et sans dash." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",
@@ -71,6 +71,7 @@
     "lol-wiki-zyra",
     "wiki-samira-blade-whirl",
     "wiki-samira-inferno-trigger",
-    "wiki-cleanse"
+    "wiki-cleanse",
+    "lol-wiki-root"
   ]
 }

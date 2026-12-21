@@ -7,7 +7,7 @@
   "difficulty": 2,
   "verdict": "Favorable (56,8 % sur 648 parties) : en mêlée, elle prend tes roquettes à chaque pas vers la vague. Mais son saut depuis un mur puis son ultime, c'est un kill.",
   "keys": [
-    "Farm au milieu de la lane, loin des murs : Grappin (E) a besoin d'un mur, et de loin tu la vois s'accrocher.",
+    "Farme au milieu de la lane, loin des murs : Grappin (E) a besoin d'un mur, et de loin tu la vois s'accrocher.",
     "Niveau 2 : Pyromâcheurs ! (E). Lance-les là où elle va atterrir, recule, puis tape-la : son Grappin est en cooldown.",
     "Dès le 6, reste près de ton support : Ultimatum Hextech (R) t'enferme, et Saut éclair ne t'en sort pas."
   ],
@@ -25,7 +25,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle prend Grappin (E), selon U.GG. Elle s'accroche à un mur, puis bondit, deux fois plus loin vers un champion, et étourdit 0,75 s à l'arrivée. Farm au milieu de la lane et recule dès qu'elle longe un mur ou le buisson.",
+      "Niveau 1 : elle prend Grappin (E), selon U.GG. Elle s'accroche à un mur, puis bondit, deux fois plus loin vers un champion, et étourdit 0,75 s à l'arrivée. Farme au milieu de la lane et recule dès qu'elle longe un mur ou le buisson.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : en mêlée, elle prend une roquette à chaque pas vers la vague. Pousse. Si elle a le 2 avant toi, recule : Grappin, Protocole de précision (Q) et Embrasement tuent.",
       "Niveau 2 : Pyromâcheurs ! (E) plutôt que Zap ! (W). Quand son grappin part vers un mur, lance-les à tes pieds et recule : elle atterrit dessus, enracinée 1,5 s devant ta vague, et prend tes autos et celles de ton support.",
       "Niveau 3 : Balayage tactique (W), un cône lancé après un délai. Seule la moitié extérieure ralentit fort et la soigne : dès que tu vois le cône, sors par le côté ou recule hors de portée, ne reste pas sur son bord."
@@ -33,7 +33,7 @@
     "mid": [
       "Niveau 6 : Ultimatum Hextech (R), 475 de portée. Inciblable pendant le saut, elle t'enferme 2,5 s au rang 1 dans une zone et repousse ton support au bord. Ni Saut éclair ni dash n'en sortent. Barrière dès qu'elle tape.",
       "Dans la zone : Pyromâcheurs à tes pieds, puis marche vers le bord opposé. Enracinée 1,5 s, elle ne te suit pas, et tu la tapes au minigun. La zone disparaît si elle en sort ou meurt : avec ton support, c'est elle qui est en danger.",
-      "Elle quitte souvent la lane pour roam. Ping, puis pousse aux roquettes avec ton support : leur ADC reste à un contre deux, et vous prenez des plaques. Sans vision d'elle après le 6, ne dépasse pas la rivière sans allié.",
+      "Elle quitte souvent la lane pour partir en roam. Ping, puis pousse aux roquettes avec ton support : leur ADC reste à un contre deux, et vous prenez des plaques. Sans vision d'elle après le 6, ne dépasse pas la rivière sans allié.",
       "Dragon : elle arrive par un flanc avec Grappin sur un mur de la rivière, puis Ultimatum sur toi. Reste au milieu de ton équipe, loin des murs, et garde Pyromâcheurs et Barrière pour elle."
     ],
     "late": [
@@ -43,14 +43,14 @@
   },
   "trading": [
     "Elle marche vers ta vague : roquette sur elle, puis recule d'un pas, hors de portée de son Balayage. C'est son seul sort à distance : tant qu'elle n'a pas de mur pour Grappin, elle prend tes tirs sans répondre.",
-    "Grappin disponible : last-hit au minigun au milieu de la lane, Pyromâcheurs gardés. Ne les lance jamais pour poke : 24 s de cooldown au rang 1, et son all-in arrive pendant ce temps.",
+    "Grappin disponible : last-hit au minigun au milieu de la lane, Pyromâcheurs gardés. Ne les lance jamais pour poker : 24 s de cooldown au rang 1, et son all-in arrive pendant ce temps.",
     "Protection modulable (P) : sa première auto sur toi lui donne 2 s de bouclier contre tes dégâts physiques. Recule pendant ces 2 s, puis reprends tes autos : le bouclier suivant ne revient pas tout de suite.",
     "Grappin lancé pour entrer ou raté : elle est à pied au milieu de tes sbires. Zap ! pour la ralentir, puis roquettes et minigun avec ton support pendant tout son retour."
   ],
   "killWindow": [
     "Elle atterrit dans tes Pyromâcheurs : 1,5 s d'enracinement devant ta vague, Grappin en cooldown. Zap !, minigun à trois cumuls, et ton support ajoute son contrôle. Laisse passer les 2 s de son bouclier si elle vient de te taper.",
-    "Son Ultimatum parti : 140 s de cooldown au rang 1. Sans lui, son all-in ne tue plus. Joue en avant avec ton support et force le trade dès que Grappin est parti aussi.",
-    "Elle roam : leur ADC reste sans support. Pousse la vague sous sa tour aux roquettes, poke à chaque last-hit, et suis l'engage de ton support avant qu'elle revienne."
+    "Son Ultimatum parti : 140 s de cooldown au rang 1. Sans lui, son all-in est bien moins dangereux. Joue en avant avec ton support et force le trade dès que Grappin est parti aussi.",
+    "Elle part en roam : leur ADC reste sans support. Pousse la vague sous sa tour aux roquettes, poke à chaque last-hit, et suis l'engage de ton support avant qu'elle revienne."
   ],
   "enemyPlan": "Camille veut un mur près de toi. Elle longe le bord de la lane ou sort du buisson, s'accroche, bondit, t'étourdit, puis vide Déluge de lames, Protocole de précision et Embrasement pendant que son ADC suit. Au 6, elle t'enferme dans Ultimatum Hextech, loin de ton support. Si la lane ne donne rien, elle part roam et revient par ta rivière.",
   "track": [
@@ -78,8 +78,8 @@
       "a": "Pas de Saut éclair : il ne sort pas de la zone. Pyromâcheurs à tes pieds, marche vers le bord opposé, Barrière sur son burst, et tape-la au minigun pendant son enracinement."
     },
     {
-      "q": "Pourquoi farmer au milieu de la lane contre elle ?",
-      "a": "Grappin doit toucher un mur avant qu'elle bondisse. Au milieu, le trajet est plus long : tu la vois s'accrocher et tu as le temps de lancer les Pyromâcheurs là où elle va atterrir."
+      "q": "Grappin (E) est disponible et ta vague arrive le long du mur. Où te places-tu pour last-hit ?",
+      "a": "Au milieu de la lane, loin du mur et du buisson. Grappin doit toucher un mur avant qu'elle bondisse : de loin, tu la vois s'accrocher et tu as le temps de lancer les Pyromâcheurs là où elle va atterrir."
     },
     {
       "q": "Niveau 2 contre Camille support : Zap ! ou Pyromâcheurs ?",

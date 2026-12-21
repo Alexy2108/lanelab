@@ -43,7 +43,7 @@
   },
   "trading": [
     "Bon trade : roquette quand il avance au corps à corps. Son bouclier passif ne bloque que la magie, et il n'a qu'un sort à distance, Vents de guerre, au niveau 3.",
-    "Il avance en chargeant Bouclier de Durand : ralenti, mais il encaisse mieux. Ne tire pas dans la charge. Recule hors de 350, il relâche dans le vide et le sort part pour un long cooldown : 18 s au rang 1.",
+    "Il avance en chargeant Bouclier de Durand : ralenti, mais il encaisse mieux. Ne tire pas dans la charge. Recule hors de 350, il relâche dans le vide et le sort part pour un long cooldown (18 s au rang 1).",
     "Horion esquivé : il est au contact, sans charge pendant 11 s au rang 1. Pyromâcheurs entre lui et toi, recule hors de sa provocation, puis roquettes sur leur ADC s'il s'est avancé pour suivre.",
     "Trade perdu : te tenir à côté de ton support. Horion, provocation et tornade touchent en zone : un seul combo vous contrôle tous les deux."
   ],
@@ -82,8 +82,8 @@
       "a": "Tu sors du cercle : Galio atterrit 2,75 s après avoir lancé Entrée héroïque et projette en l'air ceux qui y sont. Continue aux roquettes depuis l'extérieur."
     },
     {
-      "q": "Son bouclier passif réduit-il tes dégâts ?",
-      "a": "Non : il n'absorbe que les dégâts magiques. Tes autos, Zap ! et la Super roquette sont physiques. Seuls tes Pyromâcheurs font des dégâts magiques."
+      "q": "En teamfight, Galio est le plus proche de toi, bouclier passif actif. Tu le tapes ?",
+      "a": "Oui, hors de sa zone de provocation : son bouclier n'absorbe que la magie, et tes autos, Zap ! et la Super roquette sont physiques. Seuls tes Pyromâcheurs font des dégâts magiques."
     }
   ],
   "sources": [
@@ -91,6 +91,7 @@
     "lol-wiki-jinx",
     "skill-capped-galio-support-26-24",
     "kingamazin-challenger-jinx-guide",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "opgg-galio-support-26-24"
   ]
 }

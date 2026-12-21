@@ -8,11 +8,11 @@
   "verdict": "Lane jouable : il est faible tôt et doit s'arrêter pour souffler. Mais il gagne les parties longues (49 % pour toi, peu de parties) : prends ton avance avant.",
   "keys": [
     "Souffle de lumière (Q) : passe derrière un sbire ou sors du rayon. Chaque seconde entière sur toi ajoute un pic de dégâts.",
-    "Vol astral (W) parti : plus de fuite. Sors d'Embuscade (Q) sur lui, il doit rester immobile pour te répondre.",
+    "Vol astral (W) parti : il ne fuit plus qu'au Saut éclair. Sors d'Embuscade (Q) sur lui : pour souffler, il doit s'arrêter.",
     "Cercle de son ultime (R) au sol : sors-en tout de suite. Il tombe 1,25 s après le lancer et étourdit 1 s."
   ],
   "danger": "Rester dans Souffle de lumière (Q), qui porte plus loin que tes autos : chaque seconde entière ajoute un pic. Au 6, son ultime (R) étourdit, et Trou noir (E) retient.",
-  "window": "Vol astral (W) utilisé : 22 s au rang 1 après l'atterrissage, sans fuite. Avant le 6, il n'a aucun contrôle dur : sors d'Embuscade (Q) au contact.",
+  "window": "Vol astral (W) utilisé : 22 s au rang 1 après l'atterrissage, sans vol pour fuir. Avant le 6, il n'a aucun contrôle dur : sors d'Embuscade (Q) au contact.",
   "setup": {
     "runes": "press-the-attack",
     "summoners": [
@@ -49,14 +49,14 @@
   ],
   "killWindow": [
     "Niveaux 2 à 5 : Vol astral parti, souffle tout juste fini. Embuscade, sors au contact, autos, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls. Il n'a aucun contrôle dur avant le 6.",
-    "Niveau 6 : son ultime parti (120 s au rang 1) et Vol astral en cooldown. Embuscade par le flanc, Panique : il ne lui reste que Trou noir, dont tu sors par le bord.",
+    "Niveau 6 : son ultime parti (120 s au rang 1) et Vol astral en cooldown. Embuscade par le flanc, Panique : il ne lui reste que son souffle et Trou noir, dont tu sors par le bord.",
     "S'il pose Trou noir sous lui pour se protéger, tire depuis l'extérieur de la zone : tes 550 de portée, 850 sous Panique, suffisent sans y entrer."
   ],
   "enemyPlan": "Aurelion Sol veut te brûler au Souffle de lumière de plus loin que tes autos, et gagner de la poussière d'étoile à chaque seconde où il te touche. Si tu entres, il pose Trou noir sous lui, t'étourdit avec son ultime et souffle pendant que tu sors de la zone. Vol astral lui sert à fuir ou à finir une cible. Son vrai plan : la partie longue.",
   "track": [
     {
       "key": "W",
-      "why": "Sa fuite, avec un souffle sans cooldown pendant le vol. Parti, 22 s au rang 1 après l'atterrissage : il ne t'échappe plus."
+      "why": "Sa fuite, avec un souffle sans cooldown pendant le vol. Parti, 22 s au rang 1 après l'atterrissage : il ne t'échappe plus qu'au Saut éclair."
     },
     {
       "key": "R",
@@ -79,7 +79,7 @@
     },
     {
       "q": "Quand peux-tu all-in Aurelion Sol avant le 6 ?",
-      "a": "Quand Vol astral (W) est parti : 22 s au rang 1 après l'atterrissage, sans fuite. Il n'a aucun contrôle dur avant son ultime, et il doit rester immobile pour souffler."
+      "a": "Quand Vol astral (W) est parti : 22 s au rang 1 après l'atterrissage, sans vol pour fuir. Il n'a aucun contrôle dur avant son ultime, et il doit rester immobile pour souffler."
     },
     {
       "q": "Il décolle avec Vol astral en soufflant. Tu le suis ?",
@@ -91,6 +91,7 @@
     "lol-wiki-aurelion-sol",
     "wiki-aurelion-sol-astral-flight",
     "opgg-aurelionsol-adc-26-24",
-    "metabot-aurelionsol-tips-bot-26-24"
+    "metabot-aurelionsol-tips-bot-26-24",
+    "wiki-aurelion-sol-singularity"
   ]
 }

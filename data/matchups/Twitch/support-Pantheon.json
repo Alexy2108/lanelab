@@ -12,7 +12,7 @@
     "W parti : un peu moins de 13 s au rang 1. Sors d'Embuscade (Q) sur l'ADC et trade avant son retour."
   ],
   "danger": "Assaut martial (W) : il se rue sur toi et t'étourdit 1 s, puis Lance astrale (Q) et une auto triple si son passif est chargé. Avec son ADC, tu meurs dès le niveau 2.",
-  "window": "Assaut martial (W) lancé sur ton support ou pour roam : un peu moins de 13 s au rang 1 sans étourdissement. Trade sur l'ADC, hors de portée de Pantheon.",
+  "window": "Assaut martial (W) lancé sur ton support ou pour partir en roam : un peu moins de 13 s au rang 1 sans étourdissement. Trade sur l'ADC, hors de portée de Pantheon.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": [
@@ -30,8 +30,8 @@
       "Niveaux 3 à 5 : Égide impénétrable (E) bloque les dégâts venant de face pendant 1,5 s. Ne vide pas tes autos dedans : recule et reviens quand elle tombe, ou prends-le de côté."
     ],
     "mid": [
-      "Niveau 6 : Météore (R) le fait disparaître puis retomber sur une zone, souvent pour roam vers le mid. S'il quitte la lane, ping ton mid, et garde en tête qu'il peut retomber sur toi.",
-      "Quand il roam, son ADC n'a plus d'étourdissement à côté de lui. Embuscade, Panique (R) à 850 de portée, et prends les plaques avec ton support.",
+      "Niveau 6 : Météore (R) le fait disparaître puis retomber sur une zone, souvent pour partir en roam vers le mid. S'il quitte la lane, ping ton mid, et garde en tête qu'il peut retomber sur toi.",
+      "Quand il part en roam, son ADC n'a plus d'étourdissement à côté de lui. Embuscade, Panique (R) à 850 de portée, et prends les plaques avec ton support.",
       "Les stats sont pour toi (54 %) malgré sa lane : dès ton premier objet, joue les escarmouches 2v2 une fois son W parti.",
       "Dragons : il engage avec Assaut martial ou retombe avec Météore. Arrive sous Embuscade par un autre chemin, et ne sors qu'après son W sur ta frontline."
     ],
@@ -50,7 +50,7 @@
     "Niveaux 3 à 5 : W parti, l'ADC sous la moitié de sa vie. Embuscade, autos, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
     "Niveau 6 : Pantheon parti en roam avec Météore, ou W en cooldown. Embuscade sur le flanc, Panique à 850 de portée : l'ADC n'a plus d'aide."
   ],
-  "enemyPlan": "Pantheon veut t'all-in aux niveaux 2 et 3 : Assaut martial t'étourdit, Lance astrale et ses coups renforcés t'entament, et son ADC finit. Il lève Égide impénétrable pour encaisser ta riposte. Au 6, il roam avec Météore vers le mid, ou retombe sur toi pour un 2v1.",
+  "enemyPlan": "Pantheon veut t'all-in aux niveaux 2 et 3 : Assaut martial t'étourdit, Lance astrale et ses coups renforcés t'entament, et son ADC finit. Il lève Égide impénétrable pour encaisser ta riposte. Au 6, il part en roam avec Météore vers le mid, ou retombe sur toi pour un 2v1.",
   "track": [
     {
       "key": "W",
@@ -62,7 +62,7 @@
     },
     {
       "key": "R",
-      "why": "Saut de très loin. Disponible et Pantheon hors de vue : il peut roam ou retomber sur toi."
+      "why": "Saut de très loin. Disponible et Pantheon hors de vue : il peut partir en roam ou retomber sur toi."
     }
   ],
   "mistakes": [

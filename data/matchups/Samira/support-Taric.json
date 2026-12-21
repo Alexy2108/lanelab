@@ -23,7 +23,7 @@
   "phases": {
     "early": [
       "Niveau 1 : Taric tape au corps à corps (150) et n'a aucun dash. Il doit marcher jusqu'à toi : Panache (Q) et auto dès qu'il avance, puis recule. Après chaque sort, ses deux autos suivantes sont renforcées : ne les prends pas.",
-      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est Bastion (W) sur son ADC puis Éblouissement (E), qui part des deux. S'ils l'ont avant vous, ne reste en ligne ni avec Taric ni avec son ADC.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième). Il prend Éblouissement (E) au 1, puis Bastion (W) au 2 ou au 3 selon les sites : lié à son ADC, le rayon part des deux. Ne reste en ligne ni avec Taric ni avec son ADC.",
       "Éblouissement : une seconde de préparation, une ligne visible au sol, puis 1,5 s d'étourdissement. Il peut marcher pendant la préparation. Ce n'est pas un projectile, ton Tourbillon de lame (W) ne l'arrête pas : fais un pas de côté.",
       "Ses sorts coûtent cher en mana et il n'a aucun poke. Chaque Éblouissement esquivé est une fenêtre : avec ton support, tape leur ADC plutôt que Taric, qui se soigne avec Bénédiction stellaire (Q) et pose le bouclier de Bastion."
     ],
@@ -31,7 +31,7 @@
       "Niveau 6 : Lumière cosmique (R). L'étoile tombe pendant 2,5 s, puis Taric et ses alliés proches (400) sont invulnérables 2,5 s. Ta Gâchette ne leur fait rien pendant ce temps : ne la lance pas dans l'invulnérabilité.",
       "Il la lance dès que son ADC descend. Si la cible peut mourir dans les 2,5 s, continue : un mort avant l'étoile reste mort. Sinon recule avec ton support, laisse passer l'invulnérabilité et reviens : 180 s de cooldown au rang 1.",
       "Ne reste pas au milieu d'eux pendant l'invulnérabilité : ils se retournent sur toi sans rien risquer, et Éblouissement revient vite. Sors de leur portée, garde ton rang S en tapant de loin au Panache dès qu'elle tombe.",
-      "Le lien de Bastion tient tant que son ADC reste assez près de lui. Si Taric roam ou se fait attraper loin, leur ADC n'a plus ni bouclier, ni soin, ni deuxième ligne d'Éblouissement : c'est là que ton all-in passe."
+      "Le lien de Bastion tient tant que son ADC reste assez près de lui. Si Taric part roam ou se fait attraper loin, leur ADC n'a plus ni bouclier, ni soin, ni deuxième ligne d'Éblouissement : c'est là que ton all-in passe."
     ],
     "late": [
       "En teamfight, il se lie à son carry et garde Éblouissement pour celui qui plonge dessus, donc pour toi. Monte ton S sur leur frontline, attends de voir la ligne partir sur un allié, puis entre.",
@@ -45,7 +45,7 @@
     "Pas d'all-in sur leur ADC tant qu'Éblouissement est disponible : la ligne part aussi de l'ADC lié, dans la direction que Taric choisit, et tu arrives pile dessus."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : Éblouissement raté, bouclier de Bastion tombé, ton support contrôle leur ADC. Auto, Charge sauvage (E), Panache, auto. Taric ne peut plus que soigner.",
+    "Niveaux 2 à 5 : Éblouissement raté, bouclier de Bastion tombé, ton support contrôle leur ADC. Auto, Charge sauvage (E), Panache, auto. Taric n'a plus de quoi t'étourdir.",
     "Niveau 6 : Éblouissement et Lumière cosmique partis. Rang S, Charge sauvage sur l'ADC, Gâchette pendant la ruée. S'il lance l'étoile sur une cible presque morte, finis-la avant qu'elle tombe.",
     "Taric loin de son ADC (roam, retour à la base, attrapé par ton support) : le lien ne joue plus. All-in immédiat sur l'ADC avec ton support."
   ],
@@ -63,7 +63,7 @@
   "quiz": [
     { "q": "Tu vois la ligne d'Éblouissement se préparer pendant ton all-in. Que fais-tu ?", "a": "Tu sors des deux lignes, celle de Taric et celle de l'allié lié, avant la fin de la seconde de préparation. Ton Tourbillon ne l'arrête pas. Garde la Gâchette pour après : environ 16 s au rang 1." },
     { "q": "Taric lance Lumière cosmique (R) alors que son ADC est à mi-vie. Que fais-tu ?", "a": "Tu recules avec ton support : dans 2,5 s, leur duo est invulnérable 2,5 s. Tu ne continues que si la cible meurt avant l'étoile. Ensuite, 180 s au rang 1 sans ultime : reviens." },
-    { "q": "Pourquoi viser leur ADC plutôt que Taric ?", "a": "Taric est un tank qui se soigne et se protège. Leur ADC est ta cible, mais uniquement quand Éblouissement est parti, ou quand Taric est trop loin pour que le lien de Bastion joue." }
+    { "q": "Éblouissement vient de partir dans le vide, Taric est devant son ADC. Qui vises-tu ?", "a": "Leur ADC : Taric est un tank qui se soigne et se protège. Et seulement maintenant, Éblouissement parti, ou quand Taric est trop loin pour que le lien de Bastion joue." }
   ],
   "sources": [
     "mobafire-saiyan-samira",
@@ -71,6 +71,7 @@
     "lol-wiki-taric",
     "turbosmurfs-taric-counters-26-21",
     "wiki-invulnerability",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "ugg-taric-support-26-24"
   ]
 }

@@ -38,7 +38,7 @@
     ]
   },
   "trading": [
-    "Salve vient de partir : avance. Panache (Q), auto, Panache sur elle. À 600 de portée contre 500, elle recule en te ralentissant : ne la suis pas à pied au-delà de ta vague.",
+    "Salve vient de partir : avance. Panache (Q) et auto sur elle. À 600 de portée contre 500, elle recule en te ralentissant : ne la suis pas à pied au-delà de ta vague.",
     "Elle te tape à 600 quand tu vas chercher un sbire, et chaque auto ralentit. Farme au Panache les sbires qu'elle garde, et prends les autres aux autos quand elle regarde ton support.",
     "Ne trade pas à découvert dans le cône de Salve : le ralentissement laisse son ADC te taper gratuitement. Derrière tes sbires, les flèches ne t'atteignent pas.",
     "Elle joue devant son ADC pour poker : c'est elle qui est à portée de ta Charge sauvage (600), pas lui. Avec ton support, c'est souvent le kill le plus simple de la lane."
@@ -61,8 +61,8 @@
   ],
   "quiz": [
     { "q": "Ashe support est niveau 6 et tu ne l'as pas vue lancer sa Flèche. Tu lances la Gâchette ?", "a": "Pas tant que la Flèche est disponible : elle t'étourdit, de 1 s de près à 3,5 s de loin, et coupe tes tirs. Détruis-la d'abord avec ton Tourbillon, ou attends qu'elle parte ailleurs." },
-    { "q": "Comment éviter Salve (W) sans utiliser Tourbillon ?", "a": "En restant derrière tes sbires : chaque flèche s'arrête au premier ennemi touché. Sur le côté de la vague, tu prends la flèche, le ralentissement et les autos de son ADC." },
-    { "q": "Pourquoi viser Ashe support plutôt que son ADC ?", "a": "Elle joue devant pour poker, à portée de ta Charge sauvage, avec peu de PV, sans dash ni contrôle dur avant sa Flèche. C'est souvent le kill le plus simple, et il recharge ta ruée pour l'ADC." }
+    { "q": "Salve (W) est prête et un sbire à last-hit est sur le côté de ta vague. Tu y vas ou tu lances Tourbillon ?", "a": "Ni l'un ni l'autre : reste derrière tes sbires, chaque flèche s'arrête au premier ennemi touché. Garde Tourbillon pour la Flèche, et perds ce sbire plutôt que de prendre Salve et les autos de son ADC." },
+    { "q": "Niveau 4, ton support engage : Ashe est devant pour poker, son ADC derrière. Qui vises-tu ?", "a": "Ashe : elle est à portée de ta Charge sauvage, avec peu de PV, sans dash ni contrôle dur avant sa Flèche. C'est souvent le kill le plus simple, et il recharge ta ruée pour l'ADC." }
   ],
   "sources": [
     "lolalytics-emerald-plus",

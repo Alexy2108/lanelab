@@ -25,7 +25,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il n'a qu'un sort, mais Saut éclair puis Atomisation (Q) est déjà un engage. Garde de la distance avec lui, farm au Panache (Q) et ne farme pas contre son buisson.",
+      "Niveau 1 : il n'a qu'un sort, mais Saut éclair puis Atomisation (Q) est déjà un engage. Garde de la distance avec lui, farme au Panache (Q) et ne farme pas contre son buisson.",
       "Course au niveau 2 : c'est son pic, Coup de tête (W) et Atomisation ensemble. S'il l'atteint avant vous, recule à plus de 650 de lui jusqu'à ce que ton support ait aussi deux sorts.",
       "Ton Tourbillon de lame (W) ne l'arrête pas : son engage est un dash ciblé, pas un projectile. Garde ton W pour les autos et les sorts de son ADC pendant le fight.",
       "S'il t'engage et que tu survis avec Barrière, c'est ton tour : ses deux contrôles sont en cooldown. Charge sauvage (E) sur son ADC s'il est à 600, Panache, autos, avec ton support."
@@ -34,7 +34,7 @@
       "Niveau 6 : Volonté de fer (R) le libère des contrôles et réduit fortement ses dégâts subis pendant 7 s. Quand il l'active, ne gaspille rien sur lui, recule ou passe sur son ADC.",
       "Il te pousse vers son équipe : il marche dans ton dos, puis Coup de tête te renvoie à 700 unités vers son ADC. Reste entre ton support et ta tour, jamais avec lui derrière toi.",
       "Piétinement (E) le prépare à étourdir à sa prochaine auto s'il reste quelques secondes près de toi. Quand tu vois la zone autour de lui, sors-en au lieu de trade dedans.",
-      "Il roam au mid avec son ultime. Ping dès qu'il disparaît : son ADC n'a plus Alistar pour couper ton entrée, c'est le moment de l'all-in avec ton support."
+      "Il part en roam au mid avec son ultime. Ping dès qu'il disparaît : son ADC n'a plus Alistar pour couper ton entrée, c'est le moment de l'all-in avec ton support."
     ],
     "late": [
       "En teamfight, il ouvre avec Coup de tête et Atomisation, ou il garde ses deux sorts pour renvoyer celui qui plonge sur son ADC. Ne lance pas ta Charge sauvage tant que tu ne les as pas vus partir.",

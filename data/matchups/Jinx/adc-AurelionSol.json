@@ -7,11 +7,11 @@
   "difficulty": 3,
   "verdict": "Lane jouable : faible et immobile avant ses objets, mais il gagne les parties longues (46,9 % sur 416 parties). Prends ton avance tôt.",
   "keys": [
-    "Souffle de lumière (Q) s'accroche au premier ennemi touché : passe derrière un sbire ou sors du rayon avant la seconde pleine.",
+    "Souffle de lumière (Q) s'arrête sur le premier ennemi touché : passe derrière un sbire ou sors du rayon avant la seconde pleine.",
     "Il ne bouge pas pendant qu'il souffle. Rayon sur ta vague : avance de côté, roquettes sur lui, Zap ! (W) sur cible immobile.",
     "Aucun étourdissement avant le 6, et Téléportation plutôt que Barrière le plus souvent : suis l'engage de ton support."
   ],
-  "danger": "Dès le 6 : son ultime (R), Étoile finale, t'étourdit 1 s, Trou noir (E) te tire vers son centre et Souffle de lumière (Q) frappe plus fort à chaque seconde sur toi.",
+  "danger": "Dès le 6 : Étoile finale, son ultime (R), t'étourdit 1 s, Trou noir (E) te tire vers son centre et Souffle de lumière (Q) frappe plus fort à chaque seconde sur toi.",
   "window": "Avant le 6, il n'a aucun étourdissement. Vol astral (W) parti : 22 s au rang 1 sans vol pour fuir. Pyromâcheurs ! (E) sur son chemin, Zap ! (W), all-in avec ton support.",
   "setup": {
     "runes": "tempo-inspiration",
@@ -24,27 +24,27 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Souffle de lumière (Q) porte à 750, tes roquettes à 625, mais il doit rester immobile pour souffler. Chaque seconde entière sur toi ajoute une salve de dégâts : passe derrière un sbire, le rayon s'accroche au premier ennemi.",
+      "Niveau 1 : Souffle de lumière (Q) porte à 750, tes roquettes à 625, mais il doit rester immobile pour souffler. Chaque seconde entière sur toi ajoute une salve de dégâts : passe derrière un sbire, le rayon s'arrête sur le premier ennemi.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes pour le prendre en premier. Au 2, il ajoute Trou noir (E), une zone de 5 s qui t'attire vers son centre. Sors par le bord le plus proche.",
       "Quand il souffle sur ta vague, il est planté sur place. Avance de côté à portée de roquettes, tire, et recule quand le rayon tourne vers toi. Zap ! (W) touche facilement une cible immobile et le ralentit 2 s.",
       "Niveau 3 : Vol astral (W), 22 s au rang 1. En vol, son souffle n'a plus de cooldown : il s'en sert pour finir un kill. Une immobilisation le fait tomber : ping le contrôle de ton support, et pose Pyromâcheurs ! (E) là où il atterrit."
     ],
     "mid": [
-      "Niveau 6 : son ultime (R), Étoile finale, tombe jusqu'à 1 250 de lui après un peu plus d'une seconde et étourdit 1 s. Bouge dès que le cercle apparaît, Saut éclair si tu ne peux pas en sortir. 120 s de cooldown au rang 1.",
-      "Premier objet vers 10 minutes, souvent le Sceptre de Rylai (metabot) : son souffle ralentit, tu ne sors plus du rayon en marchant. À partir de là, ne trade que derrière un sbire ou quand il souffle ailleurs.",
+      "Niveau 6 : Étoile finale, son ultime (R), tombe jusqu'à 1 250 de lui, 1,25 s après le sort, et étourdit 1 s. Bouge dès que le cercle apparaît, Saut éclair si tu ne peux pas en sortir. 120 s de cooldown au rang 1.",
+      "Premier objet vers 10 minutes, souvent le Sceptre de Rylai (metabot) : son souffle ralentit, tu sors bien moins vite du rayon. À partir de là, ne trade que derrière un sbire ou quand il souffle ailleurs.",
       "Sur metabot, il est derrière en or à 15 minutes dans deux parties sur trois, et gagne surtout les parties longues. Ton avance se prend maintenant : plaques avec ton support, puis dragons dès tes deux objets.",
-      "Il roam en volant. Dès qu'il quitte la lane : ping, pousse aux roquettes et prends les plaques. Créateur cosmique (P) : chaque seconde de souffle ou de trou noir sur un champion le renforce pour toute la partie."
+      "Il part en roam en volant. Dès qu'il quitte la lane : ping, pousse aux roquettes et prends les plaques. Créateur cosmique (P) : chaque seconde de souffle ou de trou noir sur un champion le renforce pour toute la partie."
     ],
     "late": [
-      "En teamfight, son souffle porte jusqu'à 920 au niveau 18, plus loin que tes roquettes, et ses zones grandissent avec sa poussière d'étoile. Reste derrière ta frontline : le rayon s'accroche au premier ennemi touché.",
+      "En teamfight, son souffle porte jusqu'à 920 au niveau 18, plus loin que tes roquettes, et ses zones grandissent avec sa poussière d'étoile. Reste derrière ta frontline : le rayon s'arrête sur le premier ennemi touché.",
       "Hors de son vol, il doit rester immobile pour souffler. Dès qu'il se plante devant ta frontline : Zap ! sur lui, roquettes s'il est à portée, puis Super roquette de la mort ! (R) quand il est bas.",
       "À 75 de poussière d'étoile, son ultime devient Apocalypse : zone bien plus large, 1 s en l'air, puis une onde qui ralentit. Tant qu'il ne l'a pas lancé, garde de l'espace avec tes alliés et Saut éclair pour en sortir."
     ]
   },
   "trading": [
     "Bon trade : il souffle sur ta vague. Avance de côté, deux roquettes sur lui, recule quand le rayon vient vers toi. Il doit choisir entre farmer et te répondre.",
-    "Rayon sur toi : ne reste pas dedans pour finir un last-hit. Un pas derrière un sbire le casse, et il doit relancer (3 s de cooldown). Les dégâts montent à chaque seconde entière sur la même cible.",
-    "Trou noir (E) revient toutes les 12 s et dure 5 s. Ne te bats jamais dedans : il t'attire vers le centre, où il achève les cibles à très bas PV. Sors, attends la fin, reviens.",
+    "Rayon sur toi : ne reste pas dedans pour finir un last-hit. Un pas derrière un sbire, et c'est lui qui prend le rayon : tu n'as plus que l'éclaboussure, et ses salves de chaque seconde pleine tombent sur le sbire.",
+    "Trou noir (E) dure 5 s, et ses 12 s de cooldown ne partent qu'à la fin. Ne te bats jamais dedans : il t'attire vers le centre, où il achève les cibles à très bas PV. Sors, attends la fin, reviens.",
     "Trade perdu : rester à 750 face à lui sans sbire entre vous. Tes roquettes ne l'atteignent pas (625 au rang 1) et lui te brûle sans risque."
   ],
   "killWindow": [
@@ -64,7 +64,7 @@
     },
     {
       "key": "E",
-      "why": "5 s de zone qui t'attire au centre, toutes les 12 s. Ne te bats pas dedans : sors par le bord le plus proche."
+      "why": "5 s de zone qui t'attire au centre, puis 12 s de cooldown. Ne te bats pas dedans : sors par le bord le plus proche."
     }
   ],
   "mistakes": [
@@ -74,16 +74,16 @@
   ],
   "quiz": [
     {
-      "q": "Aurelion Sol tourne son Souffle de lumière sur toi. Comment le casses-tu ?",
-      "a": "Tu passes derrière un sbire : le rayon s'accroche au premier ennemi touché. Ou tu sors de ses 750 avant la seconde pleine. Il doit relancer, 3 s de cooldown."
+      "q": "Aurelion Sol tourne son Souffle de lumière sur toi. Que fais-tu ?",
+      "a": "Tu passes derrière un sbire : le rayon s'arrête sur le premier ennemi touché, et toi tu ne prends que l'éclaboussure. Ou tu sors de ses 750 avant la seconde pleine, qui ajoute une salve de dégâts."
     },
     {
       "q": "Il souffle sur ta vague, immobile. Que fais-tu ?",
       "a": "Tu avances de côté à 625 et tu places des roquettes : il ne peut pas bouger sans couper son souffle. Zap ! touche facilement. Recule quand le rayon tourne vers toi."
     },
     {
-      "q": "Pourquoi faut-il prendre de l'avance avant 20 minutes contre lui ?",
-      "a": "Il est souvent derrière en lane mais gagne les parties longues : poussière d'étoile, Sceptre de Rylai, zones plus larges. Plaques, dragons à deux objets, et ne lui laisse pas le temps."
+      "q": "Tu as gagné la lane contre Aurelion Sol. Tu farmes tranquillement ou tu forces les objectifs ?",
+      "a": "Tu forces. Il est souvent derrière en lane mais gagne les parties longues (metabot) : poussière d'étoile, Sceptre de Rylai, zones plus larges. Plaques, dragons à deux objets, ne lui laisse pas le temps."
     }
   ],
   "sources": [
@@ -91,6 +91,8 @@
     "lol-wiki-root",
     "opgg-aurelionsol-adc-26-24",
     "metabot-aurelionsol-tips-bot-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "wiki-aurelion-sol-singularity",
+    "wiki-aurelion-sol-astral-flight"
   ]
 }

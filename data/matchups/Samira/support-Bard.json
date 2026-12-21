@@ -30,7 +30,7 @@
       "Niveau 6 : Destin tempéré (R) met tout en stase 2,5 s dans sa zone, alliés et tours compris. Si tu es dans la zone, ta Gâchette infernale (R) s'arrête, et ton Tourbillon ne le bloque pas.",
       "Destin tempéré tombe avec 1 à 2 s de délai. Quand la zone apparaît sous toi, sors-en avec Charge sauvage (E) sur un ennemi hors de la zone, ou au Saut éclair.",
       "Route magique (E) marche aussi pour toi, sans sa vitesse bonus. S'il fuit à travers un mur par son portail, tu peux le suivre.",
-      "Après le 6, il roam au mid par sa Route magique. Ping son départ et punis son ADC : à 2 contre 1, ton all-in passe."
+      "Après le 6, il part en roam au mid par sa Route magique. Ping son départ et punis son ADC : à 2 contre 1, ton all-in passe."
     ],
     "late": [
       "En teamfight, il garde Destin tempéré pour ton entrée ou pour mettre son ADC en stase. Une cible en stase est intouchable : ne lance pas ta Gâchette sur elle, change de cible.",
@@ -47,16 +47,16 @@
     "Avant le 6, Lien cosmique parti ou bloqué : Bard n'a plus de contrôle dur jusqu'à son retour. Charge sauvage, Panache, autos sur lui ou sur l'ADC.",
     "Niveau 6 : rang S monté, Q parti et Destin tempéré utilisé, ou Bard loin de la lane. Gâchette pendant ta ruée."
   ],
-  "enemyPlan": "Bard veut te coller un Lien cosmique contre un mur, ton support ou un sbire pour l'étourdissement, puis laisser son ADC taper. Il roam pour ses carillons et revient par le côté avec Route magique. Au 6, il fige ta zone avec Destin tempéré pour arrêter ta Gâchette ou met son ADC en stase pour le sauver.",
+  "enemyPlan": "Bard veut te coller un Lien cosmique contre un mur, ton support ou un sbire pour l'étourdissement, puis laisser son ADC taper. Il part en roam pour ses carillons et revient par le côté avec Route magique. Au 6, il fige ta zone avec Destin tempéré pour arrêter ta Gâchette ou met son ADC en stase pour le sauver.",
   "track": [
     { "key": "Q", "why": "Son seul contrôle dur avant le 6, détruit par ton Tourbillon. Parti, près de 11 s au rang 1 pour ton all-in." },
     { "key": "R", "why": "Stase de 2,5 s qui coupe ta Gâchette, ou qui rend son ADC intouchable. Lancée, long cooldown." },
-    { "key": "E", "why": "Son portail pour roam ou fuir à travers un mur. Tu peux l'emprunter aussi." }
+    { "key": "E", "why": "Son portail pour partir en roam ou fuir à travers un mur. Tu peux l'emprunter aussi." }
   ],
   "mistakes": [
     "Farmer contre le mur de la lane ou derrière ton support : un seul Lien cosmique suffit à t'étourdir.",
     "Lancer ta Gâchette sur un ADC en stase : il est intouchable 2,5 s et tes tirs partent dans le vide.",
-    "Ne rien tenter quand Bard roam : leur ADC est sans support, c'est le moment du 2 contre 1."
+    "Ne rien tenter quand Bard part en roam : leur ADC est sans support, c'est le moment du 2 contre 1."
   ],
   "quiz": [
     { "q": "Bard lance Lien cosmique (Q), ton support juste derrière toi. Que se passe-t-il ?", "a": "Le projectile te ralentit, continue et touche ton support : les deux cibles sont étourdies. Écarte-toi de l'axe, ou détruis-le avec Tourbillon de lame (W)." },

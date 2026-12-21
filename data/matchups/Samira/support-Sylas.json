@@ -9,10 +9,10 @@
   "keys": [
     "Reste derrière tes sbires : la chaîne d'Évasion / Enlèvement (E) s'arrête au premier ennemi touché.",
     "Tourbillon de lame (W) quand la chaîne part, pas sur l'Évasion : détruite, il ne se rue pas sur toi.",
-    "Chaîne ratée ou détruite : entre sur lui avec ton support. Il n'a plus rien pour couper ta Gâchette."
+    "Chaîne ratée ou détruite : entre sur lui avec ton support. Sans chaîne, il ne coupe ta Gâchette qu'avec un ultime volé."
   ],
   "danger": "Évasion / Enlèvement (E) : la chaîne t'étourdit 0,5 s, il arrive sur toi et te projette 0,5 s. Gâchette coupée, puis Régicide (W) et Embrasement suivent.",
-  "window": "Chaîne détruite par ton Tourbillon, ratée ou lancée sur ton support : un peu moins de 13 s au rang 1 sans contrôle. Il est au contact : rang S sur lui.",
+  "window": "Chaîne détruite par ton Tourbillon, ratée ou lancée sur ton support : un peu moins de 13 s au rang 1 sans contrôle dur. Il est au contact : rang S sur lui.",
   "setup": {
     "runes": "conqueror-resolve",
     "runesNote": "Plaque d'os contre son combo chaîne, Régicide, auto chargée : burst magique, joué avec Électrocution et Embrasement (u.gg, 26.24).",
@@ -31,25 +31,25 @@
       "Niveau 6 : Détournement (R) vole ta Gâchette infernale, et il la lance sans rang de style, au milieu de ton duo. Sors de la zone (600 autour de lui) ou ping un contrôle à ton support : sa copie se coupe comme la tienne.",
       "Ton ultime n'a que 5 s de cooldown : il peut te le reprendre à chaque Détournement, 80 s au rang 1, 55 puis 30 ensuite. Détournement est un projectile, ton Tourbillon le détruit, mais garde-le d'abord pour la chaîne.",
       "Il peut aussi voler l'ultime de ton support. Si c'est un contrôle de zone, compte-le comme un sort qui coupe ta Gâchette tant qu'il ne l'a pas lancé, et n'entre pas au milieu de ton équipe groupée.",
-      "Il roam souvent vers le mid pour voler un ultime. Quand il disparaît, ping, pousse la vague avec ton support et prends les plaques : leur ADC n'a plus personne pour arrêter ton all-in."
+      "Il part souvent roam vers le mid pour voler un ultime. Quand il disparaît, ping, pousse la vague avec ton support et prends les plaques : leur ADC n'a plus personne pour arrêter ton all-in."
     ],
     "late": [
       "En teamfight, il plonge avec un ultime volé et garde sa chaîne pour le premier carry à portée. Laisse-le entrer sur ta frontline, bloque ou esquive la chaîne, puis entre de l'autre côté, sur leur ADC.",
-      "Régicide le soigne davantage quand il lui manque des PV. Ne vide pas ta Gâchette sur lui s'il recule à mi-vie : ton premier reset est sur leur carry, et Sylas sans chaîne ne peut plus t'arrêter."
+      "Régicide le soigne davantage quand il lui manque des PV. Ne vide pas ta Gâchette sur lui s'il recule à mi-vie : ton premier reset est sur leur carry, et Sylas sans chaîne ni ultime volé ne peut plus t'arrêter."
     ]
   },
   "trading": [
-    "Il avance pour une auto ou pour aligner sa chaîne : Panache, auto, Panache. À distance, il n'a que Croix du forçat (Q), qui ralentit : sors de la croix avant l'explosion au centre.",
+    "Il avance pour une auto ou pour aligner sa chaîne : Panache et auto. À distance, il n'a que Croix du forçat (Q), qui ralentit : sors de la croix avant l'explosion au centre.",
     "Chaîne détruite ou ratée : trade long sur lui avec ton support. Au contact, tes autos font des dégâts magiques en plus et ton Conquérant monte vite sur une cible qui ne peut plus fuir.",
     "Régicide est un dash ciblé à 400 de portée. S'il l'utilise pour arriver sur toi, il n'a plus son soin pour la suite : retourne-toi sur lui avec ton support.",
     "Pas de trade au contact quand il a chaîne, Régicide et Embrasement et que ton Tourbillon est en cooldown : son combo complet avec Électrocution fait très mal à un ADC."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : chaîne détruite ou ratée, Sylas devant son ADC. Auto, Charge sauvage (E), Panache, auto. L'Évasion est partie avec la chaîne et Régicide ne vise qu'un ennemi : il ne fuit qu'au Saut éclair.",
+    "Niveaux 3 à 5 : chaîne détruite ou ratée, Sylas devant son ADC. Auto, Charge sauvage (E), Panache, auto. L'Évasion est partie avec la chaîne : il ne fuit qu'au Saut éclair ou d'un Régicide sur un de tes sbires.",
     "Niveau 6 : il vient de lancer sa chaîne ou ta Gâchette volée. Rang S, Charge sauvage sur lui ou sur son ADC, Gâchette pendant la ruée. Garde Barrière pour son Embrasement.",
     "Il revient de roam à mi-vie ou sans Saut éclair : engage dès qu'il passe devant sa vague, avant qu'il ait pu aligner sa chaîne."
   ],
-  "enemyPlan": "Sylas veut te toucher avec sa chaîne depuis le côté de ta vague ou le buisson : étourdissement, il arrive sur toi, projection, Régicide, autos chargées et Embrasement, pendant que son ADC suit. Au 6, il vole ta Gâchette ou l'ultime de ton support et le lance au milieu de vous. Entre deux vagues, il roam pour voler un ultime au mid.",
+  "enemyPlan": "Sylas veut te toucher avec sa chaîne depuis le côté de ta vague ou le buisson : étourdissement, il arrive sur toi, projection, Régicide, autos chargées et Embrasement, pendant que son ADC suit. Au 6, il vole ta Gâchette ou l'ultime de ton support et le lance au milieu de vous. Entre deux vagues, il part roam pour voler un ultime au mid.",
   "track": [
     { "key": "E", "why": "Sa chaîne : étourdissement puis projection, qui coupent ta Gâchette. Partie : un peu moins de 13 s au rang 1 pour l'all-in." },
     { "key": "R", "why": "Il vole ta Gâchette et la lance sans rang S, ou prend l'ultime de ton support. Utilisé : 80 s au rang 1 de 2v2 plus simple." },
@@ -62,14 +62,15 @@
   ],
   "quiz": [
     { "q": "Sylas lance Évasion vers toi. Quand lances-tu Tourbillon de lame (W) ?", "a": "Quand la chaîne part, pas avant : il a 3,5 s pour la lancer après l'Évasion, et ton Tourbillon ne dure que 0,75 s. Chaîne détruite, il ne se rue pas sur toi." },
-    { "q": "Que change son niveau 6 pour toi ?", "a": "Détournement vole ta Gâchette, utilisable sans rang de style, ou l'ultime de ton support. Sors de la zone quand il la lance, et compte un contrôle volé comme un sort qui coupe ta Gâchette." },
-    { "q": "Sa chaîne vient de rater. Que fais-tu ?", "a": "Tu entres avec ton support : un peu moins de 13 s au rang 1 sans contrôle, et il n'a plus de dash pour fuir. Au contact, tes autos tapent plus fort : monte le rang S sur lui." }
+    { "q": "Niveau 6 : Sylas vient de voler ta Gâchette avec Détournement (R) et avance vers ton duo. Que fais-tu ?", "a": "Tu sors de sa zone (600 autour de lui) ou tu pings un contrôle à ton support : il la lance sans rang de style. Si c'est l'ultime de ton support qu'il a volé, compte-le comme un sort qui coupe ta Gâchette." },
+    { "q": "Sa chaîne vient de rater. Que fais-tu ?", "a": "Tu entres avec ton support : un peu moins de 13 s au rang 1 sans contrôle dur, et l'Évasion est partie avec la chaîne. Au contact, tes autos tapent plus fort : monte le rang S sur lui." }
   ],
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-sylas",
     "ugg-sylas-support-26-24",
     "wiki-samira-blade-whirl",
-    "wiki-samira-inferno-trigger"
+    "wiki-samira-inferno-trigger",
+    "wiki-sylas-hijack"
   ]
 }

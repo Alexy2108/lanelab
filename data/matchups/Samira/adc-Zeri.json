@@ -40,7 +40,7 @@
   "trading": [
     "Derrière tes sbires, sa Rafale ne te touche pas. Elle doit avancer pour te viser : Panache et auto sur elle, puis retour derrière ta vague.",
     "Laser électrocuteur te touche : 2 s de ralentissement. N'entre pas sous le ralentissement, recule hors de sa portée d'auto (550), puis reviens : le Laser reste en cooldown près de 10 s au rang 1.",
-    "Elle lance Charge ionique pour trade : sa Rafale perce pendant 5 s, mais elle n'a plus de dash. Réponds avec Charge sauvage et ton combo au lieu de reculer en ligne droite.",
+    "Elle lance Charge ionique pour trader : sa Rafale perce pendant 5 s, mais elle n'a plus de dash. Réponds avec Charge sauvage et ton combo au lieu de reculer en ligne droite.",
     "Laser électrocuteur en impulsion : Tourbillon. En laser à travers un mur : pas de Tourbillon, pas de face-à-face, sors de la ligne."
   ],
   "killWindow": [
@@ -68,6 +68,7 @@
     "sheriff-mobafire-samira-25-11",
     "lolalytics-emerald-plus",
     "lol-wiki-zeri",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "wiki-zeri-patch-history"
   ]
 }

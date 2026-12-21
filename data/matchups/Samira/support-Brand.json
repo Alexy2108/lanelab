@@ -11,7 +11,7 @@
     "Brûlure s'arrête au premier ennemi touché : garde un sbire entre Brand et toi tant que tu n'as pas ton Tourbillon.",
     "Brûlure partie (8 s au rang 1) : Charge sauvage (E) sur Brand avec ton support. Il n'a aucun dash et peu de PV."
   ],
-  "danger": "Colonne de flammes (W) ou Conflagration (E) t'enflamme, puis Brûlure (Q) t'étourdit 1,75 s. Au 6, Pyrolyse (R) rebondit entre ton support et toi : écartez-vous.",
+  "danger": "Colonne de flammes (W) ou Conflagration (E) t'enflamme, puis Brûlure (Q) t'étourdit 1,75 s. Au 6, Pyrolyse (R) rebondit entre ton support et toi : écarte-toi de lui.",
   "window": "Brûlure ratée, détruite ou lancée sur ton support : 8 s au rang 1 sans étourdissement. Entre tout de suite sur lui. Brand à court de mana : même fenêtre.",
   "setup": {
     "runes": "conqueror-resolve",
@@ -28,10 +28,10 @@
       "Conflagration lancée sur un sbire en flammes se propage deux fois plus loin : ne farme pas au milieu de ta vague. Le mana est son point faible : chaque sort esquivé rapproche le moment où il ne peut plus rien lancer."
     ],
     "mid": [
-      "Niveau 6 : Pyrolyse (R), ciblée, rebondit plusieurs fois entre Brand et les ennemis proches. À deux près de lui, vous prenez tous les rebonds : écarte-toi de ton support et de ta vague dès qu'il avance.",
+      "Niveau 6 : Pyrolyse (R), ciblée, rebondit plusieurs fois entre Brand et les ennemis proches. Côte à côte, ton support et toi prenez tous les rebonds : écarte-toi de ton support et de ta vague dès qu'il avance.",
       "Trois sorts sur toi : Flammes (P) explose 2 s plus tard, avec de gros dégâts tout autour de toi. À deux cumuls, sors de sa portée au lieu de finir le trade, et pas vers ton support.",
       "Ton all-in de niveau 6 : fais partir Brûlure d'abord. Pendant la Gâchette, tu ne peux plus lancer Tourbillon, et au contact aucun sbire n'arrête son Q. Brûlure partie : Charge sauvage (E), Gâchette pendant la ruée.",
-      "Brand roam ou part poser des balises : leur ADC n'a plus d'étourdissement à côté de lui. C'est ta fenêtre avec ton support pour un kill, une plaque ou le dragon."
+      "Brand roame ou part poser des balises : leur ADC n'a plus Brûlure à côté de lui. C'est ta fenêtre avec ton support pour un kill, une plaque ou le dragon."
     ],
     "late": [
       "En teamfight, il cherche Pyrolyse sur un groupe serré et Colonne de flammes dans les passages étroits. N'attends pas le fight au milieu de ton équipe dans un couloir de jungle : arrive par le côté, à distance de ta frontline.",
@@ -61,8 +61,8 @@
     "Rester près de ton support ou dans ta vague : Conflagration, Pyrolyse et l'explosion de Flammes touchent tout ce qui est proche."
   ],
   "quiz": [
-    { "q": "Que détruit ton Tourbillon de lame (W) contre Brand ?", "a": "Brûlure (Q), son étourdissement, et les boules de Pyrolyse (R) : ce sont des projectiles. Pas Colonne de flammes (W), qui sort du sol, ni Conflagration (E)." },
-    { "q": "Brand lance Brûlure (Q) sur toi alors que tu n'es pas en flammes. Que se passe-t-il ?", "a": "Des dégâts et un cumul de Flammes, mais pas d'étourdissement : Brûlure n'étourdit qu'une cible déjà en flammes. Avant le niveau 3, esquive la Colonne et son Q ne t'arrête pas." },
+    { "q": "Tu es en flammes, Tourbillon de lame (W) prêt. Brand lance Colonne de flammes (W), puis Brûlure (Q). Sur quoi lances-tu ton Tourbillon ?", "a": "Sur Brûlure, quand la boule de feu est en vol : c'est un projectile, et son étourdissement couperait ta Gâchette. La Colonne sort du sol, et Conflagration (E) ne se bloque pas : le Tourbillon n'y peut rien." },
+    { "q": "Niveau 2 : Brûlure (Q) te touche alors que tu n'étais pas en flammes. Tu recules ?", "a": "Non : sans flammes, elle n'étourdit pas, et elle est en cooldown 8 s au rang 1. Il n'a pas encore Conflagration : si ton support suit, auto, Charge sauvage (E), Panache, auto sur Brand." },
     { "q": "Quand entres-tu sur Brand ?", "a": "Juste après Brûlure, ratée, détruite ou lancée sur un autre : 8 s au rang 1 sans étourdissement. Il n'a aucun dash : Charge sauvage sur lui avec ton support." }
   ],
   "sources": [
@@ -72,6 +72,7 @@
     "lol-wiki-brand",
     "skill-capped-brand-support-26-24",
     "mobalytics-brand-support-guide",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "opgg-brand-support-26-24"
   ]
 }

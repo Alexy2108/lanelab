@@ -21,12 +21,12 @@
     ],
     "start": "doran-bow",
     "build": "hexoptics",
-    "buildNote": "Si leur équipe a un deuxième tank avec Maokai, passe au build yuntal du guide : Flèches des Yun Tal, Ouragan de Runaan, Lame d'infini."
+    "buildNote": "Si leur équipe a un deuxième tank avec Maokai, passe au build Yun Tal du guide : Flèches des Yun Tal, Ouragan de Runaan, Lame d'infini."
   },
   "phases": {
     "early": [
-      "Niveau 1 : il prend Coup de ronces (Q), une onde à 600 qui repousse et étourdit une demi-seconde ceux qui sont tout près de lui. Il frappe au corps à corps : roquette quand il avance, et reste hors de ses 600.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, il prend Croissance torturée (W) : dès ce niveau, garde 525 entre lui et toi, plus la distance d'un Saut éclair tant qu'il l'a.",
+      "Niveau 1 : Croissance torturée (W) le plus souvent (OP.GG), sinon Coup de ronces (Q) (Skill Capped), une onde à 600 qui repousse et étourdit 0,5 s ceux qui sont tout près de lui. Roquette quand il avance, reste hors de ses 600.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, il a sa racine et son onde : garde plus de 525 entre lui et toi, plus la distance d'un Saut éclair tant qu'il l'a.",
       "Son enracinement te laisse attaquer et lancer tes sorts. Dès qu'il part sur toi : Pyromâcheurs ! (E) à tes pieds, autos sur lui. Ils s'arment en près d'une seconde et le tiennent 1,5 s : recule quand sa racine finit (1 s au rang 1).",
       "Niveau 3 : Jet d'arbrisseau (E), lancé jusqu'à 1 100. L'arbrisseau attend 30 s, court sur un ennemi qu'il voit près de lui, explose et ralentit de 45 % pendant 2 s. Dans un buisson, il frappe plus fort et révèle 3 s."
     ],
@@ -34,7 +34,7 @@
       "Niveau 6 : Emprise de la nature (R) part de très loin, lentement, puis accélère. Plus les ronces ont voyagé, plus elles enracinent, jusqu'à 2,25 s. Chacune s'arrête sur un champion : sors de l'axe par le côté, ou reste derrière un allié.",
       "Saut éclair n'esquive pas Croissance torturée : elle te suit. Garde-le pour sortir du mur de ronces, ou pour fuir une fois la racine finie si leur jungler arrive.",
       "Dragon : ses arbrisseaux tiennent les buissons de la rivière, révèlent et ralentissent celui qui entre. Laisse ton support ou ton jungler passer en premier, et ne reste pas dans le couloir face à son ultime.",
-      "Quand il quitte la lane pour roam, ping et pousse aux roquettes : leur ADC n'a plus de racine pour punir ta position. Prends les plaques avec ton support."
+      "Quand il quitte la lane pour partir en roam, ping et pousse aux roquettes : leur ADC n'a plus de racine pour punir ta position. Prends les plaques avec ton support."
     ],
     "late": [
       "En teamfight, son ultime remonte un couloir entier et sa racine te vise dès que tu es à 525. Reste derrière ta frontline, à portée de roquettes de la cible la plus proche, pas plus près.",
@@ -51,7 +51,7 @@
   "killWindow": [
     "Croissance torturée et Coup de ronces partis : leur ADC n'a plus de couverture pendant quelques secondes. Suis l'engage de ton support sur lui : Pyromâcheurs sur la cible, Zap !, autos.",
     "Maokai a plongé sur ton support et leur ADC le suit : enracine Maokai, puis tourne tes autos vers l'ADC dès qu'il entre à portée. Maokai encaisse trop pour être ta cible.",
-    "Au 6 : leur ADC recule à bas PV. Zap ! puis Super roquette de la mort ! (R). Maokai n'a ni bouclier ni soin pour lui, seulement son corps à mettre devant."
+    "Au 6 : leur ADC recule à bas PV. Zap ! puis Super roquette de la mort ! (R). Maokai n'a aucun bouclier pour lui, au plus Soins s'il l'a pris, et son corps à mettre devant."
   ],
   "enemyPlan": "Maokai veut arriver à 525 de toi : en marchant depuis un buisson, après un arbrisseau qui te ralentit, ou au Saut éclair. Racine ciblée, il passe derrière toi et Coup de ronces te renvoie vers son ADC, avec Embrasement. Ses arbrisseaux tiennent les buissons et lui donnent la vision. Au 6, son ultime ferme la lane de loin et prépare la racine.",
   "track": [
@@ -79,8 +79,8 @@
       "a": "Attaquer et lancer tes sorts : un enracinement ne bloque que le déplacement. Pyromâcheurs à tes pieds, autos sur lui, et recule dès que la racine finit (1 s au rang 1)."
     },
     {
-      "q": "À quelle distance sa racine ne t'atteint-elle plus ?",
-      "a": "À plus de 525 : aux roquettes (625 au rang 1), pas au minigun (525). Ajoute la distance d'un Saut éclair tant qu'il l'a."
+      "q": "Maokai approche, sa racine est prête, et tu farmes au minigun. Que fais-tu ?",
+      "a": "Passe aux roquettes et recule : Croissance torturée porte à 525, ta portée au minigun. Aux roquettes (625 au rang 1), tu tapes hors de sa portée. Ajoute la distance d'un Saut éclair tant qu'il l'a."
     },
     {
       "q": "Son mur de ronces arrive depuis la rivière. Que fais-tu ?",
@@ -91,6 +91,7 @@
     "lol-wiki-maokai",
     "lol-wiki-root",
     "skill-capped-maokai-support-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "opgg-maokai-support-26-24"
   ]
 }

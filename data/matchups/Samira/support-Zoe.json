@@ -5,7 +5,7 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 2,
-  "verdict": "Favorable (53,9 % sur peu de parties) : tout tient à sa bulle, que tes sbires et ton Tourbillon arrêtent. Bulle partie, Zoé est fragile et sans fuite.",
+  "verdict": "Favorable (53,9 % sur peu de parties) : tout tient à sa bulle, que tes sbires et ton Tourbillon arrêtent. Bulle partie, Zoé est fragile et sans dash.",
   "keys": [
     "Reste derrière tes sbires : Bulle soporifique (E) éclate sur le premier ennemi touché.",
     "Tourbillon de lame (W) sur la bulle en vol : détruite, 18 s au rang 1 sans contrôle en face.",
@@ -38,19 +38,19 @@
     ]
   },
   "trading": [
-    "Bulle partie : avance. Panache (Q), auto, Panache sur Zoé ou sur son ADC. Elle n'a plus que son Q (8,5 s au rang 1) et ses autos renforcées pour répondre.",
+    "Bulle partie : avance. Panache (Q) et auto sur Zoé ou sur son ADC. Elle n'a plus que son Q (8,5 s au rang 1) et ses autos renforcées pour répondre.",
     "Pas de trade à mi-distance sans sbires devant toi : c'est là que la bulle puis un Q long font le plus mal. Tu es derrière ta vague, ou déjà sur elle.",
     "Ton Tourbillon a 30 s de cooldown au rang 1, sa bulle 18 s : tu ne les bloqueras pas toutes. Tourbillon en cooldown, reviens derrière tes sbires.",
     "Une bulle qui touche un champion lui rend une partie de son cooldown. Mieux vaut qu'elle éclate sur un sbire que sur ton support."
   ],
   "killWindow": [
-    "Niveaux 3 à 5 : bulle détruite par ton Tourbillon ou ratée, Zoé à portée de Charge sauvage (600). Ruée sur elle, Panache, autos avec ton support : elle ne sort qu'au Saut éclair.",
+    "Niveaux 3 à 5 : bulle détruite par ton Tourbillon ou ratée, Zoé à portée de Charge sauvage (600). Ruée sur elle, Panache, autos avec ton support : elle ne sort qu'au Saut éclair ou avec la vitesse de Voleuse de sorts.",
     "Niveau 6 : bulle partie, rang S monté au Panache. Charge sauvage sur Zoé ou son ADC, Gâchette pendant la ruée. Si elle saute avec son ultime, ne la suis pas : elle revient au même endroit environ 1 s plus tard.",
     "Elle vient d'utiliser son ultime pour poker : elle réapparaît à son point de départ. Si c'est à portée de ta ruée et que la bulle est partie, entre à ce moment-là."
   ],
   "enemyPlan": "Zoé veut t'endormir : bulle depuis le buisson, à travers un mur ou entre deux sbires, puis Astro-pong ! tiré de loin pour te réveiller avec des dégâts doublés. Entre deux bulles, elle te poke au Q et aux autos renforcées. Elle ramasse les éclats de sorts d'invocateur au sol pour les retourner contre toi. Sans bulle, elle recule derrière son ADC.",
   "track": [
-    { "key": "E", "why": "Son seul contrôle. Détruite ou ratée : 18 s au rang 1 pour all-in, elle n'a ni fuite ni autre moyen de couper ta Gâchette." },
+    { "key": "E", "why": "Son seul contrôle. Détruite ou ratée : 18 s au rang 1 pour all-in, elle n'a ni dash ni autre moyen de couper ta Gâchette." },
     { "key": "Q", "why": "Poke qui fait plus mal de loin. Ton Tourbillon le détruit, mais garde-le pour la bulle. Parti : 8,5 s au rang 1 pour avancer." },
     { "key": "R", "why": "Elle revient toujours à son point de départ après environ 1 s. Ce n'est pas une fuite : vise l'endroit d'où elle est partie." }
   ],

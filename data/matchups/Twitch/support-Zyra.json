@@ -69,16 +69,16 @@
   ],
   "quiz": [
     {
-      "q": "Zyra lance Racines fixatrices (E) à travers la vague. Tes sbires te protègent-ils ?",
-      "a": "Non, les racines traversent tous les ennemis et immobilisent 1 s au rang 1. Fais un pas de côté. Une fois parties, 11 s de cooldown : c'est ton entrée."
+      "q": "Zyra lance Racines fixatrices (E) vers toi à travers la vague. Que fais-tu ?",
+      "a": "Un pas de côté : les racines traversent tes sbires et immobilisent 1 s au rang 1. Une fois parties, 11 s de cooldown : c'est ton entrée, Embuscade sur elle hors de ses graines."
     },
     {
       "q": "Une Cracheuse de ronces pousse à côté de toi. Que fais-tu ?",
       "a": "Tu la tues si elle est à ta portée, elle a très peu de PV. Sinon tu recules hors de sa portée : elle disparaît après 8 s. Tu ne trades pas tant qu'elle tire."
     },
     {
-      "q": "Ronces étrangleuses (R) apparaît sous toi. Combien de temps as-tu ?",
-      "a": "2 s avant la projection en l'air. Sors de la zone tout de suite, Saut éclair si ses Racines t'immobilisent dedans."
+      "q": "Ronces étrangleuses (R) apparaît sous toi pendant que tu tires sur son ADC. Que fais-tu ?",
+      "a": "Tu sors de la zone tout de suite, sans finir ta rafale : la projection arrive 2 s après le lancer. Saut éclair si ses Racines t'immobilisent dedans."
     }
   ],
   "sources": [

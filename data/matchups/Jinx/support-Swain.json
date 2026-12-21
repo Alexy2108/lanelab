@@ -12,7 +12,7 @@
     "Dès le 6, recule hors des 650 d'Incarnation démoniaque (R) et tape aux roquettes : sans champion à drainer, elle s'éteint."
   ],
   "danger": "Capture (E) depuis le buisson : 1,5 s d'enracinement, il te tire à lui, puis Œil de l'empire (W) et Poigne mortifère (Q) tombent sans esquive possible et leur ADC finit.",
-  "window": "Capture (E) ratée ou lancée sur la vague : un peu moins de 12 s au rang 1. Après le 6, quand Incarnation démoniaque (R) vient de s'éteindre : 120 s de cooldown.",
+  "window": "Capture (E) ratée ou lancée sur la vague : un peu moins de 12 s au rang 1. Après le 6, quand Incarnation démoniaque (R) vient de s'éteindre : près de 2 min de cooldown.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -28,7 +28,7 @@
       "Niveau 1 : il prend Capture (E). La vague part à 850, plus loin que tes roquettes (625), et depuis un buisson tu ne la vois pas partir. Ne longe pas un buisson sans vision, et last-hit au minigun hors de sa ligne.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, il ajoute Œil de l'empire (W) et tire sa cible enracinée dedans. Pousse aux roquettes pour l'avoir en premier, sinon recule hors de ses 850.",
       "Placement : tes sbires ne te couvrent pas comme contre un grappin. La vague traverse tout à l'aller et explose au retour sur le premier ennemi touché : derrière tes sbires, c'est toi. Décale-toi sur le côté dès qu'elle part.",
-      "Niveau 3 : Poigne mortifère (Q), un cône de cinq projectiles à 750. Plus tu es près, plus tu en prends. Sous l'enracinement, tu peux encore lancer tes sorts : Pyromâcheurs ! (E) à tes pieds contre leur ADC qui avance, puis Zap ! (W)."
+      "Niveau 3 : Poigne mortifère (Q), un cône de cinq projectiles à 725. Plus tu es près, plus tu en prends. Sous l'enracinement, tu peux encore lancer tes sorts : Pyromâcheurs ! (E) à tes pieds contre leur ADC qui avance, puis Zap ! (W)."
     ],
     "mid": [
       "Niveau 6 : Incarnation démoniaque (R) draine tous les ennemis à 650 autour de lui et le soigne, tant qu'il draine un champion. Ne reste pas dedans pour finir leur ADC : recule, puis tape-le aux roquettes de plus loin.",
@@ -61,7 +61,7 @@
     },
     {
       "key": "R",
-      "why": "Active : sors de ses 650, il se soigne sur toi. Éteinte (120 s de cooldown) : il n'a plus que ses sorts, joue en avant."
+      "why": "Active : sors de ses 650, il se soigne sur toi. Éteinte (120 s depuis son activation) : il n'a plus que ses sorts, joue en avant."
     },
     {
       "key": "W",
@@ -92,6 +92,7 @@
     "wiki-swain-nevermove",
     "lol-wiki-root",
     "skill-capped-swain-support-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lolalytics-swain-support-26-24"
   ]
 }

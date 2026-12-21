@@ -8,7 +8,7 @@
   "verdict": "Favorable (56 % sur près de 400 parties) : il est faible tôt et sans dash. Profanation (E) partie, tue-le. Gagne la lane avant qu'il ait empilé sa puissance.",
   "keys": [
     "Cage autour de toi : arrête-toi au centre, ne traverse pas. C'est le bord qui étourdit, et elle disparaît au bout de 3 s.",
-    "Profanation (E) lancée : 20 s au rang 1 sans cage. Sors d'Embuscade (Q) sur lui, il ne fuit qu'à pied.",
+    "Profanation (E) lancée : 20 s au rang 1 sans cage. Sors d'Embuscade (Q) sur lui : sans dash, il n'a que Saut éclair.",
     "Coup malin (Q) touche les deux premiers ennemis sur sa ligne : garde deux sbires devant toi, ou décale-toi."
   ],
   "danger": "Profanation (E) : le bord de la cage étourdit 1,5 s au rang 1. Matière noire (W), Coup malin (Q) et, au 6, Explosion primordiale (R) tombent pendant ce temps.",
@@ -57,7 +57,7 @@
   "track": [
     {
       "key": "E",
-      "why": "Sa cage : son seul contrôle et sa seule défense. Partie, 20 s au rang 1 : entre sur lui. Disponible, garde tes distances ou fais-la sortir."
+      "why": "Sa cage : son seul contrôle, qu'il garde aussi pour se défendre. Partie, 20 s au rang 1 : entre sur lui. Disponible, garde tes distances ou fais-la sortir."
     },
     {
       "key": "R",
@@ -79,12 +79,12 @@
       "a": "Tu t'arrêtes au centre : c'est le bord qui étourdit, 1,5 s au rang 1. Un pas à l'intérieur pour esquiver Matière noire, des autos sur lui s'il est à portée, et tu sors quand la cage disparaît, au bout de 3 s."
     },
     {
-      "q": "Il vient de gaspiller Profanation au niveau 4. Combien de temps as-tu ?",
-      "a": "20 s au rang 1, et il la monte en dernier. Embuscade, sors sur lui par le côté : sans dash, il ne fuit qu'à pied ou avec Saut éclair."
+      "q": "Il vient de gaspiller Profanation au niveau 4, son support est loin. Que fais-tu ?",
+      "a": "Tu entres : 20 s au rang 1 sans cage, et il la monte en dernier. Embuscade, sors sur lui par le côté : sans dash, il ne fuit qu'à pied ou avec Saut éclair."
     },
     {
-      "q": "Sous Panique (R), pourquoi rester à 850 de lui plutôt qu'au contact ?",
-      "a": "Explosion primordiale (R) ne porte qu'à 650 : à 850, il doit avancer pour te cibler. Et s'il pose sa cage autour de lui, tu tires de l'extérieur sans toucher le bord."
+      "q": "Sous Panique (R), son ultime est prêt. Tu tires à 850 de lui ou tu vas au contact ?",
+      "a": "À 850 : Explosion primordiale (R) ne porte qu'à 650, il doit avancer pour te cibler. Et s'il pose sa cage autour de lui, tu tires de l'extérieur sans toucher le bord."
     }
   ],
   "sources": [

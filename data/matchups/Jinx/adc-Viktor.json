@@ -5,14 +5,14 @@
   "role": "adc",
   "patch": "26.24",
   "difficulty": 4,
-  "verdict": "Lane difficile : son Rayon Hextech porte plus loin que tes roquettes et son champ t'étourdit. Winrate bas (46,6 %) : farm, survis, punis chaque W raté.",
+  "verdict": "Lane difficile : son Rayon Hextech porte plus loin que tes roquettes et son champ t'étourdit. Winrate bas (46,6 %) : farme, survis, punis chaque W raté.",
   "keys": [
     "Sors du Champ gravitationnel (W) dès qu'il apparaît, par le bord le plus proche : armé en 0,75 s, il étourdit si tu y restes.",
     "Ne farme pas dans l'axe de ta vague : son Rayon Hextech (E) traverse les sbires et te touche derrière eux.",
     "Champ gravitationnel lancé et pas de Saut éclair : il n'a aucun dash. Suis ton support, Zap ! (W), Pyromâcheurs ! (E)."
   ],
   "danger": "Champ gravitationnel (W) sous toi après un contrôle de son support : il te ralentit, tu restes dedans, 1,5 s d'étourdissement, puis Rayon Hextech et Siphonnage.",
-  "window": "Champ gravitationnel (W) lancé : 17 s de cooldown au rang 1, monté en dernier. Il n'a aucun dash : avec ton support, Zap ! (W) puis Pyromâcheurs ! (E) sur son chemin.",
+  "window": "Champ gravitationnel (W) retombé : plus de 10 s de cooldown au rang 1. Il n'a aucun dash : avec ton support, Zap ! (W) puis Pyromâcheurs ! (E) sur son chemin.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -25,9 +25,9 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il prend le Rayon Hextech (E), qui traverse ta vague : sors de l'axe de tes sbires. Tes roquettes portent à 625, son auto à 525 comme ton minigun : roquette sur lui quand il avance pour un sbire.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, il ajoute Siphonnage (Q), ciblé à 600 : un bouclier pour lui, puis une auto renforcée. Recule hors de ses 600 après ta roquette.",
-      "Niveau 3 : il a le Champ gravitationnel (W). Garde les Pyromâcheurs ! (E) pour bloquer l'engage de son support, et sors du champ dès qu'il s'allume : armé en 0,75 s, il étourdit qui y reste environ une seconde de plus.",
+      "Niveau 1 : il prend Siphonnage (Q), ciblé à 600 : un bouclier pour lui, puis une auto renforcée. Tes roquettes portent à 625, son auto à 525 comme ton minigun : roquette quand il avance pour un sbire, puis recule hors de ses 600.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, il ajoute le Rayon Hextech (E), qui traverse ta vague : sors de l'axe de tes sbires.",
+      "Niveau 3 ou 4 : il prend le Champ gravitationnel (W). Garde les Pyromâcheurs ! (E) pour bloquer l'engage de son support, et sors du champ dès qu'il s'allume : armé en 0,75 s, il étourdit qui y reste environ une seconde de plus.",
       "Chaque sbire qu'il tue lui donne un fragment, chaque kill 20, et 100 fragments améliorent un sort. Ne lui donne pas le premier sang. Premier retour sur une vague poussée, avec une Balise de contrôle."
     ],
     "mid": [
@@ -44,7 +44,7 @@
   "trading": [
     "Bon trade : Siphonnage (Q) et son auto renforcée dépensés sur un sbire. Son bouclier ne dure que 2 s et le sort revient en 9 s au rang 1 : roquettes sur lui, puis recule avant son retour.",
     "Rayon Hextech (E) parti sur la vague : son poke de loin attend 12 s au rang 1. Avance à portée de roquettes, touche-le deux fois, recule.",
-    "Zap ! (W) porte à 1 450, bien au-delà de tous ses sorts. Utilise-le quand il recule ou farme hors de portée de tes roquettes, sans jamais entrer dans ses 600.",
+    "Zap ! (W) porte à 1 500, bien au-delà de tous ses sorts. Utilise-le quand il recule ou farme hors de portée de tes roquettes, sans jamais entrer dans ses 600.",
     "Trade perdu : rester au minigun dans ses 525 quand Siphonnage est prêt. Son bouclier mange tes premières balles et l'auto renforcée suit dans les 4 s."
   ],
   "killWindow": [
@@ -55,7 +55,7 @@
   "track": [
     {
       "key": "W",
-      "why": "Prêt : sors de toute zone qui s'allume sous toi. Parti (17 s au rang 1), il n'a plus de quoi arrêter ton engage : joue avec ton support."
+      "why": "Prêt : sors de toute zone qui s'allume sous toi. Zone retombée (plus de 10 s de cooldown au rang 1), il n'a plus rien contre l'engage de ton support."
     },
     {
       "key": "R",
@@ -91,6 +91,8 @@
     "opgg-viktor-adc-26-24",
     "metabot-viktor-tips-bot-26-24",
     "mobalytics-jinx-vs-viktor-26-23",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx",
+    "lolalytics-viktor-bottom-26-24"
   ]
 }

@@ -40,7 +40,7 @@
   "trading": [
     "Pas de duel d'autos quand elle active Tir rapide : 7 s de vitesse d'attaque. Recule et reviens quand le bonus est fini.",
     "Bombe posée sur toi : chaque auto ou sort ajoute un cumul. Recule hors de sa portée avant le 4e, ou bloque ses autos avec ton Tourbillon pour ne plus en prendre.",
-    "Elle a sauté pour trade et sa bombe n'a pas explosé à 4 cumuls : son saut est en cooldown. Ne recule pas, c'est ton all-in.",
+    "Elle a sauté pour trader et sa bombe n'a pas explosé à 4 cumuls : son saut est en cooldown. Ne recule pas, c'est ton all-in.",
     "Son atterrissage ralentit de 40 % pendant 2 s. Ne cherche pas à fuir à pied : réponds avec Charge sauvage sur elle."
   ],
   "killWindow": [

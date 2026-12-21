@@ -32,7 +32,7 @@
     ],
     "mid": [
       "Niveau 6 : Chat-pitre final (R) envoie cinq vagues qui ralentissent, jusqu'à 50 % en se cumulant, et soignent son équipe. Sors de leur ligne par le côté, ne recule pas dedans.",
-      "Elle se détache pour roam ou se replier : elle redevient ciblable. Zap ! puis Pyromâcheurs : l'enracinement remet Félin pour l'autre ! (W) en cooldown, elle ne se rattache pas tout de suite.",
+      "Elle se détache pour partir en roam ou se replier : elle redevient ciblable. Zap ! puis Pyromâcheurs : l'enracinement remet Félin pour l'autre ! (W) en cooldown, elle ne se rattache pas tout de suite.",
       "Leur ADC sous Zouuu ! (E) : bouclier et vitesse d'attaque pendant 3 s. Ne trade pas pendant, recule d'un pas et reviens après, il a 10 s de cooldown.",
       "Leur jungler n'est pas visible : n'avance pas hors de tes sbires. Une Tête chat-sseuse pilotée te garde sur place le temps qu'il arrive."
     ],
@@ -44,7 +44,7 @@
   "trading": [
     "Trade court peu rentable : ses soins et Zouuu ! rendent les PV à leur ADC. Cherche l'all-in avec ton support, ou pousse pour les plaques.",
     "Zouuu ! parti : 10 s sans bouclier sur leur ADC. Roquettes sur lui, et all-in si ton support a un contrôle.",
-    "Tête chat-sseuse lancée, 6,5 s de cooldown : avance pour poke leur ADC pendant ce temps, elle n'a plus de ralentissement à distance.",
+    "Tête chat-sseuse lancée, 6,5 s de cooldown : avance pour poker leur ADC pendant ce temps, elle n'a plus de ralentissement à distance.",
     "Leur ADC s'avance hors de ses sbires pour last-hit : Zap ! puis roquettes. Yuumi n'a aucun contrôle dur pour te repousser."
   ],
   "killWindow": [
@@ -77,7 +77,7 @@
       "a": "Leur botlane n'a ni engage ni contrôle dur. Sur le contrôle de ton support, Pyromâcheurs, Zap ! et autos sur leur ADC : Yuumi le soigne, mais ne le sort pas."
     },
     {
-      "q": "Yuumi se détache de son ADC pour poke. Que fais-tu ?",
+      "q": "Yuumi se détache de son ADC pour poker. Que fais-tu ?",
       "a": "Zap ! ou roquettes sur elle : attachée, personne ne peut la cibler. Enracinée par tes Pyromâcheurs, elle remet aussi son rattachement en cooldown."
     },
     {

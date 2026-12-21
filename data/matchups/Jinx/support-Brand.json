@@ -25,7 +25,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il prend Colonne de flammes (W), une zone à 900 qui tombe après un peu plus d'une demi-seconde. Ne reste pas immobile sur un last-hit : pas de côté dès que le cercle apparaît. S'il avance pour une auto (550), roquette.",
+      "Niveau 1 : il prend le plus souvent Colonne de flammes (W), une zone à 900 qui tombe après un peu plus d'une demi-seconde. Pas de côté sur un last-hit dès que le cercle apparaît. S'il avance pour une auto (550), roquette.",
       "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : sa Colonne pousse et te touche si tu es dans tes sbires. Tiens-toi à côté de ta vague. Au 2, il ajoute Brûlure (Q) : Colonne puis Brûlure, c'est l'étourdissement.",
       "Flammes (P) : chaque sort te fait brûler 4 s. Pendant ce temps, Brûlure étourdit 1,75 s, mais elle s'arrête au premier ennemi touché. Dès qu'une Colonne te touche, passe derrière un sbire.",
       "Niveau 3 : Conflagration (E), ciblée, se propage aux ennemis proches de sa cible, deux fois plus loin si elle brûle déjà. Éloigne-toi des sbires qu'il vient d'enflammer. Trois cumuls sur toi : explosion en zone après 2 s."
@@ -33,7 +33,7 @@
     "mid": [
       "Niveau 6 : Pyrolyse (R), ciblée à 750, rebondit entre les ennemis proches et pose un cumul à chaque touche. Côte à côte avec ton support, vous explosez tous les deux : garde de l'espace entre vous dès qu'il a son ultime.",
       "Son ultime a 100 s de cooldown au rang 1. Lancé pour pousser ou sur ton support hors de ta portée, il te laisse plus d'une minute pour jouer en avant. Ping-le à ton support.",
-      "Il joue le plus souvent Embrasement, sans sort défensif (Skill Capped), et n'a aucun dash. Brûlure ratée, un contrôle de ton support sur lui suffit : Pyromâcheurs ! (E) sous lui, Zap ! (W), autos.",
+      "Il joue le plus souvent Embrasement, sans sort défensif (Skill Capped), et n'a aucun dash. Brûlure ratée, un contrôle de ton support sur lui suffit souvent : Pyromâcheurs ! (E) sous lui, Zap ! (W), autos.",
       "Dragon : il enflamme tout ce qui se regroupe à l'entrée de la rivière, et Conflagration passe d'un allié à l'autre. Entre après ta frontline, sur le côté, pas dans son dos."
     ],
     "late": [
@@ -49,7 +49,7 @@
     "Ses sorts coûtent 60 à 90 de mana chacun au rang 1. Deux rotations ratées et il n'a plus de quoi te tuer : joue en avant tant que sa barre de mana est basse."
   ],
   "killWindow": [
-    "Brûlure ratée (8 s au rang 1) et Brand avancé : si ton support le contrôle, Pyromâcheurs sous lui, Zap !, autos. Fragile et sans dash, il meurt avant que son ADC réponde.",
+    "Brûlure ratée (8 s au rang 1) et Brand avancé : si ton support le contrôle, Pyromâcheurs sous lui, Zap !, autos. Fragile et sans dash, il tombe souvent avant que son ADC réponde.",
     "Colonne et Brûlure parties toutes les deux : leur ADC n'a plus de couverture pendant quelques secondes. Suis l'engage de ton support sur lui.",
     "Au 6 : il recule à bas PV. Zap ! pour le ralentir, puis Super roquette de la mort ! (R) de loin : sans dash, il ne l'évite qu'au Saut éclair ou derrière un allié."
   ],
@@ -79,8 +79,8 @@
       "a": "Tu passes derrière un sbire : tant que tu brûles, Brûlure (Q) étourdit 1,75 s, et elle s'arrête au premier ennemi touché. Éloigne-toi aussi des sbires qu'il a enflammés."
     },
     {
-      "q": "Brand est niveau 6 et ton support se tient à côté de toi. Quel est le risque ?",
-      "a": "Pyrolyse (R) rebondit entre vous deux et pose un cumul de Flammes à chaque touche. À trois cumuls, explosion en zone. Garde de l'espace avec ton support et tes sbires."
+      "q": "Brand est niveau 6 et ton support se tient à côté de toi. Que fais-tu ?",
+      "a": "Tu t'écartes de lui et de tes sbires : Pyrolyse (R) rebondit entre vous deux et pose un cumul de Flammes à chaque touche. À trois cumuls, explosion en zone."
     },
     {
       "q": "Brand rate sa Brûlure alors qu'il s'est avancé. Que fais-tu ?",
@@ -90,6 +90,7 @@
   "sources": [
     "lol-wiki-brand",
     "skill-capped-brand-support-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "opgg-brand-support-26-24"
   ]
 }

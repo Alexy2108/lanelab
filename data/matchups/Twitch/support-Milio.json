@@ -15,7 +15,10 @@
   "window": "Ultra méga boule de feu (Q) lancée : 10 s sans repoussement. Les deux charges de Chaud devant ! (E) parties aussi : sors d'Embuscade (Q), autos, Contamination (E).",
   "setup": {
     "runes": "lethal-tempo",
-    "summoners": ["flash", "barrier"],
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
     "start": "doran-bow",
     "build": "crit-collector",
     "buildNote": "Rappel mortel à la place des Salutations de Dominik, comme le prévoit le guide contre Milio : il réduit ses soins et ceux de Flammes vitales."
@@ -83,6 +86,7 @@
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-twitch",
-    "lol-wiki-milio"
+    "lol-wiki-milio",
+    "ugg-milio-support-26-24"
   ]
 }

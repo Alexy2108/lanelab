@@ -8,11 +8,11 @@
   "verdict": "Équilibré en lane : faible avant le 6, un seul contrôle dur, son ultime. Mais il scale très fort (43,3 % sur peu de parties) : gagne tôt ou subis la suite.",
   "keys": [
     "Ne reste pas une seconde entière dans Souffle de lumière (Q) : chaque seconde sur la même cible ajoute un pic de dégâts.",
-    "Avant le 6, il n'a aucun contrôle dur. Vol astral (W) en cooldown, il ne peut plus fuir : all-in avec ton support.",
-    "Son ultime étourdit 1,25 s après le sort : pendant ta Gâchette, continue de bouger et sors du cercle."
+    "Avant le 6, il n'a aucun contrôle dur. Vol astral (W) en cooldown, il ne fuit plus qu'au Saut éclair : all-in avec ton support.",
+    "Son ultime (R) tombe 1,25 s après le sort et étourdit 1 s : pendant ta Gâchette, continue de bouger et sors du cercle."
   ],
   "danger": "Trou noir (E) t'attire vers son centre, puis Souffle de lumière (Q) te brûle à 750, hors de ta portée. Dès le 6, son ultime (R) étourdit 1 s et coupe ta Gâchette.",
-  "window": "Vol astral (W) utilisé (22 s au rang 1) et pas d'ultime : ni fuite ni contrôle dur. Entre sur le contrôle de ton support, ou dès qu'il avance pour souffler.",
+  "window": "Vol astral (W) utilisé (22 s au rang 1) et pas d'ultime : ni vol ni contrôle dur. Entre sur le contrôle de ton support, ou dès qu'il avance pour souffler.",
   "setup": {
     "runes": "conqueror-resolve",
     "summoners": ["flash", "barrier"],
@@ -23,12 +23,12 @@
   "phases": {
     "early": [
       "Niveau 1 : Souffle de lumière (Q), 750 de portée contre tes 500. Le rayon s'arrête sur le premier ennemi touché et éclabousse autour : tiens-toi derrière tes sbires, à distance d'eux. Son souffle lui coûte du mana à chaque seconde.",
-      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il prend souvent Trou noir (E), une zone de 5 s qui attire vers son centre. Aucun contrôle dur avant le 6 : si ton support engage, auto, Charge sauvage (E), Q, auto.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il prend souvent Trou noir (E), une zone de 5 s qui attire au centre. Aucun contrôle dur avant le 6 : si ton support engage, auto, Charge sauvage (E), Panache (Q), auto.",
       "Trou noir se forme une demi-seconde après le sort : sors par le bord le plus proche dès que tu vois le cercle. Ne te bats jamais dedans : il te garde dans l'axe du souffle, et son centre achève les cibles presque mortes.",
       "Niveau 3 : Vol astral (W), son unique sort de déplacement, 22 s de cooldown au rang 1. Un contrôle de ton support le fait tomber en plein vol. Ton Tourbillon de lame (W) ne bloque aucun de ses sorts : garde-le pour son support."
     ],
     "mid": [
-      "Niveau 6 : son ultime (R), Étoile finale, tombe 1,25 s après le sort, jusqu'à 1250 de portée, et étourdit 1 s dans le cercle. C'est son seul contrôle dur, et ton Tourbillon ne le bloque pas. Sors du cercle, à pied ou avec Charge sauvage.",
+      "Niveau 6 : Étoile finale, son ultime (R), tombe 1,25 s après le sort, jusqu'à 1250 de portée, et étourdit 1 s dans le cercle. C'est son seul contrôle dur, et ton Tourbillon ne le bloque pas. Sors du cercle, à pied ou avec Charge sauvage.",
       "Pendant ta Gâchette, tu peux bouger : si le cercle apparaît sous toi, marche hors de la zone sans arrêter de tirer. Son ultime parti (120 s au rang 1), plus rien dans son kit ne coupe tes tirs.",
       "Son premier objet est souvent le Sceptre de Rylai : son souffle ralentit alors à chaque tick. Le trade à distance devient perdant. Entre sur le contrôle de ton support, ou reste hors de ses 750 de portée.",
       "Chaque sort qui touche un champion lui donne de la poussière d'étoile, pour toute la partie : son Trou noir grandit, son souffle tape plus fort. Force les plaques et le premier dragon tant qu'il est faible."
@@ -53,7 +53,7 @@
   "track": [
     { "key": "R", "why": "Son seul contrôle dur : 1 s d'étourdissement, 1,25 s après le sort. Parti : 120 s au rang 1 sans rien dans son kit pour couper ta Gâchette." },
     { "key": "W", "why": "Son sort de fuite, par-dessus les murs. En cooldown (22 s au rang 1), il ne sort de ton all-in qu'avec Saut éclair." },
-    { "key": "E", "why": "Zone de 5 s qui t'attire dans l'axe de son souffle. Disparue : 12 s pour avancer et trade sans rester dans le rayon." }
+    { "key": "E", "why": "Zone de 5 s qui t'attire dans l'axe de son souffle. Disparue : 12 s pour avancer et trader sans rester dans le rayon." }
   ],
   "mistakes": [
     "Rester dans son souffle pour finir un sbire : chaque seconde pleine sur toi ajoute un pic de dégâts, et lui donne de la poussière d'étoile.",
@@ -62,7 +62,7 @@
   ],
   "quiz": [
     { "q": "Aurelion Sol lance son ultime (R) sous toi pendant ta Gâchette. Que fais-tu ?", "a": "Tu continues de tirer en marchant hors du cercle : l'étoile tombe 1,25 s après le sort, et la zone de ta Gâchette te suit. Si tu restes dedans, 1 s d'étourdissement et tes tirs s'arrêtent." },
-    { "q": "Que bloque ton Tourbillon de lame (W) contre Aurelion Sol ?", "a": "Aucun de ses sorts : Souffle de lumière et son ultime ne sont pas bloqués comme des projectiles, et Trou noir est une zone. Garde le Tourbillon pour les sorts de son support." },
+    { "q": "Aurelion Sol te souffle dessus. Tu lances Tourbillon de lame (W) contre le rayon ?", "a": "Non. Ni Souffle de lumière ni son ultime ne se bloquent comme des projectiles, et Trou noir est une zone. Sors du rayon à pied ou derrière un sbire, et garde le Tourbillon pour les sorts de son support." },
     { "q": "Quand le tuer en lane ?", "a": "Avant le 6, quand Vol astral (W) est en cooldown (22 s au rang 1) : il n'a aucun contrôle dur et plus de fuite. Entre sur le contrôle de ton support." }
   ],
   "sources": [
@@ -70,6 +70,9 @@
     "lol-wiki-aurelion-sol",
     "wiki-aurelion-sol-singularity",
     "skill-capped-aurelion-sol-adc-26-24",
-    "lol-wiki-channel"
+    "lol-wiki-channel",
+    "metabot-aurelionsol-tips-bot-26-24",
+    "opgg-aurelionsol-adc-26-24",
+    "lol-wiki-kinematics"
   ]
 }

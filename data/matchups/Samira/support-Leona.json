@@ -34,7 +34,7 @@
     "mid": [
       "Niveau 6 : Éruption solaire (R) tombe après un court délai, étourdit 1,75 s au centre et ralentit au bord. Dès que tu vois la zone, sors par le côté : au centre, ta Gâchette est coupée et tu ne peux plus rien faire.",
       "Son ultime a 90 s de cooldown au rang 1. Lancé sur toi ou ton support, c'est le moment de forcer le 2v2 : elle n'a plus que son Q pour te couper.",
-      "Elle roam au mid quand sa botlane pousse. Ping dès qu'elle disparaît, et punis son ADC sans support : Charge sauvage, Panache, autos, il n'a plus personne pour te stopper.",
+      "Elle part en roam au mid quand sa botlane pousse. Ping dès qu'elle disparaît, et punis son ADC sans support : Charge sauvage, Panache, autos, il n'a plus personne pour te stopper.",
       "Avant chaque dragon, elle cherche une Lame du zénith dans le flanc depuis le brouillard. Garde ton W pour elle quand tu entres dans la rivière, et ne passe pas devant ton support."
     ],
     "late": [
@@ -93,6 +93,7 @@
     "lolalytics-emerald-plus",
     "lol-wiki-leona",
     "wiki-leona-zenith-blade",
-    "lol-wiki-samira"
+    "lol-wiki-samira",
+    "wiki-leona-shield-of-daybreak"
   ]
 }

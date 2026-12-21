@@ -8,11 +8,11 @@
   "verdict": "Lane difficile, winrate bas (47,1 %) : il poke et contrôle de plus loin que tes roquettes. Reste derrière un sbire et punis chaque Tourment parti.",
   "keys": [
     "Garde un sbire entre lui et toi : Feu dévastateur (QQ) et Visage effroyable (EQ) s'arrêtent au premier ennemi touché.",
-    "Un Tourment parti (peur, œil ou mâchoires) : 12 s au rang 1 sans contrôle dur. Avance, all-in avec ton support.",
+    "Un Tourment parti (peur, œil ou mâchoires) : un peu moins de 12 s au rang 1 sans contrôle dur. Avance, all-in avec ton support.",
     "Après un sort reçu, recule 4 s : le sort suivant fait exploser sa Signature sous tes pieds."
   ],
   "danger": "Visage effroyable (EQ) ou Œil des abysses (EW) : peur ou enracinement, puis Éclair enflammé (QW) tombe sur une cible immobile, bien plus fort sur des PV bas.",
-  "window": "Un sort de ses Tourments lancé : les trois sont en cooldown, 12 s au rang 1. Sans dash et le plus souvent sans Barrière, il ne survit pas à un all-in.",
+  "window": "Un sort de ses Tourments lancé : les trois sont en cooldown, un peu moins de 12 s au rang 1. Sans dash et le plus souvent sans Barrière, il survit mal à un all-in.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -33,29 +33,29 @@
     "mid": [
       "Niveau 6 : Vision de désespoir (R) part en ligne et s'accroche au premier champion touché. La zone grossit 3 s en te ralentissant de plus en plus, puis explose. Si elle est sur toi, éloigne-toi de ton support et recule tout de suite.",
       "Les sbires n'arrêtent pas son ultime, un champion oui. En rivière ou dans un couloir, laisse ton support ou ton jungler devant toi dans l'axe de Hwei, et garde Barrière pour l'explosion.",
-      "Il joue Saut éclair et Téléportation dans plus de 80 % des parties (op.gg) : pas de Barrière. Tourments et Étang partis, il n'a plus rien pour survivre à l'all-in de ton support, mais il revient vite en lane après un retour.",
-      "Il nettoie la vague de loin avec Champ de lave et te garde sous ta tour. Last-hit au minigun, garde ta mana pour Zap ! (W) et Pyromâcheurs ! (E), et demande un gank : il est lent et sans dash."
+      "Il joue Saut éclair et Téléportation dans plus de 80 % des parties (op.gg) : pas de Barrière. Tourments et Étang partis, il n'a plus que Saut éclair ou Ruisseau contre ton all-in, mais il revient vite en lane après un retour.",
+      "Il nettoie la vague de loin avec Champ de lave et te garde sous ta tour. Last-hit au minigun, garde ta mana pour Zap ! (W) et Pyromâcheurs ! (E), et demande un gank : il est sans dash."
     ],
     "late": [
       "En teamfight, il reste derrière et pose Champ de lave, Mâchoires chatoyantes (EE) et son ultime sur le groupe. Ne reste pas au contact de tes alliés : les mâchoires attirent tout le monde au même point et sa Signature explose en zone.",
-      "Il n'a aucun dash. Tourments en cooldown, c'est la cible la plus facile de leur équipe : Zap !, Pyromâcheurs sur son chemin, roquettes. Tant que la peur est prête, garde un allié ou un sbire dans son axe."
+      "Il n'a aucun dash. Tourments en cooldown, c'est souvent la cible la plus facile de leur équipe : Zap !, Pyromâcheurs sur son chemin, roquettes. Tant que la peur est prête, garde un allié ou un sbire dans son axe."
     ]
   },
   "trading": [
     "Bon trade : il vient de lancer un Désastre et un Tourment sur la vague ou dans le vide (10 s et 12 s au rang 1). Avance, roquettes sur lui à 625 : il tape à 550 et n'a plus que ses autos pour répondre.",
-    "Zap ! (W) porte à 1 450, plus loin que sa peur. Lance-le quand il recule après ses sorts : le ralentissement donne à ton support le temps de l'atteindre.",
+    "Zap ! (W) porte à 1 500 (wiki), plus loin que sa peur. Lance-le quand il recule après ses sorts : le ralentissement donne à ton support le temps de l'atteindre.",
     "Trade perdu : avancer pour une roquette sans sbire dans son axe quand ses Tourments sont prêts. Visage effroyable (EQ) te fait fuir 1 s au rang 1, et Éclair enflammé (QW) tombe pendant ce temps.",
     "Éclair enflammé frappe plus fort une cible qu'il touche sans rien d'autre autour, ou immobilisée, et encore plus à bas PV. À bas PV, reste près de tes sbires, bouge sans arrêt, ou rentre."
   ],
   "killWindow": [
-    "Un Tourment et l'Étang partis : suis le contrôle de ton support, Pyromâcheurs sur lui, Zap !, autos. Sans dash, et sans Barrière le plus souvent, il meurt avant le retour de ses sorts.",
+    "Un Tourment et l'Étang partis : suis le contrôle de ton support, Pyromâcheurs sur lui, Zap !, autos. Sans dash, et sans Barrière le plus souvent, il meurt souvent avant le retour de ses sorts.",
     "Niveau 6 : il recule à bas PV. Zap ! pour le ralentir, puis Super roquette de la mort ! (R) de loin. Il n'a que Saut éclair ou la vitesse du Ruisseau (WQ) pour sortir de la ligne."
   ],
   "enemyPlan": "Hwei veut te garder sous ta tour : Champ de lave sur la vague, Feu dévastateur dès que tu sors de derrière tes sbires, puis la peur ou l'œil pour faire tomber Éclair enflammé et l'explosion de sa Signature. Au 6, il accroche Vision de désespoir sur toi et enchaîne mâchoires et Désastres. Si ton support engage, il répond par la peur et l'Étang.",
   "track": [
     {
       "key": "E",
-      "why": "Peur, enracinement, attraction : un seul cooldown pour les trois. Parti : 12 s au rang 1 sans contrôle dur, c'est ta fenêtre."
+      "why": "Peur, enracinement, attraction : un seul cooldown pour les trois. Parti : un peu moins de 12 s au rang 1 sans contrôle dur, c'est ta fenêtre."
     },
     {
       "key": "Q",
@@ -68,17 +68,17 @@
   ],
   "mistakes": [
     "Rester au contact de ton support quand tu portes son ultime ou sa marque : l'explosion vous touche tous les deux.",
-    "Avancer pour poke sans sbire dans son axe alors que ses Tourments sont prêts : la peur t'enlève le contrôle 1 s, et tout le reste suit.",
+    "Avancer pour poker sans sbire dans son axe alors que ses Tourments sont prêts : la peur t'enlève le contrôle 1 s, et tout le reste suit.",
     "Rester à mi-PV sous ta tour : Éclair enflammé porte très loin et frappe plus fort sur des PV bas. Rentre plus tôt qu'à l'habitude."
   ],
   "quiz": [
     {
-      "q": "Hwei vient de lancer sa peur sur la vague. Combien de temps as-tu ?",
-      "a": "12 s au rang 1 : peur, œil et mâchoires partagent le même cooldown. Avance aux roquettes, et all-in avec ton support si son Étang est parti aussi."
+      "q": "Hwei vient de lancer sa peur sur la vague. Que fais-tu ?",
+      "a": "Tu avances aux roquettes : peur, œil et mâchoires partagent le même cooldown, un peu moins de 12 s au rang 1. All-in avec ton support si son Étang est parti aussi."
     },
     {
-      "q": "Un sort de Hwei vient de te toucher. Pourquoi reculer tout de suite ?",
-      "a": "Tu portes sa marque 4 s : le prochain sort qui te touche déclenche l'explosion de Signature du Visionnaire (P) sous tes pieds, en zone. Recule hors de portée et écarte-toi de ton support."
+      "q": "Un sort de Hwei vient de te toucher, ton support est à côté de toi. Que fais-tu ?",
+      "a": "Tu recules hors de portée et tu t'écartes de ton support : tu portes sa marque 4 s, et le prochain sort qui te touche fait exploser Signature du Visionnaire (P) sous tes pieds, en zone."
     },
     {
       "q": "Niveau 6 : Vision de désespoir s'accroche à toi. Que fais-tu ?",
@@ -88,6 +88,7 @@
   "sources": [
     "lol-wiki-hwei",
     "opgg-hwei-adc-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
   ]
 }

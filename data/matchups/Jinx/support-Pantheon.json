@@ -30,7 +30,7 @@
       "Niveaux 3 à 5 : Égide impénétrable (E) le rend insensible aux dégâts venant de face pendant 1,5 s, tes roquettes comprises. Ne vide pas ta mana dedans : recule, et reprends quand elle tombe."
     ],
     "mid": [
-      "Niveau 6 : Météore (R) le fait disparaître, puis retomber de très loin sur une zone, avec un fort ralentissement. Il s'en sert pour roam ou pour revenir derrière toi. S'il manque en lane, ping, et ne pousse pas sans vision.",
+      "Niveau 6 : Météore (R) le fait disparaître, puis retomber de très loin sur une zone, avec un fort ralentissement. Il s'en sert pour partir en roam ou pour revenir derrière toi. S'il manque en lane, ping, et ne pousse pas sans vision.",
       "Quand il quitte la lane, leur ADC n'a plus d'étourdissement à côté de lui : pousse aux roquettes, prends les plaques avec ton support, et recule avant son retour.",
       "Sous 20 % de PV, sa lance frappe bien plus fort, et elle traverse les sbires. À bas PV, ne reste pas en lane à portée de lance : rentre à la base.",
       "Niveau 9 : Flip flap ! est maxé, tes roquettes portent à 725, plus loin que son Assaut martial (600). Place-toi pour toucher leur ADC en restant à plus de 600 de Pantheon."
@@ -63,7 +63,7 @@
     },
     {
       "key": "R",
-      "why": "Saut de très loin. Prêt et Pantheon hors de vue : il roam ou retombe derrière toi. Ne pousse pas sans vision."
+      "why": "Saut de très loin. Prêt et Pantheon hors de vue : il part en roam ou retombe derrière toi. Ne pousse pas sans vision."
     }
   ],
   "mistakes": [

@@ -12,7 +12,7 @@
     "Écarte-toi de ton support et de ta vague quand Pyrolyse (R) part : elle rebondit sur tout ce qui est proche."
   ],
   "danger": "Conflagration (E), ciblée, t'enflamme à coup sûr, puis Brûlure (Q) étourdit 1,75 s. Colonne de flammes (W) suit : à trois charges, Flammes (P) explose 2 s plus tard.",
-  "window": "Brûlure partie sur un sbire ou ratée : un peu moins de 8 s au rang 1 sans étourdissement. Embuscade (Q), sors sur Brand par le côté : il ne fuit qu'à pied.",
+  "window": "Brûlure partie sur un sbire ou ratée : un peu moins de 8 s au rang 1 sans étourdissement. Embuscade (Q), sors sur Brand par le côté : il n'a que Saut éclair pour fuir.",
   "setup": {
     "runes": "lethal-tempo-domination",
     "summoners": [
@@ -59,7 +59,7 @@
     },
     {
       "key": "E",
-      "why": "Ciblée : elle t'enflamme à coup sûr et prépare l'étourdissement. Partie, il doit toucher sa colonne pour pouvoir t'étourdir."
+      "why": "Ciblée : elle t'enflamme à coup sûr et prépare l'étourdissement. Partie, il doit d'abord te toucher avec un autre sort pour pouvoir t'étourdir."
     },
     {
       "key": "R",
@@ -73,16 +73,16 @@
   ],
   "quiz": [
     {
-      "q": "Quand Brûlure (Q) étourdit-elle ?",
-      "a": "Seulement si la cible est déjà en flammes, pendant 1,75 s. Elle s'arrête au premier ennemi touché : un sbire entre Brand et toi te couvre, même après une Conflagration."
+      "q": "Conflagration (E) vient de t'enflammer et Brûlure (Q) est prête. Que fais-tu ?",
+      "a": "Tu remets un sbire entre Brand et toi tout de suite : en flammes, Brûlure t'étourdit 1,75 s, mais elle s'arrête au premier ennemi touché. Pas d'entrée tant que tu brûles (4 s)."
     },
     {
       "q": "En sortie d'Embuscade, tu vises Brand ou son ADC ?",
       "a": "Brand, quand Brûlure vient de partir : un peu moins de 8 s au rang 1 sans étourdissement. Fragile et sans dash, il meurt vite, et sa mort te rend Embuscade pour l'ADC."
     },
     {
-      "q": "Niveau 6, pourquoi t'écarter de ton support et de ta vague ?",
-      "a": "Pyrolyse (R) rebondit entre les ennemis proches et Brand lui-même. Sans allié ni sbire près de toi, tu prends moins de rebonds."
+      "q": "Brand est niveau 6 et ton support se tient contre toi au milieu de la vague. Que fais-tu ?",
+      "a": "Tu t'écartes de lui et des sbires : Pyrolyse (R) rebondit entre les ennemis proches et Brand lui-même. Sans allié ni sbire près de toi, tu prends moins de rebonds."
     }
   ],
   "sources": [

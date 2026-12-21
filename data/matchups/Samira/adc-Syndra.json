@@ -30,7 +30,7 @@
     "mid": [
       "Niveau 6 : Déchaînement de puissance (R), ciblé à 675, lance sur toi trois sphères plus celles qui traînent au sol. Ce sont des projectiles : Tourbillon de lame dès que l'ultime part, il les détruit pendant 0,75 s.",
       "Pas de Gâchette tant qu'elle a sa Dispersion : le cône te repousse et coupe tes tirs, même sans sphère. Fais-la sortir d'abord : laisse ton support avancer, ou attends qu'elle l'utilise pour un simple poke.",
-      "Son passif s'améliore avec des fragments, gagnés en touchant un champion deux fois en 4 s. À 40, elle garde deux Sphères noires en réserve et son poke double : ne reste pas à 800 d'elle sans raison.",
+      "Son passif s'améliore avec des éclats, gagnés en touchant un champion deux fois en 4 s avec ses sorts. À 40, elle stocke deux Sphères noires et peut les lancer d'affilée : ne reste pas à 800 d'elle sans raison.",
       "Dispersion utilisée près du dragon ou d'une plaque : 17 s au rang 1, c'est long. Force tout de suite avec ton support, sur elle si elle est à portée de Charge sauvage (600)."
     ],
     "late": [
@@ -48,7 +48,7 @@
     "Niveaux 2 à 5 : Dispersion partie, ton support la contrôle. Auto (ton passif saute sur elle), Charge sauvage, Panache, auto. Elle n'a ni dash ni bouclier.",
     "Niveau 6 : Dispersion partie, rang S monté. Charge sauvage sur elle, Tourbillon si son ultime part, puis Gâchette au contact. Gâchette lancée d'abord : tu ne peux plus bloquer ses sphères."
   ],
-  "enemyPlan": "Syndra veut te poker à 800 avec Sphère noire, sans long trade, jusqu'à ses 40 fragments. Elle garde Dispersion des faibles pour ta Charge sauvage ou pour l'engage de ton support : elle repousse, étourdit sur une sphère, puis lance Force de la volonté et, dès le 6, Déchaînement de puissance sur la cible entamée. Elle n'entre pas d'elle-même sans avance de PV.",
+  "enemyPlan": "Syndra veut te poker à 800 avec Sphère noire, sans long trade, jusqu'à ses 40 éclats. Elle garde Dispersion des faibles pour ta Charge sauvage ou pour l'engage de ton support : elle repousse, étourdit sur une sphère, puis lance Force de la volonté et, dès le 6, Déchaînement de puissance sur la cible entamée. Elle n'entre pas d'elle-même sans avance de PV.",
   "track": [
     { "key": "E", "why": "Son seul contrôle dur : repousse ta ruée, coupe ta Gâchette, étourdit 1,25 s avec une sphère. Utilisée : 17 s au rang 1 pour entrer." },
     { "key": "R", "why": "Ciblé à 675 : toutes ses sphères sur toi. Ce sont des projectiles : garde ton Tourbillon pour lui dès le 6." },
@@ -61,14 +61,15 @@
   ],
   "quiz": [
     { "q": "Syndra a sa Dispersion des faibles (E) et tu as le rang S à portée. Tu tires ?", "a": "Non. Le cône te repousse et coupe ta Gâchette, même sans sphère. Fais partir la Dispersion d'abord : 17 s de cooldown au rang 1, et son kit n'a rien d'autre pour arrêter tes tirs." },
-    { "q": "Que fait ton Tourbillon de lame (W) contre Syndra ?", "a": "Il détruit les sphères de Déchaînement de puissance (R), qui sont des projectiles. Il ne bloque ni Sphère noire (Q), qui apparaît au sol, ni Force de la volonté (W). Garde-le pour son ultime." },
-    { "q": "Comment Syndra t'étourdit-elle ?", "a": "Avec une sphère poussée par Dispersion des faibles : 1,25 s. Sans sphère sur ta ligne, la Dispersion ne fait que te repousser. Décale-toi des sphères au sol, elles y restent 6 s." }
+    { "q": "Niveau 6, Syndra te poke avec Sphère noire (Q) et Force de la volonté (W). Tu lances Tourbillon de lame (W) pour les bloquer ?", "a": "Non. La sphère apparaît au sol et Force de la volonté n'est pas bloquée : ton Tourbillon ne les arrête pas. Garde-le pour Déchaînement de puissance (R), dont les sphères sont des projectiles." },
+    { "q": "Une sphère est au sol entre Syndra et toi, et sa Dispersion des faibles (E) est prête. Que fais-tu ?", "a": "Décale-toi hors de la ligne Syndra, sphère, toi. Poussée, la sphère t'étourdit 1,25 s. Sans sphère sur ta ligne, la Dispersion ne fait que te repousser. Les sphères restent 6 s au sol." }
   ],
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-syndra",
     "skill-capped-syndra-adc-26-24",
     "lol-wiki-channel",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "wiki-syndra-scatter-the-weak"
   ]
 }

@@ -73,12 +73,12 @@
       "a": "Tu arrêtes de tirer et tu recules : la nova détruit tes autos et Dose de venin, puis te les renvoie en dégâts magiques. Ensuite, 30 s de cooldown au rang 1 : reviens au retour d'Embuscade."
     },
     {
-      "q": "Tu es à bas PV avec des cumuls d'Accablement. Quel est le risque ?",
-      "a": "Quand les dégâts stockés dépassent tes PV et tes boucliers, son prochain coup t'exécute, et Éclipse dorée (R) te frappe où que tu sois. Recule 5 s hors de ses sorts : les cumuls tombent."
+      "q": "Tu es à bas PV avec des cumuls d'Accablement, Mel à portée. Que fais-tu ?",
+      "a": "Tu recules 5 s hors de ses sorts : les cumuls tombent. Quand les dégâts stockés dépassent tes PV et tes boucliers, son prochain coup t'exécute, et Éclipse dorée (R) te frappe où que tu sois."
     },
     {
-      "q": "Lequel de tes sorts passe malgré sa nova ?",
-      "a": "Contamination (E) : ce n'est pas un projectile (wiki). Tes autos, Dose de venin et les carreaux de Panique en sont : la nova les détruit."
+      "q": "Sa nova est active et Mel recule, empoisonnée. Que lances-tu ?",
+      "a": "Contamination (E) : ce n'est pas un projectile (wiki), la nova ne la détruit pas. Tes autos, Dose de venin et les carreaux de Panique en sont : ils seraient détruits et renvoyés."
     }
   ],
   "sources": [

@@ -5,14 +5,14 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Équilibré (52 %, peu de parties). Un Cocon qui touche te tue dès le niveau 3, mais tes sbires l'arrêtent : Cocon raté, Elise est fragile et sans pression.",
+  "verdict": "Équilibré (52 %, peu de parties). Un Cocon qui touche peut te tuer dès le niveau 3, mais tes sbires l'arrêtent : Cocon raté, Elise est fragile et exposée.",
   "keys": [
     "Garde un sbire entre Elise et toi : en humaine, Cocon/Suspension (E) étourdit le premier ennemi touché, 1,6 s au rang 1.",
     "Cocon raté : 12 s au rang 1 sans étourdissement. Sors d'Embuscade (Q) sur elle, elle est fragile.",
-    "Sous la moitié de tes PV, recule : en araignée, Neurotoxine/Morsure venimeuse (Q) frappe selon tes PV manquants."
+    "À bas PV, recule : en araignée, Neurotoxine/Morsure venimeuse (Q) bondit sur toi et frappe selon tes PV manquants."
   ],
   "danger": "Cocon/Suspension (E) : le Cocon étourdit 1,6 s au rang 1 (wiki), de très loin. Araignée explosive et Neurotoxine suivent, puis elle te saute dessus en araignée.",
-  "window": "Cocon raté ou parti sur un sbire : 12 s de cooldown au rang 1. Elle est fragile : sors d'Embuscade (Q) sur elle. Sa seule esquive : Suspension, en araignée.",
+  "window": "Cocon raté ou parti sur un sbire : 12 s de cooldown au rang 1. Sors d'Embuscade (Q) sur elle. Pour esquiver, elle n'a que Suspension (en araignée) et Saut éclair.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": ["flash", "barrier"],
@@ -29,7 +29,7 @@
     "mid": [
       "Elle n'a pas de pic au niveau 6, toi si (Mobalytics). Cocon parti, Embuscade par le flanc, Panique (R) à 850 de portée sur Elise ou sur son ADC.",
       "Suspension (E en araignée) la fait disparaître environ 2 s, puis elle retombe sur une cible : c'est sa plongée sous tour et son esquive. Avec peu de PV, ta tour ne te protège pas d'elle : rentre à la base.",
-      "Elle roam avec son jungler dès qu'elle a ses bottes (lolstats). Elise partie : ping, puis Embuscade et Panique sur son ADC resté sans support, ou les plaques de tour.",
+      "Elle part roam avec son jungler dès qu'elle a ses bottes (lolstats). Elise partie : ping, puis Embuscade et Panique sur son ADC resté sans support, ou les plaques de tour.",
       "Dragons et larves du Néant : elle lance Cocon depuis le brouillard sur le premier qui se montre. Arrive sous Embuscade derrière ta frontline et attends de le voir partir avant de sortir."
     ],
     "late": [
@@ -44,10 +44,10 @@
     "Elle te saute dessus en araignée sans avoir touché Cocon : Dose de venin (W) sous toi, recule vers ta vague en tirant. Au corps à corps et fragile, elle perd cet échange si ton support suit."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : Cocon raté, Elise avancée. Embuscade, autos, Dose de venin, Contamination à 5 ou 6 cumuls. Si Suspension est déjà partie, elle n'a plus d'esquive.",
+    "Niveaux 2 à 5 : Cocon raté, Elise avancée. Embuscade, autos, Dose de venin, Contamination à 5 ou 6 cumuls. Si Suspension est déjà partie, il ne lui reste que le Saut éclair pour esquiver.",
     "Après le 6 : Cocon parti ou Elise en roam. Embuscade sur le flanc, Panique à 850 de portée, sur la plus fragile des deux cibles."
   ],
-  "enemyPlan": "Elise support veut un kill ou ton Saut éclair avant le niveau 6 : Cocon dès qu'aucun sbire ne te couvre, Araignée explosive et Neurotoxine pendant l'étourdissement, puis elle passe en araignée pour te finir avec Morsure venimeuse. Avec de l'avance, elle plonge sous ta tour avec Suspension et roam avec son jungler. Sans avance, il ne lui reste que Cocon.",
+  "enemyPlan": "Elise support veut un kill ou ton Saut éclair avant le niveau 6 : Cocon dès qu'aucun sbire ne te couvre, Araignée explosive et Neurotoxine pendant l'étourdissement, puis elle passe en araignée pour te finir avec Morsure venimeuse. Avec de l'avance, elle plonge sous ta tour avec Suspension et part roam avec son jungler. Sans avance, il ne lui reste que Cocon.",
   "track": [
     {
       "key": "E",
@@ -64,8 +64,8 @@
   ],
   "mistakes": [
     "Farmer sans sbire entre elle et toi avec Cocon disponible : un seul Cocon au niveau 3, et tu meurs.",
-    "Rester en lane sous la moitié de tes PV : Morsure venimeuse frappe selon tes PV manquants, et Suspension la fait plonger sous ta tour.",
-    "Ne pas punir un Cocon raté : c'est sa seule pression, et elle reste fragile pendant 12 s."
+    "Rester en lane à bas PV : Morsure venimeuse frappe selon tes PV manquants, et Suspension la fait plonger sous ta tour.",
+    "Ne pas punir un Cocon raté : tout son combo part de lui, et sans lui elle reste fragile pendant 12 s."
   ],
   "quiz": [
     {
@@ -73,8 +73,8 @@
       "a": "12 s de cooldown au rang 1 sans étourdissement. Sors d'Embuscade sur elle ou sur son ADC, autos, Contamination, et recule avant le retour du Cocon."
     },
     {
-      "q": "Pourquoi reculer quand tu passes sous la moitié de tes PV ?",
-      "a": "En araignée, Neurotoxine/Morsure venimeuse (Q) frappe selon tes PV manquants, et Suspension lui permet de plonger sous ta tour. Rentre à la base plutôt que de farmer avec peu de PV."
+      "q": "Tu es à bas PV, ta vague arrive sous ta tour et Elise n'est plus visible. Tu restes farmer ?",
+      "a": "Non, rentre à la base. En araignée, Neurotoxine/Morsure venimeuse (Q) frappe selon tes PV manquants, et Suspension lui permet de plonger sous ta tour avec son jungler."
     },
     {
       "q": "Où te places-tu pour farmer face à elle ?",
@@ -85,6 +85,7 @@
     "lolalytics-emerald-plus",
     "lol-wiki-elise",
     "lolstats-elise-support-guide",
-    "mobalytics-elise-counters"
+    "mobalytics-elise-counters",
+    "ugg-elise-support-26-24"
   ]
 }

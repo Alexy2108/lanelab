@@ -9,10 +9,10 @@
   "keys": [
     "Leur ADC en sursis sous Patronage (W) : recule tout de suite. Il brûle en moins de 3 s, sauf s'il participe à une élimination.",
     "Reste derrière tes sbires : Poignée de main (Q) s'arrête au premier ennemi, enracine 1 s, puis elle te lance vers son ADC.",
-    "Prise de contrôle hostile (R) : vague lente et large. Sors de l'axe par le côté, ou éloigne-toi de tes alliés avant l'impact."
+    "Prise de contrôle hostile (R) : nuage lent et large. Sors de l'axe par le côté, ou éloigne-toi de tes alliés avant l'impact."
   ],
   "danger": "Patronage (W) sur leur ADC pendant votre all-in : il tape plus vite, revient à plein PV au lieu de mourir, et une élimination sur ton support ou sur toi le garde en vie.",
-  "window": "Patronage (W) lancé : 28 s au rang 1. Poignée de main (Q) ratée : 16 s. Les deux partis, leur ADC n'a plus qu'un petit bouclier : all-in avec ton support.",
+  "window": "Patronage (W) lancé : 28 s au rang 1. Poignée de main (Q) ratée : 16 s. Les deux partis, Renata ne peut plus lui donner qu'un petit bouclier : all-in avec ton support.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -24,19 +24,19 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : elle prend Programme de fidélité (E), un tir à 800 qui traverse les sbires, ralentit 2 s et donne 3 s de bouclier à son ADC. Ne trade pas dans le bouclier : recule, puis roquettes dès qu'il tombe. 14 s au rang 1.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, elle ajoute Poignée de main (Q), à 900 : premier ennemi touché enraciné 1 s, puis lancé où elle veut. Reste derrière tes sbires.",
+      "Niveau 1 : elle prend le plus souvent Programme de fidélité (E), un tir à 800 qui traverse les sbires, ralentit 2 s et donne 3 s de bouclier à son ADC. Ne trade pas dans le bouclier : recule, puis roquettes dès qu'il tombe. 14 s au rang 1.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : pousse aux roquettes. Au 3 (OP.GG), Poignée de main (Q), à 900 : premier ennemi touché enraciné 1 s, puis lancé où elle veut. Reste derrière tes sbires.",
       "Pression (P) : ses autos, à 550, te marquent 6 s, et le prochain coup de son ADC sur toi fait des dégâts en plus. Marque posée : recule hors de portée de leur ADC le temps qu'elle s'efface. Roquette sur elle quand elle avance.",
-      "Niveau 3 : Patronage (W) sur son ADC, 5 s de vitesse d'attaque et de déplacement. S'il devait mourir pendant ce temps, il revient à plein PV et brûle en moins de 3 s : recule, il lui faut une élimination pour survivre."
+      "Dès le 2, le plus souvent : Patronage (W) sur son ADC, 5 s de vitesse d'attaque et de déplacement. S'il devait mourir pendant ce temps, il revient à plein PV et brûle en moins de 3 s : recule, il lui faut une élimination pour survivre."
     ],
     "mid": [
       "Niveau 6 : Prise de contrôle hostile (R) part de loin, 2 000 de portée, mais lentement. Si elle te touche, tu attaques tes alliés proches 1,25 s au rang 1, avec un gros bonus de vitesse d'attaque. Sors de l'axe par le côté.",
-      "Tu ne peux plus l'esquiver : éloigne-toi de ton support avant l'impact. Un champion rendu fou furieux vise d'abord ses alliés, puis ses sbires, et seulement ensuite ses ennemis.",
+      "Si tu ne peux plus l'esquiver, éloigne-toi de ton support avant l'impact. Un champion rendu fou furieux vise d'abord ses alliés, puis ses sbires, et seulement ensuite ses ennemis.",
       "Elle lance souvent Patronage tôt, pour la vitesse d'attaque dans un trade. Le bonus dure 5 s : laisse-le passer en reculant, puis reviens. Leur ADC meurt alors pour de bon pendant le reste des 28 s (rang 1).",
       "Dragon : dans le couloir de la rivière, son ultime prend tout un groupe en file. Entre après ta frontline, sur le côté, jamais dans son dos. Ultime parti : 150 s au rang 1, joue le fight en avant."
     ],
     "late": [
-      "En teamfight, son ultime vise ton groupe : s'il te touche, ce sont tes roquettes qui tuent tes alliés. Reste sur le côté de ta frontline, hors de l'axe entre Renata et elle, et garde Saut éclair pour sortir de la vague.",
+      "En teamfight, son ultime vise ton groupe : s'il te touche, ce sont tes roquettes qui tuent tes alliés. Reste sur le côté de ta frontline, hors de l'axe entre Renata et elle, et garde Saut éclair pour sortir du nuage.",
       "Patronage va sur leur carry le plus en avance. Quand il passe en sursis, ne reste pas à portée : Zap ! (W) pour le ralentir, Pyromâcheurs ! (E) sur son chemin, et tape une autre cible en attendant qu'il tombe.",
       "Ne tire pas ta Super roquette de la mort ! (R) pour finir une cible qui vient de recevoir Patronage : tu déclenches le sursis, pas le kill. Garde-la pour une cible sans protection."
     ]
@@ -60,17 +60,17 @@
     },
     {
       "key": "Q",
-      "why": "S'arrête au premier ennemi : reste derrière tes sbires. Ratée : 16 s pour avancer et poke leur ADC."
+      "why": "S'arrête au premier ennemi : reste derrière tes sbires. Ratée : 16 s pour avancer et poker leur ADC."
     },
     {
       "key": "R",
-      "why": "Vague lente qui te fait attaquer tes alliés. Sors de l'axe ou éloigne-toi d'eux. Partie : 150 s au rang 1."
+      "why": "Nuage lent qui te fait attaquer tes alliés. Sors de l'axe ou éloigne-toi d'eux. Partie : 150 s au rang 1."
     }
   ],
   "mistakes": [
     "Rester à portée d'un ADC en sursis sous Patronage : il a un bonus de vitesse d'attaque, et t'éliminer le garde en vie.",
     "Tirer la Super roquette pour finir une cible qui vient de recevoir Patronage : elle déclenche le sursis au lieu du kill.",
-    "Te tenir en file avec tes alliés quand son ultime est disponible : si la vague te touche, tu attaques ton propre support."
+    "Te tenir en file avec tes alliés quand son ultime est disponible : si le nuage te touche, tu attaques ton propre support."
   ],
   "quiz": [
     {
@@ -83,7 +83,7 @@
     },
     {
       "q": "Renata rate Poignée de main et vient d'utiliser Patronage. Que fais-tu ?",
-      "a": "C'est la fenêtre : 16 s sans crochet et jusqu'à 28 s au rang 1 sans sursis pour leur ADC. Laisse finir les 5 s du bonus, puis all-in avec ton support : Pyromâcheurs, Zap !, autos."
+      "a": "C'est la fenêtre : 16 s sans grappin et jusqu'à 28 s au rang 1 sans sursis pour leur ADC. Laisse finir les 5 s du bonus, puis all-in avec ton support : Pyromâcheurs, Zap !, autos."
     }
   ],
   "sources": [
@@ -91,6 +91,7 @@
     "wiki-renata-handshake",
     "wiki-renata-hostile-takeover",
     "skill-capped-renata-support-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "opgg-renata-support-26-24"
   ]
 }

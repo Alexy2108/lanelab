@@ -31,7 +31,7 @@
     ],
     "mid": [
       "Niveau 6 : Champ de stase (R) réduit au silence 0,5 s et détruit les boucliers proches, ta Barrière comprise. S'il l'a, garde ta Barrière pour après son ultime.",
-      "Quand il quitte la lane pour roam, ping et pousse : leur ADC n'a plus d'engage. Prends les plaques avec ton support.",
+      "Quand il quitte la lane pour partir en roam, ping et pousse : leur ADC n'a plus d'engage. Prends les plaques avec ton support.",
       "Dragon : il cherche un grappin depuis le brouillard sur celui qui entre en premier. Avance derrière ton support et ton jungler : le grappin s'arrête sur le premier de tes alliés qu'il touche.",
       "Barrière de mana (P) : sous 30 % de ses PV, il prend un bouclier selon son mana, 90 s de cooldown. Ne gaspille pas ta Super roquette de la mort ! (R) sur lui s'il l'a encore."
     ],
@@ -88,6 +88,7 @@
     "lol-wiki-blitzcrank",
     "kingamazin-challenger-jinx-guide",
     "lolalytics-jinx-vs-blitzcrank-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "wiki-shield"
   ]
 }

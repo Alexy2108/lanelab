@@ -12,7 +12,7 @@
     "Horion parti (11 s au rang 1) : c'est ta fenêtre. Charge sauvage (E) sur son ADC, Gâchette loin de Galio."
   ],
   "danger": "Horion de la justice (E) te projette 0,75 s, puis Bouclier de Durand (W) te provoque jusqu'à 1,5 s. Les deux coupent ta Gâchette, et son ADC tape pendant tout ce temps.",
-  "window": "Horion de la justice (E) raté ou utilisé : 11 s au rang 1 pendant lesquelles Galio doit marcher pour te provoquer. Entre sur son ADC et tire à plus de 350 de lui.",
+  "window": "Horion de la justice (E) raté ou utilisé : 11 s au rang 1 où Galio doit marcher ou utiliser Saut éclair pour te provoquer. Entre sur son ADC et tire à plus de 350 de lui.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "barrier"],
@@ -21,16 +21,16 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il est en mêlée (150). Panache (Q) et autos dès qu'il avance vers la vague. Vents de guerre (Q), 825 de portée : deux rafales qui se rejoignent en tornade. Sors de la tornade, elle brûle une part de tes PV max pendant 2 s.",
+      "Niveau 1 : il est en mêlée (150) et prend le plus souvent Bouclier de Durand (W) (OP.GG, Skill Capped). Panache (Q) et autos dès qu'il avance vers la vague, et recule dès qu'il prend sa posture défensive.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Horion de la justice (E), il a son engage. Sa ruée ne s'arrête que sur un champion ou un mur : tes sbires ne te couvrent pas, seul ton pas de côté compte.",
-      "Niveau 3 : Bouclier de Durand (W). Il canalise jusqu'à 2 s, au ralenti, puis provoque autour de lui : 175 de rayon sans charge, 350 à pleine charge, de 0,5 à 1,5 s. Recule dès qu'il prend sa posture défensive.",
+      "Son W se canalise jusqu'à 2 s, au ralenti, puis provoque : 175 de rayon sans charge, 350 à pleine charge, de 0,5 à 1,5 s. Niveau 3 : Vents de guerre (Q), deux rafales à 825 qui forment une tornade de 2 s : sors-en.",
       "Ton Tourbillon de lame (W) détruit les rafales de Vents de guerre : sans les deux rafales, pas de tornade. Ses autres sorts ne sont pas des projectiles : garde-le surtout pour les tirs de son ADC quand Galio te contrôle."
     ],
     "mid": [
       "Niveau 6 : Entrée héroïque (R). Il s'envole vers un allié et atterrit 2,75 s plus tard en projetant tout dans un large rayon. S'il vise son ADC pendant ton all-in, sors de la zone avant l'impact, ou tes tirs sont coupés.",
       "Tu peux bouger pendant la Gâchette : garde Galio à plus de 350 de toi pendant tes tirs, et éloigne-toi s'il commence à charger. Sa canalisation le ralentit, tu marches plus vite que lui.",
       "Le bouclier passif de son W n'absorbe que la magie, pas tes dégâts physiques. Mais pendant qu'il charge sa provocation, il réduit aussi les dégâts physiques : ne vide pas ton combo sur lui, vise son ADC.",
-      "Un contrôle dur coupe sa canalisation de Bouclier de Durand. Si ton support en a un, ping-le au moment où Galio commence à charger : pas de provocation, et ta Gâchette continue."
+      "Un contrôle dur sur Galio pendant sa charge le fait relâcher aussitôt (wiki) : petite zone, provocation courte. Si ton support en a un, ping-le dès que Galio commence à charger, et tiens-toi à plus de 175 de lui."
     ],
     "late": [
       "En teamfight, il arrive par les airs sur son carry dès que ton équipe plonge. Entre après son atterrissage, pas avant : la projection de l'impact coupe ta Gâchette dans un rayon de 650.",
@@ -60,7 +60,7 @@
     "Vider ton combo sur lui pendant qu'il canalise son W : il réduit les dégâts, puis te provoque. Recule et vise son ADC."
   ],
   "quiz": [
-    { "q": "À quelle distance de Galio peux-tu tirer ta Gâchette sans risquer sa provocation ?", "a": "À plus de 350 : c'est le rayon de Bouclier de Durand (W) à pleine charge, 175 sans charge. Ta Gâchette porte à 600 et tu peux bouger en tirant : garde-le hors de ce rayon." },
+    { "q": "Rang S, leur ADC à ta portée, Galio à 300 de toi avec Bouclier de Durand (W) prêt. Tu lances la Gâchette ?", "a": "Pas là. Sa provocation porte jusqu'à 350 à pleine charge (175 sans charge) et coupe tes tirs. Recule d'abord à plus de 350 de Galio : ta Gâchette porte à 600 et tu peux bouger en tirant." },
     { "q": "Comment esquiver Horion de la justice (E) ?", "a": "Il recule d'un pas pendant 0,4 s avant de partir en ligne droite : décale-toi sur le côté à ce signal. Tes sbires ne l'arrêtent pas, seuls un champion ou un mur stoppent sa ruée." },
     { "q": "Galio s'envole avec Entrée héroïque (R) vers un autre allié. Que fais-tu ?", "a": "All-in sur son ADC avec ton support : plus de provocation ni de Horion en face, et son ultime a 180 s de cooldown au rang 1." }
   ],
@@ -70,6 +70,8 @@
     "lol-wiki-galio",
     "lol-wiki-channel",
     "wiki-samira-blade-whirl",
-    "wiki-samira-inferno-trigger"
+    "wiki-samira-inferno-trigger",
+    "opgg-galio-support-26-24",
+    "skill-capped-galio-support-26-24"
   ]
 }

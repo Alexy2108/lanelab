@@ -5,13 +5,13 @@
   "role": "adc",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Équilibré (57 %, mais très peu de parties). Elle pousse et poke de loin, sans aucun dash : Poussée sismique (W) partie, elle n'a plus de défense.",
+  "verdict": "Équilibré (57 %, mais très peu de parties). Elle pousse et poke de loin, sans aucun dash : Poussée sismique (W) partie, elle n'a plus de contrôle dur.",
   "keys": [
-    "Reste derrière tes sbires face à Rafale filée (Q) : chaque pierre éclate sur le premier ennemi touché.",
+    "Reste derrière tes sbires, à un pas d'eux, face à Rafale filée (Q) : chaque pierre éclate sur le premier ennemi touché.",
     "Cercle de Poussée sismique (W) sous toi : sors-en tout de suite, le sol se soulève en moins d'une seconde.",
     "Ne te bats pas dans les mines de Défilage tellurique (E) tant qu'elle a son W : projection dedans, étourdissement."
   ],
-  "danger": "Défilage tellurique (E) puis Poussée sismique (W) : elle te projette dans ses mines, elles t'étourdissent, et toute la Rafale suit. Dès le niveau 3, ce combo te tue.",
+  "danger": "Défilage tellurique (E) puis Poussée sismique (W) : elle te projette dans ses mines, elles t'étourdissent, et la Rafale suit. Dès le niveau 3, ce combo peut te tuer.",
   "window": "Poussée sismique (W) lancée sur la vague ou esquivée : 14 s de cooldown au rang 1. Sans elle, les mines ne font que te ralentir : sors d'Embuscade (Q) sur elle.",
   "setup": {
     "runes": "press-the-attack",
@@ -23,7 +23,7 @@
     "early": [
       "Niveau 1 : Rafale filée (Q) tire cinq pierres en 1,5 s, à 1000 de portée. Chacune éclate sur le premier ennemi touché et blesse autour : farme derrière tes sbires, à un pas d'eux, jamais dans l'axe libre.",
       "Course au niveau 2 : elle nettoie la vague plus vite que toi (lolstats). Pousse avec ton support, mais s'ils sont niveau 2 avant vous, recule : ne prends pas une Rafale entière pour trois sbires.",
-      "Sur le sol qu'elle vient de travailler, sa Rafale devient un seul rocher qui ralentit. Pour relancer cinq pierres, elle doit changer de place : tant qu'elle reste sur ce sol, tu ne risques pas la Rafale complète.",
+      "Sur le sol qu'elle vient de travailler, sa Rafale consomme ce sol et devient un seul rocher qui ralentit, plus fort qu'une pierre, à cooldown réduit de moitié (wiki). Il éclate aussi sur le premier ennemi touché : garde un sbire devant toi.",
       "Niveau 3 : mines, Poussée sismique (W), puis Rafale. Le cercle se soulève après 0,8 s (wiki) : sors-en par le côté opposé aux mines. Si elle te projette dedans, 0,75 s d'étourdissement et tout son burst."
     ],
     "mid": [
@@ -41,7 +41,7 @@
     "Bon trade : elle vient de lancer Poussée ou sa Rafale sur la vague. Sors d'Embuscade sur elle, autos, Contamination (E), puis recule. Pendant ses premières pierres, elle ne peut pas attaquer (wiki).",
     "Mauvais trade : avancer sans sbire devant toi. Les cinq pierres sont pour toi, et chaque pierre qui touche révèle sa cible un instant (wiki) : ton approche sous camouflage est gâchée.",
     "Les mines seules ne t'étourdissent pas : tu n'as pas de dash, elles te ralentissent seulement. Le danger, c'est de te trouver dedans quand Poussée arrive. Traverse-les seulement quand son W est en cooldown.",
-    "Dose de venin (W) sur elle quand elle recule : elle n'a aucun dash, le ralentissement suffit pour la finir aux autos, puis Contamination jusqu'à 1200 unités."
+    "Dose de venin (W) sur elle quand elle recule : elle n'a aucun dash, le ralentissement t'aide à la finir aux autos, puis Contamination jusqu'à 1200 unités."
   ],
   "killWindow": [
     "Niveaux 3 à 5 : Poussée partie. Embuscade, sors au contact, autos, Dose de venin, Contamination à 5 ou 6 cumuls. Elle n'a ni dash, ni bouclier, ni soin.",
@@ -51,7 +51,7 @@
   "track": [
     {
       "key": "W",
-      "why": "Sa seule défense : une projection, étourdissante si tu retombes dans les mines. En cooldown, elle n'a plus rien contre ton all-in."
+      "why": "Son seul contrôle dur : une projection, étourdissante si tu retombes dans les mines. En cooldown, elle ne peut plus que te ralentir ou fuir."
     },
     {
       "key": "E",
@@ -69,12 +69,12 @@
   ],
   "quiz": [
     {
-      "q": "Les mines de Défilage tellurique (E) t'étourdissent-elles si tu marches dessus ?",
-      "a": "Non, elles ralentissent. Elles n'explosent et n'étourdissent (0,75 s, wiki) que sur une ruée ou une projection. Tu n'as pas de dash : le seul risque est Poussée sismique (W) qui te jette dedans."
+      "q": "Elle pose Défilage tellurique (E) sous toi, Poussée sismique (W) déjà partie. Que fais-tu ?",
+      "a": "Tu sors des mines à pied et tu continues le trade : elles ne font que ralentir. Elles n'étourdissent (0,75 s, wiki) que sur une ruée ou une projection, et tu n'as pas de dash. Le seul risque était la Poussée."
     },
     {
-      "q": "Un cercle apparaît sous tes pieds. Combien de temps as-tu ?",
-      "a": "Environ 0,8 s (wiki) avant que le sol se soulève. Sors par le côté opposé aux mines, puis punis : Poussée sismique a 14 s de cooldown au rang 1."
+      "q": "Un cercle apparaît sous tes pieds, ses mines juste à côté. Que fais-tu ?",
+      "a": "Tu sors tout de suite par le côté opposé aux mines : le sol se soulève environ 0,8 s (wiki) après le lancer. Puis punis : Poussée sismique a 14 s de cooldown au rang 1."
     },
     {
       "q": "Après son 6, Taliyah s'écarte de la vague pour partir vers le mid. Que fais-tu ?",
@@ -84,6 +84,7 @@
   "sources": [
     "lolalytics-emerald-plus",
     "lol-wiki-taliyah",
-    "lolstats-taliyah-bot-guide"
+    "lolstats-taliyah-bot-guide",
+    "ugg-taliyah-adc-26-24"
   ]
 }

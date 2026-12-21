@@ -11,8 +11,8 @@
     "À 2 cumuls de Goût acquis (P), recule : au 3e, Coup de langue (Q) étourdit 1,5 s, et dès son 6 il t'avale.",
     "Au 6, garde Panique (R) pour après Dévoration (R) : il avale son ADC dès que ton all-in devient dangereux."
   ],
-  "danger": "Trois cumuls de Goût acquis (P) sur toi : Coup de langue (Q) étourdit 1,5 s, puis Dévoration (R) t'avale jusqu'à 3 s et te recrache vers son ADC.",
-  "window": "Dévoration (R) utilisée, 120 s au rang 1 (wiki), ou Tahm Kench loin de son ADC : sors d'Embuscade (Q) sur l'ADC, plus rien ne le sauve.",
+  "danger": "Trois cumuls de Goût acquis (P) sur toi : Coup de langue (Q) étourdit 1,5 s, puis Dévoration (R) t'avale jusqu'à 3 s pendant qu'il marche vers son ADC.",
+  "window": "Dévoration (R) utilisée, 120 s au rang 1 (wiki), ou Tahm Kench loin de son ADC : sors d'Embuscade (Q) sur l'ADC, Tahm Kench ne peut plus le sauver.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": ["flash", "barrier"],
@@ -28,13 +28,13 @@
     ],
     "mid": [
       "Niveau 6 : Dévoration (R) sur son ADC le rend inciblable et lui donne un gros bouclier, puis Tahm Kench l'emporte avec de la vitesse. Lancée juste avant, ta Panique (R) tire dans le vide.",
-      "Fais partir Dévoration d'abord : trade sous Embuscade, sans Panique, jusqu'à ce qu'il avale son ADC, puis recule. 120 s de cooldown au rang 1 (wiki) : au retour d'Embuscade, l'ADC n'a plus de protection.",
-      "Sur toi, Dévoration demande trois cumuls : il t'avale jusqu'à 3 s, tu ne peux plus rien faire, puis il te recrache où il veut, vers sa tour ou son ADC. Ne reste jamais au contact avec deux cumuls.",
+      "Fais partir Dévoration d'abord : trade sous Embuscade, sans Panique, jusqu'à ce qu'il avale son ADC, puis recule. 120 s de cooldown au rang 1 (wiki) : au retour d'Embuscade, l'ADC n'a plus cette protection.",
+      "Sur toi, Dévoration demande trois cumuls : il t'avale jusqu'à 3 s, tu ne peux plus rien faire, et il marche avec toi, ralenti, vers sa tour ou son ADC. Ne reste jamais au contact avec deux cumuls.",
       "Plongée abyssale (W) lui sert aussi à roamer et à arriver dans ton dos aux dragons. Un cercle apparaît sous toi : tu as moins d'une seconde pour en sortir avant la projection en l'air, 1 s."
     ],
     "late": [
       "En teamfight, il reste à côté de son carry pour l'avaler quand tu sors. Choisis une cible loin de lui, ou attends que Dévoration parte sur un autre allié, puis Panique.",
-      "Il plonge aussi sur ta ligne arrière avec Plongée abyssale. Reste sous Embuscade à l'écart du groupe : sans vision de toi, il vise quelqu'un d'autre. Son W parti, seul le ralentissement de son Q peut te rattraper."
+      "Il plonge aussi sur ta ligne arrière avec Plongée abyssale. Reste sous Embuscade à l'écart du groupe : sans vision de toi, il vise quelqu'un d'autre. Son W parti, il ne te rattrape plus guère qu'avec le ralentissement de son Q."
     ]
   },
   "trading": [
@@ -47,7 +47,7 @@
     "Niveaux 2 à 5 : Tahm Kench parti en Plongée abyssale ou en roam. Embuscade, sors au contact de l'ADC, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls : avant le 6, il ne peut pas l'avaler.",
     "Niveau 6 : Dévoration en cooldown, ou Tahm Kench loin de son ADC avec sa Plongée partie. Embuscade sur le flanc, Panique à 850 de portée."
   ],
-  "enemyPlan": "Tahm Kench veut garder son ADC en vie : dès que tu sors d'Embuscade sur lui, il l'avale avec Dévoration, l'emporte, et ton all-in tombe dans le vide. Contre toi, il cherche trois cumuls de Goût acquis : Plongée abyssale sous tes pieds, autos, puis Coup de langue qui étourdit et Dévoration qui te recrache vers son équipe. Peau épaisse encaisse ton poke.",
+  "enemyPlan": "Tahm Kench veut garder son ADC en vie : dès que tu sors d'Embuscade sur lui, il l'avale avec Dévoration, l'emporte, et ton all-in tombe dans le vide. Contre toi, il cherche trois cumuls de Goût acquis : Plongée abyssale sous tes pieds, autos, puis Coup de langue qui étourdit et Dévoration qui t'emporte vers son équipe. Peau épaisse encaisse ton poke.",
   "track": [
     {
       "key": "R",
@@ -77,12 +77,14 @@
       "a": "Tu sors de la zone tout de suite : il canalise 1,35 s, la zone se montre avant son arrivée, et il projette en l'air 1 s. Ensuite recule, il cherche ses trois cumuls."
     },
     {
-      "q": "Pourquoi reculer à deux cumuls de Goût acquis (P) ?",
-      "a": "Au troisième, Coup de langue (Q) étourdit 1,5 s, et au 6 Dévoration peut t'avaler jusqu'à 3 s puis te recracher vers son équipe. Les cumuls durent 5 s."
+      "q": "Tahm Kench t'a mis deux cumuls de Goût acquis (P) au contact. Que fais-tu ?",
+      "a": "Tu recules derrière ta vague : au troisième cumul, Coup de langue (Q) étourdit 1,5 s, et au 6 Dévoration peut t'avaler jusqu'à 3 s. Les cumuls durent 5 s."
     }
   ],
   "sources": [
     "lolalytics-emerald-plus",
-    "lol-wiki-tahm-kench"
+    "lol-wiki-tahm-kench",
+    "wiki-tahm-kench-abyssal-dive",
+    "wiki-tahm-kench-devour"
   ]
 }

@@ -18,14 +18,14 @@
     "summoners": ["flash", "barrier"],
     "start": "doran-blade",
     "build": "crit-shieldbow",
-    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes : tous ses dégâts sont magiques, et la ténacité raccourcit l'étourdissement de l'Orbe."
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes : ses sorts font des dégâts magiques, et la ténacité raccourcit l'étourdissement de l'Orbe."
   },
   "phases": {
     "early": [
       "Niveau 1 : en ADC, il monte Rayon arcanique (Q) en premier. Il le charge jusqu'à 1450 de portée, ralenti pendant la charge, et le rayon traverse toute ta vague. Dès qu'il charge, sors de l'axe : ne reste jamais dans la ligne de tes sbires.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il prend souvent Œil de la destruction (W) au 2, et l'Orbe seulement au 3. Sans étourdissement en face, suis ton support : auto, Charge sauvage (E), Q, auto.",
       "Niveau 3 : Orbe d'électrocution (E), un projectile arrêté par le premier ennemi touché. Garde un sbire entre lui et toi quand il ne charge pas son rayon, et lance Tourbillon de lame (W) quand l'orbe est en vol, pas à l'incantation.",
-      "Il te pousse sous ta tour et farme de très loin : tu ne peux pas le zoner. Ses autos sur un champion lui rendent du mana : quand il avance à 525 pour en placer une, il entre dans la portée de ta Charge sauvage."
+      "Il te pousse sous ta tour et farme de très loin : tu ne peux pas le zoner. Toutes les 16 s, une auto lui rend du mana, le double sur un champion : quand il avance à 525 pour la placer, il entre dans la portée de ta Charge sauvage."
     ],
     "mid": [
       "Niveau 6 : Rite arcanique (R), 4 tirs au rang 1, de très loin, que ton Tourbillon ne bloque pas. Chaque tir tombe environ 0,6 s après son lancement : change de direction entre deux tirs, et rentre à la base hors de sa vision.",
@@ -39,7 +39,7 @@
     ]
   },
   "trading": [
-    "Son Orbe vient de rater : 13 s au rang 1. Avance avec ton support, Panache, auto, Panache sur lui, et all-in s'il reste à portée de ruée.",
+    "Son Orbe vient de rater : 13 s au rang 1. Avance avec ton support, Panache et auto sur lui, et all-in s'il reste à portée de ruée.",
     "Il charge son Rayon : il est ralenti, jusqu'à 40 %, et vise une seule direction. Pas de côté, puis avance pendant le cooldown du rayon (9 s au rang 1).",
     "Ne trade pas dans son Œil de la destruction : sors de la zone d'abord. Au centre, le ralentissement te livre au Rayon et à l'Orbe.",
     "Il avance à 525 pour l'auto qui lui rend du mana : à cette distance, il est à portée de ta Charge sauvage (600). S'il n'a plus son Orbe, saute sur lui."
@@ -62,7 +62,7 @@
   ],
   "quiz": [
     { "q": "Xerath joue en ADC, il est niveau 2 et ton support engage. Tu suis ?", "a": "Oui : il prend le plus souvent Rayon au 1, Œil au 2, et l'Orbe seulement au 3. Sans étourdissement ni dash, il ne peut que ralentir. Auto, Charge sauvage, Panache, auto." },
-    { "q": "Quels sorts de Xerath ton Tourbillon de lame (W) détruit-il ?", "a": "Seulement Orbe d'électrocution (E). Rayon arcanique (Q) et les tirs de Rite arcanique (R) ne sont pas bloqués : il faut les esquiver." },
+    { "q": "Xerath charge Rayon arcanique (Q) vers toi et ton Tourbillon de lame (W) est prêt. Tu le lances ?", "a": "Non : ni le Rayon ni les tirs de Rite arcanique (R) ne sont bloqués. Pas de côté. Garde le Tourbillon pour Orbe d'électrocution (E), le seul de ses sorts qu'il détruit." },
     { "q": "Il lance Rite arcanique (R) à portée de ta Charge sauvage. Que fais-tu ?", "a": "Tu entres sur lui : il ne peut pas bouger sans annuler son ultime et il n'a aucun dash. Il doit arrêter ses tirs ou te laisser monter ton rang S." }
   ],
   "sources": [

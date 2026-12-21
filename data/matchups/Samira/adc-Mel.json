@@ -5,10 +5,10 @@
   "role": "adc",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Équilibré : Mel te poke de loin et sa W détruit tes balles, mais elle n'a pas de dash. Attends sa Réfutation, puis colle-la. 45,7 % sur peu de parties.",
+  "verdict": "Équilibré : Mel te poke de loin et son W détruit tes balles, mais elle n'a pas de dash. Attends sa Réfutation, puis colle-la. 45,7 % sur peu de parties.",
   "keys": [
     "Ne tire pas dans Réfutation (W) : la nova détruit tes balles et te les renvoie. Attends qu'elle la lance (30 s au rang 1).",
-    "Sa W partie, Charge sauvage (E) sur elle : à 200 de portée, tes autos et Panache (Q) passent à l'épée, sans projectile.",
+    "Son W parti, Charge sauvage (E) sur elle : au contact, tes autos et Panache (Q) passent à l'épée, sans projectile.",
     "Garde Tourbillon de lame (W) pour Piège solaire (E) : c'est un projectile, et sa racine ouvre tout son combo."
   ],
   "danger": "Lancer Gâchette infernale (R) dans sa Réfutation (W) : tes tirs sont des projectiles, la nova les détruit et les renvoie. Puis Piège solaire (E) t'enracine.",
@@ -23,7 +23,7 @@
   "phases": {
     "early": [
       "Niveau 1 : elle tape à 550, toi à 500, et Barrage lumineux (Q) explose en zone à 950. La première explosion fait l'essentiel des dégâts : ne farme pas au contact de tes sbires mages, elle vise la vague et toi d'un seul Barrage.",
-      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : si ton support a un grappin ou un engage en projectile, attendez que sa W soit partie. Réfutation détruit aussi les projectiles de ton support.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : si ton support a un grappin ou un engage en projectile, attendez que son W soit parti. Réfutation détruit aussi les projectiles de ton support.",
       "Niveau 3 : Tourbillon de lame (W) détruit l'orbe de Piège solaire (E). Plus il voyage loin, plus la racine dure : ne reste pas à la limite de sa portée, c'est là que la racine est la plus longue.",
       "Chaque sort lui donne des projectiles bonus sur sa prochaine auto, et chaque coup t'empile Accablement. Ne laisse pas un trade durer : plus tu as de cumuls, plus son exécution arrive tôt."
     ],
@@ -39,13 +39,13 @@
     ]
   },
   "trading": [
-    "Elle vient de lancer sa W pour le bouclier ou contre ton support : c'est ton trade. Q, auto, Q, et tu as 30 s au rang 1 sans nova en face.",
+    "Elle vient de lancer son W pour le bouclier ou contre ton support : c'est ton trade. Q, auto, Q, et tu as 30 s au rang 1 sans nova en face.",
     "Un Panache à distance contre sa nova : ta balle est détruite et te revient en projectile magique. Une balle perdue n'est pas grave, c'est ta Gâchette qu'il ne faut pas lui donner.",
     "Son orbe rate : Piège solaire a 11 s au rang 1. Avance, monte ton style sur elle et recule avant qu'il revienne.",
     "Ne prends pas trois Barrages d'affilée en farmant : un Barrage qui te touche raccourcit son cooldown, et chaque explosion t'empile Accablement."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : sa W et son orbe partis, ton support la contrôle. Charge sauvage, puis tout à l'épée au contact : elle n'a pas de dash.",
+    "Niveaux 2 à 5 : son W (pris au 3) et son orbe partis, ton support la contrôle. Charge sauvage, puis tout à l'épée au contact : elle n'a pas de dash.",
     "Niveau 6 : rang S monté, sa nova finie et son orbe parti. Gâchette sur elle, Barrière gardée contre son ultime s'il vient en riposte."
   ],
   "enemyPlan": "Mel veut te poker au Barrage lumineux et t'enraciner de loin avec Piège solaire pour empiler Accablement. Quand tu entres, elle lance Réfutation au moment où tu tires : tes balles et ta Gâchette sont détruites et te reviennent dessus. Au 6, elle attend que tu sois à bas PV avec assez de cumuls pour t'achever de n'importe où avec Éclipse dorée.",
@@ -55,14 +55,14 @@
     { "key": "R", "why": "Exécution à distance sur les cibles marquées. Tant qu'elle l'a, ne reste pas à bas PV en lane ni après un fight." }
   ],
   "mistakes": [
-    "Lancer la Gâchette alors que sa W est disponible : la nova détruit tes tirs et t'en renvoie une partie.",
+    "Lancer la Gâchette alors que son W est disponible : la nova détruit tes tirs et t'en renvoie une partie.",
     "Lancer Tourbillon de lame sur son Barrage au lieu de le garder pour son orbe : la racine passe et tout son combo suit.",
     "Rester en lane à bas PV avec beaucoup de cumuls d'Accablement après son niveau 6 : son ultime t'exécute de loin."
   ],
   "quiz": [
     { "q": "Tu es au rang S, Mel a encore Réfutation (W). Tu lances la Gâchette ?", "a": "Non. Tes tirs de Gâchette sont des projectiles : sa nova les détruit et te les renvoie. Attends qu'elle la lance, ou entre à l'épée au contact puis Gâchette après la nova." },
-    { "q": "Pourquoi coller Mel à moins de 200 unités ?", "a": "À cette distance, tes autos et Panache (Q) passent à l'épée et ne sont plus des projectiles : sa Réfutation ne peut pas les détruire." },
-    { "q": "Qu'est-ce qui protège de l'exécution d'Accablement ?", "a": "Ses dégâts stockés se comparent à tes PV plus tes boucliers : Barrière ou Arc-bouclier immortel relèvent le seuil. Les cumuls tombent 5 s après son dernier coup sur toi." }
+    { "q": "Mel a encore Réfutation (W) et tu veux trader. À distance ou au contact ?", "a": "Au contact, après Charge sauvage (E) : tes autos et Panache (Q) passent à l'épée et ne sont plus des projectiles, sa Réfutation ne peut pas les détruire. À distance, tes balles reviennent sur toi." },
+    { "q": "Après un trade, tu es à bas PV avec des cumuls d'Accablement. Que fais-tu ?", "a": "Tu sors de sa portée : les cumuls tombent 5 s après son dernier coup. Garde Barrière : ses dégâts stockés se comparent à tes PV plus tes boucliers, la Barrière relève ce seuil." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",
@@ -71,6 +71,8 @@
     "wiki-mel-rebuttal",
     "wiki-mel-searing-brilliance",
     "lol-wiki-samira",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "opgg-mel-adc-26-24",
+    "wiki-mel-solar-snare"
   ]
 }

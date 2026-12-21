@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il tape à 175 et doit marcher sur toi pour poser ses cumuls. Chaque fois qu'il avance, Panache (Q) et auto sur lui, puis recule avant son auto : ton style et ton Conquérant montent pendant qu'il ne te touche pas.",
+      "Niveau 1 : il tape à 175 et doit marcher sur toi pour poser ses cumuls aux autos. Chaque fois qu'il avance, Panache (Q) et auto sur lui, puis recule avant son auto : ton style et ton Conquérant montent pendant qu'il ne te touche pas.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son all-in, c'est Coup de langue (Q) qui ralentit de 50 %, puis des autos jusqu'à 3 cumuls. Si la langue te touche, recule vers ta tour au lieu d'échanger des autos.",
       "Coup de langue s'arrête à la première unité touchée : garde un sbire entre lui et toi. Dès le niveau 3, Tourbillon de lame (W) la détruit en vol quand tu n'as pas de sbire devant.",
       "Peau épaisse (E) lui rend une partie des dégâts reçus, en soin hors combat ou en bouclier. Tape-le pour monter ton rang S, pas pour le tuer : en lane, la cible à tuer est son ADC."
@@ -60,7 +60,7 @@
   ],
   "quiz": [
     { "q": "Tu as 2 cumuls de Goût acquis et Tahm marche sur toi. Que fais-tu ?", "a": "Tu recules hors de sa portée, à travers un sbire avec Charge sauvage s'il le faut, jusqu'à la fin des cumuls (5 s). À 3 cumuls, sa langue étourdit 1,5 s et sa Dévoration peut t'avaler." },
-    { "q": "Tu sautes sur leur ADC au rang S, Tahm a Dévoration (R). Que se passe-t-il ?", "a": "Il avale son ADC, impossible à cibler pendant ce temps, et repart avec lui. Garde ta Gâchette : tape Tahm pour garder le S et tire quand l'ADC ressort, ou attends que l'ultime soit utilisé." },
+    { "q": "Tu es au rang S près de leur ADC, Tahm est à côté de lui avec Dévoration (R). Que fais-tu ?", "a": "Tu gardes ta Gâchette : il avalerait son ADC, impossible à cibler, et repartirait avec lui. Tape Tahm pour garder le S et tire quand l'ADC ressort, ou attends que l'ultime soit utilisé." },
     { "q": "Comment arrêter Coup de langue (Q) ?", "a": "Avec un sbire entre lui et toi, car elle s'arrête à la première unité touchée, ou avec Tourbillon de lame (W) quand elle est en vol. Ratée, tu as 7 s au rang 1 pour avancer." }
   ],
   "sources": [

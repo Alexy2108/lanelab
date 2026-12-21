@@ -30,7 +30,7 @@
     "mid": [
       "Niveau 6 : Ultimatum Hextech (R) la rend inciblable pendant son saut, interrompt les canalisations de sa cible et repousse les autres ennemis au bord de la zone. Dans les deux cas, ta Gâchette en cours s'arrête.",
       "Elle t'enferme : 2,5 s au rang 1, Charge sauvage (E) et Saut éclair s'arrêtent au bord. Ne fuis pas : Barrière, tape-la, la zone tombe si elle meurt ou en sort. Grappin en cooldown, elle n'a plus rien pour couper ta Gâchette.",
-      "Elle roam souvent après le 6, vers le mid ou la jungle adverse. Quand elle disparaît, ping, puis pousse avec ton support : leur ADC n'a plus personne pour couper ton all-in, et les plaques sont à vous.",
+      "Elle part souvent roam après le 6, vers le mid ou la jungle adverse. Quand elle disparaît, ping, puis pousse avec ton support : leur ADC n'a plus personne pour couper ton all-in, et les plaques sont à vous.",
       "Dragon : elle arrive par-dessus un mur de la rivière avec Grappin, puis Ultimatum sur toi. Viens avec ton support, monte ton rang S à distance sur le premier champion à portée, et garde ta Gâchette pour après son saut."
     ],
     "late": [
@@ -49,7 +49,7 @@
     "Niveau 6 : Ultimatum utilisé (140 s au rang 1) et Grappin en cooldown. Rang S, Charge sauvage sur l'ADC ou sur elle, Gâchette pendant la ruée. Garde Barrière pour son Embrasement.",
     "Elle est en roam : leur ADC n'a plus de support. Entre dès que ton support touche son contrôle, avant qu'elle revienne."
   ],
-  "enemyPlan": "Camille veut te sauter dessus : câble sur un mur, bond, étourdissement, trois autos rapides avec Déluge de lames, ses deux Protocole de précision et Embrasement pendant que son ADC suit. Au 6, elle t'enferme dans l'Ultimatum, loin de ton support. Quand tu entres sur son ADC, elle garde Grappin ou Ultimatum pour couper ta Gâchette. Sinon, elle roam.",
+  "enemyPlan": "Camille veut te sauter dessus : câble sur un mur, bond, étourdissement, trois autos rapides avec Déluge de lames, ses deux Protocole de précision et Embrasement pendant que son ADC suit. Au 6, elle t'enferme dans l'Ultimatum, loin de ton support. Quand tu entres sur son ADC, elle garde Grappin ou Ultimatum pour couper ta Gâchette. Sinon, elle part roam.",
   "track": [
     { "key": "E", "why": "Son seul contrôle dur avant le 6 : bond et étourdissement de 0,75 s. En cooldown, elle ne peut ni engager ni couper ton all-in." },
     { "key": "R", "why": "Interrompt ta Gâchette et t'enferme 2,5 s au rang 1. Utilisé : 140 s au rang 1 où seul son Grappin peut encore couper tes tirs." },

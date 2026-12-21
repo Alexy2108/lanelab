@@ -74,8 +74,8 @@
       "a": "Tu ne tires pas : elle esquive toutes les attaques pendant 2,25 s. Fatigue sur elle, Dose de venin à tes pieds, recule vers ta tour, et riposte seulement quand la brume disparaît."
     },
     {
-      "q": "Pourquoi Panique (R) ne suffit-elle pas contre son Voile ?",
-      "a": "Les carreaux de Panique restent des attaques de base : elle les esquive aussi. Attends la fin du Voile, 26 s de cooldown au rang 1, puis tire à 850 de portée."
+      "q": "Niveau 6, Nilah a encore Voile de liesse (W). Lances-tu Panique (R) pour l'all-in ?",
+      "a": "Non. Les carreaux de Panique restent des attaques de base : elle les esquive aussi. Appâte le Voile, laisse-le finir (puis 26 s de cooldown au rang 1), et tire à 850 de portée."
     },
     {
       "q": "Quand peux-tu la harceler sans risque ?",
@@ -89,6 +89,7 @@
     "lol-wiki-nilah",
     "mobalytics-counter-nilah",
     "lol-wiki-twitch",
-    "wiki-twitch-ability-data"
+    "wiki-twitch-ability-data",
+    "wiki-nilah-jubilant-veil"
   ]
 }

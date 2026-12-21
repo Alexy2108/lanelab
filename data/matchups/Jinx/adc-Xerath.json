@@ -31,7 +31,7 @@
       "Niveau 3 : Orbe d'électrocution (E). Garde un sbire entre lui et toi, en restant sur le côté de la vague. Avant le 3, il n'a aucun contrôle dur : si ton support peut engager, c'est aux niveaux 1 et 2."
     ],
     "mid": [
-      "Il monte le Rayon en premier : 5 s de cooldown au rang 5, vers le niveau 9. Le poke ne s'arrête plus. Farm sous ta tour au minigun, bouge entre deux last-hits, et rentre avant de passer sous la moitié de tes PV.",
+      "Il monte le Rayon en premier : 5 s de cooldown au rang 5, vers le niveau 9. Le poke ne s'arrête plus. Farme sous ta tour au minigun, bouge entre deux last-hits, et rentre avant de passer sous la moitié de tes PV.",
       "Niveau 6 : Rite arcanique (R), jusqu'à 4 tirs au rang 1, de très loin. Chaque tir tombe après un peu plus d'une demi-seconde : change de direction entre deux tirs. Garde Barrière pour lui, et rentre plus tôt qu'à l'habitude.",
       "Sur op.gg, il joue Téléportation dans 76 % des parties : rien pour survivre à un all-in. Il pousse loin de sa tour, sans dash : Orbe partie, ping ton jungler ou ton support. Zap ! (W) d'abord, Pyromâcheurs ! (E) sur son retour.",
       "Dragon : il use ton équipe à l'entrée de la rivière avant le combat. N'attends pas devant la fosse à mi-PV : arrive au dernier moment, derrière ton support ou ton jungler, qui prennent l'Orbe à ta place."
@@ -45,7 +45,7 @@
   "trading": [
     "Rayon lancé : 9 s au rang 1. Au début, c'est assez pour avancer et placer une roquette quand il vient taper à 525. À 5 s au rang 5, cette fenêtre n'existe presque plus.",
     "Orbe disponible : last-hit au minigun derrière un sbire. Orbe partie : un peu moins de 13 s au rang 1 pour jouer en avant. Ses autres sorts ralentissent mais ne t'arrêtent pas.",
-    "Zap ! porte à 1 450, comme son Rayon chargé à fond : c'est ton seul tir à sa distance. Lance-le quand il charge, il est ralenti à ce moment. S'il touche, 2 s de ralentissement pour ton support ou ton jungler.",
+    "Zap ! porte à 1 500, un peu plus que son Rayon chargé à fond (1 450) : c'est ton seul tir à sa distance. Lance-le quand il charge, il est ralenti à ce moment. S'il touche, 2 s de ralentissement pour ton support ou ton jungler.",
     "Trade perdu : prendre Œil de la destruction au centre. 60 % de ralentissement au rang 1, puis l'Orbe et le Rayon arrivent sans esquive possible. Sors du cercle par le bord le plus proche."
   ],
   "killWindow": [
@@ -90,6 +90,7 @@
   "sources": [
     "lol-wiki-xerath",
     "opgg-xerath-adc-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "lol-wiki-jinx"
   ]
 }

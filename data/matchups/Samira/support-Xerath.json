@@ -9,10 +9,10 @@
   "keys": [
     "Garde Tourbillon de lame (W) pour Orbe d'électrocution (E) : c'est son seul contrôle dur, et c'est un projectile.",
     "Il charge Rayon arcanique (Q) : pas de côté tout de suite. Le rayon traverse la vague et ton Tourbillon ne l'arrête pas.",
-    "Orbe raté ou détruit (13 s au rang 1) : entre avec ton support. Xerath n'a aucun dash pour sortir."
+    "Orbe raté ou détruit (un peu moins de 13 s au rang 1) : entre avec ton support. Xerath n'a aucun dash pour sortir."
   ],
   "danger": "Orbe d'électrocution (E) pendant ton entrée : étourdissement de 0,75 à 2,25 s selon la distance, qui coupe ta Gâchette. Rayon et Œil de la destruction (W) suivent.",
-  "window": "Orbe raté ou détruit : 13 s au rang 1 sans contrôle dur. Entre avec ton support. Sans engage allié, attends qu'il avance à 525 pour une auto, à portée de ta ruée.",
+  "window": "Orbe raté ou détruit : un peu moins de 13 s au rang 1 sans contrôle dur. Entre avec ton support. Sinon, attends qu'il avance à 525 pour une auto, à portée de ta ruée.",
   "setup": {
     "runes": "conqueror-resolve",
     "summoners": ["flash", "barrier"],
@@ -22,8 +22,8 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il charge Rayon arcanique (Q) pour toucher de très loin, et il est ralenti pendant la charge. Dès qu'il charge, bouge sur le côté : le rayon traverse tous tes sbires. Perds un sbire plutôt que des PV.",
-      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il pousse vite avec le Rayon et Œil de la destruction (W). Si ton support a un engage et que vous avez le niveau 2 d'abord, entre : il a peu de PV et aucun dash.",
+      "Niveau 1 : il ouvre le plus souvent avec Œil de la destruction (W). Au 2 ou au 3, Rayon arcanique (Q) : il est ralenti pendant la charge. Bouge sur le côté, le rayon traverse tes sbires. Perds un sbire plutôt que des PV.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il pousse vite avec le Rayon et l'Œil. Si ton support a un engage et que vous avez le niveau 2 d'abord, entre : il a peu de PV et aucun dash.",
       "Orbe d'électrocution (E) s'arrête au premier ennemi touché : garde un sbire entre lui et toi quand il ne charge pas son rayon. Plus l'orbe vient de loin, plus l'étourdissement est long.",
       "Niveau 3 : Tourbillon de lame (W) détruit l'Orbe, pas le Rayon. Lance-le quand l'orbe est en vol, pas à l'incantation : ton Tourbillon ne dure que 0,75 s."
     ],
@@ -31,7 +31,7 @@
       "Niveau 6 : Rite arcanique (R), plusieurs tirs à très longue portée que ton Tourbillon ne bloque pas. Il vise une cible entamée après un trade : à bas PV, ne marche pas en ligne droite et rentre à la base hors de sa vision.",
       "Pendant son Rite, Xerath ne peut pas bouger sans l'annuler, et un contrôle l'interrompt. S'il le lance à portée de ta Charge sauvage (E), entre sur lui : il doit arrêter ses tirs ou te laisser monter ton rang S.",
       "Il pose son Œil de la destruction sur le chemin du dragon et dans les passages étroits : la zone ralentit, beaucoup plus au centre. Ce ralentissement ne coupe pas ta Gâchette, mais il te laisse dans l'axe du Rayon.",
-      "Quand Xerath roam ou rentre à la base, leur ADC n'a plus d'étourdissement pour le protéger : c'est ta meilleure fenêtre avec ton support, pour un kill ou une plaque."
+      "Quand Xerath roam ou rentre à la base, leur ADC perd l'étourdissement qui le protège : c'est ta meilleure fenêtre avec ton support, pour un kill ou une plaque."
     ],
     "late": [
       "En teamfight, il reste très loin derrière et garde son Orbe pour le premier qui plonge. Bloque-le avec ton Tourbillon juste avant d'entrer, ou attends de le voir partir sur un allié.",
@@ -39,7 +39,7 @@
     ]
   },
   "trading": [
-    "Son Orbe vient de rater : 13 s au rang 1. Avance avec ton support, Q, auto, Q sur leur ADC, et all-in si la cible passe sous mi-vie.",
+    "Son Orbe vient de rater : un peu moins de 13 s au rang 1. Avance avec ton support, Q, auto, Q sur leur ADC, et all-in si la cible passe sous mi-vie.",
     "Il charge son Rayon : il est ralenti et vise une seule direction. Pas de côté, puis avance sur leur ADC pendant que le Rayon recharge.",
     "Ne trade pas dans son Œil de la destruction : sors de la zone d'abord. Avec le ralentissement du centre, tu prends le Rayon et l'Orbe qui suivent.",
     "Il avance à 525 pour une auto sur un champion, qui lui rend du mana. À cette distance, il est à portée de ta Charge sauvage (600) : s'il n'a plus son Orbe, saute sur lui."
@@ -50,7 +50,7 @@
   ],
   "enemyPlan": "Xerath veut te faire perdre des PV sans jamais entrer dans ta portée : Rayon arcanique à travers la vague, Œil de la destruction sur ta position, autos pour son mana. Dès que tu avances ou que tu sautes, il lance l'Orbe d'électrocution pour t'étourdir et vider son combo avec son ADC. Au 6, il finit de très loin les cibles entamées avec son Rite arcanique.",
   "track": [
-    { "key": "E", "why": "Son seul contrôle dur, et il coupe ta Gâchette. Raté ou détruit par ton Tourbillon : 13 s au rang 1 pour entrer." },
+    { "key": "E", "why": "Son seul contrôle dur, et il coupe ta Gâchette. Raté ou détruit par ton Tourbillon : un peu moins de 13 s au rang 1 pour entrer." },
     { "key": "R", "why": "Plusieurs tirs de très loin sur une cible entamée. En cooldown, tu peux rester en lane avec moins de PV." },
     { "key": "Q", "why": "Son poke principal, à travers la vague. Juste après un Rayon, tu peux avancer pour farmer ou trade." }
   ],
@@ -60,15 +60,16 @@
     "Rester en lane à bas PV après son niveau 6 : son Rite te finit de très loin, depuis le brouillard."
   ],
   "quiz": [
-    { "q": "Quels sorts de Xerath ton Tourbillon de lame (W) détruit-il ?", "a": "Seulement Orbe d'électrocution (E), un projectile. Rayon arcanique (Q) est un rayon, et les tirs de Rite arcanique (R) ne se bloquent pas non plus : il faut les esquiver." },
+    { "q": "Xerath lance Rayon arcanique (Q), puis Orbe d'électrocution (E) vers toi. Sur lequel lances-tu Tourbillon de lame (W) ?", "a": "Sur l'Orbe, en vol : c'est un projectile, le Tourbillon le détruit. Le Rayon et les tirs de Rite arcanique (R) ne se bloquent pas : esquive-les d'un pas de côté." },
     { "q": "Xerath lance Rite arcanique (R) à portée de ta Charge sauvage. Que fais-tu ?", "a": "Tu entres sur lui. Il ne peut pas bouger sans annuler son ultime et il n'a aucun dash : il doit arrêter ses tirs ou te laisser monter ton rang S sur lui." },
-    { "q": "Pourquoi Orbe d'électrocution (E) est-il plus dangereux de loin ?", "a": "L'étourdissement dure de 0,75 à 2,25 s selon la distance parcourue par l'orbe. De loin, il laisse le temps à tout leur combo. Garde un sbire entre lui et toi, ou ton Tourbillon." }
+    { "q": "Xerath a Orbe d'électrocution (E) et tu es à la limite de sa portée. Que fais-tu ?", "a": "Tu gardes un sbire entre lui et toi, ou ton Tourbillon prêt : l'étourdissement dure de 0,75 à 2,25 s selon la distance parcourue par l'orbe. De loin, il laisse le temps à tout leur combo." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",
     "lolalytics-emerald-plus",
     "lol-wiki-xerath",
     "lol-wiki-samira",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "skill-capped-xerath-support-26-24"
   ]
 }

@@ -52,7 +52,7 @@
   "track": [
     {
       "key": "R",
-      "why": "Son seul engage : jusqu'à 3,5 s d'étourdissement. Partie ou ratée, Ashe n'a plus rien pour arrêter ton all-in."
+      "why": "Son seul engage : jusqu'à 3,5 s d'étourdissement. Partie ou ratée, Ashe n'a plus de contrôle dur, seulement ses ralentissements."
     },
     {
       "key": "W",
@@ -74,8 +74,8 @@
       "a": "Tu trades : Embuscade, sors sur elle ou sur son ADC, autos, Contamination, puis recule. Salve a 18 s de cooldown au rang 1, moins ensuite car elle la monte en premier."
     },
     {
-      "q": "Le faucon de Rapace (E) passe au-dessus de toi pendant Embuscade. Te voit-elle ?",
-      "a": "Non. Rapace donne de la vision, pas de détection. Seuls une balise de contrôle, une tour ou un champion proche avec ligne de vue te révèlent."
+      "q": "Tu attends sous Embuscade dans le buisson et le faucon de Rapace (E) éclaire la zone. Tu recules ?",
+      "a": "Non. Rapace donne de la vision, pas de détection : il ne te révèle pas. Seuls une balise de contrôle, une tour ou un champion proche avec ligne de vue te montrent. Attends que Salve parte."
     },
     {
       "q": "Qui viser en premier dans cette lane, une fois Salve et flèche parties ?",

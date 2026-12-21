@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il tape à 125 et n'a que son grappin pour t'atteindre. Farm au Panache (Q) en gardant un sbire entre sa main et toi, même pour un dernier coup.",
+      "Niveau 1 : il tape à 125 et n'a que son grappin pour t'atteindre. Farme au Panache (Q) en gardant un sbire entre sa main et toi, même pour un dernier coup.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est grappin puis Poing d'acier. Si leur bot l'a avant vous, recule derrière ta vague.",
       "Niveau 3 : Tourbillon de lame (W) détruit le grappin. Il ne peut ni bouger ni attaquer pendant que la main vole : raté, il reste un instant immobile devant vous, sans engage.",
       "Surcharge (W) lui donne une grosse vitesse qui retombe vite, et il est ralenti à la fin : c'est comme ça qu'il arrive au contact pour le Poing. Quand il l'active, recule."
@@ -69,6 +69,7 @@
     "lol-wiki-dash",
     "lol-wiki-channel",
     "wiki-samira-blade-whirl",
-    "wiki-samira-inferno-trigger"
+    "wiki-samira-inferno-trigger",
+    "wiki-shield"
   ]
 }

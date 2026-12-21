@@ -24,20 +24,20 @@
   "phases": {
     "early": [
       "Niveau 1 : il tape à 550, toi à 500, et Coup malin (Q) touche les deux premiers ennemis sur sa ligne. Un sbire ne te couvre pas : mets-en deux entre vous, ou décale-toi. Chaque sort qui te touche lui donne de la puissance.",
-      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il prend le plus souvent Q, Matière noire (W), puis la cage au niveau 3. Sans cage, rien n'arrête un all-in : si ton support engage, auto, Charge sauvage (E), Q, auto.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il prend souvent Q, Matière noire (W), puis la cage au niveau 3. Sans cage, il n'arrête pas ton all-in : si ton support engage, auto, Charge sauvage (E), Q, auto.",
       "Niveau 3 : Profanation (E), 725 de portée. La cage se forme 0,5 s après le sort et dure 3 s. Son bord étourdit 1,5 s au rang 1 et arrête ta ruée. Sors pendant la demi-seconde, ou reste dedans, loin du bord.",
       "Matière noire tombe environ 1,2 s après le sort : bouge sans arrêt, même dans la cage. Tourbillon de lame (W) détruit Coup malin, pas Matière noire. Veigar est faible avant le 6 : avance dès que sa cage est en cooldown."
     ],
     "mid": [
       "Niveau 6 : Explosion primordiale (R), ciblée, 650 de portée, plus forte quand il te manque des PV. C'est un projectile : ton Tourbillon le détruit, lancé au moment où le sort part. Ne reste pas en lane à bas PV.",
-      "Cage posée sur lui : n'entre pas. Elle ne bloque que les déplacements, tes autos et ton Panache passent. Tape depuis l'extérieur, monte ton rang S, et entre quand elle disparaît.",
+      "Cage posée sur lui : n'entre pas. Seul son bord étourdit, tes autos et ton Panache passent. Tape depuis l'extérieur, monte ton rang S, et entre quand elle disparaît.",
       "Cage posée autour de toi : reste au centre, esquive Matière noire, et tire ta Gâchette depuis l'intérieur si tu as le rang S et une cible à portée. Seul le bord étourdit et coupe tes tirs.",
       "Garde Purge (240 s de cooldown) pour l'étourdissement qui précède son ultime, pas pour un trade de niveau 3. Cage en cooldown près du dragon ou d'une plaque : c'est le moment de forcer avec ton support."
     ],
     "late": [
       "En teamfight, il garde la cage pour le premier qui plonge, et son cooldown tombe à 14 s au rang 5. Attends qu'elle parte sur ta frontline, puis entre par le côté : Charge sauvage sur lui, Gâchette pendant la ruée.",
       "Son ultime tombe à 60 s de cooldown au rang 3 et finit les cibles entamées. Pendant la Gâchette, tu ne peux plus lancer Tourbillon : entre avec tes PV hauts, ou après son ultime.",
-      "Il gagne de la puissance à chaque sort touché et à chaque kill, toute la partie. Sa portée reste courte (650 pour l'ultime) : monte ton S au Panache à 950, hors de sa portée, avant ton entrée."
+      "Il gagne de la puissance à chaque sort touché et à chaque kill, toute la partie. Son ultime ne porte qu'à 650 : monte ton S au Panache à 950, hors de cette portée, avant ton entrée."
     ]
   },
   "trading": [
@@ -53,7 +53,7 @@
   ],
   "enemyPlan": "Veigar veut farmer ses cumuls au Coup malin et te poker à travers ta vague sans jamais se battre avant le 6. Il garde Profanation pour ta Charge sauvage : la cage sur lui ou sur ton point d'arrivée, puis Matière noire et Coup malin pendant l'étourdissement. Dès le 6, il attend que tu aies perdu des PV pour t'achever avec Explosion primordiale.",
   "track": [
-    { "key": "E", "why": "Son seul contrôle. Lancée : 20 s au rang 1 pendant lesquelles rien n'arrête ta ruée ni ne coupe ta Gâchette. C'est ta fenêtre." },
+    { "key": "E", "why": "Son seul contrôle. Lancée : 20 s au rang 1 pendant lesquelles Veigar n'arrête plus ta ruée ni ne coupe ta Gâchette. C'est ta fenêtre." },
     { "key": "R", "why": "Projectile ciblé à 650, plus fort quand il te manque des PV. Disponible : garde ton Tourbillon pour lui et ne reste pas à bas PV." },
     { "key": "Q", "why": "Son poke, sur les deux premiers ennemis touchés. Juste après (6 s au rang 1), avance pour un sbire ou un trade court." }
   ],
@@ -64,8 +64,8 @@
   ],
   "quiz": [
     { "q": "Veigar pose Profanation (E) autour de toi. Que fais-tu ?", "a": "Tu restes à l'intérieur 3 s sans toucher le bord, en bougeant pour esquiver Matière noire (environ 1,2 s de délai). Seul le bord étourdit. Charge sauvage à travers le bord : étourdissement." },
-    { "q": "Quels sorts de Veigar ton Tourbillon de lame (W) détruit-il ?", "a": "Coup malin (Q) et Explosion primordiale (R), deux projectiles. Pas Matière noire, qui tombe du ciel, ni la cage. Dès le 6, garde-le pour son ultime." },
-    { "q": "Quand all-in un Veigar en botlane ?", "a": "Avant le 6, quand la cage est en cooldown (20 s au rang 1), ou au niveau 2 quand il ne l'a pas encore. Il n'a aucun dash : avec le contrôle de ton support, il meurt." }
+    { "q": "Niveau 6, Tourbillon de lame (W) prêt, Veigar lance Coup malin (Q) sur toi. Tu le bloques ?", "a": "Non : prends-le ou esquive-le, et garde le Tourbillon pour Explosion primordiale (R), un projectile ciblé qui te finit à bas PV. Il ne détruit ni Matière noire, qui tombe du ciel, ni la cage." },
+    { "q": "Quand all-in un Veigar en botlane ?", "a": "Avant le 6, quand la cage est en cooldown (20 s au rang 1), ou au niveau 2 quand il ne l'a pas encore. Il n'a aucun dash : avec le contrôle de ton support, il meurt souvent." }
   ],
   "sources": [
     "v1gorous1-mobafire-samira-s16",
@@ -75,6 +75,7 @@
     "skill-capped-veigar-adc-26-24",
     "mobalytics-veigar-adc-guide",
     "turbosmurfs-veigar-counters",
-    "wiki-samira-blade-whirl"
+    "wiki-samira-blade-whirl",
+    "opgg-veigar-adc-26-24"
   ]
 }

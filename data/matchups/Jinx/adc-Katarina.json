@@ -11,8 +11,8 @@
     "Garde Pyromâcheurs ! (E) pour son Shunpo (E) : à tes pieds dès qu'elle arrive. Enracinée, elle ne peut plus se téléporter.",
     "Lotus mortel (R) : tes pièges ne le coupent pas. Sors de ses 550, Fatigue sur elle, et tire aux roquettes."
   ],
-  "danger": "Dès le niveau 3, sur un contrôle de son support : Shunpo (E) sur toi, dagues, Embrasement, et Lotus mortel (R) au 6. Sous la moitié de tes PV, c'est un kill.",
-  "window": "Shunpo (E) dépensé sans dague à ramasser : 12 s au rang 1 sans téléportation. Pyromâcheurs ! (E) sous elle, Zap ! (W), autos avec ton support.",
+  "danger": "Dès le niveau 3, sur un contrôle de son support : Shunpo (E) sur toi, dagues, Embrasement, et Lotus mortel (R) au 6. À bas PV, c'est souvent un kill.",
+  "window": "Shunpo (E) dépensé sans dague à ramasser : 12 s au rang 1 sans Shunpo. Pyromâcheurs ! (E) sous elle, Zap ! (W), autos avec ton support.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -26,14 +26,14 @@
   "phases": {
     "early": [
       "Niveau 1 : elle frappe au corps à corps et n'a que Lame rebondissante (Q), ciblée à 625, pour farmer de loin : 11 s au rang 1. Roquette sur elle à chaque last-hit au contact de ta vague. Lame partie : avance, elle n'a plus rien.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes, tu dois l'avoir en premier. Au 2, elle prend Shunpo (E) : Lame sur un sbire, téléportation sur la dague, coup en zone autour d'elle.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes pour l'avoir en premier. Au 2, elle prend le plus souvent Shunpo (E) : Lame sur un sbire, Shunpo sur la dague, coup en zone autour d'elle.",
       "La dague tombe derrière la première cible touchée, environ une seconde après. Ne te tiens pas derrière le sbire qu'elle vise et écarte-toi de toute dague : elle peut s'y téléporter, même avant qu'elle touche le sol.",
-      "Niveau 3 : garde Pyromâcheurs ! (E) et Fatigue pour son saut. Avec un support à contrôle (Braum, Leona, Nautilus), prends Pyromâcheurs dès le niveau 2 et reste au-dessus de la moitié de tes PV : contrôle et Embrasement suffisent à tuer."
+      "Niveau 3 : garde Pyromâcheurs ! (E) et Fatigue pour son saut. Avec un support à contrôle (Braum, Leona, Nautilus), prends Pyromâcheurs dès le niveau 2 et garde tes PV hauts : son contrôle, Shunpo et Embrasement peuvent te tuer."
     ],
     "mid": [
       "Niveau 6 : Lotus mortel (R), 2,5 s de canalisation sur les trois champions les plus proches, à 550. Ni Pyromâcheurs ni Zap ! (W) ne la coupent : sors de la zone, Fatigue sur elle, et tire aux roquettes, elle ne bouge pas.",
       "Voracité (P) : une élimination réduit ses cooldowns de 15 s. Si ton support meurt à côté de toi, elle retrouve Shunpo et ses dagues : recule tout de suite, ne finis pas ton trade.",
-      "Elle roam comme en mid. Dès qu'elle disparaît : ping, pousse aux roquettes et prends les plaques avec ton support. Pose une Balise de contrôle dans le buisson de rivière pour la voir revenir.",
+      "Elle peut roamer comme en mid. Dès qu'elle disparaît : ping, pousse aux roquettes et prends les plaques avec ton support. Pose une Balise de contrôle dans le buisson de rivière pour la voir revenir.",
       "Dragon : elle laisse le fight commencer et entre en deuxième, comme toi quand tu la joues. Garde Pyromâcheurs et Fatigue pour son entrée, pas pour le premier qui avance."
     ],
     "late": [
@@ -46,18 +46,18 @@
     "Bon trade : roquette chaque fois qu'elle vient last-hit au contact de ta vague. Elle ne répond qu'avec Lame rebondissante (11 s au rang 1) ou en dépensant Shunpo.",
     "Elle saute sur toi sans contrôle de son support : Pyromâcheurs à tes pieds, recule en tirant. Enracinée 1,5 s, elle n'a plus Shunpo : minigun avec ton support, puis roquettes quand elle repart.",
     "Dague au sol près de toi : éloigne-toi avant de reprendre ton farm. Tant qu'elle est là, c'est un point d'arrivée pour Shunpo, et la ramasser lui rend presque tout le cooldown du sort.",
-    "Trade perdu : échanger des autos au minigun sous la moitié de tes PV après le niveau 3. Elle n'attend que ça pour Shunpo, Embrasement et, au 6, Lotus mortel."
+    "Trade perdu : échanger des autos au minigun à bas PV après le niveau 3. Elle n'attend que ça pour Shunpo, Embrasement et, au 6, Lotus mortel."
   ],
   "killWindow": [
     "Shunpo lancé pour farmer ou esquiver, sans dague à ramasser : 12 s au rang 1. Si ton support la contrôle, Pyromâcheurs sous elle, Zap !, autos : il ne lui reste que Préparation (W) et Saut éclair pour fuir.",
     "All-in raté de sa part, enracinée entre ton support et toi : Fatigue, minigun. Fragile avant ses objets, elle tombe vite si ton support suit.",
-    "Au 6 : elle recule à bas PV. Zap ! puis Super roquette de la mort ! (R), de préférence quand Shunpo est en cooldown : une téléportation sur un sbire la sort de la trajectoire."
+    "Au 6 : elle recule à bas PV. Zap ! puis Super roquette de la mort ! (R), de préférence quand Shunpo est en cooldown : un Shunpo sur un sbire la sort de la trajectoire."
   ],
-  "enemyPlan": "Katarina veut passer les premiers niveaux sans trop perdre, puis sauter sur toi dès que son support te contrôle ou que tu passes sous la moitié de tes PV : Lame rebondissante sur un sbire près de toi, Shunpo sur la dague, Préparation, Embrasement, et Lotus mortel au 6. Chaque élimination lui rend ses sorts : elle tue le plus bas de vous deux, puis l'autre.",
+  "enemyPlan": "Katarina veut passer les premiers niveaux sans trop perdre, puis sauter sur toi dès que son support te contrôle ou que tu passes à bas PV : Lame rebondissante sur un sbire près de toi, Shunpo sur la dague, Préparation, Embrasement, et Lotus mortel au 6. Chaque élimination lui rend ses sorts : elle tue le plus bas de vous deux, puis l'autre.",
   "track": [
     {
       "key": "E",
-      "why": "Son entrée et sa fuite. Dépensé sans dague à ramasser : 12 s au rang 1 où un contrôle de ton support la tue."
+      "why": "Son entrée et sa fuite. Dépensé sans dague à ramasser : 12 s au rang 1 où un contrôle de ton support peut la tuer."
     },
     {
       "key": "R",
@@ -69,14 +69,14 @@
     }
   ],
   "mistakes": [
-    "Lancer les Pyromâcheurs pour poke : il ne te reste rien quand elle arrive par Shunpo, et ils ont 24 s de cooldown au rang 1.",
+    "Lancer les Pyromâcheurs pour poker : il ne te reste rien quand elle arrive par Shunpo, et ils ont 24 s de cooldown au rang 1.",
     "Rester près d'une dague au sol ou derrière le sbire qu'elle vient de viser : c'est exactement là qu'elle apparaît.",
     "Compter sur tes pièges pour arrêter Lotus mortel : un enracinement ne coupe pas une canalisation. Il faut sortir de ses 550."
   ],
   "quiz": [
     {
-      "q": "Katarina canalise Lotus mortel sur toi. Tes Pyromâcheurs l'arrêtent-ils ?",
-      "a": "Non : un enracinement ne coupe pas une canalisation. Sors de ses 550, Fatigue sur elle, et tire aux roquettes : elle ne bouge pas tant qu'elle canalise. Un contrôle dur de ton support, lui, l'interrompt."
+      "q": "Katarina canalise Lotus mortel sur toi, tes Pyromâcheurs sont prêts. Que fais-tu ?",
+      "a": "Tu sors de ses 550 à pied : un enracinement ne coupe pas une canalisation, garde les pièges pour son saut. Fatigue sur elle, et tire aux roquettes : elle ne bouge pas tant qu'elle canalise. Un contrôle dur de ton support, lui, l'interrompt."
     },
     {
       "q": "Elle vient d'arriver sur toi par Shunpo. Où vont tes Pyromâcheurs ?",

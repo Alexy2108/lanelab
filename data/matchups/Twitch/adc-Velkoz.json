@@ -8,11 +8,11 @@
   "verdict": "Lane équilibrée (50 %, peu de parties). Il pousse et poke de loin, mais il n'a aucun dash : Dislocation tectonique (E) partie, entre sur lui.",
   "keys": [
     "Dislocation tectonique (E) tombe après un court délai : change de direction dès qu'il la lance. Partie, c'est ton entrée.",
-    "Deux de ses sorts sur toi : le troisième déclenche Décomposition organique (P), des dégâts bruts. Sors de sa portée.",
-    "Place-toi juste derrière un sbire, pas à côté : Fission du plasma (Q) s'arrête au premier ennemi, puis se divise."
+    "Deux marques de Décomposition organique (P) sur toi : la troisième explose en dégâts bruts. Sors de sa portée.",
+    "Place-toi un pas derrière un sbire, pas à côté : Fission du plasma (Q) s'arrête au premier ennemi, puis se divise."
   ],
   "danger": "Dislocation tectonique (E) sur ta sortie d'Embuscade : projection et étourdissement, puis tous ses sorts et, au 6, Désintégrateur de formes de vie (R) en dégâts bruts.",
-  "window": "Dislocation tectonique (E) partie ou ratée : un peu moins de 12 s au rang 1 sans contrôle dur. Sors d'Embuscade (Q) au contact : il tape à 525, toi à 550.",
+  "window": "Dislocation tectonique (E) partie ou ratée : un peu moins de 12 s au rang 1 sans son contrôle dur. Sors d'Embuscade (Q) au contact : il tape à 525, toi à 550.",
   "setup": {
     "runes": "press-the-attack",
     "summoners": ["flash", "barrier"],
@@ -21,14 +21,14 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Embuscade (Q). Il tape à 525, toi à 550. Fission du plasma (Q) s'arrête au premier ennemi touché, puis se divise à angle droit : place-toi juste derrière un sbire, jamais à côté de la vague.",
+      "Niveau 1 : Embuscade (Q). Il tape à 525, toi à 550. Fission du plasma (Q) s'arrête au premier ennemi touché, puis se divise à angle droit : place-toi un pas derrière un sbire, dans l'axe de Vel'Koz, jamais à côté de la vague.",
       "Ouverture de faille (W) frappe en ligne, puis s'effondre un instant après, et il en a deux charges : il rase la vague et te poke du même coup. Ne te place pas dans l'alignement de tes sbires quand la faille s'ouvre.",
       "Course au niveau 2 : il pousse plus vite que toi. Pousse quand même la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule derrière ta vague.",
       "Décomposition organique (P) : chaque sort qui te touche pose une marque pendant 7 s, ses autos la prolongent, et la troisième explose en dégâts bruts. À deux marques, sors de sa portée jusqu'à ce qu'elles tombent."
     ],
     "mid": [
       "Niveau 6 : Désintégrateur de formes de vie (R), un rayon d'environ 2,5 s qui suit son curseur et ralentit. Sur une cible à trois marques, ses dégâts deviennent bruts. Sors de l'axe par le côté, pas en reculant tout droit.",
-      "Pendant son rayon, il ne peut ni bouger ni lancer d'autre sort. S'il le lance sur ton support, sors d'Embuscade sur son flanc : c'est une cible fixe jusqu'à la fin de la canalisation.",
+      "Pendant son rayon, il ne peut ni bouger, ni lancer d'autre sort, ni utiliser Saut éclair. S'il le lance sur ton support et que tu es à portée, tire sur lui tout de suite, sans Embuscade (1 s de délai) : cible fixe tant qu'il canalise.",
       "Ton 6 : E parti, Embuscade par le flanc, Panique (R) à 850. Sans dash, il ne fuit qu'à pied ou avec Saut éclair, et Dose de venin (W) le ralentit encore.",
       "Il pousse et vise tes plaques : farme sous ta tour avec Dose de venin et deux autos. Dragons : il poke de loin avant le fight. Arrive sous Embuscade par un autre chemin et cherche-le, lui."
     ],
@@ -45,7 +45,7 @@
   ],
   "killWindow": [
     "Niveaux 2 à 5 : E parti ou raté, Vel'Koz avancé pour pousser. Embuscade, sors au contact, Dose de venin, autos, Contamination à 5 ou 6 cumuls : sans dash, il ne fuit qu'à pied ou avec Saut éclair.",
-    "Niveau 6 : E parti, ou rayon lancé sur ton support. Embuscade sur le flanc, Panique à 850 de portée, hors de l'axe du rayon."
+    "Niveau 6 : E parti, Embuscade sur le flanc, puis Panique à 850 de portée. S'il lance son rayon sur ton support, Panique tout de suite, hors de l'axe du rayon : il ne bouge plus."
   ],
   "enemyPlan": "Vel'Koz veut raser la vague avec Ouverture de faille, te poker avec Fission du plasma et te coincer sous ta tour. Chaque troisième sort qui te touche explose en dégâts bruts. Il garde Dislocation tectonique pour ta sortie d'Embuscade : il te projette, enchaîne ses sorts, et au 6 son rayon te finit en dégâts bruts. Sans dash, tout repose sur cet E.",
   "track": [
@@ -74,11 +74,11 @@
     },
     {
       "q": "Vel'Koz lance son rayon sur ton support. Que fais-tu ?",
-      "a": "Tu entres : pendant la canalisation, il ne peut ni bouger ni lancer d'autre sort. Embuscade sur son flanc, Panique à 850, hors de l'axe du rayon."
+      "a": "Tu tires tout de suite : pendant la canalisation, il ne peut ni bouger ni lancer d'autre sort. Panique à 850 si tu es assez près, hors de l'axe du rayon. Pas d'Embuscade : son délai d'une seconde te ferait rater la fenêtre."
     },
     {
       "q": "Où te placer face à Fission du plasma (Q) ?",
-      "a": "Juste derrière un sbire : le tir s'arrête au premier ennemi touché. Jamais à côté de la vague : il se divise à angle droit et t'atteint sur le flanc."
+      "a": "Un pas derrière un sbire, dans l'axe de Vel'Koz : le tir s'arrête au premier ennemi touché. Jamais à côté de la vague : il se divise à angle droit et t'atteint sur le flanc."
     }
   ],
   "sources": [

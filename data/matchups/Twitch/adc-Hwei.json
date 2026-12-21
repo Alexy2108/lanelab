@@ -28,9 +28,9 @@
     ],
     "mid": [
       "Niveau 6 : Vision de désespoir (R) s'accroche au premier champion touché, le révèle en vision vraie, le ralentit de plus en plus pendant 3 s, puis explose. Sur toi, Embuscade ne te cache pas : recule vers ta tour.",
-      "Ton 6 : Tourment parti, Embuscade par le flanc, Panique (R) à 850. Il lui reste Étang (WW) pour un bouclier et Ruisseau (WQ) pour courir : Dose de venin (W) sur son chemin de fuite.",
+      "Ton 6 : Tourment parti, Embuscade par le flanc, Panique (R) à 850. Il lui reste Étang (WW) pour un bouclier ou Ruisseau (WQ) pour courir, un seul des deux : Dose de venin (W) sur son chemin de fuite.",
       "Éclair enflammé (QW) tombe de très loin, 1 s après le lancer, et frappe plus fort une cible isolée ou immobilisée. À bas PV, reste près de tes sbires et ne marche pas en ligne droite.",
-      "Œil des abysses (EW) vise le champion visible le plus proche, l'immobilise et le révèle en vision vraie 2,5 s. Dragons : il le pose à l'entrée de la rivière. Arrive sous Embuscade par un autre chemin."
+      "Œil des abysses (EW) vise le champion visible le plus proche, l'immobilise et le révèle 2,5 s. Dragons : il le pose à l'entrée de la rivière. Arrive sous Embuscade par un autre chemin."
     ],
     "late": [
       "En teamfight, il poke de loin puis lance Vision de désespoir sur le premier champion à portée. Reste sous Embuscade sur le flanc jusqu'à ce que son ultime et un Tourment soient partis sur ta frontline, puis sors sur lui.",
@@ -55,7 +55,7 @@
     },
     {
       "key": "R",
-      "why": "S'accroche au premier champion touché, le révèle malgré le camouflage, ralentit 3 s puis explose. Parti, ton all-in est libre."
+      "why": "S'accroche au premier champion touché, le révèle malgré le camouflage, ralentit 3 s puis explose. Parti, ton all-in ne craint plus que ses Tourments."
     },
     {
       "key": "W",
@@ -77,8 +77,8 @@
       "a": "Tu entres : peur, œil et mâchoires partagent le cooldown de Sujet : Tourments (E), un peu moins de 12 s au rang 1. Embuscade au contact, autos, Contamination, Panique au 6."
     },
     {
-      "q": "Vision de désespoir (R) s'accroche à toi. Embuscade te sauve-t-elle ?",
-      "a": "Non : l'ultime te révèle en vision vraie et te ralentit de plus en plus pendant 3 s avant d'exploser. Recule tout de suite vers ta tour, Barrière sur l'explosion."
+      "q": "Vision de désespoir (R) s'accroche à toi pendant un trade. Que fais-tu ?",
+      "a": "Tu recules tout de suite vers ta tour, sans compter sur Embuscade : l'ultime te révèle en vision vraie et te ralentit de plus en plus pendant 3 s avant d'exploser. Barrière sur l'explosion."
     }
   ],
   "sources": [

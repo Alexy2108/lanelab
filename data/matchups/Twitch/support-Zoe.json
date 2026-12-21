@@ -7,7 +7,7 @@
   "difficulty": 2,
   "verdict": "Favorable (57 %, peu de parties) : mage fragile et sans dash. Tout tient à Bulle soporifique (E), que tes sbires arrêtent : bulle partie, tue-la.",
   "keys": [
-    "Reste derrière tes sbires : Bulle soporifique (E) et Astro-pong ! (Q) éclatent sur le premier ennemi touché.",
+    "Derrière tes sbires, à un pas d'eux : Bulle soporifique (E) et Astro-pong ! (Q) éclatent sur le premier ennemi touché.",
     "Bulle partie ou tombée au sol : sors d'Embuscade (Q) sur Zoé. Elle est fragile, et son Q fait peu de près.",
     "Bulle qui te touche : 1,4 s avant le sommeil. Marche derrière un sbire, loin de leur ADC, au lieu de taper."
   ],
@@ -21,8 +21,8 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Astro-pong ! (Q) fait d'autant plus mal qu'il a volé loin, elle le lance en arrière puis le redirige. Garde un sbire dans l'axe, sans te mettre contre lui : l'explosion touche autour.",
-      "Course au niveau 2 : c'est le niveau de sa bulle. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant elle, sors d'Embuscade (Q) sur Zoé si elle est devant.",
+      "Niveau 1 : la bulle (U.GG, OP.GG). Au 2, Astro-pong ! (Q), d'autant plus fort qu'il a volé loin : elle le lance en arrière puis le redirige. Garde un sbire dans l'axe, sans te mettre contre lui : l'explosion touche autour.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant elle, sors d'Embuscade (Q) sur Zoé si elle est devant et que sa bulle est partie.",
       "Une bulle qui arrive en bout de course reste 5 s au sol comme un piège (wiki). Regarde où elle est tombée avant d'avancer, et ne passe pas dessus pour sortir d'Embuscade.",
       "Après chaque sort, sa prochaine auto est renforcée (Plus d'étincelles !), et elle tape à 550 comme toi. N'échange pas d'autos juste après un de ses sorts : laisse passer, puis trade."
     ],
@@ -41,7 +41,7 @@
     "Bon trade : bulle lancée sur la vague ou ratée. Sors d'Embuscade sur Zoé si elle est devant, sinon sur son ADC, autos, Contamination (E), puis recule avant le retour de la bulle.",
     "Mauvais trade : rester à mi-distance sans sbire dans l'axe. C'est là que son Q redirigé fait le plus mal. Tu es derrière ta vague, ou déjà sur elle.",
     "Si la bulle te touche, tu bouges encore pendant 1,4 s. Va derrière tes sbires et loin de leur ADC : sans coup pour te réveiller, le sommeil ne te coûte que du temps.",
-    "De près, son Q ne fait presque rien. Une fois au contact de Zoé, restes-y jusqu'à la fin du trade au lieu de reculer à mi-distance, là où il fait mal."
+    "De près, son Q fait bien moins mal. Une fois au contact de Zoé, restes-y jusqu'à la fin du trade au lieu de reculer à mi-distance, là où il fait mal."
   ],
   "killWindow": [
     "Niveaux 2 à 5 : bulle en cooldown, Zoé avancée pour poker. Embuscade, sors au contact, autos, Dose de venin (W) sur sa fuite, Contamination à 5 ou 6 cumuls.",
@@ -77,12 +77,14 @@
       "a": "La bulle reste 5 s au sol comme un piège : contourne-la. Ensuite, 18 s de cooldown au rang 1 sans contrôle : sors d'Embuscade sur elle, elle est fragile et sans dash."
     },
     {
-      "q": "Elle utilise Bond dimensionnel (R) pendant ton all-in. Est-elle sortie ?",
-      "a": "Non. Elle revient à son point de départ après environ 1 s. Garde ta position et continue de tirer là où elle va réapparaître."
+      "q": "Elle utilise Bond dimensionnel (R) pendant ton all-in. Que fais-tu ?",
+      "a": "Tu gardes ta position et tu tires là où elle va réapparaître : elle revient à son point de départ après environ 1 s. Ce n'est pas une fuite."
     }
   ],
   "sources": [
     "lolalytics-emerald-plus",
-    "lol-wiki-zoe"
+    "lol-wiki-zoe",
+    "ugg-zoe-support-26-24",
+    "opgg-zoe-support-26-24"
   ]
 }

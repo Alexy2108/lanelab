@@ -9,10 +9,10 @@
   "keys": [
     "Garde un sbire entre Sylas et toi : la chaîne d'Évasion / Enlèvement (E) s'arrête au premier ennemi touché.",
     "Il fait Évasion vers toi : la chaîne part dans les 3,5 s (wiki). Décale-toi derrière un sbire tout de suite.",
-    "Chaîne ratée : il reste devant, en mêlée, sans contrôle. Sors d'Embuscade (Q) et punis-le avec ton support."
+    "Chaîne ratée : il reste devant, en mêlée, sans contrôle dur. Sors d'Embuscade (Q) et punis-le avec ton support."
   ],
-  "danger": "Évasion / Enlèvement (E) : la chaîne t'étourdit et te révèle, il arrive sur toi et te projette en l'air. Régicide (W) et son ADC suivent : sans dash, tu ne ressors pas.",
-  "window": "Chaîne ratée ou partie sur un sbire : un peu moins de 13 s au rang 1 sans contrôle, le cooldown part dès l'Évasion. Il est devant, au corps à corps : trade.",
+  "danger": "Évasion / Enlèvement (E) : la chaîne t'étourdit et te révèle, il arrive sur toi et te projette en l'air. Régicide (W) et son ADC suivent : seul Saut éclair te sort de là.",
+  "window": "Chaîne ratée ou partie sur un sbire : un peu moins de 13 s au rang 1 sans contrôle dur, le cooldown part dès l'Évasion. Il est devant, au corps à corps : trade.",
   "setup": {
     "runes": "lethal-tempo",
     "summoners": ["flash", "barrier"],
@@ -21,15 +21,15 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il est au corps à corps et doit avancer pour exister. Son seul sort à distance, Croix du forçat (Q), ralentit puis explose après un court délai : sors de la croix, et pose tes autos sur lui quand il approche de la vague.",
-      "Course au niveau 2 : c'est son pic (lolstats). Évasion, chaîne, Croix du forçat, une auto renforcée entre chaque sort. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième. S'ils sont niveau 2 avant vous, recule.",
-      "Niveau 3 : Régicide (W), un dash ciblé sur toi qui le soigne, d'autant plus qu'il lui manque des PV (wiki). Un Sylas presque mort avec son W retourne le trade : finis-le d'un coup avec Contamination (E), ou lâche-le.",
+      "Niveau 1 : il prend Évasion / Enlèvement (E) (U.GG) et tape en mêlée. Pose tes autos sur lui quand il approche de la vague, un sbire entre vous. Au 3, Croix du forçat (Q) ralentit puis explose après un court délai : sors de la croix.",
+      "Course au niveau 2 : c'est son pic (lolstats). Évasion, chaîne, Régicide (W), une auto renforcée entre chaque sort. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième. S'ils sont niveau 2 avant vous, recule.",
+      "Régicide, son sort du niveau 2, est un dash ciblé sur toi qui le soigne, d'autant plus qu'il lui manque des PV (wiki). Un Sylas presque mort avec son W retourne le trade : finis-le d'un coup avec Contamination (E), ou lâche-le.",
       "Sylas dans le buisson de lane, c'est une chaîne sans préavis. Sans vision de lui, farme derrière tes sbires, loin du buisson. Si ton support a un contrôle, enchaînez-le sur Sylas dès que sa chaîne rate."
     ],
     "mid": [
-      "Niveau 6 : Détournement (R) vole un ultime à 950 de portée. S'il a le choix, il prend un contrôle, souvent celui de ton support. S'il vole Panique (R), ses attaques portent à 850 (wiki) : sors de son axe le temps de l'ultime.",
+      "Niveau 6 : Détournement (R) vole un ultime à 950 de portée. Il vise souvent le contrôle de ton support. S'il vole Panique (R), il gagne 300 de portée et ses carreaux filent jusqu'à 850 (wiki) : sors de son axe le temps de l'ultime.",
       "Sylas support roam tôt, souvent avec son jungler (lolstats). Dès qu'il quitte la lane, son ADC n'a plus personne devant lui : Embuscade, Panique, puis les plaques de tour avec ton support. Ping son départ.",
-      "Ton 6 : chaîne partie, Embuscade par le flanc, Panique à 850 sur son ADC. Sylas ne peut plus que te sauter dessus avec Régicide, à courte portée : reste loin de lui et continue à tirer.",
+      "Ton 6 : chaîne partie, Embuscade par le flanc, Panique à 850 sur son ADC. Sans chaîne, il ne t'atteint plus qu'avec Régicide, à 400 : reste loin de lui et continue à tirer.",
       "Dragons et larves du Néant : il entre le premier, avec un ultime volé à ton équipe. Arrive sous Embuscade par un autre chemin et ne sors qu'après avoir vu sa chaîne partir sur quelqu'un d'autre."
     ],
     "late": [
@@ -41,13 +41,13 @@
     "Poke gratuit : tu frappes à 550, lui au corps à corps. Chaque fois qu'il avance sans avoir fait Évasion, une ou deux autos, puis retour derrière tes sbires avant qu'il approche.",
     "Bon trade : chaîne partie. Sors d'Embuscade sur Sylas s'il est resté devant, sinon sur son ADC. Autos, Contamination (E), puis recule avant le retour de la chaîne.",
     "Mauvais trade : rester à son contact après son combo. Chaque sort lui charge une auto renforcée qui frappe en zone autour de lui (Volée de pétricite). Sors de sa mêlée et tire de loin.",
-    "Dose de venin (W) sous tes pieds quand il te saute dessus avec Régicide : ralenti, il ne te suit plus, et tu le frappes en reculant."
+    "Dose de venin (W) sous tes pieds quand il te saute dessus avec Régicide : ralenti, il a du mal à te suivre, et tu le frappes en reculant."
   ],
   "killWindow": [
     "Niveaux 2 à 5 : chaîne ratée, Sylas devant ta vague. Embuscade, autos, Dose de venin, puis Contamination à 5 ou 6 cumuls avec ton support. Garde-la pour le finir : Régicide soigne plus quand il est bas.",
     "Après le 6 : chaîne partie ou Sylas en roam. Embuscade sur le flanc, Panique à 850 de portée sur son ADC, Dose de venin sur sa fuite."
   ],
-  "enemyPlan": "Sylas support veut un kill dès le niveau 2 : Évasion vers l'avant, la chaîne sur celui qu'aucun sbire ne couvre, puis Croix du forçat et ses autos renforcées pendant que son ADC suit. Régicide le soigne quand l'échange tourne mal. Au 6, il vole l'ultime le plus utile en face, souvent un contrôle, puis il roam avec son jungler.",
+  "enemyPlan": "Sylas support veut un kill dès le niveau 2 : Évasion vers l'avant, la chaîne sur celui qu'aucun sbire ne couvre, puis Croix du forçat et ses autos renforcées pendant que son ADC suit. Régicide le soigne quand l'échange tourne mal. Au 6, il vole l'ultime le plus utile en face, souvent un contrôle, puis il part roam avec son jungler.",
   "track": [
     {
       "key": "E",
@@ -70,7 +70,7 @@
   "quiz": [
     {
       "q": "Sylas rate sa chaîne au niveau 3. Combien de temps as-tu ?",
-      "a": "Un peu moins de 13 s au rang 1 : le cooldown part dès l'Évasion, pas à la chaîne. Il est devant et sans contrôle : sors d'Embuscade et punis-le avec ton support."
+      "a": "Un peu moins de 13 s au rang 1 : le cooldown part dès l'Évasion, pas à la chaîne. Il est devant et sans contrôle dur : sors d'Embuscade et punis-le avec ton support."
     },
     {
       "q": "Il fait Évasion vers toi sans lancer la chaîne. Que fais-tu ?",
@@ -86,6 +86,7 @@
     "lol-wiki-sylas",
     "wiki-sylas-hijack",
     "lolstats-sylas-support-guide",
-    "mobalytics-sylas-counters-support"
+    "mobalytics-sylas-counters-support",
+    "ugg-sylas-support-26-24"
   ]
 }

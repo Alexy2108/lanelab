@@ -32,7 +32,7 @@
     "mid": [
       "Niveau 6 : Bis (R) charme (1,25 s au rang 1) et s'allonge à chaque champion touché, allié ou ennemi. En ligne derrière ton support ou un ennemi, elle te charme de très loin : décale-toi.",
       "Bis parti : 160 s au rang 1. Il ne lui reste que Battement pour te retenir : poke aux roquettes, prends les plaques, et all-in avec ton support dès que Battement part aussi.",
-      "Quand elle quitte la lane pour roam, ping et pousse aux roquettes : leur ADC perd son bouclier et sa racine. Recule dès que la vague arrive à leur tour.",
+      "Quand elle quitte la lane pour partir en roam, ping et pousse aux roquettes : leur ADC perd son bouclier et sa racine. Recule dès que la vague arrive à leur tour.",
       "Dragon : elle poke à Note aiguë depuis l'arrière, puis cherche un Bis sur votre groupe. Avance à distance de ton support et de ton jungler, jamais en file derrière eux."
     ],
     "late": [
@@ -48,7 +48,7 @@
   ],
   "killWindow": [
     "Battement et Bis partis : plus de racine ni de charme. All-in leur ADC avec ton support : contrôle, Pyromâcheurs sur la cible, Zap !, autos.",
-    "Séraphine avance sans son ADC pour poke, Son ambiophonique en cooldown : Zap ! puis roquettes. Sans dash, elle ne sort qu'au Saut éclair."
+    "Séraphine avance sans son ADC pour poker, Son ambiophonique en cooldown : Zap ! puis roquettes. Sans dash, elle ne sort qu'au Saut éclair."
   ],
   "enemyPlan": "Séraphine veut gagner la lane au poke : Note aiguë depuis 900, plus forte sur une cible blessée, et autos renforcées par ses notes. Elle compte ses sorts pour un Battement doublé qui t'enracine, puis son ADC tape. Au 6, elle cherche un Bis qui traverse ton support jusqu'à toi. Son ambiophonique protège son ADC quand tu all-in.",
   "track": [

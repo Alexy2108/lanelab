@@ -7,7 +7,7 @@
   "difficulty": 3,
   "verdict": "Tout tient à sa bulle : derrière tes sbires elle rate, et Zoé est fragile. Si elle touche, tu dors et tu prends tout. Winrate un peu sous ta moyenne (49,4 %).",
   "keys": [
-    "Reste derrière tes sbires : Bulle soporifique (E) et Astro-pong ! (Q) s'arrêtent au premier ennemi touché.",
+    "Derrière tes sbires, à un pas d'eux : Bulle soporifique (E) et Astro-pong ! (Q) éclatent sur le premier ennemi touché.",
     "Somnolence : 1,4 s avant de dormir. Marche derrière un sbire ou derrière ton support, ne continue pas à taper.",
     "Bulle ratée ou lancée sur la vague : 18 s au rang 1 sans contrôle. Avance, roquettes sur Zoé ou sur leur ADC."
   ],
@@ -24,15 +24,15 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Astro-pong ! (Q) fait plus mal quand il vient de loin. Elle le lance en arrière, puis le redirige vers toi. Il explose en zone sur le premier ennemi touché : garde un sbire devant toi, sans rester à son contact.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, elle prend Bulle soporifique (E), à 800 de portée, qui éclate sur le premier ennemi touché. Tes sbires te couvrent.",
+      "Niveau 1 : elle prend Bulle soporifique (E) (U.GG, OP.GG), à 800 de portée, qui éclate sur le premier ennemi touché. Garde un sbire devant toi, sans rester à son contact : tes sbires te couvrent.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : pousse aux roquettes. Au 2, Astro-pong ! (Q), plus fort quand il vient de loin : elle le lance en arrière et le redirige. Il explose en zone sur le premier ennemi touché.",
       "Une bulle qui ne touche rien reste au sol 5 s, comme un piège. Regarde où elle est tombée avant d'avancer pour un last-hit ou de reculer.",
       "La bulle traverse un mur et y gagne de la portée. Quand Zoé disparaît côté rivière ou derrière un mur, éloigne-toi de ce mur : de là, tes sbires ne te couvrent plus."
     ],
     "mid": [
       "Niveau 6 : Bond dimensionnel (R) la téléporte à 575 pendant environ 1 s, puis la ramène. Elle s'en sert pour allonger Astro-pong ! ou trouver l'angle d'une bulle qui évite tes sbires. Dès qu'elle saute, décale-toi sur le côté.",
       "Voleuse de sorts (W) : ta Barrière laisse un éclat au sol pendant 40 s. Si Zoé le ramasse, elle obtient une Barrière, de la vitesse et trois projectiles. Ne la lance pas pour rien, et pas juste devant elle.",
-      "Elle quitte souvent la lane pour chercher une bulle à travers un mur ailleurs. Ping son départ et pousse aux roquettes : leur ADC n'a ni bouclier ni soin. À son retour, elle arrive par la rivière ou le buisson.",
+      "Elle quitte souvent la lane pour chercher une bulle à travers un mur ailleurs. Ping son départ et pousse aux roquettes : personne ne protège leur ADC. À son retour, elle arrive par la rivière ou le buisson.",
       "Dragon : la bulle passe par-dessus le mur de la fosse. Ne longe pas ce mur, entre derrière ton support et ton jungler : elle éclate sur le premier ennemi touché."
     ],
     "late": [
@@ -47,9 +47,9 @@
     "Trade perdu : rester à mi-PV sur le côté de la vague. Une bulle, un Q long doublé au réveil, Embrasement, et tu ne peux plus rester en lane."
   ],
   "killWindow": [
-    "Bulle ratée, Zoé avancée pour poke : Zap ! sur elle, contrôle de ton support, Pyromâcheurs ! (E) sous elle, roquettes. Fragile, elle n'a que Saut éclair et la vitesse de Voleuse de sorts pour sortir.",
+    "Bulle ratée, Zoé avancée pour poker : Zap ! sur elle, contrôle de ton support, Pyromâcheurs ! (E) sous elle, roquettes. Fragile, elle n'a que Saut éclair et la vitesse de Voleuse de sorts pour sortir.",
     "Elle saute en avant avec Bond dimensionnel, bulle en cooldown : lance les Pyromâcheurs sur son point de départ, elle y revient environ 1 s plus tard.",
-    "Leur ADC sans Zoé à côté de lui : 2 contre 1 avec ton support, il n'a aucune protection. Suis le premier contrôle."
+    "Leur ADC sans Zoé à côté de lui : 2 contre 1 avec ton support, personne ne le protège. Suis le premier contrôle."
   ],
   "enemyPlan": "Zoé veut t'endormir. Elle cherche l'angle où aucun sbire ne te couvre : le côté de la vague, un mur, ou un Bond dimensionnel. Bulle posée, elle lance Astro-pong ! en arrière et le redirige pour le tir le plus long, pendant que son ADC te réveille avec des dégâts doublés. Entre deux bulles, elle t'use au Q et ramasse les éclats de tes sorts d'invocateur.",
   "track": [
@@ -88,6 +88,7 @@
   "sources": [
     "lol-wiki-zoe",
     "opgg-zoe-support-26-24",
-    "lolalytics-emerald-plus"
+    "lolalytics-emerald-plus",
+    "ugg-zoe-support-26-24"
   ]
 }

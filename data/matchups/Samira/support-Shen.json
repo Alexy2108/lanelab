@@ -4,15 +4,15 @@
   "enemy": "Shen",
   "role": "support",
   "patch": "26.24",
-  "difficulty": 3,
-  "verdict": "Équilibré (63,3 % sur peu de parties) : ni poke ni soin, mais sa provocation coupe ta Gâchette et son Refuge bloque tes autos. Punis ses 18 s de cooldown.",
+  "difficulty": 2,
+  "verdict": "Favorable (63 % sur 128 parties) : ni poke ni soin, son Refuge ne bloque pas tes sorts. Dans son kit, seul Rush des ombres (E) coupe ta Gâchette : entre après.",
   "keys": [
     "Reste à plus de 600 de Shen et loin des buissons sans vision : Rush des ombres (E) provoque 1,5 s, ton Tourbillon ne l'arrête pas.",
     "Rush des ombres parti : 18 s au rang 1. C'est ta fenêtre pour entrer sur l'ADC avec ton support.",
     "Refuge spirituel (W) posé sur ta cible : tes autos sont bloquées 1,75 s, pas tes sorts. Enchaîne Panache et Charge sauvage."
   ],
   "danger": "Rush des ombres (E) : ruée de 600, plus loin avec Saut éclair, provocation de 1,5 s. Elle arrête ta Gâchette et lance leur all-in. Ton Tourbillon ne bloque pas une ruée.",
-  "window": "Rush des ombres en cooldown (18 s au rang 1, il le laisse longtemps au rang 1) : entre sur l'ADC hors du cercle du Refuge. Au 6, attends aussi son ultime.",
+  "window": "Rush des ombres en cooldown (18 s au rang 1, 2 s de moins par rang) : entre sur l'ADC hors du cercle du Refuge. Au 6, attends aussi son ultime.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "barrier"],
@@ -21,7 +21,7 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : il prend Rush des ombres (E) et t'attend dans un buisson. Ruée de 600, provocation de 1,5 s, Après-coup, et son ADC tape pendant que tu attaques Shen. Ne longe aucun buisson sans vision, farm au Panache (Q) de loin.",
+      "Niveau 1 : il prend Rush des ombres (E) et t'attend dans un buisson. Ruée de 600, provocation de 1,5 s, Après-coup, et son ADC tape pendant que tu attaques Shen. Ne longe aucun buisson sans vision, farme au Panache (Q) de loin.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Assaut crépusculaire (Q), trois autos renforcées suivent la provocation, et sa lame ralentit ceux qu'elle traverse s'ils s'éloignent. S'ils l'ont avant vous, recule.",
       "Niveau 3 : Refuge spirituel (W) bloque les attaques de base sur Shen et ses alliés autour de sa lame, pendant 1,75 s. Regarde où est la lame : la zone se pose là, pas forcément sur Shen.",
       "Il tape au corps à corps, sans poke ni soin. Quand il avance vers la vague sans sa ruée, Panache et auto sur lui. Ton Tourbillon de lame (W) n'arrête ni sa ruée ni ses autos : garde-le pour le projectile clé de leur ADC."
@@ -29,12 +29,12 @@
     "mid": [
       "Niveau 6 : Soutien indéfectible (R) pose un gros bouclier de 5 s sur un allié dès le lancement, puis Shen canalise 3 s sans pouvoir bouger ni lancer de sort. Ne vide pas ta Gâchette dans ce bouclier : recule et rejoue l'all-in ensuite.",
       "S'il canalise près de vous pour rejoindre une autre lane, ping ton support : un étourdissement ou une racine sur Shen annule sa téléportation. S'il part, leur ADC reste sans support : entre dessus ou prends les plaques avant son retour.",
-      "Il monte Assaut crépusculaire d'abord : Rush des ombres reste au rang 1 jusque vers le niveau 8 (u.gg). 18 s entre deux provocations pendant toute la lane. Compte-les et joue devant juste après.",
+      "Rush des ombres : 18 s au rang 1, 2 s de moins par rang. U.GG le monte en second, Lolalytics en premier (14 s dès le niveau 5). Compte-les et joue devant juste après.",
       "Dragon : il cherche une ruée avec Saut éclair sur plusieurs cibles dans un passage étroit de la rivière. Monte ton rang S à distance, reste à plus de 600 de lui et n'entre qu'une fois sa ruée partie."
     ],
     "late": [
       "En teamfight, il garde sa provocation pour ton entrée et son ultime pour le carry que tu vises. Attends de voir Rush des ombres partir sur ta frontline avant Charge sauvage (E) et la Gâchette.",
-      "Le bouclier de son ultime arrive sur ta cible : passe sur la suivante. Le Refuge ne bloque que les attaques de base : tes tirs de Gâchette touchent les cibles dans le cercle."
+      "Le bouclier de son ultime arrive sur ta cible : passe sur la suivante. Le Refuge bloque les attaques de base, pas tes sorts : tes tirs de Gâchette touchent les cibles dans le cercle."
     ]
   },
   "trading": [
@@ -60,7 +60,7 @@
     "Continuer à auto une cible dans le cercle du Refuge spirituel : 1,75 s d'attaques bloquées pendant que leur ADC te tape."
   ],
   "quiz": [
-    { "q": "Shen vient de rater sa provocation. Combien de temps as-tu, et que fais-tu ?", "a": "18 s au rang 1, et il laisse ce sort au rang 1 longtemps. Tu entres sur l'ADC avec ton support : il ne lui reste que le Refuge spirituel, qui bloque tes autos 1,75 s mais pas tes sorts." },
+    { "q": "Shen vient de rater sa provocation. Combien de temps as-tu, et que fais-tu ?", "a": "18 s au rang 1, 2 s de moins par rang. Tu entres sur l'ADC avec ton support : il ne lui reste que le Refuge spirituel, qui bloque tes autos 1,75 s mais pas tes sorts." },
     { "q": "Le cercle du Refuge spirituel se pose sur ta cible. Tu fais quoi ?", "a": "Tu arrêtes les autos, elles sont bloquées. Panache, Charge sauvage et Tourbillon touchent toujours : enchaîne-les ou tape une cible hors du cercle, et reprends les autos 1,75 s plus tard." },
     { "q": "Niveau 6 : un gros bouclier apparaît sur l'ADC que tu allais tuer. Que s'est-il passé ?", "a": "Soutien indéfectible : bouclier de 5 s dès le lancement, puis Shen canalise 3 s sans pouvoir agir. Ne vide pas ta Gâchette dedans. Recule et rejoue l'all-in : son ultime a 200 s de cooldown au rang 1." }
   ],
@@ -71,9 +71,11 @@
     "wiki-shen-spirits-refuge",
     "wiki-shen-stand-united",
     "ugg-shen-support-26-24",
+    "lolalytics-shen-support-26-24",
     "asdfajigs-mobafire-shen-support-26-15",
     "mobalytics-shen-support-guide",
     "turbosmurfs-shen-counters-26-18",
+    "lol-wiki-samira",
     "wiki-samira-flair",
     "wiki-samira-inferno-trigger"
   ]

@@ -11,7 +11,7 @@
     "Grappin parti : 16 s de cooldown au rang 1. Sors d'Embuscade (Q) et trade sur l'ADC avant son retour.",
     "Dès son niveau 6, reste à plus de 475 unités d'elle : Ultimatum Hextech (R) t'enferme, et rien ne t'en sort."
   ],
-  "danger": "Grappin (E) : elle s'accroche à un mur, bondit sur toi et t'étourdit 0,75 s. Avec Déluge de lames, Embrasement et son ADC qui suit, tu meurs dès le niveau 2.",
+  "danger": "Grappin (E) : elle s'accroche à un mur, bondit sur toi et t'étourdit 0,75 s. Avec Déluge de lames, Embrasement et son ADC qui suit, tu peux mourir dès le niveau 2.",
   "window": "Grappin lancé (16 s de cooldown au rang 1) ou Camille partie roam : son ADC n'a plus d'engage à côté de lui. Sors d'Embuscade au contact et trade.",
   "setup": {
     "runes": "lethal-tempo",
@@ -24,7 +24,7 @@
       "Niveau 1 : elle prend Grappin (E) en premier, avec Déluge de lames et Embrasement (OP.GG). Elle frappe à 125, toi à 550 : pose tes autos sur elle quand elle avance, mais jamais le long d'un mur.",
       "Course au niveau 2 : avec Protocole de précision (Q) en plus, son all-in tue. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. S'ils arrivent niveau 2 avant vous, recule au milieu de la lane.",
       "Elle file vers un mur : c'est le Grappin. Éloigne-toi aussitôt de ce mur, son bond porte deux fois plus loin vers un champion. Bond esquivé : elle atterrit près de vous sans engage, retourne le trade avec ton support.",
-      "Niveau 3 : Balayage tactique (W) porte à 610, plus loin que tes autos. La moitié extérieure du cône te ralentit et la soigne. Sors du cône pendant son geste, sinon le Grappin suit le ralentissement."
+      "Niveau 3 : Balayage tactique (W) porte à 650, plus loin que tes autos. La moitié extérieure du cône te ralentit et la soigne. Sors du cône pendant son geste, sinon le Grappin suit le ralentissement."
     ],
     "mid": [
       "Niveau 6 : Ultimatum Hextech (R) se lance à 475 unités. Elle bondit sur toi, repousse ton support au bord de la zone et t'enferme 2,5 s au rang 1. Ni Saut éclair ni Embuscade ne t'en sortent : la zone te révèle.",
@@ -42,17 +42,17 @@
     "Bon trade : Grappin parti. Sors d'Embuscade sur l'ADC, autos, Contamination (E) à 4 ou 5 cumuls, puis reviens au milieu de la lane avant le retour du Grappin.",
     "Protection modulable (P) : sa première auto sur un champion lui donne un bouclier pendant 2 s. Ne lance pas Contamination dedans, attends qu'il tombe.",
     "Protocole de précision : son deuxième coup fait bien plus mal si elle attend entre les deux. Après le premier, sors de sa portée au lieu de continuer à trader au contact.",
-    "Elle doit venir au contact et se soigne peu : chaque auto posée sur elle quand elle avance sans Grappin la prive de son prochain all-in."
+    "Elle doit venir au contact pour te taper : chaque auto posée sur elle quand elle avance sans Grappin rend son prochain all-in plus risqué."
   ],
   "killWindow": [
     "Niveaux 2 à 5 : Grappin raté ou lancé sur ton support, Camille entre vous deux. Autos sous Embuscade, Dose de venin (W) sur sa fuite, Contamination une fois le bouclier tombé : elle ne repart qu'à pied ou avec Saut éclair.",
     "Niveau 6 : Camille en roam, ou Ultimatum lancé sur ton support. Embuscade sur le flanc, Panique à 850 de portée : l'ADC n'a plus personne pour l'aider."
   ],
-  "enemyPlan": "Camille veut un kill avant le niveau 6 : elle s'accroche à un mur, bondit sur toi, t'étourdit, puis enchaîne Déluge de lames, Protocole de précision et Embrasement pendant que son ADC suit. Au 6, Ultimatum Hextech t'enferme avec elle et repousse ton support au bord de la zone. Si la lane ne donne rien, elle roam et revient par un flanc sur les objectifs.",
+  "enemyPlan": "Camille veut un kill avant le niveau 6 : elle s'accroche à un mur, bondit sur toi, t'étourdit, puis enchaîne Déluge de lames, Protocole de précision et Embrasement pendant que son ADC suit. Au 6, Ultimatum Hextech t'enferme avec elle et repousse ton support au bord de la zone. Sans kill en lane, elle part roam et revient par un flanc sur les objectifs.",
   "track": [
     { "key": "E", "why": "Son engage, 16 s au rang 1. Disponible, reste au milieu de la lane, loin des murs. Parti, c'est à toi de trader." },
     { "key": "R", "why": "475 de portée : t'enferme et te révèle 2,5 s au rang 1. Disponible, ne t'approche pas d'elle sans allié à côté." },
-    { "key": "W", "why": "Cône à 610 : la moitié extérieure ralentit et la soigne. Sors-en pendant son geste, le Grappin suit le ralentissement." }
+    { "key": "W", "why": "Cône à 650 : la moitié extérieure ralentit et la soigne. Sors-en pendant son geste, le Grappin suit le ralentissement." }
   ],
   "mistakes": [
     "Farmer le long d'un mur avec Grappin disponible : elle s'y accroche, bondit, et tu prends tout son all-in pendant l'étourdissement.",
@@ -69,8 +69,8 @@
       "a": "Non : rien ne te fait sortir, et la zone te révèle. Barrière, Panique, et tire sur Camille et sur son ADC s'il est à portée. La zone s'arrête si Camille en sort ou meurt."
     },
     {
-      "q": "Quel sort Camille support prend-elle au niveau 1, et qu'est-ce que ça change ?",
-      "a": "Grappin (OP.GG) : elle peut t'étourdir dès la première vague. Reste au milieu de la lane dès le niveau 1, et pose tes autos sur elle quand elle avance sans mur à côté de toi."
+      "q": "Niveau 1 contre Camille support : où farmes-tu ?",
+      "a": "Au milieu de la lane, loin des murs : elle prend Grappin (E) au niveau 1 (OP.GG, U.GG) et peut t'étourdir dès la première vague. Pose tes autos sur elle quand elle avance sans mur à côté de toi."
     }
   ],
   "sources": [
@@ -79,6 +79,7 @@
     "wiki-camille-hookshot",
     "opgg-camille-support-26-20",
     "mobalytics-camille-counters-support",
-    "mobalytics-camille-support-guide"
+    "mobalytics-camille-support-guide",
+    "ugg-camille-support-26-24"
   ]
 }
