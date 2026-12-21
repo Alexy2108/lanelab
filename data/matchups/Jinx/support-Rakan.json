@@ -24,8 +24,8 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : Rakan tape au contact, ses autos ne te menacent pas. Plumes enchantées (P) lui donne un bouclier qui avale tes roquettes : vise leur ADC quand il avance pour last-hit, pas Rakan.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : avec deux sorts, Rakan a son premier vrai engage, W pour entrer, E pour repartir. Pousse aux roquettes. S'ils passent niveau 2 avant vous, recule.",
+      "Niveau 1 : Rakan tape à 300 de portée, ses autos ne te menacent pas. Plumes enchantées (P) lui donne un bouclier qui avale tes roquettes : vise leur ADC quand il avance pour last-hit, pas Rakan.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Rakan a son premier vrai engage, Entrée triomphale (W) pour entrer, Valse guerrière (E) pour repartir. Pousse aux roquettes. S'ils l'ont avant vous, recule.",
       "Rémige rayonnante (Q) s'arrête sur le premier ennemi touché. Si elle te touche, Rakan et son ADC se soignent quelques secondes plus tard : derrière tes sbires, tu lui retires son poke et ses soins.",
       "Niveau 3 : garde les Pyromâcheurs pour son entrée. Lance-les là où il atterrit : s'il y reste, il est enraciné 1,5 s et ne peut plus repartir vers son ADC avec Valse guerrière."
     ],

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Velkoz",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (49,8 %) : il te poke de plus loin, mais il est fragile et sans dash. Tout tient à Dislocation tectonique (E) : détruite ou esquivée, tu peux entrer.",
+  "keys": [
+    "Garde Tourbillon de lame (W) pour Dislocation tectonique : détruire le projectile annule la projection.",
+    "E détruit, esquivé ou utilisé : un peu moins de 12 s au rang 1. Charge sauvage (E) sur lui, il n'a aucun dash.",
+    "Deux marques de son passif sur toi : recule. Le troisième sort qui te touche explose en dégâts bruts."
+  ],
+  "danger": "Dislocation tectonique (E) : projection et étourdissement de 0,75 s, qui coupent ta ruée et ta Gâchette. Ensuite ses sorts posent trois marques, puis dégâts bruts.",
+  "window": "Dislocation tectonique détruite, esquivée ou utilisée : un peu moins de 12 s au rang 1 sans contrôle dur. Vel'Koz tape à 525 et n'a aucun dash.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Garde l'Arc-bouclier immortel en 3e : son passif et son rayon sur une cible marquée font des dégâts bruts, que la résistance magique ne réduit pas."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 525, toi à 500. Fission du plasma (Q) s'arrête au premier ennemi touché, puis se divise à angle droit : place-toi juste derrière tes sbires, jamais sur le côté de ta vague.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Ouverture de faille (W) pousse vite, avec deux charges. Sors de la ligne dès qu'elle s'ouvre : elle frappe une seconde fois en se refermant.",
+      "Décomposition organique (P) : chaque sort qui te touche pose une marque de 7 s, la troisième explose en dégâts bruts, et ses autos prolongent les marques. À deux marques, sors de sa portée.",
+      "Niveau 3 : Tourbillon de lame (W) détruit Dislocation tectonique (E) en vol, et la projection n'a pas lieu. Lance-le dès qu'il la jette : elle retombe en une demi-seconde. Ne le gaspille pas sur son Q."
+    ],
+    "mid": [
+      "Niveau 6 : Désintégrateur de formes de vie (R), un rayon d'environ 2,5 s qui suit son curseur et ralentit. Avec trois marques sur toi, ses dégâts deviennent bruts. Ton Tourbillon ne bloque pas un rayon : sors de l'axe.",
+      "Pendant qu'il canalise, il ne peut ni bouger ni lancer un autre sort, et il ne peut arrêter son rayon qu'après 1 s. S'il vise ton support et que son E est parti, Charge sauvage (E) sur lui : rien ne coupe ta Gâchette.",
+      "Son combo commence par Dislocation tectonique. Détruis-la ou esquive-la, et tout s'arrête : pas de marques, pas de dégâts bruts, et un peu moins de 12 s pour le tuer.",
+      "Avant un dragon, il poke ton équipe de loin dans la rivière. N'attends pas à mi-vie dans sa portée : c'est leur cible la plus fragile, cherche-le dès que son E est parti."
+    ],
+    "late": [
+      "En teamfight, il cherche E puis rayon sur un groupe. Entre après son E, par le côté, jamais dans l'axe du rayon : il reste planté pendant toute sa canalisation.",
+      "Fragile et sans dash, c'est une cible idéale pour ton premier reset. Garde quand même ton Tourbillon pour son E tant qu'il ne l'a pas lancé."
+    ]
+  },
+  "trading": [
+    "Bon trade : son E vient de partir ou d'être détruit. Charge sauvage sur lui, Panache (Q), auto : il recule à pied, et tu restes sur lui.",
+    "Mauvais trade : rester à mi-distance. Fission du plasma (1050) porte plus loin que ton Panache (950), ses failles s'ajoutent, et la troisième marque explose.",
+    "Fission du plasma ralentit très fort, et son E suit. S'il te ralentit, garde ton Tourbillon pour ce E : c'est là qu'il sert, pas sur le Q.",
+    "Il avance pour ses autos (525) ou pour pousser avec ses failles : il entre à portée de ta Charge sauvage (600). S'il n'a plus son E, entre."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : E détruit par ton Tourbillon ou raté, Vel'Koz avancé. Charge sauvage, Panache, auto : sans dash, il ne fuit qu'à pied ou avec Saut éclair.",
+    "Niveau 6 : son E parti, rang S monté. Charge sauvage et Gâchette sur lui et son ADC. S'il répond par son rayon et que tu n'as pas trois marques, reste sur lui : il est immobile.",
+    "Il canalise son rayon sur ton support, son E déjà parti : il ne peut pas bouger. Charge sauvage sur lui, rang S, Gâchette."
+  ],
+  "enemyPlan": "Vel'Koz veut te poker de plus loin que ton Panache avec Fission du plasma et Ouverture de faille, et poser trois marques pour ses dégâts bruts. Quand tu approches, Dislocation tectonique te projette, puis son ADC et ses sorts suivent. Au 6, il ajoute son rayon pour finir une cible marquée. Sans dash, il compte sur son E pour te garder loin.",
+  "track": [
+    { "key": "E", "why": "Projection qui coupe ta ruée et ta Gâchette. Ton Tourbillon la détruit en vol. Partie : un peu moins de 12 s au rang 1 pour entrer." },
+    { "key": "R", "why": "Rayon de 2,5 s, dégâts bruts sur une cible à trois marques. Il reste immobile en le canalisant. Utilisé : 100 s au rang 1." },
+    { "key": "Q", "why": "Poke qui ralentit très fort et prépare son E. Parti (7 s), avance pour farmer." }
+  ],
+  "mistakes": [
+    "Lancer Tourbillon de lame sur Fission du plasma, puis prendre Dislocation tectonique au milieu de ta Charge sauvage.",
+    "Rester à sa portée avec deux marques : le sort suivant explose en dégâts bruts, et son rayon devient brut aussi.",
+    "Te placer sur le côté de ta vague : son Q se divise à angle droit sur le premier sbire et te touche quand même."
+  ],
+  "quiz": [
+    { "q": "Vel'Koz lance Dislocation tectonique (E) sur toi. Que fais-tu ?", "a": "Tourbillon de lame tout de suite : détruire le projectile annule la projection. Sinon, un pas de côté, elle retombe en une demi-seconde. Ensuite, un peu moins de 12 s au rang 1 pour entrer sur lui." },
+    { "q": "Il canalise son rayon sur ton support et son E est parti. Que fais-tu ?", "a": "Tu entres : pendant la canalisation, il ne peut ni bouger ni lancer un sort. Charge sauvage sur lui, monte le rang S, Gâchette. Évite seulement de rester dans l'axe du rayon." },
+    { "q": "Pourquoi reculer quand tu as deux marques de son passif ?", "a": "La troisième explose en dégâts bruts, et une cible à trois marques prend aussi des dégâts bruts de son rayon. Les marques tombent au bout de 7 s sans sort ni auto de sa part." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-velkoz",
+    "wiki-samira-blade-whirl",
+    "wiki-projectile"
+  ]
+}

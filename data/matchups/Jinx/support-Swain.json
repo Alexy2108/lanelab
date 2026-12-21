@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Swain",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée, bon winrate (54 %) : tout son jeu passe par Capture. Esquivée, il est lent et sans dash. Dès le 6, ne te bats jamais dans son drain.",
+  "keys": [
+    "Capture (E) te dépasse : sors de sa ligne par le côté. C'est le retour de la vague qui enracine, puis il te tire à lui.",
+    "Capture ratée : un peu moins de 12 s au rang 1 sans contrôle dur. Avance, roquettes sur leur ADC, all-in avec ton support.",
+    "Dès le 6, recule hors des 650 d'Incarnation démoniaque (R) et tape aux roquettes : sans champion à drainer, elle s'éteint."
+  ],
+  "danger": "Capture (E) depuis le buisson : 1,5 s d'enracinement, il te tire à lui, puis Œil de l'empire (W) et Poigne mortifère (Q) tombent sans esquive possible et leur ADC finit.",
+  "window": "Capture (E) ratée ou lancée sur la vague : un peu moins de 12 s au rang 1. Après le 6, quand Incarnation démoniaque (R) vient de s'éteindre : 120 s de cooldown.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Rappel mortel à la place des Salutations de Dominik si personne dans ton équipe n'a d'anti-soin : son Incarnation démoniaque le soigne sur chaque champion qu'il draine."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Capture (E). La vague part à 850, plus loin que tes roquettes (625), et depuis un buisson tu ne la vois pas partir. Ne longe pas un buisson sans vision, et last-hit au minigun hors de sa ligne.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, il ajoute Œil de l'empire (W) et tire sa cible enracinée dedans. Pousse aux roquettes pour l'avoir en premier, sinon recule hors de ses 850.",
+      "Placement : tes sbires ne te couvrent pas comme contre un grappin. La vague traverse tout à l'aller et explose au retour sur le premier ennemi touché : derrière tes sbires, c'est toi. Décale-toi sur le côté dès qu'elle part.",
+      "Niveau 3 : Poigne mortifère (Q), un cône de cinq projectiles à 750. Plus tu es près, plus tu en prends. Sous l'enracinement, tu peux encore lancer tes sorts : Pyromâcheurs ! (E) à tes pieds contre leur ADC qui avance, puis Zap ! (W)."
+    ],
+    "mid": [
+      "Niveau 6 : Incarnation démoniaque (R) draine tous les ennemis à 650 autour de lui et le soigne, tant qu'il draine un champion. Ne reste pas dedans pour finir leur ADC : recule, puis tape-le aux roquettes de plus loin.",
+      "Il joue le plus souvent Fatigue (Skill Capped, 26.24) et la garde pour toi pendant son ultime. S'il marche sur toi : Pyromâcheurs sur son chemin, Zap !, recule. Sans dash, il lui faut Capture ou Saut éclair pour te garder dans le drain.",
+      "Œil de l'empire porte à plus de 5 000 et révèle 6 s : il finit une cible qui rentre à bas PV et repère ton jungler. À bas PV sous ta tour, bouge dès que l'œil apparaît : il explose après 1,5 s.",
+      "Dragon : il entre le premier dans la rivière avec son ultime. Ne le suis pas dans le drain. Tape-le aux roquettes depuis l'arrière et garde Pyromâcheurs pour bloquer l'entrée s'il avance sur toi."
+    ],
+    "late": [
+      "En teamfight, il marche au milieu de ton équipe et se soigne sur tous ceux qu'il draine. C'est souvent la cible la plus proche : tape-le aux roquettes à portée max (725 au rang 5, son drain porte à 650), sans avancer dans la zone.",
+      "Sa Capture te vise : enracinement, puis traction de 290 unités vers son drain et son équipe. Saut éclair ne marche pas sous l'enracinement : utilise-le avant le retour de la vague, ou décale-toi dès qu'elle part.",
+      "Quand son ultime s'éteint, il n'a plus de drain pendant près de 2 minutes et aucun dash. S'il traîne devant son équipe : Zap !, Pyromâcheurs sur son chemin, et sa mort relance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Capture (E) en cooldown : il ne lui reste qu'Œil de l'empire (W), lent à exploser, et son cône court. Avance, roquettes sur leur ADC à chaque last-hit, et recule avant le retour de Capture.",
+    "Il avance pour lancer Capture à 850 : roquette sur lui s'il entre dans tes 625, puis pas de côté dès que la vague part. Il tape à 525 et n'a aucun bouclier.",
+    "Trade perdu : rester sur place quand l'œil apparaît sous toi. Il ralentit de 50 % pendant 1,5 s : la Capture qui suit ne s'esquive plus.",
+    "Ton support se fait tirer par Capture : ne le rejoins pas dans le cône de Poigne mortifère (Q). Roquettes sur celui qui avance, Pyromâcheurs ! (E) entre eux et toi."
+  ],
+  "killWindow": [
+    "Capture ratée avant le 6 et leur ADC avancé : suis le contrôle de ton support, Pyromâcheurs sur la cible, Zap !, autos. Swain n'a ni bouclier ni soin à donner, seulement Fatigue s'il l'a prise.",
+    "Swain avance pour Capture sans Saut éclair et ton support le contrôle : Pyromâcheurs sous lui, autos. Avant le 6, sans dash ni drain, il tombe avant de ressortir.",
+    "Après le 6 : attends la fin d'Incarnation démoniaque. Éteinte, il n'a plus de drain pendant près de 2 minutes : c'est là que vous tuez Swain ou son ADC."
+  ],
+  "enemyPlan": "Swain veut te toucher avec Capture, souvent depuis un buisson : enracinement, traction vers lui, Œil de l'empire posé là où il te tire, puis tout le cône de Poigne mortifère pendant que son ADC tape. Au 6, il active Incarnation démoniaque, marche sur toi avec Fatigue et gagne le combat long en se soignant. En teamfight, il avance au milieu de ton équipe.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Prête : hors de sa ligne, buissons sous vision. Ratée : un peu moins de 12 s au rang 1 sans contrôle dur, avance et poke."
+    },
+    {
+      "key": "R",
+      "why": "Active : sors de ses 650, il se soigne sur toi. Éteinte (120 s de cooldown) : il n'a plus que ses sorts, joue en avant."
+    },
+    {
+      "key": "W",
+      "why": "Ralentit de 50 % et révèle 6 s. S'il te touche, Capture suit : sors du cercle avant l'explosion, 1,5 s après l'apparition de l'œil."
+    }
+  ],
+  "mistakes": [
+    "Reculer tout droit quand la vague de Capture te dépasse : elle revient vers Swain et explose sur toi. Décale-toi sur le côté.",
+    "Rester dans Incarnation démoniaque pour finir leur ADC : il se soigne sur toi, Fatigue tombe et le combat long est pour eux.",
+    "Te croire à l'abri derrière tes sbires comme contre un grappin : au retour, la vague touche d'abord ce qui est le plus loin de lui."
+  ],
+  "quiz": [
+    {
+      "q": "La vague de Capture vient de te dépasser sans rien faire. Tu es hors de danger ?",
+      "a": "Non. Elle revient vers Swain et explose sur le premier ennemi touché : 1,5 s d'enracinement, puis il te tire à lui. Décale-toi sur le côté, hors de sa ligne de retour."
+    },
+    {
+      "q": "Niveau 6 : Swain active Incarnation démoniaque et marche sur toi. Que fais-tu ?",
+      "a": "Pyromâcheurs sur son chemin, Zap ! pour le ralentir, et tu recules hors de ses 650 en tapant aux roquettes. Sans champion à drainer, son ultime s'éteint en quelques secondes."
+    },
+    {
+      "q": "Swain rate Capture au niveau 3. Que fais-tu ?",
+      "a": "Tu avances : un peu moins de 12 s au rang 1 sans contrôle dur. Roquettes sur leur ADC, et all-in avec ton support : Swain n'a ni bouclier ni soin pour le protéger."
+    }
+  ],
+  "sources": [
+    "lol-wiki-swain",
+    "wiki-swain-nevermove",
+    "lol-wiki-root",
+    "skill-capped-swain-support-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

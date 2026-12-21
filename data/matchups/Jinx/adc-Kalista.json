@@ -37,14 +37,14 @@
     ],
     "late": [
       "En teamfight, elle saute autour de sa frontline et garde Appel du destin pour lancer ou sauver son support. Joue derrière ta frontline et garde Saut éclair tant que ce sort est prêt.",
-      "Ses sauts suivent ses attaques, ce n'est pas un vrai dash. Quand ton équipe l'atteint, Pyromâcheurs sur elle : enracinée, elle ne saute plus, et ta Super roquette de la mort ! (R) achève si elle fuit."
+      "Chaque saut suit une de ses attaques, et un enracinement les coupe. Quand ton équipe l'atteint, Pyromâcheurs sur elle : elle ne saute plus, et ta Super roquette de la mort ! (R) achève si elle fuit."
     ]
   },
   "trading": [
     "Bon trade : roquette sur elle quand elle avance sur un sbire, un ou deux tirs, puis recule. Elle doit marcher vers toi pour répondre, et son support avec elle.",
     "Mauvais trade : l'échange long au minigun. Elle saute entre chaque tir, ses lances s'empilent et Extirpation les arrache d'un coup en te ralentissant.",
     "Elle t'a planté des lances : recule hors de sa portée sans en prendre de nouvelle. Au bout de 4 s, elles tombent, et tu reviens roquettes d'abord.",
-    "Zap ! quand elle avance pour trader : un ralentissement rend ses sauts plus lents, et ta roquette suivante la touche pendant qu'elle se replace."
+    "Zap ! (W) quand elle avance pour trader : un ralentissement rend ses sauts plus lents, et ta roquette suivante la touche pendant qu'elle se replace."
   ],
   "killWindow": [
     "Avant le 6 : Perforation partie, contrôle de son support utilisé, Kalista engagée vers toi. Zap !, Pyromâcheurs sur son saut, autos : enracinée 1,5 s, elle ne recule plus.",

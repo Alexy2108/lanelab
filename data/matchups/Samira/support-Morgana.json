@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Morgana",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable : Tourbillon de lame (W) détruit Entrave sombre (Q), son seul contrôle avant le 6. Winrate moyen (50,9 %) : une entrave qui passe suffit à te tuer.",
+  "keys": [
+    "Garde Tourbillon de lame pour Entrave sombre. Sans lui, reste derrière un sbire : elle s'arrête au premier ennemi touché.",
+    "Entrave ratée, détruite ou lancée sur ton support : un peu moins de 10 s pour entrer sur elle ou sur son ADC.",
+    "Bouclier noir (E) annule le contrôle de ton support, pas tes dégâts physiques : entre quand même, ou vise l'autre cible."
+  ],
+  "danger": "Entrave sombre (Q) : 2 s de racine au rang 1, ta Charge sauvage (E) bloquée, et leur ADC tape tout ce temps. Au 6, Chaînes spirituelles (R) étourdit après 3 s.",
+  "window": "Entrave sombre partie : un peu moins de 10 s sans contrôle avant le 6. Morgana tape à 450 et n'a aucun dash : à portée de Charge sauvage, c'est une cible facile.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "runesNote": "Purge à la place de Barrière, comme le dit le guide contre Morgana : elle retire la racine d'Entrave sombre et l'étourdissement de ses chaînes.",
+    "summoners": ["flash", "cleanse"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes si leur mid ajoute des contrôles : la ténacité raccourcit sa racine, et ses sorts font des dégâts magiques."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : tu n'as pas encore ton Tourbillon. Entrave sombre (Q) s'arrête au premier ennemi touché : last-hit avec un sbire entre elle et toi, ou juste après l'avoir vue partir.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Tourment ténébreux (W) l'aide à pousser, mais elle n'a aucun engage. Si ton support en a un, suivez-le dès votre niveau 2 sur la cible sans Bouclier noir (E).",
+      "Niveau 3 : Tourbillon de lame (W) détruit l'entrave. Elle vole lentement : lance-le quand elle arrive sur toi, pas quand Morgana lève le bras. Il ne dure que 0,75 s.",
+      "Tourment ténébreux sous tes pieds : sors-en tout de suite, ses dégâts montent avec tes PV manquants. Ne finis jamais un échange dedans."
+    ],
+    "mid": [
+      "Niveau 6 : Chaînes spirituelles (R) s'accroche aux champions proches d'elle, ralentit, puis étourdit après 3 s si tu restes à sa portée (625). Le ralentissement ne coupe pas ta Gâchette, l'étourdissement oui.",
+      "Tu as donc 3 s : lance la Gâchette tout de suite (environ 2 s de tirs), puis sors de sa portée avec une Charge sauvage rechargée ou Saut éclair. Sinon, Purge sur l'étourdissement.",
+      "Bouclier noir dure 5 s et rend sa cible insensible aux contrôles : ton support ne peut pas l'immobiliser, donc ton passif ne saute pas dessus. Attends la fin du bouclier, ou entre sur celui qui ne l'a pas.",
+      "Avant chaque dragon, elle lance son entrave depuis le brouillard de la rivière. Avance derrière ton tank ou une Balise de contrôle, Tourbillon disponible."
+    ],
+    "late": [
+      "En teamfight, elle garde Entrave sombre pour le premier qui plonge et Bouclier noir pour son carry. Attends l'entrave sur un autre, puis Charge sauvage sur ce carry : tes dégâts physiques passent le bouclier.",
+      "Ses chaînes punissent une entrée au milieu de leur équipe. Entre par le côté, sur une cible à plus de 625 de Morgana, ou tue-la d'abord : elle est fragile et sans dash."
+    ]
+  },
+  "trading": [
+    "Bon trade : son entrave vient de partir. Panache (Q), auto, Panache sur Morgana ou sur l'ADC : elle tape à 450, toi à 500, et ton Panache porte à 950.",
+    "Mauvais trade : avancer sans sbire devant toi, ton Tourbillon en cooldown (30 s au rang 1) et ta Purge aussi. Une entrave, et l'ADC te frappe 2 s sans réponse.",
+    "Elle avance pour poser Tourment ténébreux sur ta vague : à ce moment, elle entre dans ta portée. Panache et auto sur elle, elle est fragile.",
+    "Racine pendant ta Gâchette : tes tirs continuent, c'est ta Charge sauvage qui est bloquée. Tire jusqu'au bout tant qu'une cible reste dans ta zone."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : entrave détruite par ton Tourbillon ou ratée, Morgana avancée. Charge sauvage sur elle, Panache, auto : sans dash, elle ne fuit qu'à pied ou avec Saut éclair.",
+    "Niveau 6 : entrave partie, rang S monté. Charge sauvage et Gâchette tout de suite : même si elle lance ses chaînes, tes 2 s de tirs finissent avant l'étourdissement.",
+    "Ton support immobilise une cible sans Bouclier noir : auto (ton passif saute dessus), Charge sauvage, Panache, auto. Bouclier utilisé, 26 s au rang 1 avant le suivant."
+  ],
+  "enemyPlan": "Morgana veut t'immobiliser avec Entrave sombre pour que son ADC te tue pendant la racine. Elle la lance du buisson ou quand tu vas sur un sbire. Elle protège son ADC du contrôle de ton support avec Bouclier noir, pousse avec Tourment ténébreux, et au 6 garde Chaînes spirituelles pour ton entrée : ralentissement, puis étourdissement, qui coupe ta Gâchette.",
+  "track": [
+    { "key": "Q", "why": "Sa racine, 2 s au rang 1. Détruite ou ratée : un peu moins de 10 s sans contrôle en face, c'est ta fenêtre d'entrée." },
+    { "key": "E", "why": "Annule le contrôle de ton support pendant 5 s, pas tes dégâts physiques. Utilisé : 26 s au rang 1 pour suivre un engage allié." },
+    { "key": "R", "why": "Étourdit après 3 s si tu restes à 625 d'elle. Disponible : Gâchette tout de suite, puis sors. Utilisée : 120 s au rang 1." }
+  ],
+  "mistakes": [
+    "Lancer Tourbillon de lame pour farmer ou sur une auto : 30 s au rang 1 sans réponse à son entrave.",
+    "Lancer Tourbillon dès qu'elle lève le bras : l'entrave vole lentement, et tes 0,75 s finissent avant son arrivée.",
+    "Rester au milieu de ses chaînes après ta Gâchette : l'étourdissement tombe au bout de 3 s et son équipe te finit."
+  ],
+  "quiz": [
+    { "q": "Morgana lance Entrave sombre (Q) sur toi au niveau 4. Que fais-tu ?", "a": "Tourbillon de lame quand le projectile arrive sur toi : il le détruit. Ensuite, un peu moins de 10 s sans racine en face : Charge sauvage sur elle ou sur son ADC." },
+    { "q": "Tu plonges au rang S et Morgana lance Chaînes spirituelles (R). Que fais-tu ?", "a": "Gâchette tout de suite : l'étourdissement ne tombe qu'après 3 s, tes tirs durent environ 2 s. Puis sors de sa portée (Charge sauvage rechargée, Saut éclair) ou utilise Purge sur l'étourdissement." },
+    { "q": "Leur ADC est sous Bouclier noir (E). Ton all-in passe-t-il ?", "a": "Tes dégâts physiques oui : il n'absorbe que les dégâts magiques. Mais le contrôle de ton support ne s'applique pas, donc ton passif ne saute pas sur lui. Entre par Charge sauvage, ou vise Morgana." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-morgana",
+    "wiki-cleanse",
+    "lol-wiki-root",
+    "wiki-samira-blade-whirl"
+  ]
+}

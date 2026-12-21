@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Swain",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré, avec un bon winrate pour toi (54,3 %) : Swain est lent et fragile avant le 6. Esquive ou bloque Capture, puis all-in. Au 6, sors de son drain.",
+  "keys": [
+    "Pas de côté ou Tourbillon de lame (W) sur Capture (E) : l'onde enracine au retour, puis il t'attire vers son ADC.",
+    "Capture partie dans le vide : 12 s au rang 1 sans racine ni attraction. C'est ton all-in, sur Swain s'il est devant.",
+    "Après le 6, sors du cercle d'Incarnation démoniaque (R) si le kill ne tombe pas : y rester le soigne."
+  ],
+  "danger": "Capture (E) : l'onde revient, explose sur le premier ennemi touché et enracine 1,5 s autour. Il réactive pour t'attirer : ta ruée est bloquée, ta Gâchette coupée.",
+  "window": "Capture ratée ou détruite : 12 s au rang 1 sans contrôle dur chez Swain. Avant le 6, entre sur lui. Après le 6, vise leur ADC ou attends que son ultime soit en cooldown.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes si leur équipe ajoute des contrôles : ses dégâts sont magiques. Rappel mortel en 3e ou 4e si son ultime le soigne trop en teamfight."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 525, toi à 500. Poigne mortifère (Q) part en cône et fait plus mal de près, quand plusieurs traits te touchent. Farm au Panache (Q) à distance et n'avance pas sur lui tant qu'il l'a.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est Capture (E) puis l'attraction vers son ADC. Si vous l'avez avant eux et que Capture est partie, suis l'engage de ton support sur Swain.",
+      "Capture va jusqu'à 850 sans faire de dégâts, puis revient et explose sur le premier ennemi touché, sbire compris. Te cacher derrière un sbire ne sert à rien : sors de la ligne entre Swain et le bout de son onde.",
+      "Niveau 3 : Tourbillon de lame (W) détruit l'onde de Capture quand elle passe sur toi. Swain n'a pas de dash : sans Capture, il ne lui reste que le ralentissement de son Œil de l'empire (W) et Saut éclair."
+    ],
+    "mid": [
+      "Niveau 6 : Incarnation démoniaque (R) draine les PV dans un cercle de 650 et le soigne tant qu'un champion reste dedans. Ne vide pas ta Gâchette sur Swain uniquement : vise leur ADC, ou recule pour que sa forme s'éteigne.",
+      "Son ultime a 120 s de cooldown, qui démarre au lancement. Une fois la forme finie, Swain redevient une cible lente et sans soin : c'est le moment de forcer le 2v2, une plaque ou le dragon avec ton support.",
+      "Œil de l'empire porte très loin, explose après 1,5 s, ralentit et révèle 6 s. Il le pose sur une cible enracinée ou pour aider un gank : dès qu'il te révèle, recule, son jungler est peut-être en route.",
+      "Si Capture part sur ton support, Swain n'a plus son contrôle : c'est ta fenêtre. Charge sauvage (E) sur leur ADC et Gâchette au rang S pendant que Swain s'occupe de ton support."
+    ],
+    "late": [
+      "En teamfight, Swain marche dans la mêlée sous son ultime et cherche à enraciner plusieurs cibles avec Capture, souvent depuis le brouillard. Monte ton S sur lui à distance, attends Capture, puis entre sur leur backline.",
+      "Sa racine ne coupe pas ta Gâchette, son attraction oui. Capture partie, tire : son drain ne t'arrête pas, et Rappel mortel réduit ses soins si le combat dure."
+    ]
+  },
+  "trading": [
+    "Capture vient de partir dans le vide : avance. Q, auto, Q sur lui ou sur l'ADC. Pendant 12 s au rang 1, il n'a plus que son Œil pour te ralentir.",
+    "Pas de trade au contact quand il a Poigne mortifère : de près, tous les traits touchent. Tape-le au Panache et aux autos à ta portée maximale, puis recule.",
+    "Sous la racine, ta Charge sauvage est bloquée, mais Saut éclair fonctionne : lancé avant sa réactivation, il évite l'attraction. Garde-le si leur ADC n'a pas de quoi te tuer.",
+    "L'Œil de l'empire et l'attraction de Capture lui donnent un fragment d'âme qui le soigne quand ils te touchent. Esquiver ses sorts, c'est aussi lui retirer son sustain de lane."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Capture partie, Swain devant son ADC. Auto, Charge sauvage, Panache, auto sur lui : il n'a pas de dash, et le kill recharge ta Charge sauvage pour aller sur l'ADC.",
+    "Niveau 6 : Capture partie et son ultime en cooldown, ou leur ADC sous mi-vie à portée de ta ruée. Rang S monté, Gâchette pendant la Charge sauvage, Barrière gardée pour la fin du combat."
+  ],
+  "enemyPlan": "Swain veut te toucher avec le retour de Capture, t'attirer vers son ADC et poser son Œil de l'empire sur toi pendant la racine. Entre deux Captures, il te ralentit et te révèle avec l'Œil pour ramasser des fragments d'âme. Au 6, il attend que tu entres : il lance son ultime, draine tout ce qui l'entoure et garde Capture pour couper ta Gâchette.",
+  "track": [
+    { "key": "E", "why": "Racine puis attraction : son seul sort qui coupe ta Gâchette. Partie dans le vide, 12 s au rang 1 pour entrer." },
+    { "key": "R", "why": "Drain et soin dans un cercle de 650 tant qu'il touche un champion. En cooldown (120 s), il redevient fragile." },
+    { "key": "W", "why": "Ralentit et révèle 6 s de très loin. S'il te révèle, attends-toi à un gank ou à une Capture juste derrière." }
+  ],
+  "mistakes": [
+    "Te cacher derrière tes sbires contre Capture : l'onde explose au retour sur le premier ennemi touché et enracine tout autour.",
+    "Lancer la Gâchette alors que Capture est disponible : racine, attraction, et tes tirs sont coupés.",
+    "Rester dans le cercle de son ultime à taper Swain pendant que leur ADC te tire dessus : il se soigne sur toi et le combat tourne."
+  ],
+  "quiz": [
+    { "q": "Swain lance Capture (E) et l'onde te dépasse. Que fais-tu ?", "a": "Tu sors de la ligne par le côté, ou tu lances Tourbillon de lame (W) quand elle passe sur toi. Elle explose au retour sur le premier ennemi touché et enracine 1,5 s autour." },
+    { "q": "Quel sort de Swain coupe ta Gâchette infernale (R) ?", "a": "L'attraction de Capture, quand il réactive le sort sur une cible enracinée. La racine bloque ta Charge sauvage, l'Œil de l'empire ralentit, son ultime draine : aucun des trois ne coupe tes tirs." },
+    { "q": "Niveau 6 : Swain lance Incarnation démoniaque (R) quand tu entres. Tu restes ?", "a": "Seulement si leur ADC meurt dans ta Gâchette. Sinon sors du cercle (650) : sa forme s'éteint quand il ne draine plus de champion, et tant que tu restes, il se soigne sur toi." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-swain",
+    "turbosmurfs-swain-counters-26-21",
+    "mobalytics-swain-support-guide",
+    "wiki-samira-blade-whirl"
+  ]
+}

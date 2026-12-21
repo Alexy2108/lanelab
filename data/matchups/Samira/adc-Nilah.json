@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Nilah",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (48,3 %) : ta portée gagne le début de lane, mais au contact son Voile esquive tes autos et son ultime coupe ta Gâchette. Poke tôt, entre après eux.",
+  "keys": [
+    "Niveaux 1 à 3 : Panache (Q) et auto chaque fois qu'elle avance pour un sbire. Elle tape à 225, toi à 500.",
+    "N'entre pas au contact tant que Voile de liesse (W) est disponible : 2,25 s où toutes tes autos ratent.",
+    "Garde ta Gâchette tant qu'elle a Apothéose (R) : la fin de son ultime t'attire vers elle et coupe tes tirs."
+  ],
+  "danger": "L'all-in au contact avec Voile de liesse (W) et Apothéose (R) disponibles : tes autos ratent 2,25 s, puis son ultime t'attire, coupe ta Gâchette et la soigne.",
+  "window": "Voile fini (26 s au rang 1, comptées après sa fin) et, dès le 6, Apothéose utilisée (110 s au rang 1). Avant ça, trade à distance uniquement : Panache et autos à 500.",
+  "setup": {
+    "runes": "conqueror",
+    "runesNote": "Fatigue à la place de Barrière, comme le dit le guide contre Nilah : lance-la sur elle quand elle te saute dessus, pour casser son all-in.",
+    "summoners": ["flash", "exhaust"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Coques en acier à la place des Jambières gloutonnes : elle tape aux autos. Arc-bouclier immortel en 3e pour tenir son all-in : le core le plus joué contre elle sur Metabot (26.24, peu de parties)."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle doit venir à 225 pour taper un sbire. Panache (Q) et auto à chaque fois, puis recule hors de l'axe de Lame fluide (Q) : elle porte à 600 en ligne et, si elle touche, allonge ses autos pendant 4 s.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son passif lui donne, à elle et à son support, plus d'expérience sur les sbires qu'elle tue. À farm égal, ils ont le niveau 2 avant vous : recule à ce moment.",
+      "Niveau 2 : Torrent (E) la fait foncer sur sa cible, avec deux charges. Garde ta Charge sauvage (E) pour ressortir à travers un sbire, pas pour entrer : au contact, son Voile fait rater tes autos et c'est elle qui gagne.",
+      "Ton avance de lane est réelle : sur Metabot (26.24), Samira mène à l'or à 15 minutes dans ce matchup. Prends cette avance aux sbires, au poke et aux plaques, pas en all-in au corps à corps."
+    ],
+    "mid": [
+      "Niveau 6 : Apothéose (R) tourbillonne 1 s autour d'elle, puis attire tout le monde vers elle et la soigne, elle et ses alliés. L'attraction coupe ta Gâchette : ne la lance pas à sa portée tant qu'elle a son ultime.",
+      "Avec son passif, elle a souvent le niveau 6 avant toi. Regarde son niveau avant chaque trade à la fin du niveau 5 : un all-in à 5 contre 6, tu le perds.",
+      "Son ultime utilisé (110 s au rang 1) et son Voile fini : c'est ton tour. Rang S monté à distance, Charge sauvage sur elle ou sur son support, Gâchette pendant la ruée, Fatigue sur Nilah si elle se retourne sur toi.",
+      "Si elle saute sur ton support, ne viens pas au contact tant qu'elle a Voile et Apothéose. Tape-la au Panache et aux autos à 500, hors de portée de son ultime, et entre une fois les deux partis."
+    ],
+    "late": [
+      "En teamfight, elle plonge dans la mêlée, partage son Voile aux alliés qu'elle touche et lance Apothéose au milieu de ton équipe. Attends cet ultime, puis entre : l'attraction passée, plus rien chez elle ne coupe ta Gâchette.",
+      "Elle te cherche dès que tu tires. Garde Fatigue pour son entrée sur toi, et évite le duel au contact sur une vague de côté tant qu'elle a Voile et ultime : recule à travers un sbire avec Charge sauvage."
+    ]
+  },
+  "trading": [
+    "Elle avance pour un sbire : Panache à 950, auto à 500, puis un pas en arrière. Ne reste pas dans l'axe de sa Lame fluide, qui traverse la vague jusqu'à 600.",
+    "Sa Lame fluide vient de toucher : pendant 4 s, ses autos portent plus loin, plus vite, et frappent en cône. Recule ces 4 s, reviens ensuite.",
+    "Voile de liesse lancé : pendant 2,25 s, tes autos ratent et tu ne peux plus alterner auto et sort pour monter ton style. Recule, laisse-le finir, puis trade : il ne revient que 26 s plus tard au rang 1.",
+    "Tourbillon de lame (W) ne bloque pas ses coups de mêlée. Garde-le pour les projectiles de son support, ou comme coup différent dans ton combo une fois son Voile fini."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : son Voile vient de finir et ton support la contrôle. Auto, Charge sauvage, Panache, auto. Si le Voile est encore actif, attends sa fin avant d'entrer.",
+    "Niveau 6 : Voile fini, Apothéose utilisée, rang S monté. Gâchette pendant ta ruée, Fatigue sur elle : sans ces deux sorts, elle n'a plus ni esquive ni attraction."
+  ],
+  "enemyPlan": "Nilah veut que tu viennes au contact. Elle farme à la Lame fluide, prend ses niveaux plus vite grâce à son passif, puis fonce avec Torrent dès que tu avances. Elle lance Voile de liesse pour faire rater tes autos, puis Apothéose quand tu lances ta Gâchette : l'attraction coupe tes tirs et la soigne pendant que son support te finit.",
+  "track": [
+    { "key": "W", "why": "Fait rater toutes tes autos pendant 2,25 s. Son cooldown démarre à la fin du voile : c'est là que tu peux trade et entrer." },
+    { "key": "R", "why": "Son attraction coupe ta Gâchette et la soigne. Utilisée, tu peux enfin tirer au contact pendant 110 s au rang 1." },
+    { "key": "Q", "why": "Si elle touche, ses autos portent plus loin et frappent en cône pendant 4 s. Recule ces 4 s au lieu de trade." }
+  ],
+  "mistakes": [
+    "Sauter sur elle avec Charge sauvage dès le niveau 2 comme sur un autre ADC : au contact, son Voile fait rater tes autos et ses soins gagnent.",
+    "Lancer la Gâchette alors qu'elle a encore Apothéose : l'attraction coupe tes tirs une seconde plus tard.",
+    "Oublier son passif : elle et son support passent les niveaux 2 et 6 avant vous, et tu prends l'all-in avec un niveau de retard."
+  ],
+  "quiz": [
+    { "q": "Nilah lance Voile de liesse (W) en plein trade. Que fais-tu ?", "a": "Tu recules 2,25 s : toutes tes autos ratent, ton style ne monte plus. Tu reviens quand le voile est fini : son cooldown (26 s au rang 1) ne démarre qu'à ce moment." },
+    { "q": "Rang S, au contact de Nilah, elle a Apothéose (R). Tu lances la Gâchette ?", "a": "Non. Son ultime tourbillonne 1 s puis t'attire vers elle : l'attraction coupe ta Gâchette et elle se soigne. Attends qu'elle l'utilise, ou tire hors de sa portée." },
+    { "q": "Pourquoi Nilah a-t-elle souvent le niveau 2 et le niveau 6 avant toi ?", "a": "Son passif lui donne, à elle et à l'allié le plus proche, de l'expérience en plus quand elle tue un sbire. Vérifie son niveau avant un trade et recule quand elle va en passer un." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "metabot-samira-vs-nilah-26-24",
+    "lol-wiki-nilah",
+    "wiki-nilah-jubilant-veil",
+    "wiki-nilah-apotheosis",
+    "wiki-samira-inferno-trigger"
+  ]
+}

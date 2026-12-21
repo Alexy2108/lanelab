@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Pantheon",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Lane dangereuse des niveaux 2 à 5 : son étourdissement ne s'esquive pas. Mais la partie est pour toi (56,5 %) : tiens à plus de 600 de lui, tu le dépasses.",
+  "keys": [
+    "Assaut martial (W) prêt : reste à plus de 600 de Pantheon. Sort ciblé, il ne s'esquive pas : 1 s d'étourdissement.",
+    "Égide impénétrable (E) levée face à toi : ne tire pas dedans pendant 1,5 s. Recule, ou tape leur ADC.",
+    "W parti : près de 13 s au rang 1. Avance, roquettes sur leur ADC, et recule avant son retour."
+  ],
+  "danger": "Assaut martial (W) : il se rue sur toi, 1 s d'étourdissement, puis Lance astrale (Q) et une auto triple si son passif est chargé. Avec leur ADC, tu meurs dès le niveau 2.",
+  "window": "Assaut martial lancé, sur toi ou sur ton support : près de 13 s au rang 1 sans étourdissement. Égide partie aussi (long cooldown) : all-in sur leur ADC avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il commence avec son passif chargé, donc un premier sort renforcé. Lance astrale (Q) lancée de loin traverse tes sbires, plus faible après le premier touché. Un pas de côté quand il la charge, et roquettes sur lui s'il avance.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : c'est son pic, Assaut martial (W) puis lance. Pousse aux roquettes pour l'avoir avant eux. Sinon, recule à plus de 600 de lui avant qu'il passe niveau 2.",
+      "Niveau 2 : prends Pyromâcheurs ! (E). S'il marche vers toi, lance-les entre vous deux. S'il a déjà sauté, pose-les à tes pieds dès la fin de l'étourdissement : il reste enraciné 1,5 s et tu recules.",
+      "Niveaux 3 à 5 : Égide impénétrable (E) le rend insensible aux dégâts venant de face pendant 1,5 s, tes roquettes comprises. Ne vide pas ta mana dedans : recule, et reprends quand elle tombe."
+    ],
+    "mid": [
+      "Niveau 6 : Météore (R) le fait disparaître, puis retomber de très loin sur une zone, avec un fort ralentissement. Il s'en sert pour roam ou pour revenir derrière toi. S'il manque en lane, ping, et ne pousse pas sans vision.",
+      "Quand il quitte la lane, leur ADC n'a plus d'étourdissement à côté de lui : pousse aux roquettes, prends les plaques avec ton support, et recule avant son retour.",
+      "Sous 20 % de PV, sa lance frappe bien plus fort, et elle traverse les sbires. À bas PV, ne reste pas en lane à portée de lance : rentre à la base.",
+      "Niveau 9 : Flip flap ! est maxé, tes roquettes portent à 725, bien au-delà de ses 600. Tu touches leur ADC sans entrer dans la portée de son saut : c'est là que la lane bascule pour de bon."
+    ],
+    "late": [
+      "En teamfight, il cherche Météore, ou Saut éclair puis Assaut martial, sur toi. Reste derrière ta frontline, et garde Pyromâcheurs et Barrière pour son entrée.",
+      "Il lève l'Égide face à ceux qui le tapent : 1,5 s où tes tirs de face ne lui font rien. Change de cible pendant ce temps, puis reviens sur lui quand elle tombe."
+    ]
+  },
+  "trading": [
+    "Bon trade : son W vient de partir. Roquettes sur leur ADC à chaque last-hit, pousse, puis recule avant la fin des 13 s.",
+    "Mauvais trade : poke leur ADC au minigun avec Pantheon à côté. À 525 de portée, tu entres dans ses 600 : étourdissement, lance, et leur ADC finit.",
+    "Il avance sans son W pour placer une lance : il tape au corps à corps et n'a aucun soin. Roquettes sur lui, il doit reculer ou lever l'Égide.",
+    "Égide levée : recule de quelques pas au lieu de tirer, puis reprends le trade quand elle tombe. Elle a un long cooldown, 22 s au rang 1."
+  ],
+  "killWindow": [
+    "W et Égide partis : leur botlane n'a plus ni étourdissement ni blocage. Avec un support d'engage, suis son contrôle : Pyromâcheurs sur la cible, Zap ! (W), autos.",
+    "Pantheon a sauté sur ton support et reste devant vous : Pyromâcheurs sur lui, autos au minigun. Son saut vient de servir : sans Égide, il prend tout.",
+    "Au 6, il a quitté la lane avec Météore : leur ADC n'a plus de support. Zap !, Pyromâcheurs sur son chemin de retraite, puis Super roquette de la mort ! (R) s'il recule à bas PV."
+  ],
+  "enemyPlan": "Pantheon veut te tuer entre les niveaux 2 et 5. Il charge son passif sur la vague, saute sur toi avec Assaut martial, t'étourdit 1 s, frappe trois fois, envoie sa lance, et lève l'Égide quand tu ripostes. Leur ADC finit. Au 6, il part avec Météore chercher des kills sur d'autres lanes, ou retombe derrière toi quand tu pousses.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Étourdissement ciblé de 1 s, à 600. Prêt : reste hors de portée. Parti : près de 13 s au rang 1 pour trader."
+    },
+    {
+      "key": "E",
+      "why": "Bloque 1,5 s les dégâts venant de face. Levée : ne tire pas dedans. Partie : long cooldown, tes tirs passent."
+    },
+    {
+      "key": "R",
+      "why": "Saut de très loin. Prêt et Pantheon hors de vue : il roam ou retombe derrière toi. Ne pousse pas sans vision."
+    }
+  ],
+  "mistakes": [
+    "Last-hit au minigun à moins de 600 de lui quand son W est prêt : le sort est ciblé, aucun moyen de l'esquiver.",
+    "Vider tes roquettes dans son Égide : 1,5 s de dégâts perdus, et 20 de mana par tir.",
+    "Pousser loin sans vision après son niveau 6 : Météore le fait retomber derrière toi, et tu n'as pas de dash."
+  ],
+  "quiz": [
+    {
+      "q": "Pantheon passe niveau 2 avant toi, la vague est au milieu. Que fais-tu ?",
+      "a": "Tu recules à plus de 600 de lui, quitte à perdre des sbires. Assaut martial est ciblé : 1 s d'étourdissement, sa lance, et leur ADC te finit."
+    },
+    {
+      "q": "Il lève Égide impénétrable face à toi. Tu continues à tirer ?",
+      "a": "Non. Pendant 1,5 s, les dégâts venant de face ne lui font rien. Recule ou tape leur ADC, puis reprends quand elle tombe."
+    },
+    {
+      "q": "Son Assaut martial vient de partir sur ton support. Combien de temps as-tu ?",
+      "a": "Près de 13 s au rang 1 sans étourdissement. Pyromâcheurs sur Pantheon pour le garder sur place, roquettes sur leur ADC, puis recule avant le retour du sort."
+    }
+  ],
+  "sources": [
+    "lol-wiki-pantheon",
+    "lolalytics-jinx-vs-pantheon-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

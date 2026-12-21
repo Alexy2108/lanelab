@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Yasuo",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (47,6 %) : il traverse ta vague pour te sauter dessus et son Mur de vent bloque tous tes tirs. Il frappe au corps à corps : garde la distance.",
+  "keys": [
+    "Mur de vent (W) prêt : ni Zap ! ni Super roquette vers lui, il bloque tous tes tirs 4 s. Parti : long cooldown, tape.",
+    "Ne te tiens pas derrière ta vague : Cercle tranchant (E) passe de sbire en sbire jusqu'à toi. Reste sur le côté.",
+    "Deux Tempête d'acier (Q) touchées chargent sa tornade : sors de sa ligne. Projection, puis Dernier soupir (R) au 6."
+  ],
+  "danger": "Sa tornade, la troisième Tempête d'acier, ou une projection de son support, puis Dernier soupir (R) : tu restes en l'air et Mur de vent (W) bloque ta riposte.",
+  "window": "Mur de vent parti (long cooldown, 25 s au rang 1), bouclier de son passif déclenché puis tombé, pas de tornade chargée : roquettes et minigun sur lui, en reculant.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "exhaust"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il frappe au corps à corps, tes roquettes à 625. Voie du vagabond (P) lui donne un bouclier d'une seconde quand un champion le touche, jauge pleine : une roquette pour le déclencher, attends qu'il tombe, puis tape pour de bon.",
+      "Cercle tranchant (E) le fait traverser n'importe lequel de tes sbires, une fois toutes les 10 s par cible au rang 1. Ta vague est son chemin vers toi : reste sur le côté, loin de tes sbires, pas juste derrière.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : avec Tempête d'acier (Q) et son dash, il saute sur toi dès le niveau 2. Prends Pyromâcheurs ! (E) au niveau 2, et recule s'ils l'ont avant vous.",
+      "Deux Tempête d'acier touchées en 6 s chargent la tornade : elle porte bien plus loin que son coup normal et projette en l'air. Tant qu'elle est chargée, ne reste pas dans sa ligne."
+    ],
+    "mid": [
+      "Niveau 6 : Dernier soupir (R) bondit de loin sur une cible projetée et la garde en l'air. Sa tornade ou le contrôle de son support suffisent : avec Alistar, Nautilus ou Rakan à côté de lui, chaque projection te tue.",
+      "Il saute sur toi : Pyromâcheurs à tes pieds, Fatigue sur lui, puis recule en tirant. Enraciné, il ne peut plus dasher, mais il frappe encore et peut poser son mur : sors de la portée de son épée.",
+      "Son Mur de vent (W) arrête aussi tes Pyromâcheurs en vol. Lance-les de ton côté du mur, à tes pieds ou derrière toi, jamais à travers.",
+      "Niveau 9 : Flip flap ! est maxé, tes roquettes portent à 725. Sans sbire ni allié à traverser, il doit marcher jusqu'à toi : tire et recule. Au dragon, tiens-toi loin de ce qu'il peut traverser."
+    ],
+    "late": [
+      "En teamfight, il attend une projection de son équipe pour lancer Dernier soupir sur plusieurs d'entre vous. Garde tes distances avec ta frontline tant que leurs projections sont prêtes, et Saut éclair pour la tornade.",
+      "Mur de vent coupe 4 s de tes dégâts : ne tire pas dedans. Décale-toi pour que tes tirs ne le traversent pas, ou change de cible. Jamais de Super roquette de la mort ! (R) à travers le mur.",
+      "Il dashe sur tes alliés et tes sbires pour arriver sur toi. Garde les Pyromâcheurs pour lui : à tes pieds quand il arrive, puis tape-le pendant l'enracinement."
+    ]
+  },
+  "trading": [
+    "Bon trade : bouclier déclenché puis tombé, mur parti, pas de tornade chargée. Roquettes sur lui quand il vient last-hit, et recule dès qu'il a un sbire à traverser vers toi.",
+    "Mauvais trade : le laisser arriver sur toi. Son passif augmente ses chances de critique, sa Tempête d'acier revient en 4 s ou moins, et la tornade suit vite.",
+    "Zap ! (W) de face quand son mur est prêt : il peut le bloquer. Garde-le pour le moment où il a dashé sur toi et dépensé son mur : le ralentissement te laisse reculer.",
+    "Sans sbire ni allié entre vous, il doit marcher : c'est là que tu tires sans risque. Un sbire déjà traversé ne lui ressert pas avant 10 s au rang 1."
+  ],
+  "killWindow": [
+    "Mur de vent parti et Yasuo enraciné dans tes Pyromâcheurs : Fatigue sur lui, autos au minigun avec ton support. Sans dash pendant 1,5 s, il prend tout.",
+    "Avec un support d'engage : s'il contrôle Yasuo et que le mur est parti, tous tes tirs passent. Pyromâcheurs sur lui, Zap !, autos.",
+    "Au 6 : il recule à bas PV après un all-in raté. Vérifie son mur, puis Zap ! et Super roquette : sans mur, il ne peut plus la bloquer."
+  ],
+  "enemyPlan": "Yasuo veut arriver sur toi en traversant ta vague, charger sa tornade sur tes sbires, puis te projeter : au 6, Dernier soupir te garde en l'air pendant que son support et lui te finissent. Il pose Mur de vent dès que tu ripostes ou que ton support lance son sort. Avec un support à projection (Alistar, Nautilus, Rakan), il n'a même plus besoin de sa tornade.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Bloque tous tes tirs 4 s et arrête tes Pyromâcheurs en vol. Parti : long cooldown (25 s au rang 1), tout passe."
+    },
+    {
+      "key": "Q",
+      "why": "Deux touches chargent la tornade, qui projette. Chargée : hors de sa ligne, Saut éclair gardé."
+    },
+    {
+      "key": "R",
+      "why": "Bondit sur une cible en l'air et l'y garde. Prêt : chaque projection, la sienne ou celle de son support, te tue."
+    }
+  ],
+  "mistakes": [
+    "Tirer Zap ! ou la Super roquette dans son Mur de vent : 4 s où rien ne passe. Attends qu'il soit parti, ou décale-toi.",
+    "Farmer juste derrière ta vague : chaque sbire est un dash pour lui. Mets-toi sur le côté, loin de tes sbires.",
+    "Lancer les Pyromâcheurs à travers son mur ou pour poke : garde-les pour tes pieds, au moment où il saute sur toi."
+  ],
+  "quiz": [
+    {
+      "q": "Yasuo pose Mur de vent entre vous. Que fais-tu pendant 4 s ?",
+      "a": "Tu ne tires pas dedans : autos, Zap ! et Super roquette sont détruits. Recule, ou décale-toi pour que tes tirs ne traversent pas le mur. Ensuite, long cooldown : 25 s au rang 1."
+    },
+    {
+      "q": "Il a chargé sa tornade et avance vers toi. Quel est le danger ?",
+      "a": "Sa prochaine Tempête d'acier porte loin et projette en l'air. Au 6, Dernier soupir suit et te garde en l'air. Sors de sa ligne, et Saut éclair si elle part de près."
+    },
+    {
+      "q": "Il dashe sur toi à travers un sbire. Quelle est ta réponse ?",
+      "a": "Pyromâcheurs à tes pieds, Fatigue sur lui, recule en tirant. Enraciné 1,5 s, il ne peut plus dasher. Garde Zap ! pour le ralentir quand il repart."
+    }
+  ],
+  "sources": [
+    "lol-wiki-yasuo",
+    "lol-wiki-jinx",
+    "lol-wiki-root",
+    "lolalytics-emerald-plus"
+  ]
+}

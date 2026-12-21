@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Kalista",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (50,7 %) : Kalista gagne l'échange long avec ses lances et ses sauts, toi l'all-in dès que ton support l'immobilise. Trades courts, puis entre.",
+  "keys": [
+    "Trades courts : Panache (Q), auto, recule. Ses lances tombent 4 s après sa dernière auto sur toi, reviens seulement après.",
+    "All-in sur le contrôle de ton support : immobilisée, elle ne saute plus. Auto, Charge sauvage (E), Panache, auto.",
+    "Au 6, garde ta Gâchette pour après Appel du destin (R) : son support atterrit, projette et coupe tes tirs."
+  ],
+  "danger": "L'échange long aux autos : chaque auto plante une lance, Extirpation (E) les arrache toutes et te ralentit. Au 6, Appel du destin (R) projette et coupe ta Gâchette.",
+  "window": "Kalista immobilisée par ton support, ou Appel du destin déjà utilisé (160 s au rang 1). Entre sans lance sur toi, Tourbillon de lame (W) disponible.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Coques en acier à la place des Jambières gloutonnes : elle tape surtout aux autos, et le guide les prévoit contre Kalista."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 525, toi à 500, et saute après chaque auto. Ne réponds pas auto pour auto : farm au Panache (Q, 950 de portée) et recule dès qu'une lance est plantée sur toi.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : Extirpation (E) se recharge quand elle tue un sbire avec, donc elle pousse vite. S'ils y arrivent avant vous, recule derrière ta vague.",
+      "Perforation (Q) s'arrête au premier ennemi touché, sauf si elle le tue : la lance continue et te transfère les lances du sbire. Ne reste pas derrière un sbire presque mort.",
+      "Niveau 3 : Tourbillon de lame (W) détruit ses autos et sa Perforation en vol. Pendant 0,75 s, aucune lance ne se plante : lance-le au milieu de l'all-in, jamais pour farmer."
+    ],
+    "mid": [
+      "Niveau 6 : Appel du destin (R) attire son support à côté d'elle, intouchable jusqu'à 4 s, puis il charge et projette à l'arrivée (1 s au rang 1). Ton Tourbillon ne l'arrête pas, et ta Gâchette est coupée.",
+      "Monte le rang S sur elle, mais garde la Gâchette tant que son support n'a pas atterri. Une fois la projection passée, lance-la : Kalista ne sort de ta zone de tir qu'à petits sauts ou avec Saut éclair.",
+      "Ce même ultime sauve son support de ton all-in : il disparaît au milieu de ton combo. Tant qu'elle a Appel du destin, ta cible est Kalista, pas lui.",
+      "Avec Alistar, Leona, Nautilus ou Rell en face, Appel du destin devient un engage de très loin. Avant chaque dragon, reste loin d'elle tant que cet ultime n'est pas parti."
+    ],
+    "late": [
+      "En teamfight, elle saute autour de sa frontline et garde Appel du destin pour lancer son tank sur ton équipe ou le sauver. Entre après cet ultime, par le côté, rang S déjà monté.",
+      "Elle n'a aucun vrai dash, seulement ses petits sauts après chaque auto. À portée de Charge sauvage (600), tu arrives sur elle d'un coup : Tourbillon sur ses premières lances, puis Gâchette."
+    ]
+  },
+  "trading": [
+    "Bon trade : elle avance pour un sbire, Panache puis auto, et tu recules. Avec une ou deux lances, son Extirpation fait peu : c'est l'empilement qui tue.",
+    "Mauvais trade : rester à échanger des autos. Elle saute hors de tes 500 de portée entre deux attaques, ses lances s'empilent, et Extirpation part quand tu recules.",
+    "Des lances sur toi : sors de sa portée 4 s, elles disparaissent sans nouvelle auto. Si tu reviens avant, l'Extirpation part avec tout l'empilement.",
+    "Sentinelle (W) ajoute des dégâts magiques quand Kalista et son support frappent la même cible : ne prends jamais un coup des deux dans le même échange."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : ton support l'immobilise. Auto (ton passif saute sur elle), Charge sauvage, Panache, auto : immobilisée, elle ne peut plus sauter et tombe vite.",
+    "Niveau 6 : Appel du destin utilisé ou son support déjà retombé, rang S monté. Tourbillon sur ses premières autos, Gâchette au contact, Barrière juste avant son Extirpation.",
+    "Extirpation lancée sans rien tuer : elle ne se recharge pas tout de suite. Ses nouvelles lances ne peuvent pas être arrachées pendant ce temps, c'est un bon moment pour entrer."
+  ],
+  "enemyPlan": "Kalista veut l'échange long avec son support : chaque auto plante une lance, elle saute hors de ta portée entre deux attaques, Sentinelle ajoute des dégâts quand ils frappent la même cible, puis Extirpation arrache tout et te ralentit. Elle pousse vite pour le niveau 2. Au 6, elle lance son support sur toi avec Appel du destin, ou le retire de ton all-in.",
+  "track": [
+    { "key": "R", "why": "Son support atterrit en projetant et coupe ta Gâchette. Utilisé, 160 s au rang 1 : ton all-in ne peut plus être interrompu par ce saut." },
+    { "key": "E", "why": "Arrache toutes ses lances et te ralentit, se recharge si elle tue avec. Compte tes lances avant de rester dans un échange." },
+    { "key": "Q", "why": "Son poke, 9 s. Elle traverse un sbire tué et te transfère ses lances. Partie, avance pour farmer et trader." }
+  ],
+  "mistakes": [
+    "Rester dans l'échange d'autos : elle saute, ses lances s'empilent, et l'Extirpation te tue quand tu recules enfin.",
+    "Lancer la Gâchette quand son support vient de disparaître dans Appel du destin : il atterrit, te projette, et tes tirs s'arrêtent.",
+    "All-in son support au 6 : Kalista le rend intouchable avec son ultime, et tu restes sans Charge sauvage devant eux deux."
+  ],
+  "quiz": [
+    { "q": "Tu as trois lances de Kalista sur toi et elle continue de taper. Que fais-tu ?", "a": "Tu sors de sa portée. Les lances disparaissent 4 s après sa dernière auto. Rester, c'est lui offrir une Extirpation (E) plus forte à chaque lance, avec un ralentissement." },
+    { "q": "Niveau 6, rang S monté sur Kalista, son support disparaît d'un coup. Tu lances la Gâchette ?", "a": "Non. C'est Appel du destin (R) : il revient en chargeant et projette à l'arrivée, ce qui coupe tes tirs. Attends son atterrissage, puis lance la Gâchette." },
+    { "q": "Que détruit ton Tourbillon de lame (W) contre Kalista ?", "a": "Ses autos et sa Perforation (Q) en vol : pendant 0,75 s, aucune lance ne se plante. Il ne retire pas les lances déjà plantées et n'arrête pas son support lancé par Appel du destin." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "mobafire-samira-s13-comments",
+    "lolalytics-emerald-plus",
+    "lol-wiki-kalista",
+    "wiki-samira-blade-whirl"
+  ]
+}

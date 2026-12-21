@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Morgana",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Tout tient à Entrave sombre : derrière tes sbires, elle rate. Bouclier noir annule Zap ! et tes pièges. Winrate un peu au-dessus de ta moyenne (53,9 %).",
+  "keys": [
+    "Reste derrière tes sbires : Entrave sombre (Q) s'arrête au premier ennemi touché. Enracinement de 2 s au rang 1.",
+    "Entrave ratée : près de 10 s pour avancer. Roquettes sur Morgana ou sur leur ADC, puis reviens derrière ta vague.",
+    "Ni Zap ! (W) ni Pyromâcheurs ! (E) sur une cible sous Bouclier noir (E) : il bloque ralentissement et enracinement."
+  ],
+  "danger": "Entrave sombre (Q) : 2 s d'enracinement au rang 1, sans Saut éclair possible. Tourment ténébreux (W) tombe sous tes pieds et leur ADC vide tout sur toi.",
+  "window": "Entrave ratée : près de 10 s sans enracinement, roquettes sur eux. Bouclier noir parti (long cooldown, 26 s au rang 1) : Zap ! et Pyromâcheurs passent, all-in.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 450, tes roquettes à 625. Garde un sbire entre elle et toi contre Entrave sombre (Q), et roquette sur elle quand elle avance pour une auto.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Tourment ténébreux (W) sur ta vague la pousse vite, pousse aux roquettes aussi. Si la zone tombe sous tes pieds, sors-en : elle frappe plus fort à bas PV.",
+      "Derrière tes sbires, l'entrave ne te touche pas. Le risque vient quand ta vague meurt ou quand Morgana se décale sur le côté pour trouver une ligne libre : bouge avec elle pour garder un sbire entre vous.",
+      "Niveau 3 : Bouclier noir (E) rend sa cible insensible aux contrôles tant qu'il tient, 5 s au plus. Il n'absorbe que les dégâts magiques : tes autos ne le cassent pas, et Zap ! (W) comme Pyromâcheurs ! (E) n'ont plus aucun effet de contrôle."
+    ],
+    "mid": [
+      "Niveau 6 : Chaînes spirituelles (R) te lie dès qu'elle arrive près de toi, souvent au Saut éclair. Tu avances moins vite, et au bout de 3 s le lien étourdit (1,5 s au rang 1) si tu restes dans sa portée.",
+      "Elle te lie : Pyromâcheurs entre elle et toi, puis marche à l'opposé. Enracinée, elle ne te suit plus et tu sors de la portée du lien. Si elle porte son Bouclier noir, les pièges ne la tiennent pas : Saut éclair.",
+      "Dragon : elle lance l'entrave depuis le brouillard de la rivière. Avance derrière ton support ou ton jungler : le sort s'arrête sur le premier touché.",
+      "Niveau 9 : Flip flap ! est maxé, tes roquettes portent à 725. Tu la poke sur les plaques sans approcher de son ultime. Son entrave porte plus loin : garde quand même des sbires devant toi."
+    ],
+    "late": [
+      "En teamfight, elle cherche une entrave sur toi depuis le brouillard, ou entre au Saut éclair avec Chaînes spirituelles et un Sablier de Zhonya. Reste derrière ta frontline, à distance de tes alliés.",
+      "Bouclier noir protège leur carry de l'engage de ton équipe. Tape le plus proche et garde Zap ! et Pyromâcheurs pour le moment où le bouclier est tombé : avant, ils ne font que des dégâts."
+    ]
+  },
+  "trading": [
+    "Entrave lancée et ratée : près de 10 s. Avance, roquettes sur Morgana, qui ne se soigne qu'en touchant avec ses sorts, ou sur leur ADC à son last-hit.",
+    "Entrave prête : last-hit au minigun derrière tes sbires. Roquettes seulement quand un sbire en bonne santé reste sur la ligne entre elle et toi.",
+    "Elle pose Tourment ténébreux sur toi : sors de la zone au lieu de continuer à taper. Les dégâts montent avec tes PV manquants, et elle se soigne dessus.",
+    "Leur ADC sous Bouclier noir : ne dépense ni Zap ! ni Pyromâcheurs pendant ces 5 s. Tes autos passent, mais il ne sera ni ralenti ni enraciné."
+  ],
+  "killWindow": [
+    "Entrave ratée et Bouclier noir parti : leur botlane n'a plus ni contrôle ni protection. Avec un support d'engage, suis son contrôle : Pyromâcheurs sur la cible, Zap !, autos.",
+    "Morgana avance sans son entrave : elle n'a aucun dash. Zap !, Pyromâcheurs sur son chemin de retraite, autos. Si elle pose le bouclier sur elle, tourne tes autos vers leur ADC, qui n'en a plus.",
+    "Au 6 : une cible recule à bas PV sous Bouclier noir. Ta Super roquette de la mort ! (R) fait des dégâts physiques : le bouclier ne l'absorbe pas."
+  ],
+  "enemyPlan": "Morgana veut une entrave sur toi : elle se décale pour trouver la ligne sans sbire, ou attend que ta vague meure. Si elle touche, elle pose sa zone sous tes pieds et leur ADC tape pendant 2 s. Elle garde Bouclier noir pour annuler l'engage de ton support ou tes pièges. Au 6, elle entre au Saut éclair avec son ultime pour t'étourdir au milieu d'eux.",
+  "track": [
+    {
+      "key": "Q",
+      "why": "Enracine 2 s au rang 1 et s'arrête sur tes sbires. Ratée : près de 10 s pour avancer et poke."
+    },
+    {
+      "key": "E",
+      "why": "Bloque Zap ! et Pyromâcheurs sur sa cible, 5 s au plus. Parti : long cooldown, 26 s au rang 1, pour ton all-in."
+    },
+    {
+      "key": "R",
+      "why": "Lien, puis étourdissement au bout de 3 s. Prêt : garde Pyromâcheurs et Saut éclair pour sortir de sa portée."
+    }
+  ],
+  "mistakes": [
+    "Sortir de derrière tes sbires pour un last-hit aux roquettes alors que son entrave est prête.",
+    "Lancer Zap ! et Pyromâcheurs sur leur ADC sous Bouclier noir : ni ralentissement ni enracinement, et 24 s sans pièges au rang 1.",
+    "Rester dans Tourment ténébreux pour finir un trade : la zone frappe plus fort à mesure que tes PV baissent."
+  ],
+  "quiz": [
+    {
+      "q": "Morgana rate Entrave sombre au niveau 3. Que fais-tu ?",
+      "a": "Tu avances : près de 10 s sans enracinement. Roquettes sur elle ou sur leur ADC, pousse la vague, puis reviens derrière tes sbires avant le retour du sort."
+    },
+    {
+      "q": "Ton support attrape leur ADC, Morgana lui met Bouclier noir. Lances-tu Zap ! et Pyromâcheurs ?",
+      "a": "Non. Tant que le bouclier tient, 5 s au plus, il n'est ni ralenti ni enraciné, et seuls les dégâts magiques l'entament. Tape aux autos et garde tes sorts pour après."
+    },
+    {
+      "q": "Niveau 6 : elle te lie avec Chaînes spirituelles. Comment éviter l'étourdissement ?",
+      "a": "Sors de la portée du lien avant 3 s. Pyromâcheurs entre elle et toi, puis marche à l'opposé : enracinée, elle ne suit plus. Si elle porte son bouclier, Saut éclair."
+    }
+  ],
+  "sources": [
+    "lol-wiki-morgana",
+    "lol-wiki-root",
+    "lol-wiki-jinx",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

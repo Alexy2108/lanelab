@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Yasuo",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (49,2 %) : tu gagnes souvent l'or de lane, lui la suite. Son Mur de vent (W) bloque tes balles et ta Gâchette, ton Tourbillon détruit sa tornade.",
+  "keys": [
+    "Garde Tourbillon de lame (W) pour la tornade de Tempête d'acier (Q) : détruite, pas de projection ni de Dernier soupir.",
+    "Mur de vent posé : bats-toi au contact. À moins de 200, tes autos et ton Panache sont des coups d'épée, il ne les bloque pas.",
+    "Gâchette seulement quand sa tornade vient de partir et que son mur n'est pas entre ta cible et toi."
+  ],
+  "danger": "Tornade de Tempête d'acier (Q) ou projection de son support, puis Dernier soupir (R) : tu restes en l'air, Gâchette coupée. Et Mur de vent (W) bloque tes tirs 4 s.",
+  "window": "Mur de vent utilisé (25 s au rang 1) et tornade partie : tes balles passent, rien chez lui ne coupe ta Gâchette. Il lui faut deux Q touchés pour une autre tornade.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il frappe à 175, toi à 500. Chaque sbire qu'il vient prendre t'offre une auto et un Panache (Q). Voie du vagabond (P) lui donne un bouclier d'une seconde, rechargé en marchant : déclenche-le d'une auto, puis tape.",
+      "Cercle tranchant (E) le fait traverser tes sbires un par un jusqu'à toi, et il ne peut pas reprendre la même cible avant 10 s au rang 1. Tiens-toi sur le côté de ta vague, pas juste derrière.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Q et E, il plonge dès le niveau 2, surtout avec un support qui projette. S'ils y arrivent avant vous, recule : tu n'as pas encore ton Tourbillon.",
+      "Niveau 3 : deux Tempête d'acier (Q) touchées en 6 s, sur toi ou sur tes sbires, chargent sa tornade. Tourbillon de lame (W) la détruit en vol : garde-le pour elle, et sors de sa ligne quand elle est chargée."
+    ],
+    "mid": [
+      "Niveau 6 : Dernier soupir (R) bondit jusqu'à 1400 sur une cible projetée, la garde en l'air et coupe ta Gâchette. Sans tornade, pas d'ultime, sauf si son support te projette : surveille aussi son sort d'engage.",
+      "Mur de vent (W) arrête pendant 4 s tout projectile qui le traverse : tes autos à distance, la balle de ton Panache et les tirs de ta Gâchette. Passe de son côté avec Charge sauvage (E), ou attends la fin du mur.",
+      "Au contact, tout ton kit touche : auto à l'épée, Panache, Tourbillon, Charge sauvage. Monte le rang S sur lui pendant qu'il plonge, puis lance la Gâchette une fois sa tornade partie.",
+      "Il a besoin d'un sbire ou d'un champion à traverser pour t'atteindre. Quand il n'y a rien entre vous, il doit marcher sous tes autos : c'est le moment de reculer en tapant."
+    ],
+    "late": [
+      "En teamfight, il attend une projection de son équipe pour Dernier soupir, et pose Mur de vent devant ses carries au moment de ta Gâchette. Entre après le mur, ou du même côté que ta cible.",
+      "Son passif double ses chances de critique : il monte en puissance vite. Ne reste jamais dans sa ligne quand sa tornade est chargée et ton Tourbillon en cooldown (30 s au rang 1)."
+    ]
+  },
+  "trading": [
+    "Bon trade : il traverse ta vague pour venir sur toi. Auto à l'épée, Panache, auto, et tes sbires le tapent aussi. Recule quand il a deux cumuls de Tempête d'acier.",
+    "Mauvais trade : tirer de loin dans son Mur de vent. Quatre secondes de tirs perdus, pendant que lui continue de frapper au corps à corps.",
+    "Tornade chargée (deux cumuls, 6 s) : sors de sa ligne, ou tiens ton Tourbillon pour elle. Une fois détruite, il lui faut deux nouveaux coups touchés pour la refaire.",
+    "Il vient de te traverser avec Cercle tranchant : pendant 10 s au rang 1, il ne peut plus le relancer sur toi, seulement sur un sbire ou sur ton support."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : tornade détruite par ton Tourbillon, Yasuo au milieu de ta vague. Charge sauvage, auto à l'épée, Panache, auto : au contact, son Mur de vent ne bloque rien.",
+    "Niveau 6 : tornade partie, rang S monté sur lui. Gâchette du même côté du mur que lui, Barrière pour tenir pendant tes tirs. Vérifie d'abord que son support n'a pas de projection disponible.",
+    "Ton support l'étourdit : auto (ton passif saute sur lui), Charge sauvage, Panache, auto. Pendant l'étourdissement, ni dash ni Mur de vent."
+  ],
+  "enemyPlan": "Yasuo veut te tomber dessus par ta vague : Cercle tranchant de sbire en sbire, Tempête d'acier au contact, deux touches pour charger sa tornade, puis la projection et Dernier soupir. Avec un support qui projette, il n'a même pas besoin de sa tornade. Son bouclier absorbe ton premier coup, et Mur de vent bloque tes balles et ta Gâchette quand tu ripostes.",
+  "track": [
+    { "key": "Q", "why": "Deux touches en 6 s chargent la tornade, qui projette et ouvre son ultime. Ton Tourbillon la détruit. Chargée : sors de sa ligne." },
+    { "key": "W", "why": "Bloque 4 s tes balles et les tirs de ta Gâchette. Utilisé : 25 s au rang 1 où tout passe, même à distance." },
+    { "key": "R", "why": "Bondit sur une cible projetée et coupe ta Gâchette. Disponible : toute projection, la sienne ou celle de son support, te coûte le fight." }
+  ],
+  "mistakes": [
+    "Lancer la Gâchette quand il a deux cumuls de Tempête d'acier : tornade, projection, tirs coupés, puis Dernier soupir.",
+    "Tirer à distance dans son Mur de vent au lieu d'aller au contact ou d'attendre 4 s.",
+    "Utiliser Tourbillon de lame pour les dégâts : 30 s au rang 1 sans réponse à sa tornade."
+  ],
+  "quiz": [
+    { "q": "Rang S monté, Yasuo a deux cumuls de Tempête d'acier (Q). Tu lances la Gâchette ?", "a": "Non : sa tornade te projette, coupe tes tirs et ouvre Dernier soupir. Fais-la partir d'abord, détruite par ton Tourbillon ou esquivée, puis tire : il lui faut deux nouveaux coups touchés pour la recharger." },
+    { "q": "Il pose Mur de vent (W) entre vous. Comment continuer à faire des dégâts ?", "a": "Au contact : à moins de 200, tes autos sont des coups d'épée, et ton Panache aussi. Ou traverse le mur avec Charge sauvage : il ne bloque que les projectiles qui le traversent, pas toi." },
+    { "q": "Que détruit ton Tourbillon de lame (W) chez Yasuo ?", "a": "Sa tornade, la troisième Tempête d'acier : c'est un projectile. Sans elle, pas de projection, donc pas de Dernier soupir, sauf si son support te projette." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "mobalytics-samira-vs-yasuo-26-24",
+    "lol-wiki-yasuo",
+    "wiki-yasuo-sweeping-blade",
+    "wiki-samira-inferno-trigger",
+    "wiki-samira-daredevil-impulse",
+    "wiki-samira-flair",
+    "wiki-samira-blade-whirl"
+  ]
+}

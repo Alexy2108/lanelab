@@ -5,14 +5,14 @@
   "role": "adc",
   "patch": "26.24",
   "difficulty": 4,
-  "verdict": "Lane difficile : il pousse et poke, et Champ gravitationnel (W) punit ton entrée. Winrate sous ta moyenne (48 %, peu de parties). Sans W, il n'a aucune fuite.",
+  "verdict": "Lane difficile : il pousse, poke, et Champ gravitationnel (W) punit ton entrée. Winrate sous ta moyenne (48 %, peu de parties). Sans W, il n'a aucun dash.",
   "keys": [
     "N'entre qu'une fois Champ gravitationnel parti : posé sous toi, il ralentit, puis étourdit 1,5 s si tu restes dedans.",
     "Siphonnage (Q) parti sur un sbire : plus de bouclier ni d'auto renforcée. Sors d'Embuscade (Q) sur lui et trade.",
-    "Au 6, garde Panique (R) pour après son W : il n'a aucun dash, et il ne sort plus de tes 850 de portée."
+    "Au 6, garde Panique (R) pour après son W : sans dash, il ne fuit tes 850 de portée qu'à pied ou avec Saut éclair."
   ],
   "danger": "Champ gravitationnel (W) sous toi pendant ton entrée : il te ralentit, puis t'étourdit 1,5 s si tu restes dedans. Son support et Tempête arcanique (R) suivent.",
-  "window": "Champ gravitationnel lancé : 17 s au rang 1 sans contrôle. Sors d'Embuscade (Q) à son contact : il tape à 525, toi à 550, et il n'a aucun dash.",
+  "window": "Champ gravitationnel lancé : 17 s au rang 1 sans contrôle dur. Sors d'Embuscade (Q) à son contact : il tape à 525, toi à 550, et il n'a aucun dash.",
   "setup": {
     "runes": "press-the-attack",
     "summoners": ["flash", "barrier"],
@@ -24,11 +24,11 @@
       "Niveau 1 : Embuscade (Q). Il tape à 525, toi à 550. Siphonnage (Q) est ciblé à 600 de portée : il te touche dès que tu avances pour un sbire, et son auto renforcée suit. Farme au bout de ta portée.",
       "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux et Siphonnage parti : sors d'Embuscade sur Viktor, autos, Contamination (E).",
       "Dès qu'il a Champ gravitationnel (W), il le garde pour ton entrée. La zone s'active 0,75 s après le lancer : sors par le bord le plus proche dès que tu la vois, avant de taper.",
-      "Rayon Hextech (E) traverse toute ta vague et pousse : il te poke en même temps. Ne reste pas aligné avec ses sbires, et recall sur une vague poussée pour ne pas perdre tes plaques."
+      "Rayon Hextech (E) traverse toute ta vague et pousse : il te poke en même temps. Ne te place pas dans l'alignement de ses sbires, et rappelle sur une vague poussée pour ne pas perdre tes plaques."
     ],
     "mid": [
       "Niveau 6 : Tempête arcanique (R), 700 de portée et 120 s au rang 1. Si elle touche un champion, elle suit le plus proche pendant 6,5 s. Sors de la zone dès qu'elle tombe, ne finis pas ton trade dedans.",
-      "Ton 6 : Embuscade par le flanc, Panique (R) à 850 de portée une fois son W parti. Sans dash, il ne sort pas de ta portée, et Dose de venin (W) le ralentit encore.",
+      "Ton 6 : Embuscade par le flanc, Panique (R) à 850 de portée une fois son W parti. Sans dash, il ne fuit qu'à pied ou avec Saut éclair, et Dose de venin (W) le ralentit encore.",
       "Chaque sbire qu'il tue lui donne un fragment, un kill sur toi 20 d'un coup. À 100, il améliore un sort. Ne lui offre pas de kill, et ne le laisse pas farmer seul pendant ton roam.",
       "Dragons : il pose Champ gravitationnel à l'entrée de la rivière. Arrive sous Embuscade par un autre chemin, laisse partir son W sur ta frontline, puis sors sur lui."
     ],
@@ -51,7 +51,7 @@
   "track": [
     {
       "key": "W",
-      "why": "Ralentit, puis étourdit qui reste dans la zone. Disponible, pas d'entrée. Lancé, 17 s au rang 1 sans contrôle : c'est ton moment."
+      "why": "Ralentit, puis étourdit qui reste dans la zone. Disponible, pas d'entrée. Lancé, 17 s au rang 1 sans contrôle dur : c'est ton moment."
     },
     {
       "key": "R",
@@ -70,7 +70,7 @@
   "quiz": [
     {
       "q": "Viktor pose Champ gravitationnel (W) sous toi pendant ton entrée. Que fais-tu ?",
-      "a": "Tu sors de la zone par le bord le plus proche avant de taper : y rester t'étourdit 1,5 s. Ensuite, il n'a plus de contrôle pendant 17 s au rang 1 : reviens sur lui."
+      "a": "Tu sors de la zone par le bord le plus proche avant de taper : y rester t'étourdit 1,5 s. Ensuite, son W a 17 s de cooldown au rang 1 : il n'a plus de contrôle dur, reviens sur lui."
     },
     {
       "q": "Niveau 2, quand lancer ton trade ?",
@@ -81,5 +81,5 @@
       "a": "Un kill lui donne 20 fragments d'un coup, un sbire seulement 1. À 100 fragments, il améliore un sort, et son W amélioré fait ralentir tous ses autres sorts."
     }
   ],
-  "sources": ["lolalytics-emerald-plus", "lol-wiki-viktor"]
+  "sources": ["lolalytics-emerald-plus", "lol-wiki-viktor", "wiki-viktor-gravity-field", "wiki-viktor-arcane-storm"]
 }

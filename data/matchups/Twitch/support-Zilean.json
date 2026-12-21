@@ -12,7 +12,7 @@
     "Marque de Retour temporel (R) sur ta cible : change de cible ou attends 5 s. Sinon elle revit, et ta Panique (R) est perdue."
   ],
   "danger": "Dès le niveau 2, une deuxième Bombe à retardement (Q) relancée par Retour rapide (W) fait exploser la première sur toi et t'étourdit. Son ADC enchaîne.",
-  "window": "Bombes et Retour rapide partis : sors d'Embuscade (Q) sur Zilean, fragile et sans dash. Distorsion temporelle (E) partie aussi : 15 s sans ralentissement.",
+  "window": "Bombes et Retour rapide (W) partis : sors d'Embuscade (Q) sur Zilean, fragile et sans dash. Distorsion temporelle (E) partie aussi : plus rien ne te ralentit.",
   "setup": {
     "runes": "lethal-tempo-domination",
     "runesNote": "Zilean est un support mage fragile, sans dash : Ruée offensive ajoute des dégâts bruts à ta sortie d'Embuscade et le punit dès qu'il se place mal.",
@@ -25,7 +25,7 @@
       "Niveau 1 : Embuscade (Q). Il tape à 550 comme toi, et Retour rapide (W) ne se prend pas au niveau 1 : une seule bombe, donc pas d'étourdissement. Pousse avec ton support et mets-lui la pression.",
       "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième. S'il prend Retour rapide au 2, deux bombes d'affilée deviennent possibles : respecte-les dès ce niveau.",
       "Bombe à retardement (Q) se colle sur l'ennemi qu'elle touche, sbire compris, puis explose 3 s après autour de lui. Ne reste pas au contact d'un sbire ou d'un allié qui porte une bombe.",
-      "Distorsion temporelle (E) ralentit fort pendant 2,5 s, ou accélère son ADC. S'il la lance sur toi, ne poursuis pas : recule, elle a 15 s de cooldown."
+      "Distorsion temporelle (E) ralentit fort pendant 2,5 s, ou accélère son ADC. S'il la lance sur toi, ne poursuis pas : recule. Elle a 15 s de cooldown, 10 de moins s'il la relance avec Retour rapide."
     ],
     "mid": [
       "Niveau 6 : Retour temporel (R) marque un allié 5 s. S'il subit des dégâts mortels, il passe 3 s invulnérable puis revit avec des PV. Il ne meurt pas : pas de reset d'Embuscade.",
@@ -52,7 +52,7 @@
   "track": [
     {
       "key": "Q",
-      "why": "Deux bombes sur la même cible : étourdissement autour d'elle. Parties toutes les deux, il ne peut plus t'arrêter."
+      "why": "Deux bombes sur la même cible : étourdissement autour d'elle. Parties toutes les deux, il n'a plus d'étourdissement."
     },
     {
       "key": "R",
@@ -64,7 +64,7 @@
     }
   ],
   "mistakes": [
-    "Rester près de ton support avec une bombe sur toi : l'explosion le touche, et une deuxième bombe vous étourdit tous les deux.",
+    "Rester près de ton support avec une bombe sur toi : l'explosion le touche, et une deuxième bombe étourdit ton support en même temps que toi.",
     "Lancer Panique sur une cible marquée par Retour temporel : elle revit après 3 s, et tu n'as plus d'ultime.",
     "Courir après son ADC accéléré par Distorsion temporelle : tu sors de ta lane, loin de ton support, face à ses bombes."
   ],

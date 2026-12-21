@@ -7,12 +7,12 @@
   "difficulty": 4,
   "verdict": "Lane difficile : son Rayon Hextech porte plus loin que tes roquettes et son champ t'étourdit. Winrate bas (46,6 %) : farm, survis, punis chaque W raté.",
   "keys": [
-    "Sors du Champ gravitationnel (W) dès qu'il apparaît, par le bord le plus proche : il s'arme en 0,75 s puis t'étourdit.",
-    "Ne farme pas aligné derrière ta vague : son Rayon Hextech (E) traverse les sbires et te touche derrière eux.",
+    "Sors du Champ gravitationnel (W) dès qu'il apparaît, par le bord le plus proche : armé en 0,75 s, il étourdit si tu y restes.",
+    "Ne farme pas dans l'axe de ta vague : son Rayon Hextech (E) traverse les sbires et te touche derrière eux.",
     "Champ gravitationnel lancé et pas de Saut éclair : il n'a aucun dash. Suis ton support, Zap ! (W), Pyromâcheurs ! (E)."
   ],
   "danger": "Champ gravitationnel (W) sous toi après un contrôle de son support : il te ralentit, tu restes dedans, 1,5 s d'étourdissement, puis Rayon Hextech et Siphonnage.",
-  "window": "Champ gravitationnel (W) lancé : 17 s de cooldown au rang 1, et il le monte en dernier. Sans dash ni Saut éclair, il ne sort pas de Zap ! (W) et des Pyromâcheurs ! (E).",
+  "window": "Champ gravitationnel (W) lancé : 17 s de cooldown au rang 1, monté en dernier. Il n'a aucun dash : avec ton support, Zap ! (W) puis Pyromâcheurs ! (E) sur son chemin.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -25,24 +25,24 @@
   },
   "phases": {
     "early": [
-      "Niveau 1 : tes roquettes portent à 625, son Siphonnage (Q) ciblé à 600, son auto à 525 comme ton minigun. Roquette sur lui quand il avance pour un sbire, puis recule hors de ses 600.",
-      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Il monte le Rayon Hextech (E) en premier : ce rayon part d'un point devant lui et file encore loin derrière ta vague.",
-      "Niveau 3 : il a le Champ gravitationnel (W). Garde les Pyromâcheurs ! (E) pour bloquer l'engage de son support, et sors du champ dès qu'il s'allume : il s'arme en 0,75 s.",
+      "Niveau 1 : il prend le Rayon Hextech (E), qui traverse ta vague : sors de l'axe de tes sbires. Tes roquettes portent à 625, son auto à 525 comme ton minigun : roquette sur lui quand il avance pour un sbire.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Au 2, il ajoute Siphonnage (Q), ciblé à 600 : un bouclier pour lui, puis une auto renforcée. Recule hors de ses 600 après ta roquette.",
+      "Niveau 3 : il a le Champ gravitationnel (W). Garde les Pyromâcheurs ! (E) pour bloquer l'engage de son support, et sors du champ dès qu'il s'allume : armé en 0,75 s, il étourdit qui y reste environ une seconde de plus.",
       "Chaque sbire qu'il tue lui donne un fragment, chaque kill 20, et 100 fragments améliorent un sort. Ne lui donne pas le premier sang. Premier retour sur une vague poussée, avec une Balise de contrôle."
     ],
     "mid": [
       "Niveau 6 : sa Tempête arcanique (R) suit le champion le plus proche qu'elle touche et frappe chaque seconde pendant 6,5 s. Arrête de trader, recule vers ton support ou ta tour, et garde Barrière pour elle.",
-      "Son ultime a 120 s de cooldown au rang 1. Lancée sur la vague ou sur ton support, il ne l'a plus pendant deux minutes : c'est le moment de l'all-in avec ton support.",
-      "Quand la lumière de son bâton change de couleur, il vient d'améliorer un sort. Rayon Hextech amélioré : la ligne explose 1 s après le passage du rayon, ne la traverse pas.",
+      "Son ultime a 120 s de cooldown au rang 1. Lancé sur la vague ou sur ton support, il ne l'a plus pendant deux minutes : c'est le moment de l'all-in avec ton support.",
+      "Dès 100 fragments, il améliore un sort. Rayon Hextech amélioré : la ligne explose 1 s après le passage du rayon. Sors de la trace au lieu d'y finir ton last-hit.",
       "Dragon : il tient l'entrée de la rivière avec le Champ gravitationnel. Laisse ton support ou ton jungler entrer en premier, tape aux roquettes derrière eux et Zap ! (W) sur lui dès qu'il se montre."
     ],
     "late": [
       "En teamfight, il pose le Champ gravitationnel et la Tempête arcanique sur votre frontline. Reste derrière elle, hors des zones, et tape le plus proche aux roquettes : 725 de portée au rang 5, contre 525 pour ses autos.",
-      "Il n'a aucun dash et finit souvent par le Sablier de Zhonya. Seul sur un flanc, Zap ! puis Pyromâcheurs ! sur son chemin. S'il active son sablier, attends la fin avant la Super roquette de la mort ! (R)."
+      "Il n'a aucun dash et achète souvent le Sablier de Zhonya, 3e objet de son build le plus joué sur op.gg. S'il se montre sur un flanc : Zap ! puis Pyromâcheurs ! sur son chemin. Sablier activé : attends la fin avant ta Super roquette."
     ]
   },
   "trading": [
-    "Bon trade : il vient de lancer Siphonnage (Q) sur un sbire. Plus de bouclier ni d'auto renforcée, et 9 s de cooldown au rang 1 : roquettes sur lui, puis recule avant son retour.",
+    "Bon trade : Siphonnage (Q) et son auto renforcée dépensés sur un sbire. Son bouclier ne dure que 2 s et le sort revient en 9 s au rang 1 : roquettes sur lui, puis recule avant son retour.",
     "Rayon Hextech (E) parti sur la vague : son poke de loin attend 12 s au rang 1. Avance à portée de roquettes, touche-le deux fois, recule.",
     "Zap ! (W) porte à 1 450, bien au-delà de tous ses sorts. Utilise-le quand il recule ou farme hors de portée de tes roquettes, sans jamais entrer dans ses 600.",
     "Trade perdu : rester au minigun dans ses 525 quand Siphonnage est prêt. Son bouclier mange tes premières balles et l'auto renforcée suit dans les 4 s."
@@ -63,7 +63,7 @@
     },
     {
       "key": "E",
-      "why": "Son poke à travers tes sbires. Juste après, avance aux roquettes : il ne lui reste que Siphonnage pour te toucher."
+      "why": "Son poke à travers tes sbires. Juste après, avance aux roquettes : il n'a plus rien pour te toucher derrière ta vague."
     }
   ],
   "mistakes": [
@@ -77,8 +77,8 @@
       "a": "Tu sors tout de suite par le bord le plus proche : il s'arme en 0,75 s, ralentit, puis étourdit 1,5 s si tu restes dedans. Saut éclair si un contrôle de son support te retient."
     },
     {
-      "q": "Viktor vient de lancer Siphonnage sur un sbire. Pourquoi avancer ?",
-      "a": "Plus de bouclier ni d'auto renforcée, et le sort revient dans 9 s au rang 1. Roquettes sur lui, puis tu recules avant son retour."
+      "q": "Viktor vient d'utiliser Siphonnage et son auto renforcée sur un sbire. Que fais-tu ?",
+      "a": "Tu avances : son bouclier ne dure que 2 s et le sort revient dans 9 s au rang 1. Roquettes sur lui, puis tu recules avant son retour."
     },
     {
       "q": "Niveau 6, sa Tempête arcanique tombe sur toi en plein trade. Que fais-tu ?",

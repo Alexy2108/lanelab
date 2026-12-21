@@ -7,12 +7,12 @@
   "difficulty": 4,
   "verdict": "Difficile : il te pique au Rayon et sa W puis sa R coupent ton entrée. Son early est faible : gagne la lane avant son premier objet. 41,7 % sur peu de parties.",
   "keys": [
-    "Garde Charge sauvage (E) tant que Champ gravitationnel (W) est disponible : il le pose sur ta ruée et t'étourdit.",
+    "Garde Charge sauvage (E) tant que Champ gravitationnel (W) est disponible : il le pose sous lui et t'étourdit si tu y restes.",
     "Joue les niveaux 2 à 5 avec ton support : Viktor n'a pas de dash et son early est faible. Force avant son premier objet.",
     "Ne te place jamais dans l'axe de ta vague : Rayon Hextech (E) traverse tes sbires et te touche avec eux."
   ],
   "danger": "Entrer dans Champ gravitationnel (W) : il ralentit, puis étourdit 1,5 s après environ une seconde dedans. Ensuite, l'impact de Tempête arcanique (R) coupe ta Gâchette.",
-  "window": "Sa W posée ou ratée : il n'a plus rien pour arrêter ta ruée pendant un long cooldown. Entre à ce moment, idéalement après son Siphonnage (Q) et son bouclier.",
+  "window": "Sa W lancée loin de lui, ou son champ disparu : plus d'étourdissement en face (17 s de cooldown au rang 1). Entre là, bouclier de Siphonnage (Q) tombé si possible.",
   "setup": {
     "runes": "conqueror-resolve",
     "summoners": ["flash", "barrier"],
@@ -24,18 +24,18 @@
     "early": [
       "Niveau 1 : il tape à 525, toi à 500. Siphonnage (Q) lui donne un bouclier et renforce sa prochaine auto : ne trade pas quand il vient de le lancer. Farm au Panache (Q) en restant hors de l'axe de sa vague.",
       "Course au niveau 2 (première vague et trois mêlées de la deuxième) : si ton support a un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto. Viktor n'a aucun dash pour sortir.",
-      "Champ gravitationnel (W) est sa seule défense contre ton entrée. Posé sur toi, sors-en tout de suite : le champ s'active après un court délai, ralentit, puis étourdit si tu restes dedans.",
+      "Champ gravitationnel (W) est son seul contrôle avant le niveau 6. Posé sur toi, sors-en tout de suite : le champ s'active après un court délai, ralentit, puis étourdit si tu restes dedans.",
       "Il veut farmer de loin jusqu'à son premier objet. Chaque trade gagné ou retour forcé avant ce moment le retarde : c'est ta seule période vraiment confortable."
     ],
     "mid": [
-      "Niveau 6 : Tempête arcanique (R), 700 de portée. L'impact interrompt les canalisations et coupe ta Gâchette, puis la tempête suit le premier champion touché pendant 6,5 s. Sors-en au lieu de tirer dedans.",
+      "Niveau 6 : Tempête arcanique (R), 700 de portée. L'impact interrompt les canalisations et coupe ta Gâchette, puis la tempête suit le champion touché le plus proche pendant 6,5 s. Sors-en au lieu de tirer dedans.",
       "Le cooldown de son ultime (120 s au rang 1) démarre à la fin de la tempête. Ultime et W partis, ton all-in de niveau 6 n'a plus rien en face.",
-      "Ses améliorations de sorts (passif) arrivent tard, la première vers 15 minutes. Avant, force les plaques et le premier dragon avec ton support pendant que sa W est partie.",
+      "Son passif améliore un sort tous les 100 fragments Hextech, gagnés sur les sbires et les kills. Chaque retour forcé retarde son Rayon amélioré : force les plaques et le premier dragon quand sa W est partie.",
       "Il pousse vite au Rayon pour roam ou poker près du dragon. Ne le suis pas dans la rivière sans vision : un champ dans un passage étroit et tu ne peux plus entrer ni sortir."
     ],
     "late": [
       "En teamfight, il reste derrière sa frontline et pose son champ devant elle pour couper les plongeons. Entre par le côté, jamais à travers le champ, et après sa Tempête.",
-      "Sa Tempête suit le premier champion touché : si elle part sur un allié, c'est ton moment. Charge sauvage sur lui, Gâchette pendant la ruée, Barrière gardée."
+      "Sa Tempête suit le champion touché par l'impact : si elle part sur un allié, c'est ton moment. Charge sauvage sur lui, Gâchette pendant la ruée, Barrière gardée."
     ]
   },
   "trading": [
@@ -45,13 +45,13 @@
     "Son Rayon touche la vague et toi d'un seul trait : tiens-toi en diagonale de tes sbires, pas derrière eux dans l'axe de Viktor."
   ],
   "killWindow": [
-    "Niveaux 2 à 5 : sa W partie, ton support le contrôle. Auto, Charge sauvage, Panache, auto : sans dash, il ne fuit qu'avec Saut éclair.",
+    "Niveaux 2 à 5 : sa W partie, ton support le contrôle. Auto, Charge sauvage, Panache, auto : sans dash, il lui reste Saut éclair et son bouclier.",
     "Niveau 6 : rang S monté, sa W et sa R parties. Gâchette pendant ta ruée, Barrière gardée : il ne lui reste que son bouclier."
   ],
   "enemyPlan": "Viktor veut te tenir à 525 et te poker au Rayon Hextech à travers ta vague, puis atteindre son premier objet sans se battre. Quand tu entres, il pose Champ gravitationnel sur ta ruée pour t'étourdir et laisse son support te finir. Au 6, l'impact de sa Tempête arcanique coupe ta Gâchette et la tempête te suit pendant ta fuite.",
   "track": [
-    { "key": "W", "why": "Sa seule défense contre ta Charge sauvage. Posée ou ratée, il ne peut plus t'étourdir pendant un long cooldown : c'est ta fenêtre." },
-    { "key": "R", "why": "Son impact coupe ta Gâchette. Partie, ton all-in de niveau 6 n'a plus rien en face pendant 120 s au rang 1." },
+    { "key": "W", "why": "Son seul étourdissement. Lancée loin de lui ou champ disparu, il ne peut plus t'étourdir : 17 s de cooldown au rang 1. C'est ta fenêtre." },
+    { "key": "R", "why": "Son impact coupe ta Gâchette. Partie, il n'a plus que sa W contre ton all-in. Son cooldown (120 s au rang 1) démarre à la fin de la tempête." },
     { "key": "Q", "why": "Bouclier et auto renforcée : tant qu'il l'a, il gagne le trade court. Lancé sur un sbire, c'est ton moment." }
   ],
   "mistakes": [

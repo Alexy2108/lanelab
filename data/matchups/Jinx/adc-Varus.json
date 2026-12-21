@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Varus",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "La lane penche pour Varus : il tape à 575 et sa Flèche perforante traverse tes sbires. Partie dans ta moyenne (52 %) : il n'a aucun dash, punis-le.",
+  "keys": [
+    "Flèche perforante (Q) traverse les sbires : pars de côté dès qu'il la charge. Il est ralenti et ne peut plus attaquer.",
+    "Jamais trois autos de lui d'affilée : à 3 Meurtrissures, son sort suivant les fait exploser selon tes PV max.",
+    "Au 6, écarte-toi de ton support : Chaîne corruptrice (R) enracine 2 s, puis se propage aux champions proches."
+  ],
+  "danger": "Chaîne corruptrice (R) : traverse les sbires, t'enracine 2 s et pose 3 Meurtrissures, que Flèche perforante (Q) fait exploser. Saut éclair avant l'impact, pas après.",
+  "window": "Flèche tirée : 16 s au rang 1 sans son gros poke, roquettes sur lui. Chaîne partie (près de 100 s au rang 1) et pas de Saut éclair : il n'a aucun dash, all-in.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 575, ton minigun à 525. Seules tes roquettes (625) le touchent sans réponse : roquette quand il avance pour last-hit, puis recule d'un pas, hors de ses autos.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : sa Flèche perforante (Q) traverse toute la vague, il pousse aussi vite que toi. Pousse aux roquettes, jamais en ligne avec tes sbires : la flèche passe à travers.",
+      "Quand il charge sa flèche, il est ralenti et ne peut pas attaquer. Plus il charge, plus elle porte loin et fait mal : pars de côté, pas en arrière, la flèche est étroite.",
+      "Carquois meurtri (W) : chacune de ses autos pose une Meurtrissure, 3 au maximum, pendant 6 s. Ses sorts les font exploser selon tes PV max. Après deux autos de lui, recule le temps qu'elles tombent."
+    ],
+    "mid": [
+      "Niveau 6 : Chaîne corruptrice (R) part de loin, traverse les sbires et enracine 2 s le premier champion touché. À distance, tu as le temps de partir de côté. De près, c'est Saut éclair.",
+      "La chaîne se propage : un allié qui reste 2 s près du champion enraciné l'est à son tour. Si ton support se fait prendre, écarte-toi tout de suite, puis roquettes sur Varus s'il avance.",
+      "Si leur support a aussi un contrôle dur, prends Purge à la place de Barrière : elle enlève l'enracinement de la chaîne, et les Meurtrissures qu'elle pose pendant ce temps ne viennent pas.",
+      "Niveau 9 : Flip flap ! est maxé, tes roquettes portent à 725, bien plus que ses 575. Il ne lui reste que sa flèche et sa pluie pour répondre : poke-le à chaque last-hit et prends les plaques."
+    ],
+    "late": [
+      "En teamfight, il poke à la flèche avant le combat, puis cherche la chaîne sur toi ou sur un groupe. Garde de l'espace avec tes alliés, et Saut éclair pour la chaîne.",
+      "Il n'a aucun dash, seulement Saut éclair. Chaîne ratée ou ton équipe sur lui : Zap ! (W), Pyromâcheurs ! (E) devant lui, et Super roquette de la mort ! (R) s'il recule à bas PV.",
+      "Pluie de flèches (E) réduit les soins dans sa zone : ton vol de vie y rend moins. Sors de la zone avant de continuer à taper."
+    ]
+  },
+  "trading": [
+    "Bon trade : roquette quand il vient last-hit, puis recule hors de ses 575. S'il avance pour répondre, il sort de ses sbires : ton support peut l'attraper, il n'a pas de dash.",
+    "Il charge sa flèche : pendant ce temps, il ne tire pas d'auto. À portée de roquettes, tire une fois puis pars de côté. Hors de portée, pars de côté tout de suite.",
+    "Mauvais trade : rester au minigun à 525, dans ses autos. Trois autos, puis flèche ou pluie : les Meurtrissures explosent et tu perds le trade sans qu'il ait pris de risque.",
+    "Pluie de flèches (E) à tes pieds : tu avances moins vite et tes soins sont réduits. Sors de la zone avant de boire une potion, et attends la flèche juste derrière."
+  ],
+  "killWindow": [
+    "Avant le 6 : flèche tirée (16 s au rang 1) et pas de Saut éclair. Zap !, Pyromâcheurs sur son chemin de retraite, autos. Avec un support qui contrôle, c'est un kill dès le niveau 3.",
+    "Au 6 : chaîne ratée ou dépensée sur ton support. Près de 100 s au rang 1 sans enracinement : il ne peut plus te fixer, et toi tu peux encore le ralentir et le piéger.",
+    "Gank de ton jungler : sans dash, Varus meurt s'il a poussé. Zap ! d'abord, puis Pyromâcheurs derrière lui, sur le chemin de sa tour."
+  ],
+  "enemyPlan": "Varus veut t'user de loin : flèche chargée à travers la vague, autos à 575 dès que tu passes au minigun, pluie de flèches pour te ralentir avant la flèche suivante. Trois Meurtrissures puis un sort, et tes PV fondent. Au 6, il lance la chaîne quand tu restes près de ton support ou que ton Saut éclair est parti, puis vide tout sur toi.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Enracine 2 s et se propage. Prête : loin de ton support, Saut éclair gardé. Partie : près de 100 s au rang 1 pour jouer en avant."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke, à travers les sbires. Tirée : 16 s au rang 1. Avance et roquettes sur lui."
+    },
+    {
+      "key": "E",
+      "why": "Zone qui ralentit et réduit les soins. Partie : il n'a plus de quoi préparer sa flèche."
+    }
+  ],
+  "mistakes": [
+    "Reculer tout droit quand il charge sa flèche : plus il charge, plus elle porte loin. Pars de côté.",
+    "Trader au minigun dans ses 575 : trois autos posent 3 Meurtrissures, et son sort suivant les fait exploser.",
+    "Rester à côté de ton support enraciné par la chaîne : au bout de 2 s, elle t'enracine aussi."
+  ],
+  "quiz": [
+    {
+      "q": "Varus commence à charger Flèche perforante face à toi. Que fais-tu ?",
+      "a": "Tu pars de côté, pas en arrière : la flèche traverse les sbires et porte plus loin en chargeant. Pendant la charge, il est ralenti et ne peut pas attaquer."
+    },
+    {
+      "q": "Tu as deux Meurtrissures sur toi. Pourquoi reculer ?",
+      "a": "À 3, sa flèche, sa pluie ou sa chaîne les fait exploser selon tes PV max. Elles durent 6 s : recule hors de ses 575 le temps qu'elles tombent."
+    },
+    {
+      "q": "Ton support vient de prendre Chaîne corruptrice à côté de toi. Que fais-tu ?",
+      "a": "Tu t'écartes tout de suite : rester 2 s près de lui t'enracine aussi. Une fois à distance, roquettes sur Varus s'il avance pour finir ton support."
+    }
+  ],
+  "sources": [
+    "lol-wiki-varus",
+    "wiki-varus-piercing-arrow",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

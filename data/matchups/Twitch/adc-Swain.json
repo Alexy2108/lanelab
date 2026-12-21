@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Swain",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée (50 %, peu de parties). Capture (E) décide tout : esquivée, tu gagnes le trade aux autos. Au 6, tire de loin, hors de son drain.",
+  "keys": [
+    "Capture (E) explose à son retour, sur le premier ennemi touché : pas de côté dès qu'elle part, et loin de tes sbires.",
+    "Capture partie : sors d'Embuscade (Q), trois autos pour Attaque soutenue, Contamination (E), puis recule hors de son Q.",
+    "Au 6, n'entre jamais dans Incarnation démoniaque (R) : son drain porte à 650, ta Panique (R) à 850."
+  ],
+  "danger": "Capture (E) puis son ultime : 1,5 s d'immobilisation, il t'attire, et Incarnation démoniaque (R) te draine et le soigne tant que tu restes à 650 de lui.",
+  "window": "Capture lancée et esquivée : un peu moins de 12 s au rang 1 sans immobilisation. Son ultime éteint, 120 s de cooldown : all-in sous Embuscade (Q).",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector",
+    "buildNote": "Marque du bourreau tôt si la lane dure après son 6, puis Rappel mortel à la place des Salutations de Dominik : ses soins viennent de son drain et de ses fragments d'âme."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Il tape à 525, toi à 550, mais Poigne mortifère (Q) traverse les sbires et porte plus loin que tes autos. Farme au bout de ta portée et recule quand il avance pour la lancer.",
+      "Capture (E) part à 850 : l'aller ne fait rien, le retour explose sur le premier ennemi touché, sbire compris, et immobilise 1,5 s autour. Ne reste pas contre tes sbires, et sors de la ligne dès qu'elle part.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux : trade sous Embuscade dès que Capture est partie, autos, Contamination (E).",
+      "Avec un support d'engage à côté de lui (Nautilus, Leona), chaque contrôle sur toi garantit Capture, l'attraction et Œil de l'empire (W). Reste derrière ta vague, hors de portée de leur engage."
+    ],
+    "mid": [
+      "Niveau 6 : Incarnation démoniaque (R) draine tout à 650 autour de lui, le soigne, et dure tant qu'il draine un champion. Il peut ensuite lancer une explosion qui ralentit. Sors du cercle au lieu de finir ton trade.",
+      "Ton 6 : Embuscade par le flanc, Panique (R), et tire à 850 en reculant. Dose de venin (W) le ralentit et il n'a aucun dash : sans champion dans son cercle, son ultime s'éteint.",
+      "Chaque Capture réussie et chaque Œil de l'empire qui touche lui donnent un fragment d'âme : des soins et des PV max. L'Œil porte très loin : après un trade, ne rappelle pas là où il t'a vu pour la dernière fois.",
+      "Dragons : il veut un fight serré dans la rivière, Capture sur plusieurs cibles puis son ultime au milieu. Arrive sous Embuscade par un autre chemin et tire de l'extérieur de son cercle."
+    ],
+    "late": [
+      "En teamfight, il marche au milieu de ton équipe avec son ultime et tient grâce au drain. Tire sur lui de loin quand il est à portée : tes carreaux le traversent et empoisonnent ceux qui le suivent.",
+      "Ne sors pas d'Embuscade à moins de 650 de lui pendant son ultime : il te draine et se soigne sur toi. Rappel mortel réduit ses soins, garde tes distances et laisse l'ultime s'éteindre."
+    ]
+  },
+  "trading": [
+    "Bon trade : Capture partie. Sors d'Embuscade, trois autos pour Attaque soutenue, Contamination (E), puis recule hors de portée de Poigne mortifère avant le retour de Capture.",
+    "Mauvais trade : échanger à mi-distance dans le cône de Poigne mortifère. Plus ses projectiles sont nombreux à te toucher, plus elle fait mal, et son cooldown est court : 7 s au rang 1.",
+    "Œil de l'empire (W) explose 1,5 s après s'être posé et ralentit fort. Dès que l'œil apparaît sous toi, sors de la zone : s'il te ralentit, Capture suit.",
+    "Dose de venin (W) sur lui quand il avance pour placer sa Capture, puis Contamination : tu trades sans rester dans le cône de son Q."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Capture esquivée, Swain avancé. Embuscade, sors à portée maximale, Dose de venin, autos, Contamination à 5 ou 6 cumuls : sans dash, il ne fuit qu'à pied ou avec Saut éclair.",
+    "Niveau 6 : fais-lui lancer son ultime, recule hors du cercle jusqu'à ce qu'il s'éteigne, puis reviens : 120 s de cooldown. Embuscade, Panique à 850 de portée."
+  ],
+  "enemyPlan": "Swain veut te toucher avec Capture : la vague revient, t'immobilise, il t'attire, pose Œil de l'empire sous toi et tire Poigne mortifère de près. Capture et Œil lui donnent chacun un fragment d'âme : soins et PV max. Au 6, il active Incarnation démoniaque et marche sur toi pour te drainer. Avec un support d'engage, un seul contrôle sur toi lui suffit.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Immobilise au retour de la vague, puis il t'attire. Partie, un peu moins de 12 s au rang 1 : c'est ton trade."
+    },
+    {
+      "key": "R",
+      "why": "Drain à 650 autour de lui tant qu'il touche un champion. Actif, sors du cercle. Éteint, 120 s de cooldown : all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Cône qui traverse les sbires, plus fort de près. Parti, quelques secondes pour tes autos sans riposte."
+    }
+  ],
+  "mistakes": [
+    "All-in dans son ultime au 6 : il se soigne sur toi pendant tout le combat. Recule hors du cercle, reviens quand il s'éteint.",
+    "Rester contre tes sbires quand Capture part : l'explosion du retour immobilise tout ce qui est autour du premier touché.",
+    "Trader à mi-distance dans le cône de Poigne mortifère au lieu de rester au bout de tes 550 de portée."
+  ],
+  "quiz": [
+    {
+      "q": "Swain active Incarnation démoniaque (R) pendant ton all-in. Que fais-tu ?",
+      "a": "Tu sors de son cercle de 650 et tu continues de loin : Panique porte à 850, Dose de venin le ralentit. Sans champion à drainer, l'ultime s'éteint, et il a 120 s de cooldown."
+    },
+    {
+      "q": "Pourquoi tes sbires ne te couvrent-ils pas de Capture (E) ?",
+      "a": "Parce que c'est le retour qui compte : la vague revient vers Swain, explose sur le premier ennemi touché, sbire compris, et immobilise 1,5 s autour. Écarte-toi des sbires et de la ligne."
+    },
+    {
+      "q": "Quel achat contre ses soins ?",
+      "a": "Marque du bourreau tôt si la lane dure après son 6, puis Rappel mortel à la place des Salutations de Dominik : ses soins viennent de son drain et de ses fragments d'âme."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-swain",
+    "wiki-swain-nevermove",
+    "wiki-swain-vision-of-empire",
+    "turbosmurfs-swain-counters-26-21",
+    "mobalytics-swain-counters-adc"
+  ]
+}

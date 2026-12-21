@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "TahmKench",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (57,2 %) : Tahm Kench doit venir au contact pour te menacer, et ton Tourbillon bloque sa langue. Reste sous 3 cumuls, et tire après sa Dévoration.",
+  "keys": [
+    "Ne le laisse pas te poser 3 cumuls (autos et langue) : à 3, Coup de langue (Q) étourdit et il peut te dévorer.",
+    "Un sbire entre lui et toi, ou Tourbillon de lame (W) : sa langue s'arrête à la première unité touchée.",
+    "Garde ta Gâchette pour après Dévoration (R) : il avale son ADC pour le sauver et tes tirs ne le touchent plus."
+  ],
+  "danger": "Trois cumuls de Goût acquis sur toi : Coup de langue (Q) étourdit 1,5 s, ou Dévoration (R) t'avale jusqu'à 3 s sans action possible. Les deux coupent ta Gâchette.",
+  "window": "Sa langue ratée ou bloquée (7 s au rang 1) et moins de 3 cumuls sur toi : entre sur leur ADC. Dès le 6, le vrai feu vert est sa Dévoration utilisée, sur un long cooldown.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 175 et doit marcher sur toi pour poser ses cumuls. Chaque fois qu'il avance, Panache (Q) et auto sur lui, puis recule avant son auto : ton style et ton Conquérant montent pendant qu'il ne te touche pas.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son all-in, c'est Coup de langue (Q) qui ralentit de 50 %, puis des autos jusqu'à 3 cumuls. Si la langue te touche, recule vers ta tour au lieu d'échanger des autos.",
+      "Coup de langue s'arrête à la première unité touchée : garde un sbire entre lui et toi. Dès le niveau 3, Tourbillon de lame (W) la détruit en vol quand tu n'as pas de sbire devant.",
+      "Peau épaisse (E) lui rend une partie des dégâts reçus, en soin hors combat ou en bouclier. Tape-le pour monter ton rang S, pas pour le tuer : en lane, la cible à tuer est son ADC."
+    ],
+    "mid": [
+      "Niveau 6 : Dévoration (R) sur son ADC. Il l'avale, le rend impossible à cibler, lui donne un bouclier et repart plus vite. Si ta Gâchette est déjà lancée, elle ne touche plus que Tahm : garde le rang S sur lui et attends que l'ADC ressorte.",
+      "Dévoration sur toi : possible seulement avec 3 cumuls. Jusqu'à 3 s sans rien pouvoir faire, pendant qu'il te porte vers son ADC, ralenti lui-même. À 2 cumuls, recule : ils durent 5 s après son dernier coup.",
+      "Plongée abyssale (W) : il plonge un peu plus d'une seconde, puis ressort en projetant en l'air. La zone d'arrivée apparaît au sol avant qu'il sorte : quitte-la. Cette projection coupe ta Gâchette.",
+      "Sa Dévoration utilisée, son ADC n'a plus de sauvetage pendant un long cooldown. C'est le moment de forcer le 2v2, au dragon ou sur une plaque, sur le contrôle de ton support."
+    ],
+    "late": [
+      "En teamfight, il garde Dévoration pour sauver son carry, ou pour avaler celui qui plonge avec 3 cumuls. Entre sur leur backline par le côté opposé à Tahm, et tire quand il vient d'avaler quelqu'un d'autre.",
+      "S'il arrive sur ta backline avec Plongée abyssale, sors de la zone, puis tape-le à distance pour monter ton S : il est loin de son ADC, et sa Dévoration ne peut plus le sauver quand tu entres."
+    ]
+  },
+  "trading": [
+    "Il avance pour une auto : Q, auto, recule. Ne reste jamais au contact pour un deuxième échange : chaque auto ajoute un cumul, et les cumuls durent 5 s.",
+    "Sa langue vient de rater ou de toucher un sbire : 7 s au rang 1 sans ralentissement à distance. Avance sur leur ADC pendant ce temps.",
+    "La langue te touche (ralentissement de 50 % pendant 2 s) : Charge sauvage à travers un sbire pour t'éloigner avant qu'il arrive au contact. Mieux vaut dépenser la ruée que prendre 3 cumuls.",
+    "Chaque Coup de langue qui touche un champion le soigne. Bloquer ou esquiver sa langue, c'est aussi lui retirer son sustain de lane."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : sa langue partie, ton support contrôle leur ADC. Auto, Charge sauvage, Panache, auto sur l'ADC : avant le 6, Tahm ne peut pas encore l'avaler.",
+    "Niveau 6 : Dévoration utilisée, moins de 3 cumuls sur toi, rang S monté. Gâchette pendant ta ruée sur l'ADC, Barrière gardée. S'il plonge sous toi pendant tes tirs, sors de la zone en tirant."
+  ],
+  "enemyPlan": "Tahm Kench veut te ralentir avec sa langue, marcher sur toi et poser 3 cumuls aux autos : à 3, il t'étourdit ou te dévore, et t'amène à son ADC. Quand tu sautes sur son ADC, il l'avale pour le sauver et attend la fin de ta Gâchette. En teamfight, il arrive sous la backline avec Plongée abyssale pour projeter en l'air celui qui tire.",
+  "track": [
+    { "key": "R", "why": "Avale son ADC pour le sauver, ou toi à 3 cumuls. Utilisée, ton all-in sur l'ADC n'a plus de parade : long cooldown." },
+    { "key": "Q", "why": "Ralentit, et étourdit à 3 cumuls. Ton Tourbillon la détruit. Ratée : 7 s au rang 1 pour avancer." },
+    { "key": "W", "why": "Plongée puis projection en l'air, qui coupe ta Gâchette. Utilisée, il ne peut plus te rejoindre d'un coup." }
+  ],
+  "mistakes": [
+    "Rester au contact à échanger des autos avec lui : 3 cumuls, étourdissement ou Dévoration, et son ADC te finit.",
+    "Lancer la Gâchette sur leur ADC alors que Tahm a encore Dévoration : il l'avale, et tes tirs ne touchent plus que lui.",
+    "Vider ton combo sur Tahm : Peau épaisse lui rend une partie des dégâts. Sers-toi de lui pour monter ton S, et tue l'ADC."
+  ],
+  "quiz": [
+    { "q": "Tu as 2 cumuls de Goût acquis et Tahm marche sur toi. Que fais-tu ?", "a": "Tu recules hors de sa portée, à travers un sbire avec Charge sauvage s'il le faut, jusqu'à la fin des cumuls (5 s). À 3 cumuls, sa langue étourdit 1,5 s et sa Dévoration peut t'avaler." },
+    { "q": "Tu sautes sur leur ADC au rang S, Tahm a Dévoration (R). Que se passe-t-il ?", "a": "Il avale son ADC, impossible à cibler pendant ce temps, et repart avec lui. Garde ta Gâchette : tape Tahm pour garder le S et tire quand l'ADC ressort, ou attends que l'ultime soit utilisé." },
+    { "q": "Comment arrêter Coup de langue (Q) ?", "a": "Avec un sbire entre lui et toi, car elle s'arrête à la première unité touchée, ou avec Tourbillon de lame (W) quand elle est en vol. Ratée, tu as 7 s au rang 1 pour avancer." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-tahm-kench",
+    "wiki-tahm-kench-abyssal-dive",
+    "wiki-tahm-kench-devour",
+    "wiki-samira-blade-whirl",
+    "wiki-samira-inferno-trigger"
+  ]
+}

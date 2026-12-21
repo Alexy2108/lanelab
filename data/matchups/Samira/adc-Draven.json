@@ -5,7 +5,7 @@
   "role": "adc",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Équilibré : Draven gagne les trades et la lane avec ses haches, toi le fight long et la suite (52,6 %). Survis aux niveaux 1 à 3, entre après sa Division (E).",
+  "verdict": "Équilibré : Draven gagne les trades et l'or de lane avec ses haches, toi la suite de la partie (52,6 %). Survis aux niveaux 1 à 3, entre après sa Division (E).",
   "keys": [
     "Niveaux 1 à 3 : ne réponds pas à ses haches aux autos. Farm au Panache (Q) et laisse-lui des sbires plutôt que tes PV.",
     "Garde Tourbillon de lame (W) pour Division (E) : ses haches de côté te repoussent et coupent ta ruée comme ta Gâchette.",
@@ -44,7 +44,7 @@
   "trading": [
     "Trade perdant : auto contre auto quand il a ses haches. Ses dégâts de base dépassent les tiens en début de lane, chaque échange court lui profite.",
     "Trade correct : Panache quand il avance pour rattraper une hache ou prendre un sbire, puis recule avant d'entrer dans sa portée d'auto.",
-    "Échange long à partir du niveau 3, Division partie : ton vol de vie et Conquérant tiennent, et ton Tourbillon détruit ses haches au milieu du fight.",
+    "Au contact, il te bat aux autos : pas de duel long sans ton support. À partir du niveau 3, Division partie, lance ton Tourbillon au milieu du fight pour détruire ses haches en vol.",
     "Fatigue sur lui dès qu'il lance Pulsion sanguinaire pour t'engager : ralenti et privé d'une partie de ses dégâts, il perd l'échange qu'il croyait gagné."
   ],
   "killWindow": [

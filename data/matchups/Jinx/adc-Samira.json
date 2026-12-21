@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Samira",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane dure dès que son support te contrôle : Samira saute sur toi et tu meurs. Sans contrôle, tes roquettes la dominent, et tu gagnes la partie (54,2 %).",
+  "keys": [
+    "Roquettes sur elle à chaque last-hit : 625 contre ses 500. Garde un sbire entre vous, Panache (Q) s'arrête dessus.",
+    "Garde Pyromâcheurs ! (E) pour son entrée : à tes pieds dès que leur support engage. Ils coupent Charge sauvage (E).",
+    "Fais sortir Tourbillon de lame (W) avant Zap ! (W) ou ta Super roquette : il détruit tes tirs. 30 s de cooldown au rang 1."
+  ],
+  "danger": "Le contrôle de son support sur toi : son auto la fait sauter sur une cible immobilisée, puis Charge sauvage (E), Panache (Q) et, au 6, Gâchette infernale (R).",
+  "window": "Charge sauvage partie (près de 20 s au rang 1) : elle ne t'atteint plus, roquettes à chaque last-hit. Tourbillon parti aussi et pas de Saut éclair : all-in.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "exhaust"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 500, ton minigun à 525, tes roquettes à 625. Roquette sur elle quand elle vient last-hit, puis recule. Son seul tir de loin, Panache (Q), s'arrête au premier ennemi touché : garde un sbire entre vous.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : pousse aux roquettes. Avec Charge sauvage (E) et un support d'engage, leur niveau 2 tue. S'ils l'ont avant vous, recule derrière ta vague.",
+      "Niveau 2 : prends Pyromâcheurs ! (E) si son support a un engage (Nautilus, Leona, Rell, Alistar), Zap ! (W) sinon. Lance-les à tes pieds quand il avance : la ruée de Samira s'arrête dessus et elle reste enracinée 1,5 s.",
+      "Niveau 3 : Tourbillon de lame (W) détruit Zap ! et tes roquettes en vol pendant 0,75 s. Si ton support engage avec un projectile, elle le détruit aussi : ping d'attendre que le Tourbillon soit parti."
+    ],
+    "mid": [
+      "Niveau 6 : Gâchette infernale (R) demande six coups variés sur des champions. Quand elle enchaîne autos, Panache et Charge sauvage sur ton support ou sur toi, sors de ses 600 de portée : elle tire autour d'elle environ 2 s.",
+      "Tes Pyromâcheurs n'arrêtent pas la Gâchette, seul un contrôle dur le fait. Enracinée, elle tire encore mais ne peut plus te suivre à la Charge sauvage : recule hors de la zone et mets Fatigue sur elle.",
+      "Niveau 9 : Flip flap ! est maxé, tes roquettes portent à 725. Tu tires de plus loin que sa ruée et que sa Gâchette, toutes deux à 600 : poke-la sur les plaques sans entrer dans cette distance.",
+      "Dragon : elle attend qu'un de vous se fasse contrôler pour sauter dessus. Entre derrière ton support et ton jungler, et garde les Pyromâcheurs pour sa ruée, pas pour le monstre."
+    ],
+    "late": [
+      "En teamfight, elle entre en deuxième, sur une cible contrôlée, et chaque kill recharge Charge sauvage. Reste hors de portée de leur premier contrôle et garde Pyromâcheurs et Saut éclair pour son entrée.",
+      "Avant ta Super roquette de la mort ! (R), regarde son Tourbillon : prêt, il détruit la roquette. Tire quand il vient de servir, ou sur une autre cible à bas PV.",
+      "Pendant la Gâchette, elle se déplace moins vite et vole de la vie à chaque tir. Ne reste pas dans la zone pour la finir : recule, roquettes de l'extérieur, et laisse ton équipe la contrôler."
+    ]
+  },
+  "trading": [
+    "Bon trade : elle avance pour last-hit à 500, roquette sur elle puis recule. Elle ne répond qu'avec Panache, que tes sbires arrêtent, ou en dépensant Charge sauvage.",
+    "Charge sauvage dépensée sur la vague ou sur ton support : près de 20 s au rang 1 où elle ne t'atteint plus. Avance, roquettes à chaque last-hit, pousse.",
+    "Mauvais trade : tirer au minigun à 525 quand leur support a son contrôle. Tu restes à un pas de ses 500, et son passif la fait sauter sur toi dès que le contrôle te touche.",
+    "Elle saute sur toi sans contrôle de son support : Pyromâcheurs à tes pieds, recule, Zap ! puis autos pendant l'enracinement. De près, ses autos font des dégâts magiques en plus : ne tape pas à côté d'elle."
+  ],
+  "killWindow": [
+    "Tourbillon et Charge sauvage partis, pas de Saut éclair : Zap !, Pyromâcheurs sur son chemin de retraite, autos. Elle n'a plus rien pour détruire tes tirs ni pour fuir.",
+    "Elle rate son entrée et reste dans tes Pyromâcheurs : 1,5 s d'autos au minigun avec ton support. Fatigue sur elle si elle lance la Gâchette.",
+    "Au 6 : elle recule à bas PV et son Tourbillon a servi pendant le fight. Zap ! puis Super roquette : elle ne peut plus détruire le tir."
+  ],
+  "enemyPlan": "Samira attend le contrôle de son support. Dès qu'il te touche, son auto la fait sauter sur toi, puis Charge sauvage, Panache et autos, et au 6 la Gâchette infernale. Elle garde Tourbillon de lame pour détruire ton Zap ! ou l'engage de ton support. Elle sait que tu la dépasses : elle veut ses kills avant tes deux objets, et chaque kill recharge sa ruée.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Détruit Zap !, tes roquettes en vol et ta Super roquette. Parti : 30 s au rang 1 où tous tes tirs passent."
+    },
+    {
+      "key": "E",
+      "why": "Sa ruée, rechargée par chaque kill. Partie : sans contrôle de son support sur toi, elle ne t'atteint plus."
+    },
+    {
+      "key": "R",
+      "why": "Tirs à 600 autour d'elle après six coups variés. Tes Pyromâcheurs ne l'arrêtent pas : sors de la zone."
+    }
+  ],
+  "mistakes": [
+    "Lancer les Pyromâcheurs pour poke : quand leur support engage, tu n'as plus rien pour couper sa ruée, 24 s de cooldown au rang 1.",
+    "Tirer Zap ! ou la Super roquette alors que son Tourbillon est prêt : elle détruit le tir et tu as dépensé ton sort pour rien.",
+    "Rester dans les 600 de sa Gâchette pour finir le trade au minigun : elle se soigne à chaque tir et gagne l'échange."
+  ],
+  "quiz": [
+    {
+      "q": "Leur support avance pour engager et Samira arrive derrière lui. Où vont tes Pyromâcheurs ?",
+      "a": "À tes pieds, tout de suite : ils tombent en 0,4 s et s'arment en 0,5 s. Sa Charge sauvage s'arrête dessus et elle reste enracinée 1,5 s. Puis Zap ! et autos en reculant."
+    },
+    {
+      "q": "Tu veux finir Samira à la Super roquette. Que vérifies-tu avant ?",
+      "a": "Son Tourbillon de lame (W) : prêt, il détruit ta roquette. Il a 30 s de cooldown au rang 1 : tire juste après qu'il a servi."
+    },
+    {
+      "q": "Elle lance Gâchette infernale à côté de toi. Tes Pyromâcheurs l'arrêtent-ils ?",
+      "a": "Non, un enracinement ne coupe pas son ultime. Sors de ses 600 de portée, Fatigue sur elle, roquettes de l'extérieur. Enracinée, elle ne peut plus te suivre à la Charge sauvage."
+    }
+  ],
+  "sources": [
+    "yunfang-mobafire-jinx-26-24",
+    "primera-espada-mobafire-jinx-26-06",
+    "kingamazin-challenger-jinx-guide",
+    "lol-wiki-samira",
+    "wiki-samira-blade-whirl",
+    "wiki-samira-wild-rush",
+    "lol-wiki-jinx",
+    "lolalytics-emerald-plus"
+  ]
+}

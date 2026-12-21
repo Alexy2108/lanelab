@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Velkoz",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane de poke à subir, mais winrate dans ta moyenne (52,2 %) : tous ses sorts s'esquivent, et sans dash il meurt dès que sa Dislocation est partie.",
+  "keys": [
+    "Place-toi en diagonale de lui : Fission du plasma (Q) s'arrête au premier ennemi touché, puis se divise à angle droit.",
+    "Après deux sorts reçus, sors de sa portée 7 s : le troisième déclenche les dégâts bruts de son passif.",
+    "Dislocation tectonique (E) ratée : un peu moins de 12 s au rang 1 sans contrôle dur. All-in avec ton support, il n'a aucun dash."
+  ],
+  "danger": "Dislocation tectonique (E) : projection en l'air et 0,75 s d'étourdissement, puis Ouverture de faille (W), Fission du plasma (Q) et, au 6, son rayon en dégâts bruts.",
+  "window": "Dislocation tectonique (E) ratée ou lancée sur ton support : un peu moins de 12 s au rang 1. Ses deux Ouverture de faille (W) parties : il ne lui reste que son Q.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te garde à bas PV : l'omnivampirisme te rend ce que ses failles t'enlèvent."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Fission du plasma (Q), 1 050 de portée, 7 s de cooldown. Elle s'arrête au premier ennemi touché et se divise à angle droit : ni dans l'axe de ta vague, ni pile sur le côté d'un sbire. Reste en diagonale, last-hit au minigun.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Ouverture de faille (W) : deux charges, une ligne qui traverse la vague et explose deux fois. Il pousse fort : last-hit sous ta tour, hors de la faille.",
+      "Niveau 3 : Dislocation tectonique (E), une petite zone à 810 qui tombe en une demi-seconde au plus : projection en l'air et 0,75 s d'étourdissement. Il vise l'endroit où tu vas last-hit : varie tes déplacements avant chaque sbire.",
+      "Décomposition organique (P) : chaque sort pose une marque 7 s, la troisième explose en dégâts bruts. Ses autos prolongent les marques. Après deux sorts reçus, sors de sa portée au lieu de trader."
+    ],
+    "mid": [
+      "Niveau 6 : Désintégrateur de formes de vie (R), un rayon de 2,5 s à près de 1 600 de portée qui ralentit de 20 % et passe en dégâts bruts une fois ses trois marques posées. Sors par le côté le plus proche, pas en reculant dans l'axe.",
+      "Pendant son rayon, il ne peut ni bouger ni lancer de sort, et Saut éclair lui est interdit. S'il canalise sur ton support, c'est ta fenêtre : roquettes, Zap ! (W), Pyromâcheurs ! (E) sous lui. Il doit couper son ultime pour partir.",
+      "Il joue Saut éclair et Téléportation dans deux parties sur trois (op.gg) : pas de Barrière. Dislocation partie, il n'a rien pour survivre à un engage, mais il revient vite en lane après un retour.",
+      "Dragon : il tient l'entrée de la rivière de très loin. N'entre pas en ligne droite face à lui dans un couloir : rayon et failles touchent tout le monde. Passe derrière ton support et arrive au dernier moment."
+    ],
+    "late": [
+      "En teamfight, il reste derrière et canalise son rayon sur le groupe : ne reste pas dans l'axe de ta frontline. Tape le plus proche depuis le côté, et sors de sa portée dès que tu portes deux marques.",
+      "Sans dash, il tombe dès qu'on l'atteint. Dislocation partie : Zap !, Pyromâcheurs sur son chemin, roquettes. Pendant son rayon, il est immobile : cible facile pour ta Super roquette de la mort ! (R) s'il a déjà perdu des PV."
+    ]
+  },
+  "trading": [
+    "Fission du plasma (Q) ratée : 7 s. Avance d'un pas, roquette sur lui s'il est à 625, sinon pousse la vague. Il tape à 525 et n'a plus que ses failles pour répondre.",
+    "Zap ! (W) porte à 1 450, plus loin que ses sorts de base. Lance-le quand il s'arrête pour viser : le ralentissement donne à ton support le temps de l'atteindre.",
+    "Trade perdu : prendre son Q, un ralentissement de 70 % qui retombe, puis rester à portée. La faille et la Dislocation suivent : trois marques, dégâts bruts.",
+    "Il vient de poser ses deux failles sur la vague : une charge met 19 s à revenir au rang 1 (wiki). C'est le moment d'avancer sur lui avec ton support."
+  ],
+  "killWindow": [
+    "Dislocation tectonique (E) ratée, pas de Saut éclair : suis le contrôle de ton support, Pyromâcheurs sur lui, Zap !, autos. Sans dash, et sans Barrière le plus souvent, il meurt avant le retour de sa Dislocation.",
+    "Il canalise son rayon sur ton support : il est immobile. Avance à portée de roquettes sur le côté du rayon et vide tes autos, puis Super roquette s'il recule à bas PV."
+  ],
+  "enemyPlan": "Vel'Koz veut te poke de plus loin que tes roquettes : Fission du plasma pour ralentir, failles sur la vague et sur toi, et pousser pour te tenir sous ta tour. Dès que tu as deux marques ou que son support te contrôle, il lance Dislocation tectonique puis, au 6, son rayon en dégâts bruts. Il garde sa Dislocation pour arrêter l'engage de ton support.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul contrôle dur. Prête : varie tes déplacements, pas d'engage en ligne droite. Ratée : un peu moins de 12 s au rang 1, all-in."
+    },
+    {
+      "key": "Q",
+      "why": "Son ralentissement, 7 s de cooldown. Raté : quelques secondes pour avancer. Reste en diagonale, jamais dans l'axe ni à angle droit d'un sbire."
+    },
+    {
+      "key": "R",
+      "why": "Dès le 6 : rayon de 2,5 s, dégâts bruts après trois marques. Il est immobile pendant ce temps : sors par le côté, puis punis."
+    }
+  ],
+  "mistakes": [
+    "Rester à portée après deux sorts reçus : la troisième marque déclenche les dégâts bruts, que l'armure et la résistance magique ne réduisent pas.",
+    "Te placer pile sur le côté d'un sbire : son Q touche le sbire, se divise à angle droit et te prend.",
+    "Reculer dans l'axe de son rayon : il porte à près de 1 600 et te ralentit. Sors par le côté."
+  ],
+  "quiz": [
+    {
+      "q": "Où te places-tu pour last-hit face à Fission du plasma ?",
+      "a": "En diagonale par rapport à lui : pas dans l'axe de ta vague, où le tir direct te touche, ni pile à côté d'un sbire, où partent les deux moitiés après la division à angle droit."
+    },
+    {
+      "q": "Tu viens de prendre deux sorts de Vel'Koz. Que fais-tu ?",
+      "a": "Tu sors de sa portée pendant 7 s : la troisième marque de Décomposition organique (P) explose en dégâts bruts. Ses autos prolongent les marques, reste aussi hors de ses 525."
+    },
+    {
+      "q": "Vel'Koz canalise son rayon sur ton support. Que fais-tu ?",
+      "a": "Tu avances sur le côté du rayon et tu tapes : il ne peut ni bouger ni lancer de sort sans couper son ultime, et Saut éclair lui est interdit pendant la canalisation."
+    }
+  ],
+  "sources": [
+    "lol-wiki-velkoz",
+    "opgg-velkoz-adc-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

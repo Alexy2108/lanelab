@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Ziggs",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane pénible : il pousse ta vague sous ta tour et poke de plus loin que tes roquettes. Winrate un peu sous ta moyenne (49,8 %). Sans son W, il n'a aucun dash.",
+  "keys": [
+    "Bombe rebondissante (Q) passe par-dessus tes sbires : un pas de côté à chaque lancer, elle suit une ligne droite.",
+    "Farm sous ta tour sans mourir pour une plaque : Charge explosive (W) achève une tour sous 25 % de PV au rang 1.",
+    "Charge explosive partie : un peu moins de 20 s sans dash. Zap ! (W), Pyromâcheurs ! (E), all-in avec ton support."
+  ],
+  "danger": "Son poke avant le 6 : Bombe rebondissante (Q) toutes les 6 s au rang 1 et Mines Hexplosives (E). À mi-vie sous ta tour, Méga bombe infernale (R) te finit de très loin.",
+  "window": "Charge explosive (W) utilisée pour pousser, poke ou taper ta tour : un peu moins de 20 s au rang 1 sans dash ni contrôle dur. Zap ! sur lui, puis all-in.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si ses bombes te gardent à bas PV : l'omnivampirisme te rend ce que son poke t'enlève."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550 et Bombe rebondissante (Q) porte à 850, puis rebondit encore. Tes roquettes (625) ne le touchent que s'il avance pour une auto : roquette à ce moment, et un pas de côté à chaque bombe.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il pousse plus vite que toi avec ses sorts. Ne perds pas tes PV à disputer la vague : laisse-la venir et last-hit au minigun près de ta tour.",
+      "Mèche courte (P) renforce une de ses autos toutes les 12 s, plus souvent quand il lance des sorts, et frappe encore plus fort les tours. Pour la placer sur toi, il doit venir à 550 : roquette, puis recule.",
+      "Mines Hexplosives (E) restent jusqu'à 10 s au sol et ralentissent. Ne traverse pas le champ pour un last-hit : fais le tour ou attends. Tous ses sorts coûtent cher en mana : s'il les vide sur la vague, il n'a plus de poke."
+    ],
+    "mid": [
+      "Niveau 6 : Méga bombe infernale (R) part de très loin et met plus d'une seconde à tomber, avec plus de dégâts au centre. À bas PV sous ta tour, ne reste pas immobile : sors de la zone ou rentre à la base.",
+      "Charge explosive (W) achève une tour sous 25 % de ses PV au rang 1, plus ensuite. Tu ne sauveras pas toutes les plaques : garde tes PV, farm sous la tour et ne meurs pas pour l'une d'elles.",
+      "Quand il pousse jusqu'à ta tour, il est loin de la sienne, et sans dash si son W est parti. Ping ton jungler. Sur le gank, Zap ! (W) d'abord, puis Pyromâcheurs ! (E) derrière lui, sur son chemin de retraite.",
+      "Niveau 9 : tes roquettes portent à 725, toujours moins que sa bombe. Tu ne gagnes pas le poke : nettoie les vagues aux roquettes pour ne plus rester sous ta tour, et joue les dragons avec ton équipe."
+    ],
+    "late": [
+      "En teamfight, il poke de loin avant le combat et garde Charge explosive pour repousser celui qui plonge sur lui. Reste hors de portée de ses bombes tant que le fight n'a pas commencé : garde tes PV pour le combat.",
+      "Il garde sa Méga bombe pour un groupe immobilisé ou pour finir de loin. Après un contrôle sur ton équipe, écarte-toi des autres.",
+      "Il est fragile. Quand ton équipe engage, Zap ! le ralentit de très loin et ta Super roquette de la mort ! (R) le finit s'il recule : sans son W, il n'a que Saut éclair pour l'éviter."
+    ]
+  },
+  "trading": [
+    "Bombe lancée : environ 6 s au rang 1 avant la suivante. Avance pour ton last-hit, ou pour une roquette s'il est à portée, puis recule.",
+    "Zap ! le touche de loin, là où tes roquettes n'arrivent pas. S'il touche, Ziggs est ralenti 2 s : avance pour deux roquettes, et Pyromâcheurs derrière lui s'il recule.",
+    "Mauvais trade : avancer sur lui tant qu'il a Charge explosive. Elle te repousse, parfois dans ses mines, ou le projette hors de ta portée, et tu as pris ses sorts pour rien.",
+    "Ne reste pas à côté de tes sbires quand il lance sa bombe : elle explose en zone. Un pas de côté, loin de la vague."
+  ],
+  "killWindow": [
+    "Charge explosive partie et pas de Saut éclair : Zap !, Pyromâcheurs sur son chemin de retraite, autos. Avec un support d'engage, suis son contrôle : Ziggs est fragile et n'a pas d'autre dash.",
+    "Il vient de vider ses sorts sur la vague et sa barre de mana est basse : avance avec ton support, il n'a plus de quoi te repousser ni te poke.",
+    "Au 6 : il recule à bas PV. Zap ! puis Super roquette de loin : sans son W, il ne l'évite qu'au Saut éclair."
+  ],
+  "enemyPlan": "Ziggs veut pousser chaque vague sous ta tour et te poke pendant que tu last-hit : bombe, mines, auto renforcée. Il vise les plaques, puis achève ta tour avec Charge explosive dès qu'elle passe sous un quart de ses PV. Il garde ce W pour repousser un engage ou fuir. Au 6, sa Méga bombe finit ce que le poke a entamé, puis il part prendre les autres tours.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Repousse, ou le projette loin : sa fuite. Partie : un peu moins de 20 s au rang 1 où il ne s'échappe qu'au Saut éclair."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke, par-dessus tes sbires, environ 6 s au rang 1. Juste après : avance pour farmer ou tirer."
+    },
+    {
+      "key": "R",
+      "why": "Bombe de très loin qui finit les cibles basses. Prête : à bas PV sous ta tour, bouge ou rentre à la base."
+    }
+  ],
+  "mistakes": [
+    "Te cacher derrière ta vague : la bombe rebondit par-dessus et explose en zone. C'est le pas de côté qui l'évite.",
+    "Mourir pour défendre une plaque à mi-vie : il poke de plus loin que toi, et sa Méga bombe finit le travail.",
+    "All-in alors qu'il a Charge explosive : il te repousse ou s'envole, et tu as pris tout son poke en avançant."
+  ],
+  "quiz": [
+    {
+      "q": "Ziggs vient d'utiliser Charge explosive pour finir ta plaque. Que fais-tu ?",
+      "a": "C'est ta fenêtre : un peu moins de 20 s au rang 1 sans dash. Zap ! sur lui, Pyromâcheurs sur son chemin de retraite, et all-in avec ton support ou ton jungler."
+    },
+    {
+      "q": "Pourquoi ta vague ne te protège-t-elle pas de sa Bombe rebondissante ?",
+      "a": "Elle rebondit par-dessus les sbires et explose en zone. Elle suit une ligne droite : fais un pas de côté à chaque lancer, loin de tes sbires."
+    },
+    {
+      "q": "Tu farmes sous ta tour avec 40 % de PV, Ziggs est niveau 6. Quel est le risque ?",
+      "a": "Méga bombe infernale tombe de très loin et te finit. Ne reste pas immobile : sors de la zone quand elle arrive, ou rentre à la base avant."
+    }
+  ],
+  "sources": [
+    "lol-wiki-ziggs",
+    "tempest-mobafire-ziggs-s14",
+    "lolalytics-emerald-plus"
+  ]
+}

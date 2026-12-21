@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Zyra",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Matchup favorable (56 % sur plus de 1000 parties). Ses plantes gagnent le poke, mais elle est fragile et sans dash : ses Racines fixatrices (E) parties, entre.",
+  "keys": [
+    "Racines fixatrices (E) traversent la vague : tes sbires ne te couvrent pas. Fais un pas de côté dès qu'elles partent.",
+    "Racines parties : sors d'Embuscade (Q) sur Zyra, loin de ses graines. Fragile et sans dash, elle tombe la première.",
+    "Ne te bats pas au milieu de ses graines : son Q ou son E lancé à côté fait pousser une plante qui t'attaque 8 s."
+  ],
+  "danger": "Racines fixatrices (E) : immobilisation en ligne, puis Épines funestes (Q) et ses plantes autour de toi. Au 6, Ronces étrangleuses (R) projette en l'air après 2 s.",
+  "window": "Racines fixatrices lancées : 11 s de cooldown. Sors d'Embuscade (Q) sur elle, hors de ses graines : elle tape à 575, toi à 550, et elle n'a aucun dash.",
+  "setup": {
+    "runes": "lethal-tempo-domination",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Elle tape à 575, plus loin que tes 550, et Jardin de ronces (P) sème des graines autour d'elle. Épines funestes (Q) lancées près d'une graine font pousser une Cracheuse de ronces qui te tire dessus de loin.",
+      "Une plante vit 8 s et a très peu de PV. Si elle pousse à ta portée, tue-la. Sinon recule hors de sa portée et reviens quand elle disparaît : ne trade jamais sous deux plantes.",
+      "Course au niveau 2 : pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux, sors d'Embuscade sur Zyra : Ruée offensive ajoute des dégâts bruts à ta première auto.",
+      "Racines fixatrices (E) traversent tous les sbires et immobilisent 1 s au rang 1. Près d'une graine, elles font pousser une Plante flagellante dont les coups ralentissent. Ne te place pas dans l'axe de ses graines."
+    ],
+    "mid": [
+      "Niveau 6 : Ronces étrangleuses (R) couvre une large zone, projette en l'air 2 s après le lancer et enrage ses plantes. Dès que la zone apparaît, sors-en. Saut éclair si ses Racines te tiennent dedans.",
+      "Ton 6 : Racines parties, Embuscade par le flanc, Panique (R) à 850 de portée, loin de ses graines. Tes carreaux traversent Zyra et touchent son ADC derrière elle.",
+      "Croissance incontrôlée (W) lui donne des graines en réserve, qui durent 60 s : elle en couvre les buissons et la rivière. Marcher dessus les détruit mais te révèle 2 s (wiki) : contourne-les sous Embuscade.",
+      "Dragons : elle sème l'entrée de la rivière et attend un groupe pour Racines, puis Ronces étrangleuses. Arrive sous Embuscade par un autre chemin et sors sur elle une fois ses Racines parties."
+    ],
+    "late": [
+      "En teamfight, elle lance Racines et Ronces étrangleuses sur le premier groupe à portée. Reste sous Embuscade sur le flanc jusqu'à ce que les deux soient parties, puis sors sur elle : sans dash, c'est souvent ton premier reset.",
+      "Ne poursuis pas dans une zone pleine de graines : ses plantes te ralentissent et te finissent pendant que tu cours. Tire sous Panique depuis l'extérieur."
+    ]
+  },
+  "trading": [
+    "Bon trade : Racines parties et aucune graine près de toi. Sors d'Embuscade sur Zyra, autos avec Ruée offensive, Contamination (E), puis recule avant le retour de ses sorts.",
+    "Mauvais trade : avancer sur elle à travers ses graines. Ses Racines t'immobilisent, deux plantes poussent, et la Plante flagellante te ralentit pendant que son ADC te finit.",
+    "Épines funestes tombent après un court délai sur une petite zone : fais un pas de côté dès que les ronces apparaissent au sol, puis sors de la portée de la Cracheuse de ronces.",
+    "Dose de venin (W) sur Zyra et son ADC quand ils se regroupent, puis Contamination quand ils reculent empoisonnés : tu trades sans entrer dans son jardin."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Racines parties ou ratées, Zyra avancée pour poser ses plantes. Embuscade, sors au contact, autos, Dose de venin sur sa fuite, Contamination : sans dash, elle ne fuit qu'à pied ou avec Saut éclair.",
+    "Niveau 6 : Racines et Ronces étrangleuses parties. Embuscade sur le flanc, Panique à 850, sur elle d'abord, puis sur son ADC."
+  ],
+  "enemyPlan": "Zyra veut te poker sans arrêt : autos à 575, Épines funestes, et des Cracheuses de ronces qui tirent pendant que tu farmes. Elle sème ses graines devant toi pour que chaque sort fasse pousser une plante. Si Racines fixatrices te touchent, ses plantes et son ADC enchaînent. Au 6, Ronces étrangleuses projette en l'air et enrage ses plantes.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Immobilise en ligne, à travers les sbires. Parties, 11 s de cooldown : entre sur elle, hors de ses graines."
+    },
+    {
+      "key": "R",
+      "why": "Large zone qui projette en l'air après 2 s et enrage ses plantes. Disponible, ne reste pas contre ton support."
+    },
+    {
+      "key": "W",
+      "why": "Ses graines en réserve. Sans graine près de toi, ses sorts ne font pousser aucune plante : c'est là que tu trades."
+    }
+  ],
+  "mistakes": [
+    "Entrer sur elle avec ses Racines disponibles : immobilisation, plantes, burst, et tu meurs dans son jardin.",
+    "Trader sous ses plantes au lieu de les tuer ou d'attendre 8 s qu'elles disparaissent.",
+    "Rester dans Ronces étrangleuses pour finir un kill : après 2 s, la zone projette en l'air et ses plantes enragées te finissent."
+  ],
+  "quiz": [
+    {
+      "q": "Zyra lance Racines fixatrices (E) à travers la vague. Tes sbires te protègent-ils ?",
+      "a": "Non, les racines traversent tous les ennemis et immobilisent 1 s au rang 1. Fais un pas de côté. Une fois parties, 11 s de cooldown : c'est ton entrée."
+    },
+    {
+      "q": "Une Cracheuse de ronces pousse à côté de toi. Que fais-tu ?",
+      "a": "Tu la tues si elle est à ta portée, elle a très peu de PV. Sinon tu recules hors de sa portée : elle disparaît après 8 s. Tu ne trades pas tant qu'elle tire."
+    },
+    {
+      "q": "Ronces étrangleuses (R) apparaît sous toi. Combien de temps as-tu ?",
+      "a": "2 s avant la projection en l'air. Sors de la zone tout de suite, Saut éclair si ses Racines t'immobilisent dedans."
+    }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "mobafire-twitch-lewistherat-13-24",
+    "lol-wiki-zyra"
+  ]
+}

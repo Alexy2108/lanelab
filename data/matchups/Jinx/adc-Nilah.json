@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Nilah",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 2,
+  "verdict": "Favorable (54,1 %) : elle tape à 225, tes roquettes à 625. Punis chaque last-hit avant le 6. Ensuite garde tes distances : son Voile esquive toutes tes autos.",
+  "keys": [
+    "Roquettes sur elle à chaque last-hit avant le 6 : elle tape à 225, toi à 625. Reste hors de la ligne de Lame fluide (Q), 600.",
+    "Voile de liesse (W) actif : toutes tes autos sont esquivées 2,25 s. Recule, Zap ! (W), et reprends quand la brume tombe.",
+    "Garde Pyromâcheurs ! (E) pour son Torrent (E) : lance-les à tes pieds quand elle traverse la vague, puis recule."
+  ],
+  "danger": "Niveau 6, souvent avant toi : Torrent (E) à travers tes sbires, Apothéose (R) t'attire à elle, Voile de liesse (W) esquive tes autos. Au contact, tu perds.",
+  "window": "Voile de liesse (W) parti : 26 s de cooldown au rang 1, tes autos passent. Ses deux Torrent (E) dépensés : elle n'a plus de dash, roquettes et Zap ! (W) sur elle.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "exhaust"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Rappel mortel à la place des Salutations de Dominik si personne dans ton équipe n'a d'anti-soin : elle se soigne sur ses autos, Lame fluide et Apothéose."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle tape à 225 et farme avec Lame fluide (Q), une ligne à 600 qui traverse la vague. Reste à portée de roquettes (625), hors de l'axe de tes sbires, et touche-la à chaque sbire qu'elle vient chercher.",
+      "Lame fluide qui touche lui donne 125 de portée et de la vitesse d'attaque pendant 4 s : c'est son moment pour avancer. Recule d'un pas pendant ces 4 s, puis reprends ton poke. Le sort revient toutes les 4 s.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : chaque sbire qu'elle tue rend à Nilah et à son support la moitié de l'expérience perdue en la partageant. Pousse aux roquettes, refuse-lui des last-hits.",
+      "Niveau 3 : Torrent (E) la fait traverser une cible à 550, sbire ou champion, avec deux charges. Ne reste pas juste derrière un sbire avancé. Si son support est un engage, prends Pyromâcheurs ! (E) dès le niveau 2."
+    ],
+    "mid": [
+      "Niveau 6, souvent avant toi : Torrent, Apothéose (R) qui t'attire vers elle au bout d'une seconde, Lame fluide et autos, pendant que Voile de liesse (W) esquive les tiennes. Garde Fatigue pour ce moment, recule dès qu'elle passe ta vague.",
+      "Voile de liesse dure 2,25 s et couvre aussi l'allié qu'elle touche, 1,5 s. Tes autos ne font rien pendant ce temps, mais Zap ! (W), Pyromâcheurs et ta Super roquette de la mort ! (R) passent. Recule, puis reprends.",
+      "Avant ses objets critiques, elle perd les combats qui commencent de loin. Force les plaques et le premier dragon avec ton support pendant que ton poke la tient à distance de la vague.",
+      "Dragon : dans la fosse, ton équipe se regroupe et Apothéose touche tout le monde en la soignant, elle et ses alliés. Reste à l'entrée, tape aux roquettes et garde Pyromâcheurs pour son Torrent."
+    ],
+    "late": [
+      "En teamfight, elle plonge avec ses deux Torrent, lance Apothéose au milieu de ton équipe et se soigne sur chaque champion touché. Reste loin de tes alliés de mêlée et garde Pyromâcheurs et Fatigue pour le moment où elle arrive sur toi.",
+      "Voile de liesse lancé : ne gaspille pas 2,25 s d'autos sur elle, tape une autre cible ou recule. Dès qu'il tombe (26 s de cooldown au rang 1), tes roquettes passent à nouveau : c'est là que ton équipe la tue."
+    ]
+  },
+  "trading": [
+    "Bon trade : elle avance pour un last-hit. Roquette sur elle à 625, puis recule hors de la ligne de Lame fluide (Q), 600. À cette distance, elle doit dépenser un Torrent (E) pour te toucher.",
+    "Elle vient de toucher Lame fluide : 4 s avec 350 de portée et plus de vitesse d'attaque. Ne trade pas au minigun pendant ce temps, recule et reprends aux roquettes.",
+    "Torrent sur toi ou sur un sbire à côté de toi : Pyromâcheurs ! (E) à tes pieds, Zap ! (W), recule. Enracinée 1,5 s, elle prend tes roquettes sans avancer. Une charge de Torrent met 26 s à revenir au rang 1 (wiki).",
+    "Trade perdu : vider tes autos sur elle pendant Voile de liesse (W). Tout est esquivé 2,25 s, et pendant ce temps elle te tape. Recule dès que la brume apparaît."
+  ],
+  "killWindow": [
+    "Avant le 6 : ton poke l'a entamée et Voile de liesse est parti. Suis le contrôle de ton support, Pyromâcheurs sur elle, Zap !, autos : sans le Voile, elle n'esquive plus rien.",
+    "Elle a dépensé ses deux Torrent pour entrer et tes Pyromâcheurs l'ont enracinée : elle n'a plus de dash pour ressortir. Autos au minigun, puis Super roquette si elle fuit à bas PV, le Voile ne l'esquive pas."
+  ],
+  "enemyPlan": "Nilah veut survivre à ton poke jusqu'au niveau 6, qu'elle atteint souvent avant toi grâce à son passif, en farmant de loin avec Lame fluide. Ensuite elle attend le contrôle de son support ou un sbire près de toi pour Torrent, t'attire avec Apothéose et esquive tes autos sous Voile de liesse. Avec ses objets critiques, elle se soigne sur chaque coup.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Actif : toutes tes autos sont esquivées 2,25 s, recule. Parti (26 s au rang 1) : c'est ta fenêtre pour trader ou all-in."
+    },
+    {
+      "key": "E",
+      "why": "Deux charges pour traverser ta vague jusqu'à toi. Les deux parties : elle n'a plus de dash, punis-la aux roquettes."
+    },
+    {
+      "key": "R",
+      "why": "Dès le 6, souvent avant toi : elle t'attire et se soigne. Prête, reste à plus d'un Torrent d'elle. 110 s de cooldown au rang 1."
+    }
+  ],
+  "mistakes": [
+    "Rester en avant au niveau 5 quand elle passe 6 la première : son passif lui donne de l'avance. Recule dès qu'elle prend le niveau, jusqu'à ton propre 6.",
+    "Continuer à tirer sur elle pendant Voile de liesse au lieu de reculer : 2,25 s d'autos perdues pendant qu'elle te tape.",
+    "Lancer Pyromâcheurs pour poke : sans eux, rien n'arrête son Torrent, et ils ont 24 s de cooldown au rang 1."
+  ],
+  "quiz": [
+    {
+      "q": "Nilah lance Voile de liesse au milieu d'un trade. Que fais-tu ?",
+      "a": "Tu recules : pendant 2,25 s elle esquive toutes tes autos. Zap ! passe encore. Tu reprends quand la brume tombe : le Voile a 26 s de cooldown au rang 1."
+    },
+    {
+      "q": "Pourquoi Nilah a-t-elle souvent le niveau 6 avant toi ?",
+      "a": "À chaque sbire qu'elle tue, son passif lui rend, à elle et à son allié le plus proche, la moitié de l'expérience perdue en la partageant. Si elle passe 6 la première, recule jusqu'à ton propre 6."
+    },
+    {
+      "q": "Elle traverse ta vague avec Torrent et arrive sur toi. Ta réponse ?",
+      "a": "Pyromâcheurs à tes pieds, Fatigue si elle a son ultime, Zap ! et tu recules. Enracinée 1,5 s, elle ne suit plus, et tu reprends aux roquettes."
+    }
+  ],
+  "sources": [
+    "primera-espada-mobafire-jinx-26-06",
+    "lol-wiki-nilah",
+    "wiki-nilah-slipstream",
+    "mobalytics-counter-nilah",
+    "lolalytics-emerald-plus"
+  ]
+}

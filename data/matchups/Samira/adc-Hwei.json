@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Hwei",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile : Hwei te harcèle de loin et garde ses Tourments pour couper ton entrée. Sans dash : Tourments partis, ton all-in passe. 42,4 % sur peu de parties.",
+  "keys": [
+    "N'entre pas tant que Sujet : Tourments (E) est disponible : peur, racine ou attraction, il choisit selon ta position.",
+    "Un sort de Tourments lancé, les trois sont en cooldown : 12 s au rang 1 pour sauter sur lui. Il n'a aucun dash.",
+    "Garde Tourbillon de lame (W) pour Visage effroyable ou Vision de désespoir (R), pas pour une boule de feu."
+  ],
+  "danger": "Sujet : Tourments (E) sur ton entrée : Visage effroyable arrête ta ruée, te fait fuir 1 à 1,5 s et coupe ta Gâchette. Ses Désastres tombent sur toi pendant ce temps.",
+  "window": "Un sort de Tourments vient de partir : 12 s au rang 1 sans peur, racine ni attraction. Entre là, avec ton support si possible. Avant, farm au Panache hors de portée.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes : tous ses sorts font des dégâts magiques, et la ténacité raccourcit sa peur et sa racine."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550, toi à 500, et ses sorts de Sujet : Désastres (Q) portent bien plus loin. Feu dévastateur explose sur le premier ennemi touché : garde un sbire entre lui et toi, sans rester au contact de ce sbire.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il pousse vite avec Champ de lave, qui ralentit. Si ton support a un grappin ou un engage, suis son contrôle avec auto, Charge sauvage (E), Q, auto : Hwei n'a aucun dash.",
+      "Niveau 3 : il a ses trois sujets. Tourbillon de lame (W) détruit Feu dévastateur, Visage effroyable et la Vision de son ultime. Il ne détruit pas Éclair enflammé ni Mâchoires chatoyantes, qui frappent directement une zone.",
+      "Chaque sort de dégâts te marque 4 s, et le sort suivant fait exploser sa signature sous tes pieds après un court délai. Après un premier sort reçu, recule quatre secondes au lieu de reprendre le farm."
+    ],
+    "mid": [
+      "Niveau 6 : Vision de désespoir (R) s'accroche au premier champion touché, grandit en ralentissant de plus en plus, puis explose. C'est un projectile : ton Tourbillon le détruit. Sinon, écarte-toi de ton support pour ne pas le ralentir.",
+      "Sa Vision ralentit, elle ne coupe pas ta Gâchette. Mais elle annonce la suite : Tourments puis Désastres sur une cible qui ne peut plus esquiver. Quand elle s'accroche à toi, joue vers ta tour, pas vers lui.",
+      "Son ultime a 120 s de cooldown au rang 1 et ses Tourments 12 s : le moment où les deux sont partis est ta vraie fenêtre de niveau 6. Monte ton rang S à distance sur son support, puis Charge sauvage sur Hwei.",
+      "Il pousse et reste loin : beaucoup de vagues arrivent sous ta tour. Farme-les au Panache, garde tes PV pour le dragon et ping ton jungler quand Hwei n'a plus Tourments ni Saut éclair : il n'a aucun dash pour fuir un gank."
+    ],
+    "late": [
+      "En teamfight, il vide ses Désastres de très loin et garde Tourments pour le premier qui plonge. Monte ton S sur leur frontline et attends de voir la peur ou l'attraction partir sur un allié avant ta Charge sauvage.",
+      "Entre par le côté, Tourbillon lancé juste avant ta ruée si ses Tourments sont encore là : il détruit Visage effroyable en vol. Une fois au contact, Hwei est fragile et ne peut plus te tenir à distance."
+    ]
+  },
+  "trading": [
+    "Pas de trade à distance : il gagne tous les échanges de poke. Tes trades sont ceux où tu arrives au contact, donc après ses Tourments ou sur un contrôle de ton support.",
+    "Il utilise parfois Tourments pour poker ou finir un combo. S'il rate, ou s'il vise ton support : 12 s au rang 1 sans contrôle. Avance tout de suite, c'est le seul moment où ta ruée arrive jusqu'à lui.",
+    "Œil des abysses se pose au sol, vise le champion le plus proche et l'enracine : sors de sa zone dès qu'il apparaît. Sous la racine, ta Charge sauvage est bloquée et ses Désastres touchent sans effort.",
+    "Mâchoires chatoyantes attire vers le centre de sa zone et ralentit. Ce n'est pas un projectile : pas de Tourbillon, sors de la zone. L'attraction coupe ta Gâchette comme la peur."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : ton support le contrôle, ou ses Tourments viennent de partir. Auto, Charge sauvage, Panache, auto : sans dash, il n'a que le bouclier ou la vitesse de ses Sérénités, et Saut éclair.",
+    "Niveau 6 : Tourments partis, rang S monté sur son support. Gâchette pendant ta ruée sur Hwei, Barrière gardée pour l'explosion de sa Vision de désespoir."
+  ],
+  "enemyPlan": "Hwei veut te harceler de loin avec ses Désastres, te marquer puis faire exploser sa signature, et pousser la vague sous ta tour. Il garde ses Tourments pour le moment où tu avances : peur si tu arrives de face, racine ou attraction si ton support entre avec toi. Au 6, il t'accroche sa Vision de désespoir pour te ralentir et finir son combo.",
+  "track": [
+    { "key": "E", "why": "Peur, racine ou attraction : ce qui arrête ta ruée et ta Gâchette. Un des trois lancé, les trois sont en cooldown." },
+    { "key": "R", "why": "Ralentissement qui grandit puis explose. Ton Tourbillon le détruit en vol. En cooldown, son combo de niveau 6 perd sa mise en place." },
+    { "key": "Q", "why": "Son poke à longue portée. Juste après un Désastre, tu as quelques secondes pour avancer sur la vague." }
+  ],
+  "mistakes": [
+    "Sauter sur lui avec ses Tourments disponibles : la peur arrête ta ruée, te renvoie en arrière, et ta Charge sauvage est partie pour rien.",
+    "Gâcher Tourbillon de lame sur un Feu dévastateur, puis prendre Visage effroyable ou sa Vision de désespoir sans réponse.",
+    "Farmer aux autos à 500 : à cette distance, tu es dans tous ses sorts sans le menacer. Farme au Panache ou entre vraiment."
+  ],
+  "quiz": [
+    { "q": "Hwei vient de lancer un sort de Sujet : Tourments (E). Que sais-tu ?", "a": "Peur, racine et attraction partagent le même cooldown : 12 s au rang 1 sans aucun contrôle. S'il n'a pas Saut éclair, c'est ta fenêtre d'all-in." },
+    { "q": "Quels sorts de Hwei ton Tourbillon de lame (W) détruit-il ?", "a": "Les projectiles : Feu dévastateur, Visage effroyable et Vision de désespoir (R). Pas Éclair enflammé ni Mâchoires chatoyantes, qui frappent directement une zone." },
+    { "q": "Sa Vision de désespoir (R) s'accroche à toi. Que fais-tu ?", "a": "Tu t'écartes de tes alliés pour ne pas les ralentir et tu recules vers ta tour : le ralentissement grandit jusqu'à l'explosion. Elle ne coupe pas ta Gâchette, mais ses Tourments suivent." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-hwei",
+    "softheadpats-mobafire-hwei-26-24",
+    "wiki-samira-blade-whirl"
+  ]
+}

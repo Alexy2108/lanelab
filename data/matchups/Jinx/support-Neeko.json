@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Neeko",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée (52,8 %) : elle poke fort tôt et son ultime déguisé tue au 6, mais elle est fragile et sans dash. Esquive la Spirale, puis punis.",
+  "keys": [
+    "Sors d'Explosion florale (Q) dès la première explosion : si elle touche un champion, la graine éclot encore deux fois.",
+    "Spirale épineuse (E) traverse tes sbires : esquive de côté, et ne te place pas derrière ton support dans son axe.",
+    "Dès le 6, regarde ce qui marche vers toi : sbire en trop ou allié étrange, recule avant Floraison renversante (R)."
+  ],
+  "danger": "Floraison renversante (R) lancée déguisée : tu ne vois presque pas la préparation. Projection en l'air, 0,75 s d'étourdissement à l'atterrissage, et leur ADC finit.",
+  "window": "Spirale épineuse (E) ratée : un peu moins de 12 s au rang 1 sans enracinement. Métaclonage (W) parti aussi : il ne lui reste que Saut éclair, all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Explosion florale (Q) à 800, 9 s au rang 1. Si la première explosion touche un champion, la graine éclot encore deux fois au même endroit : sors de la zone. Elle tape à 550 : roquette (625) quand elle avance pour une auto.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Spirale épineuse (E), à 1 000, qui traverse tout. Si elle tue un sbire ou traverse un champion, elle grossit et enracine 2 s au lieu de 0,9 s au rang 1.",
+      "Placement : pas dans l'axe d'un sbire à bas PV, pas derrière ton support. Reste sur le côté de ta vague et garde de quoi esquiver : après l'enracinement viennent l'Explosion florale entière et les autos de leur ADC.",
+      "Niveau 3 : Métaclonage (W) envoie un clone et la rend invisible un court instant, avec de la vitesse. Si deux Neeko avancent, garde Zap ! (W) et Pyromâcheurs ! (E) : attends de voir laquelle lance un sort."
+    ],
+    "mid": [
+      "Niveau 6 : Floraison renversante (R). 1,25 s de préparation, puis projection en l'air et 0,75 s d'étourdissement à l'atterrissage. Déguisée, elle n'apparaît qu'en cours de préparation : moins d'une seconde pour sortir du cercle.",
+      "Elle peut prendre l'apparence d'un champion allié, ou d'un sbire, d'une balise ou d'une plante qu'elle a approchés. Dès le 6, regarde ce qui marche vers toi avant de taper la vague. Dans le doute, recule d'abord.",
+      "Saut éclair lui est interdit pendant le saut, pas pendant la préparation : elle prépare hors de portée, puis Saut éclair sur toi. Quand son Saut éclair est parti, tu vois son ultime arriver à pied.",
+      "Ultime parti : 120 s de cooldown au rang 1. C'est le moment de jouer en avant avec ton support : elle n'a plus que Spirale épineuse pour arrêter votre all-in."
+    ],
+    "late": [
+      "En teamfight, elle arrive déguisée en allié ou depuis un buisson et saute sur le groupe. Ne reste pas au contact de tes alliés : une Floraison sur trois champions décide le combat. Garde Saut éclair pour sortir du cercle.",
+      "Après son ultime, elle est au milieu de ton équipe, fragile et sans dash : Zap !, puis roquettes sur elle. Si elle active un Sablier de Zhonya, change de cible et reviens sur elle à la fin."
+    ]
+  },
+  "trading": [
+    "Explosion florale (Q) partie, 9 s au rang 1 : avance, roquettes sur leur ADC ou sur elle. Elle tape à 550, tu la touches à 625.",
+    "Spirale épineuse (E) prête : last-hit au minigun sur le côté de la vague. Poke aux roquettes seulement là où tu peux esquiver de côté, jamais en ligne avec ton support.",
+    "Spirale ratée : un peu moins de 12 s au rang 1. Trade long sur leur ADC et pousse la vague, elle n'a plus rien pour t'arrêter.",
+    "Trade perdu : rester dans Explosion florale pour finir un last-hit. Trois explosions au lieu d'une, et tu n'as plus les PV pour tenir leur all-in du 6."
+  ],
+  "killWindow": [
+    "Spirale épineuse ratée et Métaclonage parti : suis le contrôle de ton support sur Neeko, Pyromâcheurs sous elle, autos. Fragile, il ne lui reste que Saut éclair.",
+    "Elle rate Floraison renversante : elle atterrit au milieu de ton équipe sans dash. Zap !, autos, et sa mort relance Enthousiasme ! (P).",
+    "Leur ADC avancé et Spirale en cooldown : all-in avec ton support. Neeko n'a ni bouclier ni soin pour lui, sauf Soins en sort d'invocateur, son choix le plus courant selon Skill Capped."
+  ],
+  "enemyPlan": "Neeko veut t'user tôt avec Explosion florale à chaque last-hit, puis t'enraciner avec une Spirale épineuse renforcée à travers ta vague pour que son ADC te tape. Au 6, elle se déguise en sbire ou en allié, s'approche et lance Floraison renversante, souvent avec Saut éclair : projection en l'air, étourdissement, et tout leur burst sur toi.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Prête dès le 6 : tout ce qui marche vers toi peut être elle. Partie : 120 s au rang 1 pour jouer en avant."
+    },
+    {
+      "key": "E",
+      "why": "Enracinement à travers la vague. Prête : sur le côté, pas derrière ton support. Ratée : un peu moins de 12 s au rang 1 pour trader."
+    },
+    {
+      "key": "Q",
+      "why": "Son poke. Sors de la zone après la première explosion. Partie : 9 s au rang 1, avance aux roquettes."
+    }
+  ],
+  "mistakes": [
+    "Rester dans Explosion florale après la première explosion : la graine éclot deux fois de plus au même endroit.",
+    "Te placer derrière ton support ou un sbire à bas PV face à elle : la Spirale renforcée enracine 2 s au rang 1.",
+    "Taper la vague sans regarder au niveau 6 : un sbire en trop ou un allié qui avance, c'est peut-être Neeko, et son ultime est déjà en préparation."
+  ],
+  "quiz": [
+    {
+      "q": "Explosion florale vient de te toucher. Que fais-tu ?",
+      "a": "Tu sors de la zone tout de suite : après avoir touché un champion, la graine éclot encore deux fois au même endroit."
+    },
+    {
+      "q": "Pourquoi ne pas rester derrière ton support face à Neeko ?",
+      "a": "Spirale épineuse (E) traverse tout. Si elle traverse un champion avant toi, elle grossit, accélère et t'enracine 2 s au rang 1 au lieu de 0,9 s."
+    },
+    {
+      "q": "Niveau 6 : Neeko apparaît d'un coup à la place d'un sbire, un cercle autour d'elle. Que fais-tu ?",
+      "a": "Tu sors du cercle tout de suite, au Saut éclair s'il le faut : Floraison renversante (R) projette en l'air, puis étourdit 0,75 s à l'atterrissage. Son déguisement ne tombe qu'en cours de préparation."
+    }
+  ],
+  "sources": [
+    "lol-wiki-neeko",
+    "wiki-neeko-tangle-barbs",
+    "wiki-neeko-pop-blossom",
+    "wiki-neeko-blooming-burst",
+    "riot-patch-26-24",
+    "skill-capped-neeko-support-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Velkoz",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile, ton pire winrate parmi les supports courants (48,6 %) : il poke de plus loin que tes roquettes. Immobile, il se punit à l'engage.",
+  "keys": [
+    "Chaque sort pose une marque, la 3e explose en dégâts bruts : après deux sorts reçus, recule 7 s avant de revenir.",
+    "Dislocation tectonique (E) lance tout son combo. Ratée : près de 12 s au rang 1 pour avancer avec ton support.",
+    "Fission du plasma (Q) se divise à angle droit sur un sbire : ne reste pas à la hauteur de celui qu'il vise."
+  ],
+  "danger": "Dislocation tectonique (E) : projection de 0,75 s, puis Ouverture de faille (W) et Fission du plasma (Q). Trois marques, dégâts bruts, et au 6 son rayon te finit.",
+  "window": "Dislocation ratée : près de 12 s au rang 1 sans contrôle dur. Vel'Koz n'a aucun dash : avance avec ton support, Zap ! (W) puis Pyromâcheurs ! (E) sur lui.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te garde à bas PV : l'omnivampirisme te rend ce que ses sorts t'enlèvent."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 525 et ses sorts portent à plus de 1 000, bien au-delà de tes roquettes (625). Tu ne gagnes pas le poke : last-hit au minigun et fais un pas de côté à chaque sort.",
+      "Fission du plasma (Q) s'arrête au premier ennemi touché, puis se divise en deux à angle droit et ralentit fort. Il la tire sur un sbire à ta hauteur pour te toucher de côté : avance ou recule d'un pas quand elle part.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Ouverture de faille (W) frappe toute la ligne, ils poussent vite. Ne reste pas dans l'alignement de tes sbires : la faille frappe une fois, puis explose.",
+      "Niveau 3 : Dislocation tectonique (E) tombe après un court délai et projette en l'air 0,75 s. Si elle touche, la faille et la Fission suivent. Bouge dès que le cercle apparaît, et garde tes distances : elle porte à 810."
+    ],
+    "mid": [
+      "Niveau 6 : Désintégrateur de formes de vie (R) est un rayon de 2,5 s qu'il dirige sur toi. Il ralentit et passe en dégâts bruts une fois ses trois marques posées. Barrière, puis sors par le côté ou hors de portée.",
+      "Pendant le rayon, il ne peut ni bouger ni lancer de sort, et tes Pyromâcheurs ne l'interrompent pas. S'il vise un allié et que tu as la portée, c'est une cible immobile : roquettes sur lui.",
+      "Niveau 9 : tes roquettes portent à 725, toujours moins que ses sorts. Ne cherche pas le poke : nettoie la vague, garde tes PV, et joue l'engage avec ton support ou ton jungler.",
+      "Dragon : il poke à l'entrée de la rivière avant le combat. Ne reste pas à mi-distance à attendre : soit ton équipe engage, soit tu restes hors de portée de ses sorts."
+    ],
+    "late": [
+      "En teamfight, il reste loin derrière et cherche Dislocation sur un groupe, puis son rayon. Écarte-toi de tes alliés et garde tes PV avant le fight : à mi-vie, tu ne peux plus jouer devant.",
+      "Il n'a aucun dash et canalise sur place. Quand ton équipe plonge sur lui, Zap ! (W) le ralentit de loin, puis Super roquette de la mort ! (R) s'il recule à bas PV."
+    ]
+  },
+  "trading": [
+    "Tu ne gagnes pas l'échange de poke : ses sorts portent bien plus loin que tes roquettes. Ton trade vient après une Dislocation et une Fission ratées : avance, roquettes sur lui ou sur leur ADC, puis recule.",
+    "Compte ses marques : deux sorts reçus, le troisième explose en dégâts bruts. Elles durent 7 s et ses autos les prolongent : recule hors de ses 525 le temps qu'elles tombent.",
+    "Ouverture de faille a deux charges, longues à revenir (19 s chacune au rang 1). S'il vide les deux sur la vague, il n'a plus que Fission pour te marquer de loin : avance.",
+    "Mauvais trade : avancer pour une roquette sur leur ADC quand Vel'Koz a tous ses sorts. À 625, tu entres dans la portée de Dislocation (810) : projection, et tout le combo suit."
+  ],
+  "killWindow": [
+    "Dislocation ratée et pas de Saut éclair : il n'a plus de contrôle dur ni de fuite. Zap !, Pyromâcheurs ! (E) sur son chemin de retraite, autos. Fragile, il tombe vite.",
+    "Avec un support d'engage : dès qu'il attrape Vel'Koz ou leur ADC, Pyromâcheurs sur la cible, Zap !, autos. Vel'Koz n'a ni bouclier ni soin pour sauver son ADC.",
+    "Il canalise son rayon sur ton support : cible immobile. Roquettes sur lui à portée maximale, ou Super roquette s'il a déjà perdu des PV."
+  ],
+  "enemyPlan": "Vel'Koz veut t'user avant tout combat : faille à travers la vague, Fission divisée sur un sbire pour te toucher de côté, et la troisième marque en dégâts bruts. Dès que Dislocation te projette, il enchaîne tout, et au 6 le rayon finit. Il reste loin derrière son ADC, hors de tes roquettes, et compte sur son poke pour te garder à bas PV sous ta tour.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Sa projection : elle lance tout le combo et repousse un engage. Ratée : près de 12 s au rang 1 pour avancer sur lui."
+    },
+    {
+      "key": "Q",
+      "why": "Se divise à angle droit et ralentit fort. Partie : 7 s où il ne te marque plus de loin qu'à la faille."
+    },
+    {
+      "key": "R",
+      "why": "Rayon de 2,5 s, en dégâts bruts après trois marques. Prêt : pas de lane à mi-vie. Il ne bouge pas pendant."
+    }
+  ],
+  "mistakes": [
+    "Vouloir gagner le poke aux roquettes : à 625, tu entres dans la portée de tous ses sorts, alors qu'il reste hors de la tienne.",
+    "Rester à hauteur d'un sbire qu'il vise : la Fission se divise dessus et te touche de côté, avec un gros ralentissement.",
+    "Rester en lane à mi-vie après son niveau 6 : une Dislocation ou une Fission qui touche, puis le rayon, et tu meurs sous ta tour."
+  ],
+  "quiz": [
+    {
+      "q": "Tu viens de prendre deux sorts de Vel'Koz. Pourquoi reculer tout de suite ?",
+      "a": "Tu as deux marques : le prochain sort qui touche les fait exploser en dégâts bruts. Elles durent 7 s et ses autos les prolongent. Recule hors de portée le temps qu'elles tombent."
+    },
+    {
+      "q": "Il rate Dislocation tectonique. Que fais-tu ?",
+      "a": "Tu avances : près de 12 s au rang 1 sans projection, donc sans combo garanti ni moyen de repousser un engage. Zap ! sur lui, et all-in avec ton support : il n'a aucun dash."
+    },
+    {
+      "q": "Vel'Koz lance son rayon sur toi. Tes Pyromâcheurs l'arrêtent-ils ?",
+      "a": "Non, un enracinement n'interrompt pas sa canalisation. Barrière, puis sors par le côté ou hors de portée. S'il vise un allié, il est immobile : tire sur lui."
+    }
+  ],
+  "sources": [
+    "lol-wiki-velkoz",
+    "lol-wiki-root",
+    "lolalytics-emerald-plus"
+  ]
+}

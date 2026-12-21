@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Mel",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Mel te poke de plus loin que tes roquettes, et Réfutation détruit Zap ! et Super roquette. Winrate dans ta moyenne (51,4 %) : tiens la lane, punis son W parti.",
+  "keys": [
+    "Sors du Barrage lumineux (Q) par le côté dès qu'il tombe : la salve dure une demi-seconde et chaque coup ajoute un Accablement.",
+    "Zap ! (W) d'abord pour faire partir Réfutation (W) : elle détruit tes projectiles 0,75 s. Garde la Super roquette pour après.",
+    "À bas PV après un trade, sors de sa portée 5 s : ses cumuls tombent, sinon son prochain coup ou Éclipse dorée (R) t'exécute."
+  ],
+  "danger": "Piège solaire (E) lancé de loin : jusqu'à 1,6 s d'enracinement au rang 1, puis toute sa salve et son auto chargée. Avec assez d'Accablement, le coup suivant t'exécute.",
+  "window": "Réfutation (W) partie : 30 s de cooldown au rang 1, montée en dernier. Piège solaire (E) raté en plus : elle n'a aucun dash, all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son Barrage lumineux te garde à bas PV : l'omnivampirisme te rend ce que son poke t'enlève."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle prend Barrage lumineux (Q), 950 de portée contre 625 pour tes roquettes. Tu ne gagnes pas le poke : last-hit au minigun, et sors de la zone dès que la salve part, chaque coup évité compte.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, elle ajoute Piège solaire (E). L'orbe traverse la vague, son centre enracine, et plus il a volé loin, plus l'enracinement dure. Esquive par le côté.",
+      "Niveau 3 : Réfutation (W). La nova détruit les projectiles ennemis pendant 0,75 s, donne bouclier et vitesse à Mel et aux alliés qu'elle touche, puis te renvoie de petits projectiles. Arrête de tirer le temps qu'elle passe.",
+      "Chaque sort lui charge 3 projectiles de plus sur sa prochaine auto, jusqu'à 9, pendant 5 s. Après ses sorts, elle avance pour la placer à 550 : recule d'un pas, puis roquette sur elle une fois l'auto tirée."
+    ],
+    "mid": [
+      "Niveau 6 : Éclipse dorée (R) frappe tous les ennemis qui portent Accablement, où qu'ils soient. Reculer sous ta tour ne suffit pas : à bas PV, sors de portée de ses sorts 5 s pour laisser tomber les cumuls.",
+      "Ta Super roquette de la mort ! (R) est un projectile : Réfutation la détruit. Tire-la quand Réfutation vient de partir (30 s au rang 1) ou sur une autre cible. Zap ! (W), 8 s au rang 1, sert d'appât.",
+      "Elle joue le plus souvent Saut éclair et Téléportation (72 % des Mel bot sur op.gg) : ni Barrière ni Soins pour survivre à votre all-in, mais elle revient vite en lane après un retour.",
+      "Dragon : elle tient l'entrée de la rivière avec Piège solaire et Barrage lumineux depuis le brouillard. Laisse ton support ou ton jungler entrer en premier, et tape aux roquettes derrière eux."
+    ],
+    "late": [
+      "En teamfight, elle reste derrière, poke au Barrage lumineux et garde Réfutation pour couvrir son équipe 0,75 s : tout projectile qui touche la nova est détruit. Tape le plus proche hors de la nova et tire ta Super roquette après elle.",
+      "Elle n'a aucun dash, seulement la vitesse de Réfutation et Saut éclair. Si elle se montre sur un flanc, Zap ! pour la ralentir, puis Pyromâcheurs ! (E) sur son chemin : fragile, elle tombe vite, et sa mort relance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Bon trade : Barrage lumineux (Q) et Piège solaire (E) viennent de partir, 10 s et 11 s au rang 1. Laisse passer son auto chargée, puis avance : roquettes sur elle à 625, hors de ses 550.",
+    "Zap ! (W) porte à 1 450, plus loin que tous ses sorts. Si elle le bloque avec Réfutation (W), l'échange est pour toi : 8 s de cooldown contre 30 s au rang 1.",
+    "Trade perdu : rester à 950 d'elle pour un last-hit quand Barrage lumineux est prêt. Elle te touche sans risque, et une salve qui touche un champion réduit son cooldown.",
+    "Ne tire pas dans la nova : chaque projectile détruit est stocké, jusqu'à 7 par source, puis renvoyé sur toi en petit projectile. Attends 0,75 s et reprends."
+  ],
+  "killWindow": [
+    "Réfutation partie et Piège solaire raté : elle n'a plus ni bouclier ni contrôle dur. Suis le contrôle de ton support, Pyromâcheurs sur elle, Zap !, autos. Sans Barrière ni Soins le plus souvent, elle ne tient pas.",
+    "Niveau 6 : elle recule à bas PV et Réfutation est en cooldown. Zap ! pour la ralentir, puis Super roquette de loin. Réfutation prête : pas de Super roquette, elle la détruit."
+  ],
+  "enemyPlan": "Mel veut te poke à chaque last-hit avec Barrage lumineux, empiler Accablement et t'enraciner de loin avec Piège solaire pour placer toute sa salve et son auto chargée. Dès que tes PV passent sous le seuil, son prochain coup ou Éclipse dorée t'exécute. Elle garde Réfutation pour ton Zap !, ta Super roquette ou l'engage de ton support.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Prête : Zap ! et Super roquette détruits, bouclier et vitesse pour elle. Partie (30 s au rang 1) : c'est ta fenêtre d'all-in et de Super roquette."
+    },
+    {
+      "key": "E",
+      "why": "Son enracinement. Prêt : sors de sa ligne par le côté. Raté : un peu moins de 11 s au rang 1 sans contrôle dur, avance aux roquettes."
+    },
+    {
+      "key": "R",
+      "why": "Dès le 6 : à bas PV avec des cumuls d'Accablement, tu meurs même hors de vue. Sors de sa portée 5 s avant de revenir."
+    }
+  ],
+  "mistakes": [
+    "Tirer la Super roquette sur Mel à bas PV alors que Réfutation est prête : la nova la détruit et ton ultime repart pour 85 s au rang 1.",
+    "Revenir last-hit à bas PV juste après un trade : les cumuls d'Accablement durent 5 s et son prochain coup, même une auto, t'exécute.",
+    "Reculer tout droit devant Piège solaire : l'orbe te rattrape, et plus il a volé loin, plus l'enracinement dure. Sors par le côté."
+  ],
+  "quiz": [
+    {
+      "q": "Mel est à bas PV au niveau 6 et Réfutation est prête. Tu tires la Super roquette ?",
+      "a": "Non. Réfutation (W) détruit les projectiles ennemis pendant 0,75 s. Lance d'abord Zap ! pour la faire partir (30 s de cooldown au rang 1), puis la Super roquette."
+    },
+    {
+      "q": "Tu sors d'un trade à bas PV avec des cumuls d'Accablement. Que fais-tu ?",
+      "a": "Tu sors de la portée de ses sorts pendant 5 s : les cumuls tombent. Sinon son prochain coup t'exécute, ou Éclipse dorée (R) dès le 6, où que tu sois."
+    },
+    {
+      "q": "Piège solaire part vers toi de loin. Dans quel sens bouges-tu ?",
+      "a": "Sur le côté, hors de la ligne de l'orbe : son centre enracine, le bord ne fait que ralentir. Reculer tout droit ne sert à rien, et l'enracinement dure plus longtemps quand l'orbe a volé loin (jusqu'à 1,6 s au rang 1)."
+    }
+  ],
+  "sources": [
+    "lol-wiki-mel",
+    "wiki-mel-rebuttal",
+    "wiki-mel-solar-snare",
+    "riot-dev-mel-midscope",
+    "opgg-mel-adc-26-24",
+    "skill-capped-mel-adc-26-24",
+    "metabot-mel-tips-bot-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

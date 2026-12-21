@@ -11,8 +11,8 @@
     "W esquivé ou parti (14 s au rang 1) : il est devant vous sans contrôle. Panache (Q), auto, Charge sauvage, et tue-le.",
     "Après le 6, Danse ultime (R) charme et coupe ta Gâchette : n'entre pas tant qu'il ne l'a pas lancée."
   ],
-  "danger": "Entrée triomphale (W) puis Danse ultime (R) dès son 6 : projection et charme à la suite. Ton Tourbillon de lame (W) n'arrête aucun des deux, ta Gâchette est coupée.",
-  "window": "W parti (14 s au rang 1) : plus aucun contrôle avant son 6. Entre quand il a aussi utilisé Valse guerrière (E) pour revenir : il ne peut plus fuir.",
+  "danger": "Danse ultime (R) puis Entrée triomphale (W) dès son 6 : charme et projection à la suite. Ton Tourbillon de lame (W) n'arrête aucun des deux, ta Gâchette est coupée.",
+  "window": "W parti (14 s au rang 1) : plus aucun contrôle avant son 6. Entre quand il a aussi utilisé Valse guerrière (E) pour revenir : il n'a plus de dash pour fuir.",
   "setup": {
     "runes": "conqueror",
     "summoners": ["flash", "barrier"],
@@ -22,14 +22,14 @@
   "phases": {
     "early": [
       "Niveau 1 : il prend souvent Rémige rayonnante (Q). Elle s'arrête au premier ennemi touché et soigne leur bot si elle touche un champion : reste derrière tes sbires. Il tape au corps à corps, quand il avance, Panache (Q) et auto sur lui.",
-      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est Valse guerrière (E) sur son ADC puis Entrée triomphale (W) sur toi. S'ils y arrivent avant vous, recule hors des 650 de son dash.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : son niveau 2, c'est Valse guerrière (E) sur son ADC puis Entrée triomphale (W) sur toi. S'ils y arrivent avant vous, recule : ce double dash couvre toute ta vague.",
       "Son W se voit : il fonce, atterrit, et la projection part 0,35 s plus tard. Ce délai est ton esquive : marche hors de la zone ou Charge sauvage (E) à travers un sbire.",
       "Niveau 3 : ton Tourbillon de lame (W) détruit sa Rémige et les autos de son ADC, pas son dash ni sa projection. Garde-le pour le sort clé de leur ADC, pas pour Rakan."
     ],
     "mid": [
       "Niveau 6 : Danse ultime (R) lui donne une grosse vitesse et charme chaque ennemi qu'il traverse, une fois chacun. Il l'enchaîne avec son W : charme puis projection. Recule dès qu'il court vers toi.",
       "Le charme coupe ta Gâchette comme la projection. Monte le rang S à distance au Panache, puis entre seulement quand son ultime est parti ou lancé sur ton support.",
-      "Après son 6, il part souvent au mid avec son ultime. Ping dès qu'il disparaît et joue le 2v1 contre leur ADC : sans Rakan, personne ne coupe ta Charge sauvage.",
+      "Après son 6, il part souvent au mid avec son ultime. Ping dès qu'il disparaît et joue le 2v1 contre leur ADC : sans Rakan, il leur manque la projection et le charme qui coupent ton entrée.",
       "Avec Xayah, sa Valse guerrière porte bien plus loin vers elle : il la rejoint pour la protéger ou pour fuir. Une Xayah loin de lui n'est pas une Xayah sans peel."
     ],
     "late": [
@@ -44,14 +44,14 @@
     "Tourbillon de lame détruit sa Rémige : pas de dégâts, pas de soin pour leur bot. À faire seulement quand le sort clé de leur ADC est déjà parti."
   ],
   "killWindow": [
-    "Son W esquivé et sa Valse guerrière déjà utilisée : il est au contact, sans contrôle ni fuite. Auto, Charge sauvage, Panache, auto : il tombe vite.",
+    "Son W esquivé et sa Valse guerrière déjà utilisée : il est au contact, sans contrôle ni dash pour fuir. Auto, Charge sauvage, Panache, auto : il tombe vite.",
     "Niveau 6 : W et ultime de Rakan partis, rang S monté. Charge sauvage sur l'ADC et Gâchette sur les deux : plus rien ne coupe tes tirs côté Rakan."
   ],
   "enemyPlan": "Rakan veut engager au niveau 2 ou 3 : Valse guerrière sur son ADC, Entrée triomphale sur toi, autos et Rémige, puis Valse retour avant ta réponse. Il garde souvent son W pour te contre-engager quand tu passes ta Charge sauvage. Au 6, Danse ultime plus W : charme et projection qui coupent ta Gâchette et te livrent à son ADC.",
   "track": [
     { "key": "W", "why": "Son seul contrôle avant le 6. Parti, 14 s au rang 1 : leur bot ne peut plus te projeter pendant ton all-in." },
     { "key": "R", "why": "Charme qui coupe ta Gâchette, avec une grosse vitesse. Tant qu'il l'a, n'entre pas à portée de sa course." },
-    { "key": "E", "why": "Son entrée et sa fuite vers son ADC. Déjà utilisée deux fois, il ne peut plus sortir après un W raté." }
+    { "key": "E", "why": "Son entrée et sa fuite vers son ADC. Déjà utilisée deux fois, il n'a plus de dash pour sortir après un W raté." }
   ],
   "mistakes": [
     "Lancer Tourbillon de lame contre son W : ce n'est pas un projectile, la projection passe quand même.",

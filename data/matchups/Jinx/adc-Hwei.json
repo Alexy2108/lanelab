@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Hwei",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile, winrate bas (47,1 %) : il poke et contrôle de plus loin que tes roquettes. Reste derrière un sbire et punis chaque Tourment parti.",
+  "keys": [
+    "Garde un sbire entre lui et toi : Feu dévastateur (QQ) et Visage effroyable (EQ) s'arrêtent au premier ennemi touché.",
+    "Un Tourment parti (peur, œil ou mâchoires) : 12 s au rang 1 sans contrôle dur. Avance, all-in avec ton support.",
+    "Après un sort reçu, recule 4 s : le sort suivant fait exploser sa Signature sous tes pieds."
+  ],
+  "danger": "Visage effroyable (EQ) ou Œil des abysses (EW) : peur ou enracinement, puis Éclair enflammé (QW) tombe sur une cible immobile, bien plus fort sur des PV bas.",
+  "window": "Un sort de ses Tourments lancé : les trois sont en cooldown, 12 s au rang 1. Sans dash et le plus souvent sans Barrière, il ne survit pas à un all-in.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-blade",
+    "build": "hexoptics",
+    "buildNote": "Jambières gloutonnes à la place des Jambières du berzerker si son poke te garde à bas PV : l'omnivampirisme te rend ce que ses Désastres t'enlèvent."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il a ses trois Désastres. Feu dévastateur (QQ) explose sur le premier ennemi touché et éclabousse autour : garde un sbire entre vous, sans rester à son contact. Éclair enflammé (QW) tombe après 1 s : sors du cercle.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il pousse avec Champ de lave (QE), qui ralentit. Pousse aux roquettes sans marcher dans la lave. Au 2, il prend ses Tourments : peur, œil ou mâchoires.",
+      "Niveau 3 : Sérénités. Étang (WW) pose un bouclier de zone de 3 s pour lui et son support, Ruisseau (WQ) une traînée de vitesse. Si ton support engage, attends la fin de l'Étang avant de vider tes roquettes sur lui.",
+      "Signature du Visionnaire (P) : un premier sort te marque 4 s, le suivant déclenche une explosion sous toi, en zone. Après un sort reçu, recule hors de portée le temps que la marque parte, et écarte-toi de ton support."
+    ],
+    "mid": [
+      "Niveau 6 : Vision de désespoir (R) part en ligne et s'accroche au premier champion touché. La zone grossit 3 s en te ralentissant de plus en plus, puis explose. Si elle est sur toi, éloigne-toi de ton support et recule tout de suite.",
+      "Les sbires n'arrêtent pas son ultime, un champion oui. En rivière ou dans un couloir, laisse ton support ou ton jungler devant toi dans l'axe de Hwei, et garde Barrière pour l'explosion.",
+      "Il joue Saut éclair et Téléportation dans plus de 80 % des parties (op.gg) : pas de Barrière. Tourments et Étang partis, il n'a plus rien pour survivre à l'all-in de ton support, mais il revient vite en lane après un retour.",
+      "Il nettoie la vague de loin avec Champ de lave et te garde sous ta tour. Last-hit au minigun, garde ta mana pour Zap ! (W) et Pyromâcheurs ! (E), et demande un gank : il est lent et sans dash."
+    ],
+    "late": [
+      "En teamfight, il reste derrière et pose Champ de lave, Mâchoires chatoyantes (EE) et son ultime sur le groupe. Ne reste pas au contact de tes alliés : les mâchoires attirent tout le monde au même point et sa Signature explose en zone.",
+      "Il n'a aucun dash. Tourments en cooldown, c'est la cible la plus facile de leur équipe : Zap !, Pyromâcheurs sur son chemin, roquettes. Tant que la peur est prête, garde un allié ou un sbire dans son axe."
+    ]
+  },
+  "trading": [
+    "Bon trade : il vient de lancer un Désastre et un Tourment sur la vague ou dans le vide (10 s et 12 s au rang 1). Avance, roquettes sur lui à 625 : il tape à 550 et n'a plus que ses autos pour répondre.",
+    "Zap ! (W) porte à 1 450, plus loin que sa peur. Lance-le quand il recule après ses sorts : le ralentissement donne à ton support le temps de l'atteindre.",
+    "Trade perdu : avancer pour une roquette sans sbire dans son axe quand ses Tourments sont prêts. Visage effroyable (EQ) te fait fuir 1 s au rang 1, et Éclair enflammé (QW) tombe pendant ce temps.",
+    "Éclair enflammé frappe plus fort une cible qu'il touche sans rien d'autre autour, ou immobilisée, et encore plus à bas PV. À bas PV, reste près de tes sbires, bouge sans arrêt, ou rentre."
+  ],
+  "killWindow": [
+    "Un Tourment et l'Étang partis : suis le contrôle de ton support, Pyromâcheurs sur lui, Zap !, autos. Sans dash, et sans Barrière le plus souvent, il meurt avant le retour de ses sorts.",
+    "Niveau 6 : il recule à bas PV. Zap ! pour le ralentir, puis Super roquette de la mort ! (R) de loin. Il n'a que Saut éclair ou la vitesse du Ruisseau (WQ) pour sortir de la ligne."
+  ],
+  "enemyPlan": "Hwei veut te garder sous ta tour : Champ de lave sur la vague, Feu dévastateur dès que tu sors de derrière tes sbires, puis la peur ou l'œil pour faire tomber Éclair enflammé et l'explosion de sa Signature. Au 6, il accroche Vision de désespoir sur toi et enchaîne mâchoires et Désastres. Si ton support engage, il répond par la peur et l'Étang.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Peur, enracinement, attraction : un seul cooldown pour les trois. Parti : 12 s au rang 1 sans contrôle dur, c'est ta fenêtre."
+    },
+    {
+      "key": "Q",
+      "why": "Tout son poke. Dépensé sur la vague : 10 s au rang 1 pendant lesquelles il ne te touche plus de loin. Avance aux roquettes."
+    },
+    {
+      "key": "R",
+      "why": "Dès le 6 : pas de ligne droite face à lui sans allié devant. S'il s'accroche à toi, écarte-toi de ton support et recule."
+    }
+  ],
+  "mistakes": [
+    "Rester au contact de ton support quand tu portes son ultime ou sa marque : l'explosion vous touche tous les deux.",
+    "Avancer pour poke sans sbire dans son axe alors que ses Tourments sont prêts : la peur t'enlève le contrôle 1 s, et tout le reste suit.",
+    "Rester à mi-PV sous ta tour : Éclair enflammé porte très loin et frappe plus fort sur des PV bas. Rentre plus tôt qu'à l'habitude."
+  ],
+  "quiz": [
+    {
+      "q": "Hwei vient de lancer sa peur sur la vague. Combien de temps as-tu ?",
+      "a": "12 s au rang 1 : peur, œil et mâchoires partagent le même cooldown. Avance aux roquettes, et all-in avec ton support si son Étang est parti aussi."
+    },
+    {
+      "q": "Un sort de Hwei vient de te toucher. Pourquoi reculer tout de suite ?",
+      "a": "Tu portes sa marque 4 s : le prochain sort qui te touche déclenche l'explosion de Signature du Visionnaire (P) sous tes pieds, en zone. Recule hors de portée et écarte-toi de ton support."
+    },
+    {
+      "q": "Niveau 6 : Vision de désespoir s'accroche à toi. Que fais-tu ?",
+      "a": "Tu t'éloignes de ton support et tu recules vers ta tour : la zone grossit 3 s en te ralentissant, puis explose. Garde Barrière pour l'explosion et les sorts qui suivent."
+    }
+  ],
+  "sources": [
+    "lol-wiki-hwei",
+    "opgg-hwei-adc-26-24",
+    "lolalytics-emerald-plus"
+  ]
+}

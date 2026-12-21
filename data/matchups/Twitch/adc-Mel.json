@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Mel",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane difficile (Wunonn) : elle pousse, poke à 950, et Réfutation (W) détruit tes tirs en plein all-in. Winrate sous ta moyenne (49 %, peu de parties).",
+  "keys": [
+    "Appâte Réfutation (W) avec un premier trade sous Embuscade (Q), recule, puis all-in au retour d'Embuscade (Wunonn).",
+    "Piège solaire (E) immobilise au centre de l'orbe : fais un pas de côté dès qu'il part, puis avance sur elle.",
+    "À bas PV avec Accablement sur toi, son prochain coup t'exécute : recule 5 s hors de ses sorts, les cumuls tombent."
+  ],
+  "danger": "Réfutation (W) : sa nova détruit tes autos, Dose de venin (W) et les carreaux de Panique (R), puis te les renvoie en dégâts magiques. Elle y gagne bouclier et vitesse.",
+  "window": "Réfutation lancée : 30 s de cooldown au rang 1. Piège solaire (E) esquivé en plus : sors d'Embuscade (Q) à son contact, elle n'a aucun dash.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-bow",
+    "build": "crit-collector"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Elle tape à 550 comme toi. Barrage lumineux (Q) explose sur une zone, à 950 de portée : tes sbires ne t'en protègent pas. Sors de la zone dès qu'elle le lance.",
+      "Luminescence incandescente (P) : chaque sort ajoute trois projectiles à sa prochaine auto, neuf au maximum. Juste après ses sorts, son auto fait mal : recule d'un pas hors de ses 550 de portée au lieu d'échanger.",
+      "Course au niveau 2 : elle pousse vite avec Barrage lumineux. Pousse la première vague et les trois premiers sbires de mêlée de la deuxième avec ton support. Niveau 2 avant eux : trade sous Embuscade, autos, Contamination (E).",
+      "Dès qu'elle a Réfutation (W), ta sortie d'Embuscade se heurte à la nova. Tire une ou deux autos : si la nova part, arrête et recule. Contamination n'est pas un projectile : elle passe quand même."
+    ],
+    "mid": [
+      "Niveau 6 : Éclipse dorée (R) frappe tout ennemi marqué par Accablement, sans limite de distance. Les cumuls durent 5 s : à bas PV, sors de portée de ses sorts et laisse-les tomber avant de rappeler.",
+      "Ton 6 : fais partir Réfutation avant Panique (R). Tes carreaux sont des projectiles : dans sa nova, ils sont détruits. Nova en cooldown, Embuscade par le flanc et Panique à 850 de portée.",
+      "Elle pousse et vise tes plaques. Farme sous ta tour avec Dose de venin (W) et deux autos. Quand elle avance loin de son support, sors d'Embuscade sur elle une fois la nova partie.",
+      "Dragons : elle poke de loin et garde Piège solaire (E) pour l'entrée de la rivière. Arrive sous Embuscade par un autre chemin, laisse partir orbe et nova sur ta frontline, puis sors sur elle."
+    ],
+    "late": [
+      "En teamfight, elle reste derrière et garde Réfutation pour le premier qui plonge. La nova donne aussi bouclier et vitesse à ses alliés au contact. Attends de la voir partir, puis sors d'Embuscade par le flanc.",
+      "Accablement s'empile sans limite sur tout ce qu'elle touche, et Éclipse dorée frappe tous les marqués d'un coup. À bas PV après ton premier reset, recache-toi et laisse tomber les cumuls avant de ressortir."
+    ]
+  },
+  "trading": [
+    "Bon trade : nova en cooldown. Sors d'Embuscade au contact, trois autos pour Attaque soutenue, Contamination (E), puis recule hors de portée de Barrage lumineux.",
+    "Pour appâter : sors d'Embuscade, une ou deux autos. Si Réfutation part, arrête de tirer : chaque projectile détruit revient sur toi en dégâts magiques, jusqu'à 7 par nova (wiki). Recule, puis reviens au retour d'Embuscade.",
+    "Mauvais trade : avancer en ligne droite face à Piège solaire. Le centre de l'orbe immobilise, plus longtemps quand il vient de loin, puis Barrage lumineux et son auto chargée suivent.",
+    "Dose de venin est un projectile : garde-la pour après la nova, sur elle et son support regroupés, puis Contamination quand ils reculent empoisonnés."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Réfutation partie, Piège solaire esquivé ou lancé sur ton support. Embuscade, sors au contact, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls : sans dash, elle ne fuit qu'à pied ou avec Saut éclair.",
+    "Niveau 6 : nova en cooldown. Embuscade sur le flanc, Panique à 850 de portée. Barrière dès qu'Accablement monte : l'exécution compare les dégâts stockés à tes PV et à tes boucliers (wiki)."
+  ],
+  "enemyPlan": "Mel veut pousser avec Barrage lumineux, te poker à 950 de portée et empiler Accablement jusqu'à l'exécution. Piège solaire t'immobilise quand tu avances, puis ses autos chargées suivent. Elle garde Réfutation pour ta sortie d'Embuscade : la nova détruit tes tirs et lui donne bouclier et vitesse. Au 6, Éclipse dorée finit de loin les cibles marquées.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Nova qui détruit tes projectiles et les renvoie en dégâts magiques. Disponible, pas d'all-in. Lancée, 30 s au rang 1 : c'est ton moment."
+    },
+    {
+      "key": "E",
+      "why": "Immobilise au centre de l'orbe, ralentit autour. Parti, 11 s au rang 1 sans immobilisation : avance."
+    },
+    {
+      "key": "R",
+      "why": "Frappe tous les ennemis marqués par Accablement, où qu'ils soient. Disponible, ne reste pas à bas PV avec des cumuls."
+    }
+  ],
+  "mistakes": [
+    "Lancer Panique ou tout ton all-in dans Réfutation : tes tirs sont détruits, te reviennent en dégâts magiques, et elle repart avec un bouclier.",
+    "Rester à portée de ses sorts à bas PV avec des cumuls d'Accablement : le coup suivant t'exécute, ou Éclipse dorée le fait de loin.",
+    "Te cacher derrière tes sbires face à Barrage lumineux : il explose sur une zone, la vague ne bloque rien."
+  ],
+  "quiz": [
+    {
+      "q": "Mel lance Réfutation (W) au moment où tu sors d'Embuscade. Que fais-tu ?",
+      "a": "Tu arrêtes de tirer et tu recules : la nova détruit tes autos et Dose de venin, puis te les renvoie en dégâts magiques. Ensuite, 30 s de cooldown au rang 1 : reviens au retour d'Embuscade."
+    },
+    {
+      "q": "Tu es à bas PV avec des cumuls d'Accablement. Quel est le risque ?",
+      "a": "Quand les dégâts stockés dépassent tes PV et tes boucliers, son prochain coup t'exécute, et Éclipse dorée (R) te frappe où que tu sois. Recule 5 s hors de ses sorts : les cumuls tombent."
+    },
+    {
+      "q": "Lequel de tes sorts passe malgré sa nova ?",
+      "a": "Contamination (E) : ce n'est pas un projectile (wiki). Tes autos, Dose de venin et les carreaux de Panique en sont : la nova les détruit."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "lolalytics-emerald-plus",
+    "lol-wiki-mel",
+    "wiki-mel-rebuttal",
+    "mobafire-mel-midscope-26-22",
+    "lol-wiki-twitch",
+    "wiki-twitch-contaminate-data"
+  ]
+}

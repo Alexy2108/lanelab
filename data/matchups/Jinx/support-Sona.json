@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Sona",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane calme : Sona te poke à l'Hymne sans pouvoir te tuer, et elle est fragile. Winrate dans ta moyenne (51,8 %) : punis-la quand elle avance.",
+  "keys": [
+    "Hymne à la bravoure (Q) vise seul les deux ennemis les plus proches, à 825 : tes sbires ne le bloquent pas.",
+    "Elle doit venir à 550 pour son auto renforcée : roquette sur elle à ce moment. Elle est fragile et sans dash.",
+    "Au 6, jamais en ligne avec ton support : Crescendo (R) étourdit 1,5 s tous les champions sur sa ligne."
+  ],
+  "danger": "Crescendo (R) : 1,5 s d'étourdissement sur toute une ligne, très rapide. Sans dash, tu ne l'esquives qu'au Saut éclair, et leur ADC a le temps de te finir.",
+  "window": "Crescendo parti : long cooldown (140 s au rang 1), plus de contrôle dur. Sona sans mana ou avancée pour son auto : roquettes sur elle, all-in avec ton support.",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Hymne à la bravoure (Q) part tout seul sur les deux ennemis les plus proches à 825, champions d'abord. Tes sbires ne t'en protègent pas : reste au-delà de cette distance quand tu n'as rien à last-hit.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : Sona n'a aucun contrôle dur avant le 6, le danger vient de leur ADC. Pousse aux roquettes et prends le niveau 2 en premier.",
+      "Après trois sorts, sa prochaine auto est renforcée, et elle doit venir à 550 pour la placer. C'est ton moment : roquette sur elle à 625, puis recule. Elle est fragile et n'a aucun dash.",
+      "Garde la vague près de ta tour quand tu peux : pour te poke à 825, elle doit avancer loin de la sienne. Sans dash, elle est une cible facile pour ton jungler : ping-le."
+    ],
+    "mid": [
+      "Niveau 6 : Crescendo (R) étourdit 1,5 s tous les champions sur une large ligne. Ne te mets jamais dans l'alignement de ton support, et garde Saut éclair : de près, le sort est trop rapide pour être esquivé à pied.",
+      "Elle s'en sert pour lancer l'all-in de leur ADC ou pour sauver leur lane d'un gank. Crescendo parti : long cooldown (140 s au rang 1). Avance, poke-la, et all-in avec ton support.",
+      "Son auto renforcée change selon son dernier sort : après Mélodie de vélocité (E), elle ralentit fort 2 s, après Aria de persévérance (W), elle réduit tes dégâts 3 s. Si elle te touche avec, ne force pas le trade.",
+      "Niveau 9 : tes roquettes portent à 725, toujours moins que les 825 de l'Hymne. Tu ne la poke pas gratuitement : avance pour rendre le coup, ou recule hors de portée. Le poke sans fin à mi-distance est pour elle."
+    ],
+    "late": [
+      "En teamfight, Crescendo sur plusieurs d'entre vous décide le combat. Reste à distance de ta frontline, jamais sur la même ligne qu'elle face à Sona, et garde Saut éclair pour ce sort.",
+      "Elle soigne et accélère toute son équipe, et ses sorts reviennent de plus en plus vite au fil de la partie. Si elle passe à ta portée sans que tu aies à avancer, tape-la : fragile, elle tombe vite.",
+      "Super roquette de la mort ! (R) sur elle quand elle recule à bas PV : sans dash, elle n'a que Saut éclair et la vitesse de sa Mélodie pour l'éviter."
+    ]
+  },
+  "trading": [
+    "Bon trade : elle avance à 550 pour son auto renforcée. Roquette, puis une ou deux autos si leur ADC est loin. Aria soigne peu au rang 1 et lui coûte cher en mana.",
+    "Mauvais trade : rester à mi-distance sans taper. Elle te touche à 825 avec l'Hymne, toi seulement à 625. Soit tu avances pour rendre le coup, soit tu recules hors de portée.",
+    "Hymne vient de partir : environ 8 s en début de partie. Avance pour ton last-hit ou pour ta roquette sur leur ADC pendant ce temps.",
+    "Regarde sa barre de mana : si elle lance Hymne et Aria sans compter, elle est à sec avant son premier retour. Sans mana, plus de soin ni de bouclier pour leur ADC : pousse et poke."
+  ],
+  "killWindow": [
+    "Avant le 6 : Sona avancée pour poke, sans Saut éclair. Zap ! (W) sur elle, Pyromâcheurs ! (E) sur son chemin de retraite, autos. Avec un support d'engage, elle meurt pendant le contrôle.",
+    "Crescendo parti : leur lane n'a plus de contrôle dur. Suis l'engage de ton support sur la cible la plus proche, Sona de préférence.",
+    "Sona sans mana : leur ADC n'a plus ni soin ni bouclier. All-in sur lui avec ton support."
+  ],
+  "enemyPlan": "Sona veut gagner la lane à l'usure : Hymne à chaque cooldown sur toi et ton support, auto renforcée dès que tu avances, soins pour effacer ton poke. Chaque sort réussi accélère les suivants. Au 6, elle garde Crescendo pour l'all-in de son ADC ou le gank de son jungler : 1,5 s d'étourdissement suffisent pour tuer une Jinx sans dash.",
+  "track": [
+    {
+      "key": "R",
+      "why": "1,5 s d'étourdissement sur toute une ligne. Prêt : garde Saut éclair, pas en ligne avec ton support. Parti : avance."
+    },
+    {
+      "key": "Q",
+      "why": "Poke qui vise seul à 825, tes sbires ne le bloquent pas. Parti : environ 8 s pour avancer sans le prendre."
+    },
+    {
+      "key": "P",
+      "why": "Après trois sorts, son auto est renforcée : dégâts, ralentissement ou baisse de tes dégâts. Elle doit venir à 550."
+    }
+  ],
+  "mistakes": [
+    "Rester à mi-distance et prendre chaque Hymne sans jamais rendre le coup : à 825, elle te touche, pas toi.",
+    "Te placer en ligne avec ton support après le 6 : un seul Crescendo vous étourdit tous les deux.",
+    "Poursuivre leur ADC en ignorant Sona à portée : elle le soigne, l'accélère et réduit tes dégâts. Tape-la d'abord, elle tombe plus vite."
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi tes sbires ne te protègent-ils pas de l'Hymne à la bravoure ?",
+      "a": "Le sort ne se vise pas : il part tout seul sur les deux ennemis les plus proches à 825, champions d'abord. Pour l'éviter, il faut sortir de cette distance."
+    },
+    {
+      "q": "Sona a lancé trois sorts et avance vers toi. Que se passe-t-il, et que fais-tu ?",
+      "a": "Sa prochaine auto est renforcée, mais elle doit venir à 550. Roquette sur elle à 625 quand elle approche, puis recule : elle est fragile et n'a aucun dash."
+    },
+    {
+      "q": "Niveau 6, ton support est juste devant toi, face à Sona. Quel est le problème ?",
+      "a": "Crescendo étourdit 1,5 s tous les champions sur sa ligne : il vous touche tous les deux. Décale-toi sur le côté et garde Saut éclair."
+    }
+  ],
+  "sources": [
+    "lol-wiki-sona",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

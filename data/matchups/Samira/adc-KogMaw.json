@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "KogMaw",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Difficile (49,3 %) : pendant Barrage bio-arcanique (W), il tape plus loin et plus fort que toi, puis te dépasse en late. Tue-le entre deux W : aucun dash.",
+  "keys": [
+    "Barrage bio-arcanique actif : recule 8 s hors de sa portée et farm au Panache (Q). Aucun trade pendant ce sort.",
+    "W terminé : il retombe à 500 de portée et n'a aucun dash. C'est là que tu suis ton support ou que tu entres.",
+    "Après l'avoir tué, éloigne-toi de son corps avec ta Charge sauvage (E) rechargée : il explose au bout de 4 s."
+  ],
+  "danger": "Barrage bio-arcanique (W) : 8 s avec 130 de portée en plus au rang 1 et des dégâts magiques sur tes PV max à chaque auto. Bave caustique (Q) réduit en plus ton armure.",
+  "window": "Son W vient de finir et Limon du Néant (E) est parti : même portée que toi, plus de ralentissement, aucun dash. Aucun de ses sorts ne coupe ta Gâchette.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : même portée d'auto que toi (500). Mais dès qu'il active Barrage bio-arcanique (W), il te tape sans réponse pendant 8 s : recule et farm au Panache (Q, 950 de portée).",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il n'a aucun dash. Si ton support a un engage, c'est votre meilleur moment : son contrôle touche, auto, Charge sauvage (E), Panache, auto.",
+      "Bave caustique (Q) s'arrête au premier ennemi touché et réduit ton armure et ta résistance magique pendant 4 s. Reste derrière un sbire, et ne commence aucun échange juste après ce sort.",
+      "Niveau 3 : Tourbillon de lame (W) détruit ses autos, sa Bave et son Limon du Néant (E). Garde-le pour l'all-in : il efface 0,75 s de ses dégâts, pas les 8 s de son Barrage."
+    ],
+    "mid": [
+      "Niveau 6 : Artillerie vivante (R) tombe de très loin après un court délai, et ses dégâts doublent sous 40 % de tes PV max. Ton Tourbillon ne la bloque pas. À bas PV, rentre à la base au lieu de farmer sous ta tour.",
+      "Aucun de ses sorts ne coupe ta Gâchette : il n'a que le ralentissement de Limon du Néant. Rang S monté et son W terminé, ton all-in ne dépend plus que du contrôle de son support.",
+      "Surprise d'Icathia (P) : une fois tué, il te court après pendant 4 s puis explose en dégâts bruts. Ton kill a rechargé Charge sauvage : utilise-la pour quitter son corps, vers la cible suivante ou un sbire.",
+      "Il te dépasse en fin de partie et n'a aucun dash : appelle ton jungler tant que la lane dure. Ton avance se construit maintenant, sur lui, pas plus tard."
+    ],
+    "late": [
+      "En teamfight, il tape de loin sous son W, derrière sa frontline et son support. N'entre pas de face dans ses 8 s de Barrage : attends la fin du sort, ou arrive par le côté.",
+      "Sans dash ni contrôle dur, c'est une cible idéale pour ton premier reset. Entre en deuxième, Gâchette pendant la ruée, puis quitte son corps avant l'explosion.",
+      "Sous 40 % de tes PV max, sors de la portée d'Artillerie vivante avant de penser à entrer : elle achève de très loin."
+    ]
+  },
+  "trading": [
+    "Le trade qui marche : son W vient de finir. Panache, auto, Panache, puis recule avant le retour du Barrage. Les échanges d'avant le 6 ne valent pas tes PV.",
+    "Mauvais trade : n'importe quel échange pendant son W. Il tape de plus loin, chaque auto ajoute des dégâts sur tes PV max, et il te suit pendant 8 s.",
+    "Sa Bave réduit ton armure et ta résistance magique pendant 4 s : c'est son signal d'attaque. Recule pendant ce temps.",
+    "Limon du Néant laisse une traînée qui ralentit 3 s. Ne la traverse pas à pied pour le suivre : contourne-la, ou passe-la d'un coup avec Charge sauvage quand tu entres."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : son W terminé, ton support le contrôle. Auto (ton passif saute sur lui), Charge sauvage, Panache, auto : sans dash, il ne sort qu'avec Saut éclair.",
+    "Niveau 6 : W terminé, Limon du Néant parti, rang S monté. Charge sauvage, Tourbillon sur sa Bave et ses autos, puis Gâchette : rien dans son kit ne l'interrompt. Ensuite, quitte son corps.",
+    "Gank de ton jungler : reste à portée de Charge sauvage (600) pour suivre le premier contrôle. Kog'Maw ne fuit qu'à pied derrière son limon."
+  ],
+  "enemyPlan": "Kog'Maw veut trader pendant Barrage bio-arcanique : 8 s où il tape de plus loin que toi, avec des dégâts sur tes PV max. Il réduit ton armure avec Bave caustique, te ralentit avec Limon du Néant et laisse son support le protéger. Au 6, il t'achève de loin avec Artillerie vivante. Il n'a pas besoin de te tuer en lane : il lui suffit d'arriver à ses objets.",
+  "track": [
+    { "key": "W", "why": "8 s de portée en plus et de dégâts sur tes PV max. Actif : recule. Terminé : il retombe à 500 de portée, c'est ton moment." },
+    { "key": "E", "why": "Sa traînée ralentit 3 s : c'est tout ce qu'il a contre ton entrée. Utilisé, il ne peut plus te ralentir ni couvrir sa fuite." },
+    { "key": "R", "why": "Tirs de très loin, doublés sous 40 % de tes PV max, que ton Tourbillon ne bloque pas. À bas PV, sors de sa portée." }
+  ],
+  "mistakes": [
+    "Répondre à ses autos pendant son W : il tape de plus loin et plus fort, tu perds l'échange à chaque fois.",
+    "Rester sur son corps après le kill pour finir un sbire ou une cible : il explose en dégâts bruts 4 s après sa mort.",
+    "Lancer Tourbillon de lame contre Artillerie vivante : ce n'est pas un projectile, elle tombe quand même."
+  ],
+  "quiz": [
+    { "q": "Kog'Maw active Barrage bio-arcanique (W). Que fais-tu ?", "a": "Tu recules hors de sa portée pendant 8 s et tu farmes au Panache. Il tape de plus loin (130 de portée en plus au rang 1) avec des dégâts sur tes PV max. Tu reviens quand le sort est fini." },
+    { "q": "Tu viens de tuer Kog'Maw en plein all-in. Que fais-tu tout de suite ?", "a": "Tu t'éloignes de son corps : il explose en dégâts bruts 4 s après sa mort. Ton kill a rechargé Charge sauvage : utilise-la sur la cible suivante ou sur un sbire loin de lui." },
+    { "q": "Quels sorts de Kog'Maw peuvent couper ta Gâchette infernale (R) ?", "a": "Aucun : il n'a ni étourdissement ni projection, seulement le ralentissement de Limon du Néant (E). Dans cette lane, c'est le contrôle de son support qui coupe tes tirs." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-kogmaw",
+    "wiki-samira-blade-whirl"
+  ]
+}

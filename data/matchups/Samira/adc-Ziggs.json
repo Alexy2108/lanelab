@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Ziggs",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane de poke pénible, mais matchup gagnant (55 % sur moins de 500 parties) : sans Charge explosive (W), Ziggs n'a aucune fuite. Tiens jusqu'à ton all-in.",
+  "keys": [
+    "Bombe rebondissante (Q) se lance par-dessus les sbires : écarte-toi de sa ligne au lieu de te cacher derrière ta vague.",
+    "N'entre qu'après Charge explosive : elle te repousse et coupe ta ruée comme ta Gâchette. Un peu moins de 20 s au rang 1.",
+    "Il pousse sans arrêt : farm sous ta tour au Panache (Q), puis punis-le quand il est loin de la sienne, sans son W."
+  ],
+  "danger": "Charge explosive (W) pendant ta Charge sauvage (E) ou ta Gâchette : elle te repousse et coupe les deux, parfois dans ses Mines Hexplosives (E). Avant, son poke t'use.",
+  "window": "Charge explosive utilisée pour pousser, poker ou taper ta tour : un peu moins de 20 s au rang 1 sans fuite ni contrôle dur. Charge sauvage sur lui, Gâchette dès le 6.",
+  "setup": {
+    "runes": "conqueror-resolve",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-shieldbow",
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes : tous ses sorts font des dégâts magiques, et le guide les prévoit contre un mage en botlane."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 550, toi à 500, et Mèche courte (P) renforce régulièrement son auto, plus souvent quand il lance des sorts. Farm au Panache (Q, 950 de portée) sans échanger d'autos.",
+      "Bombe rebondissante (Q) passe par-dessus ta vague et revient toutes les 6 s au rang 1 : ton Tourbillon (30 s) ne peut pas toutes les détruire. Fais un pas de côté à chaque lancer, elle suit une ligne droite.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : il pousse plus vite que vous avec ses sorts. Ne te bats pas pour la vague. Si ton support a un engage, attends que Ziggs avance pour poker et suis son contrôle.",
+      "Niveau 3 : Tourbillon de lame (W) détruit sa bombe, et ses mines ou sa Charge explosive tant qu'elles sont en vol. Garde-le pour ton entrée, pas pour un poke qui revient toutes les 6 s."
+    ],
+    "mid": [
+      "Niveau 6 : Méga bombe infernale (R) tombe de très loin après plus d'une seconde, et ton Tourbillon ne la bloque pas. À bas PV, ne reste pas immobile sous ta tour : bouge ou rentre à la base.",
+      "Charge explosive achève une tour sous 25 % de ses PV au rang 1, plus aux rangs suivants. Tu ne sauveras pas toutes les plaques : ne meurs pas pour l'une d'elles, garde tes PV pour l'all-in.",
+      "Quand il pousse jusqu'à ta tour, il est loin de la sienne. Son W parti sur la tour ou sur la vague : Charge sauvage (E) sur lui, rang S, Gâchette. Il est lent et n'a pas d'autre fuite que Saut éclair.",
+      "Appelle ton jungler : un Ziggs avancé sans Charge explosive sort très mal d'un gank. Reste à portée de Charge sauvage (600) pour suivre le premier contrôle."
+    ],
+    "late": [
+      "En teamfight, il poke de loin et garde Charge explosive pour repousser ton entrée. Attends qu'il la lance sur un allié qui plonge avant toi, puis Charge sauvage sur lui.",
+      "Avant un objectif, sa bombe et ses mines usent ton équipe dans les couloirs. Ne reste pas à mi-vie dans sa portée : monte ton rang S sur leur frontline et entre dès que son W est parti.",
+      "Sa Méga bombe fait plus de dégâts au centre de la zone : quand le marqueur apparaît sur ton équipe, sors par le bord le plus proche."
+    ]
+  },
+  "trading": [
+    "Bon trade : sa bombe vient de partir. Avance, Panache, auto, puis recule avant la suivante (6 s au rang 1).",
+    "Mauvais trade : entrer quand Charge explosive est disponible. Il te repousse dans ses mines ou se propulse loin de toi, et tu reprends son poke en revenant.",
+    "Mines Hexplosives entre vous : ne les traverse pas à pied pour un sbire. Elles ralentissent, il enchaîne avec sa bombe, et elles restent jusqu'à 10 s au sol. Contourne-les.",
+    "Il vient taper ta tour ou tes sbires avec son auto renforcée : il est alors à 550 de sa cible. Si son W vient de partir, c'est ta distance d'entrée."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Charge explosive partie, ton support le contrôle ou Ziggs est avancé sous ta tour. Auto, Charge sauvage, Panache, auto, Tourbillon sur sa bombe : il ne sort qu'avec Saut éclair.",
+    "Niveau 6 : son W parti, rang S monté au Panache et aux autos. Charge sauvage et Gâchette : plus rien dans son kit ne coupe tes tirs avant le retour de sa charge."
+  ],
+  "enemyPlan": "Ziggs veut pousser et poker sans te laisser approcher : Bombe rebondissante par-dessus tes sbires, Mines Hexplosives devant toi, autos renforcées par Mèche courte. Il prend tes plaques et achève ta tour avec Charge explosive, qu'il garde aussi pour te repousser ou se propulser hors de ta portée. Au 6, Méga bombe infernale finit les cibles basses de loin.",
+  "track": [
+    { "key": "W", "why": "Te repousse, coupe ta ruée et ta Gâchette, ou le propulse loin. Partie : un peu moins de 20 s au rang 1 sans fuite, entre." },
+    { "key": "Q", "why": "Son poke, 6 s au rang 1, lancé par-dessus les sbires. Juste après, avance pour farmer ou trader." },
+    { "key": "R", "why": "Bombe de très loin que ton Tourbillon ne bloque pas. Disponible : à bas PV, bouge ou rentre à la base." }
+  ],
+  "mistakes": [
+    "Entrer avec Charge sauvage quand Charge explosive est disponible : il te repousse au milieu de la ruée et ta Gâchette ne part pas.",
+    "Lancer Tourbillon de lame sur chaque bombe : elle revient toutes les 6 s, ton Tourbillon toutes les 30 s au rang 1.",
+    "Mourir pour défendre une plaque : il pousse plus vite que toi, mais l'all-in est pour toi tant que tu gardes tes PV."
+  ],
+  "quiz": [
+    { "q": "Ziggs vient de lancer Charge explosive (W) sur ta tour. Que fais-tu ?", "a": "C'est ta fenêtre : un peu moins de 20 s au rang 1 sans repoussement ni fuite. Charge sauvage sur lui, monte le rang S, Gâchette dès le niveau 6. Il est lent et loin de sa tour." },
+    { "q": "Ton Tourbillon de lame (W) bloque-t-il Méga bombe infernale (R) ?", "a": "Non. Il détruit sa Bombe rebondissante, et ses mines ou sa Charge explosive en vol, mais pas son ultime. À bas PV, bouge ou rentre à la base." },
+    { "q": "Tes sbires te protègent-ils de Bombe rebondissante (Q) ?", "a": "Non : elle passe par-dessus les unités et explose en retombant près d'un ennemi. Il la lance donc au-dessus de ta vague, sur toi. Écarte-toi de sa ligne à chaque lancer." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-ziggs",
+    "mobafire-saiyan-samira",
+    "wiki-samira-blade-whirl"
+  ]
+}

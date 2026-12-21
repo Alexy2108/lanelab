@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Twitch",
+  "enemy": "Nilah",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 5,
+  "verdict": "Lane très dure (Wunonn : extrême), l'un de tes pires winrates (45 %, près de 800 parties). Voile de liesse (W) esquive tes autos : survis, n'entre qu'après.",
+  "keys": [
+    "Voile de liesse (W) : 2,25 s où elle esquive toutes tes autos, même sous Panique (R). Recule, ne tire pas dedans.",
+    "Niveaux 1 et 2, elle tape au corps à corps : pose une auto à 550 chaque fois qu'elle vient prendre un sbire.",
+    "Dès le niveau 3, garde ta vague près de ta tour : Torrent (E) a deux charges et te rattrape si tu pousses."
+  ],
+  "danger": "Voile de liesse (W) pendant son all-in : tes autos ratent 2,25 s, elle arrive par Torrent (E), et au 6 Apothéose (R) t'attire vers elle. Sans dash, tu meurs dedans.",
+  "window": "Voile de liesse lancé puis terminé : 26 s de cooldown au rang 1. Ses deux Torrent (E) partis aussi : sors d'Embuscade (Q) et tire, elle n'a plus de dash.",
+  "setup": {
+    "runes": "press-the-attack",
+    "summoners": ["flash", "exhaust"],
+    "start": "doran-blade",
+    "build": "crit-collector",
+    "buildNote": "Ange gardien avant la Soif-de-sang : elle plonge sur toi à chaque fight. Rappel mortel à la place des Salutations de Dominik : elle se soigne en tapant et avec son ultime."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : Embuscade (Q). Elle tape à 225, toi à 550 : c'est ton seul moment fort. Chaque fois qu'elle avance pour un sbire, pose une auto, puis sors de la ligne de Lame fluide (Q), qui porte à 600.",
+      "Lame fluide qui touche un ennemi lui donne 125 de portée d'attaque et de la vitesse d'attaque pendant 4 s, avec des autos en cône. Juste après un Q réussi, recule d'un pas de plus.",
+      "Course au niveau 2 : Joie éternelle (P) leur donne, à elle et à son support, de l'expérience en plus sur les sbires qu'elle achève. Pousse fort avec ton support, mais regarde leur niveau avant chaque trade.",
+      "Niveau 3 : elle a Torrent (E) et Voile de liesse (W), fin du poke gratuit. Torrent se lance aussi sur tes sbires pour venir sur toi. Garde la vague près de ta tour et rentre sans avoir donné de kill."
+    ],
+    "mid": [
+      "Niveau 6, souvent avant toi grâce à son passif : Apothéose (R) tourne 1 s autour d'elle, puis attire vers elle et la soigne. Pas de trade si elle est niveau 6 et toi niveau 5.",
+      "Son all-in : Torrent sur toi, Voile de liesse, Apothéose. Fatigue dès qu'elle arrive, recule vers ta tour sans tirer pendant le Voile, et ne riposte qu'à sa fin.",
+      "Ton 6 ne change rien tant que le Voile est disponible : les carreaux de Panique (R) sont des attaques, elle les esquive. Voile parti, Embuscade par le flanc et Panique à 850, hors de portée de Torrent.",
+      "Dragons : elle cherche Apothéose sur un groupe serré dans la rivière. Arrive sous Embuscade par un autre chemin, loin d'elle, et attends que son ultime et son Voile soient partis sur ta frontline."
+    ],
+    "late": [
+      "En teamfight, elle plonge sur ta ligne arrière. Reste sous Embuscade jusqu'à ce que Voile de liesse et Apothéose soient partis, puis Panique à 850, plus loin que la portée de Torrent.",
+      "Son Voile couvre aussi les alliés qu'elle touche, 1,5 s chacun : ne lance pas Panique sur un groupe qu'elle vient de traverser. Contamination (E) n'est pas une attaque : elle touche malgré le Voile."
+    ]
+  },
+  "trading": [
+    "Niveaux 1 et 2 : auto dès qu'elle vient au sbire, puis recule hors de Lame fluide. Trois autos sur elle déclenchent Attaque soutenue : prends-les quand son support est loin.",
+    "À partir du niveau 3, pas de trade tant que Voile de liesse est disponible : elle l'active, dash sur toi, et tes autos ratent pendant qu'elle tape.",
+    "Appâte le Voile (Wunonn) : sors d'Embuscade, une ou deux autos à portée maximale, et recule dès que la brume l'enveloppe. Ensuite, 26 s de cooldown au rang 1 pour un vrai trade.",
+    "Dose de venin (W) et Contamination (E) ne sont pas des attaques : elles touchent pendant le Voile. Dose de venin sous elle quand elle arrive, puis recule pendant qu'elle est ralentie."
+  ],
+  "killWindow": [
+    "Niveaux 1 et 2 : à force d'autos, elle tombe à mi-PV avant d'avoir tout son kit. Si ton support a un contrôle, suis-le quand il la touche : Embuscade, autos, Contamination à 5 ou 6 cumuls.",
+    "Après le 3 : Voile de liesse parti et ses deux Torrent utilisés. Embuscade, Panique au 6, tire à 850 : sans dash, elle ne peut plus venir sur toi, sauf Saut éclair."
+  ],
+  "enemyPlan": "Nilah veut passer les niveaux 1 et 2 sans trop perdre, puis te sauter dessus : Torrent sur un sbire ou sur toi, Voile de liesse pour esquiver tes autos, Lame fluide et ses autos en cône. Son passif lui donne de l'avance en niveaux : elle cherche le 6 avant toi, puis Apothéose, qui t'attire et la soigne. Avec un support d'engage, un seul contrôle lui suffit.",
+  "track": [
+    {
+      "key": "W",
+      "why": "Esquive toutes tes autos pendant 2,25 s, Panique comprise. Disponible, pas d'all-in. Parti, 26 s au rang 1 : c'est ton moment."
+    },
+    {
+      "key": "E",
+      "why": "Dash sur une cible, deux charges, 26 s de recharge chacune au rang 1 (wiki). Les deux parties, elle ne peut plus te rattraper."
+    },
+    {
+      "key": "R",
+      "why": "Tourne 1 s, puis attire vers elle et la soigne. Disponible, ne reste pas à portée de son dash à mi-PV."
+    }
+  ],
+  "mistakes": [
+    "Tirer dans Voile de liesse : 2,25 s d'autos ratées, Panique comprise, pendant qu'elle te tape au contact.",
+    "Pousser la vague après le niveau 3 : loin de ta tour, ses deux Torrent te rattrapent, et tu n'as aucun dash.",
+    "Laisser passer les niveaux 1 et 2 sans la poker : c'est le seul moment où tu domines la lane."
+  ],
+  "quiz": [
+    {
+      "q": "Nilah active Voile de liesse (W) et dash sur toi. Que fais-tu ?",
+      "a": "Tu ne tires pas : elle esquive toutes les attaques pendant 2,25 s. Fatigue sur elle, Dose de venin à tes pieds, recule vers ta tour, et riposte seulement quand la brume disparaît."
+    },
+    {
+      "q": "Pourquoi Panique (R) ne suffit-elle pas contre son Voile ?",
+      "a": "Les carreaux de Panique restent des attaques de base : elle les esquive aussi. Attends la fin du Voile, 26 s de cooldown au rang 1, puis tire à 850 de portée."
+    },
+    {
+      "q": "Quand peux-tu la harceler sans risque ?",
+      "a": "Aux niveaux 1 et 2 : elle tape à 225, toi à 550, et elle n'a pas encore Torrent et Voile de liesse ensemble. Chaque sbire qu'elle vient prendre lui coûte une auto."
+    }
+  ],
+  "sources": [
+    "wunonn-mobafire-twitch-26-06",
+    "mobafire-twitch-lewistherat-13-24",
+    "lolalytics-emerald-plus",
+    "lol-wiki-nilah",
+    "mobalytics-counter-nilah",
+    "lol-wiki-twitch",
+    "wiki-twitch-ability-data"
+  ]
+}

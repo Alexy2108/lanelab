@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "KogMaw",
+  "role": "adc",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane calme entre deux hypercarries : sans son Barrage, il tape à 500 et tu le domines. Winrate un peu sous ta moyenne (50,1 %) : il scale autant que toi.",
+  "keys": [
+    "Barrage bio-arcanique (W) actif, 8 s : recule. Il tire aussi loin que tes roquettes et chaque auto fait mal.",
+    "Barrage fini : environ 9 s où il tape à 500, moins que ton minigun. C'est ton trade, à chaque fois.",
+    "Reste derrière tes sbires : Bave caustique (Q) s'arrête au premier ennemi touché et ronge ton armure."
+  ],
+  "danger": "Limon du Néant (E) qui te ralentit pendant son Barrage bio-arcanique (W) : 8 s d'autos à longue portée, avec des dégâts selon tes PV max à chaque tir.",
+  "window": "Barrage terminé : environ 9 s avant le suivant. Il retombe à 500 de portée, sans dash : roquettes, minigun, et all-in avec ton support s'il n'a plus Saut éclair.",
+  "setup": {
+    "runes": "tempo-sorcery",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il tape à 500, moins que ton minigun (525). Avec Barrage bio-arcanique (W), il passe à 630 pendant 8 s, autant que tes roquettes, et chaque auto ajoute des dégâts selon tes PV max. Barrage actif : recule. Fini : avance.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il n'a que Limon du Néant (E) pour toucher plusieurs sbires. Pousse aux roquettes, prends le niveau 2 en premier et poke-le quand il vient last-hit.",
+      "Fais sortir son Barrage : une roquette sur lui quand il vient last-hit. S'il l'active pour répondre, recule 8 s hors de sa portée, puis reviens trader pendant les 9 s qui suivent.",
+      "Bave caustique (Q) s'arrête au premier ennemi touché : derrière tes sbires, elle rate. Si elle te touche, ton armure baisse 4 s : pas de trade pendant ce temps. Limon du Néant, lui, traverse la vague et ralentit."
+    ],
+    "mid": [
+      "Niveau 6 : Artillerie vivante (R) tombe de très loin (1 300 au rang 1) après un court délai, et frappe bien plus fort sur une cible sous 40 % de PV. À bas PV, change de direction à chaque tir ou rentre à la base.",
+      "Chaque Artillerie lancée à la suite coûte plus de mana que la précédente. S'il en tire plusieurs pour te poke, il lui en reste peu pour un combat : avance avec ton support.",
+      "Niveau 9 : Flip flap ! est maxé, tes roquettes portent à 725. Même avec Barrage maxé, il tire un peu moins loin (710). Poke-le à portée maximale et prends les plaques.",
+      "Il n'a aucun dash : ping ton jungler. Sur un gank, Zap ! (W) d'abord, puis Pyromâcheurs ! (E) derrière lui, sur le chemin de sa tour."
+    ],
+    "late": [
+      "En teamfight, il fait le même métier que toi : pendant ses 8 s de Barrage, il fait fondre ta frontline. Tes roquettes portent un peu plus loin et touchent en zone : tape le plus proche et laisse-le venir à ta portée.",
+      "Quand il meurt, Surprise d'Icathia (P) le fait courir vers vous pendant 4 s, puis il explose en dégâts bruts. Écarte-toi de lui : si tu as participé au kill, Enthousiasme te donne la vitesse pour ça.",
+      "Avant un objectif, il poke à l'Artillerie de loin. Ne reste pas à bas PV dans la rivière. Garde ta Super roquette de la mort ! (R) pour lui : sans dash, il ne l'esquive qu'au Saut éclair."
+    ]
+  },
+  "trading": [
+    "Bon trade : son Barrage vient de finir. Avance, minigun ou roquettes : tu tapes de plus loin que lui avec les deux armes. Recule avant le retour du sort.",
+    "Mauvais trade : continuer l'échange quand il active Barrage. Ses autos portent aussi loin que tes roquettes et ajoutent des dégâts selon tes PV max à chaque tir.",
+    "Limon du Néant part vers toi : pars de côté, hors de la traînée. Si elle te ralentit pendant son Barrage, tu prends toutes ses autos.",
+    "Limon lancé pour poke : près de 12 s où il n'a plus de ralentissement pour se défendre. Avec ton support, c'est le moment d'avancer sur lui."
+  ],
+  "killWindow": [
+    "Barrage en cooldown et Saut éclair absent : Zap !, Pyromâcheurs sur son chemin de retraite, autos au minigun. Il n'a pas de dash pour fuir, et tu tapes de plus loin que lui.",
+    "Avec un support d'engage : suis son contrôle dès le niveau 2 ou 3. Pyromâcheurs sur Kog'Maw, Zap !, autos. Il n'a aucun sort pour se dégager.",
+    "Au 6 : il recule à bas PV vers sa tour. Zap ! pour le ralentir, puis Super roquette de loin. Après le kill, ne reste pas près de son corps : il explose 4 s plus tard."
+  ],
+  "enemyPlan": "Kog'Maw veut farmer sans mourir jusqu'à ses objets. En lane, il active Barrage bio-arcanique quand tu avances, te ralentit avec Limon du Néant et vide ses autos pendant 8 s. Bave caustique baisse ton armure avant le trade. Au 6, il te finit ou te chasse de la lane à l'Artillerie vivante. Plus tard, il reste derrière sa frontline et fait fondre tes tanks.",
+  "track": [
+    {
+      "key": "W",
+      "why": "8 s de portée et de dégâts selon tes PV max, puis environ 9 s sans. Actif : recule. Fini : c'est ton trade."
+    },
+    {
+      "key": "E",
+      "why": "Son ralentissement, à travers la vague. Parti : près de 12 s où il ne peut plus te garder dans ses autos."
+    },
+    {
+      "key": "R",
+      "why": "Poke de très loin, bien plus fort sous 40 % de PV. À bas PV, bouge sans arrêt ou rentre à la base."
+    }
+  ],
+  "mistakes": [
+    "Continuer le trade quand il active Barrage : pendant 8 s, il tire aussi loin que tes roquettes et gagne l'échange.",
+    "Rester à côté de son corps après le kill : il explose 4 s plus tard en dégâts bruts.",
+    "Le laisser farmer sans le punir : il scale autant que toi. Chaque fin de Barrage est une occasion de le toucher."
+  ],
+  "quiz": [
+    {
+      "q": "Kog'Maw vient d'activer Barrage bio-arcanique. Que fais-tu, et pour combien de temps ?",
+      "a": "Tu recules hors de sa portée pendant 8 s. Ensuite il reste environ 9 s de cooldown : il retombe à 500 de portée, et c'est toi qui trades."
+    },
+    {
+      "q": "Tu as 30 % de PV en lane après son niveau 6. Quel est le risque ?",
+      "a": "Artillerie vivante frappe bien plus fort sous 40 % de PV, de très loin. Change de direction à chaque tir, ou rentre à la base hors de sa vue."
+    },
+    {
+      "q": "Vous venez de tuer Kog'Maw. Pourquoi t'éloigner ?",
+      "a": "Surprise d'Icathia : il court vers vous pendant 4 s puis explose en dégâts bruts. Avec la vitesse d'Enthousiasme, écarte-toi, puis reviens taper le suivant."
+    }
+  ],
+  "sources": [
+    "lol-wiki-kogmaw",
+    "wiki-kogmaw-bio-arcane-barrage",
+    "kingamazin-challenger-jinx-guide",
+    "emiru-jinx-to-diamond-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

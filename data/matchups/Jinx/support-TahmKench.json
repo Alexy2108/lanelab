@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "TahmKench",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Lane équilibrée (53,6 %) : derrière tes sbires il te touche peu, mais il avale son ADC pour annuler ton all-in. Fais partir Dévoration avant de jouer le kill.",
+  "keys": [
+    "Reste derrière tes sbires : Coup de langue (Q) s'arrête au premier ennemi touché. Roquette sur lui quand il avance, il tape à 175.",
+    "À deux cumuls de Goût acquis (P) sur toi, recule 5 s : au troisième, sa langue t'étourdit 1,5 s.",
+    "Ne joue le kill sur leur ADC que Dévoration (R) partie : il l'avale, lui donne un bouclier et l'emporte."
+  ],
+  "danger": "Trois cumuls de Goût acquis (P) : Coup de langue (Q) étourdit 1,5 s, leur ADC tape, et dès le 6 Dévoration (R) t'avale jusqu'à 3 s pour te recracher dans leur équipe.",
+  "window": "Dévoration (R) partie : 120 s de cooldown au rang 1 (wiki), leur ADC n'a plus de sauvetage. Plongée abyssale (W) ratée : 21 s au rang 1 sans engage.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics",
+    "buildNote": "Si leur équipe aligne un autre tank en plus de Tahm Kench, pense au build yuntal (Flèches des Yun Tal, Ouragan de Runaan, Lame d'infini) : plus de dégâts sur la durée."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il veut trois coups sur toi pour étourdir, autos à 175 ou Coup de langue (Q) à 900. Les cumuls durent 5 s. Reste derrière tes sbires, la langue s'arrête au premier ennemi touché, et roquette sur lui quand il avance à pied.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : au 2, Plongée abyssale (W). Il s'enfonce 1,35 s et ressort jusqu'à 1 000 plus loin : 1 s de projection et d'étourdissement. Sors du cercle d'arrivée.",
+      "Niveau 3 : Peau épaisse (E) stocke une partie des dégâts qu'il subit et les lui rend hors combat, ou en bouclier. Ton poke sur lui ne reste pas : garde mana et roquettes pour leur ADC quand la langue est en cooldown (7 s au rang 1).",
+      "Si la langue te touche, ralentissement de 50 % pendant 2 s : chaque auto ajoute un cumul. Pyromâcheurs ! (E) entre lui et toi, puis recule. Il joue souvent Embrasement (Skill Capped) : un étourdissement tôt peut tuer."
+    ],
+    "mid": [
+      "Niveau 6 : Dévoration (R) sur son ADC. Il l'avale, lui donne un gros bouclier et l'emporte jusqu'à 3 s. Ta Super roquette de la mort ! (R) tirée sur un ADC à bas PV près de lui est perdue : attends que Dévoration soit partie.",
+      "Dévoration sur toi demande trois cumuls : il t'avale jusqu'à 3 s, marche vers son équipe et te recrache. Pendant ce temps tu ne peux rien faire : c'est à deux cumuls qu'il faut sortir de la portée de sa langue.",
+      "Plongée abyssale lui sert aussi à roam. Quand il quitte la lane, ping, pousse aux roquettes et prends les plaques avec ton support : leur ADC n'a plus ni Dévoration ni étourdissement pour le couvrir.",
+      "Dragon : il plonge sur votre backline depuis le brouillard. Bouge dès qu'un cercle apparaît sous toi. S'il s'enfonce en vue de ton support, un contrôle sur lui annule la plongée (wiki)."
+    ],
+    "late": [
+      "En teamfight, il reste près de son carry pour l'avaler quand ton équipe plonge, ou avance pour étourdir. Souvent la cible la plus proche : tape-le sans avancer, mais ne compte pas le tuer vite, Peau épaisse lui rend une partie des dégâts.",
+      "Le carry qu'il recrache garde un bouclier qui fond vite : attends qu'il tombe, puis Zap ! (W) et Super roquette. Dévoration repart alors pour 80 s au rang 3 (wiki) : le prochain all-in tient."
+    ]
+  },
+  "trading": [
+    "Coup de langue (Q) en cooldown, 7 s au rang 1 : avance, roquettes sur leur ADC. Tahm Kench n'a plus rien pour te ralentir de loin.",
+    "Il avance à pied pour ses autos : roquette sur lui et recule. À 175 de portée, il doit traverser toute la tienne. À deux cumuls, arrête le trade et sors de ses 900.",
+    "Trade perdu : sortir de derrière tes sbires avec deux cumuls. La langue étourdit 1,5 s, leur ADC tape, et dès le 6 Dévoration (R) suit.",
+    "Plongée abyssale (W) ratée : 21 s au rang 1 sans engage. Pousse la vague et poke leur ADC. Si elle touche un champion, une partie du cooldown lui est rendue."
+  ],
+  "killWindow": [
+    "Dévoration partie (120 s au rang 1, wiki) : leur ADC n'a plus de sauvetage. Suis le contrôle de ton support, Pyromâcheurs sur l'ADC, Zap !, autos.",
+    "Tahm Kench loin de son ADC, en roam ou après une Plongée ratée : all-in sur l'ADC avec ton support avant son retour. Pour l'avaler, il doit être au contact de lui."
+  ],
+  "enemyPlan": "Tahm Kench veut poser trois cumuls sur toi : autos, Coup de langue dès qu'aucun sbire ne te couvre, puis étourdissement et Embrasement pendant que son ADC tape. Il vise ta position de last-hit avec Plongée abyssale. Quand vous all-in son ADC, il l'avale avec Dévoration, lui donne un bouclier et l'emporte. Au 6, avec trois cumuls, c'est toi qu'il avale.",
+  "track": [
+    {
+      "key": "R",
+      "why": "Prête : ton all-in sur leur ADC est annulé, garde ta Super roquette. Partie : 120 s au rang 1 (wiki), joue le kill."
+    },
+    {
+      "key": "Q",
+      "why": "Ralentit, puis étourdit au troisième cumul. Derrière tes sbires, elle ne te touche pas. En cooldown : avance et poke."
+    },
+    {
+      "key": "W",
+      "why": "Son engage à 1 000. Il s'enfonce : sors du cercle d'arrivée. Ratée : 21 s au rang 1 pour pousser et poke."
+    }
+  ],
+  "mistakes": [
+    "Tirer la Super roquette sur leur ADC à bas PV quand Dévoration est prête : il l'avale, bouclier, et ton ultime est perdu.",
+    "Vider tes roquettes et ta mana sur Tahm Kench : Peau épaisse lui rend une partie des dégâts hors combat. Ta cible en lane, c'est son ADC.",
+    "Rester à portée de sa langue avec deux cumuls : 1,5 s d'étourdissement, et dès le 6 il t'avale."
+  ],
+  "quiz": [
+    {
+      "q": "Niveau 6 : leur ADC est à bas PV à côté de Tahm Kench. Tu tires la Super roquette ?",
+      "a": "Non, pas tant que Dévoration (R) est prête : il avale son ADC, lui donne un bouclier et l'emporte jusqu'à 3 s. Attends qu'elle soit partie, 120 s de cooldown au rang 1."
+    },
+    {
+      "q": "Tu portes deux cumuls de Goût acquis. Que fais-tu ?",
+      "a": "Tu recules derrière tes sbires, hors de sa portée, pendant 5 s : au troisième cumul, Coup de langue (Q) étourdit 1,5 s et, dès le 6, Dévoration peut t'avaler."
+    },
+    {
+      "q": "Tahm Kench s'enfonce dans le sol au bord de la lane. Que fais-tu ?",
+      "a": "Tu bouges : Plongée abyssale (W) ressort jusqu'à 1 000 plus loin après 1,35 s, et le cercle d'arrivée n'apparaît qu'en fin de plongée. Sors du cercle, puis poke leur ADC : 21 s de cooldown au rang 1."
+    }
+  ],
+  "sources": [
+    "lol-wiki-tahm-kench",
+    "skill-capped-tahmkench-support-26-24",
+    "kingamazin-challenger-jinx-guide",
+    "lolalytics-emerald-plus"
+  ]
+}

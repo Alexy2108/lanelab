@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Pantheon",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 4,
+  "verdict": "Lane très dangereuse : Assaut martial (W) t'étourdit et rien ne le bloque. Mais 54,9 % de victoires : survis aux niveaux 2 à 5, la suite est pour toi.",
+  "keys": [
+    "Reste à plus de 600 de Pantheon tant qu'Assaut martial est disponible : c'est la portée de sa ruée.",
+    "Assaut martial parti sur ton support : un peu moins de 13 s au rang 1. C'est toi qui entres, sur l'ADC.",
+    "Égide impénétrable (E) levée face à toi : passe dans son dos avec Charge sauvage (E), ou attends 1,5 s."
+  ],
+  "danger": "Assaut martial (W) : ruée ciblée et étourdissement, que ton Tourbillon ne bloque pas. Puis Lance astrale (Q), son auto triple, et son ADC : tu meurs dès le niveau 2.",
+  "window": "Assaut martial utilisé : un peu moins de 13 s au rang 1 sans étourdissement. Son Égide impénétrable aussi partie, plus rien chez lui ne coupe ni ne bloque ta Gâchette.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Coques en acier à la place des Jambières gloutonnes : Pantheon et leur ADC font deux sources de dégâts physiques, le cas prévu par le guide."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il frappe à 175. Lance astrale (Q) maintenue part en ligne et traverse les sbires, moins forte après la première cible : ta vague réduit son poke sans l'arrêter. Farm au Panache (Q, 950 de portée).",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : c'est son pic. Assaut martial (W) à 600 de portée, étourdissement, Lance astrale, et son ADC finit. S'ils y arrivent avant vous, recule tout de suite.",
+      "Ardeur mortelle (P) : toutes les cinq attaques ou sorts, son prochain sort est renforcé. Un Assaut martial renforcé fait frapper son auto suivante trois fois. Il arrive en lane, et revient de la base, avec ce passif déjà chargé.",
+      "Niveau 3 : Tourbillon de lame (W) détruit sa lance jetée, pas sa ruée ni son coup d'estoc. Garde-le plutôt pour le sort clé de leur ADC, et joue la distance contre Pantheon."
+    ],
+    "mid": [
+      "Niveau 6 : Météore (R) le fait sauter très loin, souvent vers le mid, ou retomber derrière toi sous ta tour. Quand il disparaît de la lane, ping, et ne reste pas à mi-vie devant leur ADC.",
+      "Quand il roame, leur ADC n'a plus d'étourdissement à côté de lui : joue le 2v1 avec ton support, Charge sauvage (E) puis Gâchette dès le rang S.",
+      "Égide impénétrable (E) bloque pendant 1,5 s tous les dégâts venant de la direction où il la lève, tirs de ta Gâchette compris. Charge sauvage à travers lui te place derrière son bouclier. Sinon, vise son ADC.",
+      "Il engage souvent ton support. Dès qu'Assaut martial est parti sur lui, c'est ton entrée en deuxième : Pantheon est au milieu de vous sans étourdissement, et son ADC s'avance pour suivre."
+    ],
+    "late": [
+      "En teamfight, il plonge sur ta ligne arrière avec Météore ou Assaut martial. Reste à plus de 600 de lui tant qu'il ne l'a pas utilisé sur un autre, puis entre.",
+      "Ton winrate (54,9 %) se construit après la lane : ne lui donne aucun kill avant le 6, puis joue chaque fight d'objectif une fois son W parti."
+    ]
+  },
+  "trading": [
+    "Bon trade : Assaut martial vient de partir, sur ton support ou sur toi sans suite. Panache, auto, Charge sauvage sur l'ADC, puis recule avant le retour de sa ruée.",
+    "Mauvais trade : avancer à moins de 600 de lui pour un sbire. Ruée, étourdissement, et tu prends tout leur burst sans pouvoir répondre.",
+    "Il lève Égide impénétrable face à toi : n'y vide ni ton Panache ni ta Gâchette. Recule 1,5 s, ou traverse-le avec Charge sauvage pour taper dans son dos.",
+    "Il charge sa lance, ralenti pendant qu'il la tient : fais un pas de côté, ou Tourbillon à bas PV. Sous 20 % de tes PV max, elle frappe plus fort."
+  ],
+  "killWindow": [
+    "Niveaux 3 à 5 : Assaut martial parti, leur ADC sous mi-vie. Charge sauvage, Panache, auto, Tourbillon sur sa riposte : Pantheon n'a plus d'étourdissement pour sauver son ADC.",
+    "Niveau 6 : son W et son E partis, rang S monté. Gâchette sur les deux : plus rien chez Pantheon ne coupe ni ne bloque tes tirs.",
+    "Pantheon en roam avec Météore : 2v1 sur l'ADC avec ton support, tout de suite, avant son retour."
+  ],
+  "enemyPlan": "Pantheon veut te tuer aux niveaux 2 à 5 : Assaut martial t'étourdit, Lance astrale et son auto triple t'entament, et son ADC finit. Il lève Égide impénétrable pour avaler ta riposte, ta Gâchette comprise. Il cherche la course au niveau 2 et le buisson. Au 6, il roame avec Météore vers le mid, ou retombe sur toi pour un 2v1 sous ta tour.",
+  "track": [
+    { "key": "W", "why": "Ruée ciblée et étourdissement, 600 de portée, que ton Tourbillon ne bloque pas. Utilisé : un peu moins de 13 s au rang 1 pour jouer." },
+    { "key": "E", "why": "Bloque 1,5 s les dégâts venant de face, ta Gâchette comprise. Levée : passe derrière lui ou attends. Long cooldown ensuite." },
+    { "key": "R", "why": "Saut de très loin. Disponible et Pantheon hors de vue : il roame ou retombe sur toi. Ping et recule." }
+  ],
+  "mistakes": [
+    "Avancer pour un sbire à moins de 600 de lui, son W disponible : étourdissement, burst, et tu meurs avant de pouvoir répondre.",
+    "Lancer la Gâchette face à son Égide impénétrable : 1,5 s de tirs bloqués.",
+    "Rester à mi-vie en lane quand il a disparu : Météore retombe derrière toi, et tu te fais attraper entre lui et son ADC."
+  ],
+  "quiz": [
+    { "q": "Niveau 2, Pantheon a Assaut martial (W) et tu veux un sbire à portée de lui. Tu y vas ?", "a": "Non. À moins de 600, il se rue sur toi, t'étourdit, et son ADC finit. Rien dans ton kit ne bloque cette ruée. Prends le sbire au Panache (950 de portée) ou laisse-le." },
+    { "q": "Pantheon lève Égide impénétrable (E) face à toi pendant ton all-in. Que fais-tu ?", "a": "Tu ne tires pas de face : tout est bloqué pendant 1,5 s. Charge sauvage à travers lui te place derrière son bouclier. Sinon, tape son ADC ou attends la fin." },
+    { "q": "Il vient d'utiliser Assaut martial sur ton support. Que fais-tu ?", "a": "Tu entres en deuxième : un peu moins de 13 s au rang 1 sans étourdissement. Charge sauvage sur l'ADC qui s'avance, monte le rang S, Gâchette dès le 6 si son Égide n'est pas levée face à toi." }
+  ],
+  "sources": [
+    "v1gorous1-mobafire-samira-s16",
+    "lolalytics-emerald-plus",
+    "lol-wiki-pantheon",
+    "wiki-pantheon-aegis-assault",
+    "wiki-samira-blade-whirl"
+  ]
+}

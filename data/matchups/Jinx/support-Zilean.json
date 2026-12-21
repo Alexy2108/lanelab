@@ -31,7 +31,7 @@
     ],
     "mid": [
       "Niveau 6 : Retour temporel (R) protège un allié 5 s. S'il devait mourir, il revient 3 s plus tard avec des PV. Ne lance pas ton all-in ni ta Super roquette sur une cible sous la rune.",
-      "Son ultime a 120 s de cooldown au rang 1. Gaspillée sur leur ADC pendant un trade, c'est le moment de jouer en avant avec ton support : le prochain kill tient.",
+      "Son ultime a 120 s de cooldown au rang 1. Gaspillé sur leur ADC pendant un trade, c'est le moment de jouer en avant avec ton support : le prochain kill tient.",
       "Son passif stocke de l'expérience qu'il peut offrir à leur ADC pour le faire monter d'un niveau. Avant le 6, vérifie le niveau de leur ADC : il peut avoir son ultime avant toi.",
       "Dragon : la double bombe dans l'entrée de la rivière étourdit tout le groupe autour de la cible. Écarte-toi de tes alliés dès qu'une bombe se colle sur l'un de vous."
     ],
@@ -69,7 +69,7 @@
   "mistakes": [
     "Rester à côté de ton support avec une bombe sur toi : la 2e bombe vous étourdit tous les deux et leur ADC choisit sa cible.",
     "Croire qu'un sbire devant toi arrête la bombe : à l'atterrissage, elle se colle à un champion avant un sbire.",
-    "Lancer la Super roquette sur leur ADC à bas PV sous Retour temporel : il revient avec des PV et ton ultime est perdu pour 85 s."
+    "Lancer la Super roquette sur leur ADC à bas PV sous Retour temporel : il revient avec des PV, et ton ultime repart pour 85 s de cooldown au rang 1."
   ],
   "quiz": [
     {
