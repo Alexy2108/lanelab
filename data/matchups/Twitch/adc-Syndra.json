@@ -7,7 +7,7 @@
   "difficulty": 5,
   "verdict": "Lane très dure (Wunonn) : elle poke de plus loin et te repousse quand tu entres. Winrate 49 %, peu de parties : survis à la lane, tu la dépasses plus tard.",
   "keys": [
-    "Dispersion des faibles (E) partie : un peu moins de 17 s au rang 1 sans défense. Sors d'Embuscade (Q) sur elle à ce moment-là.",
+    "Dispersion des faibles (E) partie : un peu moins de 17 s au rang 1 sans contrôle dur. Sors d'Embuscade (Q) sur elle à ce moment.",
     "Jamais dans l'alignement Syndra, sphère, toi : poussée par son E, la sphère étourdit 1,25 s, de très loin.",
     "Sphère noire (Q) frappe 0,6 s après le lancer : pas de côté dès que tu vois le cercle se former."
   ],
@@ -57,7 +57,7 @@
   "track": [
     {
       "key": "E",
-      "why": "Sa seule défense : repousse, et étourdit 1,25 s par une sphère poussée. Partie, un peu moins de 17 s au rang 1 : entre sur elle."
+      "why": "Son seul contrôle dur : repousse, et étourdit 1,25 s par une sphère poussée. Partie, un peu moins de 17 s au rang 1 : entre sur elle."
     },
     {
       "key": "R",

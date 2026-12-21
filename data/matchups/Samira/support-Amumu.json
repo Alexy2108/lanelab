@@ -18,7 +18,7 @@
     "summoners": ["flash", "barrier"],
     "start": "doran-blade",
     "build": "crit-dominik",
-    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes si leur équipe a d'autres contrôles : trois étourdissements possibles chez lui, et tous ses dégâts sont magiques."
+    "buildNote": "Sandales de Mercure à la place des Jambières gloutonnes si leur équipe a d'autres contrôles : trois étourdissements possibles chez lui, et ses sorts font des dégâts magiques."
   },
   "phases": {
     "early": [

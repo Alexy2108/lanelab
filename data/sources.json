@@ -44,6 +44,29 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "asdfajigs-mobafire-shen-support-2026-07",
+    "title": "The best Shen support guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-best-shen-support-guide-652193",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "asdfajigs",
+    "note": "2026-07"
+  },
+  {
+    "id": "asdfajigs-mobafire-shen-support-26-15",
+    "title": "The Best Shen Support Guide (Mobafire 652193)",
+    "url": "https://www.mobafire.com/league-of-legends/build/the-best-shen-support-guide-652193",
+    "kind": "guide",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "asdfajigs",
+    "note": "2026-07, patch 26.15"
+  },
+  {
     "id": "auroraaddict-mobafire-aurora",
     "title": "The only Grandmaster Aurora guide you'll ever need (Rank 1 Aurora EUNE)",
     "url": "https://www.mobafire.com/league-of-legends/build/26-17-rank-1-aurora-eune-advanced-combos-the-only-grandmaster-aurora-guide-youll-ever-need-646363",
@@ -487,6 +510,19 @@
     "id": "lol-wiki-caitlyn",
     "title": "Caitlyn (League of Legends Wiki) : compétences (Headshot, Yordle Snap Trap, 90 Caliber Net, Ace in the Hole)",
     "url": "https://wiki.leagueoflegends.com/en-us/Caitlyn",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-camille",
+    "title": "Camille (League of Legends Wiki) : compétences (Adaptive Defenses, Precision Protocol, Tactical Sweep, Hookshot, The Hextech Ultimatum)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Camille",
     "kind": "wiki",
     "champions": [
       "Twitch",
@@ -1282,6 +1318,19 @@
     "id": "lol-wiki-shaco",
     "title": "Shaco (League of Legends Wiki) : compétences (Backstab, Deceive, Jack in the Box, Two-Shiv Poison, Hallucinate)",
     "url": "https://wiki.leagueoflegends.com/en-us/Shaco",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lol-wiki-shen",
+    "title": "Shen (League of Legends Wiki) : compétences (Ki Barrier, Twilight Assault, Spirit's Refuge, Shadow Dash, Stand United)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Shen",
     "kind": "wiki",
     "champions": [
       "Twitch",
@@ -2365,6 +2414,29 @@
     "note": "2026-10, patch 26.20"
   },
   {
+    "id": "mobalytics-camille-counters-support",
+    "title": "Camille counters, support (Mobalytics) : conseils de lane et pics de puissance",
+    "url": "https://mobalytics.gg/lol/champions/camille/counters/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-09, patch 26.18"
+  },
+  {
+    "id": "mobalytics-camille-support-guide",
+    "title": "Camille support guide (Mobalytics) : plan de jeu et pics de puissance",
+    "url": "https://mobalytics.gg/lol/champions/camille/guide/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "mobalytics-corki-adc-26-23",
     "title": "Corki ADC build (Mobalytics)",
     "url": "https://mobalytics.gg/lol/champions/corki/build?iRole=ADC",
@@ -2374,6 +2446,17 @@
     ],
     "author": "Mobalytics",
     "note": "2026-12, patch 26.23"
+  },
+  {
+    "id": "mobalytics-counter-camille-support",
+    "title": "Mobalytics : Camille support counters, conseils pour jouer contre elle",
+    "url": "https://mobalytics.gg/lol/champions/camille/counters/support",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-09, patch 26.18"
   },
   {
     "id": "mobalytics-counter-locke",
@@ -2430,6 +2513,17 @@
     ],
     "author": "Mobalytics",
     "note": "2025-10 (stated; content cites patch 10.19)"
+  },
+  {
+    "id": "mobalytics-counter-shen-support",
+    "title": "Mobalytics : Shen support counters, conseils pour jouer contre lui",
+    "url": "https://mobalytics.gg/lol/champions/shen/counters/support",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-10, patch 26.21"
   },
   {
     "id": "mobalytics-counter-smolder",
@@ -2644,6 +2738,28 @@
     "title": "Mobalytics : Samira vs Yasuo bot (Émeraude+)",
     "url": "https://mobalytics.gg/lol/champions/samira/counters/adc/vs-yasuo",
     "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "mobalytics-shen-counters-support",
+    "title": "Shen counters, support (Mobalytics) : conseils de lane et pics de puissance",
+    "url": "https://mobalytics.gg/lol/champions/shen/counters/support",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Mobalytics",
+    "note": "2026-10, patch 26.21"
+  },
+  {
+    "id": "mobalytics-shen-support-guide",
+    "title": "Mobalytics : Shen support guide (phases de jeu, forces et faiblesses)",
+    "url": "https://mobalytics.gg/lol/champions/shen/guide/support",
+    "kind": "guide",
     "champions": [
       "Samira"
     ],
@@ -2881,6 +2997,17 @@
     ],
     "author": "OP.GG",
     "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-camille-support-26-20",
+    "title": "OP.GG : Camille support, ordre des sorts, runes et sorts d'invocateur (Émeraude+)",
+    "url": "https://op.gg/lol/champions/camille/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-10, patch 26.20"
   },
   {
     "id": "opgg-ekko-mid-runes-26-24",
@@ -3147,6 +3274,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "opgg-shen-support-26-20",
+    "title": "OP.GG : Shen support, ordre des sorts, runes et sorts d'invocateur (Émeraude+)",
+    "url": "https://op.gg/lol/champions/shen/build/support",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OP.GG",
+    "note": "2026-10, patch 26.20"
+  },
+  {
     "id": "opgg-swain-adc-26-24",
     "title": "OP.GG : Swain ADC, build, runes et ordre des sorts (Émeraude+)",
     "url": "https://op.gg/champions/swain/build/adc",
@@ -3391,6 +3529,17 @@
     "champions": [],
     "author": "Riot Games",
     "note": "2026-04"
+  },
+  {
+    "id": "rolocyn-mobafire-camille-support-26-23",
+    "title": "[26.18] How to jump ADCs : a Camille Support Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-18-how-to-jump-adcs-a-camille-support-guide-652844",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Rolocyn",
+    "note": "2026-11, patch 26.23"
   },
   {
     "id": "ronges1-katarina-sheet-s12",
@@ -3767,6 +3916,18 @@
     "note": "2026-10-15, patch 26.20, n/a (win-rate data)"
   },
   {
+    "id": "turbosmurfs-shen-counters-26-18",
+    "title": "Best Shen Counters and How to Play Against",
+    "url": "https://turbosmurfs.gg/article/shen-counters",
+    "kind": "guide",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "Turbosmurfs",
+    "note": "2026-09, patch 26.18"
+  },
+  {
     "id": "turbosmurfs-swain-counters-26-21",
     "title": "Best Swain Counters and How to Play Against Him",
     "url": "https://turbosmurfs.gg/article/swain-counters",
@@ -3824,6 +3985,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "ugg-amumu-support-26-24",
+    "title": "U.GG : Amumu support build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/amumu/build/support",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-ashe-support-26-24",
     "title": "U.GG : Ashe support, build et ordre des sorts (Émeraude+, patch 26.24)",
     "url": "https://u.gg/lol/champions/ashe/build/support",
@@ -3840,6 +4012,18 @@
     "url": "https://u.gg/lol/champions/ASHE/build/support",
     "kind": "stats",
     "champions": [
+      "Jinx"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-camille-support-26-24",
+    "title": "U.GG : Camille support build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/camille/build/support",
+    "kind": "stats",
+    "champions": [
+      "Samira",
       "Jinx"
     ],
     "author": "U.GG",
@@ -3925,6 +4109,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "ugg-leblanc-support-26-24",
+    "title": "U.GG : LeBlanc support build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/leblanc/build/support",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "ugg-malphite-mid-26-24",
     "title": "U.GG : Malphite mid build",
     "url": "https://u.gg/lol/champions/Malphite/build/mid",
@@ -3964,6 +4159,18 @@
     "kind": "stats",
     "champions": [
       "Samira"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-shen-support-26-24",
+    "title": "U.GG : Shen support build (Émeraude+)",
+    "url": "https://u.gg/lol/champions/shen/build/support",
+    "kind": "stats",
+    "champions": [
+      "Samira",
+      "Jinx"
     ],
     "author": "U.GG",
     "note": "2026-12, patch 26.24"
@@ -4157,6 +4364,42 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "wiki-camille-hextech-ultimatum",
+    "title": "Template:Data Camille/The Hextech Ultimatum (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Camille/The_Hextech_Ultimatum",
+    "kind": "wiki",
+    "champions": [
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-camille-hookshot",
+    "title": "Template:Data Camille/Hookshot (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Camille/Hookshot",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-camille-wall-dive",
+    "title": "Template:Data Camille/Wall Dive (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Camille/Wall_Dive",
+    "kind": "wiki",
+    "champions": [
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "wiki-cash-back",
     "title": "League of Legends Wiki : Cash Back",
     "url": "https://wiki.leagueoflegends.com/en-us/Cash_Back",
@@ -4307,6 +4550,39 @@
     ],
     "author": "League of Legends Wiki",
     "note": "2026-07, patch 26.24"
+  },
+  {
+    "id": "wiki-hwei-crushing-maw",
+    "title": "Template:Data Hwei/Crushing Maw (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Hwei/Crushing_Maw",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-hwei-gaze-of-the-abyss",
+    "title": "Template:Data Hwei/Gaze of the Abyss (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Hwei/Gaze_of_the_Abyss",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-hwei-grim-visage",
+    "title": "Template:Data Hwei/Grim Visage (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Hwei/Grim_Visage",
+    "kind": "wiki",
+    "champions": [
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
   },
   {
     "id": "wiki-immortal-shieldbow",
@@ -4810,6 +5086,54 @@
     "kind": "wiki",
     "champions": [
       "Akali"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-shen-shadow-dash",
+    "title": "Template:Data Shen/Shadow Dash (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Shen/Shadow_Dash",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira",
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-shen-spirits-refuge",
+    "title": "Template:Data Shen/Spirit's Refuge (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Shen/Spirit's_Refuge",
+    "kind": "wiki",
+    "champions": [
+      "Twitch",
+      "Samira"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-shen-spirits-refuge-jinx",
+    "title": "Template:Data Shen/Spirit's Refuge (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Shen/Spirit%27s_Refuge",
+    "kind": "wiki",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "League of Legends Wiki",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "wiki-shen-stand-united",
+    "title": "Template:Data Shen/Stand United (League of Legends Wiki)",
+    "url": "https://wiki.leagueoflegends.com/en-us/Template:Data_Shen/Stand_United",
+    "kind": "wiki",
+    "champions": [
+      "Samira",
+      "Jinx"
     ],
     "author": "League of Legends Wiki",
     "note": "2026-12, patch 26.24"

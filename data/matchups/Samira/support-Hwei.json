@@ -5,7 +5,7 @@
   "role": "support",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Équilibré (53,9 % sur peu de parties) : Hwei support te poke de loin et garde ses Tourments pour protéger son ADC. Tourments partis, il est fragile et sans dash.",
+  "verdict": "Équilibré (53,9 % sur peu de parties) : Hwei te poke de loin et garde ses Tourments pour ton entrée. Tourments partis, il est fragile et sans dash.",
   "keys": [
     "Il garde Sujet : Tourments (E) pour le moment où tu sautes sur son ADC : n'entre pas tant qu'il l'a.",
     "Un Tourment lancé, sur toi ou sur ton support : 12 s au rang 1 sans peur, racine ni attraction. Entre là.",
@@ -52,7 +52,7 @@
   "track": [
     { "key": "E", "why": "Peur, racine ou attraction, un cooldown commun : 12 s au rang 1. C'est ce qui arrête ta ruée et ta Gâchette." },
     { "key": "R", "why": "Ralentissement qui grandit 3 s puis explose. Ton Tourbillon le détruit en vol. Utilisé : 120 s au rang 1." },
-    { "key": "W", "why": "Bouclier sur leur duo ou vitesse pour fuir, 18 s au rang 1. Utilisé, leur ADC n'a plus de protection." }
+    { "key": "W", "why": "Bouclier sur leur duo ou vitesse pour fuir, 18 s au rang 1. Utilisé, leur ADC n'a plus de bouclier." }
   ],
   "mistakes": [
     "Sauter sur leur ADC avec ses Tourments disponibles : peur ou attraction, Gâchette coupée, et leur duo te finit.",

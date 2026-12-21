@@ -42,7 +42,7 @@
     "Bon trade : Orbe partie. Sors d'Embuscade au contact, trois autos pour Attaque soutenue, Contamination (E), puis recule avant le retour de l'Orbe.",
     "Mauvais trade : rester à mi-distance. Son Rayon et son Œil te touchent de bien plus loin que tes autos, et tu ne rends rien. Sois hors de sa portée, ou sur lui.",
     "Afflux de mana (P) : régulièrement, une auto lui rend du mana, le double sur un champion (wiki). Il vient à 525 de toi pour la placer : là, il est à ta portée. Réponds sous Embuscade si son Orbe est partie.",
-    "Rayon arcanique tiré : 9 s au rang 1 avant le suivant. Avance pour farmer à ce moment. Il monte ce sort en premier : la fenêtre se raccourcit à chaque rang."
+    "Rayon arcanique tiré : 9 s de cooldown au rang 1. Avance pour farmer à ce moment. Il monte ce sort en premier : la fenêtre se raccourcit à chaque rang."
   ],
   "killWindow": [
     "Niveaux 1 et 2 : le plus souvent pas encore d'Orbe. S'il avance pour pousser, Embuscade, sors sur lui, autos, Dose de venin sur sa fuite, Contamination à 5 ou 6 cumuls.",
@@ -57,7 +57,7 @@
     },
     {
       "key": "Q",
-      "why": "Son poke, jusqu'à 1450 de portée, à travers ta vague. Il ralentit en chargeant : pas de côté. Tiré, 9 s au rang 1 pour avancer."
+      "why": "Son poke, jusqu'à 1450 de portée, à travers ta vague. Il ralentit en chargeant : pas de côté. Tiré, avance : 9 s de cooldown au rang 1."
     },
     {
       "key": "R",

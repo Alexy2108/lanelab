@@ -18,7 +18,8 @@
     "runesNote": "Plaque d'os contre son burst Distorsion, Chaînes, Sceau : elle joue Électrocution et Embrasement (u.gg, 26.24).",
     "summoners": ["flash", "barrier"],
     "start": "doran-blade",
-    "build": "crit-dominik"
+    "build": "crit-dominik",
+    "buildNote": "Arc-bouclier immortel en 3e seulement si leur équipe a d'autres assassins : LeBlanc support a peu d'or, son burst pèse surtout en lane."
   },
   "phases": {
     "early": [

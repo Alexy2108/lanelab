@@ -8,7 +8,7 @@
   "verdict": "Équilibré (55 %, peu de parties). Elle te burst dès le niveau 3 et repart avec Distorsion, mais elle ne protège pas son ADC : punis chaque Distorsion utilisée.",
   "keys": [
     "Farme derrière tes sbires, du côté opposé à elle : Chaînes éthérées (E) s'accrochent au premier ennemi touché.",
-    "Distorsion (W) utilisée et retour fait : plus de dash, 15 s au rang 1. Sors d'Embuscade (Q) sur elle ou son ADC.",
+    "Distorsion (W) utilisée et retour fait : plus de dash (15 s de cooldown au rang 1). Sors d'Embuscade (Q) sur elle ou son ADC.",
     "Elle disparaît sous 40 % de PV : Contamination (E) ne touche que la vraie, empoisonnée, même invisible."
   ],
   "danger": "Niveau 3 : Sceau de malveillance (Q), Distorsion (W) sur toi, Chaînes éthérées (E) à bout portant. 1,5 s d'immobilisation sous les tirs de son ADC, et elles te révèlent.",
@@ -28,7 +28,7 @@
     ],
     "mid": [
       "Niveau 6 : Imitation (R) copie son dernier sort, 45 s de cooldown au rang 1. Deux Chaînes ou deux Distorsion d'affilée : compte deux dashs et deux immobilisations avant d'avancer.",
-      "Ton 6 : Distorsion partie, Embuscade par le flanc, Panique (R) à 850 de portée sur son ADC. LeBlanc n'a ni bouclier ni soin pour lui : elle ne peut que te sauter dessus, et tu la frappes au passage.",
+      "Ton 6 : Distorsion partie, Embuscade par le flanc, Panique (R) à 850 de portée sur son ADC. LeBlanc n'a ni bouclier ni soin pour lui : pour le défendre, elle doit venir sur toi, à portée de tes tirs.",
       "Sous 40 % de PV, elle devient invisible 1 s et laisse un clone qui ne fait aucun dégât. Ton poison reste sur la vraie : Contamination (E) la touche jusqu'à 1200 unités, sans que tu la voies.",
       "Dragons et larves du Néant : elle attend une cible sans allié dans la rivière. Arrive sous Embuscade avec ton équipe à portée, et ne pars pas poser une balise loin de tout le monde après son 6."
     ],
@@ -51,7 +51,7 @@
   "track": [
     {
       "key": "W",
-      "why": "Son dash d'attaque et sa fuite, avec 4 s pour revenir. Utilisée et retour fait : 15 s au rang 1 où elle ne t'échappe plus."
+      "why": "Son dash d'attaque et sa fuite, avec 4 s pour revenir. Utilisée et retour fait : un peu moins de 15 s au rang 1 sans dash."
     },
     {
       "key": "E",

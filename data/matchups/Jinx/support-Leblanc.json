@@ -12,7 +12,7 @@
     "Pas de lane à mi-PV : Sceau de malveillance (Q), Distorsion et Embrasement suffisent pour te tuer."
   ],
   "danger": "Sceau de malveillance (Q) puis Distorsion (W) : la marque explose, la chaîne et Embrasement suivent, et elle repart. Au 6, Imitation (R) double un sort.",
-  "window": "Distorsion partie et retour fait, ou 4 s écoulées : plus de dash pendant un long cooldown (15 s au rang 1). Chaînes ratées aussi : all-in sur elle avec ton support.",
+  "window": "Distorsion partie et retour fait, ou 4 s écoulées : plus de dash, long cooldown (15 s au rang 1), sauf Imitation au 6. Chaînes ratées aussi : all-in avec ton support.",
   "setup": {
     "runes": "tempo-inspiration",
     "summoners": [
@@ -48,7 +48,7 @@
     "Trade perdu : sortir de tes sbires à mi-PV pour une roquette. Sceau, ruée, chaîne que rien ne bloque, Embrasement, et son ADC tape pendant l'enracinement."
   ],
   "killWindow": [
-    "Distorsion utilisée, retour fait, Chaînes en cooldown (14 s au rang 1) : suis le contrôle de ton support, Pyromâcheurs sous elle, Zap !, roquettes. Il ne lui reste que Saut éclair.",
+    "Distorsion utilisée, retour fait, Chaînes en cooldown (14 s au rang 1) : suis le contrôle de ton support, Pyromâcheurs sous elle, Zap !, roquettes. Avant le 6, il ne lui reste que Saut éclair.",
     "Elle saute au milieu de vous deux et ton support la contrôle avant son retour : tape tout de suite. Sous un contrôle dur, elle ne peut pas relancer Distorsion pour repartir.",
     "Leur ADC sans LeBlanc à côté de lui : 2 contre 1 avec ton support, il n'a aucune protection."
   ],
@@ -74,7 +74,7 @@
   ],
   "quiz": [
     {
-      "q": "LeBlanc saute sur toi, te tape et revient à son point de départ. Que peux-tu faire maintenant ?",
+      "q": "Niveau 4 : LeBlanc saute sur toi, te tape et revient à son point de départ. Que peux-tu faire maintenant ?",
       "a": "Avancer : retour fait, Distorsion (W) est en cooldown, 15 s au rang 1, elle n'a plus de dash. Roquettes sur elle, et all-in si ton support engage."
     },
     {

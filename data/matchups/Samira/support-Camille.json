@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "me": "Samira",
+  "enemy": "Camille",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré (54,7 % sur peu de parties) : Camille bondit sur toi depuis un mur. Grappin et Ultimatum coupent ta Gâchette : les deux partis, le fight est à toi.",
+  "keys": [
+    "Son câble part vers un mur : écarte-toi de ce mur tout de suite. Le bond du Grappin (E) étourdit, ton Tourbillon ne l'arrête pas.",
+    "Grappin parti (16 s au rang 1) : elle est au contact, sans dash pour repartir. Tape-la avec ton support, ton style monte sur elle.",
+    "Dès le 6, garde ta Gâchette tant qu'Ultimatum Hextech (R) est disponible : son saut l'interrompt, sur toi ou à côté de toi."
+  ],
+  "danger": "Ultimatum Hextech (R) : son saut coupe ta Gâchette si elle te vise, et te repousse si elle vise un allié voisin. Zone fermée 2,5 s au rang 1, aucun dash n'en sort.",
+  "window": "Grappin en cooldown (16 s au rang 1) et Ultimatum utilisé (140 s au rang 1) : Camille n'a plus de contrôle dur. Rang S sur elle ou sur son ADC, puis Gâchette.",
+  "setup": {
+    "runes": "conqueror",
+    "summoners": ["flash", "barrier"],
+    "start": "doran-blade",
+    "build": "crit-dominik",
+    "buildNote": "Coques en acier si leur ADC tape aussi aux autos : Camille joue Déluge de lames et te frappe au corps à corps (u.gg, 26.24)."
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : elle prend Grappin (E). Le câble s'accroche à un mur (800 de portée), puis elle bondit jusqu'à 800 vers un champion et l'étourdit 0,75 s. Tes sbires ne l'arrêtent pas : elle s'arrête sur le premier champion percuté.",
+      "Course au niveau 2 (première vague et trois mêlées de la deuxième) : avec Protocole de précision (Q), Déluge de lames et Embrasement, c'est son all-in. S'ils l'ont avant vous, recule vers ta tour et surveille le mur vers lequel elle marche.",
+      "Niveau 3 : Tourbillon de lame (W) ne bloque pas son bond, c'est une ruée. Garde-le pour le projectile clé de leur ADC. Balayage tactique (W) : la moitié extérieure du cône ralentit fort et la soigne, avance sur elle ou sors du cône.",
+      "Protection modulable (P) : sa première auto sur toi lui donne un bouclier de 2 s contre les dégâts physiques, donc contre les tiens. Laisse-le tomber avant de vider Panache (Q) et autos sur elle."
+    ],
+    "mid": [
+      "Niveau 6 : Ultimatum Hextech (R) la rend inciblable pendant son saut, interrompt les canalisations de sa cible et repousse les autres ennemis au bord de la zone. Dans les deux cas, ta Gâchette en cours s'arrête.",
+      "Elle t'enferme : 2,5 s au rang 1, Charge sauvage (E) et Saut éclair s'arrêtent au bord. Ne fuis pas : Barrière, tape-la, la zone tombe si elle meurt ou en sort. Grappin en cooldown, elle n'a plus rien pour couper ta Gâchette.",
+      "Elle roam souvent après le 6, vers le mid ou la jungle adverse. Quand elle disparaît, ping, puis pousse avec ton support : leur ADC n'a plus personne pour couper ton all-in, et les plaques sont à vous.",
+      "Dragon : elle arrive par-dessus un mur de la rivière avec Grappin, puis Ultimatum sur toi. Viens avec ton support, monte ton rang S à distance sur le premier champion à portée, et garde ta Gâchette pour après son saut."
+    ],
+    "late": [
+      "En teamfight, elle plonge sur un carry avec Grappin puis Ultimatum. Si c'est toi, bats-toi dans la zone, ton équipe autour. Si c'est un autre, attends son saut, puis entre : elle n'a plus rien pour couper ta Gâchette.",
+      "Ne reste pas au contact du carry allié qu'elle vise : l'Ultimatum te repousse au bord et arrête tes tirs. Monte ton rang S à distance sur leur frontline, puis entre par le côté opposé à Camille."
+    ]
+  },
+  "trading": [
+    "Elle n'a pas de poke à distance : quand elle marche vers la vague sans sbire devant elle, Panache (950 de portée). Pour te répondre, elle doit venir à portée de cône ou dépenser son Grappin.",
+    "Elle bondit sur toi : après les 0,75 s d'étourdissement, retourne-toi sur elle avec ton support. Auto, Charge sauvage, Panache, auto. Au contact, tes autos font des dégâts magiques en plus.",
+    "Protocole de précision : sa deuxième frappe fait bien plus mal si elle attend entre les deux. Quand elle recule un instant après la première, elle la charge : mets de la distance au lieu d'avancer.",
+    "N'entre pas sur leur ADC tant que son Grappin est disponible près d'un mur : elle bondit sur toi pendant ton combo et son étourdissement le coupe."
+  ],
+  "killWindow": [
+    "Niveaux 2 à 5 : Grappin parti, Camille au contact loin de sa tour. Si ton support la contrôle : auto (ton passif te fait sauter dessus), Charge sauvage, Panache, auto. Sans Grappin, elle ne repart qu'à pied ou au Saut éclair.",
+    "Niveau 6 : Ultimatum utilisé (140 s au rang 1) et Grappin en cooldown. Rang S, Charge sauvage sur l'ADC ou sur elle, Gâchette pendant la ruée. Garde Barrière pour son Embrasement.",
+    "Elle est en roam : leur ADC n'a plus de support. Entre dès que ton support touche son contrôle, avant qu'elle revienne."
+  ],
+  "enemyPlan": "Camille veut te sauter dessus : câble sur un mur, bond, étourdissement, trois autos rapides avec Déluge de lames, ses deux Protocole de précision et Embrasement pendant que son ADC suit. Au 6, elle t'enferme dans l'Ultimatum, loin de ton support. Quand tu entres sur son ADC, elle garde Grappin ou Ultimatum pour couper ta Gâchette. Sinon, elle roam.",
+  "track": [
+    { "key": "E", "why": "Son seul contrôle dur avant le 6 : bond et étourdissement de 0,75 s. En cooldown, elle ne peut ni engager ni couper ton all-in." },
+    { "key": "R", "why": "Interrompt ta Gâchette et t'enferme 2,5 s au rang 1. Utilisé : 140 s au rang 1 où seul son Grappin peut encore couper tes tirs." },
+    { "key": "W", "why": "Cône qui ralentit fort et la soigne sur sa moitié extérieure. Parti, elle ne peut plus te ralentir pour te rattraper." }
+  ],
+  "mistakes": [
+    "Lancer Tourbillon de lame sur son bond : c'est une ruée, pas un projectile. Ton W est parti pour rien.",
+    "Lancer la Gâchette au 6 alors qu'Ultimatum est disponible : son saut l'interrompt, tes rangs de style sont perdus et tu restes dans sa zone.",
+    "Fuir vers le bord quand elle t'enferme : rien ne sort de la zone. Tu perds 2,5 s de dégâts au lieu de te battre."
+  ],
+  "quiz": [
+    { "q": "Camille lance son câble sur le mur à côté de toi. Que fais-tu ?", "a": "Tu t'écartes de ce mur et tu fais un pas de côté : le bond part en ligne droite, porte jusqu'à 800 vers un champion et étourdit 0,75 s. Ton Tourbillon ne l'arrête pas, c'est une ruée." },
+    { "q": "Niveau 6, tu as le rang S et Camille a son Ultimatum Hextech. Tu lances la Gâchette ?", "a": "Non. Son saut interrompt les canalisations de sa cible et repousse les ennemis voisins : dans les deux cas tes tirs s'arrêtent. Attends qu'elle l'utilise, puis lance." },
+    { "q": "Elle vient de t'enfermer dans l'Ultimatum. Tu fais quoi ?", "a": "Tu te bats : ni Charge sauvage ni Saut éclair ne sortent de la zone, et elle tombe si Camille meurt ou en sort. Barrière, style sur elle, et Gâchette si son Grappin est en cooldown." }
+  ],
+  "sources": [
+    "lolalytics-emerald-plus",
+    "lol-wiki-camille",
+    "wiki-camille-hookshot",
+    "wiki-camille-wall-dive",
+    "wiki-camille-hextech-ultimatum",
+    "ugg-camille-support-26-24",
+    "mobalytics-camille-support-guide",
+    "lol-wiki-channel",
+    "wiki-samira-inferno-trigger"
+  ]
+}

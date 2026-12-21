@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "me": "Jinx",
+  "enemy": "Shen",
+  "role": "support",
+  "patch": "26.24",
+  "difficulty": 3,
+  "verdict": "Équilibré, peu de parties (52,3 % sur 352) : aucun poke, tout passe par sa provocation à courte portée. Hors de sa ruée, tu le touches sans réponse.",
+  "keys": [
+    "Reste à plus de 600 de lui tant que Rush des ombres (E) est disponible, et plus loin encore s'il a Saut éclair.",
+    "Refuge spirituel (W) posé : tes autos sur ceux qui sont dans la zone sont bloquées 1,75 s. Arrête de tirer, reprends après.",
+    "Il canalise Soutien indéfectible (R) à ta portée : Pyromâcheurs ! (E) sous lui, l'enracinement annule sa téléportation."
+  ],
+  "danger": "Rush des ombres (E), souvent avec Saut éclair : 1,5 s de provocation. Tu marches sur lui, Refuge spirituel (W) bloque tes autos, et leur ADC te vide pendant ce temps.",
+  "window": "Rush des ombres parti ou raté : 18 s de cooldown au rang 1. Il reste en mêlée, sans dash ni sort à distance : roquettes sur lui ou sur leur ADC, hors de son Refuge.",
+  "setup": {
+    "runes": "tempo-inspiration",
+    "summoners": [
+      "flash",
+      "barrier"
+    ],
+    "start": "doran-bow",
+    "build": "hexoptics"
+  },
+  "phases": {
+    "early": [
+      "Niveau 1 : il prend Rush des ombres (E), selon U.GG, et cherche l'engage dès l'arrivée en lane, depuis le buisson ou avec Saut éclair. Reste derrière ta vague, à distance du buisson, et tire aux roquettes dès qu'il se montre.",
+      "Course au niveau 2 (première vague et trois sbires de mêlée de la deuxième) : il n'a aucun sort à distance, pousse aux roquettes. Au 2, Assaut crépusculaire (Q) : trois autos renforcées, et sa lame ralentit ceux qu'elle traverse.",
+      "Niveau 2 : Pyromâcheurs ! (E) plutôt que Zap ! (W). Quand il marche vers toi pour entrer à portée de ruée, lance-les entre lui et toi et recule : il s'arrête, ou il reste enraciné 1,5 s devant ta vague.",
+      "Niveau 3 : Refuge spirituel (W). La zone entoure sa lame spirituelle, pas forcément lui, et bloque 1,75 s les autos sur lui et son ADC. Tes sorts passent : Zap ! et Pyromâcheurs touchent. Reprends tes autos à la fin de la zone."
+    ],
+    "mid": [
+      "Niveau 6 : Soutien indéfectible (R), 200 s de cooldown au rang 1. Il pose un bouclier sur un allié, canalise 3 s, puis se téléporte sur lui. S'il canalise à ta portée : Pyromâcheurs sous lui, l'enracinement annule le départ.",
+      "Il part sur une autre lane : leur ADC reste à un contre deux, et Shen doit revenir à pied. All-in avec ton support si la vague le permet, sinon pousse aux roquettes et prends une plaque. Ping son ultime à ton équipe.",
+      "Tu all-in leur ADC et le bouclier de l'ultime apparaît sur lui : Shen arrive dans 3 s, entre sa cible et toi. Finis seulement si le kill tombe avant, sinon recule et garde Pyromâcheurs pour son arrivée.",
+      "En 2v2, son ultime n'apporte qu'un bouclier, ni dégât ni contrôle. Au 6, l'avantage est de ton côté avec Super roquette de la mort ! (R) : provocation partie, joue en avant avec ton support."
+    ],
+    "late": [
+      "En teamfight, il cherche Saut éclair et provocation sur toi, ou reste près de son carry et pose Refuge spirituel quand tu tires dessus. Zone posée : change de cible ou attends 1,75 s, ne vide pas tes roquettes dedans.",
+      "Son ultime sauve la cible que ton équipe plonge, de n'importe où sur la carte. Avant de tirer ta Super roquette sur une cible à bas PV, regarde si le bouclier vient d'apparaître : il en absorbe une partie.",
+      "Tank de mêlée, c'est souvent le plus proche de toi. Tape-le aux roquettes : si leurs carries restent près de lui, l'éclaboussure les touche aussi, et chaque mort lance Enthousiasme ! (P)."
+    ]
+  },
+  "trading": [
+    "Rush des ombres disponible : last-hit au minigun derrière ta vague, à plus de 600 de lui. Roquettes sur leur ADC seulement quand Shen est de l'autre côté de la vague.",
+    "Ruée partie : 18 s au rang 1. Avance, roquettes sur leur ADC à chaque last-hit. Si Shen vient taper avec ses trois autos renforcées, recule hors de mêlée : sans sa ruée, il n'a que le ralentissement de sa lame pour te suivre.",
+    "Refuge spirituel posé sur leur ADC : arrête tes autos, Zap ! (W) passe à travers la zone. Reprends après 1,75 s : il a 16 s de cooldown au rang 1, la zone suivante est loin.",
+    "Provocation sur toi : tu ne contrôles plus rien pendant 1,5 s. Dès qu'elle finit, Pyromâcheurs à tes pieds, recule, Barrière si leur ADC suit. Ne rends pas les coups dans sa zone."
+  ],
+  "killWindow": [
+    "Ruée ratée et Shen en avant : pas de dash, pas de sort à distance. Zap ! pour le ralentir, Pyromâcheurs derrière lui, sur son retour, puis autos avec ton support. Laisse passer Refuge spirituel s'il le pose.",
+    "Il se téléporte sur une autre lane : suis l'engage de ton support sur leur ADC tout de suite. Pyromâcheurs sur la cible, Zap !, autos, Super roquette s'il recule à bas PV.",
+    "Niveaux 1 et 2, provocation dépensée sur ton support : leur ADC avance pour suivre et entre dans ta portée, sans Refuge spirituel avant le niveau 3. Roquettes puis minigun sur lui."
+  ],
+  "enemyPlan": "Shen veut une provocation sur toi : depuis le buisson, en marchant à travers la vague, ou avec Saut éclair. Pendant 1,5 s tu marches sur lui, il pose Refuge spirituel pour bloquer tes autos et celles de ton support, et son ADC tape sans réponse. Au 6, il garde Soutien indéfectible pour sauver son ADC de ton all-in, ou part aider une autre lane.",
+  "track": [
+    {
+      "key": "E",
+      "why": "Son seul engage : 600 de portée au plus, plus Saut éclair. Parti : 18 s au rang 1, joue en avant."
+    },
+    {
+      "key": "W",
+      "why": "Bloque 1,75 s tes autos sur ceux qui sont dans la zone. Posé : arrête de tirer ou change de cible. 16 s au rang 1."
+    },
+    {
+      "key": "R",
+      "why": "Bouclier sur un allié, téléportation après 3 s. Parti ailleurs : 2v1 en bot. À ta portée : Pyromâcheurs sous lui."
+    }
+  ],
+  "mistakes": [
+    "Vider tes autos dans Refuge spirituel : 1,75 s de tirs bloqués, et tu restes à portée de leur ADC pour rien.",
+    "Lancer Pyromâcheurs pour poke : 24 s de cooldown au rang 1, et plus rien pour l'arrêter quand il marche sur toi avec Saut éclair et provocation.",
+    "Continuer à farmer comme avant quand il se téléporte ailleurs : c'est ta fenêtre pour all-in leur ADC ou prendre une plaque."
+  ],
+  "quiz": [
+    {
+      "q": "Shen commence à canaliser son ultime à côté de son ADC. Que fais-tu ?",
+      "a": "Pyromâcheurs sous lui : ils s'arment en moins d'une seconde, la canalisation dure 3 s, et l'enracinement annule sa téléportation. S'il part quand même, all-in leur ADC avec ton support."
+    },
+    {
+      "q": "Refuge spirituel apparaît sur leur ADC pendant ton trade. Que fais-tu ?",
+      "a": "Tu arrêtes tes autos : elles sont bloquées 1,75 s sur ceux qui sont dans la zone. Zap ! passe, lui. Recule d'un pas et reprends à la fin de la zone : 16 s de cooldown au rang 1."
+    },
+    {
+      "q": "À quelle distance farmer quand sa ruée est disponible ?",
+      "a": "À plus de 600, la portée maximale de Rush des ombres, et plus loin s'il a Saut éclair. Derrière ta vague, loin du buisson : il n'a aucun sort à distance pour t'atteindre autrement."
+    }
+  ],
+  "sources": [
+    "lol-wiki-shen",
+    "wiki-shen-stand-united",
+    "wiki-shen-spirits-refuge",
+    "wiki-shen-shadow-dash",
+    "lol-wiki-root",
+    "ugg-shen-support-26-24",
+    "mobalytics-counter-shen-support",
+    "asdfajigs-mobafire-shen-support-2026-07",
+    "lolalytics-emerald-plus"
+  ]
+}
