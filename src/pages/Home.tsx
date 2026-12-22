@@ -50,7 +50,16 @@ export function HomePage() {
     <Page title="Matchups" home>
       <GuardBanner />
       <section aria-labelledby="je-joue">
-        <SectionTitle id="je-joue">Je joue</SectionTitle>
+        <SectionTitle
+          id="je-joue"
+          aside={
+            <Link to={{ name: 'build', me: me.id }} className="text-link small">
+              Build selon la game
+            </Link>
+          }
+        >
+          Je joue
+        </SectionTitle>
         <div className="mine">
           {ROLE_GROUPS.map((group) => (
             <div className="mine__group" key={group.role} role="group" aria-label={group.label}>

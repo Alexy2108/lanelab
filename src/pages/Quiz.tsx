@@ -10,13 +10,13 @@ import { act, useAppState } from '../app/stores.ts'
 import { ChampionIcon, Versus } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import type { IconName } from '../components/Icon.tsx'
+import { SpellScope, Txt } from '../components/SpellText.tsx'
 import { Page } from '../components/Shell.tsx'
 import { Button, EmptyState, List, LoadError, SectionTitle, Skeleton } from '../components/ui.tsx'
 import { cardsFromBundle, cardsFromLessons, deckCards, deckStats, grade, pickSession, SESSION_SIZE } from '../lib/quiz.ts'
 import type { Card, DeckContext, DeckStats } from '../lib/quiz.ts'
 import { favoriteKeys, liveGames, parseMatchupKey, recordsByMatchup, setCard } from '../lib/state.ts'
 import type { StoredState } from '../lib/state.ts'
-import { typo } from '../lib/format.ts'
 
 const MY_IDS = MINE.map((c) => c.id)
 
@@ -218,6 +218,19 @@ const LEAVE_MS = 260
 /** Éclats autour de l'anneau pour un sans-faute : angle en tours. */
 const CONFETTI = [0.03, 0.11, 0.2, 0.28, 0.36, 0.45, 0.53, 0.61, 0.7, 0.78, 0.86, 0.95]
 
+/** Les sorts cités par une carte sont ceux de son matchup, de son champion, ou d'une leçon. */
+function CardScope({ card, children }: { card: Card; children: ReactNode }) {
+  const matchup = card.matchup ? parseMatchupKey(card.matchup) : null
+  if (matchup)
+    return (
+      <SpellScope me={matchup.me} enemies={[matchup.enemy]}>
+        {children}
+      </SpellScope>
+    )
+  if (card.champion) return <SpellScope me={card.champion}>{children}</SpellScope>
+  return <SpellScope learn>{children}</SpellScope>
+}
+
 /** D'où vient la carte, avec les portraits quand elle parle d'un champion ou d'un matchup. */
 function CardContext({ card }: { card: Card }) {
   const matchup = card.matchup ? parseMatchupKey(card.matchup) : null
@@ -330,26 +343,36 @@ export function QuizSession({ deck, cards, onAgain, size = SESSION_SIZE, onClose
         </span>
       </div>
       <div className="flash__stage">
-        <div className={`flash__card is-${face}`} key={card.id} data-left={Math.min(2, left)}>
-          <CardContext card={card} />
-          <h2 className="flash__q">{typo(card.q)}</h2>
-          {revealed ? (
-            <p className="flash__a" aria-live="polite">
-              {typo(card.a)}
-            </p>
-          ) : (
-            <button type="button" className="flash__reveal" onClick={reveal}>
-              <Icon name="eye" size={1.125} />
-              Voir la réponse
-            </button>
-          )}
-        </div>
-        {gone && (
-          <div className={`flash__card flash__ghost ${gone.ok ? 'is-ok' : 'is-ko'}`} key={`gone-${gone.card.id}`} aria-hidden="true">
-            <CardContext card={gone.card} />
-            <p className="flash__q">{typo(gone.card.q)}</p>
-            <p className="flash__a">{typo(gone.card.a)}</p>
+        <CardScope card={card}>
+          <div className={`flash__card is-${face}`} key={card.id} data-left={Math.min(2, left)}>
+            <CardContext card={card} />
+            <h2 className="flash__q">
+              <Txt>{card.q}</Txt>
+            </h2>
+            {revealed ? (
+              <p className="flash__a" aria-live="polite">
+                <Txt>{card.a}</Txt>
+              </p>
+            ) : (
+              <button type="button" className="flash__reveal" onClick={reveal}>
+                <Icon name="eye" size={1.125} />
+                Voir la réponse
+              </button>
+            )}
           </div>
+        </CardScope>
+        {gone && (
+          <CardScope card={gone.card}>
+            <div className={`flash__card flash__ghost ${gone.ok ? 'is-ok' : 'is-ko'}`} key={`gone-${gone.card.id}`} aria-hidden="true">
+              <CardContext card={gone.card} />
+              <p className="flash__q">
+                <Txt>{gone.card.q}</Txt>
+              </p>
+              <p className="flash__a">
+                <Txt>{gone.card.a}</Txt>
+              </p>
+            </div>
+          </CardScope>
         )}
       </div>
       {revealed && (

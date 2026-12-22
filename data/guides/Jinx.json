@@ -177,14 +177,14 @@
         "Lame de Doran",
         "Potion de soin"
       ],
-      "when": "Contre Leona et Nautilus, dont l'engage finit par toucher, et contre les mages de poke (Lux, Xerath, Vel'Koz, Brand, Zyra) : 80 PV et 2,5 % d'omnivampirisme. Mieux classée sur lolalytics 26.24."
+      "when": "Contre Leona, dont l'engage finit par toucher, et contre les mages de poke (Lux, Xerath, Vel'Koz, Brand, Zyra) : 80 PV et 2,5 % d'omnivampirisme. Contre Nautilus, 84 % des OTP gardent l'Arc."
     }
   ],
   "builds": [
     {
       "id": "hexoptics",
       "name": "Lunettes C44, Runaan, Lame d'infini",
-      "when": "Toutes les fiches. Les Lunettes donnent portée et dégâts à distance, l'Ouragan de Runaan porte l'éclaboussure des roquettes sur chaque carreau. Le build le plus joué du patch (près de 38 % des Jinx sur op.gg).",
+      "when": "Par défaut. Les Lunettes donnent portée et dégâts à distance, l'Ouragan de Runaan porte l'éclaboussure des roquettes sur chaque carreau. Le build le plus joué du patch (près de 38 % des Jinx sur op.gg).",
       "boots": "Jambières du berzerker",
       "core": [
         "Lunettes Hextech C44",
@@ -228,13 +228,21 @@
         {
           "item": "Jambières gloutonnes",
           "when": "À la place des Jambières du berzerker contre une botlane ou une équipe de poke : l'omnivampirisme te rend les PV perdus."
+        },
+        {
+          "item": "Sandales de Mercure",
+          "when": "À la place des Jambières du berzerker contre une équipe pleine de contrôles : la ténacité les raccourcit."
+        },
+        {
+          "item": "Coques en acier",
+          "when": "À la place des Jambières du berzerker contre des assassins qui te tapent aux autos."
         }
       ]
     },
     {
       "id": "yuntal",
       "name": "Yun Tal, Runaan, Lame d'infini",
-      "when": "Choix de draft plus que de lane : deux tanks ou plus en face et une lane où tu tapes sans risque. En fiche, garde hexoptics et cite ce build en buildNote contre Braum, Tahm Kench ou Maokai.",
+      "when": "Vraie deuxième voie : 4 games sur 10 l'ouvrent en Challenger et en pro. Contre deux tanks ou plus, ou une lane où tu tapes sans risque : tu tires plus longtemps, sans la portée des Lunettes.",
       "boots": "Jambières du berzerker",
       "core": [
         "Flèches des Yun Tal",
@@ -267,7 +275,7 @@
       "flash",
       "barrier"
     ],
-    "note": "Saut éclair et Barrière dans près de 80 % des parties. Purge contre deux contrôles durs ou plus dans leur botlane. Fatigue contre un ADC qui te saute dessus (Draven, Samira, Kalista). Fantôme pour kiter Leona, Nautilus ou Rell."
+    "note": "Saut éclair et Barrière dans près de 80 % des parties. Purge contre deux contrôles durs ou plus dans leur botlane. Fatigue contre un ADC qui te saute dessus (Draven, Samira, Kalista). Fantôme pour kiter (Leona, Rell) : aussi joué que Barrière en Challenger."
   },
   "gameplan": {
     "early": [
@@ -369,7 +377,7 @@
       "a": "W par défaut. E contre une botlane qui all-in tôt (Leona, Nautilus, Rell, Draven) ou pour suivre l'engage de ton support."
     },
     {
-      "q": "Quel départ contre Leona, Nautilus ou un mage de poke ?",
+      "q": "Quel départ contre Leona ou un mage de poke ?",
       "a": "Lame de Doran et une potion : 80 PV et de l'omnivampirisme. Contre les autres, Arc de Doran et deux potions."
     },
     {

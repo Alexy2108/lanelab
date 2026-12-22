@@ -26,3 +26,19 @@ export const DIFFICULTY_LABELS: Record<DifficultyLevel, string> = {
   4: 'Difficile',
   5: 'Très dur',
 }
+
+/** Objets que le jeu interdit de porter ensemble (groupes du wiki officiel, parmi ceux que l'app cite). */
+export const EXCLUSIVE_ITEMS: readonly (readonly string[])[] = [
+  // Pénétration d'armure
+  ['Salutations de Dominik', 'Rappel mortel', 'Rancune de Serylda', 'Couperet noir', 'Terminus'],
+  // Pénétration magique
+  ['Bâton du vide', 'Fleur de crypte', 'Malédiction du sanguinaire', 'Terminus'],
+  // Bouclier à bas PV
+  ['Arc-bouclier immortel', 'Gueule de Malmortius', 'Gage de Sterak', 'Harnais protoplasmique', "Bâton de l'archange"],
+  // Bouclier qui bloque un sort
+  ['Voile de la banshee', 'Manteau de la nuit'],
+  // Auto renforcée après un sort
+  ['Fléau de liche', 'Force de la trinité', 'Gantelet givrant', 'Aube et crépuscule'],
+  ['Hydre vorace', 'Hydre titanesque', 'Hydre profane'],
+  ['Sceau noir', "Voleur d'âmes de Mejai"],
+]

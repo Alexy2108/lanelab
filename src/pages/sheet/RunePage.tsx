@@ -1,5 +1,6 @@
 import { findRuneId } from '../../app/content.ts'
 import { GameIcon, RuneLabel } from '../../components/ChampionIcon.tsx'
+import { Txt } from '../../components/SpellText.tsx'
 import type { RunePage } from '../../data/schema.ts'
 
 /**
@@ -10,8 +11,14 @@ import type { RunePage } from '../../data/schema.ts'
 export function RunePageView({ page, note }: { page: RunePage; note?: string | undefined }) {
   return (
     <div className="runes">
-      <p className="muted">{page.when}</p>
-      {note && <p className="runes__note">{note}</p>}
+      <p className="muted">
+        <Txt>{page.when}</Txt>
+      </p>
+      {note && (
+        <p className="runes__note">
+          <Txt>{note}</Txt>
+        </p>
+      )}
       <div className="runes__trees">
         <div className="runes__tree">
           <p className="runes__treename">

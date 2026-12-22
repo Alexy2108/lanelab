@@ -180,7 +180,7 @@ export const Build = z.strictObject({
   core: z.array(text(60)).min(2).max(4),
   /** Suite habituelle après le core. */
   next: z.array(text(60)).max(4),
-  situational: z.array(z.strictObject({ item: text(60), when: text(160) })).max(8),
+  situational: z.array(z.strictObject({ item: text(60), when: text(160) })).max(10),
 })
 
 export const Combo = z.strictObject({
@@ -233,6 +233,67 @@ export const Guide = z.strictObject({
   }),
   quiz: z.array(QA).min(3).max(12),
   sources: z.array(Slug).default([]),
+})
+
+// ───────────────────────────── build selon la game ─────────────────────────
+
+/**
+ * Ce qui fait changer un build : la composition adverse, mes alliés, ou la tournure de la partie.
+ * `src/lib/plan.ts` reconnaît les premières d'après les champions adverses.
+ */
+export const Situation = z.enum([
+  'tanks', 'squishy', 'ad', 'ap', 'cc', 'dive', 'poke', 'heal', 'shield', 'ally-ad', 'ally-ap', 'ahead', 'behind',
+])
+
+/**
+ * Une adaptation : une situation (ou des champions précis en face), ce qu'elle change, et pourquoi.
+ * Les règles sont lues dans l'ordre du fichier : la première qui change une chose l'emporte.
+ */
+export const BuildRule = z.strictObject({
+  when: Situation.optional(),
+  /** Au moins un de ces champions est en face. */
+  enemies: z.array(ChampionId).min(1).optional(),
+  /** Builds du guide concernés (absent : tous). */
+  builds: z.array(Slug).min(1).optional(),
+  /** Changement de plan : ids du guide. */
+  runes: Slug.optional(),
+  build: Slug.optional(),
+  /** Départ conseillé, seulement quand aucune fiche ne donne celui de la lane. */
+  start: Slug.optional(),
+  /** Remplace le sort d'invocateur qui accompagne Saut éclair. */
+  summoner: SummonerKey.optional(),
+  boots: text(60).optional(),
+  /** Un objet à sa place dans l'ordre d'achat (1 à 5, bottes à part). */
+  item: text(60).optional(),
+  at: z.number().int().min(1).max(5).optional(),
+  /** Objet qu'il remplace (absent : le dernier du build). */
+  instead: text(60).optional(),
+  why: text(220, 15),
+  /** `otp` : vu dans les games ou les guides de joueurs du champion. `logic` : conseil général. */
+  basis: z.enum(['otp', 'logic']),
+  sources: z.array(Slug).default([]),
+})
+
+/** Ce que jouent les OTP d'un de mes champions, et comment ils adaptent. */
+export const Otp = z.strictObject({
+  schema: z.literal(SCHEMA_VERSION),
+  id: ChampionId,
+  patch: Patch,
+  /** Ce que disent les games et les guides des OTP. */
+  facts: bullets(2, 5, 240),
+  players: z
+    .array(
+      z.strictObject({
+        name: text(40, 2),
+        /** Rang tel qu'annoncé par la source : « Challenger EUW », « Grandmaster annoncé ». */
+        rank: text(60),
+        plays: text(220),
+        source: Slug,
+      }),
+    )
+    .min(1)
+    .max(5),
+  rules: z.array(BuildRule).min(4).max(30),
 })
 
 // ───────────────────────────── fiche de matchup ────────────────────────────
@@ -403,6 +464,8 @@ export const Draft = z.strictObject({
   ),
   /** Traits de chaque champion du jeu. */
   champions: z.record(ChampionId, z.array(Slug)),
+  /** Type de dégâts dominant. Les champions absents des deux listes font surtout des dégâts physiques. */
+  damage: z.strictObject({ magic: z.array(ChampionId), mixed: z.array(ChampionId) }),
 })
 
 // ───────────────────────────── types ───────────────────────────────────────
@@ -431,6 +494,9 @@ export type StartOption = z.infer<typeof StartOption>
 export type Build = z.infer<typeof Build>
 export type Combo = z.infer<typeof Combo>
 export type Guide = z.infer<typeof Guide>
+export type Situation = z.infer<typeof Situation>
+export type BuildRule = z.infer<typeof BuildRule>
+export type Otp = z.infer<typeof Otp>
 export type Matchup = z.infer<typeof Matchup>
 export type MatchupStats = z.infer<typeof MatchupStats>
 export type Lesson = z.infer<typeof Lesson>
@@ -440,4 +506,4 @@ export type Draft = z.infer<typeof Draft>
 
 // Constantes sans zod : définies dans `constants.ts` pour que l'app puisse les importer
 // sans embarquer zod, et réexportées ici pour les scripts.
-export { DIFFICULTY_LABELS, MY_CHAMPIONS } from './constants.ts'
+export { DIFFICULTY_LABELS, EXCLUSIVE_ITEMS, MY_CHAMPIONS } from './constants.ts'

@@ -164,7 +164,8 @@
         { "item": "Cimeterre mercuriel", "when": "En 4e ou 5e contre une suppression ou un contrôle qui te tue à coup sûr (Malzahar, Warwick, Skarner) : son actif te libère." },
         { "item": "Gueule de Malmortius", "when": "Contre un burst magique : à la place de l'Arc-bouclier immortel, pas en plus. Les deux boucliers de survie ne se portent pas ensemble." },
         { "item": "Ange gardien", "when": "En 5e quand tu portes la prime de ton équipe et que le prochain fight décide la partie." },
-        { "item": "Faim insatiable", "when": "5e ou 6e objet alternatif, parmi les plus gagnants sur op.gg et lolalytics : de l'omnivampirisme pour tenir pendant la Gâchette." }
+        { "item": "Faim insatiable", "when": "5e ou 6e objet alternatif, parmi les plus gagnants sur op.gg et lolalytics : de l'omnivampirisme pour tenir pendant la Gâchette." },
+        { "item": "Soif-de-sang", "when": "En 3e ou 4e contre une équipe de poke : le vol de vie te rend les PV perdus avant ton engage." }
       ]
     },
     {
@@ -186,7 +187,7 @@
   ],
   "summoners": {
     "default": ["flash", "barrier"],
-    "note": "Barrière par défaut (74 %) : elle te garde en vie pendant ta Gâchette. Fatigue (17 %) contre un all-in que tu perds (Draven, Nilah). Purge contre étourdissements, racines et charmes (Leona, Morgana, Lux, Zyra), pas contre projections ni suppressions."
+    "note": "Barrière par défaut (74 %) : elle te garde en vie pendant ta Gâchette. Purge contre étourdissements et racines (Leona : 40 % des OTP), pas contre projections ni suppressions. Fatigue contre un all-in que tu perds (Draven, Nilah, Alistar)."
   },
   "gameplan": {
     "early": [

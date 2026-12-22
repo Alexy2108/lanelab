@@ -12,6 +12,8 @@ describe('routes', () => {
     [{ name: 'game' }, '/game'],
     [{ name: 'game', me: 'Katarina', mid: 'Ahri' }, '/game/m/Katarina/Ahri'],
     [{ name: 'game', me: 'Twitch', adc: 'Caitlyn', sup: 'Leona' }, '/game/bot/Twitch?adc=Caitlyn&sup=Leona'],
+    [{ name: 'build', me: 'Zed' }, '/build/Zed'],
+    [{ name: 'build', me: 'Jinx', vs: ['Ashe', 'Leona', 'Ornn'], lane: 'Ashe', sup: 'Leona' }, '/build/Jinx?vs=Ashe%2CLeona%2COrnn&lane=Ashe&sup=Leona'],
     [{ name: 'champions' }, '/champions'],
     [{ name: 'champion', id: 'Zed' }, '/champions/Zed'],
     [{ name: 'learn' }, '/learn'],

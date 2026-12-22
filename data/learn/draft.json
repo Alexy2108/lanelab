@@ -431,5 +431,21 @@
     "Zilean": ["fragile", "peel", "anti-burst"],
     "Zoe": ["fragile", "poke", "burst"],
     "Zyra": ["fragile", "poke"]
+  },
+  "damage": {
+    "magic": [
+      "Ahri", "Akali", "Alistar", "Amumu", "Anivia", "Annie", "AurelionSol", "Aurora", "Azir", "Bard", "Blitzcrank",
+      "Brand", "Cassiopeia", "Chogath", "Diana", "Ekko", "Elise", "Evelynn", "Fiddlesticks", "Fizz", "Galio",
+      "Gragas", "Gwen", "Heimerdinger", "Hwei", "Ivern", "Janna", "Karma", "Karthus", "Kassadin", "Kennen", "Leblanc",
+      "Leona", "Lillia", "Lissandra", "Locke", "Lulu", "Lux", "Malphite", "Malzahar", "Maokai", "Mel", "Milio",
+      "Mordekaiser", "Morgana", "Nami", "Nautilus", "Neeko", "Nidalee", "Nunu", "Orianna", "Rakan", "Rammus", "Rell",
+      "Renata", "Rumble", "Ryze", "Seraphine", "Singed", "Sona", "Soraka", "Swain", "Sylas", "Syndra", "TahmKench",
+      "Taliyah", "Taric", "Teemo", "Thresh", "TwistedFate", "Veigar", "Velkoz", "Vex", "Viktor", "Vladimir", "Xerath",
+      "Yuumi", "Zac", "Ziggs", "Zilean", "Zoe", "Zyra"
+    ],
+    "mixed": [
+      "Braum", "Corki", "DrMundo", "Jax", "Kaisa", "Katarina", "Kayle", "KogMaw", "Ornn", "Sejuani", "Shaco", "Shen",
+      "Shyvana", "Skarner", "Smolder", "Udyr", "Varus", "Volibear", "Warwick", "Yone"
+    ]
   }
 }

@@ -13,12 +13,13 @@ import { timers as timersStore, useTimers } from '../app/stores.ts'
 import { toast } from '../app/toast.ts'
 import { ChampionIcon, GameIcon, SpellKey, Versus } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
+import { SpellScope, Txt } from '../components/SpellText.tsx'
 import { GoalBar } from '../components/Goal.tsx'
 import { RevisionButton } from '../components/Revision.tsx'
 import { Button, Dialog, IconButton, Skeleton } from '../components/ui.tsx'
 import type { LaneRoleId, SlimKit } from '../data/app-types.ts'
 import type { Matchup, SummonerKey } from '../data/schema.ts'
-import { formatClock, formatCooldown, formatCountdown, typo } from '../lib/format.ts'
+import { formatClock, formatCooldown, formatCountdown } from '../lib/format.ts'
 import { enemiesOf, findSheet, sheetRoute } from '../lib/lane.ts'
 import type { LaneEntry } from '../lib/lane.ts'
 import {
@@ -96,7 +97,13 @@ function GameEssentials({ me, lane }: { me: string; lane: LaneEntry[] }) {
                 {championName(entry.enemy)}
               </p>
             )}
-            {sheet ? <GameSheet sheet={sheet} kit={bundle.kits[entry.enemy]} /> : <p className="gcard__none">Pas encore de fiche contre {championName(entry.enemy)}.</p>}
+            {sheet ? (
+              <SpellScope me={me} enemies={[entry.enemy]}>
+                <GameSheet sheet={sheet} kit={bundle.kits[entry.enemy]} />
+              </SpellScope>
+            ) : (
+              <p className="gcard__none">Pas encore de fiche contre {championName(entry.enemy)}.</p>
+            )}
           </section>
         )
       })}
@@ -114,7 +121,9 @@ function GameSheet({ sheet, kit }: { sheet: Matchup; kit: SlimKit | undefined })
             <span className="gkeys__n num" aria-hidden="true">
               {i + 1}
             </span>
-            <span>{typo(text)}</span>
+            <span>
+              <Txt>{text}</Txt>
+            </span>
           </li>
         ))}
       </ol>
@@ -123,14 +132,18 @@ function GameSheet({ sheet, kit }: { sheet: Matchup; kit: SlimKit | undefined })
           <Icon name="alert" size={1} />
           Danger
         </p>
-        <p>{typo(sheet.danger)}</p>
+        <p>
+          <Txt>{sheet.danger}</Txt>
+        </p>
       </div>
       <div className="gcall gcall--go">
         <p className="gcall__label">
           <Icon name="target" size={1} />
           Ta fenêtre
         </p>
-        <p>{typo(sheet.window)}</p>
+        <p>
+          <Txt>{sheet.window}</Txt>
+        </p>
       </div>
       <ul className="gtrack" aria-label="Sorts à surveiller">
         <li className="gtrack__label" aria-hidden="true">

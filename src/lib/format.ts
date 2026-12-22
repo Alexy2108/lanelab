@@ -67,17 +67,24 @@ export function formatDay(ts: number, now: number = Date.now()): string {
 export const de = (name: string): string => (/^[aeiouyàâéèêîôû]/i.test(name) && !/^y/i.test(name) ? `d'${name}` : `de ${name}`)
 
 /**
- * Typographie française à l'affichage : jamais de retour à la ligne avant « ? ! : ; » »,
- * après « « », ni au milieu de « est-il » ou « a-t-elle ». Le contenu reste écrit avec des espaces
+ * Typographie française à l'affichage : jamais de retour à la ligne avant « ? ! : ; » » ou « % »,
+ * après « « », dans « 11 568 », ni au milieu de « est-il » ou « a-t-elle ». Le contenu reste écrit avec des espaces
  * et des traits d'union ordinaires ; seul le texte affiché change.
  */
 export function typo(text: string): string {
   return text
-    .replace(/ ([?!:;»])/g, ' $1')
+    .replace(/ ([?!:;»%])/g, ' $1')
+    .replace(/(\d) (?=\d{3}(?!\d))/g, '$1 ')
     .replace(/« /g, '« ')
     .replace(/(\p{L})-(t-)?(il|elle|on|ils|elles|ce|tu|vous|je|nous)(?!\p{L})/gu, (_m, before: string, t: string | undefined, pronoun: string) =>
       `${before}‑${t ? 't‑' : ''}${pronoun}`,
     )
+}
+
+/** Ce que le nom d'une page de runes ajoute à sa rune principale : « Tempo mortel, Sorcellerie » donne « Sorcellerie ». */
+export function runeVariant(page: { name: string; keystone: string }): string {
+  if (!page.name.startsWith(page.keystone)) return page.name
+  return page.name.slice(page.keystone.length).replace(/^[\s,(]+|\)$/g, '')
 }
 
 const TIER_NAMES: Record<string, string> = {

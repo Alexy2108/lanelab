@@ -133,10 +133,10 @@
     {
       "id": "conqueror",
       "name": "Conquérant",
-      "when": "Rare : tank au mid que ton burst ne tue pas (Sion, Malphite, Gragas, Cho'Gath) ou deux tanks et plus en face. Toujours avec le build lich-bane. Contre Galio, garde Électrocution.",
+      "when": "Rare (5 % des games des OTP) : deux tanks ou plus en face, ou une équipe de bruisers. Un seul tank au mid (Sion, Malphite, Gragas, Galio) : garde Électrocution.",
       "primaryTree": "Précision",
       "keystone": "Conquérant",
-      "primary": ["Triomphe", "Légende : alacrité", "Baroud d'honneur"],
+      "primary": ["Présence d'esprit", "Légende : accélération", "Abattage"],
       "secondaryTree": "Volonté",
       "secondary": ["Second souffle", "Surcroissance"],
       "shards": ["Force adaptative", "Force adaptative", "PV progressifs"]
@@ -154,6 +154,12 @@
       "name": "Bouclier de Doran",
       "items": ["Bouclier de Doran", "Potion de soin"],
       "when": "Mages qui pokent de loin (Xerath, Ziggs, Lux, Vel'Koz, Hwei, Zoé, Mel, Viktor, Syndra, Orianna, Aurora, Malzahar), tireurs (Ezreal, Akshan) et Galio. Il te garde en vie jusqu'au 6."
+    },
+    {
+      "id": "dark-seal",
+      "name": "Sceau noir",
+      "items": ["Sceau noir", "Potion rechargeable"],
+      "when": "Lane facile où tu ne risques pas de mourir : chaque kill et chaque assist donne de la puissance. Sinon garde l'Anneau ou le Bouclier de Doran et achète le Sceau au premier retour."
     }
   ],
   "builds": [
@@ -176,14 +182,14 @@
       ]
     },
     {
-      "id": "lich-bane",
-      "name": "Fléau de liche contre les tanks",
-      "when": "Avec Conquérant, contre un tank au mid (Sion, Malphite, Gragas) ou deux tanks et plus en face : dégâts continus aux autos et aux sorts. Moins de burst, plus dur à jouer.",
+      "id": "gunblade-tanks",
+      "name": "Pistolame contre les tanks",
+      "when": "Avec Conquérant, contre deux tanks ou plus ou une équipe de bruisers. La Pistolame reste en premier, puis brûlure et pénétration à la place du burst.",
       "boots": "Chaussures de sorcier",
-      "core": ["Fléau de liche", "Créateur de failles", "Bâton du vide"],
+      "core": ["Pistolame Hextech", "Tourment de Liandry", "Bâton du vide"],
       "next": ["Sablier de Zhonya", "Coiffe de Rabadon"],
       "situational": [
-        { "item": "Tourment de Liandry", "when": "À la place du Créateur de failles contre trois tanks ou plus : brûlure sur la durée selon leurs PV." },
+        { "item": "Flamme-ombre", "when": "En 4e si leurs carries restent fragiles : tu gardes de quoi les tuer derrière leurs tanks." },
         { "item": "Sandales de Mercure", "when": "À la place des Chaussures de sorcier contre beaucoup de contrôles ou de dégâts magiques." },
         { "item": "Sablier de Zhonya", "when": "En 3e à la place du Bâton du vide si leur équipe a des assassins ou beaucoup d'engage qui te plongent dessus." }
       ]
@@ -191,7 +197,7 @@
   ],
   "summoners": {
     "default": ["flash", "ignite"],
-    "note": "Embrasement dans plus de 80 % des parties : il finit l'all-in du niveau 6 et réduit les soins (Vladimir, Sylas, Swain). Téléportation (15 %) contre une lane que tu ne tues pas et qui te pousse sous ta tour (Aurora, Azir, Anivia)."
+    "note": "Embrasement dans plus de 80 % des parties : il finit l'all-in du niveau 6 et réduit les soins (Vladimir, Sylas, Swain). Téléportation contre une lane à distance qui te pousse sous ta tour (Aurora, Azir, Anivia)."
   },
   "gameplan": {
     "early": [
@@ -243,7 +249,7 @@
       "Le mid adverse est déjà Galio, Vex, Taliyah, Twisted Fate ou Lissandra : tes pires winrates parmi les mids courants (44 à 47,5 %).",
       "Trois contrôles ciblés ou plus en face (Lissandra, Malzahar, Annie, Twisted Fate, Leona, Nautilus) : tu sors du nuage et tu meurs sous contrôle.",
       "Ton équipe n'a ni engage ni frontline : personne ne commence le fight, et ton entrée prend tous les contrôles.",
-      "Deux tanks ou plus et un hypercarry en face : la partie va durer et ton burst ne suffira plus. Si tu la joues quand même, pars Conquérant et Fléau de liche."
+      "Deux tanks ou plus et un hypercarry en face : la partie va durer et ton burst ne suffira plus. Si tu la joues quand même, pars Conquérant, Pistolame, puis Tourment de Liandry."
     ],
     "bans": [
       { "champion": "Galio", "why": "Le plus joué de tes matchups durs : 46,2 % sur plus de 3 500 parties. Il encaisse la magie, sa provocation et son Horion de la justice te bloquent, son ultime suit tes roams." },
@@ -262,7 +268,7 @@
     { "q": "Quel départ et quelle page contre Xerath ?", "a": "Bouclier de Doran et une potion, page Électrocution avec Second souffle. Tu farmes jusqu'au 6, puis tu l'all-in quand il a raté son Orbe d'électrocution, son étourdissement." },
     { "q": "Quel est ton plus gros pic de début de partie, et que fais-tu juste après ?", "a": "La Pistolame Hextech : omnivampirisme et un actif qui ralentit de 25 % pendant 1,5 seconde. Après l'achat, tu pousses le mid et tu joues avec ton jungler." },
     { "q": "Tu as un kill d'avance à 22 minutes. Comment finir la partie ?", "a": "Pas de farm en jungle : avec ton équipe, cherche un pick sur leur carry autour du Baron, puis prends le Baron ou une tour d'inhibiteur tout de suite." },
-    { "q": "Quand partir Conquérant et Fléau de liche ?", "a": "Contre un tank au mid (Sion, Malphite, Gragas) ou deux tanks et plus en face : ton burst ne les tue pas. Contre Galio, garde Électrocution et la Pistolame." },
+    { "q": "Quand partir Conquérant, avec Tourment de Liandry et Bâton du vide ?", "a": "Contre deux tanks ou plus, ou une équipe de bruisers. Un seul tank au mid ne suffit pas : garde Électrocution et Flamme-ombre, tes cibles sont leurs carries." },
     { "q": "Que fait un Voile de la banshee adverse contre toi ?", "a": "Son bouclier bloque un sort, et ton R1 comme ton E2 peuvent être bloqués. Casse-le d'abord avec un Q avant de t'engager." }
   ],
   "sources": [

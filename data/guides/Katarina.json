@@ -162,6 +162,12 @@
       "name": "Lame de Doran",
       "items": ["Lame de Doran", "Potion de soin"],
       "when": "Uniquement avec Conquérant et le build AD à l'impact, contre tanks et bruisers de mêlée (Galio, Sion, Yasuo, Irelia) : tu trades aux autos. En build AP, garde le Sceau noir."
+    },
+    {
+      "id": "doran-ring",
+      "name": "Anneau de Doran et 2 potions",
+      "items": ["Anneau de Doran", "Potion de soin", "Potion de soin"],
+      "when": "Lane où tu trades beaucoup au Q et où tu veux tenir : les OTP le prennent contre Akali, Syndra et Kassadin. 13 % des départs en Maître+."
     }
   ],
   "builds": [
@@ -179,17 +185,32 @@
         { "item": "Protège-bras du savant", "when": "Tôt contre Zed ou un autre assassin AD qui te tue en lane. Il devient ensuite ton Sablier de Zhonya." },
         { "item": "Voile de la banshee", "when": "Un seul gros contrôle à distance t'empêche d'entrer : le bouclier l'absorbe avant ton Shunpo." },
         { "item": "Dent de Nashor", "when": "Avec Conquérant contre plusieurs tanks : dégâts continus aux autos. Prends alors le Bâton du vide à la place de Flamme-ombre." },
-        { "item": "Pistolame Hextech", "when": "Premier objet alternatif : omnivampirisme et ralentissement actif pour coller ta cible. Moins de burst et moins bon winrate que le Fléau de liche." }
+        { "item": "Tourment de Liandry", "when": "En 1er, puis Créateur de failles, si tu restes AP contre plusieurs tanks. Option de second choix : l'AD à l'impact marche mieux." }
+      ]
+    },
+    {
+      "id": "gunblade",
+      "name": "Pistolame Hextech",
+      "when": "Pic plus fort dès le 1er objet : omnivampirisme et ralentissement pour coller ta cible. En Maître+, 47 % de victoires contre 53 % pour le Fléau de liche : à prendre si tu dois te battre tôt.",
+      "boots": "Jambières gloutonnes",
+      "core": ["Pistolame Hextech", "Flamme-ombre", "Sablier de Zhonya"],
+      "next": ["Coiffe de Rabadon", "Bâton du vide"],
+      "situational": [
+        { "item": "Dent de Nashor", "when": "En 2e à la place de Flamme-ombre pour des combats plus longs, comme le joue Nyrolol (Challenger annoncé)." },
+        { "item": "Sandales de Mercure", "when": "À la place des Jambières gloutonnes contre beaucoup de contrôles ou de dégâts magiques." },
+        { "item": "Coques en acier", "when": "À la place des Jambières gloutonnes contre un mid AD qui prend l'avantage." }
       ]
     },
     {
       "id": "ad-onhit",
       "name": "AD à l'impact",
-      "when": "Avec Conquérant : lane contre un tank ou un mid qui encaisse la magie (Galio, Sion, Malphite, Kassadin), deux tanks ou plus en face, ou équipe alliée pleine d'AP. Dégâts continus sans one-shot, plus dur à jouer.",
+      "when": "Avec Conquérant : mid qui encaisse la magie (Galio, Sion, Malphite, Kassadin), deux tanks ou plus, ou équipe alliée pleine d'AP. Une game sur quatre en Maître+, et le build principal de RAIKO (Challenger EUW).",
       "boots": "Jambières gloutonnes",
       "core": ["Tueur de krakens", "Lame du roi déchu", "Terminus"],
       "next": ["Danse de la mort", "Jak'Sho, le Protéiforme"],
       "situational": [
+        { "item": "Lame du roi déchu", "when": "En 1er, avant le Tueur de krakens, contre des tanks ou des mages avec beaucoup de PV : ses dégâts dépendent de leurs PV." },
+        { "item": "Danse de la mort", "when": "En 3e à la place de la Lame du roi déchu quand leur équipe est fragile ou surtout AD : c'est le trio le plus acheté en Maître+." },
         { "item": "Sandales de Mercure", "when": "À la place des Jambières gloutonnes contre beaucoup de contrôles ou de dégâts magiques." },
         { "item": "Coques en acier", "when": "À la place des Jambières gloutonnes contre une équipe qui tape surtout aux attaques de base." },
         { "item": "Hexplaque expérimentale", "when": "Variante sans tank en face : Tueur de krakens, Terminus, Danse de la mort puis Hexplaque, sans Lame du roi déchu." },

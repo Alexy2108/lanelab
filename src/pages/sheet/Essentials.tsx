@@ -3,13 +3,18 @@ import { useState } from 'react'
 import { useReveal } from '../../app/motion.ts'
 import { ItemLabel, SummonerLabel } from '../../components/ChampionIcon.tsx'
 import { Icon } from '../../components/Icon.tsx'
+import { Txt } from '../../components/SpellText.tsx'
 import { Dialog } from '../../components/ui.tsx'
 import type { Guide, Matchup } from '../../data/schema.ts'
+import { runeVariant } from '../../lib/format.ts'
 import { RunePageView } from './RunePage.tsx'
-import { typo } from '../../lib/format.ts'
 
 export function Verdict({ sheet }: { sheet: Matchup }) {
-  return <p className="verdict">{typo(sheet.verdict)}</p>
+  return (
+    <p className="verdict">
+      <Txt>{sheet.verdict}</Txt>
+    </p>
+  )
 }
 
 export function Keys({ keys }: { keys: readonly string[] }) {
@@ -20,7 +25,9 @@ export function Keys({ keys }: { keys: readonly string[] }) {
           <span className="keys__n num" aria-hidden="true">
             {i + 1}
           </span>
-          <span>{typo(text)}</span>
+          <span>
+            <Txt>{text}</Txt>
+          </span>
         </li>
       ))}
     </ol>
@@ -38,14 +45,18 @@ export function Callouts({ sheet }: { sheet: Matchup }) {
           <Icon name="alert" size={1} />
           Danger
         </p>
-        <p>{typo(sheet.danger)}</p>
+        <p>
+          <Txt>{sheet.danger}</Txt>
+        </p>
       </div>
       <div className="callout callout--go" ref={go}>
         <p className="callout__label">
           <Icon name="target" size={1} />
           Ta fenêtre
         </p>
-        <p>{typo(sheet.window)}</p>
+        <p>
+          <Txt>{sheet.window}</Txt>
+        </p>
       </div>
     </div>
   )
@@ -68,7 +79,7 @@ function Notes({ notes }: { notes: SetupNote[] }) {
   return notes.map((note, i) => (
     <p className="setup__note" key={i}>
       {note.label && <strong>{note.label} : </strong>}
-      {note.text}
+      <Txt>{note.text}</Txt>
     </p>
   ))
 }
@@ -91,7 +102,7 @@ export function SetupStrip({ sheet, guide, notes }: SetupStripProps) {
             <button type="button" className="setup__runes" onClick={() => setRunesOpen(true)} aria-haspopup="dialog">
               <span>
                 <strong>{page.keystone}</strong>
-                {page.name !== page.keystone && <span className="muted"> · {page.name}</span>}
+                {runeVariant(page) && <span className="muted"> · {runeVariant(page)}</span>}
                 <span className="setup__sub">
                   {page.primaryTree} + {page.secondaryTree}
                 </span>

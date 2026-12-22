@@ -1,7 +1,8 @@
 /**
  * Parcours de bout en bout sur un build servi par `vite preview` : les gestes de tous les jours
  * (choisir un matchup, noter, fixer un objectif, réviser, enregistrer et débriefer un résultat,
- * lancer un chrono, exporter, importer, garde-fou, matchup piège, combo, « Je viens de mourir »).
+ * lancer un chrono, exporter, importer, garde-fou, matchup piège, combo, « Je viens de mourir »,
+ * adapter le build à l'équipe adverse).
  *
  *   LANELAB_DRAFTS=1 npm run build && npx vite preview --port 4173 &
  *   node scripts/smoke.mjs [--url=http://localhost:4173/lanelab/]
@@ -55,6 +56,30 @@ await step('ouvrir la fiche Katarina contre Ahri', async () => {
   await page.waitForSelector('.essentials')
   expect(page.url().endsWith('#/m/Katarina/Ahri'), `URL inattendue : ${page.url()}`)
   expect((await page.locator('.keys li').count()) === 3, 'les trois clés ne sont pas affichées')
+  // Chaque sort cité montre sa touche : le Charme d'Ahri est son E.
+  await page.locator('.essentials .sp--enemy', { hasText: 'Charme' }).first().waitFor({ timeout: 2000 })
+  expect((await page.locator('.essentials .sp--enemy', { hasText: 'Charme' }).first().locator('.sp__key').innerText()) === 'E', 'la touche du Charme n’est pas affichée')
+})
+
+await step('build selon la game : deux tanks en face changent runes et objets, puis retour à la fiche', async () => {
+  await page.getByRole('link', { name: 'Adapter le build à leur équipe' }).click()
+  await page.locator('.plan').waitFor({ timeout: 4000 })
+  const plan = () => page.locator('.plan').innerText()
+  expect(!(await plan()).includes('Lame du roi déchu'), 'le build contre les tanks est déjà là sans tank')
+  for (const [query, name] of [['ornn', 'Ornn'], ['sejuani', 'Sejuani']]) {
+    await page.getByRole('searchbox').fill(query)
+    await page.locator('.suggest__item', { hasText: name }).first().click()
+  }
+  expect((await page.getByRole('button', { name: 'Tanks', exact: true }).getAttribute('aria-pressed')) === 'true', '« Tanks » ne s’est pas coché')
+  expect((await plan()).includes('Lame du roi déchu') && (await plan()).includes('Conquérant'), 'le build n’a pas changé contre les tanks')
+  expect(page.url().includes('vs=Ahri'), `les picks ne sont pas dans l’adresse : ${page.url()}`)
+  // Décocher à la main ramène le build de la lane.
+  await page.getByRole('button', { name: 'Tanks', exact: true }).click()
+  expect(!(await plan()).includes('Lame du roi déchu'), 'décocher « Tanks » ne change rien')
+  // Les changements d'équipe n'empilent pas d'historique : un seul retour suffit.
+  await page.getByRole('button', { name: 'Retour' }).click()
+  await page.waitForSelector('.keys')
+  expect(page.url().endsWith('#/m/Katarina/Ahri'), `retour inattendu : ${page.url()}`)
 })
 
 await step('carnet : une note sur Ahri, gardée sur la fiche', async () => {
@@ -125,8 +150,13 @@ await step('retour à l’accueil : la fiche ouverte est dans Récents, puis dan
 
 await step('botlane : choisir ADC et support, ouvrir la lane, un toucher compte pour les deux', async () => {
   await page.getByRole('button', { name: 'Twitch', exact: true }).click()
-  await page.locator('.tile', { hasText: 'Caitlyn' }).first().click()
-  await page.locator('.tile', { hasText: 'Leona' }).first().click()
+  // On centre la tuile avant de la toucher : au ras de la barre du bas, elle bouge encore quand le clic part.
+  for (const name of ['Caitlyn', 'Leona']) {
+    const tile = page.locator('.tile', { hasText: name }).first()
+    await tile.evaluate((el) => el.scrollIntoView({ block: 'center' }))
+    await tile.click()
+    await page.locator('.slot', { hasText: name }).waitFor({ timeout: 2000 })
+  }
   await page.getByRole('link', { name: /Voir la lane/ }).or(page.getByRole('button', { name: /Voir la lane/ })).click()
   await page.waitForSelector('.essentials')
   expect(page.url().includes('#/bot/Twitch?adc=Caitlyn&sup=Leona'), `URL inattendue : ${page.url()}`)

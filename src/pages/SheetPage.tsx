@@ -9,6 +9,7 @@ import { toast } from '../app/toast.ts'
 import { ChampionIcon } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
 import { GoalBar } from '../components/Goal.tsx'
+import { SpellScope } from '../components/SpellText.tsx'
 import { RevisionButton } from '../components/Revision.tsx'
 import { PatchLabel } from '../components/Patch.tsx'
 import { GuardBanner } from '../components/Guard.tsx'
@@ -19,7 +20,7 @@ import { DifficultyMark, DifficultyPill, DraftBadge, EmptyState, IconButton, Loa
 import type { ChampionBundle, SlimKit } from '../data/app-types.ts'
 import type { EnemyRole, Guide, Matchup } from '../data/schema.ts'
 import { formatInt, formatPercent } from '../lib/format.ts'
-import { enemiesOf, findSheet, gameRoute } from '../lib/lane.ts'
+import { buildRoute, enemiesOf, findSheet, gameRoute } from '../lib/lane.ts'
 import type { LaneEntry } from '../lib/lane.ts'
 import { isFavorite, liveGames, matchupKey, recordsByMatchup, toggleFavorite, touchRecent } from '../lib/state.ts'
 import { NotFoundPage } from './NotFound.tsx'
@@ -114,9 +115,15 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
             </div>
 
             {lane.map((entry, i) => (
-              <EssentialsBlock key={entry.role} me={me} entry={entry} sheet={findSheet(bundle, entry)} guide={bundle.guide} setup={!sharedSetup} main={i === 0} />
+              <SpellScope key={entry.role} me={me} enemies={[entry.enemy]}>
+                <EssentialsBlock me={me} entry={entry} sheet={findSheet(bundle, entry)} guide={bundle.guide} setup={!sharedSetup} main={i === 0} />
+              </SpellScope>
             ))}
-            {sharedSetup && <LaneSetup sheets={sheets} guide={bundle.guide} />}
+            {sharedSetup && (
+              <SpellScope me={me} enemies={lane.map((l) => l.enemy)}>
+                <LaneSetup me={me} sheets={sheets} guide={bundle.guide} />
+              </SpellScope>
+            )}
 
             <section className="pregame" aria-labelledby="pregame-title">
               <h2 className="sheet__h" id="pregame-title">
@@ -147,7 +154,9 @@ export function SheetPage({ me, lane }: { me: string; lane: LaneEntry[] }) {
                       {championName(entry.enemy)}
                     </p>
                   )}
-                  <Detail sheet={sheet} kit={bundle.kits[entry.enemy] as SlimKit | undefined} locked={wide} />
+                  <SpellScope me={me} enemies={[entry.enemy]}>
+                    <Detail sheet={sheet} kit={bundle.kits[entry.enemy] as SlimKit | undefined} locked={wide} />
+                  </SpellScope>
                 </section>
               )
             })}
@@ -220,6 +229,7 @@ function EssentialsBlock({ me, entry, sheet, guide, setup, main }: EssentialsBlo
           <Keys keys={sheet.keys} />
           <Callouts sheet={sheet} />
           {setup && <SetupStrip sheet={sheet} guide={guide} />}
+          {setup && guide && <AdaptLink me={me} lane={[entry]} />}
         </>
       ) : (
         <EmptyState title="Fiche bientôt disponible" icon="matchups">
@@ -227,6 +237,18 @@ function EssentialsBlock({ me, entry, sheet, guide, setup, main }: EssentialsBlo
         </EmptyState>
       )}
     </section>
+  )
+}
+
+/** Vers « Build selon la game », avec les adversaires de lane déjà remplis. */
+function AdaptLink({ me, lane }: { me: string; lane: readonly LaneEntry[] }) {
+  const support = lane.find((l) => l.role === 'support')?.enemy
+  const direct = lane.find((l) => l.role !== 'support')?.enemy
+  return (
+    <Link to={buildRoute(me, { enemies: lane.map((l) => l.enemy), lane: direct, support })} className="btn btn--soft btn--block essentials__adapt">
+      <Icon name="target" size={1.125} />
+      Adapter le build à leur équipe
+    </Link>
   )
 }
 
@@ -245,7 +267,7 @@ function laneNotes(sheets: Matchup[], pick: (sheet: Matchup) => string | undefin
 }
 
 /** Setup de la lane : une seule fois si les deux fiches sont d'accord, sinon un par adversaire. */
-function LaneSetup({ sheets, guide }: { sheets: Matchup[]; guide: Guide | null }) {
+function LaneSetup({ me, sheets, guide }: { me: string; sheets: Matchup[]; guide: Guide | null }) {
   const [first, ...rest] = sheets
   if (!first) return null
   const same = rest.every((s) => setupCore(s) === setupCore(first))
@@ -271,6 +293,7 @@ function LaneSetup({ sheets, guide }: { sheets: Matchup[]; guide: Guide | null }
           </div>
         ))
       )}
+      {guide && <AdaptLink me={me} lane={sheets} />}
     </section>
   )
 }

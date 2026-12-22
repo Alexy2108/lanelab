@@ -6,6 +6,7 @@ import { Nav, Toasts } from './components/Shell.tsx'
 import { laneOf } from './lib/lane.ts'
 import { toPath } from './lib/routes.ts'
 import type { Route } from './lib/routes.ts'
+import { BuildPage } from './pages/Build.tsx'
 import { ChampionGuidePage, ChampionsPage } from './pages/Champions.tsx'
 import { DraftPage } from './pages/Draft.tsx'
 import { GamePage } from './pages/Game.tsx'
@@ -26,6 +27,7 @@ function pageFor(route: Route): ReactNode {
     case 'sheet': return <SheetPage key={key} me={route.me} lane={[{ role: 'mid', enemy: route.enemy }]} />
     case 'bot': return <SheetPage key={key} me={route.me} lane={laneOf(route)} />
     case 'game': return <GamePage key={key} me={route.me} lane={laneOf(route)} />
+    case 'build': return <BuildPage key={route.me} me={route.me} vs={route.vs} lane={route.lane} sup={route.sup} />
     case 'champions': return <ChampionsPage />
     case 'champion': return <ChampionGuidePage key={key} id={route.id} />
     case 'learn': return <LearnPage />

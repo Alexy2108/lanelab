@@ -24,9 +24,10 @@ import type {
 } from '../src/data/app-types.ts'
 import {
   ChampionList, Draft, Guide, ItemList, Kit, Lesson, Matchup, MatchupStats, MY_CHAMPIONS,
-  Pools, Postgame, RuneList, SourceList, SummonerList,
+  Otp, Pools, Postgame, RuneList, SourceList, SummonerList,
 } from '../src/data/schema.ts'
 import type * as S from '../src/data/schema.ts'
+import { citedSpells } from '../src/lib/spells.ts'
 
 // ───────────────────────────── types ───────────────────────────────────────
 
@@ -40,6 +41,7 @@ export interface Content {
   pools: S.Pools | null
   sources: S.Source[]
   guides: S.Guide[]
+  otp: S.Otp[]
   matchups: S.Matchup[]
   stats: S.MatchupStats[]
   lessons: S.Lesson[]
@@ -77,7 +79,7 @@ export interface GameData {
 
 export const EMPTY_CONTENT: Content = {
   champions: null, kits: [], items: null, runes: null, summoners: null, pools: null,
-  sources: [], guides: [], matchups: [], stats: [], lessons: [], draft: null, postgame: null,
+  sources: [], guides: [], otp: [], matchups: [], stats: [], lessons: [], draft: null, postgame: null,
 }
 
 // ───────────────────────────── transformations pures ───────────────────────
@@ -173,6 +175,13 @@ export function latestPatch(patches: string[]): string | null {
   return best
 }
 
+/** Tous les textes d'un contenu, à plat. */
+export function textsOf(value: unknown): string[] {
+  if (typeof value === 'string') return [value]
+  if (value && typeof value === 'object') return Object.values(value).flatMap(textsOf)
+  return []
+}
+
 /** Construit toutes les sorties à partir du contenu valide. */
 export function build(raw: Content, options: BuildOptions): BuildOutput {
   const content = filterDrafts(raw, options.drafts)
@@ -180,6 +189,7 @@ export function build(raw: Content, options: BuildOptions): BuildOutput {
   const kitById = new Map(content.kits.map((k) => [k.id, k]))
   const guideById = new Map(content.guides.map((g) => [g.id, g]))
   const statsById = new Map(content.stats.map((s) => [s.me, s]))
+  const otpById = new Map(content.otp.map((o) => [o.id, o]))
   // Par catégorie, puis dans l'ordre d'apprentissage (`order`), puis par titre.
   const lessons = [...content.lessons].sort(
     (a, b) =>
@@ -188,6 +198,22 @@ export function build(raw: Content, options: BuildOptions): BuildOutput {
       a.title.localeCompare(b.title, 'fr'),
   )
 
+  // Sorts d'autres champions cités par les guides et les leçons, pour afficher leur touche.
+  const nameById = new Map((content.champions?.champions ?? []).map((c) => [c.id, c.name]))
+  const nameOf = (id: string) => nameById.get(id) ?? id
+  const allKits = content.kits.map((k) => slimKit(k))
+  const ignore = [
+    ...(content.items?.items ?? []).map((i) => i.name),
+    ...(content.summoners?.summoners ?? []).map((s) => s.name),
+    ...(content.runes?.trees ?? []).flatMap((t) => [t.name, ...t.slots.flat().map((r) => r.name)]),
+  ]
+  // Un ban parle du champion banni sans toujours le nommer dans son texte : on l'ajoute devant.
+  const banTexts = (g: S.Guide) => g.draft_advice.bans.map((b) => `${nameOf(b.champion)} : ${b.why}`)
+  const guideRefs = (g: S.Guide) => citedSpells([...textsOf([g, otpById.get(g.id)]), ...banTexts(g)], allKits, { skip: [g.id], ignore, nameOf })
+  const learnRefs = citedSpells([...textsOf([content.lessons, content.draft, content.postgame]), ...content.guides.flatMap(banTexts)], allKits, {
+    mine: MY_CHAMPIONS.map((c) => c.id), ignore, nameOf,
+  })
+
   const bundles: ChampionBundle[] = MY_CHAMPIONS.map(({ id, role }) => {
     const sheets = matchups.filter((m) => m.me === id)
     const kits: Record<string, SlimKit> = {}
@@ -195,7 +221,9 @@ export function build(raw: Content, options: BuildOptions): BuildOutput {
       const kit = kitById.get(champ)
       if (kit && !kits[champ]) kits[champ] = slimKit(kit, options.spellIcons?.get(champ))
     }
-    return { schema: 1, id, role, guide: guideById.get(id) ?? null, sheets, stats: statsById.get(id) ?? null, kits }
+    const guide = guideById.get(id) ?? null
+    const otp = guide ? (otpById.get(id) ?? null) : null
+    return { schema: 1, id, role, guide, otp, sheets, stats: statsById.get(id) ?? null, kits, refs: guide ? guideRefs(guide) : [] }
   })
 
   const patch =
@@ -233,7 +261,7 @@ export function build(raw: Content, options: BuildOptions): BuildOutput {
     pools: content.pools,
   }
 
-  return { index, bundles, learn: { schema: 1, lessons, draft: content.draft, postgame: content.postgame }, game }
+  return { index, bundles, learn: { schema: 1, lessons, draft: content.draft, postgame: content.postgame, refs: learnRefs }, game }
 }
 
 // ───────────────────────────── lecture de data/ ────────────────────────────
@@ -296,6 +324,7 @@ export function readContent(dataDir: string): ReadResult {
     pools: load(Pools, join(game, 'pools.json')),
     sources: load(SourceList, join(dataDir, 'sources.json')) ?? [],
     guides: loadAll(Guide, join(dataDir, 'guides')),
+    otp: loadAll(Otp, join(dataDir, 'otp')),
     matchups: listDirs(join(dataDir, 'matchups')).flatMap((me) => loadAll(Matchup, join(dataDir, 'matchups', me))),
     stats: loadAll(MatchupStats, join(dataDir, 'stats')),
     lessons: loadAll(Lesson, join(dataDir, 'learn', 'lessons')),

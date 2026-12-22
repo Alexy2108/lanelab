@@ -115,7 +115,7 @@
     {
       "id": "first-strike",
       "name": "Premier coup",
-      "when": "Par défaut : mages de contrôle (Syndra, Ahri, Orianna), assassins (Akali, Katarina, Fizz, LeBlanc), bruisers (Yasuo, Yone, Sylas), tanks. Meilleur winrate dans chaque matchup relevé.",
+      "when": "Par défaut : mages de contrôle (Syndra, Ahri, Orianna), assassins (Akali, Katarina, Fizz, LeBlanc), bruisers (Yasuo, Yone, Sylas), tanks. La plus jouée en Maître+ (48 %).",
       "primaryTree": "Inspiration",
       "keystone": "Premier coup",
       "primary": [
@@ -137,7 +137,7 @@
     {
       "id": "electrocute",
       "name": "Électrocution",
-      "when": "Seulement contre Xerath et Viktor, et les mages qui pokent d'aussi loin (Ziggs, Vel'Koz) : ils te touchent avant toi et Premier coup ne s'active pas. Tu joues l'all-in au 6.",
+      "when": "Contre Xerath, Viktor, Ziggs et Vel'Koz : ils te touchent avant toi et Premier coup ne s'active pas. Se joue aussi contre Ahri et Vladimir, où elle gagne plus en Maître+.",
       "primaryTree": "Domination",
       "keystone": "Électrocution",
       "primary": [
@@ -159,7 +159,7 @@
     {
       "id": "conqueror",
       "name": "Conquérant",
-      "when": "Choix de draft, pas de lane : deux tanks ou bruisers ou plus en face (Malphite, Sion, Galio avec une autre frontline). Toujours avec le build bruiser.",
+      "when": "Choix de draft, pas de lane : deux tanks ou bruisers ou plus en face, avec le build bruiser. Un seul tank au mid ne suffit pas : contre Galio, elle tombe à 34 % en Maître+.",
       "primaryTree": "Précision",
       "keystone": "Conquérant",
       "primary": [
@@ -197,6 +197,15 @@
         "Potion de soin"
       ],
       "when": "Contre ceux qui te pokent avant que tu puisses trader : Xerath, Viktor, Ziggs, Vel'Koz, LeBlanc, Akshan. Plus joué que la Lame contre Viktor, meilleur winrate contre LeBlanc."
+    },
+    {
+      "id": "long-sword",
+      "name": "Épée longue et potion rechargeable",
+      "items": [
+        "Épée longue",
+        "Potion rechargeable"
+      ],
+      "when": "Lane calme où tu ne risques pas de mourir : ton premier objet arrive plus vite. Contre un gros burst (Fizz, Talon), garde la Lame de Doran."
     }
   ],
   "builds": [
@@ -230,7 +239,7 @@
         },
         {
           "item": "Sandales de Mercure",
-          "when": "À la place des Bottes de lucidité contre beaucoup de contrôles ou une lane AP qui te domine (Annie, Brand, Lissandra, Vex, Ekko, Malphite)."
+          "when": "À la place des Bottes de lucidité contre beaucoup de contrôles ou une lane AP qui te domine (Syndra, Lissandra, Xerath, Annie, Brand, Vex, Ekko)."
         },
         {
           "item": "Jambières gloutonnes",
@@ -263,12 +272,12 @@
       "next": [
         "Danse de la mort",
         "Lance de Shojin",
-        "Salutations de Dominik"
+        "Ange gardien"
       ],
       "situational": [
         {
           "item": "Éclipse",
-          "when": "Premier objet à la place du Cyclosabre voltaïque contre un mid tank comme Malphite : bouclier et dégâts sur la durée."
+          "when": "Premier objet à la place du Cyclosabre voltaïque : plusieurs guides Challenger ouvrent comme ça avec Conquérant. Bouclier et dégâts sur la durée."
         },
         {
           "item": "Coques en acier",
@@ -294,7 +303,7 @@
       "flash",
       "ignite"
     ],
-    "note": "Embrasement dans 89 % des parties : il finit l'all-in du 6. Téléportation si la lane va se subir (Malphite, LeBlanc, Hwei, Aurora). Purge contre Lux, Zoe, Hwei et Lissandra. Fatigue contre Qiyana."
+    "note": "Embrasement dans 89 % des parties : il finit l'all-in du 6. Téléportation si la lane va se subir (Malphite, LeBlanc, Hwei, Aurora). Purge contre Lissandra (un OTP sur six), Lux, Zoe et Hwei. Fatigue contre Qiyana."
   },
   "gameplan": {
     "early": [
@@ -396,7 +405,7 @@
     },
     {
       "q": "Quand prendre Électrocution plutôt que Premier coup ?",
-      "a": "Contre Xerath et Viktor : ils te touchent avant toi, et Premier coup part alors en cooldown sans s'activer. Partout ailleurs, Premier coup."
+      "a": "Contre ceux qui te touchent avant toi (Xerath, Viktor, Ziggs, Vel'Koz) : Premier coup part alors en cooldown sans s'activer. Elle se joue aussi contre Ahri et Vladimir."
     },
     {
       "q": "La cible active son Sablier de Zhonya pendant que tu fonces sur elle. Que se passe-t-il ?",

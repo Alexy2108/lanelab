@@ -188,6 +188,17 @@
     "note": "2026-08, patch 26.15"
   },
   {
+    "id": "dilsadkat-mobafire-katarina-26-2",
+    "title": "[26.2] S16 Guide from Challenger Katarina",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-2-s16-guide-from-challenger-katarina-650251",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "dilsadkat",
+    "note": "2026-01-25, patch 26.2"
+  },
+  {
     "id": "doxamid-mobafire-akali",
     "title": "[26.10] Akali mid guide - former pro & challenger",
     "url": "https://www.mobafire.com/league-of-legends/build/26-06-akali-mid-guide-former-pro-amp-challenger-in-depth-guide-651586",
@@ -210,6 +221,17 @@
     "note": "2021-02, patch S11, Diamond 2 peak, top-100 Jinx Aug 2019"
   },
   {
+    "id": "eneino-mobafire-jinx-26-15",
+    "title": "[26.15] Rank 1 Jinx Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-15-rank-1-jinx-guide-win-every-single-game-653145",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Eneino01",
+    "note": "2026-08, patch 26.15"
+  },
+  {
     "id": "eneshan-mobafire-samira-s16",
     "title": "S16 Samira rank 1 guide by eneshan (Mobafire 636912)",
     "url": "https://www.mobafire.com/league-of-legends/build/s16-samira-rank-1-guide-by-eneshan-636912",
@@ -219,6 +241,17 @@
     ],
     "author": "klanter (guide attribué à eneshan)",
     "note": "2026-08, patch unknown (Season 16, mis à jour le 27 août 2026)"
+  },
+  {
+    "id": "eowide-mobafire-twitch-2026",
+    "title": "Ad/Ap Twitch (updating every patch) (Mobafire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/ad-ap-twitch-updating-every-patch-629658",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "Eowide",
+    "note": "2026-06"
   },
   {
     "id": "esportsgg-locke-kit",
@@ -265,6 +298,28 @@
     "note": "2024-06, patch 14.12"
   },
   {
+    "id": "ginwinsky-mobafire-jinx",
+    "title": "[Updated] Screw Runaan's, get a Hydra",
+    "url": "https://www.mobafire.com/league-of-legends/build/updated-screw-runaans-get-a-hydra-653669",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "GinWinsky",
+    "note": "2026-10, patch non indiqué"
+  },
+  {
+    "id": "incursio-mobafire-katarina-26-13",
+    "title": "[26.13] Incursio's Challenger item quick guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-13-incursios-challenger-item-quick-guide-to-dominating-mid-580935",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "IncursioOCE",
+    "note": "2026-07-03, patch 26.13"
+  },
+  {
     "id": "infinem-mobafire-yunara-26-24",
     "title": "[26.24] The Unbroken Faith - Yunara Guide",
     "url": "https://www.mobafire.com/league-of-legends/build/648698",
@@ -309,6 +364,39 @@
     "note": "unknown (season 11 era), patch unknown (season 11), Challenger ADC main, GM+ for 3 years"
   },
   {
+    "id": "kingbranco-mobafire-samira-mid-s16",
+    "title": "King Branco's Samira mid lane guide (Mobafire 647466)",
+    "url": "https://www.mobafire.com/league-of-legends/build/s16-king-brancos-samira-mid-lane-guide-ultimate-guide-from-a-samira-mid-otp-647466",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "KingBranco (Master revendiqué, OTP Samira mid)",
+    "note": "2026-02, patch unknown (Season 16)"
+  },
+  {
+    "id": "leagueofgraphs-zed-fullbuilds-26-24",
+    "title": "LeagueOfGraphs : Zed full builds",
+    "url": "https://www.leagueofgraphs.com/champions/fullbuilds/zed",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "LeagueOfGraphs",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lexu-jinx-probuilds-26-24",
+    "title": "LEXU.gg : Jinx pro builds",
+    "url": "https://lexu.gg/lol/pro-builds/jinx/",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "LEXU.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "licetepepe-mobafire-gwen-mid",
     "title": "Gwen mid guide Patch 26.12 (based off Gwen OTPs)",
     "url": "https://www.mobafire.com/league-of-legends/build/gwen-mid-guide-patch-26-12-based-off-gwen-otps-doing-a-guide-compilating-most-knowledge-652326",
@@ -318,6 +406,17 @@
     ],
     "author": "licetepepe",
     "note": "2026-06, patch 26.12"
+  },
+  {
+    "id": "lltrigger-mobafire-jinx-15-4",
+    "title": "[15.4] [CHALLENGER] Comprehensive Jinx Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/15-4-challenger-comprehensive-jinx-guide-by-lltrigger-628963",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "LLTRIGGER",
+    "note": "2026-02, patch 15.4"
   },
   {
     "id": "lol-wiki-ahri",
@@ -1772,6 +1871,28 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolalytics-akali-1trick-30d",
+    "title": "Lolalytics : Akali mid, filtre one-trick, 30 jours",
+    "url": "https://lolalytics.com/lol/akali/build/?lane=middle&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 30 jours (lu le 2026-12-22)"
+  },
+  {
+    "id": "lolalytics-akali-1trick-keystone-item",
+    "title": "Lolalytics : Akali mid, filtres keystone et premier objet",
+    "url": "https://lolalytics.com/lol/akali/build/?lane=middle&tier=1trick&patch=30&keystone=8010",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 30 jours (lu le 2026-12-22)"
+  },
+  {
     "id": "lolalytics-akali-build-26-24",
     "title": "Lolalytics : Akali mid build, et Akali vs Galio (Émeraude+)",
     "url": "https://lolalytics.com/lol/akali/build/?lane=middle",
@@ -1805,6 +1926,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolalytics-akali-vs-chogath-30d",
+    "title": "Lolalytics : Akali vs Cho'Gath (mid), Émeraude+, 30 jours",
+    "url": "https://lolalytics.com/lol/akali/vs/chogath/build/?lane=middle&vslane=middle&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 30 jours"
+  },
+  {
     "id": "lolalytics-akali-vs-gragas",
     "title": "Lolalytics : Akali vs Gragas (mid), Émeraude+",
     "url": "https://lolalytics.com/lol/akali/vs/gragas/build/?lane=middle&vslane=middle",
@@ -1836,6 +1968,17 @@
     ],
     "author": "Lolalytics",
     "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-akali-vs-ornn-30d",
+    "title": "Lolalytics : Akali vs Ornn (mid), Émeraude+, 30 jours",
+    "url": "https://lolalytics.com/lol/akali/vs/ornn/build/?lane=middle&vslane=middle&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 30 jours"
   },
   {
     "id": "lolalytics-akali-vs-sion",
@@ -1878,6 +2021,17 @@
     "id": "lolalytics-jinx-build-26-24",
     "title": "Lolalytics : Jinx bottom build (Émeraude+)",
     "url": "https://lolalytics.com/lol/jinx/build/",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-jinx-onetrick-26-24",
+    "title": "Lolalytics : Jinx bottom, filtre one-trick (30 jours), général et par adversaire",
+    "url": "https://lolalytics.com/lol/jinx/build/?lane=bottom&tier=1trick&patch=30",
     "kind": "stats",
     "champions": [
       "Jinx"
@@ -2007,6 +2161,28 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolalytics-katarina-1trick-30d",
+    "title": "Lolalytics : Katarina mid, filtre 1trick (30 jours)",
+    "url": "https://lolalytics.com/lol/katarina/build/?lane=middle&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch last 30 days"
+  },
+  {
+    "id": "lolalytics-katarina-1trick-30d-vs",
+    "title": "Lolalytics : matchups 1trick (URL type, vslane=middle)",
+    "url": "https://lolalytics.com/lol/katarina/vs/galio/build/?lane=middle&vslane=middle&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch last 30 days"
+  },
+  {
     "id": "lolalytics-katarina-vs-cassiopeia",
     "title": "Lolalytics : Katarina vs Cassiopeia (mid), Émeraude+",
     "url": "https://lolalytics.com/lol/katarina/vs/cassiopeia/build/",
@@ -2051,6 +2227,116 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolalytics-samira-1trick-26-24",
+    "title": "Lolalytics : Samira bot, filtre one-trick (30 jours)",
+    "url": "https://lolalytics.com/lol/samira/build/?lane=bottom&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-samira-1trick-vs-alistar-26-24",
+    "title": "Lolalytics : Samira contre Alistar, filtre one-trick",
+    "url": "https://lolalytics.com/lol/samira/vs/alistar/build/?lane=bottom&vslane=support&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-samira-1trick-vs-caitlyn-26-24",
+    "title": "Lolalytics : Samira contre Caitlyn, filtre one-trick",
+    "url": "https://lolalytics.com/lol/samira/vs/caitlyn/build/?lane=bottom&vslane=bottom&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-samira-1trick-vs-draven-26-24",
+    "title": "Lolalytics : Samira contre Draven, filtre one-trick",
+    "url": "https://lolalytics.com/lol/samira/vs/draven/build/?lane=bottom&vslane=bottom&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-samira-1trick-vs-jinx-26-24",
+    "title": "Lolalytics : Samira contre Jinx, filtre one-trick",
+    "url": "https://lolalytics.com/lol/samira/vs/jinx/build/?lane=bottom&vslane=bottom&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-samira-1trick-vs-leona-26-24",
+    "title": "Lolalytics : Samira contre Leona, filtre one-trick",
+    "url": "https://lolalytics.com/lol/samira/vs/leona/build/?lane=bottom&vslane=support&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-samira-1trick-vs-lux-26-24",
+    "title": "Lolalytics : Samira contre Lux, filtre one-trick",
+    "url": "https://lolalytics.com/lol/samira/vs/lux/build/?lane=bottom&vslane=support&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-samira-1trick-vs-morgana-26-24",
+    "title": "Lolalytics : Samira contre Morgana, filtre one-trick",
+    "url": "https://lolalytics.com/lol/samira/vs/morgana/build/?lane=bottom&vslane=support&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-samira-1trick-vs-nautilus-26-24",
+    "title": "Lolalytics : Samira contre Nautilus, filtre one-trick",
+    "url": "https://lolalytics.com/lol/samira/vs/nautilus/build/?lane=bottom&vslane=support&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-samira-1trick-vs-nilah-26-24",
+    "title": "Lolalytics : Samira contre Nilah, filtre one-trick",
+    "url": "https://lolalytics.com/lol/samira/vs/nilah/build/?lane=bottom&vslane=bottom&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "lolalytics-samira-build-26-24",
     "title": "Lolalytics : Samira bottom build (Émeraude+), et pages vs Lulu et vs Xerath support",
     "url": "https://lolalytics.com/lol/samira/build/",
@@ -2060,6 +2346,17 @@
     ],
     "author": "Lolalytics",
     "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-samira-masterplus-26-22",
+    "title": "Lolalytics : Samira build (Master+)",
+    "url": "https://lolalytics.com/lol/samira/build/?tier=master_plus",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-11, patch 26.22"
   },
   {
     "id": "lolalytics-shen-support-26-24",
@@ -2086,6 +2383,105 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "lolalytics-twitch-1trick-30d",
+    "title": "LoLalytics : Twitch bottom, filtre one-trick, 30 jours",
+    "url": "https://lolalytics.com/lol/twitch/build/?lane=bottom&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "LoLalytics",
+    "note": "2026-12, patch 30 jours"
+  },
+  {
+    "id": "lolalytics-twitch-emerald-30d",
+    "title": "LoLalytics : Twitch bottom, Émeraude+, 30 jours",
+    "url": "https://lolalytics.com/lol/twitch/build/?lane=bottom&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "LoLalytics",
+    "note": "2026-11, patch 30 jours"
+  },
+  {
+    "id": "lolalytics-twitch-vs-caitlyn-1trick",
+    "title": "LoLalytics : Twitch contre Caitlyn, one-tricks, 30 jours",
+    "url": "https://lolalytics.com/lol/twitch/vs/caitlyn/build/?lane=bottom&vslane=bottom&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "LoLalytics",
+    "note": "2026-12, patch 30 jours"
+  },
+  {
+    "id": "lolalytics-twitch-vs-draven-1trick",
+    "title": "LoLalytics : Twitch contre Draven, one-tricks, 30 jours",
+    "url": "https://lolalytics.com/lol/twitch/vs/draven/build/?lane=bottom&vslane=bottom&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "LoLalytics",
+    "note": "2026-12, patch 30 jours"
+  },
+  {
+    "id": "lolalytics-twitch-vs-jinx-1trick",
+    "title": "LoLalytics : Twitch contre Jinx, one-tricks, 30 jours",
+    "url": "https://lolalytics.com/lol/twitch/vs/jinx/build/?lane=bottom&vslane=bottom&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "LoLalytics",
+    "note": "2026-12, patch 30 jours"
+  },
+  {
+    "id": "lolalytics-twitch-vs-leona-1trick",
+    "title": "LoLalytics : Twitch contre Leona, one-tricks, 30 jours",
+    "url": "https://lolalytics.com/lol/twitch/vs/leona/build/?lane=bottom&vslane=support&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "LoLalytics",
+    "note": "2026-12, patch 30 jours"
+  },
+  {
+    "id": "lolalytics-twitch-vs-lulu-1trick",
+    "title": "LoLalytics : Twitch contre Lulu, one-tricks, 30 jours",
+    "url": "https://lolalytics.com/lol/twitch/vs/lulu/build/?lane=bottom&vslane=support&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "LoLalytics",
+    "note": "2026-12, patch 30 jours"
+  },
+  {
+    "id": "lolalytics-twitch-vs-nautilus-1trick",
+    "title": "LoLalytics : Twitch contre Nautilus, one-tricks, 30 jours",
+    "url": "https://lolalytics.com/lol/twitch/vs/nautilus/build/?lane=bottom&vslane=support&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "LoLalytics",
+    "note": "2026-12, patch 30 jours"
+  },
+  {
+    "id": "lolalytics-twitch-vs-samira-1trick",
+    "title": "LoLalytics : Twitch contre Samira, one-tricks, 30 jours",
+    "url": "https://lolalytics.com/lol/twitch/vs/samira/build/?lane=bottom&vslane=bottom&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "LoLalytics",
+    "note": "2026-12, patch 30 jours"
+  },
+  {
     "id": "lolalytics-viktor-bottom-26-24",
     "title": "Lolalytics : Viktor bottom, ordre des sorts et objets (Émeraude+)",
     "url": "https://lolalytics.com/lol/viktor/build/?lane=bottom",
@@ -2096,6 +2492,39 @@
       "Jinx"
     ],
     "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolalytics-zed-1trick-26-24",
+    "title": "Lolalytics : Zed mid, filtre one-trick (30 jours) et matchups",
+    "url": "https://lolalytics.com/lol/zed/build/?lane=middle&tier=1trick&patch=30",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 30 derniers jours"
+  },
+  {
+    "id": "lolalytics-zed-build-26-24",
+    "title": "Lolalytics : Zed mid build (Émeraude+)",
+    "url": "https://lolalytics.com/lol/zed/build/?lane=middle",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "Lolalytics",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "lolsociety-zed-26-24",
+    "title": "LoL Society : Zed builds",
+    "url": "https://lolsociety.com/champion/builds/Zed",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "LoL Society",
     "note": "2026-12, patch 26.24"
   },
   {
@@ -2331,6 +2760,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "metabot-twitch-adc-26-24",
+    "title": "MetaBot : Twitch ADC, patch 26.24",
+    "url": "https://metabot.gg/en/league/champion/Twitch",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "MetaBot",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "metabot-veigar-tips-bot-26-24",
     "title": "metabot.gg : Veigar bot, conseils pour et contre",
     "url": "https://metabot.gg/en/league/champion/Veigar/tips?role=BOTTOM",
@@ -2364,6 +2804,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "metasrc-samira-build-26-24",
+    "title": "METAsrc : Samira build (objets par emplacement)",
+    "url": "https://www.metasrc.com/lol/champions/samira/build",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "METAsrc",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "metasrc-samira-runes-26-24",
     "title": "METAsrc : Samira, combinaisons de runes (tous rangs)",
     "url": "https://www.metasrc.com/lol/champions/samira/runes",
@@ -2384,6 +2835,17 @@
     ],
     "author": "METAsrc",
     "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "midgg-raiko-katarina-26-24",
+    "title": "mid.gg : VODs Katarina de raikokatarina",
+    "url": "https://mid.gg/streamer/raikokatarina/Katarina",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "mid.gg",
+    "note": "2026-12, patch 16.24"
   },
   {
     "id": "mobafire-mel-midscope-26-22",
@@ -2969,6 +3431,17 @@
     "note": "2019-11-25, patch unknown (2019)"
   },
   {
+    "id": "nerfplz-ap-twitch-2026",
+    "title": "AP Twitch Build: Items, Runes and When to Go AP",
+    "url": "https://www.nerfplz.com/2026/10/ap-twitch-build-items-runes-and-when-to.html",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "NERFPLZ.LOL",
+    "note": "2026-10, patch 26.24"
+  },
+  {
     "id": "nerfplz-katarina-bot-26-13",
     "title": "Weird Pick #159 : Bot Lane Katarina (NERFPLZ)",
     "url": "https://www.nerfplz.com/2026/07/weird-pick-159-bot-lane-katarina.html",
@@ -2979,6 +3452,72 @@
     ],
     "author": "NERFPLZ",
     "note": "2026-07, patch 26.13"
+  },
+  {
+    "id": "nyro-mobafire-katarina-26-24",
+    "title": "[26.24] S16 Nyro Challenger Katarina Build Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/26-24-s16-nyro-challenger-katarina-build-guide-612060",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Nyrolol",
+    "note": "2026-12-10, patch 26.24"
+  },
+  {
+    "id": "onetricks-akali-ranking",
+    "title": "onetricks.gg : classement des one-tricks Akali",
+    "url": "https://www.onetricks.gg/champions/ranking/Akali",
+    "kind": "stats",
+    "champions": [
+      "Akali"
+    ],
+    "author": "onetricks.gg",
+    "note": "2026-12, patch non indiqué"
+  },
+  {
+    "id": "onetricks-jinx-ranking",
+    "title": "OneTricks.gg : classement des one-tricks Jinx",
+    "url": "https://www.onetricks.gg/champions/ranking/Jinx",
+    "kind": "stats",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "OneTricks.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "onetricks-samira-ranking",
+    "title": "OneTricks.gg : classement des one-tricks Samira",
+    "url": "https://www.onetricks.gg/champions/ranking/Samira",
+    "kind": "stats",
+    "champions": [
+      "Samira"
+    ],
+    "author": "OneTricks.gg",
+    "note": "2026-12"
+  },
+  {
+    "id": "onetricks-twitch-ranking",
+    "title": "OneTricks.gg : meilleurs joueurs de Twitch",
+    "url": "https://www.onetricks.gg/champions/ranking/Twitch",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "OneTricks.gg",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "onetricks-zed-ranking",
+    "title": "OneTricks.gg : meilleurs joueurs de Zed",
+    "url": "https://www.onetricks.gg/champions/ranking/Zed",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "OneTricks.gg",
+    "note": "2026-12, patch non indiqué"
   },
   {
     "id": "opgg-akali-mid-26-24",
@@ -3204,6 +3743,17 @@
     "id": "opgg-katarina-mid-26-24",
     "title": "OP.GG : Katarina mid, runes et objets (Émeraude+)",
     "url": "https://op.gg/lol/champions/katarina/build/mid",
+    "kind": "stats",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "opgg-katarina-mid-master-26-24",
+    "title": "OP.GG : Katarina mid, objets Master+",
+    "url": "https://op.gg/lol/champions/katarina/items/mid?tier=master_plus",
     "kind": "stats",
     "champions": [
       "Katarina"
@@ -3489,6 +4039,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "opgg-zed-mid-masterplus-26-24",
+    "title": "OP.GG : Zed mid Master+, avec filtres par adversaire",
+    "url": "https://op.gg/lol/champions/zed/build/mid?tier=master_plus",
+    "kind": "stats",
+    "champions": [
+      "Zed"
+    ],
+    "author": "OP.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "opgg-zoe-support-26-24",
     "title": "OP.GG : Zoé support, runes, sorts et ordre des compétences (Émeraude+)",
     "url": "https://op.gg/lol/champions/zoe/build/support",
@@ -3638,6 +4199,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "sakuritou-mobafire-katarina-2026",
+    "title": "Season 2026 Sakuritou Challenger Katarina Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/season-2026-sakuritou-challenger-katarina-guide-634615",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Sakuritou",
+    "note": "2026-12-09"
+  },
+  {
     "id": "sazuone-mobafire-zeri-26-24",
     "title": "Patch 26.24 Zeri Guide, Grandmaster ADC main",
     "url": "https://www.mobafire.com/league-of-legends/build/patch-26-24-zeri-guide-grandmaster-adc-main-652958",
@@ -3658,6 +4230,17 @@
     ],
     "author": "Sephyrixx",
     "note": "2026-12"
+  },
+  {
+    "id": "seshy69-mobafire-twitch-26-23",
+    "title": "hate. : The Art of Spacegliding [26.23] (Mobafire)",
+    "url": "https://www.mobafire.com/league-of-legends/build/hate-the-art-of-spacegliding-26-23-654090",
+    "kind": "guide",
+    "champions": [
+      "Twitch"
+    ],
+    "author": "seshy69",
+    "note": "2026-11, patch 26.23"
   },
   {
     "id": "sheriff-mobafire-samira-25-11",
@@ -3925,6 +4508,17 @@
     "note": "2026-12, patch 26.24"
   },
   {
+    "id": "skillcapped-samira-adc-26-24",
+    "title": "Skill Capped : Samira ADC build",
+    "url": "https://www.skill-capped.com/lol/guides/builds/samira/adc",
+    "kind": "guide",
+    "champions": [
+      "Samira"
+    ],
+    "author": "Skill Capped",
+    "note": "2026-12, patch 26.24"
+  },
+  {
     "id": "sko585-mobafire-katablade",
     "title": "Katablade guide for matchups/builds",
     "url": "https://www.mobafire.com/league-of-legends/build/katablade-guide-for-matchups-builds-652463",
@@ -3977,6 +4571,17 @@
     ],
     "author": "WayOfTheTempesst",
     "note": "2024-08, patch 14.15"
+  },
+  {
+    "id": "tiemot-mobafire-jinx",
+    "title": "Guía y build de Jinx [CHALL main ADC]",
+    "url": "https://www.mobafire.com/league-of-legends/build/gu-a-y-build-de-jinx-chall-main-adc-espa-ol-en-progreso-532425",
+    "kind": "guide",
+    "champions": [
+      "Jinx"
+    ],
+    "author": "Tiemot",
+    "note": "2026-07, patch non indiqué"
   },
   {
     "id": "turbosmurfs-best-support-samira",
@@ -4065,6 +4670,17 @@
     "kind": "stats",
     "champions": [
       "Samira"
+    ],
+    "author": "U.GG",
+    "note": "2026-12, patch 26.24"
+  },
+  {
+    "id": "ugg-ap-twitch-26-24",
+    "title": "U.GG : AP Twitch build",
+    "url": "https://u.gg/lol/champions/ap/twitch/build",
+    "kind": "stats",
+    "champions": [
+      "Twitch"
     ],
     "author": "U.GG",
     "note": "2026-12, patch 26.24"
@@ -5663,6 +6279,17 @@
     ],
     "author": "xJappa",
     "note": "2026-11, patch 26.23"
+  },
+  {
+    "id": "yamikaze-mobafire-katarina-2021",
+    "title": "Yamikaze's Challenger Katarina Guide",
+    "url": "https://www.mobafire.com/league-of-legends/build/yamikazes-challenger-katarina-guide-530174",
+    "kind": "guide",
+    "champions": [
+      "Katarina"
+    ],
+    "author": "Yamikaze",
+    "note": "2021-05-15, patch unknown (2021)"
   },
   {
     "id": "yunfang-mobafire-jinx-26-24",

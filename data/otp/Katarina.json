@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "id": "Katarina",
+  "patch": "26.24",
+  "facts": [
+    "En Maître+, 63 % des Katarina achètent le Fléau de liche (53 % de victoires) et 24 % le Tueur de krakens : l'AD à l'impact est un vrai build, pas une lubie.",
+    "Pistolame Hextech : 11 % des games en Maître+, 47 % de victoires. Un pic plus tôt, mais moins de parties gagnées.",
+    "Embrasement dans 88 % des games en Maître+, Téléportation dans 4 %. Les OTP gardent Embrasement même contre Viktor et LeBlanc (9 fois sur 10).",
+    "Départs en Maître+ : Sceau noir et potion rechargeable 39 %, Lame de Doran 21 %, Anneau 13 %, Bouclier 13 %."
+  ],
+  "players": [
+    {
+      "name": "RAIKO",
+      "rank": "Challenger EUW, 1 855 games de Katarina",
+      "plays": "AD à l'impact : Conquérant, Tueur de krakens, Lame du roi déchu, Terminus. Plaque d'os ou Second souffle selon la lane.",
+      "source": "midgg-raiko-katarina-26-24"
+    },
+    {
+      "name": "Nyrolol",
+      "rank": "Challenger EUW annoncé",
+      "plays": "Trois builds selon l'équipe adverse, rarement selon le mid : AD à l'impact, Fléau de liche ou Pistolame.",
+      "source": "nyro-mobafire-katarina-26-24"
+    },
+    {
+      "name": "Kazuki Shroudo",
+      "rank": "Challenger annoncé",
+      "plays": "Fléau de liche, Flamme-ombre, Coiffe de Rabadon, Sablier de Zhonya. AD à l'impact contre les tanks.",
+      "source": "kazuki-mobafire-26-23"
+    }
+  ],
+  "rules": [
+    {
+      "when": "tanks",
+      "runes": "conqueror",
+      "build": "ad-onhit",
+      "start": "doran-blade",
+      "why": "Un combo ne tue plus personne : autos et dégâts selon leurs PV, avec Conquérant. C'est la réponse de tous les guides haut elo contre les tanks.",
+      "basis": "otp",
+      "sources": ["nyro-mobafire-katarina-26-24", "kazuki-mobafire-26-23", "skill-capped-katarina-26-23"]
+    },
+    {
+      "when": "tanks",
+      "builds": ["ad-onhit"],
+      "item": "Lame du roi déchu",
+      "at": 1,
+      "why": "En premier, avant le Tueur de krakens : ses dégâts dépendent des PV de la cible, et ils en ont beaucoup.",
+      "basis": "otp",
+      "sources": ["nyro-mobafire-katarina-26-24"]
+    },
+    {
+      "when": "ally-ap",
+      "runes": "conqueror",
+      "build": "ad-onhit",
+      "start": "doran-blade",
+      "why": "Ils vont empiler la résistance magique contre ton équipe : en AD, tu passes à travers.",
+      "basis": "otp",
+      "sources": ["skill-capped-katarina-26-23", "nyro-mobafire-katarina-26-24"]
+    },
+    {
+      "when": "dive",
+      "builds": ["ap-burst", "gunblade"],
+      "item": "Sablier de Zhonya",
+      "at": 3,
+      "why": "La stase casse l'all-in de leurs assassins et laisse revenir ton Shunpo (E).",
+      "basis": "otp",
+      "sources": ["nyro-mobafire-katarina-26-24", "kazuki-mobafire-26-23"]
+    },
+    {
+      "when": "cc",
+      "builds": ["ap-burst", "gunblade"],
+      "item": "Sablier de Zhonya",
+      "at": 3,
+      "why": "Shunpo (E) sur une dague, puis Sablier presque aussitôt : leurs contrôles partent dans le vide et tu engages derrière.",
+      "basis": "otp",
+      "sources": ["incursio-mobafire-katarina-26-13"]
+    },
+    {
+      "when": "cc",
+      "boots": "Sandales de Mercure",
+      "why": "Seulement s'ils ont beaucoup de contrôles impossibles à esquiver : chacun coupe ton Lotus mortel (R).",
+      "basis": "otp",
+      "sources": ["skill-capped-katarina-26-23"]
+    },
+    {
+      "when": "ap",
+      "boots": "Sandales de Mercure",
+      "why": "Dégâts magiques et contrôles : les Sandales couvrent les deux. 16 % des Katarina les prennent en Maître+.",
+      "basis": "otp",
+      "sources": ["kazuki-mobafire-26-23", "opgg-katarina-mid-master-26-24"]
+    },
+    {
+      "when": "ad",
+      "builds": ["ap-burst", "gunblade"],
+      "item": "Sablier de Zhonya",
+      "at": 3,
+      "why": "Équipe AD, ou Zed, Vi et Nautilus en face : l'armure et la stase passent avant la Coiffe de Rabadon.",
+      "basis": "otp",
+      "sources": ["nyro-mobafire-katarina-26-24"]
+    },
+    {
+      "when": "ad",
+      "builds": ["ad-onhit"],
+      "item": "Danse de la mort",
+      "at": 3,
+      "why": "Armure, et les dégâts reçus s'étalent : tu restes au combat. Tueur de krakens, Terminus et Danse de la mort est le trio AD le plus acheté en Maître+.",
+      "basis": "otp",
+      "sources": ["opgg-katarina-mid-master-26-24", "nyro-mobafire-katarina-26-24"]
+    },
+    {
+      "when": "ad",
+      "boots": "Coques en acier",
+      "why": "Ils tapent surtout aux autos : de l'armure et des autos réduites.",
+      "basis": "otp",
+      "sources": ["sakuritou-mobafire-katarina-2026", "opgg-katarina-mid-master-26-24"]
+    },
+    {
+      "when": "squishy",
+      "builds": ["ap-burst", "gunblade"],
+      "item": "Coiffe de Rabadon",
+      "at": 3,
+      "why": "Personne n'encaisse en face : le burst d'abord. C'est l'ordre de Nyrolol et de Kazuki quand rien ne te menace.",
+      "basis": "otp",
+      "sources": ["nyro-mobafire-katarina-26-24", "kazuki-mobafire-26-23"]
+    },
+    {
+      "when": "poke",
+      "start": "doran-shield",
+      "why": "Il te rend les PV perdus sous leur poke. Achète le Sceau noir au premier retour.",
+      "basis": "otp",
+      "sources": ["skill-capped-katarina-26-23", "sakuritou-mobafire-katarina-2026"]
+    },
+    {
+      "when": "heal",
+      "why": "Pas d'objet à changer : Lotus mortel (R) réduit déjà les soins de ceux qu'il touche, et Embrasement aussi. Vise d'abord celui qui se soigne.",
+      "basis": "logic"
+    },
+    {
+      "when": "ahead",
+      "builds": ["ap-burst", "gunblade"],
+      "item": "Voleur d'âmes de Mejai",
+      "at": 4,
+      "why": "Avec 10 charges de Sceau noir et personne qui te tue facilement. Il s'achète quand on gagne déjà : ne le force pas.",
+      "basis": "otp",
+      "sources": ["skill-capped-katarina-26-23"]
+    },
+    {
+      "when": "behind",
+      "why": "Achats bon marché à chaque retour : Sceau noir, Tome d'amplification, bottes. N'attends pas un gros composant, et joue les combats déjà commencés pour prendre un reset.",
+      "basis": "otp",
+      "sources": ["kazuki-mobafire-26-23"]
+    }
+  ]
+}

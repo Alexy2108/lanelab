@@ -6,7 +6,7 @@
  */
 import type {
   ChampionEntry, Draft, EnemyRole, Guide, Item, Lesson, Matchup, MatchupStats, MyRole,
-  Pools, Postgame, RuneList, Source, Summoner,
+  Otp, Pools, Postgame, RuneList, Source, Summoner,
 } from './schema.ts'
 import type { DifficultyLevel } from './constants.ts'
 
@@ -105,16 +105,27 @@ export interface AppIndex {
   images: ImageManifest
 }
 
+/** Sort d'un autre champion cité dans un guide ou une leçon : de quoi afficher sa touche. */
+export interface SpellRef {
+  name: string
+  key: SpellKeyId
+  champion: string
+}
+
 /** Lot d'un de mes champions, chargé à la demande. */
 export interface ChampionBundle {
   schema: 1
   id: string
   role: MyRole
   guide: Guide | null
+  /** Ce que jouent les OTP et leurs adaptations : la page « Build selon la game ». */
+  otp: Otp | null
   sheets: Matchup[]
   stats: MatchupStats | null
   /** Kits réduits de mon champion et de chaque adversaire ayant une fiche. */
   kits: Record<string, SlimKit>
+  /** Sorts d'autres champions cités dans le guide. */
+  refs: SpellRef[]
 }
 
 /** Contenu de la section Apprendre, chargé à la demande. */
@@ -123,6 +134,8 @@ export interface LearnBundle {
   lessons: Lesson[]
   draft: Draft | null
   postgame: Postgame | null
+  /** Sorts cités dans les leçons, l'aide à la draft et les bans conseillés. */
+  refs: SpellRef[]
 }
 
 export const EMPTY_INDEX: AppIndex = {

@@ -5,6 +5,7 @@ import { afterEach, describe, expect, it } from 'vitest'
 import { makeGuide, makeKit, makeLesson, makeMatchup } from '../src/test/fixtures.ts'
 import { build, EMPTY_CONTENT, filterDrafts, latestPatch, normaliseMatchups, readContent, run, scanSpellIcons, slimKit } from './build-data.ts'
 import type { Content } from './build-data.ts'
+import type { Otp } from '../src/data/schema.ts'
 
 const content = (over: Partial<Content> = {}): Content => ({ ...EMPTY_CONTENT, ...over })
 
@@ -36,6 +37,20 @@ describe('icônes de sorts', () => {
     expect(kata.kits.Katarina!.icons).toBe('QE')
     // Rien dans l'index chargé au démarrage.
     expect(JSON.stringify(index)).not.toContain('PQWER')
+  })
+})
+
+describe('règles d’OTP', () => {
+  const otp: Otp = {
+    schema: 1, id: 'Katarina', patch: '26.24', facts: ['Contre Ahri, esquiver Charme décide de la lane.'], players: [], rules: [],
+  }
+  it('accompagnent le guide de leur champion, et leurs sorts cités montrent leur touche', () => {
+    const all = content({ kits: [makeKit('Ahri'), makeKit('Katarina')], guides: [makeGuide()], otp: [otp] })
+    const kata = build(all, { drafts: true }).bundles.find((b) => b.id === 'Katarina')!
+    expect(kata.otp).toEqual(otp)
+    expect(kata.refs).toContainEqual({ name: 'Charme', key: 'E', champion: 'Ahri' })
+    // Sans guide, les règles renvoient à des builds inconnus : elles ne partent pas.
+    expect(build({ ...all, guides: [] }, { drafts: true }).bundles.find((b) => b.id === 'Katarina')?.otp ?? null).toBeNull()
   })
 })
 

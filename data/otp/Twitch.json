@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "id": "Twitch",
+  "patch": "26.24",
+  "facts": [
+    "Premier objet en Émeraude+ : Percepteur 65 %, Flèches des Yun Tal 21 %, Dent de Nashor (AP) 9 %. Les trois gagnent autant, entre 51 et 52 %.",
+    "Saut éclair et Barrière restent le choix de presque tous les OTP. Fatigue et Purge sortent selon l'équipe adverse, Fantôme dans quelques games.",
+    "L'AP n'est pas une blague : c'est la réponse quand tes alliés sont tous AD ou que l'équipe adverse empile l'armure.",
+    "Ange gardien et Soif-de-sang se valent en dernier objet : 72 % de victoires chacun chez les OTP."
+  ],
+  "players": [
+    {
+      "name": "Wunonn",
+      "rank": "Challenger NA annoncé",
+      "plays": "Percepteur, Lame d'infini, Ouragan de Runaan, Rappel mortel, Soif-de-sang. Fatigue contre Tristana, AP contre Nilah.",
+      "source": "wunonn-mobafire-twitch-26-06"
+    },
+    {
+      "name": "Eowide",
+      "rank": "Challenger EUW annoncé",
+      "plays": "AP : Dent de Nashor, Coiffe de Rabadon, Sablier de Zhonya. Build AD contre une équipe fragile. Fatigue contre les assassins, Purge contre les contrôles.",
+      "source": "eowide-mobafire-twitch-2026"
+    },
+    {
+      "name": "Skill-Capped",
+      "rank": "Rédacteurs Challenger annoncés",
+      "plays": "Percepteur et Chasseur de monstres contre une équipe fragile, Yun Tal et Ouragan de Runaan contre les tanks.",
+      "source": "skill-capped-twitch-26-23"
+    }
+  ],
+  "rules": [
+    {
+      "when": "ally-ad",
+      "runes": "press-the-attack",
+      "build": "ap",
+      "why": "Avec une équipe tout AD, ils empilent l'armure : en AP, ton poison passe à travers. Maximise Contamination (E), puis Embuscade (Q).",
+      "basis": "otp",
+      "sources": ["nerfplz-ap-twitch-2026", "eowide-mobafire-twitch-2026"]
+    },
+    {
+      "when": "ally-ad",
+      "builds": ["ap"],
+      "summoner": "ignite",
+      "why": "Le sort habituel du Twitch AP : tu joues le kill dès la lane.",
+      "basis": "otp",
+      "sources": ["nerfplz-ap-twitch-2026", "metabot-twitch-adc-26-24"]
+    },
+    {
+      "when": "tanks",
+      "runes": "lethal-tempo",
+      "build": "yuntal-runaan",
+      "why": "Tu tapes longtemps sur leur frontline : Yun Tal pour les autos, et l'Ouragan de Runaan empoisonne tout le monde avant ta Contamination (E).",
+      "basis": "otp",
+      "sources": ["skill-capped-twitch-26-23", "metabot-twitch-adc-26-24"]
+    },
+    {
+      "when": "tanks",
+      "builds": ["yuntal-runaan"],
+      "item": "Lame du roi déchu",
+      "at": 5,
+      "why": "Ses dégâts dépendent des PV de la cible, et ils en ont beaucoup.",
+      "basis": "otp",
+      "sources": ["skill-capped-twitch-26-23", "metabot-twitch-adc-26-24"]
+    },
+    {
+      "enemies": ["Malzahar", "Lissandra", "Skarner"],
+      "builds": ["crit-collector", "yuntal-runaan"],
+      "item": "Cimeterre mercuriel",
+      "at": 5,
+      "why": "Leur ultime te tient jusqu'à ta mort : l'actif du Cimeterre te libère.",
+      "basis": "otp",
+      "sources": ["skill-capped-twitch-26-23", "metabot-twitch-adc-26-24"]
+    },
+    {
+      "when": "dive",
+      "builds": ["crit-collector", "yuntal-runaan"],
+      "item": "Ange gardien",
+      "at": 5,
+      "why": "Leurs plongeurs te visent à chaque combat : la résurrection avant le vol de vie.",
+      "basis": "otp",
+      "sources": ["skill-capped-twitch-26-23", "eowide-mobafire-twitch-2026"]
+    },
+    {
+      "when": "cc",
+      "summoner": "cleanse",
+      "why": "L'étourdissement qui t'arrête avant ton reset d'Embuscade (Q) est ta première cause de mort : Purge l'enlève, Barrière non.",
+      "basis": "otp",
+      "sources": ["skill-capped-twitch-26-23", "eowide-mobafire-twitch-2026"]
+    },
+    {
+      "when": "dive",
+      "summoner": "exhaust",
+      "why": "Elle coupe le burst de l'assassin qui te saute dessus, et te laisse le temps de Panique (R).",
+      "basis": "otp",
+      "sources": ["eowide-mobafire-twitch-2026"]
+    },
+    {
+      "when": "squishy",
+      "builds": ["crit-collector"],
+      "runes": "press-the-attack",
+      "why": "Des cibles qui meurent en trois autos : le bonus arrive tout de suite, sans temps de charge.",
+      "basis": "otp",
+      "sources": ["skill-capped-twitch-26-23"]
+    },
+    {
+      "when": "squishy",
+      "builds": ["crit-collector"],
+      "item": "Lunettes Hextech C44",
+      "at": 5,
+      "instead": "Salutations de Dominik",
+      "why": "Pas d'armure à percer : tu gagnes de la portée après chaque kill pour enchaîner.",
+      "basis": "otp",
+      "sources": ["skill-capped-twitch-26-23"]
+    },
+    {
+      "when": "heal",
+      "builds": ["crit-collector", "yuntal-runaan"],
+      "item": "Rappel mortel",
+      "at": 4,
+      "instead": "Salutations de Dominik",
+      "why": "Il perce l'armure comme les Salutations de Dominik et coupe les soins en plus. Inutile si un allié a déjà un anti-soin.",
+      "basis": "otp",
+      "sources": ["skill-capped-twitch-26-23", "metabot-twitch-adc-26-24"]
+    },
+    {
+      "when": "ap",
+      "builds": ["crit-collector", "yuntal-runaan"],
+      "item": "Gueule de Malmortius",
+      "at": 5,
+      "why": "Un bouclier contre leur burst magique à bas PV. Wunonn y ajoute Au bout du rouleau, dans un guide plus ancien (26.06).",
+      "basis": "otp",
+      "sources": ["wunonn-mobafire-twitch-26-06"]
+    },
+    {
+      "enemies": ["Nilah"],
+      "why": "Wunonn passe AP contre Nilah : ses esquives gênent tes autos, pas ton poison ni ta Contamination (E). Une option si tu connais déjà ce build.",
+      "basis": "otp",
+      "sources": ["wunonn-mobafire-twitch-26-06"]
+    },
+    {
+      "when": "ahead",
+      "builds": ["crit-collector"],
+      "item": "Lame d'infini",
+      "at": 2,
+      "why": "Assez d'or tôt : les dégâts d'abord, le Chasseur de monstres ensuite.",
+      "basis": "otp",
+      "sources": ["skill-capped-twitch-26-23"]
+    },
+    {
+      "when": "behind",
+      "why": "Ne montre pas ta position : farme ce qui est sûr, puis cherche une cible seule sous Embuscade (Q) avec ton support. Un seul reset te remet dans la partie.",
+      "basis": "logic"
+    }
+  ]
+}

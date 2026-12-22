@@ -21,6 +21,7 @@ npm run validate -- --strict                          # refuse aussi les brouill
 | `game/items.json`, `game/runes.json`, `game/summoners.json` | Objets, runes et sorts d'invocateur du patch |
 | `game/pools.json` | Champions réellement joués en mid, ADC et support, triés par taux de pick |
 | `guides/<Id>.json` | Guide d'un de mes champions : runes, builds, combos, plan de jeu |
+| `otp/<Id>.json` | Ce que jouent les OTP d'un de mes champions : chiffres, joueurs, règles de build selon la game |
 | `matchups/<Moi>/<Adversaire>.json` | Fiche de matchup mid |
 | `matchups/<Moi>/adc-<Adversaire>.json` | Fiche botlane contre un ADC |
 | `matchups/<Moi>/support-<Adversaire>.json` | Fiche botlane contre un support |
@@ -51,6 +52,24 @@ Une fiche a deux étages.
 - `track` liste 1 à 3 sorts adverses à surveiller, par touche (`P`, `Q`, `W`, `E`, `R`).
   L'app affiche elle-même le nom français et le cooldown depuis `game/kits`.
 
+## Les règles d'OTP
+
+`otp/<Id>.json` nourrit la page « Build selon la game » (`src/lib/plan.ts`). Une règle dit
+**quand** elle s'applique et ce qu'elle **change** :
+
+- `when` (une situation : `tanks`, `dive`, `cc`, `heal`, `ahead`…) ou `enemies` (des champions précis) ;
+- `build`, `runes`, `start`, `item` avec sa place `at`, `boots` ou `summoner`. Sans rien de tout ça,
+  la règle est un simple conseil ;
+- `builds` limite la règle à certains builds du guide ;
+- `basis: "otp"` si des OTP le font vraiment (avec `sources`), `"logic"` si c'est un conseil général :
+  l'app le dit alors en toutes lettres.
+
+**L'ordre compte** : la première règle qui vise une place la garde. Deux objets interdits ensemble
+(`EXCLUSIVE_ITEMS`) ne sont jamais proposés tous les deux, donc la règle de l'anti-soin passe avant
+celle de la pénétration d'armure.
+
+Les situations se lisent dans les traits de `learn/draft.json` (`champions`, `damage`).
+
 ## Règles de rédaction
 
 1. **Français, tutoiement, ton direct.** Phrases courtes, à l'impératif quand c'est une consigne.
@@ -61,6 +80,8 @@ Une fiche a deux étages.
    dans la fiche (elle va dans le guide ou dans les fondamentaux).
 4. **Noms officiels français** pour les sorts et les objets, avec la touche entre parenthèses à la
    première mention : « Charme (E) ». Les noms viennent de `game/kits` et `game/items.json`.
+   L'app remplace ces noms par la touche suivie du nom, partout où elle les reconnaît (`src/lib/spells.ts`) :
+   un nom raccourci ou mal écrit n'affichera pas sa touche.
 5. **Aucun chiffre inventé.** Un cooldown, une portée ou un niveau précis n'apparaît que s'il vient de
    `game/kits` ou d'une source citée. Dans le doute, décris sans chiffre (« long cooldown »).
 6. **Rien de recopié.** Les sources servent à vérifier les faits et à comparer les avis. Le texte est

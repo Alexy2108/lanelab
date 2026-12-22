@@ -14,15 +14,15 @@
   "danger": "Coup de bidon (E) : il charge, te percute et t'étourdit 1 s, puis auto renforcée et Fût roulant (Q). Après 6, Fût explosif (R) te projette vers lui ou vers son jungler.",
   "window": "Coup de bidon raté dans le vide : un peu moins de 14 s au rang 1. S'il touche quoi que ce soit, même un sbire, son cooldown baisse de 40 % : fenêtre bien plus courte.",
   "setup": {
-    "runes": "conqueror",
-    "runesNote": "La plupart des Akali gardent Électrocution et la Pistolame ici (Lolalytics 26.24) et perdent souvent : le guide joue la durée contre ce tank.",
+    "runes": "electrocute",
+    "runesNote": "La page de presque toutes les Akali ici (Lolalytics). Conquérant seulement s'ils ont un autre tank ou plusieurs bruisers.",
     "summoners": [
       "flash",
       "ignite"
     ],
     "start": "doran-ring",
-    "build": "lich-bane",
-    "buildNote": "Sandales de Mercure à la place des Chaussures de sorcier : ses sorts font des dégâts magiques et Coup de bidon t'étourdit."
+    "build": "gunblade",
+    "buildNote": "Sandales de Mercure à la place des Chaussures de sorcier : ses dégâts sont magiques et Coup de bidon t'étourdit. Un autre tank en face : Tourment de Liandry en 2e."
   },
   "phases": {
     "early": [
@@ -34,7 +34,7 @@
     "mid": [
       "Niveau 6 : Fût explosif (R) projette loin du centre de l'explosion, 100 s au rang 1. Il s'en sert pour te renvoyer vers lui ou vers son jungler, ou pour te sortir de ton combo.",
       "En lane, tu ne le tues pas sans ton jungler. Prends tes vagues au Q, puis roam : tes kills sont en rivière et en botlane.",
-      "Fléau de liche terminé, tes trades longs aux autos et aux sorts montent Conquérant. Commence-les quand Coup de bidon est parti et que sa réduction de dégâts est finie.",
+      "Pistolame terminée, son omnivampirisme te garde en vie dans l'échange. Commence-le quand Coup de bidon est parti et que sa réduction de dégâts est finie, puis ressors.",
       "Pose une Balise de contrôle sur le côté de la lane après 6 : Coup de bidon puis Fût explosif te livrent à son jungler."
     ],
     "late": [
@@ -83,8 +83,8 @@
       "a": "Non. Rage d'ivrogne réduit ses dégâts subis pendant 2,5 s et renforce sa prochaine auto. Recule derrière tes sbires et laisse passer l'effet."
     },
     {
-      "q": "Pourquoi Conquérant et Fléau de liche contre lui ?",
-      "a": "Il encaisse et se soigne : ton burst ne le tue pas. Conquérant et le Fléau de liche te donnent des dégâts sur la durée pour gagner les trades longs après son Coup de bidon."
+      "q": "Quel build contre Gragas ?",
+      "a": "Électrocution et Pistolame, avec les Sandales de Mercure contre son étourdissement. Tu ne le tues pas en lane : tes kills sont en rivière et en botlane."
     }
   ],
   "sources": [

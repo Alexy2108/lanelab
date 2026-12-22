@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "id": "Jinx",
+  "patch": "26.24",
+  "facts": [
+    "Lunettes Hextech C44 et Ouragan de Runaan : le départ le plus joué. Mais 42 % des 109 games Challenger et pro relevées ouvrent sur les Flèches des Yun Tal.",
+    "Dans ces mêmes games, Fantôme (39 %) est aussi joué que Barrière (38 %). En Émeraude+, Barrière reste loin devant.",
+    "Contre Nautilus, 84 % des OTP gardent l'Arc de Doran au départ.",
+    "Purge remplace Barrière contre une équipe pleine de contrôles : c'est la règle sur laquelle tous les guides sont d'accord."
+  ],
+  "players": [
+    {
+      "name": "Yunfang",
+      "rank": "Diamant affiché, Master auparavant",
+      "plays": "Lunettes C44, puis Ouragan de Runaan contre une équipe groupée ou Lame d'infini contre une équipe fragile. Purge contre Leona, Nautilus et Ashe.",
+      "source": "yunfang-mobafire-jinx-26-24"
+    },
+    {
+      "name": "Tiemot",
+      "rank": "Challenger LAS annoncé",
+      "plays": "Fatigue contre les assassins, Purge contre les étourdissements, Coques en acier contre ceux qui tapent aux autos.",
+      "source": "tiemot-mobafire-jinx"
+    },
+    {
+      "name": "Skill-Capped",
+      "rank": "Rédacteurs Challenger annoncés",
+      "plays": "Lunettes C44 par défaut, Yun Tal contre une frontline ou quand tu tapes sans risque, Danseur fantôme s'il y a peu de tanks.",
+      "source": "skill-capped-jinx-26-24"
+    }
+  ],
+  "rules": [
+    {
+      "when": "tanks",
+      "build": "yuntal",
+      "why": "Tu tires longtemps sur leur frontline : Yun Tal rapporte plus que la portée des Lunettes.",
+      "basis": "otp",
+      "sources": ["skill-capped-jinx-26-24", "lexu-jinx-probuilds-26-24"]
+    },
+    {
+      "when": "heal",
+      "item": "Rappel mortel",
+      "at": 4,
+      "instead": "Salutations de Dominik",
+      "why": "Il perce l'armure comme les Salutations de Dominik et coupe les soins en plus. Inutile si un allié a déjà un anti-soin.",
+      "basis": "otp",
+      "sources": ["skill-capped-jinx-26-24", "yunfang-mobafire-jinx-26-24"]
+    },
+    {
+      "when": "tanks",
+      "item": "Salutations de Dominik",
+      "at": 4,
+      "why": "Pénétration d'armure dès que les trois premiers objets sont là. Contre un tank isolé, garde tes roquettes, ton Q, pour ceux qui sont derrière lui.",
+      "basis": "otp",
+      "sources": ["skill-capped-jinx-26-24", "yunfang-mobafire-jinx-26-24"]
+    },
+    {
+      "when": "squishy",
+      "builds": ["hexoptics"],
+      "item": "Lame d'infini",
+      "at": 2,
+      "why": "Une cible fragile meurt plus vite avec des dégâts purs qu'avec des carreaux en plus.",
+      "basis": "otp",
+      "sources": ["yunfang-mobafire-jinx-26-24"]
+    },
+    {
+      "when": "squishy",
+      "builds": ["hexoptics"],
+      "item": "Danseur fantôme",
+      "at": 3,
+      "instead": "Ouragan de Runaan",
+      "why": "Pas de frontline groupée à arroser : mieux vaut de la vitesse pour te placer et rester en vie.",
+      "basis": "otp",
+      "sources": ["skill-capped-jinx-26-24"]
+    },
+    {
+      "enemies": ["Malzahar", "Lissandra", "Skarner"],
+      "item": "Cimeterre mercuriel",
+      "at": 5,
+      "why": "Leur ultime te tient jusqu'à ta mort, et tu n'as aucun dash : l'actif du Cimeterre te libère.",
+      "basis": "otp",
+      "sources": ["skill-capped-jinx-26-24", "yunfang-mobafire-jinx-26-24"]
+    },
+    {
+      "when": "dive",
+      "item": "Ange gardien",
+      "at": 5,
+      "why": "Ils te visent à chaque combat : une deuxième vie vaut mieux que du vol de vie.",
+      "basis": "otp",
+      "sources": ["yunfang-mobafire-jinx-26-24"]
+    },
+    {
+      "when": "poke",
+      "item": "Soif-de-sang",
+      "at": 5,
+      "why": "Son vol de vie te rend ce que leur poke t'enlève avant le combat.",
+      "basis": "otp",
+      "sources": ["skill-capped-jinx-26-24"]
+    },
+    {
+      "when": "ap",
+      "item": "Gueule de Malmortius",
+      "at": 5,
+      "why": "Un bouclier contre leur burst magique, quand il te tue avant que tu tapes.",
+      "basis": "otp",
+      "sources": ["yunfang-mobafire-jinx-26-24"]
+    },
+    {
+      "when": "cc",
+      "summoner": "cleanse",
+      "why": "Tu n'as aucun dash : le premier contrôle qui touche te tue. Purge l'enlève, Barrière non.",
+      "basis": "otp",
+      "sources": ["yunfang-mobafire-jinx-26-24", "skill-capped-jinx-26-24", "tiemot-mobafire-jinx"]
+    },
+    {
+      "when": "dive",
+      "summoner": "exhaust",
+      "why": "Elle coupe le burst de celui qui te saute dessus, le temps de poser ton E.",
+      "basis": "otp",
+      "sources": ["avarice-mobafire-jinx-26-24", "tiemot-mobafire-jinx"]
+    },
+    {
+      "when": "cc",
+      "boots": "Sandales de Mercure",
+      "why": "Une vraie pluie de contrôles : tu perds de la vitesse d'attaque, mais tu restes debout.",
+      "basis": "otp",
+      "sources": ["yunfang-mobafire-jinx-26-24"]
+    },
+    {
+      "when": "ad",
+      "boots": "Coques en acier",
+      "why": "Contre des assassins et des bruisers qui te tapent aux autos : moins de dégâts à chaque coup.",
+      "basis": "otp",
+      "sources": ["yunfang-mobafire-jinx-26-24", "tiemot-mobafire-jinx"]
+    },
+    {
+      "when": "poke",
+      "boots": "Jambières gloutonnes",
+      "why": "L'omnivampirisme te rend les PV perdus entre deux échanges.",
+      "basis": "otp",
+      "sources": ["skill-capped-jinx-26-24"]
+    },
+    {
+      "when": "ahead",
+      "builds": ["hexoptics"],
+      "item": "Lame d'infini",
+      "at": 2,
+      "why": "Beaucoup de kills tôt : prends les dégâts tout de suite, l'Ouragan de Runaan ensuite.",
+      "basis": "otp",
+      "sources": ["skill-capped-jinx-26-24"]
+    },
+    {
+      "when": "behind",
+      "why": "Farme à distance avec tes roquettes, ton Q, et ne bouge jamais sans ton support. Tu n'as besoin que d'une élimination pour relancer ton passif : joue le combat depuis le fond.",
+      "basis": "logic"
+    }
+  ]
+}

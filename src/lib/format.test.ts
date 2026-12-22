@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { de, formatClock, formatCooldown, formatDay, formatPercent, formatRate, formatRecord, typo } from './format.ts'
+import { de, formatClock, formatCooldown, formatDay, formatPercent, formatRate, formatRecord, runeVariant, typo } from './format.ts'
 
 const NBSP = ' '
 const NBH = '‑'
@@ -8,6 +8,7 @@ describe('typo', () => {
   it('colle la ponctuation double au mot qui précède', () => {
     expect(typo('Tu fais quoi ?')).toBe(`Tu fais quoi${NBSP}?`)
     expect(typo('Skill matchup : tout se joue ici !')).toBe(`Skill matchup${NBSP}: tout se joue ici${NBSP}!`)
+    expect(typo('Sur 11 568 games, 1 %.')).toBe(`Sur 11${NBSP}568 games, 1${NBSP}%.`)
     expect(typo('« Victoire » ; ensuite')).toBe(`«${NBSP}Victoire${NBSP}»${NBSP}; ensuite`)
   })
 
@@ -56,5 +57,16 @@ describe('formats', () => {
     expect(de('Ahri')).toBe("d'Ahri")
     expect(de('Zed')).toBe('de Zed')
     expect(de('Yasuo')).toBe('de Yasuo')
+  })
+})
+
+describe('runeVariant', () => {
+  it('ne répète pas la rune principale', () => {
+    const variant = (name: string, keystone = 'Tempo mortel') => runeVariant({ name, keystone })
+    expect(variant('Tempo mortel, Sorcellerie')).toBe('Sorcellerie')
+    expect(variant('Tempo mortel (Domination)')).toBe('Domination')
+    expect(variant('Conquérant Volonté', 'Conquérant')).toBe('Volonté')
+    expect(variant('Tempo mortel')).toBe('')
+    expect(variant('Page défensive')).toBe('Page défensive')
   })
 })

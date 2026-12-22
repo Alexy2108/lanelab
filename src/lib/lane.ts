@@ -40,3 +40,12 @@ export function gameRoute(me: string, enemies: Enemies): Route {
   if (enemies.support) route.sup = enemies.support
   return route
 }
+
+/** Route de « Build selon la game » avec les picks adverses déjà connus (0 à 5). */
+export function buildRoute(me: string, picks: { enemies: readonly string[]; lane?: string | undefined; support?: string | undefined }): Route {
+  const route: Route = { name: 'build', me }
+  if (picks.enemies.length > 0) route.vs = picks.enemies
+  if (picks.lane) route.lane = picks.lane
+  if (picks.support) route.sup = picks.support
+  return route
+}

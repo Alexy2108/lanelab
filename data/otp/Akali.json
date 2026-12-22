@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "Akali",
+  "patch": "26.24",
+  "facts": [
+    "Sur 11 568 games d'OTP en 30 jours : Électrocution dans 90 % des cas, Conquérant dans 5 %, Jeu de jambes dans 3 %.",
+    "Pistolame Hextech en premier objet dans 88 % des games d'OTP. Fléau de liche en premier : 1 %.",
+    "Contre un seul tank au mid (Sion, Gragas, Malphite), les joueurs gardent Électrocution et la Pistolame : leur cible, ce sont les carries.",
+    "Voleur d'âmes de Mejai affiche 83 % de victoires en 4e objet, mais il s'achète quand la partie est déjà gagnée."
+  ],
+  "players": [
+    {
+      "name": "Anguish333",
+      "rank": "Grandmaster EUW annoncé",
+      "plays": "Électrocution, Pistolame ou Flamme-ombre selon la lane, Sceau noir au départ quand la lane est facile. Contre les bruisers : Conquérant et Tourment de Liandry.",
+      "source": "anguish-mobafire-akali-26-24"
+    },
+    {
+      "name": "iwontdominatelol",
+      "rank": "Master EUW annoncé",
+      "plays": "Pistolame dans tous ses builds. Électrocution contre une équipe fragile, Conquérant contre des bruisers ou des tanks.",
+      "source": "iwontdominatelol-mobafire-akali-26-18"
+    },
+    {
+      "name": "DoxaMid",
+      "rank": "Challenger annoncé, ancien pro",
+      "plays": "Pistolame, Flamme-ombre, Sablier de Zhonya, Coiffe de Rabadon. Embrasement contre un mid de mêlée, Téléportation contre un mid à distance.",
+      "source": "doxamid-mobafire-akali"
+    }
+  ],
+  "rules": [
+    {
+      "when": "dive",
+      "item": "Sablier de Zhonya",
+      "at": 3,
+      "why": "On va te sauter dessus dès que tu sors du Linceul nébuleux (W) : la stase te laisse attendre le retour de tes sorts.",
+      "basis": "otp",
+      "sources": ["iwontdominatelol-mobafire-akali-26-18", "lolalytics-akali-1trick-30d"]
+    },
+    {
+      "when": "tanks",
+      "runes": "conqueror",
+      "build": "gunblade-tanks",
+      "why": "Un combo ne tue plus personne devant : Conquérant pour les combats longs, Tourment de Liandry et Bâton du vide pour percer. La Pistolame reste en premier.",
+      "basis": "otp",
+      "sources": ["doxamid-mobafire-akali", "iwontdominatelol-mobafire-akali-26-18", "anguish-mobafire-akali-26-24"]
+    },
+    {
+      "when": "cc",
+      "boots": "Sandales de Mercure",
+      "why": "Un contrôle qui te touche à la sortie du Linceul nébuleux (W), c'est ta mort : la ténacité le raccourcit.",
+      "basis": "otp",
+      "sources": ["iwontdominatelol-mobafire-akali-26-18"]
+    },
+    {
+      "when": "ap",
+      "boots": "Sandales de Mercure",
+      "why": "Presque tous leurs dégâts sont magiques : la résistance des Sandales sert à chaque combat.",
+      "basis": "otp",
+      "sources": ["iwontdominatelol-mobafire-akali-26-18", "doxamid-mobafire-akali"]
+    },
+    {
+      "when": "ad",
+      "boots": "Coques en acier",
+      "why": "Ils tapent surtout aux autos et aux dégâts physiques : les Coques réduisent les deux.",
+      "basis": "otp",
+      "sources": ["iwontdominatelol-mobafire-akali-26-18", "anguish-mobafire-akali-26-24"]
+    },
+    {
+      "when": "ad",
+      "item": "Sablier de Zhonya",
+      "at": 3,
+      "why": "Achète d'abord le Protège-bras du savant : l'armure compte tout de suite, la stase arrive ensuite.",
+      "basis": "otp",
+      "sources": ["iwontdominatelol-mobafire-akali-26-18"]
+    },
+    {
+      "when": "ap",
+      "item": "Voile de la banshee",
+      "at": 4,
+      "why": "Résistance magique, et un bouclier qui absorbe le premier sort quand tu entres.",
+      "basis": "otp",
+      "sources": ["iwontdominatelol-mobafire-akali-26-18", "doxamid-mobafire-akali"]
+    },
+    {
+      "enemies": ["TwistedFate", "Malzahar", "Lissandra", "Veigar"],
+      "item": "Voile de la banshee",
+      "at": 4,
+      "why": "Un seul sort décide de ton entrée : la carte dorée, Poigne du Néant, Tombeau polaire ou la cage de Veigar. Le bouclier l'absorbe à ta place.",
+      "basis": "otp",
+      "sources": ["anguish-mobafire-akali-26-24", "iwontdominatelol-mobafire-akali-26-18"]
+    },
+    {
+      "when": "squishy",
+      "item": "Coiffe de Rabadon",
+      "at": 3,
+      "why": "C'est la compo que ton combo tue : plus de dégâts plus tôt, tant que personne ne te plonge dessus.",
+      "basis": "otp",
+      "sources": ["iwontdominatelol-mobafire-akali-26-18", "lolalytics-akali-1trick-30d"]
+    },
+    {
+      "when": "poke",
+      "start": "doran-shield",
+      "why": "Bouclier de Doran et Second souffle : tu dois arriver au 6 avec des PV.",
+      "basis": "otp",
+      "sources": ["anguish-mobafire-akali-26-24", "lolalytics-akali-1trick-30d"]
+    },
+    {
+      "when": "heal",
+      "why": "Orbe de l'oubli après la Pistolame, et arrête-toi là : Morellonomicon seulement si leurs soins décident tous les combats. Garde ton Embrasement pour celui qui se soigne.",
+      "basis": "otp",
+      "sources": ["iwontdominatelol-mobafire-akali-26-18", "doxamid-mobafire-akali"]
+    },
+    {
+      "enemies": ["Malzahar", "Skarner", "Warwick"],
+      "why": "Leur ultime est une suppression : si tu es en avance, une Ceinture de mercure t'en sort. Deux des trois guides la citent.",
+      "basis": "otp",
+      "sources": ["iwontdominatelol-mobafire-akali-26-18", "doxamid-mobafire-akali"]
+    },
+    {
+      "when": "ahead",
+      "item": "Voleur d'âmes de Mejai",
+      "at": 4,
+      "why": "Avec 10 charges de Sceau noir et personne qui te tue facilement. Il s'achète quand on gagne déjà : ne le force pas.",
+      "basis": "otp",
+      "sources": ["lolalytics-akali-1trick-30d"]
+    },
+    {
+      "when": "behind",
+      "why": "Finis la Pistolame avant tout, son omnivampirisme te garde en vie. Ensuite ne joue plus le 1 contre 1 : attends que leurs contrôles partent et finis une cible déjà entamée.",
+      "basis": "logic"
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "role": "mid",
   "patch": "26.24",
   "difficulty": 4,
-  "verdict": "Lane dure et sans kill : ton burst ne tue pas ce tank et il pousse sans arrêt. Joue Conquérant, punis ses Q ratés, et gagne la partie sur la carte.",
+  "verdict": "Lane dure et sans kill : ton burst ne tue pas ce tank et il pousse sans arrêt. Punis ses Q ratés, garde tes vagues, et gagne la partie sur la carte.",
   "keys": [
     "Dès qu'il charge Fracas meurtrier (Q), sors par le côté : il ne bouge plus pendant la charge, et après 1 s il t'étourdit.",
     "Esquive Cri du tueur (E), sbire projeté compris : sous son ralentissement, tu ne sors plus de son Q chargé.",
@@ -14,14 +14,15 @@
   "danger": "Cri du tueur (E) puis Fracas meurtrier (Q) chargé : le ralentissement te garde dans la zone, le Q te projette puis t'étourdit, et son Feu intérieur (W) t'explose dessus.",
   "window": "Fracas meurtrier raté ou lancé sur la vague : 10 s au rang 1 à partir du relâchement. Trade aux autos et au Q, puis ressors avant l'explosion de son bouclier.",
   "setup": {
-    "runes": "conqueror",
-    "runesNote": "La plupart des Akali gardent Électrocution et la Pistolame ici (Lolalytics 26.24) : jouables si leurs carries sont fragiles et que Sion n'est pas ta cible.",
+    "runes": "electrocute",
+    "runesNote": "Même contre lui, 8 Akali sur 10 gardent Électrocution (Lolalytics). Tes cibles sont leurs carries, pas Sion.",
     "summoners": [
       "flash",
       "ignite"
     ],
     "start": "doran-ring",
-    "build": "lich-bane"
+    "build": "gunblade",
+    "buildNote": "Flamme-ombre en 2e si leurs carries sont fragiles : ce sont eux que tu tues. Un deuxième tank en face : Tourment de Liandry en 2e, Bâton du vide en 3e."
   },
   "phases": {
     "early": [
@@ -33,7 +34,7 @@
     "mid": [
       "Niveau 6 : Assaut inarrêtable (R), insensible aux contrôles, lui sert à roam et à engager. Il tourne très mal : sors de sa trajectoire par le côté, et préviens ton équipe dès qu'il quitte la lane.",
       "Il gagne des PV max à chaque sbire tué et pousse tout. Tu ne le feras pas reculer : prends tes vagues au Q, puis joue avec ton jungler et sur la botlane, là où sont tes kills.",
-      "Fléau de liche terminé, ton trade devient plus long : Q, auto renforcée, E1, E2 et son auto. Conquérant se charge et tu le grignotes, mais ressors toujours avant son Q chargé.",
+      "Pistolame terminée, tu tiens mieux ses échanges : Q, auto renforcée, actif de la Pistolame pour le ralentir, et tu ressors avant son Q chargé. Le but reste de pousser puis d'aller ailleurs.",
       "Quand il meurt, il se relève un court moment : attaques très rapides qui le soignent et frappent selon tes PV max. Éloigne-toi, ses PV fondent tout seuls."
     ],
     "late": [
@@ -42,7 +43,7 @@
     ]
   },
   "trading": [
-    "Trade quand son Q vient de partir : Q, sors du cercle, auto renforcée, et tu ressors avant son retour. Pas d'échange long dans sa face avant ton Fléau de liche.",
+    "Trade quand son Q vient de partir : Q, sors du cercle, auto renforcée, et tu ressors avant son retour. Pas d'échange long dans sa face : il le gagne.",
     "Fais-lui rater son Q : approche juste à portée de la zone, et sors par le côté dès qu'il se fige. Chaque Q raté t'ouvre 10 s au rang 1.",
     "Bouclier actif : recule hors de portée de l'explosion et attends. Son cooldown ne démarre qu'une fois le bouclier disparu : tu as le temps de revenir après.",
     "Après un Cri du tueur reçu, lâche l'échange et sors avec la vitesse du W : sous ralentissement, tu ne sors plus de son Q."
@@ -69,7 +70,7 @@
   ],
   "mistakes": [
     "Rester dans la zone de Fracas meurtrier pour finir un combo : il te projette, t'étourdit, et son bouclier t'explose dessus en plus.",
-    "Échanger longtemps dans sa face avant ton Fléau de liche : il encaisse, et c'est toi qui recules sans PV.",
+    "Échanger longtemps dans sa face : il encaisse, et c'est toi qui recules sans PV.",
     "Rester farmer quand il disparaît au 6 : Assaut inarrêtable arrive sur une autre lane, et son équipe gagne le fight."
   ],
   "quiz": [
@@ -78,8 +79,8 @@
       "a": "Tu sors de la zone par le côté, ou E1 vers lui pour que le salto t'éloigne. Il ne bouge pas pendant la charge : reviens sur lui juste après le relâchement, 10 s de cooldown au rang 1."
     },
     {
-      "q": "Pourquoi Conquérant et Fléau de liche contre lui ?",
-      "a": "Ton burst ne tue pas un tank qui gagne des PV à chaque sbire. Conquérant et le Fléau de liche te donnent des dégâts sur la durée, aux autos comme aux sorts."
+      "q": "Quel build contre Sion, et pour tuer qui ?",
+      "a": "Électrocution et Pistolame, comme d'habitude : ta cible, c'est leurs carries. Tourment de Liandry et Bâton du vide passent devant seulement s'ils ont un deuxième tank."
     },
     {
       "q": "Tu viens de tuer Sion. Que fais-tu dans les secondes qui suivent ?",

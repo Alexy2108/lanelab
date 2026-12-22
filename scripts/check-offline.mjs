@@ -69,6 +69,7 @@ const visits = [
   ['#/quiz', '.main'],
   ['#/stats', '.main'],
   ['#/settings', '.main'],
+  ['#/build/Akali?vs=Ornn,Sion,Lulu', '.plan'],
 ]
 for (const [hash, selector] of visits) {
   try {

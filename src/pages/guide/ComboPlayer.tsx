@@ -9,12 +9,12 @@ import { championName, findItem, summonerName } from '../../app/content.ts'
 import { buzz, HAPTIC, reducedMotion } from '../../app/motion.ts'
 import { GameIcon, SpellKey } from '../../components/ChampionIcon.tsx'
 import { Icon } from '../../components/Icon.tsx'
+import { Txt } from '../../components/SpellText.tsx'
 import { IconButton } from '../../components/ui.tsx'
 import type { SlimKit } from '../../data/app-types.ts'
 import type { Combo } from '../../data/schema.ts'
 import { parseCombo } from '../../lib/combo.ts'
 import type { ComboStep } from '../../lib/combo.ts'
-import { typo } from '../../lib/format.ts'
 import './combo.css'
 
 /** Temps passé sur chaque étape en lecture : assez pour lire le nom, assez court pour sentir l'enchaînement. */
@@ -155,7 +155,9 @@ export default function ComboPlayer({ combo, kit, champion, onClose }: PlayerPro
 
         <div className="comboplay__when">
           <span className="comboplay__label">Quand</span>
-          <p>{typo(combo.when)}</p>
+          <p>
+            <Txt>{combo.when}</Txt>
+          </p>
         </div>
 
         {still ? (
@@ -201,7 +203,9 @@ export default function ComboPlayer({ combo, kit, champion, onClose }: PlayerPro
           </>
         )}
 
-        {combo.note && <p className="comboplay__note">{typo(combo.note)}</p>}
+        {combo.note && <p className="comboplay__note">
+            <Txt>{combo.note}</Txt>
+          </p>}
 
         {!still && (
           <div className="comboplay__controls">

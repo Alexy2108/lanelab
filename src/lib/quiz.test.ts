@@ -26,9 +26,11 @@ const bundle = (): ChampionBundle => {
     id: 'Katarina',
     role: 'mid',
     guide: makeGuide(),
+    otp: null,
     sheets: [makeMatchup(), makeMatchup({ enemy: 'Zed', track: [{ key: 'R', why: 'Son ultime décide du trade.' }] })],
     stats: null,
     kits: { Ahri: { id: 'Ahri', passive: kit.passive, spells: kit.spells.map(({ key, name, cooldown, description }) => ({ key, name, cooldown, description })) } },
+    refs: [],
   }
 }
 const names = (id: string) => (id === 'MonkeyKing' ? 'Wukong' : id)
@@ -61,7 +63,7 @@ describe('cartes', () => {
     expect(hash('abc')).not.toBe(hash('abd'))
   })
   it('supporte un lot vide', () => {
-    expect(cardsFromBundle({ schema: 1, id: 'Zed', role: 'mid', guide: null, sheets: [], stats: null, kits: {} }, names)).toEqual([])
+    expect(cardsFromBundle({ schema: 1, id: 'Zed', role: 'mid', guide: null, otp: null, sheets: [], stats: null, kits: {}, refs: [] }, names)).toEqual([])
   })
   it('reprend le quiz des leçons', () => {
     const cards = cardsFromLessons([makeLesson(), makeLesson({ id: 'tempo', title: 'Le tempo', quiz: [] })])

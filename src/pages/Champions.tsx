@@ -7,11 +7,13 @@ import { navigate } from '../app/router.ts'
 import { setPrefs } from '../app/stores.ts'
 import { ChampionIcon, ItemLabel, SpellKey, SummonerLabel } from '../components/ChampionIcon.tsx'
 import { Icon } from '../components/Icon.tsx'
+import { SpellScope, Txt } from '../components/SpellText.tsx'
 import { PatchLabel } from '../components/Patch.tsx'
 import { Page } from '../components/Shell.tsx'
 import { Bullets, Button, ComboKeys, DraftBadge, EmptyState, List, LoadError, SectionTitle, Skeleton } from '../components/ui.tsx'
 import type { SlimKit } from '../data/app-types.ts'
-import type { Guide, MyRole } from '../data/schema.ts'
+import type { Guide, MyRole, Otp } from '../data/schema.ts'
+import { OtpBlock } from './Build.tsx'
 import { NotFoundPage } from './NotFound.tsx'
 import { RunePageView } from './sheet/RunePage.tsx'
 
@@ -86,9 +88,17 @@ export function ChampionGuidePage({ id }: { id: string }) {
               <Icon name="quiz" size={1.125} />
               Quiz {name}
             </Link>
+            {bundle.guide && (
+              <Link to={{ name: 'build', me: id }} className="btn btn--soft">
+                <Icon name="target" size={1.125} />
+                Build selon la game
+              </Link>
+            )}
           </div>
           {bundle.guide ? (
-            <GuideBody guide={bundle.guide} kit={bundle.kits[id]} />
+            <SpellScope me={id}>
+              <GuideBody guide={bundle.guide} otp={bundle.otp} kit={bundle.kits[id]} />
+            </SpellScope>
           ) : (
             <EmptyState title="Bientôt" icon="learn">
               {hasGuide(id) ? 'Guide indisponible.' : `Runes, builds, combos et plan de jeu de ${name} arrivent.`}
@@ -112,7 +122,7 @@ function Block({ title, children }: { title: string; children: ReactNode }) {
 /** Le lecteur de combo plein écran : chargé au premier combo ouvert. */
 const ComboPlayer = lazy(() => import('./guide/ComboPlayer.tsx'))
 
-function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
+function GuideBody({ guide, otp, kit }: { guide: Guide; otp: Otp | null; kit: SlimKit | undefined }) {
   const sources = guide.sources.map((id) => ({ id, source: findSource(id) }))
   const [playing, setPlaying] = useState<number | null>(null)
   const combo = playing !== null ? guide.combos[playing] : undefined
@@ -138,7 +148,9 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
           {guide.powerSpikes.map((spike, i) => (
             <li key={i}>
               <span className="spikes__when">{spike.when}</span>
-              <span>{spike.what}</span>
+              <span>
+                <Txt>{spike.what}</Txt>
+              </span>
             </li>
           ))}
         </ol>
@@ -180,7 +192,9 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
               ))}
             </ul>
           )}
-          <p className="muted">{guide.skillOrder.note}</p>
+          <p className="muted">
+            <Txt>{guide.skillOrder.note}</Txt>
+          </p>
         </div>
       </Block>
 
@@ -200,8 +214,14 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
               <p className="combo-line" aria-label={combo.keys.replace(/→/g, 'puis')}>
                 <ComboKeys keys={combo.keys} renderKey={(key) => <SpellKey kit={kit} spellKey={key} />} />
               </p>
-              <p>{combo.when}</p>
-              {combo.note && <p className="muted small card__note">{combo.note}</p>}
+              <p>
+                <Txt>{combo.when}</Txt>
+              </p>
+              {combo.note && (
+                <p className="muted small card__note">
+                  <Txt>{combo.note}</Txt>
+                </p>
+              )}
             </div>
           ))}
         </div>
@@ -233,7 +253,9 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
                   <ItemLabel key={i} name={item} />
                 ))}
               </p>
-              <p className="muted">{start.when}</p>
+              <p className="muted">
+                <Txt>{start.when}</Txt>
+              </p>
             </div>
           ))}
         </div>
@@ -244,7 +266,9 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
           {guide.builds.map((build) => (
             <div className="card" key={build.id}>
               <p className="card__title">{build.name}</p>
-              <p className="muted">{build.when}</p>
+              <p className="muted">
+                <Txt>{build.when}</Txt>
+              </p>
               <dl className="build">
                 <div>
                   <dt>Bottes</dt>
@@ -285,7 +309,9 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
                         {build.situational.map((s, i) => (
                           <li key={i}>
                             <ItemLabel name={s.item} />
-                            <span className="muted small">{s.when}</span>
+                            <span className="muted small">
+                              <Txt>{s.when}</Txt>
+                            </span>
                           </li>
                         ))}
                       </ul>
@@ -304,9 +330,17 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
             <SummonerLabel id={guide.summoners.default[0]} />
             <SummonerLabel id={guide.summoners.default[1]} />
           </p>
-          <p className="muted">{guide.summoners.note}</p>
+          <p className="muted">
+            <Txt>{guide.summoners.note}</Txt>
+          </p>
         </div>
       </Block>
+
+      {otp && (
+        <div className="guide__block">
+          <OtpBlock otp={otp} />
+        </div>
+      )}
 
       <Block title="Plan de jeu">
         <div className="phases">
@@ -351,7 +385,9 @@ function GuideBody({ guide, kit }: { guide: Guide; kit: SlimKit | undefined }) {
               <span>
                 <strong>{championName(ban.champion)}</strong>
                 <br />
-                <span className="muted">{ban.why}</span>
+                <span className="muted">
+                  <Txt>{ban.why}</Txt>
+                </span>
               </span>
             </li>
           ))}

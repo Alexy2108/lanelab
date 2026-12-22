@@ -127,7 +127,7 @@
     {
       "id": "press-the-attack",
       "name": "Attaque soutenue",
-      "when": "Trades courts contre un ADC qui domine la lane : Lucian, Caitlyn, Corki, Tristana, Samira, Nilah, Kalista, Miss Fortune, ou un mage côté ADC (Ziggs, Mel, Hwei). Contre Draven : Tempo mortel.",
+      "when": "Trades courts contre un ADC qui domine la lane : Lucian, Caitlyn, Corki, Tristana, Samira, Nilah, Kalista, Miss Fortune, un mage côté ADC, ou une équipe toute fragile. Contre Draven : Tempo mortel.",
       "primaryTree": "Précision",
       "keystone": "Attaque soutenue",
       "primary": ["Triomphe", "Légende : alacrité", "Abattage"],
@@ -182,11 +182,23 @@
         { "item": "Cimeterre mercuriel", "when": "Contre un ultime de contrôle qui te tue s'il te touche, comme celui de Malzahar ou de Lissandra : son actif te libère." },
         { "item": "Ange gardien", "when": "Avant la Soif-de-sang contre des assassins ou des plongeurs qui te visent." }
       ]
+    },
+    {
+      "id": "ap",
+      "name": "AP (Dent de Nashor)",
+      "when": "Quand ton top, ton jungler et ton mid sont tous AD, ou que l'équipe adverse empile l'armure. 9 % des premiers objets en Émeraude+, aussi gagnant que le Percepteur. Avec Attaque soutenue et Embrasement.",
+      "boots": "Bottes de lucidité",
+      "core": ["Dent de Nashor", "Coiffe de Rabadon", "Sablier de Zhonya"],
+      "next": ["Flamme-ombre", "Bâton du vide"],
+      "situational": [
+        { "item": "Voile de la banshee", "when": "En 4e contre un contrôle à distance qui te révèle ou te tue à coup sûr." },
+        { "item": "Bâton du vide", "when": "En 4e quand ils achètent de la résistance magique." }
+      ]
     }
   ],
   "summoners": {
     "default": ["flash", "barrier"],
-    "note": "Barrière dans 75 % des parties : elle encaisse le burst qui te tuerait avant ton premier reset. Fatigue (13 %) contre un ADC qui plonge sur toi (Tristana, Samira, Nilah). Purge si leur équipe enchaîne étourdissements et entraves (Leona, Morgana)."
+    "note": "Barrière dans 75 % des parties : elle encaisse le burst avant ton premier reset. Fatigue (13 %) contre des assassins ou un ADC qui plonge (Tristana, Samira, Nilah). Purge s'ils enchaînent étourdissements et entraves. Embrasement en AP."
   },
   "gameplan": {
     "early": [

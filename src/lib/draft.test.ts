@@ -27,6 +27,7 @@ const draft: Draft = {
   champions: {
     Lissandra: ['cc-cible'], Malzahar: ['cc-cible'], Leona: ['cc-cible', 'tank'], Jinx: ['fragile'], Lux: ['fragile', 'poke'], Ornn: ['tank'],
   },
+  damage: { magic: ['Lissandra', 'Malzahar', 'Leona', 'Lux'], mixed: ['Ornn'] },
 }
 
 const input = (over: Partial<DraftInput> = {}): DraftInput => ({

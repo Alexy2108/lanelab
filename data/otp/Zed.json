@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "id": "Zed",
+  "patch": "26.24",
+  "facts": [
+    "En Maître+, Premier coup dans 48 % des games et Électrocution dans 17 %. Électrocution gagne plus contre Ahri et Vladimir, Premier coup gagne plus contre Viktor.",
+    "Bottes de lucidité dans 74 % des games en Maître+, Sandales de Mercure dans 16 %. Les guides Challenger préfèrent souvent les Jambières gloutonnes.",
+    "Embrasement dans plus de 3 games d'OTP sur 4. Contre Lissandra, un OTP sur six prend Purge.",
+    "Un seul tank au mid ne suffit pas pour Conquérant : contre Galio, 34 % de victoires, contre 53 % avec Premier coup."
+  ],
+  "players": [
+    {
+      "name": "AikoPanda",
+      "rank": "Grandmaster annoncé",
+      "plays": "Cyclosabre voltaïque, puis Arc axiomatique, Briseur de bastion ou Manteau de la nuit selon leur contrôle. Fatigue contre une lane qui fait peur.",
+      "source": "aikopanda-mobafire-26-24"
+    },
+    {
+      "name": "V222",
+      "rank": "Challenger EUW annoncé",
+      "plays": "Embrasement pour tuer, Téléportation pour une lane calme, Purge contre beaucoup de contrôles. Éclipse en premier avec Conquérant.",
+      "source": "v222-mobafire-26-14"
+    },
+    {
+      "name": "Skill-Capped",
+      "rank": "Rédacteurs Challenger annoncés",
+      "plays": "Cyclosabre voltaïque, Briseur de bastion, Arc axiomatique, Salutations de Dominik. Bruiser dès que l'équipe adverse est solide.",
+      "source": "skill-capped-zed-26-23"
+    }
+  ],
+  "rules": [
+    {
+      "when": "tanks",
+      "runes": "conqueror",
+      "build": "bruiser",
+      "why": "Ton combo ne tue plus : Couperet noir et Faim insatiable pour tenir. Garde Marque de la mort (R) pour quand Conquérant est chargé.",
+      "basis": "otp",
+      "sources": ["skill-capped-zed-26-23", "acee1-mobafire-26-18"]
+    },
+    {
+      "when": "cc",
+      "builds": ["lethality"],
+      "item": "Manteau de la nuit",
+      "at": 2,
+      "why": "Son bouclier bloque le contrôle qui déciderait du combat à la sortie de ta Marque de la mort (R).",
+      "basis": "otp",
+      "sources": ["aikopanda-mobafire-26-24", "acee1-mobafire-26-18"]
+    },
+    {
+      "enemies": ["Veigar", "Velkoz", "Xerath", "Zoe", "Lux", "Hwei"],
+      "builds": ["lethality"],
+      "item": "Manteau de la nuit",
+      "at": 2,
+      "why": "Un seul sort de contrôle t'empêche d'entrer : le bouclier le bloque. AikoPanda le prend en 2e contre ces mages.",
+      "basis": "otp",
+      "sources": ["aikopanda-mobafire-26-24"]
+    },
+    {
+      "when": "shield",
+      "item": "Crochet de serpent",
+      "at": 4,
+      "why": "Leur enchanteur efface ton burst avec un bouclier : cet objet les réduit dès ton premier coup.",
+      "basis": "otp",
+      "sources": ["skill-capped-zed-26-23"]
+    },
+    {
+      "when": "squishy",
+      "builds": ["lethality"],
+      "item": "Arc axiomatique",
+      "at": 3,
+      "instead": "Salutations de Dominik",
+      "why": "Pas d'armure à percer : chaque kill te rend une partie de Marque de la mort (R).",
+      "basis": "otp",
+      "sources": ["skill-capped-zed-26-23", "acee1-mobafire-26-18"]
+    },
+    {
+      "when": "cc",
+      "boots": "Sandales de Mercure",
+      "why": "La ténacité raccourcit ce qui t'attend à la sortie de ton R.",
+      "basis": "otp",
+      "sources": ["v222-mobafire-26-14", "opgg-zed-mid-masterplus-26-24"]
+    },
+    {
+      "enemies": ["Syndra", "Lissandra", "Xerath", "Annie", "Brand", "Vex"],
+      "boots": "Sandales de Mercure",
+      "why": "En Maître+, elles gagnent nettement plus que les Bottes de lucidité contre Syndra, Lissandra et Xerath. V222 les prend aussi contre Annie, Brand et Vex.",
+      "basis": "otp",
+      "sources": ["opgg-zed-mid-masterplus-26-24", "v222-mobafire-26-14"]
+    },
+    {
+      "when": "heal",
+      "builds": ["lethality"],
+      "item": "Rappel mortel",
+      "at": 3,
+      "instead": "Salutations de Dominik",
+      "why": "Il perce l'armure comme les Salutations de Dominik et coupe les soins en plus. Inutile si un allié a déjà un anti-soin.",
+      "basis": "logic",
+      "sources": ["aikopanda-mobafire-26-24"]
+    },
+    {
+      "when": "dive",
+      "item": "Ange gardien",
+      "at": 5,
+      "why": "Leurs plongeurs te rattrapent après ton combo : une deuxième vie en dernier objet.",
+      "basis": "otp",
+      "sources": ["skill-capped-zed-26-23", "aikopanda-mobafire-26-24"]
+    },
+    {
+      "enemies": ["Akali", "Qiyana", "Talon"],
+      "why": "Brouilleur oraculaire dès les premiers retours : il signale une cible cachée tout près de toi. C'est l'habitude d'AikoPanda contre ces trois-là.",
+      "basis": "otp",
+      "sources": ["aikopanda-mobafire-26-24"]
+    },
+    {
+      "enemies": ["Malzahar"],
+      "why": "Ceinture de mercure tôt : elle te sort de Poigne du Néant, son ultime. Sinon il te tient pendant que son équipe arrive.",
+      "basis": "otp",
+      "sources": ["v222-mobafire-26-14"]
+    },
+    {
+      "when": "ad",
+      "why": "Garde tes bottes habituelles : même contre Yasuo, les Coques en acier font moins bien en Maître+ (46 % contre 53 %). Danse de la mort en dernier si tu meurs avant de ressortir.",
+      "basis": "otp",
+      "sources": ["opgg-zed-mid-masterplus-26-24"]
+    },
+    {
+      "when": "poke",
+      "start": "doran-shield",
+      "why": "Farme à ton Shuriken-rasoir (Q) et arrive au 6 en vie : c'est le choix d'AikoPanda contre Akshan.",
+      "basis": "otp",
+      "sources": ["aikopanda-mobafire-26-24"]
+    },
+    {
+      "when": "ahead",
+      "boots": "Jambières gloutonnes",
+      "why": "Pour prendre une sidelane et y rester : l'omnivampirisme te rend tes PV entre deux vagues. AikoPanda, V222 et Skill-Capped les prennent même par défaut.",
+      "basis": "otp",
+      "sources": ["aikopanda-mobafire-26-24", "v222-mobafire-26-14", "skill-capped-zed-26-23"]
+    },
+    {
+      "when": "behind",
+      "why": "Prends la sidelane opposée à ton équipe et force-les à venir à deux. Ne lance Marque de la mort (R) que sur une cible isolée ou déjà entamée.",
+      "basis": "logic"
+    }
+  ]
+}

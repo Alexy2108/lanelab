@@ -13,8 +13,8 @@ import { basename, dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type { ZodType } from 'zod'
 import {
-  ChampionList, Draft, Guide, ItemList, Kit, Lesson, Matchup, MatchupStats, MY_CHAMPIONS,
-  Pools, Postgame, RuneList, SourceList, SummonerList,
+  ChampionList, Draft, EXCLUSIVE_ITEMS, Guide, ItemList, Kit, Lesson, Matchup, MatchupStats, MY_CHAMPIONS,
+  Otp, Pools, Postgame, RuneList, SourceList, SummonerList,
 } from '../src/data/schema.ts'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -237,10 +237,56 @@ for (const file of listJson(join(DATA, 'guides'))) {
     b.core.forEach((name, k) => checkItem(file, `builds.${i}.core.${k}`, name))
     b.next.forEach((name, k) => checkItem(file, `builds.${i}.next.${k}`, name))
     b.situational.forEach((s, k) => checkItem(file, `builds.${i}.situational.${k}.item`, s.item))
+    for (const group of EXCLUSIVE_ITEMS) {
+      const both = [...b.core, ...b.next].filter((name) => group.some((g) => norm(g) === norm(name)))
+      if (both.length > 1) err(file, `builds.${i}`, `objets interdits ensemble : ${both.join(' et ')}`)
+    }
   })
   g.draft_advice.bans.forEach((b, i) => checkChampion(file, `draft_advice.bans.${i}.champion`, b.champion))
   checkSources(file, g.sources)
   checkSpellMentions(file, g, [g.id])
+}
+
+for (const group of EXCLUSIVE_ITEMS) for (const name of group) checkItem(join(ROOT, 'src', 'data', 'constants.ts'), 'EXCLUSIVE_ITEMS', name)
+
+// ───────────────────────────── build selon la game ─────────────────────────
+
+let otpCount = 0
+for (const file of listJson(join(DATA, 'otp'))) {
+  const o = parse(Otp, file)
+  if (!o) continue
+  otpCount++
+  if (basename(file, '.json') !== o.id) err(file, 'id', `le fichier doit s'appeler ${o.id}.json`)
+  const guide = guides.get(o.id)
+  if (!guide) {
+    err(file, 'id', `guide data/guides/${o.id}.json absent ou invalide`)
+    continue
+  }
+  const known = (where: string, what: string, id: string, list: { id: string }[]) => {
+    if (!list.some((x) => x.id === id)) err(file, where, `${what} inconnu : "${id}" (${list.map((x) => x.id).join(', ')})`)
+  }
+  checkSources(file, o.players.map((p) => p.source))
+  o.rules.forEach((r, i) => {
+    const at = `rules.${i}`
+    if ((r.when === undefined) === (r.enemies === undefined)) err(file, at, 'une règle a soit `when`, soit `enemies`')
+    r.enemies?.forEach((id) => checkChampion(file, `${at}.enemies`, id))
+    r.builds?.forEach((id) => known(`${at}.builds`, 'build', id, guide.builds))
+    if (r.build) known(`${at}.build`, 'build', r.build, guide.builds)
+    if (r.runes) known(`${at}.runes`, 'page de runes', r.runes, guide.runePages)
+    if (r.start) known(`${at}.start`, 'départ', r.start, guide.starts)
+    if (r.boots) checkItem(file, `${at}.boots`, r.boots)
+    if (r.item) checkItem(file, `${at}.item`, r.item)
+    if (r.instead) checkItem(file, `${at}.instead`, r.instead)
+    if ((r.item === undefined) !== (r.at === undefined)) err(file, at, '`item` et `at` vont ensemble')
+    if (r.instead && !r.item) err(file, at, '`instead` demande un `item`')
+    // Une règle explique une seule chose : son texte s'affiche à côté de ce qu'elle change.
+    const changes = [r.build ?? r.runes ?? r.start, r.summoner, r.boots, r.item].filter((x) => x !== undefined).length
+    if (changes > 1) err(file, at, 'une règle change une seule chose : le plan (build, runes, départ), le sort, les bottes ou un objet')
+    if (r.basis === 'otp' && r.sources.length === 0) err(file, `${at}.sources`, 'une règle `otp` cite au moins une source')
+    checkSources(file, r.sources)
+  })
+  if (/—/.test(JSON.stringify(o))) warn(file, '', 'tiret cadratin détecté')
+  checkSpellMentions(file, o, [o.id])
 }
 
 // ───────────────────────────── matchups ────────────────────────────────────
@@ -356,6 +402,8 @@ if (existsSync(draftFile)) {
       checkChampion(draftFile, `champions.${id}`, id)
       for (const t of traits) if (!traitIds.has(t)) err(draftFile, `champions.${id}`, `trait inconnu : "${t}"`)
     }
+    for (const kind of ['magic', 'mixed'] as const) for (const id of d.damage[kind]) checkChampion(draftFile, `damage.${kind}`, id)
+    for (const id of d.damage.magic) if (d.damage.mixed.includes(id)) err(draftFile, 'damage', `${id} est dans les deux listes`)
     if (championIds.size) {
       const missing = [...championIds].filter((id) => !(id in d.champions))
       if (missing.length) warn(draftFile, 'champions', `${missing.length} champion(s) sans traits : ${missing.slice(0, 12).join(', ')}${missing.length > 12 ? '…' : ''}`)
@@ -379,7 +427,7 @@ print('✗ ', shownErrors)
 
 const failed = shownErrors.length > 0 || (strict && shownWarnings.length > 0)
 console.log(
-  `\n${failed ? 'ÉCHEC' : 'OK'} · ${guides.size} guide(s), ${matchupCount} fiche(s), ${kits.size} kit(s), ${lessonIds.size} leçon(s)` +
+  `\n${failed ? 'ÉCHEC' : 'OK'} · ${guides.size} guide(s), ${otpCount} fichier(s) OTP, ${matchupCount} fiche(s), ${kits.size} kit(s), ${lessonIds.size} leçon(s)` +
     ` · ${shownErrors.length} erreur(s), ${shownWarnings.length} avertissement(s)${only.length ? ' (filtré)' : ''}`,
 )
 process.exit(failed ? 1 : 0)

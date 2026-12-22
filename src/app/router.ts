@@ -97,6 +97,14 @@ export function navigate(to: Route, options: { replace?: boolean } = {}): void {
   location.hash = toPath(to)
 }
 
+/** Garde l'état d'une page dans l'adresse, sans naviguer : ni transition, ni défilement, ni nouvelle étape de l'historique. */
+export function keepInUrl(to: Route): void {
+  const target = href(to)
+  if (target === location.hash) return
+  history.replaceState(history.state, '', target)
+  liveHash = currentHash = location.hash
+}
+
 /** Revient à la page précédente si elle est dans l'app, sinon va vers `fallback`. */
 export function goBack(fallback: Route): void {
   if (depth > 0) history.back()

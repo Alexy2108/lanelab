@@ -261,6 +261,10 @@ html.vt .nav__list .nav__indicator {
 .app--bare .toasts {
   bottom: calc(var(--safe-b) + 1rem);
 }
+/* Au-dessus du bouton « Voir la lane » plutôt que dessus. */
+.app:has(.lanebar) .toasts {
+  bottom: calc(var(--tabbar-h) + var(--safe-b) + 5rem);
+}
 .toasts__live {
   display: contents;
 }

@@ -5,7 +5,7 @@
   "role": "mid",
   "patch": "26.24",
   "difficulty": 3,
-  "verdict": "Équilibré (55,3 % sur peu de parties) : seul, il ne te tue pas, et en tank tu ne le burst pas. Use-le avec Conquérant et respecte son ultime avec son jungler.",
+  "verdict": "Équilibré (55,3 % sur peu de parties) : seul, il ne te tue pas, et en tank tu ne le burst pas. Use-le en trades courts et respecte son ultime avec son jungler.",
   "keys": [
     "Casse son Bouclier de granit (P) au Q avant chaque trade : tant qu'il tient, son armure passive est triplée.",
     "Choc au sol (E) réduit ta vitesse d'attaque 3 s : recule, et reviens trader aux autos quand l'effet est fini.",
@@ -14,14 +14,15 @@
   "danger": "Force indomptable (R) : ruée que rien n'arrête, projection de 1,5 s en zone. Avec son jungler ou sous sa tour, tu meurs avant de pouvoir répondre.",
   "window": "Choc au sol (E) lancé sur la vague, 7 s de cooldown, et bouclier cassé : trade aux autos et au Q. Son ultime parti : 130 s au rang 1 pour jouer sans crainte.",
   "setup": {
-    "runes": "conqueror",
-    "runesNote": "Pour Malphite tank (Poigne de l'immortel, Égide solaire), le plus joué. S'il part AP (Comète arcanique), reprends Électrocution et la Pistolame.",
+    "runes": "electrocute",
+    "runesNote": "Second souffle couvre son Q, qu'il soit tank ou AP. Conquérant seulement si leur équipe a un autre tank ou plusieurs bruisers.",
     "summoners": [
       "flash",
       "ignite"
     ],
     "start": "doran-ring",
-    "build": "lich-bane"
+    "build": "gunblade",
+    "buildNote": "Pistolame en premier, comme 86 % des Akali contre lui (Lolalytics). Flamme-ombre ensuite pour leurs carries, ou Tourment de Liandry s'ils ont un autre tank."
   },
   "phases": {
     "early": [
@@ -32,20 +33,20 @@
     ],
     "mid": [
       "Niveau 6 : Force indomptable (R) part de 1000 de portée, rien ne l'arrête et elle projette 1,5 s. Seul, il te tue rarement. Avec son jungler, oui : balise sur le côté et PV hauts.",
-      "Avec Conquérant et le Fléau de liche, les trades longs sont pour toi : Q, auto, E1, E2, auto, le Fléau renforce l'auto qui suit un sort. Lance-les son Choc au sol parti.",
+      "Pistolame terminée, son omnivampirisme te rend les PV de son Q. Trade quand son Choc au sol est parti : Q, auto renforcée, E1, E2, auto, puis ressors.",
       "Il roam avec son ultime : sur ta botlane, c'est un kill presque sûr. Ping dès qu'il quitte la lane, et suis-le ou pousse sa tour.",
       "Son ultime parti : 130 s au rang 1. Pousse, prends ses plaques et joue avec ton jungler : sans R, il n'a aucun dash pour te rattraper."
     ],
     "late": [
       "En teamfight, il ouvre avec Saut éclair et Force indomptable sur ton équipe groupée. Reste sur le flanc, hors de la zone, et entre juste après la projection.",
-      "Ne le prends jamais en première cible : avec ses PV et ses résistances, même Conquérant ne le tue pas vite. Frappe leur carry, et laisse-le à ton équipe."
+      "Ne le prends jamais en première cible : avec ses PV et ses résistances, tu ne le tues pas vite. Frappe leur carry, et laisse-le à ton équipe."
     ]
   },
   "trading": [
     "Bouclier d'abord : un Q pour le casser, puis le trade. Il revient après quelques secondes sans dégâts : enchaîne poke et trade sans pause.",
     "Trade quand Choc au sol (E) vient de partir sur la vague : 7 s où tes autos tapent à pleine vitesse.",
     "Il t'envoie Éclat sismique (Q) puis avance avec Coup de tonnerre (W) : pose ton nuage. Ses autos ne te ciblent plus, et tu retrades quand le cône s'arrête.",
-    "Ne cherche pas le burst : ton trade, c'est Q, auto renforcée, recule, répété. Conquérant monte et te soigne, Second souffle couvre son Q."
+    "Ne cherche pas le burst : ton trade, c'est Q, auto renforcée, recule, répété. Électrocution part au troisième coup, Second souffle couvre son Q."
   ],
   "killWindow": [
     "Avant ses objets de tank : bouclier cassé, Choc au sol (E) parti, lui entamé par ton poke. E1, E2, Q, auto, W, Q, Embrasement.",
@@ -83,7 +84,7 @@
     },
     {
       "q": "Quelle page de runes et quel build contre Malphite ?",
-      "a": "Conquérant et Fléau de liche, avec l'Anneau de Doran : ton burst ne tue pas un tank. Tu l'uses en trades longs aux sorts et aux autos, Second souffle contre son Éclat sismique (Q)."
+      "a": "Électrocution avec Second souffle contre son Éclat sismique (Q), Anneau de Doran, puis Pistolame. Tu l'uses en trades courts : tes kills sont sur leurs carries."
     }
   ],
   "sources": [

@@ -19,7 +19,7 @@
       "flash",
       "ghost"
     ],
-    "start": "doran-blade",
+    "start": "doran-bow",
     "build": "hexoptics"
   },
   "phases": {

@@ -16,6 +16,6 @@ git init -q -b gh-pages
 git add -A
 git commit -q -m "Publication du site (source ${REV})
 
-Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_017PJgu2NR1qTCQMmyn3p4iG"
 git push -f "$REMOTE" gh-pages

@@ -8,6 +8,7 @@ export type Route =
   | { name: 'sheet'; me: string; enemy: string }
   | { name: 'bot'; me: string; adc?: string; sup?: string }
   | { name: 'game'; me?: string; mid?: string; adc?: string; sup?: string }
+  | { name: 'build'; me: string; vs?: readonly string[]; lane?: string; sup?: string }
   | { name: 'champions' }
   | { name: 'champion'; id: string }
   | { name: 'learn' }
@@ -46,6 +47,7 @@ export function toPath(route: Route): string {
       if (!route.me) return '/game'
       if (route.mid) return `/game/m/${enc(route.me)}/${enc(route.mid)}`
       return `/game/bot/${enc(route.me)}${query({ adc: route.adc, sup: route.sup })}`
+    case 'build': return `/build/${enc(route.me)}${query({ vs: route.vs?.join(','), lane: route.lane, sup: route.sup })}`
     case 'champions': return '/champions'
     case 'champion': return `/champions/${enc(route.id)}`
     case 'learn': return '/learn'
@@ -86,6 +88,10 @@ export function parseRoute(hash: string): Route {
     if (b === 'm' && n === 4 && c && d) return { name: 'game', me: c, mid: d }
     if (b === 'bot' && n === 3 && c) return opt({ name: 'game', me: c }, { adc: get('adc'), sup: get('sup') })
   }
+  if (a === 'build' && n === 2 && b) {
+    const vs = get('vs')?.split(',').filter((id) => id.length > 0).slice(0, 5)
+    return { ...opt({ name: 'build' as const, me: b }, { lane: get('lane'), sup: get('sup') }), ...(vs?.length ? { vs } : {}) }
+  }
   if (a === 'champions') {
     if (n === 1) return { name: 'champions' }
     if (n === 2 && b) return { name: 'champion', id: b }
@@ -108,7 +114,7 @@ export function parseRoute(hash: string): Route {
 /** Onglet actif pour une route (null : aucun, ex. réglages ou mode en game). */
 export function tabOf(route: Route): TabId | null {
   switch (route.name) {
-    case 'home': case 'sheet': case 'bot': return 'matchups'
+    case 'home': case 'sheet': case 'bot': case 'build': return 'matchups'
     case 'champions': case 'champion': return 'champions'
     case 'learn': case 'lesson': case 'draft': case 'postgame': return 'learn'
     case 'quiz': case 'quizSession': return 'quiz'

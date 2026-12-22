@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "Samira",
+  "patch": "26.24",
+  "facts": [
+    "Percepteur puis Lame d'infini dans 9 games d'OTP sur 10. C'est le 3e objet qui change selon la partie.",
+    "Saut éclair et Barrière dans 66 % des games d'OTP. Contre Leona, 40 % passent à Purge ; contre Alistar, 22 % passent à Fatigue.",
+    "Arc-bouclier immortel en 3e contre le burst, Salutations de Dominik en 3e contre l'armure, Soif-de-sang contre le poke.",
+    "Bottes : les OTP gagnent beaucoup avec les Jambières gloutonnes, les guides Challenger partent plutôt sur les Coques en acier."
+  ],
+  "players": [
+    {
+      "name": "V1gorous1",
+      "rank": "Challenger annoncé",
+      "plays": "Percepteur, Lame d'infini, Salutations de Dominik, Arc-bouclier, Soif-de-sang, avec les Coques en acier. Embrasement contre Yuumi.",
+      "source": "v1gorous1-mobafire-samira-s16"
+    },
+    {
+      "name": "eneshan",
+      "rank": "Rang 1 annoncé",
+      "plays": "Percepteur, Lame d'infini, Arc-bouclier en 3e, Salutations de Dominik, Ange gardien, avec les Coques en acier.",
+      "source": "eneshan-mobafire-samira-s16"
+    },
+    {
+      "name": "SheriffADC",
+      "rank": "Grandmaster EUW annoncé",
+      "plays": "Purge presque tout le temps. Soif-de-sang contre le poke, Arc-bouclier contre les assassins, Cimeterre contre Malzahar et Skarner. Guide ancien (25.11).",
+      "source": "sheriff-mobafire-samira-25-11"
+    }
+  ],
+  "rules": [
+    {
+      "when": "dive",
+      "item": "Arc-bouclier immortel",
+      "at": 3,
+      "why": "Son bouclier te garde en vie le temps de finir ta Gâchette infernale (R). La pénétration d'armure passe en 4e.",
+      "basis": "otp",
+      "sources": ["eneshan-mobafire-samira-s16", "sheriff-mobafire-samira-25-11"]
+    },
+    {
+      "when": "heal",
+      "item": "Rappel mortel",
+      "at": 3,
+      "instead": "Salutations de Dominik",
+      "why": "Il perce l'armure comme les Salutations de Dominik et coupe les soins en plus. Inutile si un allié a déjà un anti-soin.",
+      "basis": "logic",
+      "sources": ["lolalytics-samira-1trick-26-24"]
+    },
+    {
+      "when": "tanks",
+      "builds": ["crit-dominik", "crit-shieldbow"],
+      "item": "Salutations de Dominik",
+      "at": 3,
+      "why": "Leur armure mange ta Gâchette infernale (R) : la pénétration passe avant tout le reste.",
+      "basis": "otp",
+      "sources": ["sheriff-mobafire-samira-25-11", "lolalytics-samira-1trick-26-24"]
+    },
+    {
+      "enemies": ["Malzahar", "Skarner", "Warwick"],
+      "item": "Cimeterre mercuriel",
+      "at": 4,
+      "why": "Leur ultime est une suppression, et Purge ne la retire pas : l'actif du Cimeterre, si.",
+      "basis": "otp",
+      "sources": ["sheriff-mobafire-samira-25-11"]
+    },
+    {
+      "when": "ap",
+      "item": "Gueule de Malmortius",
+      "at": 4,
+      "why": "Un bouclier contre les dégâts magiques, à la place de l'Arc-bouclier : les deux ne se portent pas ensemble.",
+      "basis": "otp",
+      "sources": ["eneshan-mobafire-samira-s16"]
+    },
+    {
+      "when": "poke",
+      "item": "Soif-de-sang",
+      "at": 4,
+      "why": "Son vol de vie te rend les PV perdus avant ton engage. Un Sceptre vampirique au premier retour aide déjà.",
+      "basis": "otp",
+      "sources": ["sheriff-mobafire-samira-25-11", "v1gorous1-mobafire-samira-s16"]
+    },
+    {
+      "when": "cc",
+      "summoner": "cleanse",
+      "why": "Un étourdissement coupe ta Gâchette infernale (R). Purge l'enlève, mais pas une projection ni une suppression.",
+      "basis": "otp",
+      "sources": ["lolalytics-samira-1trick-vs-leona-26-24", "sheriff-mobafire-samira-25-11"]
+    },
+    {
+      "when": "dive",
+      "summoner": "exhaust",
+      "why": "Contre des assassins, elle coupe leur burst au moment où tu lances ton R.",
+      "basis": "otp",
+      "sources": ["sheriff-mobafire-samira-25-11"]
+    },
+    {
+      "when": "cc",
+      "boots": "Sandales de Mercure",
+      "why": "La ténacité raccourcit tout ce qui peut couper ta Gâchette infernale (R).",
+      "basis": "otp",
+      "sources": ["eneshan-mobafire-samira-s16", "kingbranco-mobafire-samira-mid-s16"]
+    },
+    {
+      "when": "ap",
+      "boots": "Sandales de Mercure",
+      "why": "Presque tous leurs dégâts sont magiques : la résistance sert à chaque combat.",
+      "basis": "otp",
+      "sources": ["sheriff-mobafire-samira-25-11"]
+    },
+    {
+      "when": "ad",
+      "boots": "Coques en acier",
+      "why": "Ils tapent surtout aux autos. V1gorous1 et eneshan les prennent même par défaut.",
+      "basis": "otp",
+      "sources": ["v1gorous1-mobafire-samira-s16", "eneshan-mobafire-samira-s16"]
+    },
+    {
+      "enemies": ["Yuumi"],
+      "why": "V1gorous1 prend Embrasement à la place de Barrière contre Yuumi : son ADC est seul en face de ton all-in, et Embrasement réduit ses soins.",
+      "basis": "otp",
+      "sources": ["v1gorous1-mobafire-samira-s16"]
+    },
+    {
+      "enemies": ["Senna"],
+      "why": "V1gorous1 prend la rune Inébranlable contre Senna : elle te ralentit en permanence.",
+      "basis": "otp",
+      "sources": ["v1gorous1-mobafire-samira-s16"]
+    },
+    {
+      "when": "behind",
+      "why": "N'ouvre plus le combat : monte ton style de loin au Panache (Q), attends que leurs contrôles partent, puis Charge sauvage (E) sur une cible entamée. Un kill te rend ton E.",
+      "basis": "logic"
+    }
+  ]
+}

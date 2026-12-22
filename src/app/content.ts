@@ -136,13 +136,16 @@ function useResource<T>(res: Resource<T>): Loaded<T> {
   return { data: res.value, loading: res.status === 'pending', error: res.status === 'error' }
 }
 
-const emptyBundle = (id: string): ChampionBundle => ({ schema: 1, id, role: roleOf(id) ?? 'mid', guide: null, sheets: [], stats: null, kits: {} })
-const EMPTY_LEARN: LearnBundle = { schema: 1, lessons: [], draft: null, postgame: null }
+const emptyBundle = (id: string): ChampionBundle => ({ schema: 1, id, role: roleOf(id) ?? 'mid', guide: null, otp: null, sheets: [], stats: null, kits: {}, refs: [] })
+const EMPTY_LEARN: LearnBundle = { schema: 1, lessons: [], draft: null, postgame: null, refs: [] }
 
 function bundleResource(id: string): Resource<ChampionBundle> {
   const loader = bundleLoaders[`../generated/champions/${id}.json`]
   return resource(`bundle:${id}`, () => (loader ? loader() : Promise.resolve(emptyBundle(id))))
 }
+/** Lot déjà chargé, sinon undefined : pour ce qui s'affiche avec le contenu sans devoir l'attendre. */
+export const peekBundle = (id: string): ChampionBundle | undefined => resources.get(`bundle:${id}`)?.value as ChampionBundle | undefined
+export const peekLearn = (): LearnBundle | undefined => resources.get('learn')?.value as LearnBundle | undefined
 function learnResource(): Resource<LearnBundle> {
   const loader = Object.values(learnLoaders)[0]
   return resource('learn', () => (loader ? loader() : Promise.resolve(EMPTY_LEARN)))
@@ -160,6 +163,10 @@ export function preloadLearn(): void {
 /** Commence à charger ce qu'une page affichera, dès que le doigt se pose sur son lien. */
 export function preloadRoute(route: Route): void {
   if (route.name === 'sheet' || route.name === 'bot') preloadBundle(route.me)
+  else if (route.name === 'build') {
+    preloadBundle(route.me)
+    preloadLearn()
+  }
   else if (route.name === 'game' && route.me) preloadBundle(route.me)
   else if (route.name === 'champion') preloadBundle(route.id)
   else if (route.name === 'learn' || route.name === 'lesson' || route.name === 'draft' || route.name === 'postgame') preloadLearn()
