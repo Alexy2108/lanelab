@@ -11,11 +11,10 @@ import { join } from 'node:path'
 import champions from '../data/game/champions.json'
 import { MY_CHAMPIONS } from '../src/data/constants.ts'
 import { detect, readPlayers } from './detect.ts'
-import { cleanSettings, nextView } from './types.ts'
+import { cleanSettings } from './types.ts'
 import type { Command, OverlayState } from './types.ts'
 
 const POLL_MS = 3000
-const PANEL_WIDTH = 440
 /** Réponses manquées de suite avant de considérer la partie finie. */
 const MISSES_BEFORE_END = 3
 
@@ -27,6 +26,7 @@ let state: OverlayState
 let control: BrowserWindow | null = null
 let panel: BrowserWindow | null = null
 let misses = 0
+let closing: NodeJS.Timeout | undefined
 
 // ───────────────────────────── le jeu ──────────────────────────────────────
 
@@ -58,19 +58,33 @@ function live(path: 'activeplayername' | 'playerlist'): Promise<unknown> {
 async function poll(): Promise<void> {
   const name = await live('activeplayername')
   if (typeof name !== 'string' || !name) {
-    if (state.phase === 'game' && ++misses >= MISSES_BEFORE_END) update({ phase: 'idle', match: null, page: 0 })
+    if (state.phase === 'game' && ++misses >= MISSES_BEFORE_END) {
+      clearTimeout(closing)
+      update({ phase: 'idle', match: null, page: 0 })
+    }
     return
   }
   misses = 0
   // Une vraie partie passe devant la démo.
-  if (state.phase !== 'game') update({ phase: 'game', match: null, page: 0, view: 'full' })
+  if (state.phase !== 'game') update({ phase: 'game', match: null, page: 0, view: 'blocks' })
   // Une fois le matchup connu, on ne redemande plus la liste des joueurs.
   if (state.match?.kind !== 'lane') {
     const match = detect(name, readPlayers(await live('playerlist')), known)
-    if (match && JSON.stringify(match) !== JSON.stringify(state.match)) update({ match, page: 0 })
+    if (match && JSON.stringify(match) !== JSON.stringify(state.match)) {
+      const first = !state.match
+      update({ match, page: 0 })
+      if (first) openSheet()
+    }
   }
   // Certains jeux reprennent le premier plan : on y remet le panneau.
   if (panel?.isVisible()) panel.setAlwaysOnTop(true, 'screen-saver')
+}
+
+/** La fiche s'ouvre quand le matchup est reconnu, puis laisse la place aux blocs. */
+function openSheet(): void {
+  update({ view: 'sheet' })
+  const { autoClose } = state.settings
+  if (autoClose > 0) closing = setTimeout(() => state.view === 'sheet' && update({ view: 'blocks' }), autoClose * 1000)
 }
 
 async function pollForever(): Promise<void> {
@@ -105,8 +119,8 @@ function bindKeys(active: boolean): void {
   globalShortcut.unregisterAll()
   const refused: string[] = []
   if (active) {
-    const { toggleKey, nextKey, previousKey } = state.settings
-    for (const [key, type] of [[toggleKey, 'toggle'], [nextKey, 'next'], [previousKey, 'previous']] as const) {
+    const { sheetKey, nextKey, hideKey } = state.settings
+    for (const [key, type] of [[sheetKey, 'sheet'], [nextKey, 'next'], [hideKey, 'hide']] as const) {
       if (!globalShortcut.register(key, () => run({ type }))) refused.push(key)
     }
   }
@@ -114,21 +128,25 @@ function bindKeys(active: boolean): void {
 }
 
 function run(command: Command): void {
+  // Dès qu'une touche sert, la fiche ne se replie plus toute seule.
+  if (command.type !== 'settings' && command.type !== 'copy') clearTimeout(closing)
   switch (command.type) {
     case 'demo':
-      if (state.phase !== 'game') update({ phase: 'demo', match: command.match, page: 0, view: 'full' })
+      if (state.phase !== 'game') update({ phase: 'demo', match: command.match, page: 0, view: 'sheet' })
       break
     case 'stopDemo':
       if (state.phase === 'demo') update({ phase: 'idle', match: null, page: 0 })
       break
-    case 'toggle':
-      update({ view: nextView(state.view, state.settings.mini) })
+    case 'sheet':
+      update({ view: state.view === 'sheet' ? 'blocks' : 'sheet' })
       break
     case 'next':
-    case 'previous':
-      // Panneau réduit ou caché : la touche le rouvre d'abord à la page où il était.
-      if (state.view === 'full') update({ page: state.page + (command.type === 'next' ? 1 : -1) })
-      else update({ view: 'full' })
+      // Fiche fermée : la touche l'ouvre d'abord à l'onglet où elle était.
+      if (state.view === 'sheet') update({ page: state.page + 1 })
+      else update({ view: 'sheet' })
+      break
+    case 'hide':
+      update({ view: state.view === 'hidden' ? 'blocks' : 'hidden' })
       break
     case 'copy':
       clipboard.writeText(command.text)
@@ -155,13 +173,11 @@ function secure(win: BrowserWindow): void {
   win.webContents.on('will-navigate', (e) => e.preventDefault())
 }
 
-/** Une bande sur toute la hauteur de l'écran : le panneau s'y place selon les réglages, le reste est transparent. */
+/** Une vitre transparente sur tout l'écran : la page y pose les blocs aux endroits choisis. */
 function placePanel(): void {
   if (!panel || panel.isDestroyed()) return
   const chosen = screen.getAllDisplays().find((d) => d.id === state.settings.display)
-  const { x, y, width, height } = (chosen ?? screen.getPrimaryDisplay()).bounds
-  const w = Math.min(width, Math.round((PANEL_WIDTH * state.settings.scale) / 100))
-  panel.setBounds({ x: state.settings.side === 'left' ? x : x + width - w, y, width: w, height })
+  panel.setBounds((chosen ?? screen.getPrimaryDisplay()).bounds)
 }
 
 const listDisplays = (): OverlayState['displays'] =>
@@ -174,7 +190,7 @@ function displaysChanged(): void {
 
 function createWindows(): void {
   control = new BrowserWindow({
-    width: 620, height: 800, minWidth: 460, minHeight: 500, title: 'LaneLab Overlay', backgroundColor: '#0b0c0f', autoHideMenuBar: true, webPreferences,
+    width: 1120, height: 800, minWidth: 480, minHeight: 500, title: 'LaneLab Overlay', backgroundColor: '#0b0c0f', autoHideMenuBar: true, webPreferences,
   })
   control.setMenu(null)
   control.on('closed', () => app.quit())
@@ -210,7 +226,7 @@ else {
     } catch {
       // Premier lancement, ou fichier abîmé : réglages par défaut.
     }
-    state = { phase: 'idle', match: null, page: 0, view: 'full', displays: listDisplays(), settings: cleanSettings(saved), refusedKeys: [] }
+    state = { phase: 'idle', match: null, page: 0, view: 'blocks', displays: listDisplays(), settings: cleanSettings(saved), refusedKeys: [] }
     ipcMain.handle('state', () => state)
     ipcMain.on('command', (_event, command: Command) => run(command))
     createWindows()

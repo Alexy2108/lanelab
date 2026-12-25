@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Control } from './Control.tsx'
-import { Panel } from './Panel.tsx'
+import { Panel } from './Screen.tsx'
 import '../../src/styles/tokens.css'
 import '../../src/styles/base.css'
 import '../../src/styles/components.css'

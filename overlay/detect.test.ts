@@ -3,7 +3,7 @@ import champions from '../data/game/champions.json'
 import { MY_CHAMPIONS } from '../src/data/constants.ts'
 import { detect, readPlayers } from './detect.ts'
 import type { Known } from './detect.ts'
-import { cleanSettings, DEFAULT_SETTINGS, nextView } from './types.ts'
+import { cleanSettings, DEFAULT_SETTINGS } from './types.ts'
 
 const known: Known = { champions: champions.champions, mine: MY_CHAMPIONS }
 const player = (raw: string, team: string, position: string, name = raw, championName = raw) => ({
@@ -53,20 +53,24 @@ describe('detect', () => {
 
 describe('cleanSettings', () => {
   it('garde le valide, remplace le reste', () => {
-    expect(cleanSettings({ side: 'right', scale: 999, vertical: 'x' })).toEqual({ ...DEFAULT_SETTINGS, side: 'right', scale: 140 })
+    expect(cleanSettings({ side: 'right', scale: 999, background: 'x' })).toEqual({ ...DEFAULT_SETTINGS, side: 'right', scale: 140 })
     expect(cleanSettings(null)).toEqual(DEFAULT_SETTINGS)
   })
   it('refuse la même touche deux fois', () => {
-    expect(cleanSettings({ toggleKey: 'F10' })).toEqual(DEFAULT_SETTINGS)
+    expect(cleanSettings({ sheetKey: 'F10' })).toEqual(DEFAULT_SETTINGS)
   })
-  it('garde les pages dans leur ordre, jamais zéro page', () => {
-    expect(cleanSettings({ sections: ['team', 'keys', 'x'] }).sections).toEqual(['keys', 'team'])
+  it('garde les onglets dans leur ordre, jamais zéro onglet, mais accepte zéro bloc', () => {
+    expect(cleanSettings({ sections: ['team', 'duel', 'x'] }).sections).toEqual(['duel', 'team'])
     expect(cleanSettings({ sections: [] }).sections).toEqual(DEFAULT_SETTINGS.sections)
+    expect(cleanSettings({ blocks: [] }).blocks).toEqual([])
   })
-  it('anciens réglages : la touche « précédente » évite celles déjà prises', () => {
-    expect(cleanSettings({ toggleKey: 'F8', nextKey: 'F10' })).toMatchObject({ toggleKey: 'F8', nextKey: 'F10', previousKey: 'F6' })
+  it('réglages de la version 0.2 : les pages d’avant ne cachent pas les nouveaux onglets', () => {
+    expect(cleanSettings({ sections: ['keys', 'build'], vertical: 45, mini: true })).toEqual(DEFAULT_SETTINGS)
   })
-  it('panneau, barre, rien', () => {
-    expect([nextView('full', true), nextView('mini', true), nextView('hidden', true), nextView('full', false)]).toEqual(['mini', 'hidden', 'full', 'hidden'])
+  it('positions : dans l’écran, éléments connus seulement, vidables', () => {
+    const moved = cleanSettings({ positions: { watch: { x: 2, y: 0.5 }, autre: { x: 0, y: 0 }, build: { x: 'a', y: 0 } } })
+    expect(moved.positions).toEqual({ watch: { x: 1, y: 0.5 } })
+    expect(cleanSettings({ scale: 90 }, moved).positions).toEqual(moved.positions)
+    expect(cleanSettings({ positions: {} }, moved).positions).toEqual({})
   })
 })

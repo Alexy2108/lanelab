@@ -12,6 +12,12 @@ Dès que l'app sert à d'autres joueurs, elle doit être enregistrée chez Riot.
 L'app lit deux adresses de l'API locale du jeu (`activeplayername`, `playerlist`) et n'y garde que champion, équipe et
 poste. Aucune lecture mémoire, aucune injection, aucun crochet clavier.
 
+## Forme
+
+Pendant la partie, trois blocs d'icônes (`ui/Blocks.tsx`), un par question. La fiche (`ui/Sheet.tsx`) s'ouvre quand le matchup est
+reconnu, puis se replie. `ui/Screen.tsx` place le tout, sur le jeu comme dans l'aperçu des réglages. Avant d'ajouter un élément :
+une seule question par bloc, une icône plutôt qu'un mot, et rien qui bouge pendant la partie.
+
 ## Construire
 
 ```bash

@@ -60,12 +60,13 @@ try {
   assert.deepEqual(await keys(), [false, false, false])
   step('au repos : panneau caché, touches libres')
 
-  await control.getByRole('button', { name: 'Afficher le panneau' }).click()
+  await control.getByRole('button', { name: 'Afficher sur l’écran' }).click()
   await panel.getByRole('heading', { name: 'Ahri' }).waitFor()
   const w = await win()
   assert.ok(w.visible && w.onTop && !w.focusable)
   assert.deepEqual(await keys(), [true, true, true])
   await shot(control, 'reglages.png')
+  await shot(panel, 'demo.png')
   step('démo : panneau visible, au-dessus, sans prendre le focus')
 
   await cmd({ type: 'stopDemo' })
@@ -79,36 +80,29 @@ try {
   ]
   await panel.getByText('Ta fenêtre').waitFor({ timeout: 10_000 })
   await panel.getByRole('heading', { name: 'Ahri' }).waitFor()
-  await shot(panel, 'mid-essentiel.png')
-  await cmd({ type: 'next' })
-  await panel.getByText('Adapté à leur équipe').waitFor()
-  await panel.getByText('Tanks · ').first().waitFor()
-  await shot(panel, 'mid-build.png')
-  await cmd({ type: 'next' })
-  await panel.getByText('Début de lane').waitFor()
-  await cmd({ type: 'next' })
-  await panel.getByText('Trade court').waitFor()
-  await shot(panel, 'mid-sorts.png')
-  await cmd({ type: 'next' })
-  await panel.getByText('Magique').waitFor()
-  await shot(panel, 'mid-equipe.png')
+  await shot(panel, 'mid-duel.png')
+  for (const [tab, text] of [['plan', 'Garde un sbire'], ['build', 'Changé pour leur équipe'], ['sorts', 'Trade court'], ['equipe', 'Leurs dégâts']]) {
+    await cmd({ type: 'next' })
+    await panel.getByText(text).first().waitFor()
+    await shot(panel, `mid-${tab}.png`)
+  }
   await cmd({ type: 'next' })
   await panel.getByText('Danger').waitFor()
-  await cmd({ type: 'previous' })
-  await panel.getByText('Magique').waitFor()
-  await cmd({ type: 'toggle' })
-  await panel.locator('.ov__mini').waitFor()
-  await shot(panel, 'mini.png')
-  await cmd({ type: 'toggle' })
+  await cmd({ type: 'sheet' })
+  await panel.locator('[data-item=build]').waitFor()
+  assert.equal(await panel.locator('.ov__item').count(), 3)
+  assert.equal(await panel.locator('[data-item=sheet]').count(), 0)
+  await shot(panel, 'blocs.png')
+  await cmd({ type: 'hide' })
   await control.waitForTimeout(200)
   assert.equal((await win()).visible, false)
-  await cmd({ type: 'toggle' })
-  await panel.getByText('Magique').waitFor()
+  await cmd({ type: 'hide' })
+  await panel.locator('[data-item=watch]').waitFor()
   assert.equal((await win()).visible, true)
   const lists = asked.filter((u) => u.endsWith('playerlist')).length
   await control.waitForTimeout(7000)
   assert.equal(asked.filter((u) => u.endsWith('playerlist')).length, lists)
-  step('partie mid : matchup reconnu, pages, barre mini, cacher, liste des joueurs lue une seule fois')
+  step('partie mid : fiche ouverte, onglets, blocs, cacher, liste des joueurs lue une seule fois')
 
   game = null
   await control.getByText('En attente d’une partie').waitFor({ timeout: 15_000 })
@@ -120,7 +114,9 @@ try {
   await shot(panel, 'bot-adc.png')
   await cmd({ type: 'next' })
   await panel.getByRole('heading', { name: 'Thresh' }).waitFor()
-  await shot(panel, 'bot-support.png')
+  await cmd({ type: 'sheet' })
+  await panel.locator('.ov__watch > div').nth(1).waitFor()
+  await shot(panel, 'bot-blocs.png')
   step('partie botlane : ADC puis support')
 
   game = null
@@ -137,18 +133,45 @@ try {
   assert.deepEqual(set.associatedChampions, [238])
   step(`set d'objets copié : ${set.blocks.map((b) => b.type).join(', ')}`)
 
+  // Aperçu : on glisse un bloc, il bouge aussi sur le jeu et sa place est enregistrée.
+  await cmd({ type: 'sheet' })
+  const block = control.locator('.pv [data-item=skills]')
+  const from = await block.boundingBox()
+  const area = await control.locator('.pv').boundingBox()
+  await control.mouse.move(from.x + 5, from.y + 5)
+  await control.mouse.down()
+  await control.mouse.move(area.x + area.width / 2, area.y + area.height / 2, { steps: 5 })
+  await control.mouse.up()
+  await panel.locator('[data-item=skills].is-placed').waitFor()
+  const box = await panel.locator('[data-item=skills]').boundingBox()
+  assert.ok(box.x > 850 && box.x < 1060 && box.y > 480 && box.y < 600, JSON.stringify(box))
+  await shot(control, 'reglages-place.png')
   await cmd({ type: 'settings', patch: { side: 'right', scale: 120 } })
   await control.waitForTimeout(300)
   const { bounds } = await win()
-  assert.equal(bounds.width, 528)
-  assert.ok(bounds.x > 0)
-  assert.equal(JSON.parse(readFileSync(`${tmp}/profil/reglages.json`, 'utf8')).side, 'right')
-  step('réglages appliqués et enregistrés')
+  assert.deepEqual([bounds.width, bounds.height], [1920, 1080])
+  const right = await panel.locator('[data-item=build]').boundingBox()
+  assert.ok(Math.abs(right.x + right.width - 1908) < 2, JSON.stringify(right))
+  const saved = JSON.parse(readFileSync(`${tmp}/profil/reglages.json`, 'utf8'))
+  assert.equal(saved.side, 'right')
+  assert.ok(saved.positions.skills)
+  await control.getByRole('button', { name: 'Remettre en place' }).click()
+  await panel.locator('.ov__dock [data-item=skills]').waitFor()
+  step('réglages : bloc glissé dans l’aperçu, côté, taille, remise en place')
 
-  // Aucune page ne doit dépasser d'un écran 1080p : les fiches les plus longues, puis chaque page de chaque champion.
   game = null
   await control.getByText('En attente d’une partie').waitFor({ timeout: 15_000 })
-  await cmd({ type: 'settings', patch: { side: 'left', scale: 100, sections: ['keys', 'build', 'early', 'mid', 'spells', 'team'] } })
+  await app.evaluate(() => { const real = setTimeout; globalThis.setTimeout = (f, ms, ...a) => real(f, ms === 30_000 ? 1500 : ms, ...a) })
+  await cmd({ type: 'settings', patch: { autoClose: 30 } })
+  game = [player('Akali', 'ORDER', 'MIDDLE', 'Moi'), player('Ahri', 'CHAOS', 'MIDDLE')]
+  await panel.locator('[data-item=sheet]').waitFor({ timeout: 10_000 })
+  await panel.locator('[data-item=watch]').waitFor({ timeout: 5000 })
+  step('la fiche se replie toute seule')
+
+  // Même à 140 %, la fiche ne doit pas dépasser d'un écran 1080p : les fiches les plus longues, puis chaque page de chaque champion.
+  game = null
+  await control.getByText('En attente d’une partie').waitFor({ timeout: 15_000 })
+  await cmd({ type: 'settings', patch: { side: 'left', scale: 100, sections: ['duel', 'plan', 'early', 'mid', 'build', 'spells', 'team'] } })
   const sheets = readdirSync(path.join(root, 'data/matchups'), { recursive: true }).filter((f) => f.endsWith('.json'))
     .map((f) => JSON.parse(readFileSync(path.join(root, 'data/matchups', f), 'utf8')))
   const longest = (size) => sheets.toSorted((a, b) => size(b) - size(a)).slice(0, 4)
@@ -162,14 +185,14 @@ try {
   for (const s of picked) {
     const enemies = [...new Set([s.enemy, 'Ornn', 'Sejuani', 'Soraka', 'Vi'])]
     await cmd({ type: 'demo', match: { kind: 'lane', me: s.me, lane: [{ role: s.role, enemy: s.enemy }], enemies, allies: [] } })
-    for (let i = 0; i < 6; i++) {
+    for (let i = 0; i < 7; i++) {
       await control.waitForTimeout(60)
-      const height = await panel.evaluate(() => document.querySelector('.ov__card').getBoundingClientRect().height)
+      const height = await panel.evaluate(() => document.querySelector('.ov__item .ov__box').getBoundingClientRect().height)
       tallest = Math.max(tallest, height)
       await cmd({ type: 'next' })
     }
   }
-  assert.ok(tallest < 1056, `panneau trop haut : ${tallest}px`)
+  assert.ok(tallest * 1.4 < 1056, `fiche trop haute : ${tallest}px`)
   step(`pages les plus longues : ${Math.round(tallest)} px de haut au maximum`)
 
   const allowed = new Set(['/liveclientdata/activeplayername', '/liveclientdata/playerlist'])

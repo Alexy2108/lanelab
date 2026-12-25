@@ -1,14 +1,16 @@
-LaneLab Overlay, prototype Windows
+LaneLab Overlay 0.3, prototype Windows
 
 1. Extrais tout le dossier du zip (ne lance pas l'app depuis le zip).
 2. Lance « LaneLab Overlay.exe ». Windows peut afficher « Windows a protégé votre ordinateur », car l'app
    n'est pas signée : « Informations complémentaires », puis « Exécuter quand même ».
-3. Clique sur « Afficher le panneau » pour voir la démo.
+3. Clique sur « Afficher sur l'écran » pour voir la démo.
 4. Dans LoL : Vidéo > Mode de fenêtre > Sans bordure.
-5. Teste d'abord dans l'outil d'entraînement ou contre l'IA. Laisse l'app ouverte, le panneau arrive tout seul.
+5. Teste d'abord dans l'outil d'entraînement ou contre l'IA. Laisse l'app ouverte, tout arrive tout seul.
 
-F9 : panneau, barre mini, rien. F10 : page suivante. F8 : page précédente. Tout se change dans l'app.
-Pages : l'essentiel, build adapté à leur équipe, début de lane, sorts et combos, leur équipe.
+Au début de la partie, la fiche du matchup s'ouvre, puis se replie après 60 secondes.
+Pendant la partie, il reste trois petits blocs : sorts à surveiller, ordre de tes sorts, build.
+F9 : ouvrir ou fermer la fiche. F10 : onglet suivant. F8 : tout cacher.
+Dans l'app, glisse les blocs dans l'aperçu pour les placer, et change taille, fond, onglets et touches.
 « Copier le set » : à coller dans le client LoL, Collection > Objets, importer un set.
 Fermer la fenêtre LaneLab Overlay arrête tout.
 

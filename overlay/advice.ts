@@ -8,7 +8,7 @@ import type { ChampionBundle } from '../src/data/app-types.ts'
 import type { Draft, Guide, Item, Situation } from '../src/data/schema.ts'
 import { findSheet } from '../src/lib/lane.ts'
 import { detect, planBase, planBuild } from '../src/lib/plan.ts'
-import type { Detection, Plan } from '../src/lib/plan.ts'
+import type { Detection, Plan, PlannedItem } from '../src/lib/plan.ts'
 import type { Match } from './types.ts'
 
 export type KnownMatch = Extract<Match, { me: string }>
@@ -31,6 +31,9 @@ export function adviceFor(match: KnownMatch, bundle: ChampionBundle, draft: Draf
   const sheets = match.kind === 'lane' ? match.lane.flatMap((entry) => findSheet(bundle, entry) ?? []) : []
   return { plan: planBuild({ guide, otp, base: planBase(guide, sheets), enemies: match.enemies, active, detected }), detected }
 }
+
+/** Un objet choisi à cause de leur équipe, pas celui du guide. */
+export const isAdapted = (item: PlannedItem): boolean => item.why.some((w) => !w.kept)
 
 /** Dégâts adverses : combien de champions physiques, magiques ou mixtes. */
 export function damageSplit(enemies: readonly string[], draft: Draft): { physical: string[]; magic: string[]; mixed: string[] } {
@@ -79,5 +82,26 @@ export function itemSet(title: string, me: string, guide: Guide, plan: Plan, ite
   ]
   return JSON.stringify({
     title, associatedMaps: [11], associatedChampions: [CHAMPION_KEYS[me]].filter((k) => k !== undefined), blocks: blocks.filter((b) => b.items.length > 0),
+  })
+}
+
+const HEAD_MAX = 80
+
+/** Coupe une phrase de fiche en deux : l'idée à lire d'un coup d'œil, puis le détail. */
+export function headline(text: string): { head: string; rest: string } {
+  const cut = /( : |[.!?] )/.exec(text)
+  if (!cut || cut.index > HEAD_MAX) return text.length <= HEAD_MAX ? { head: text, rest: '' } : { head: '', rest: text }
+  const rest = text.slice(cut.index + cut[0].length)
+  return { head: text.slice(0, cut.index), rest: rest.charAt(0).toLocaleUpperCase('fr') + rest.slice(1) }
+}
+
+export type ComboStep = { spell: SpellId; note: string } | { text: string }
+
+/** « Q → E (dague du Q) → auto » en étapes, pour montrer les sorts en icônes. */
+export function comboSteps(keys: string): ComboStep[] {
+  return keys.split(' → ').map((step) => {
+    const spell = /^([QWER])(\d?)(?: \((.+)\)| (.+))?$/.exec(step)
+    if (!spell) return { text: step }
+    return { spell: spell[1] as SpellId, note: [spell[2], spell[3] ?? spell[4]].filter(Boolean).join(' ') }
   })
 }

@@ -9,43 +9,61 @@ export type Match =
   /** Champion sans fiches LaneLab. */
   | { kind: 'notMine'; champion: string }
 
-/** Pages du panneau, dans l'ordre de défilement. */
+/** Blocs posés sur le jeu pendant la partie : des icônes, presque pas de texte. */
+export const BLOCKS = [
+  { id: 'watch', label: 'À surveiller', hint: 'Les sorts adverses qui décident du duel' },
+  { id: 'skills', label: 'Ordre des sorts', hint: 'Lequel monter en premier' },
+  { id: 'build', label: 'Build', hint: 'Tes objets dans l’ordre, adaptés à leur équipe' },
+] as const
+export type BlockId = (typeof BLOCKS)[number]['id']
+
+/** Onglets de la fiche, dans l'ordre de défilement. */
 export const SECTIONS = [
-  { id: 'keys', label: 'L’essentiel' },
+  { id: 'duel', label: 'Duel' },
+  { id: 'plan', label: 'Plan' },
+  { id: 'early', label: 'Début' },
+  { id: 'mid', label: 'Après' },
   { id: 'build', label: 'Build' },
-  { id: 'early', label: 'Début de lane' },
-  { id: 'mid', label: 'Après la lane' },
-  { id: 'spells', label: 'Sorts et combos' },
-  { id: 'team', label: 'Leur équipe' },
+  { id: 'spells', label: 'Sorts' },
+  { id: 'team', label: 'Équipe' },
 ] as const
 export type SectionId = (typeof SECTIONS)[number]['id']
 
-/** Panneau entier, barre d'une ligne, ou rien. */
-export type View = 'full' | 'mini' | 'hidden'
+/** La fiche ouverte, les blocs seuls, ou rien. */
+export type View = 'sheet' | 'blocks' | 'hidden'
+
+/** Coin haut gauche, de 0 à 1 dans l'espace que l'élément laisse libre : il ne sort donc jamais de l'écran. */
+export interface Position {
+  x: number
+  y: number
+}
+export type Placed = BlockId | 'sheet'
+const PLACED: readonly Placed[] = [...BLOCKS.map((b) => b.id), 'sheet']
 
 export interface Settings {
+  blocks: BlockId[]
+  /** Éléments déplacés à la main. Les autres restent rangés sur le côté. */
+  positions: Partial<Record<Placed, Position>>
   side: 'left' | 'right'
-  /** Position verticale du panneau, de 0 (haut) à 100 (bas). */
-  vertical: number
-  /** Taille du panneau, en %. */
+  /** Taille, en %. */
   scale: number
-  /** Opacité du panneau, en %. */
-  opacity: number
-  toggleKey: string
-  nextKey: string
-  previousKey: string
-  /** Pages affichées. */
+  /** Opacité du fond seul, en % : le texte et les icônes restent toujours nets. */
+  background: number
+  /** Onglets de la fiche. */
   sections: SectionId[]
-  /** La barre mini est une étape entre le panneau et rien. */
-  mini: boolean
-  /** Écran où poser le panneau ; null : l'écran principal. */
+  /** Secondes avant que la fiche du début de partie se replie toute seule. 0 : jamais. */
+  autoClose: number
+  sheetKey: string
+  nextKey: string
+  hideKey: string
+  /** Écran du jeu ; null : l'écran principal. */
   display: number | null
 }
 
 export interface OverlayState {
   phase: 'idle' | 'game' | 'demo'
   match: Match | null
-  /** Compteur de pages : chaque fenêtre le ramène au nombre de pages réel. */
+  /** Compteur de pages de la fiche : chaque fenêtre le ramène au nombre de pages réel. */
   page: number
   view: View
   settings: Settings
@@ -57,46 +75,54 @@ export interface OverlayState {
 export type Command =
   | { type: 'demo'; match: Match }
   | { type: 'stopDemo' }
-  | { type: 'toggle' }
+  | { type: 'sheet' }
   | { type: 'next' }
-  | { type: 'previous' }
+  | { type: 'hide' }
   | { type: 'copy'; text: string }
   | { type: 'settings'; patch: Partial<Settings> }
 
 export const KEYS = ['F6', 'F7', 'F8', 'F9', 'F10', 'F11'] as const
+export const AUTO_CLOSE = [30, 60, 120, 0] as const
 
 export const DEFAULT_SETTINGS: Settings = {
-  side: 'left', vertical: 45, scale: 100, opacity: 95, toggleKey: 'F9', nextKey: 'F10', previousKey: 'F8',
-  sections: ['keys', 'build', 'early', 'spells', 'team'], mini: true, display: null,
+  blocks: ['watch', 'skills', 'build'], positions: {}, side: 'left', scale: 100, background: 85,
+  sections: ['duel', 'plan', 'build', 'spells', 'team'], autoClose: 60, sheetKey: 'F9', nextKey: 'F10', hideKey: 'F8', display: null,
 }
-
-/** Ce que montre la touche « afficher ou cacher » après la vue actuelle. */
-export const nextView = (view: View, mini: boolean): View => (view === 'hidden' ? 'full' : view === 'full' && mini ? 'mini' : 'hidden')
 
 const clamp = (v: unknown, min: number, max: number, fallback: number): number =>
   typeof v === 'number' && Number.isFinite(v) ? Math.min(max, Math.max(min, v)) : fallback
+
+function cleanPositions(raw: unknown): Settings['positions'] {
+  const r = (typeof raw === 'object' && raw !== null ? raw : {}) as Partial<Record<Placed, Partial<Position> | null>>
+  return Object.fromEntries(
+    PLACED.flatMap((id) => {
+      const p = r[id]
+      return typeof p?.x === 'number' && typeof p.y === 'number' ? [[id, { x: clamp(p.x, 0, 1, 0), y: clamp(p.y, 0, 1, 0) }]] : []
+    }),
+  )
+}
 
 /** Réglages lus sur le disque ou reçus d'une fenêtre : toute valeur inattendue reprend celle de `base`. */
 export function cleanSettings(raw: unknown, base: Settings = DEFAULT_SETTINGS): Settings {
   const r = (typeof raw === 'object' && raw !== null ? raw : {}) as Partial<Record<keyof Settings, unknown>>
   const key = (v: unknown, fallback: string) => KEYS.find((k) => k === v) ?? fallback
-  const picked = Array.isArray(r.sections) ? SECTIONS.map((s) => s.id).filter((id) => (r.sections as unknown[]).includes(id)) : []
+  const pick = <T extends string>(v: unknown, all: readonly { id: T }[]) => (Array.isArray(v) ? all.map((s) => s.id).filter((id) => v.includes(id)) : null)
+  // « keys » : page de la version 0.2, dont les onglets ne correspondent plus.
+  const sections = Array.isArray(r.sections) && !r.sections.includes('keys') ? pick(r.sections, SECTIONS) : null
   const next: Settings = {
+    blocks: pick(r.blocks, BLOCKS) ?? base.blocks,
+    positions: r.positions === undefined ? base.positions : cleanPositions(r.positions),
     side: r.side === 'left' || r.side === 'right' ? r.side : base.side,
-    vertical: clamp(r.vertical, 0, 100, base.vertical),
     scale: clamp(r.scale, 70, 140, base.scale),
-    opacity: clamp(r.opacity, 40, 100, base.opacity),
-    toggleKey: key(r.toggleKey, base.toggleKey),
+    background: clamp(r.background, 0, 100, base.background),
+    sections: sections?.length ? sections : base.sections,
+    autoClose: AUTO_CLOSE.find((s) => s === r.autoClose) ?? base.autoClose,
+    sheetKey: key(r.sheetKey, base.sheetKey),
     nextKey: key(r.nextKey, base.nextKey),
-    previousKey: key(r.previousKey, base.previousKey),
-    sections: picked.length > 0 ? picked : base.sections,
-    mini: typeof r.mini === 'boolean' ? r.mini : base.mini,
+    hideKey: key(r.hideKey, base.hideKey),
     display: typeof r.display === 'number' || r.display === null ? r.display : base.display,
   }
   // Une touche ne peut pas faire deux choses.
-  const keys = [next.toggleKey, next.nextKey, next.previousKey]
-  if (new Set(keys).size === keys.length) return next
-  // Réglages d'une version sans « page précédente » : on lui trouve une touche libre.
-  if (r.previousKey === undefined && next.toggleKey !== next.nextKey) return { ...next, previousKey: KEYS.find((k) => k !== next.toggleKey && k !== next.nextKey)! }
-  return { ...next, toggleKey: base.toggleKey, nextKey: base.nextKey, previousKey: base.previousKey }
+  if (new Set([next.sheetKey, next.nextKey, next.hideKey]).size === 3) return next
+  return { ...next, sheetKey: base.sheetKey, nextKey: base.nextKey, hideKey: base.hideKey }
 }

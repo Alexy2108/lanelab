@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import type { ChampionBundle } from '../src/data/app-types.ts'
 import { MY_CHAMPIONS } from '../src/data/constants.ts'
 import type { Draft, Item } from '../src/data/schema.ts'
-import { adviceFor, damageSplit, itemSet, skillLevels } from './advice.ts'
+import { adviceFor, comboSteps, damageSplit, headline, itemSet, skillLevels } from './advice.ts'
 import type { KnownMatch } from './advice.ts'
 
 const read = <T>(path: string) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8')) as T
@@ -63,5 +63,25 @@ describe('itemSet', () => {
     const b = bundle('Jinx')
     const { plan } = adviceFor(match('Jinx', []), b, draft)!
     expect(JSON.parse(itemSet('x', 'Jinx', b.guide!, plan, items)).blocks[0].items).toContainEqual({ id: '2003', count: 2 })
+  })
+})
+
+describe('headline', () => {
+  it('sépare l’idée du détail', () => {
+    expect(headline('Charme (E), 12 s de cooldown : s’il te touche, recule.')).toEqual({ head: 'Charme (E), 12 s de cooldown', rest: 'S’il te touche, recule.' })
+    expect(headline('Joue loin. Attends le 6.')).toEqual({ head: 'Joue loin', rest: 'Attends le 6.' })
+  })
+  it('phrase courte ou sans coupe : rien n’est perdu', () => {
+    expect(headline('Joue loin.')).toEqual({ head: 'Joue loin.', rest: '' })
+    const long = 'mot '.repeat(40)
+    expect(headline(long)).toEqual({ head: '', rest: long })
+  })
+})
+
+describe('comboSteps', () => {
+  it('sorts en touches, le reste en texte', () => {
+    expect(comboSteps('E1 → Q (dague) → auto → E sur la backline → Embrasement')).toEqual([
+      { spell: 'E', note: '1' }, { spell: 'Q', note: 'dague' }, { text: 'auto' }, { spell: 'E', note: 'sur la backline' }, { text: 'Embrasement' },
+    ])
   })
 })
