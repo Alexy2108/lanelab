@@ -2,16 +2,16 @@
  * Processus principal de l'overlay : interroge le jeu, tient l'état, place le panneau par-dessus.
  *
  * Aucune lecture mémoire, aucune injection, aucun crochet clavier : seulement deux adresses de l'API
- * locale officielle de Riot, une fenêtre transparente et deux raccourcis enregistrés auprès du système.
+ * locale officielle de Riot, une fenêtre transparente et trois raccourcis enregistrés auprès du système.
  */
-import { app, BrowserWindow, globalShortcut, ipcMain, screen } from 'electron'
+import { app, BrowserWindow, clipboard, globalShortcut, ipcMain, screen } from 'electron'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { get } from 'node:https'
 import { join } from 'node:path'
 import champions from '../data/game/champions.json'
 import { MY_CHAMPIONS } from '../src/data/constants.ts'
 import { detect, readPlayers } from './detect.ts'
-import { cleanSettings } from './types.ts'
+import { cleanSettings, nextView } from './types.ts'
 import type { Command, OverlayState } from './types.ts'
 
 const POLL_MS = 3000
@@ -63,7 +63,7 @@ async function poll(): Promise<void> {
   }
   misses = 0
   // Une vraie partie passe devant la démo.
-  if (state.phase !== 'game') update({ phase: 'game', match: null, page: 0, visible: true })
+  if (state.phase !== 'game') update({ phase: 'game', match: null, page: 0, view: 'full' })
   // Une fois le matchup connu, on ne redemande plus la liste des joueurs.
   if (state.match?.kind !== 'lane') {
     const match = detect(name, readPlayers(await live('playerlist')), known)
@@ -92,7 +92,7 @@ function update(patch: Partial<OverlayState>): void {
   if (active !== wasActive || before.settings !== state.settings) bindKeys(active)
   if (before.settings !== state.settings) placePanel()
   if (panel && !panel.isDestroyed()) {
-    if (active && state.visible) {
+    if (active && state.view !== 'hidden') {
       if (!panel.isVisible()) panel.showInactive()
       panel.setAlwaysOnTop(true, 'screen-saver')
     } else panel.hide()
@@ -105,9 +105,10 @@ function bindKeys(active: boolean): void {
   globalShortcut.unregisterAll()
   const refused: string[] = []
   if (active) {
-    const { toggleKey, nextKey } = state.settings
-    if (!globalShortcut.register(toggleKey, () => run({ type: 'toggle' }))) refused.push(toggleKey)
-    if (!globalShortcut.register(nextKey, () => run({ type: 'next' }))) refused.push(nextKey)
+    const { toggleKey, nextKey, previousKey } = state.settings
+    for (const [key, type] of [[toggleKey, 'toggle'], [nextKey, 'next'], [previousKey, 'previous']] as const) {
+      if (!globalShortcut.register(key, () => run({ type }))) refused.push(key)
+    }
   }
   state = { ...state, refusedKeys: refused }
 }
@@ -115,17 +116,22 @@ function bindKeys(active: boolean): void {
 function run(command: Command): void {
   switch (command.type) {
     case 'demo':
-      if (state.phase !== 'game') update({ phase: 'demo', match: command.match, page: 0, visible: true })
+      if (state.phase !== 'game') update({ phase: 'demo', match: command.match, page: 0, view: 'full' })
       break
     case 'stopDemo':
       if (state.phase === 'demo') update({ phase: 'idle', match: null, page: 0 })
       break
     case 'toggle':
-      update({ visible: !state.visible })
+      update({ view: nextView(state.view, state.settings.mini) })
       break
     case 'next':
-      if (state.visible) update({ page: state.page + 1 })
-      else update({ visible: true })
+    case 'previous':
+      // Panneau réduit ou caché : la touche le rouvre d'abord à la page où il était.
+      if (state.view === 'full') update({ page: state.page + (command.type === 'next' ? 1 : -1) })
+      else update({ view: 'full' })
+      break
+    case 'copy':
+      clipboard.writeText(command.text)
       break
     case 'settings': {
       const settings = cleanSettings(command.patch, state.settings)
@@ -152,9 +158,18 @@ function secure(win: BrowserWindow): void {
 /** Une bande sur toute la hauteur de l'écran : le panneau s'y place selon les réglages, le reste est transparent. */
 function placePanel(): void {
   if (!panel || panel.isDestroyed()) return
-  const { x, y, width, height } = screen.getPrimaryDisplay().bounds
+  const chosen = screen.getAllDisplays().find((d) => d.id === state.settings.display)
+  const { x, y, width, height } = (chosen ?? screen.getPrimaryDisplay()).bounds
   const w = Math.min(width, Math.round((PANEL_WIDTH * state.settings.scale) / 100))
   panel.setBounds({ x: state.settings.side === 'left' ? x : x + width - w, y, width: w, height })
+}
+
+const listDisplays = (): OverlayState['displays'] =>
+  screen.getAllDisplays().map((d, i) => ({ id: d.id, label: `Écran ${i + 1} (${d.size.width} × ${d.size.height})${d.id === screen.getPrimaryDisplay().id ? ', principal' : ''}` }))
+
+function displaysChanged(): void {
+  update({ displays: listDisplays() })
+  placePanel()
 }
 
 function createWindows(): void {
@@ -195,11 +210,13 @@ else {
     } catch {
       // Premier lancement, ou fichier abîmé : réglages par défaut.
     }
-    state = { phase: 'idle', match: null, page: 0, visible: true, settings: cleanSettings(saved), refusedKeys: [] }
+    state = { phase: 'idle', match: null, page: 0, view: 'full', displays: listDisplays(), settings: cleanSettings(saved), refusedKeys: [] }
     ipcMain.handle('state', () => state)
     ipcMain.on('command', (_event, command: Command) => run(command))
     createWindows()
-    screen.on('display-metrics-changed', placePanel)
+    screen.on('display-metrics-changed', displaysChanged)
+    screen.on('display-added', displaysChanged)
+    screen.on('display-removed', displaysChanged)
     void pollForever()
   })
 }

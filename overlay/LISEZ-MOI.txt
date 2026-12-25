@@ -7,7 +7,9 @@ LaneLab Overlay, prototype Windows
 4. Dans LoL : Vidéo > Mode de fenêtre > Sans bordure.
 5. Teste d'abord dans l'outil d'entraînement ou contre l'IA. Laisse l'app ouverte, le panneau arrive tout seul.
 
-F9 : afficher ou cacher. F10 : page suivante. Les deux se changent dans l'app.
+F9 : panneau, barre mini, rien. F10 : page suivante. F8 : page précédente. Tout se change dans l'app.
+Pages : l'essentiel, build adapté à leur équipe, début de lane, sorts et combos, leur équipe.
+« Copier le set » : à coller dans le client LoL, Collection > Objets, importer un set.
 Fermer la fenêtre LaneLab Overlay arrête tout.
 
 LaneLab n'est pas approuvé par Riot Games.

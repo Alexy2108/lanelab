@@ -66,6 +66,8 @@ export function detect(activeName: string, players: LivePlayer[], known: Known):
     const found = enemies.filter((p) => p.position === position)
     return found.length === 1 ? championId(found[0]!, known.champions) : null
   }
+  const ids = (list: LivePlayer[]) => list.map((p) => championId(p, known.champions)).filter((id) => id !== null)
+  const teams = { enemies: ids(enemies), allies: ids(players.filter((p) => p.team === player.team && p !== player)) }
   const lane: LaneEntry[] = []
   if (role === 'mid' && player.position === 'MIDDLE') {
     const mid = at('MIDDLE')
@@ -77,6 +79,6 @@ export function detect(activeName: string, players: LivePlayer[], known: Known):
     if (adc) lane.push({ role: 'adc', enemy: adc })
     if (support) lane.push({ role: 'support', enemy: support })
   }
-  if (lane.length > 0) return { kind: 'lane', me, lane }
-  return { kind: 'choose', me, enemies: enemies.map((p) => championId(p, known.champions)).filter((id) => id !== null) }
+  if (lane.length > 0) return { kind: 'lane', me, lane, ...teams }
+  return { kind: 'choose', me, ...teams }
 }

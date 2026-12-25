@@ -4,7 +4,8 @@ Affiche la fiche de matchup LaneLab par-dessus League of Legends.
 
 ## Périmètre
 
-Le panneau ne montre que du texte écrit avant la partie, ce que Riot accepte pour un overlay. Ne pas y ajouter :
+Le panneau ne montre que du contenu connu avant la partie, ce que Riot accepte pour un overlay. Le build s'adapte aux dix
+champions, visibles dès l'écran de chargement, puis ne bouge plus. Ne pas y ajouter :
 chronos (même manuels) de sorts ou de sorts d'invocateur, alertes de niveau, conseils selon l'or, les objets ou le score.
 Dès que l'app sert à d'autres joueurs, elle doit être enregistrée chez Riot.
 
@@ -20,5 +21,5 @@ xvfb-run -a node scripts/smoke-overlay.mjs   # parcours complet avec une fausse 
 npm run overlay:package                      # app Windows dans overlay/release/
 ```
 
-`detect.ts` reconnaît le matchup (pur, testé), `main.ts` interroge le jeu et place les fenêtres, `ui/` réutilise les
+`detect.ts` reconnaît le matchup, `advice.ts` prépare build, ordre des sorts et set d'objets (purs, testés), `main.ts` interroge le jeu et place les fenêtres, `ui/` réutilise les
 composants du site.

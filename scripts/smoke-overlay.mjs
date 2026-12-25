@@ -50,21 +50,21 @@ try {
     const w = BrowserWindow.getAllWindows().find((b) => b.webContents.getURL().endsWith('#panel'))
     return { visible: w.isVisible(), onTop: w.isAlwaysOnTop(), focusable: w.isFocusable(), bounds: w.getBounds() }
   })
-  const keys = () => app.evaluate(({ globalShortcut }) => ['F9', 'F10'].map((k) => globalShortcut.isRegistered(k)))
+  const keys = () => app.evaluate(({ globalShortcut }) => ['F8', 'F9', 'F10'].map((k) => globalShortcut.isRegistered(k)))
   const cmd = (command) => control.evaluate((c) => window.overlay.send(c), command)
   const shot = async (page, name) => out && page.screenshot({ path: path.join(out, name), omitBackground: true })
   const step = (name) => console.log(`✓ ${name}`)
 
   await control.getByText('En attente d’une partie').waitFor()
   assert.equal((await win()).visible, false)
-  assert.deepEqual(await keys(), [false, false])
+  assert.deepEqual(await keys(), [false, false, false])
   step('au repos : panneau caché, touches libres')
 
   await control.getByRole('button', { name: 'Afficher le panneau' }).click()
   await panel.getByRole('heading', { name: 'Ahri' }).waitFor()
   const w = await win()
   assert.ok(w.visible && w.onTop && !w.focusable)
-  assert.deepEqual(await keys(), [true, true])
+  assert.deepEqual(await keys(), [true, true, true])
   await shot(control, 'reglages.png')
   step('démo : panneau visible, au-dessus, sans prendre le focus')
 
@@ -73,21 +73,42 @@ try {
   assert.equal((await win()).visible, false)
   step('fin de démo')
 
-  game = [player('Katarina', 'ORDER', 'MIDDLE', 'Moi'), player('Ahri', 'CHAOS', 'MIDDLE'), player('Garen', 'CHAOS', 'TOP')]
+  game = [
+    player('Katarina', 'ORDER', 'MIDDLE', 'Moi'), player('Ahri', 'CHAOS', 'MIDDLE'), player('Ornn', 'CHAOS', 'TOP'),
+    player('Sejuani', 'CHAOS', 'JUNGLE'), player('Jinx', 'CHAOS', 'BOTTOM'), player('Soraka', 'CHAOS', 'UTILITY'),
+  ]
   await panel.getByText('Ta fenêtre').waitFor({ timeout: 10_000 })
   await panel.getByRole('heading', { name: 'Ahri' }).waitFor()
   await shot(panel, 'mid-essentiel.png')
   await cmd({ type: 'next' })
+  await panel.getByText('Adapté à leur équipe').waitFor()
+  await panel.getByText('Tanks · ').first().waitFor()
+  await shot(panel, 'mid-build.png')
+  await cmd({ type: 'next' })
   await panel.getByText('Début de lane').waitFor()
-  await shot(panel, 'mid-debut-de-lane.png')
+  await cmd({ type: 'next' })
+  await panel.getByText('Trade court').waitFor()
+  await shot(panel, 'mid-sorts.png')
+  await cmd({ type: 'next' })
+  await panel.getByText('Magique').waitFor()
+  await shot(panel, 'mid-equipe.png')
+  await cmd({ type: 'next' })
+  await panel.getByText('Danger').waitFor()
+  await cmd({ type: 'previous' })
+  await panel.getByText('Magique').waitFor()
+  await cmd({ type: 'toggle' })
+  await panel.locator('.ov__mini').waitFor()
+  await shot(panel, 'mini.png')
   await cmd({ type: 'toggle' })
   await control.waitForTimeout(200)
   assert.equal((await win()).visible, false)
   await cmd({ type: 'toggle' })
+  await panel.getByText('Magique').waitFor()
+  assert.equal((await win()).visible, true)
   const lists = asked.filter((u) => u.endsWith('playerlist')).length
   await control.waitForTimeout(7000)
   assert.equal(asked.filter((u) => u.endsWith('playerlist')).length, lists)
-  step('partie mid : matchup reconnu, pages, cacher, liste des joueurs lue une seule fois')
+  step('partie mid : matchup reconnu, pages, barre mini, cacher, liste des joueurs lue une seule fois')
 
   game = null
   await control.getByText('En attente d’une partie').waitFor({ timeout: 15_000 })
@@ -110,6 +131,12 @@ try {
   await panel.getByRole('heading', { name: 'Syndra' }).waitFor()
   step('sans poste : on fait défiler les adversaires')
 
+  await control.getByRole('button', { name: 'Copier le set Zed' }).click()
+  await control.getByText('Copié.').waitFor()
+  const set = JSON.parse(await app.evaluate(({ clipboard }) => clipboard.readText()))
+  assert.deepEqual(set.associatedChampions, [238])
+  step(`set d'objets copié : ${set.blocks.map((b) => b.type).join(', ')}`)
+
   await cmd({ type: 'settings', patch: { side: 'right', scale: 120 } })
   await control.waitForTimeout(300)
   const { bounds } = await win()
@@ -118,26 +145,32 @@ try {
   assert.equal(JSON.parse(readFileSync(`${tmp}/profil/reglages.json`, 'utf8')).side, 'right')
   step('réglages appliqués et enregistrés')
 
-  // Les fiches les plus longues doivent tenir dans un écran 1080p, sans être coupées.
+  // Aucune page ne doit dépasser d'un écran 1080p : les fiches les plus longues, puis chaque page de chaque champion.
   game = null
   await control.getByText('En attente d’une partie').waitFor({ timeout: 15_000 })
-  await cmd({ type: 'settings', patch: { side: 'left', scale: 100 } })
+  await cmd({ type: 'settings', patch: { side: 'left', scale: 100, sections: ['keys', 'build', 'early', 'mid', 'spells', 'team'] } })
   const sheets = readdirSync(path.join(root, 'data/matchups'), { recursive: true }).filter((f) => f.endsWith('.json'))
     .map((f) => JSON.parse(readFileSync(path.join(root, 'data/matchups', f), 'utf8')))
-  const longest = (size) => sheets.toSorted((a, b) => size(b) - size(a)).slice(0, 5)
-  const essentials = longest((s) => [...s.keys, s.danger, s.window].join('').length)
-  const early = longest((s) => s.phases.early.join('').length)
+  const longest = (size) => sheets.toSorted((a, b) => size(b) - size(a)).slice(0, 4)
+  const picked = [
+    ...longest((s) => [...s.keys, s.danger, s.window].join('').length),
+    ...longest((s) => s.phases.early.join('').length),
+    ...longest((s) => s.phases.mid.join('').length),
+    ...['Katarina', 'Akali', 'Zed', 'Twitch', 'Samira', 'Jinx'].map((me) => sheets.find((s) => s.me === me)),
+  ]
   let tallest = 0
-  for (const [list, page] of [[essentials, 0], [early, 1]]) {
-    for (const s of list) {
-      await cmd({ type: 'demo', match: { kind: 'lane', me: s.me, lane: [{ role: s.role, enemy: s.enemy }] } })
-      if (page) await cmd({ type: 'next' })
-      await control.waitForTimeout(150)
-      tallest = Math.max(tallest, await panel.evaluate(() => document.querySelector('.ov__card').getBoundingClientRect().height))
+  for (const s of picked) {
+    const enemies = [...new Set([s.enemy, 'Ornn', 'Sejuani', 'Soraka', 'Vi'])]
+    await cmd({ type: 'demo', match: { kind: 'lane', me: s.me, lane: [{ role: s.role, enemy: s.enemy }], enemies, allies: [] } })
+    for (let i = 0; i < 6; i++) {
+      await control.waitForTimeout(60)
+      const height = await panel.evaluate(() => document.querySelector('.ov__card').getBoundingClientRect().height)
+      tallest = Math.max(tallest, height)
+      await cmd({ type: 'next' })
     }
   }
   assert.ok(tallest < 1056, `panneau trop haut : ${tallest}px`)
-  step(`fiches les plus longues : ${Math.round(tallest)} px de haut au maximum`)
+  step(`pages les plus longues : ${Math.round(tallest)} px de haut au maximum`)
 
   const allowed = new Set(['/liveclientdata/activeplayername', '/liveclientdata/playerlist'])
   assert.deepEqual(asked.filter((u) => !allowed.has(u)), [])
