@@ -1,0 +1,10 @@
+{
+  "extends": "../tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "../node_modules/.tmp/tsconfig.overlay.tsbuildinfo",
+    "types": ["vite/client", "vite-plugin-pwa/client", "node"],
+    "resolveJsonModule": true
+  },
+  "include": [".", "../src/vite-env.d.ts"],
+  "exclude": ["dist", "release", "node_modules"]
+}

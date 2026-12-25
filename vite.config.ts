@@ -98,7 +98,7 @@ export default defineConfig(({ command, isPreview }) => ({
     target: 'es2022',
   },
   test: {
-    include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts'],
+    include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts', 'overlay/*.test.ts'],
     environment: 'node',
   },
 }))

@@ -28,3 +28,7 @@ src/generated
 public/data
 # Vérifications locales
 coverage
+
+# App de bureau
+overlay/dist
+overlay/release
